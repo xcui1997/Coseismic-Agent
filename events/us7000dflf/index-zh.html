@@ -36,8 +36,8 @@
 <section class="section overview" id="overview">
 <div class="section-head"><p class="kicker">OVERVIEW</p><h2>事件概览</h2></div>
 <div class="section-body">
-<p class="lead">2021 年 3 月 4 日，克马德克俯冲带发生 M<sub>w</sub> 8.1 地震。报告按四步组织：A 自动远场分析，B Agent 引导修正，C 近场联合反演，D 科学探索。</p>
-<div class="status-note"><strong>当前进展</strong><span>A 为 ZR 自动结果；B 为人工监督的 ZRT 试验，Agent 两层尚未运行；C 暂无结果；D 列出 1 个待检验问题。</span></div>
+<p class="lead">2021 年克马德克地震发生在俯冲带。报告依次展示 W-phase 震源机制、高频辐射和有限断层结果，以及已有修正。</p>
+<div class="status-note"><strong>当前进展</strong><span>已有自动 ZR 和人工监督的 ZRT 对照；新版自适应 FM 选择 T 权重 0.75。近场联合反演暂无结果。</span></div>
 </div>
 </section>
 <div aria-labelledby="tab-automatic" id="panel-automatic" role="tabpanel" tabindex="0">
@@ -45,25 +45,32 @@
 <section class="section" id="mechanism">
 <div class="section-head"><p class="kicker">A · W-PHASE</p><h2>震源机制</h2></div>
 <div class="section-body">
-<p>自适应 W-phase 搜索选择 T 权重 <strong>0.75</strong>，M<sub>w</sub> <strong>8.078</strong>。相对于权重 0，留站 Z/R 归一化 L1 误差降低 9.4%；固定源随机去除 10% 台站的 Kagan 变化 95 分位由 18.6° 降至 3.1°。新解与 USGS 相差 10.3°、与 Global CMT 相差 10.1°。下方既有图件和有限断层仍采用原有模型。</p><p>自动 W-phase 反演（ZR_v3，Z、R 分量）使用 24 个台站的 29 条记录，点源 M<sub>w</sub> <strong>8.014</strong>。最佳双力偶与 USGS Mww 的 Kagan 角为 30.8°，与 Global CMT 为 29.0°，超过 25° 参考阈值；B 中加入 T 分量的修正把两者都降到 10.4°。</p><figure><img alt="自适应 T 权重矩张量和目录解" loading="lazy" src="figures/fm-tgate-comparison.png"/><figcaption>自适应 W-phase 与可用目录矩张量；目录解的相似程度不参与权重选择。</figcaption></figure><figure><img alt="自动 ZR 矩张量与 USGS、Global CMT 参考解" loading="lazy" src="figures/mechanisms_zr.png"/><figcaption>自动 ZR 解与冻结的 USGS Mww、Global CMT 参考解的完整矩张量；M<sub>w</sub> 由各张量标量矩计算。</figcaption></figure><div class="metrics"><div><span>台站</span><b>24</b></div><div><span>Z/R 记录</span><b>29</b></div><div><span>波形相关系数中位数</span><b>0.945</b></div><div><span>pooled NRMSE</span><b>0.731</b></div></div><figure><img alt="中心为全部使用台站，周围为十个台站的 W-phase 观测与合成波形" loading="lazy" src="figures/wphase_fits_zr.png"/><figcaption>训练拟合：24 个台站、29 条记录；按方位扇区选取 10 个台站，与拟合优劣无关。黑线为观测，橙线为合成，蓝底为拟合窗。使用原生保存的配对波形，未做时移、增益或极性调整。</figcaption></figure><p class="figure-links"><a href="data/fm-tgate.json">自适应 W-phase 矩张量与诊断 · JSON</a></p><details><summary>自适应矩张量与留站测试</summary><div class="details-body"><p>USE 顺序的矩张量（Mrr、Mtt、Mpp、Mrt、Mrp、Mtp），单位 10<sup>20</sup> N m：10.940、−0.452、−10.488、4.743、11.202、−2.980。两个节面的走向/倾角/滑动角为 21°/69°/94° 和 189°/22°/79°。每个 T 权重在留站折中重新搜索源参数，并进行稳定性与 T 单独驱动检查。</p></div></details><details><summary>拟合指标</summary><div class="details-body"><p>以上为训练集指标。相关系数衡量波形形状相似度；NRMSE 为归一化均方根误差，越小越好。平均归一化 L1 为 0.482。源深度取 20 km 格林函数节点，不作为震源深度估计。</p></div></details>
+<p>新版自适应 W-phase 选择 T 权重 <strong>0.75</strong>、M<sub>w</sub> <strong>8.078</strong>。相对 T 权重 0，留站 Z/R 误差降低 9.4%；随机去除 10% 台站后的机制变化 95 分位由 18.6° 降至 3.1°。与 USGS 和 Global CMT 的 Kagan 角分别为 10.3° 和 10.1°。</p><p>下方台站与波形图展示原自动 ZR 拟合，使用 24 台站、29 条记录；该解 M<sub>w</sub> 为 8.014。自动 BP 和有限断层保留各自原有输入。</p><figure><img alt="自适应 T 权重矩张量和目录解" loading="lazy" src="figures/fm-tgate-comparison.png"/><figcaption>自适应 W-phase 与可用目录矩张量；目录解的相似程度不参与权重选择。</figcaption></figure><div class="metrics"><div><span>ZR 台站</span><b>24</b></div><div><span>ZR Z/R 记录</span><b>29</b></div><div><span>ZR 波形相关系数中位数</span><b>0.945</b></div><div><span>ZR pooled NRMSE</span><b>0.731</b></div></div><figure><img alt="中心为全部使用台站，周围为十个台站的 W-phase 观测与合成波形" loading="lazy" src="figures/wphase_fits_zr.png"/><figcaption>训练拟合：24 个台站、29 条记录；按方位扇区选取 10 个台站，与拟合优劣无关。黑线为观测，橙线为合成，蓝底为拟合窗。使用原生保存的配对波形，未做时移、增益或极性调整。</figcaption></figure><p class="figure-links"><a href="data/fm-tgate.json">自适应 W-phase 矩张量与诊断 · JSON</a></p><details><summary>自适应矩张量与留站测试</summary><div class="details-body"><p>USE 顺序的矩张量（Mrr、Mtt、Mpp、Mrt、Mrp、Mtp），单位 10<sup>20</sup> N m：10.940、−0.452、−10.488、4.743、11.202、−2.980。两个节面的走向/倾角/滑动角为 21°/69°/94° 和 189°/22°/79°。每个 T 权重在留站折中重新搜索源参数，并进行稳定性与 T 单独驱动检查。</p></div></details><details><summary>拟合指标</summary><div class="details-body"><p>以上为训练集指标。相关系数衡量波形形状相似度；NRMSE 为归一化均方根误差，越小越好。平均归一化 L1 为 0.482。源深度取 20 km 格林函数节点，不作为震源深度估计。</p></div></details><details><summary>原自动 ZR 震源机制</summary><div class="details-body"><figure><img alt="自动 ZR 矩张量与 USGS、Global CMT 参考解" loading="lazy" src="figures/mechanisms_zr.png"/><figcaption>自动 ZR 解与冻结的 USGS Mww、Global CMT 参考解的完整矩张量；M<sub>w</sub> 由各张量标量矩计算。</figcaption></figure></div></details>
 </div>
 </section>
 <section class="section" id="bp">
 <div class="section-head"><p class="kicker">A · BACK-PROJECTION</p><h2>高频辐射</h2></div>
 <div class="section-body">
-<p>0–120 秒窗口中，彩色圆点（NA）和三角形（SA）超过各自噪声门，但位置存在宽峰或竞争峰；空心方块（AU）为无有效噪声门的诊断结果。插图为阵列分布，星号为震中。</p><p class="figure-links"><a href="data/bp-peaks.csv">BP 峰数据</a></p><div class="empty-state"><span aria-hidden="true" class="empty-mark">—</span><div><h3>尚未生成</h3><p>对齐矩阵与单独的 BP 地图尚未导出，BP 峰见下方 BP–FF 综合图；基于参考结果的 BP 重新成像尚未完成。</p></div></div>
+<p>展示 0–120 秒扫描窗内的反投影峰值分布及其时间—距离变化。</p><div class="array-switch" role="group" aria-label="选择阵列">
+<button type="button" data-bp-array="na" aria-pressed="true">NA · North America (117)</button>
+<button type="button" data-bp-array="sa" aria-pressed="false">SA · South America (45)</button>
+<button type="button" data-bp-array="au" aria-pressed="false">AU · Australia (56)</button></div>
+<figure><a href="figures/bp_alignment_matrix_na.webp" id="bp-matrix-link" rel="noopener" target="_blank"><img id="bp-matrix" src="figures/bp_alignment_matrix_na.webp" alt="北美阵列 CC 对齐前后波形矩阵"/></a><figcaption>每条记录一行，按台站经度排序；同一记录对齐前后共用幅值尺度。上排为初至细节，下排覆盖 −10–220 秒；显示频带 0.5–1 Hz。</figcaption></figure>
+<p class="figure-links">逐行台站索引: <a href="data/bp-alignment-matrix-na-records.csv">NA</a> / <a href="data/bp-alignment-matrix-sa-records.csv">SA</a> / <a href="data/bp-alignment-matrix-au-records.csv">AU</a></p>
+<figure class="map-figure"><img src="figures/bp_map_independent.png" alt="反投影峰值地图与沿走向时间分布" loading="lazy"/><figcaption>NA 圆点、SA 三角形超过各自噪声门；空心 AU 方块为诊断结果。插图显示阵列台站和震中；距离沿自动 NP2 的 176.3° 走向计算。</figcaption></figure>
+<p class="figure-links"><a href="data/bp-peaks.csv">BP 峰值数据</a></p>
 </div>
 </section>
 <section class="section" id="fault">
 <div class="section-head"><p class="kicker">A · FINITE FAULT</p><h2>有限断层模型</h2></div>
 <div class="section-body">
-<p>NP2 ZR 远场模型的标量震级为 M<sub>w</sub> 8.010，最大滑动 4.48 m；NP1 保留为对照。</p><p class="figure-links"><a href="data/ff-np2-zr.txt">NP2 模型</a> · <a href="data/ff-np1-zr.txt">NP1 模型</a></p><div class="empty-state"><span aria-hidden="true" class="empty-mark">—</span><div><h3>尚未生成</h3><p>自动模型单独的滑动分布图与波形拟合图尚未导出，滑动分布见下方 BP–FF 综合图。</p></div></div>
+<p>并列展示自动 ZR 的 NP1 和 NP2 模型。NP2 是依据构造背景选用的低倾角方案，标量震级 M<sub>w</sub> 8.010，最大滑动 4.48 m。</p><figure><img alt="自动 NP1 与 NP2 滑动地图及全球远震台站分布" loading="lazy" src="figures/ff_np1_np2_map.png"/><figcaption>自动 ZR 两个节面的有限断层滑动分布；插图显示使用的远震台站，五角星标记震中。</figcaption></figure><p class="figure-links"><a href="data/ff-np2-zr.txt">NP2 模型</a> · <a href="data/ff-np1-zr.txt">NP1 模型</a></p><details><summary>NP2 体波与面波拟合</summary><div class="details-body"><p>训练数据包含 P 39 条、SH 33 条、Rayleigh 45 条和 Love 27 条；每类按方位选取 4 条，与拟合优劣无关。</p><figure><img alt="自动 NP2 体波和面波观测与合成对照" loading="lazy" src="figures/automatic-ff-waveforms.png"/><figcaption>黑线为观测、橙线为合成；每对波形保留原窗口，并共用幅值尺度。</figcaption></figure><p class="figure-links"><a href="data/automatic-ff-waveform-selection.json">选取的记录</a></p></div></details>
 </div>
 </section>
 <section class="section" id="automatic-integrated">
 <div class="section-head"><p class="kicker">A · INTEGRATED RESULTS</p><h2>BP–FF 综合</h2></div>
 <div class="section-body">
-<p>NP2 ZR 滑动分布与 BP 峰值叠合，以及 BP 峰沿走向的时间分布。</p><figure><img alt="自动 NP2 有限断层与反投影" loading="lazy" src="figures/automatic_integrated.png"/><figcaption>0–120 秒窗口中，彩色圆点（NA）和三角形（SA）超过各自噪声门，但位置存在宽峰或竞争峰；空心方块（AU）为无有效噪声门的诊断结果。插图为阵列分布，星号为震中。</figcaption></figure>
+<p>对照 NP2 滑动、BP 峰值及对应时间序列。</p><figure><img alt="自动 NP2 滑动与反投影峰值，以及有限断层矩率与 BP 响应" loading="lazy" src="figures/automatic_stf_integrated.png"/><figcaption>自动 ZR NP2 与 BP 峰值。虚线标记有限断层 t95；BP 散点为归一化峰响应，不能直接视为矩率。BP 扫描窗中心与 FF 相对起时的时间未作额外平移。</figcaption></figure>
 </div>
 </section>
 </div>
@@ -71,15 +78,15 @@
 <section class="section stage-section" id="agent">
 <div class="section-head"><div class="stage-marker small">B</div><p class="kicker">AGENT-GUIDED FAR-FIELD</p><h2>Agent 引导修正</h2></div>
 <div class="section-body">
-<p class="lead">Agent 综合四类证据修正自动结果：第一层使用模块自检和震前区域背景，第二层加入发表研究和人工反馈。</p>
-<div class="status-note"><strong>当前状态</strong><span>目前只有人工监督的 ZRT 试验，不属于 Agent 自主运行；FF 上游来源记录不完整，以下为条件模型。</span></div>
+<p class="lead">已保存的人工监督 ZRT 试验，对照了修正后的机制、波形拟合与有限断层模型。</p>
+<div class="status-note"><strong>当前状态</strong><span>人工监督试验；Agent 自主两层尚未运行。</span></div>
 <div class="agent-tier" id="agent-basic">
 <div class="tier-label">01 · SELF-CHECK &amp; TECTONICS</div><h3>第一层：模块自检与区域背景</h3>
 <div class="empty-state"><span aria-hidden="true" class="empty-mark">—</span><div><h3>尚未生成</h3><p>本事件尚未运行 Agent 模块自检与区域背景检查。</p></div></div>
 </div>
 <div class="agent-tier" id="agent-advanced">
 <div class="tier-label">02 · PUBLISHED STUDIES &amp; HUMAN FEEDBACK</div><h3>第二层：发表研究与人工反馈</h3>
-<p><strong>人工监督试验。</strong>加入 T 分量后，共同 ZR 留站 L1 误差降低 9.01%；固定原 24 个台站的对照改善 8.99%。每折均重新搜索源参数。</p><p>ZRT 震源机制为 M<sub>w</sub> 8.082，与 USGS 和 Global CMT 的完整张量 Kagan 角均为 10.4°。</p><figure><img alt="矩张量对照" loading="lazy" src="figures/mechanisms.png"/><figcaption>ZRT 机制及目录参考解。</figcaption></figure><figure><img alt="台站观测与合成波形" loading="lazy" src="figures/wphase_fits.png"/><figcaption>26 个台站、40 条训练记录；图示按方位选取的 10 个台站。黑线为观测，橙线为合成。</figcaption></figure><figure><img alt="复核 NP2 有限断层与反投影" loading="lazy" src="figures/reviewed_integrated.png"/><figcaption>0–120 秒窗口中，彩色圆点（NA）和三角形（SA）超过各自噪声门，但位置存在宽峰或竞争峰；空心方块（AU）为无有效噪声门的诊断结果。插图为阵列分布，星号为震中。</figcaption></figure><p class="figure-links"><a href="data/ff-np2-zrt.txt">ZRT NP2 模型</a> · <a href="data/ff-np1-zrt.txt">ZRT NP1 模型</a></p><p>重新计算的 ZRT NP2：标量震级 M<sub>w</sub> 8.080，最大滑动 4.64 m，FF t95 为 109.1 秒。低倾角面是基于构造背景的解释场景，NP1 保留为对照。ZR 与 ZRT 的源参数和输入队列也有变化，FF 差异不能归因于单一参数。</p><details><summary>波形拟合分布</summary><div class="details-body"><figure><img alt="有限断层波形拟合分布" loading="lazy" src="figures/ff_fit_distributions.png"/><figcaption>训练数据：P、SH、Rayleigh 和 Love 波。</figcaption></figure></div></details>
+<p><strong>人工监督试验。</strong>加入 T 分量后，共同 ZR 留站 L1 误差降低 9.01%；固定原 24 个台站的对照改善 8.99%。每折均重新搜索源参数。</p><p>ZRT 震源机制为 M<sub>w</sub> 8.082，与 USGS 和 Global CMT 的完整张量 Kagan 角均为 10.4°。</p><figure><img alt="矩张量对照" loading="lazy" src="figures/mechanisms.png"/><figcaption>ZRT 机制及目录参考解。</figcaption></figure><figure><img alt="台站观测与合成波形" loading="lazy" src="figures/wphase_fits.png"/><figcaption>26 个台站、40 条训练记录；图示按方位选取的 10 个台站。黑线为观测，橙线为合成。</figcaption></figure><figure><img alt="复核 NP2 有限断层与反投影" loading="lazy" src="figures/reviewed_stf_integrated.png"/><figcaption>人工监督 ZRT NP2 与 BP 峰值。虚线标记 FF t95；归一化 BP 峰响应保留原扫描窗中心时间。</figcaption></figure><p class="figure-links"><a href="data/ff-np2-zrt.txt">ZRT NP2 模型</a> · <a href="data/ff-np1-zrt.txt">ZRT NP1 模型</a></p><p>重新计算的 ZRT NP2：标量震级 M<sub>w</sub> 8.080，最大滑动 4.64 m，FF t95 为 109.1 秒。低倾角面是基于构造背景的解释场景，NP1 保留为对照。ZR 与 ZRT 的源参数和输入队列也有变化，FF 差异不能归因于单一参数。</p><details><summary>波形拟合分布</summary><div class="details-body"><figure><img alt="有限断层波形拟合分布" loading="lazy" src="figures/ff_fit_distributions.png"/><figcaption>训练数据：P、SH、Rayleigh 和 Love 波。</figcaption></figure></div></details>
 </div>
 </div>
 </section>
