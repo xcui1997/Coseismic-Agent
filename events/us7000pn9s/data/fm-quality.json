@@ -1,0 +1,181 @@
+{
+  "schema": "coseismic.fm_quality_report.v1",
+  "event_id": "us7000pn9s",
+  "results": "fm_t_weight_gate_runs_20261204/search/us7000pn9s/w0_cap0.25/RESULTS.json",
+  "results_sha256": "7b9e656319a0e2b52e5c47519d1faa92faf3cb80be60cfb46985f99a8b5319e5",
+  "components": [
+    "Z",
+    "R",
+    "T"
+  ],
+  "Mw": 7.894060854872117,
+  "nodal_planes_sdr_deg": [
+    [
+      267.3489409620558,
+      89.46595956597234,
+      -46.68569859076023
+    ],
+    [
+      357.9153409190945,
+      43.31694108998629,
+      -179.22154074857522
+    ]
+  ],
+  "source": {
+    "north_shift": -100000.0,
+    "east_shift": 25000.0,
+    "depth": 10000.0,
+    "duration": 100.0,
+    "time_shift": 40.0
+  },
+  "coverage": {
+    "stations": 40,
+    "records": 76,
+    "records_by_component": {
+      "Z": 36,
+      "R": 17,
+      "T": 23
+    },
+    "azimuth_gap_deg": 46.565351064238314,
+    "quadrant_stations": [
+      14,
+      13,
+      5,
+      8
+    ],
+    "largest_quadrant_fraction": 0.35,
+    "cells_total": 108,
+    "cells_complete": 23,
+    "cells_empty": 55,
+    "distance_range_deg": [
+      20.769867939072512,
+      71.49165716476203
+    ],
+    "distance_stations": {
+      "20-40": 15,
+      "40-60": 18,
+      "60-80": 7
+    },
+    "snr": {
+      "min": 3.0586704477252424,
+      "median": 21.896843336266727,
+      "n_below_5": 9
+    },
+    "cells_without_any_eligible_station": 55,
+    "cells_with_unselected_candidates": 7
+  },
+  "constraint": {
+    "zr_weak_direction": {
+      "Mnn": 0.006,
+      "Mee": -0.005,
+      "Mne": -0.002,
+      "Mnd": 0.718,
+      "Med": -0.696
+    },
+    "zr_weak_is_dip_slip_pair": true,
+    "zr_weakest_to_strongest_singular_value": 0.06424514780326232,
+    "t_share_of_weak_direction_constraint": 0.8838589347302281,
+    "largest_station_share_on_weak_direction": 0.1788986904404159,
+    "top_stations_on_weak_direction": [
+      {
+        "station": "II.PALK",
+        "share": 0.1788986904404159
+      },
+      {
+        "station": "IC.BJT",
+        "share": 0.1204799665744704
+      },
+      {
+        "station": "TW.TWGB",
+        "share": 0.09656445699963118
+      }
+    ]
+  },
+  "stability": {
+    "random10_station_p50_deg": 2.099605168722912,
+    "random10_station_p95_deg": 7.055178163945409,
+    "refits": 300,
+    "fold_kagan_to_full_deg": [
+      3.84,
+      2.77,
+      8.69,
+      30.07,
+      2.65
+    ],
+    "fold_kagan_max_deg": 30.071336930096592,
+    "t_weight_used": 0.0,
+    "t_leverage_cap_used": 0.25
+  },
+  "numerics": {
+    "prefix_convergence": "passed",
+    "boundary_flags": [
+      "depth"
+    ],
+    "run_status": "completed_conditional_research"
+  },
+  "thresholds": {
+    "stations_min": 20,
+    "records_min": 40,
+    "gap_warn_deg": 60,
+    "gap_severe_deg": 90,
+    "quadrant_fraction_warn": 0.5,
+    "complete_cell_fraction_warn": 0.2,
+    "max_distance_warn_deg": 65,
+    "single_station_leverage_warn": 0.25,
+    "stability_warn_deg": 10,
+    "stability_severe_deg": 20,
+    "fold_spread_warn_deg": 15,
+    "ff_shared_fraction_note": 0.3
+  },
+  "references": {
+    "kagan_deg": {
+      "USGS": 39.12221423828642,
+      "GCMT": 17.610042414038126
+    },
+    "use": "descriptive only; never a gate or selection criterion"
+  },
+  "ff_consistency": {
+    "ff_dir": "ff_work/round01_managed_v2/events/us7000pn9s/ff/runs_consumer_v2/NP2/B_seed-7",
+    "ff_body_stations": 49,
+    "ff_surface_stations": 50,
+    "ff_body_azimuth_gap_deg": 27.1776447623255,
+    "ff_body_quadrants": [
+      11,
+      13,
+      10,
+      15
+    ],
+    "fm_stations_also_in_ff": 10,
+    "shared_fraction_of_fm": 0.25
+  },
+  "agent_brief": [
+    {
+      "level": "info",
+      "key": "weak_dip_slip",
+      "what": "Z/R 约束最弱的方向是 Mrθ/Mrφ（倾滑分量），T 提供其中 88% 的约束",
+      "why": "中等倾角倾滑机制最依赖这个方向；近直立走滑在这个方向的真实值接近 0，T 的误差会变成虚假倾滑",
+      "suggested_check": "用 dispatch_fm_tweight.py 由数据选择 T 权重；不要按与目录解的接近程度选择"
+    },
+    {
+      "level": "warn",
+      "key": "fold_spread",
+      "what": "各折解与全数据解最大相差 30.1°",
+      "why": "换一批训练台站并重新搜索源参数后，解变化大",
+      "suggested_check": "查看相差最大的折缺了哪些台站或方位"
+    },
+    {
+      "level": "warn",
+      "key": "parameter_at_boundary",
+      "what": "参数触及搜索边界：depth",
+      "why": "真实最优可能在网格之外",
+      "suggested_check": "扩大对应参数的搜索范围"
+    },
+    {
+      "level": "info",
+      "key": "fm_ff_station_mismatch",
+      "what": "FM 台站中只有 25% 也用于 FF",
+      "why": "FM 机制作为 FF 先验，但两边用的台站基本不同",
+      "suggested_check": "用 FM 机制在 FF 台站上正演，检查能否解释体波与面波"
+    }
+  ]
+}

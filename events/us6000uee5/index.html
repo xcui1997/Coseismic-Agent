@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="2026 Rat Islands earthquake rupture report" name="description"/>
+<title>2026 Rat Islands earthquake | Rupture Analysis</title>
+<link href="../../assets/style.css" rel="stylesheet"/>
+<script>document.documentElement.classList.add("js");</script>
+<script defer="" src="../../assets/tabs.js"></script>
+<link href="../../assets/scientific-exploration.css" rel="stylesheet"/><script defer="" src="scientific-exploration-data.js"></script><script defer="" src="../../assets/scientific-exploration.js"></script></head>
+<body>
+<header class="site-header"><div class="wrap header-inner"><a class="brand" href="../../">EARTHQUAKE <span>RESEARCH</span></a><div class="header-actions"><span class="header-note">Event report · Research results</span><nav aria-label="Select language" class="language-switch"><a href="index-zh.html" lang="zh-CN">中文</a><a aria-current="page" href="index.html" lang="en">English</a></nav></div></div></header>
+<main id="top">
+<section class="hero wrap">
+<div class="eyebrow">EVENT REPORT <span> / </span> US6000UEE5</div>
+<h1>2026 Rat Islands earthquake</h1>
+<p class="subtitle">Aleutian Islands, Alaska</p>
+<div aria-label="Earthquake information" class="event-meta">
+<div class="magnitude"><span>Catalog magnitude</span><strong>M<sub>w</sub> 7.4</strong></div>
+<div><span>Origin time</span><strong>2026-11-30<br/>03:07:41 UTC</strong></div>
+<div><span>Epicenter</span><strong>51.7693°N<br/>177.1494°E</strong></div>
+<div><span>Catalog depth</span><strong>10 km</strong></div>
+</div>
+<p class="source-note">Catalog parameters from the <a href="https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5/executive">USGS event page</a> (input snapshot).</p>
+</section>
+<nav aria-label="Analysis steps" class="section-nav"><div class="wrap nav-inner">
+<div aria-label="Select an analysis step" class="version-tabs" role="tablist">
+<button aria-controls="panel-automatic" aria-selected="true" class="version-tab" id="tab-automatic" role="tab" tabindex="0" type="button"><span>A</span> Automatic</button>
+<button aria-controls="panel-agent" aria-selected="false" class="version-tab" id="tab-agent" role="tab" tabindex="-1" type="button"><span>B</span> Agent-guided</button>
+<button aria-controls="panel-nearfield" aria-selected="false" class="version-tab" id="tab-nearfield" role="tab" tabindex="-1" type="button"><span>C</span> Joint inversion</button>
+<button aria-controls="panel-science" aria-selected="false" class="version-tab" id="tab-science" role="tab" tabindex="-1" type="button"><span>D</span> Exploration</button>
+</div><a class="references-link" href="#references">References &amp; data</a>
+</div></nav>
+<div class="wrap content"><p class="source-note">Draft report · Event-specific scientific review and missing computations are in progress.</p>
+<section class="section overview" id="overview">
+<div class="section-head"><p class="kicker">OVERVIEW</p><h2>Event overview</h2></div>
+<div class="section-body">
+<p class="lead">Event report with W-phase, back-projection and finite-fault evidence.</p>
+<div class="status-note"><strong>Progress</strong><span>Draft report; the T-weight diagnostics use saved results.</span></div>
+</div>
+</section>
+<div aria-labelledby="tab-automatic" id="panel-automatic" role="tabpanel" tabindex="0">
+<section aria-labelledby="automatic-title" class="stage-heading" id="automatic"><div class="stage-marker">A</div><div><p class="kicker">AUTOMATIC FAR-FIELD</p><h2 id="automatic-title">Automatic far-field analysis</h2><p>Waveforms → rules → inversion: W-phase mechanism, back-projection and finite fault.</p></div></section>
+<section class="section" id="mechanism">
+<div class="section-head"><p class="kicker">A · W-PHASE</p><h2>Focal mechanism</h2></div>
+<div class="section-body">
+<p>The retained automatic ZR W-phase uses <strong>36 stations / 54 records</strong>, Mw <strong>7.367</strong>. Its Kagan rotations are 26.53° to USGS and 25.42° to Quick GCMT.</p><figure><img alt="Full moment tensors" loading="lazy" src="figures/mechanisms.webp"/><figcaption>Saved ZR full moment tensor and reference products; GCMT is the quick product.</figcaption></figure><p>The source-model depth is 10 km and reaches the search boundary. The 40 s point-source duration is a model parameter.</p><details><summary>Data-driven T-weight and stability check</summary><div class="details-body"><p>Selected T weight 0: full T weighting makes the 10%-station-removal stability p95 grow from 12.2° to 23.2°. The retained Mw is 7.367, and depth hits the 10 km search boundary.</p><p>The evaluated pool has 36 stations / 77 Z/R/T records; T has zero weight in the selected inversion. Selection uses held-out Z/R error and stability checks, not catalog agreement. The error is from internal cross-validation; the stability statistic fixes the source parameters.</p><p>The existing BP and finite-fault figures below are earlier saved model variants; they were not recomputed by this T-weight test.</p><figure><img alt="Cross validation and station removal tests by T weight" loading="lazy" src="figures/fm_weight_search.png"/><figcaption>Five source-researched folds; lower error is better. Right: p95 Kagan angle across 300 fixed-source 10%-station-removal tests.</figcaption></figure><p class="figure-links"><a href="data/fm-quality.json">FM quality report · JSON</a> · <a href="data/fm-weight-search.json">Weight tests and selected moment tensor · JSON</a></p></div></details>
+</div>
+</section>
+<section class="section" id="bp">
+<div class="section-head"><p class="kicker">A · BACK-PROJECTION</p><h2>High-frequency radiation</h2></div>
+<div class="section-body">
+<p>AU 69, EU 380 and NA 107 records contribute to the saved diagnostic; 10 s windows step by 1 s. The map in the finite-fault panel shows all above-noise peaks up to the model t99; lower localization quality is faded.</p>
+</div>
+</section>
+<section class="section" id="fault">
+<div class="section-head"><p class="kicker">A · FINITE FAULT</p><h2>Finite-fault models</h2></div>
+<div class="section-body">
+<p>Both NP1 and NP2 automatic ZR controls were run. NP1 seed −7 is shown as a conditional example, scalar Mw 7.362 and t99 <strong>48.40 s</strong>; the fault plane is unresolved.</p><figure><img alt="Automatic ZR NP1 slip and BP peaks" loading="lazy" src="figures/rat_bp_ff_A.webp"/><figcaption>Map: above-noise BP windows through model t99. Right: above-noise peaks through 120 s. FF and BP clocks differ.</figcaption></figure><p><a href="data/ff-np1-a.txt">NP1</a> · <a href="data/ff-np2-a.txt">NP2</a></p>
+</div>
+</section>
+<section class="section" id="automatic-integrated">
+<div class="section-head"><p class="kicker">A · INTEGRATED RESULTS</p><h2>BP–FF synthesis</h2></div>
+<div class="section-body">
+<div class="empty-state"><span aria-hidden="true" class="empty-mark">—</span><div><h3>Not yet available</h3><p>No separate exported product; see BP–FF synthesis.</p></div></div>
+</div>
+</section>
+</div>
+<div aria-labelledby="tab-agent" id="panel-agent" role="tabpanel" tabindex="0">
+<section class="section stage-section" id="agent">
+<div class="section-head"><div class="stage-marker small">B</div><p class="kicker">AGENT-GUIDED FAR-FIELD</p><h2>Agent-guided revision</h2></div>
+<div class="section-body">
+<p class="lead">Saved supervised tests and model comparisons.</p>
+<div class="status-note"><strong>Status</strong><span>Prior results shown below; the T-weight search above is a separate campaign experiment.</span></div>
+<div class="agent-tier" id="agent-basic">
+<div class="tier-label">01 · SELF-CHECK &amp; TECTONICS</div><h3>Layer 1: module self-check and regional context</h3>
+<div class="empty-state"><span aria-hidden="true" class="empty-mark">—</span><div><h3>Not yet available</h3><p>This layer has not been separately run.</p></div></div>
+</div>
+<div class="agent-tier" id="agent-advanced">
+<div class="tier-label">02 · PUBLISHED STUDIES &amp; HUMAN FEEDBACK</div><h3>Layer 2: published studies and human feedback</h3>
+<p>A separate ZRT alternative uses the same 36 sites and 77 records. Mw <strong>7.409</strong>; Kagan rotation is 4.71° to USGS and 4.65° to Quick GCMT. Common prediction improves by only 1.50%, so the ZR solution remains primary.</p><figure><img alt="ZRT conditional alternative" loading="lazy" src="figures/mechanisms-zrt.webp"/><figcaption>Conditional ZRT alternative and reference tensors.</figcaption></figure><p>The separately calculated ZRT-derived NP1 model has scalar Mw 7.404 and t99 <strong>53.83 s</strong>. The source-dependent data windows differ from A; this comparison does not isolate fault geometry alone.</p><figure><img alt="Conditional ZRT NP1 slip and BP peaks" loading="lazy" src="figures/rat_bp_ff_B.webp"/><figcaption>Map: above-noise BP windows through model t99. Right: above-noise peaks through 120 s; the BP and FF clocks differ.</figcaption></figure><p><a href="data/wphase-zrt.json">ZRT W-phase · JSON</a> · <a href="data/ff-np1-b.txt">NP1</a> · <a href="data/ff-np2-b.txt">NP2</a></p>
+</div>
+</div>
+</section>
+</div>
+<div aria-labelledby="tab-nearfield" id="panel-nearfield" role="tabpanel" tabindex="0">
+<section class="section stage-section" id="nearfield">
+<div class="section-head"><div class="stage-marker small">C</div><p class="kicker">JOINT INVERSION</p><h2>Near-field joint inversion</h2></div>
+<div class="section-body">
+<p>No completed or admitted joint near-field result was found for this round.</p>
+</div>
+</section>
+</div>
+<div aria-labelledby="tab-science" id="panel-science" role="tabpanel" tabindex="0">
+<section class="section science-exploration" id="scientific-exploration"></section>
+</div>
+<section class="section" id="references">
+<div class="section-head"><p class="kicker">REFERENCES &amp; DATA</p><h2>References &amp; data</h2></div>
+<div class="section-body">
+<div class="reference-grid"><div><h3>External references</h3><ul><li><a href="https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5/executive">USGS event</a></li></ul></div><div><h3>Models and data</h3><ul><li><a href="data/wphase.json">W-phase · JSON</a></li><li><a href="data/bp-peaks-0-120.csv">BP peaks · CSV</a></li><li><a href="data/ff-time-quantiles.json">FF time quantiles · JSON</a></li><li><a href="data/fm-quality.json">FM quality report · JSON</a> / <a href="data/fm-weight-search.json">FM weight search · JSON</a></li></ul></div></div>
+<details><summary>Data notes</summary><div class="details-body"><p>Models shown are saved products; see individual captions for variant and data.</p></div></details>
+<p class="updated">Results snapshot: 2026-12-04 · Event ID: us6000uee5</p>
+</div>
+</section>
+</div>
+</main>
+<footer><div class="wrap">Earthquake research <span>·</span> Event report</div></footer>
+</body>
+</html>

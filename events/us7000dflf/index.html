@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="2021 Mw 8.1 Kermadec earthquake: automatic far-field analysis, supervised revision, joint inversion and scientific exploration." name="description"/>
+<title>2021 Kermadec Earthquake | Rupture Analysis</title>
+<link href="../../assets/style.css" rel="stylesheet"/>
+<script>document.documentElement.classList.add("js");</script>
+<script defer="" src="../../assets/tabs.js"></script>
+<link href="../../assets/scientific-exploration.css" rel="stylesheet"/><script defer="" src="scientific-exploration-data.js"></script><script defer="" src="../../assets/scientific-exploration.js"></script></head>
+<body>
+<header class="site-header"><div class="wrap header-inner"><a class="brand" href="../../">EARTHQUAKE <span>RESEARCH</span></a><div class="header-actions"><span class="header-note">Event report · Research results</span><nav aria-label="Select language" class="language-switch"><a href="index-zh.html" lang="zh-CN">中文</a><a aria-current="page" href="index.html" lang="en">English</a></nav></div></div></header>
+<main id="top">
+<section class="hero wrap">
+<div class="eyebrow">EVENT REPORT <span> / </span> US7000DFLF</div>
+<h1>2021 Kermadec Earthquake</h1>
+<p class="subtitle">Kermadec Islands, New Zealand</p>
+<div aria-label="Earthquake information" class="event-meta">
+<div class="magnitude"><span>Catalog magnitude</span><strong>M<sub>w</sub> 8.1</strong></div>
+<div><span>Origin time</span><strong>2021-03-04<br/>19:28:33 UTC</strong></div>
+<div><span>Epicenter</span><strong>29.723°S<br/>177.279°W</strong></div>
+<div><span>Catalog depth</span><strong>28.93 km</strong></div>
+</div>
+<p class="source-note">Catalog parameters from the <a href="https://earthquake.usgs.gov/earthquakes/eventpage/us7000dflf/executive">USGS event page</a> (input snapshot).</p>
+</section>
+<nav aria-label="Analysis steps" class="section-nav"><div class="wrap nav-inner">
+<div aria-label="Select an analysis step" class="version-tabs" role="tablist">
+<button aria-controls="panel-automatic" aria-selected="true" class="version-tab" id="tab-automatic" role="tab" tabindex="0" type="button"><span>A</span> Automatic</button>
+<button aria-controls="panel-agent" aria-selected="false" class="version-tab" id="tab-agent" role="tab" tabindex="-1" type="button"><span>B</span> Agent-guided</button>
+<button aria-controls="panel-nearfield" aria-selected="false" class="version-tab" id="tab-nearfield" role="tab" tabindex="-1" type="button"><span>C</span> Joint inversion</button>
+<button aria-controls="panel-science" aria-selected="false" class="version-tab" id="tab-science" role="tab" tabindex="-1" type="button"><span>D</span> Exploration</button>
+</div><a class="references-link" href="#references">References &amp; data</a>
+</div></nav>
+<div class="wrap content"><p class="source-note">Draft report · Event-specific scientific review and missing computations are in progress.</p>
+<section class="section overview" id="overview">
+<div class="section-head"><p class="kicker">OVERVIEW</p><h2>Event overview</h2></div>
+<div class="section-body">
+<p class="lead">On 4 March 2021, an M<sub>w</sub> 8.1 earthquake struck the Kermadec subduction zone. The report follows four steps: A automatic far-field analysis, B agent-guided revision, C near-field joint inversion and D scientific exploration.</p>
+<div class="status-note"><strong>Progress</strong><span>A has the ZR automatic results. B has a human-supervised ZRT test; the agent layers have not run. C has no result. D lists one open question.</span></div>
+</div>
+</section>
+<div aria-labelledby="tab-automatic" id="panel-automatic" role="tabpanel" tabindex="0">
+<section aria-labelledby="automatic-title" class="stage-heading" id="automatic"><div class="stage-marker">A</div><div><p class="kicker">AUTOMATIC FAR-FIELD</p><h2 id="automatic-title">Automatic far-field analysis</h2><p>Waveforms → rules → inversion: W-phase mechanism, back-projection and finite fault.</p></div></section>
+<section class="section" id="mechanism">
+<div class="section-head"><p class="kicker">A · W-PHASE</p><h2>Focal mechanism</h2></div>
+<div class="section-body">
+<p>The adaptive W-phase search selects T weight <strong>0.75</strong> and M<sub>w</sub> <strong>8.078</strong>. The held-out Z/R normalized L1 error decreases by 9.4% relative to weight 0; the fixed-source 95th-percentile Kagan change after random 10% station removal improves from 18.6° to 3.1°. The solution differs from USGS by 10.3° and Global CMT by 10.1°. The figures and finite-fault products below remain based on their original models.</p><p>The automatic W-phase inversion (ZR_v3, Z and R components) uses 29 records from 24 stations and gives a point-source M<sub>w</sub> of <strong>8.014</strong>. Its best double couple is 30.8° (Kagan angle) from USGS Mww and 29.0° from Global CMT, above the 25° reference threshold; the T-component revision in B reduces both to 10.4°.</p><figure><img alt="Adaptive T-weighted moment tensor and catalog solutions" loading="lazy" src="figures/fm-tgate-comparison.png"/><figcaption>Adaptive W-phase and available catalog moment tensors. Catalog similarity is not a selection criterion.</figcaption></figure><figure><img alt="Automatic ZR moment tensor with USGS and Global CMT references" loading="lazy" src="figures/mechanisms_zr.png"/><figcaption>Full moment tensors of the automatic ZR solution and the frozen USGS Mww and Global CMT references; M<sub>w</sub> from each scalar moment.</figcaption></figure><div class="metrics"><div><span>Stations</span><b>24</b></div><div><span>Z/R records</span><b>29</b></div><div><span>Median correlation</span><b>0.945</b></div><div><span>Pooled NRMSE</span><b>0.731</b></div></div><figure><img alt="All used stations at center, with observed and synthetic W-phase waveforms for ten stations" loading="lazy" src="figures/wphase_fits_zr.png"/><figcaption>Training fit: 24 stations / 29 records; 10 stations selected by azimuth sector, independent of fit. Black: observed; orange: synthetic; blue: fitting window. Native saved pairs, no shift, gain or polarity change.</figcaption></figure><p class="figure-links"><a href="data/fm-tgate.json">Adaptive W-phase tensor and diagnostics · JSON</a></p><details><summary>Adaptive tensor and station-held-out test</summary><div class="details-body"><p>Moment tensor in USE order (Mrr, Mtt, Mpp, Mrt, Mrp, Mtp), in 10<sup>20</sup> N m: 10.940, −0.452, −10.488, 4.743, 11.202, −2.980. Nodal planes (strike/dip/rake): 21°/69°/94° and 189°/22°/79°. Each T weight was evaluated with renewed source searches in each station-held-out fold; stability and T-only checks were then applied.</p></div></details><details><summary>Fit metrics</summary><div class="details-body"><p>Training-set metrics. Correlation measures waveform similarity; NRMSE is normalized root mean square error (lower is better). Mean normalized L1 is 0.482. Source depth uses the 20 km Green-function node and is not a hypocentral depth estimate.</p></div></details>
+</div>
+</section>
+<section class="section" id="bp">
+<div class="section-head"><p class="kicker">A · BACK-PROJECTION</p><h2>High-frequency radiation</h2></div>
+<div class="section-body">
+<p>In the 0–120 s window, colored NA circles and SA triangles exceed each array’s noise gate; their locations have broad or competing peaks. Hollow AU squares are diagnostics without a valid noise threshold. The inset shows the arrays; the star marks the epicenter.</p><p class="figure-links"><a href="data/bp-peaks.csv">BP peak data</a></p><div class="empty-state"><span aria-hidden="true" class="empty-mark">—</span><div><h3>Not yet available</h3><p>Alignment matrices and a separate BP map have not been exported; BP peaks are shown with the finite fault in the synthesis below. Reference-driven BP reimaging has not been completed.</p></div></div>
+</div>
+</section>
+<section class="section" id="fault">
+<div class="section-head"><p class="kicker">A · FINITE FAULT</p><h2>Finite-fault models</h2></div>
+<div class="section-body">
+<p>The NP2 ZR far-field model gives scalar M<sub>w</sub> 8.010 and peak slip 4.48 m. NP1 is kept for comparison.</p><p class="figure-links"><a href="data/ff-np2-zr.txt">NP2 model</a> · <a href="data/ff-np1-zr.txt">NP1 model</a></p><div class="empty-state"><span aria-hidden="true" class="empty-mark">—</span><div><h3>Not yet available</h3><p>Separate slip and waveform-fit figures for the automatic model have not been exported; slip is shown in the synthesis below.</p></div></div>
+</div>
+</section>
+<section class="section" id="automatic-integrated">
+<div class="section-head"><p class="kicker">A · INTEGRATED RESULTS</p><h2>BP–FF synthesis</h2></div>
+<div class="section-body">
+<p>NP2 ZR slip overlaid with BP peaks, and BP peak positions along strike over time.</p><figure><img alt="Automatic NP2 finite fault and back projection" loading="lazy" src="figures/automatic_integrated.png"/><figcaption>In the 0–120 s window, colored NA circles and SA triangles exceed each array’s noise gate; their locations have broad or competing peaks. Hollow AU squares are diagnostics without a valid noise threshold. The inset shows the arrays; the star marks the epicenter.</figcaption></figure>
+</div>
+</section>
+</div>
+<div aria-labelledby="tab-agent" id="panel-agent" role="tabpanel" tabindex="0">
+<section class="section stage-section" id="agent">
+<div class="section-head"><div class="stage-marker small">B</div><p class="kicker">AGENT-GUIDED FAR-FIELD</p><h2>Agent-guided revision</h2></div>
+<div class="section-body">
+<p class="lead">The agent revises the automatic result using four kinds of evidence: layer 1 uses module self-checks and pre-event regional context; layer 2 adds published studies and human feedback.</p>
+<div class="status-note"><strong>Status</strong><span>Only a human-supervised ZRT test is available; it is not an autonomous agent run. The FF source lineage is incomplete, so these models are conditional.</span></div>
+<div class="agent-tier" id="agent-basic">
+<div class="tier-label">01 · SELF-CHECK &amp; TECTONICS</div><h3>Layer 1: module self-check and regional context</h3>
+<div class="empty-state"><span aria-hidden="true" class="empty-mark">—</span><div><h3>Not yet available</h3><p>The agent self-check and regional-context layer has not run for this event.</p></div></div>
+</div>
+<div class="agent-tier" id="agent-advanced">
+<div class="tier-label">02 · PUBLISHED STUDIES &amp; HUMAN FEEDBACK</div><h3>Layer 2: published studies and human feedback</h3>
+<p><strong>Human-supervised test.</strong> Adding T to ZR reduced the common-ZR held-out L1 error by 9.01%; the fixed original 24-station control improved by 8.99%. Source parameters were searched again in each fold.</p><p>The ZRT mechanism is M<sub>w</sub> 8.082, with Kagan angles of 10.4° to USGS and Global CMT (full moment tensors).</p><figure><img alt="Moment tensor comparison" loading="lazy" src="figures/mechanisms.png"/><figcaption>ZRT mechanism and catalog references.</figcaption></figure><figure><img alt="Observed and synthetic station waveforms" loading="lazy" src="figures/wphase_fits.png"/><figcaption>26 stations / 40 training records; 10 azimuth-selected stations are shown. Black: observed; orange: synthetic.</figcaption></figure><figure><img alt="Reviewed NP2 finite fault and back projection" loading="lazy" src="figures/reviewed_integrated.png"/><figcaption>In the 0–120 s window, colored NA circles and SA triangles exceed each array’s noise gate; their locations have broad or competing peaks. Hollow AU squares are diagnostics without a valid noise threshold. The inset shows the arrays; the star marks the epicenter.</figcaption></figure><p class="figure-links"><a href="data/ff-np2-zrt.txt">ZRT NP2 model</a> · <a href="data/ff-np1-zrt.txt">ZRT NP1 model</a></p><p>Recomputed ZRT NP2: scalar M<sub>w</sub> 8.080, peak slip 4.64 m and FF t95 109.1 s. The low-dip plane is a contextual scenario; NP1 remains a comparison. Source parameters and input cohorts also changed between ZR and ZRT, so the FF differences are not a single-parameter effect.</p><details><summary>Waveform fit distributions</summary><div class="details-body"><figure><img alt="Finite fault waveform fit distributions" loading="lazy" src="figures/ff_fit_distributions.png"/><figcaption>Training data: P, SH, Rayleigh and Love.</figcaption></figure></div></details>
+</div>
+</div>
+</section>
+</div>
+<div aria-labelledby="tab-nearfield" id="panel-nearfield" role="tabpanel" tabindex="0">
+<section class="section stage-section" id="nearfield">
+<div class="section-head"><div class="stage-marker small">C</div><p class="kicker">JOINT INVERSION</p><h2>Near-field joint inversion</h2></div>
+<div class="section-body">
+<div class="empty-state"><span aria-hidden="true" class="empty-mark">—</span><div><h3>Not yet available</h3><p>No qualified event-matched near-field FF joint inversion is available for this event.</p></div></div>
+</div>
+</section>
+</div>
+<div aria-labelledby="tab-science" id="panel-science" role="tabpanel" tabindex="0">
+<section class="section science-exploration" id="scientific-exploration"></section>
+</div>
+<section class="section" id="references">
+<div class="section-head"><p class="kicker">REFERENCES &amp; DATA</p><h2>References &amp; data</h2></div>
+<div class="section-body">
+<div class="reference-grid"><div><h3>External references</h3><ul><li><a href="https://earthquake.usgs.gov/earthquakes/eventpage/us7000dflf/executive">USGS event and tectonic summary</a></li><li><a href="https://earthquake.usgs.gov/earthquakes/eventpage/us7000dflf/moment-tensor">USGS moment tensor</a></li><li><a href="https://www.globalcmt.org/CMTsearch.html">Global CMT catalog search</a></li></ul></div><div><h3>Models and data</h3><ul><li><a href="data/bp-peaks.csv">BP peak records · CSV</a></li><li>Automatic finite fault (ZR): <a href="data/ff-np1-zr.txt">NP1 · TXT</a> / <a href="data/ff-np2-zr.txt">NP2 · TXT</a></li><li>Supervised finite fault (ZRT): <a href="data/ff-np1-zrt.txt">NP1 · TXT</a> / <a href="data/ff-np2-zrt.txt">NP2 · TXT</a></li></ul></div></div>
+<details><summary>Data notes</summary><div class="details-body"><p>BP peaks: NA and SA exceed their noise gates; AU markers are diagnostics without a valid noise threshold. Maps use native model solutions, actual station coordinates and original BP peak data.</p></div></details>
+<p class="updated">Results snapshot: 2026-12-04 · Event ID: us7000dflf</p>
+</div>
+</section>
+</div>
+</main>
+<footer><div class="wrap">Earthquake research <span>·</span> Event report</div></footer>
+</body>
+</html>

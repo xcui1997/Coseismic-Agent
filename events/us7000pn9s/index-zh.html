@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="2025 年曼德勒地震破裂分析" name="description"/>
+<title>2025 年曼德勒地震 | 地震破裂分析</title>
+<link href="../../assets/style.css" rel="stylesheet"/>
+<script>document.documentElement.classList.add("js");</script>
+<script defer="" src="../../assets/tabs.js"></script>
+<link href="../../assets/scientific-exploration.css" rel="stylesheet"/><script defer="" src="scientific-exploration-data.js"></script><script defer="" src="../../assets/scientific-exploration.js"></script></head>
+<body>
+<header class="site-header"><div class="wrap header-inner"><a class="brand" href="../../index-zh.html">EARTHQUAKE <span>RESEARCH</span></a><div class="header-actions"><span class="header-note">事件报告 · 研究结果</span><nav aria-label="选择语言" class="language-switch"><a aria-current="page" href="index-zh.html" lang="zh-CN">中文</a><a href="index.html" lang="en">English</a></nav></div></div></header>
+<main id="top">
+<section class="hero wrap">
+<div class="eyebrow">EVENT REPORT <span> / </span> US7000PN9S</div>
+<h1>2025 年曼德勒地震</h1>
+<p class="subtitle">Myanmar</p>
+<div aria-label="地震基本信息" class="event-meta">
+<div class="magnitude"><span>目录震级</span><strong>M<sub>w</sub> 7.7</strong></div>
+<div><span>发震时间</span><strong>2025-03-28<br/>06:20:52 UTC</strong></div>
+<div><span>震中位置</span><strong>22.011°N<br/>95.936°E</strong></div>
+<div><span>目录深度</span><strong>10 km</strong></div>
+</div>
+<p class="source-note">目录参数取自 <a href="https://earthquake.usgs.gov/earthquakes/eventpage/us7000pn9s/executive">USGS 事件页面</a>（输入快照）。</p>
+</section>
+<nav aria-label="分析步骤" class="section-nav"><div class="wrap nav-inner">
+<div aria-label="选择分析步骤" class="version-tabs" role="tablist">
+<button aria-controls="panel-automatic" aria-selected="true" class="version-tab" id="tab-automatic" role="tab" tabindex="0" type="button"><span>A</span> 自动远场</button>
+<button aria-controls="panel-agent" aria-selected="false" class="version-tab" id="tab-agent" role="tab" tabindex="-1" type="button"><span>B</span> Agent 修正</button>
+<button aria-controls="panel-nearfield" aria-selected="false" class="version-tab" id="tab-nearfield" role="tab" tabindex="-1" type="button"><span>C</span> 联合反演</button>
+<button aria-controls="panel-science" aria-selected="false" class="version-tab" id="tab-science" role="tab" tabindex="-1" type="button"><span>D</span> 科学探索</button>
+</div><a class="references-link" href="#references">参考与数据</a>
+</div></nav>
+<div class="wrap content"><p class="source-note">报告草稿 · 事件科学复核及缺失结果的补算正在进行。</p>
+<section class="section overview" id="overview">
+<div class="section-head"><p class="kicker">OVERVIEW</p><h2>事件概览</h2></div>
+<div class="section-body">
+<p class="lead">事件报告汇总 W-phase、反投影与有限断层结果。</p>
+<div class="status-note"><strong>当前进展</strong><span>报告草稿；T 权重诊断使用已保存的结果。</span></div>
+</div>
+</section>
+<div aria-labelledby="tab-automatic" id="panel-automatic" role="tabpanel" tabindex="0">
+<section aria-labelledby="automatic-title" class="stage-heading" id="automatic"><div class="stage-marker">A</div><div><p class="kicker">AUTOMATIC FAR-FIELD</p><h2 id="automatic-title">自动远场分析</h2><p>远震波形 → 规则 → 反演：W-phase 震源机制、反投影和有限断层。</p></div></section>
+<section class="section" id="mechanism">
+<div class="section-head"><p class="kicker">A · W-PHASE</p><h2>震源机制</h2></div>
+<div class="section-body">
+条件 ZR W-phase 解为 Mw 7.894，与保存的 USGS、Global CMT 张量 Kagan 角分别为 39.1°、17.6°。10 km 源深触及搜索边界。<figure><img alt="自动 W-phase 机制和目录参考。" loading="lazy" src="figures/mechanisms.png"/><figcaption>自动 W-phase 机制和目录参考。</figcaption></figure><figure><img alt="39 个台站、53 条训练记录；图示按方位选取的 11 个台站。黑线为观测，橙线为合成。" loading="lazy" src="figures/wphase_fits.png"/><figcaption>39 个台站、53 条训练记录；图示按方位选取的 11 个台站。黑线为观测，橙线为合成。</figcaption></figure><details><summary>数据驱动的 T 权重与稳定性检验</summary><div class="details-body"><p>选取 T 权重 0：最佳非零权重的留站 Z/R 误差仅降低 0.3%，落在 0.5% 容差内。全数据解 Mw 7.894；各折相对全数据解的最大旋转为 30.1°，深度触及 10 km 搜索边界。</p><p>候选数据池有 40 个台站、76 条 Z/R/T 记录；所选反演的 T 权重为零。按留站 Z/R 误差与稳定性选择，目录解只作对照。误差来自内部交叉验证；稳定性统计固定源参数。</p><p>下面的 BP 和有限断层图属于此前保存的模型版本，未因本次 T 权重检验重新计算。</p><figure><img alt="不同 T 权重下的交叉验证与删站检验" loading="lazy" src="figures/fm_weight_search.png"/><figcaption>五折分别重搜源参数；误差越低越好。右图：300 次固定源参数随机删去 10% 台站的 Kagan 角变化 95 分位。</figcaption></figure><p class="figure-links"><a href="data/fm-quality.json">FM 质量报告 · JSON</a> · <a href="data/fm-weight-search.json">权重试验与选定矩张量 · JSON</a></p></div></details>
+</div>
+</section>
+<section class="section" id="bp">
+<div class="section-head"><p class="kicker">A · BACK-PROJECTION</p><h2>高频辐射</h2></div>
+<div class="section-body">
+<div class="empty-state"><span aria-hidden="true" class="empty-mark">—</span><div><h3>尚未生成</h3><p>没有单独导出的结果；请查看 BP–FF 综合图。</p></div></div>
+</div>
+</section>
+<section class="section" id="fault">
+<div class="section-head"><p class="kicker">A · FINITE FAULT</p><h2>有限断层模型</h2></div>
+<div class="section-body">
+<div class="empty-state"><span aria-hidden="true" class="empty-mark">—</span><div><h3>尚未生成</h3><p>没有单独导出的结果；请查看 BP–FF 综合图。</p></div></div>
+</div>
+</section>
+<section class="section" id="automatic-integrated">
+<div class="section-head"><p class="kicker">A · INTEGRATED RESULTS</p><h2>BP–FF 综合</h2></div>
+<div class="section-body">
+EU、NA、AU 阵列分别使用 246、121、77 条记录。地图显示条件 NP2 模型，并展示至该 FF 模型 t99 = 93.7 秒的超噪声 BP 峰。这是显示范围；BP 窗中心与 FF 模型时间是不同量。<figure><img alt="NP2，种子 −7。较深颜色表示通过基本空间质量检查，淡色表示宽峰或竞争峰；圆、三角、方块分别为 NA、EU、AU。0–480 秒全部扫描帧可在数据文件中查看。" loading="lazy" src="figures/automatic_integrated.png"/><figcaption>NP2，种子 −7。较深颜色表示通过基本空间质量检查，淡色表示宽峰或竞争峰；圆、三角、方块分别为 NA、EU、AU。0–480 秒全部扫描帧可在数据文件中查看。</figcaption></figure><p><a href="data/bp-peaks.csv">全部 BP 扫描数据</a></p>条件 NP2 模型标量震级为 Mw 7.889，最大滑动 14.47 m；NP1 为 Mw 7.891，最大滑动 8.69 m。NP2 是南北向展示方案；真实断层几何尚未确定。<p><a href="data/ff-np1.txt">NP1 model</a> · <a href="data/ff-np2.txt">NP2 model</a></p><details><summary>有限断层波形拟合</summary><figure><img alt="NP2 方案的训练拟合分布。" loading="lazy" src="figures/ff_fit_distributions.png"/><figcaption>NP2 方案的训练拟合分布。</figcaption></figure></details>
+</div>
+</section>
+</div>
+<div aria-labelledby="tab-agent" id="panel-agent" role="tabpanel" tabindex="0">
+<section class="section stage-section" id="agent">
+<div class="section-head"><div class="stage-marker small">B</div><p class="kicker">AGENT-GUIDED FAR-FIELD</p><h2>Agent 引导修正</h2></div>
+<div class="section-body">
+<p class="lead">已保存的人工监督试验与模型比较。</p>
+<div class="status-note"><strong>当前状态</strong><span>以下为先前结果；上面的 T 权重搜索是独立的 campaign 试验。</span></div>
+<div class="agent-tier" id="agent-basic">
+<div class="tier-label">01 · SELF-CHECK &amp; TECTONICS</div><h3>第一层：模块自检与区域背景</h3>
+<div class="empty-state"><span aria-hidden="true" class="empty-mark">—</span><div><h3>尚未生成</h3><p>此层尚未单独运行。</p></div></div>
+</div>
+<div class="agent-tier" id="agent-advanced">
+<div class="tier-label">02 · PUBLISHED STUDIES &amp; HUMAN FEEDBACK</div><h3>第二层：发表研究与人工反馈</h3>
+<p>完整矩张量与强约束近直立双力偶分别进行了五折试验，各折重新搜索源参数。相对原 ZR 基线，共同台站 L1 分别变差 1.11% 和 1.29%；ZRT 候选也变差，因此暂时保留基线。</p><p>另一次 85° 断层几何试验未显示预测改善；这一试验不能确定实际断层是否近直立。</p><details><summary>候选方案比较</summary><figure><img alt="共同台站的五折内部预测。" loading="lazy" src="figures/fold_comparison.png"/><figcaption>共同台站的五折内部预测。</figcaption></figure><p><a href="data/ff-expert85.txt">85° 试验模型</a></p></details>
+</div>
+</div>
+</section>
+</div>
+<div aria-labelledby="tab-nearfield" id="panel-nearfield" role="tabpanel" tabindex="0">
+<section class="section stage-section" id="nearfield">
+<div class="section-head"><div class="stage-marker small">C</div><p class="kicker">JOINT INVERSION</p><h2>近场联合反演</h2></div>
+<div class="section-body">
+<div class="empty-state"><span aria-hidden="true" class="empty-mark">—</span><div><h3>尚未生成</h3><p>目前没有已准入的本事件近场有限断层联合对照。</p></div></div>
+</div>
+</section>
+</div>
+<div aria-labelledby="tab-science" id="panel-science" role="tabpanel" tabindex="0">
+<section class="section science-exploration" id="scientific-exploration"></section>
+</div>
+<section class="section" id="references">
+<div class="section-head"><p class="kicker">REFERENCES &amp; DATA</p><h2>参考与数据</h2></div>
+<div class="section-body">
+<div class="reference-grid"><div><h3>外部参考</h3><ul><li><a href="https://earthquake.usgs.gov/earthquakes/eventpage/us7000pn9s/executive">USGS 事件</a></li></ul></div><div><h3>模型与数据下载</h3><ul><li><a href="data/bp-peaks.csv">BP data</a></li><li><a href="data/fm-quality.json">FM quality report · JSON</a> / <a href="data/fm-weight-search.json">FM weight search · JSON</a></li></ul></div></div>
+<details><summary>数据说明</summary><div class="details-body"><p>模型为已保存产品；版本及数据见各图说明。</p></div></details>
+<p class="updated">结果快照: 2026-12-04 · 事件 ID: us7000pn9s</p>
+</div>
+</section>
+</div>
+</main>
+<footer><div class="wrap">Earthquake research <span>·</span> Event report</div></footer>
+</body>
+</html>

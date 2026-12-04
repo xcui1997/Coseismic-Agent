@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="2026 年拉特群岛地震破裂分析" name="description"/>
+<title>2026 年拉特群岛地震 | 地震破裂分析</title>
+<link href="../../assets/style.css" rel="stylesheet"/>
+<script>document.documentElement.classList.add("js");</script>
+<script defer="" src="../../assets/tabs.js"></script>
+<link href="../../assets/scientific-exploration.css" rel="stylesheet"/><script defer="" src="scientific-exploration-data.js"></script><script defer="" src="../../assets/scientific-exploration.js"></script></head>
+<body>
+<header class="site-header"><div class="wrap header-inner"><a class="brand" href="../../index-zh.html">EARTHQUAKE <span>RESEARCH</span></a><div class="header-actions"><span class="header-note">事件报告 · 研究结果</span><nav aria-label="选择语言" class="language-switch"><a aria-current="page" href="index-zh.html" lang="zh-CN">中文</a><a href="index.html" lang="en">English</a></nav></div></div></header>
+<main id="top">
+<section class="hero wrap">
+<div class="eyebrow">EVENT REPORT <span> / </span> US6000UEE5</div>
+<h1>2026 年拉特群岛地震</h1>
+<p class="subtitle">Aleutian Islands, Alaska</p>
+<div aria-label="地震基本信息" class="event-meta">
+<div class="magnitude"><span>目录震级</span><strong>M<sub>w</sub> 7.4</strong></div>
+<div><span>发震时间</span><strong>2026-11-30<br/>03:07:41 UTC</strong></div>
+<div><span>震中位置</span><strong>51.7693°N<br/>177.1494°E</strong></div>
+<div><span>目录深度</span><strong>10 km</strong></div>
+</div>
+<p class="source-note">目录参数取自 <a href="https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5/executive">USGS 事件页面</a>（输入快照）。</p>
+</section>
+<nav aria-label="分析步骤" class="section-nav"><div class="wrap nav-inner">
+<div aria-label="选择分析步骤" class="version-tabs" role="tablist">
+<button aria-controls="panel-automatic" aria-selected="true" class="version-tab" id="tab-automatic" role="tab" tabindex="0" type="button"><span>A</span> 自动远场</button>
+<button aria-controls="panel-agent" aria-selected="false" class="version-tab" id="tab-agent" role="tab" tabindex="-1" type="button"><span>B</span> Agent 修正</button>
+<button aria-controls="panel-nearfield" aria-selected="false" class="version-tab" id="tab-nearfield" role="tab" tabindex="-1" type="button"><span>C</span> 联合反演</button>
+<button aria-controls="panel-science" aria-selected="false" class="version-tab" id="tab-science" role="tab" tabindex="-1" type="button"><span>D</span> 科学探索</button>
+</div><a class="references-link" href="#references">参考与数据</a>
+</div></nav>
+<div class="wrap content"><p class="source-note">报告草稿 · 事件科学复核及缺失结果的补算正在进行。</p>
+<section class="section overview" id="overview">
+<div class="section-head"><p class="kicker">OVERVIEW</p><h2>事件概览</h2></div>
+<div class="section-body">
+<p class="lead">事件报告汇总 W-phase、反投影与有限断层结果。</p>
+<div class="status-note"><strong>当前进展</strong><span>报告草稿；T 权重诊断使用已保存的结果。</span></div>
+</div>
+</section>
+<div aria-labelledby="tab-automatic" id="panel-automatic" role="tabpanel" tabindex="0">
+<section aria-labelledby="automatic-title" class="stage-heading" id="automatic"><div class="stage-marker">A</div><div><p class="kicker">AUTOMATIC FAR-FIELD</p><h2 id="automatic-title">自动远场分析</h2><p>远震波形 → 规则 → 反演：W-phase 震源机制、反投影和有限断层。</p></div></section>
+<section class="section" id="mechanism">
+<div class="section-head"><p class="kicker">A · W-PHASE</p><h2>震源机制</h2></div>
+<div class="section-body">
+<p>保留的自动 ZR W-phase 使用 <strong>36 站 / 54 条记录</strong>，Mw <strong>7.367</strong>；相对 USGS 和 Quick GCMT 的 Kagan 角分别为 26.53° 和 25.42°。</p><figure><img alt="Full moment tensors" loading="lazy" src="figures/mechanisms.webp"/><figcaption>已保存 ZR 完整矩张量与参考产品；GCMT 为 Quick 产品。</figcaption></figure><p>模型源深度为 10 km，达到搜索边界；点源持续时间参数为 40 秒。</p><details><summary>数据驱动的 T 权重与稳定性检验</summary><div class="details-body"><p>选取 T 权重 0：T 全权重使随机去除 10% 台站的稳定性 p95 从 12.2° 升至 23.2°。保留 Mw 7.367，深度触及 10 km 搜索边界。</p><p>候选数据池有 36 个台站、77 条 Z/R/T 记录；所选反演的 T 权重为零。按留站 Z/R 误差与稳定性选择，目录解只作对照。误差来自内部交叉验证；稳定性统计固定源参数。</p><p>下面的 BP 和有限断层图属于此前保存的模型版本，未因本次 T 权重检验重新计算。</p><figure><img alt="不同 T 权重下的交叉验证与删站检验" loading="lazy" src="figures/fm_weight_search.png"/><figcaption>五折分别重搜源参数；误差越低越好。右图：300 次固定源参数随机删去 10% 台站的 Kagan 角变化 95 分位。</figcaption></figure><p class="figure-links"><a href="data/fm-quality.json">FM 质量报告 · JSON</a> · <a href="data/fm-weight-search.json">权重试验与选定矩张量 · JSON</a></p></div></details>
+</div>
+</section>
+<section class="section" id="bp">
+<div class="section-head"><p class="kicker">A · BACK-PROJECTION</p><h2>高频辐射</h2></div>
+<div class="section-body">
+<p>已保存诊断使用 AU 69、EU 380、NA 107 条记录；10 秒窗、1 秒步长。有限断层叠图的地图保留模型 t99 前全部超过噪声门的峰，定位质量较低者淡化显示。</p>
+</div>
+</section>
+<section class="section" id="fault">
+<div class="section-head"><p class="kicker">A · FINITE FAULT</p><h2>有限断层模型</h2></div>
+<div class="section-body">
+<p>自动 ZR 的 NP1 和 NP2 控制均已运行。展示 NP1、种子 −7 条件示例：标量 Mw 7.362，t99 <strong>48.40 秒</strong>；尚未确定断层面。</p><figure><img alt="Automatic ZR NP1 slip and BP peaks" loading="lazy" src="figures/rat_bp_ff_A.webp"/><figcaption>地图显示模型 t99 前的超噪声 BP 窗，右图显示 120 秒内的超噪声峰；FF 与 BP 时钟不同。</figcaption></figure><p><a href="data/ff-np1-a.txt">NP1</a> · <a href="data/ff-np2-a.txt">NP2</a></p>
+</div>
+</section>
+<section class="section" id="automatic-integrated">
+<div class="section-head"><p class="kicker">A · INTEGRATED RESULTS</p><h2>BP–FF 综合</h2></div>
+<div class="section-body">
+<div class="empty-state"><span aria-hidden="true" class="empty-mark">—</span><div><h3>尚未生成</h3><p>没有单独导出的结果；请查看 BP–FF 综合图。</p></div></div>
+</div>
+</section>
+</div>
+<div aria-labelledby="tab-agent" id="panel-agent" role="tabpanel" tabindex="0">
+<section class="section stage-section" id="agent">
+<div class="section-head"><div class="stage-marker small">B</div><p class="kicker">AGENT-GUIDED FAR-FIELD</p><h2>Agent 引导修正</h2></div>
+<div class="section-body">
+<p class="lead">已保存的人工监督试验与模型比较。</p>
+<div class="status-note"><strong>当前状态</strong><span>以下为先前结果；上面的 T 权重搜索是独立的 campaign 试验。</span></div>
+<div class="agent-tier" id="agent-basic">
+<div class="tier-label">01 · SELF-CHECK &amp; TECTONICS</div><h3>第一层：模块自检与区域背景</h3>
+<div class="empty-state"><span aria-hidden="true" class="empty-mark">—</span><div><h3>尚未生成</h3><p>此层尚未单独运行。</p></div></div>
+</div>
+<div class="agent-tier" id="agent-advanced">
+<div class="tier-label">02 · PUBLISHED STUDIES &amp; HUMAN FEEDBACK</div><h3>第二层：发表研究与人工反馈</h3>
+<p>独立 ZRT 备选使用同一 36 站、77 条记录，Mw <strong>7.409</strong>；相对 USGS 与 Quick GCMT 的 Kagan 角分别为 4.71° 和 4.65°。共同预测仅改善 1.50%，因此仍保留 ZR 为主解。</p><figure><img alt="ZRT conditional alternative" loading="lazy" src="figures/mechanisms-zrt.webp"/><figcaption>条件 ZRT 备选及参考矩张量。</figcaption></figure><p>另行计算的 ZRT 下游 NP1 模型标量 Mw 7.404，t99 <strong>53.83 秒</strong>。与 A 的源相关数据窗不同，比较并非仅隔离断层几何。</p><figure><img alt="Conditional ZRT NP1 slip and BP peaks" loading="lazy" src="figures/rat_bp_ff_B.webp"/><figcaption>地图显示模型 t99 前的超噪声 BP 窗；右图显示 120 秒内超噪声峰；BP 与 FF 时钟不同。</figcaption></figure><p><a href="data/wphase-zrt.json">ZRT W-phase · JSON</a> · <a href="data/ff-np1-b.txt">NP1</a> · <a href="data/ff-np2-b.txt">NP2</a></p>
+</div>
+</div>
+</section>
+</div>
+<div aria-labelledby="tab-nearfield" id="panel-nearfield" role="tabpanel" tabindex="0">
+<section class="section stage-section" id="nearfield">
+<div class="section-head"><div class="stage-marker small">C</div><p class="kicker">JOINT INVERSION</p><h2>近场联合反演</h2></div>
+<div class="section-body">
+<p>本轮未找到已完成或准入的近场联合结果。</p>
+</div>
+</section>
+</div>
+<div aria-labelledby="tab-science" id="panel-science" role="tabpanel" tabindex="0">
+<section class="section science-exploration" id="scientific-exploration"></section>
+</div>
+<section class="section" id="references">
+<div class="section-head"><p class="kicker">REFERENCES &amp; DATA</p><h2>参考与数据</h2></div>
+<div class="section-body">
+<div class="reference-grid"><div><h3>外部参考</h3><ul><li><a href="https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5/executive">USGS 事件</a></li></ul></div><div><h3>模型与数据下载</h3><ul><li><a href="data/wphase.json">W-phase · JSON</a></li><li><a href="data/bp-peaks-0-120.csv">BP peaks · CSV</a></li><li><a href="data/ff-time-quantiles.json">FF time quantiles · JSON</a></li><li><a href="data/fm-quality.json">FM quality report · JSON</a> / <a href="data/fm-weight-search.json">FM weight search · JSON</a></li></ul></div></div>
+<details><summary>数据说明</summary><div class="details-body"><p>模型为已保存产品；版本及数据见各图说明。</p></div></details>
+<p class="updated">结果快照: 2026-12-04 · 事件 ID: us6000uee5</p>
+</div>
+</section>
+</div>
+</main>
+<footer><div class="wrap">Earthquake research <span>·</span> Event report</div></footer>
+</body>
+</html>

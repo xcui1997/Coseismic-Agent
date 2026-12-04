@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="The 2024 Noto earthquake: W-phase, back-projection and finite-fault models." name="description"/>
+<title>2024 Noto earthquake | Rupture Analysis</title>
+<link href="../../assets/style.css" rel="stylesheet"/>
+<script>document.documentElement.classList.add("js");</script>
+<script defer="" src="../../assets/tabs.js"></script>
+<link href="../../assets/scientific-exploration.css" rel="stylesheet"/><script defer="" src="scientific-exploration-data.js"></script><script defer="" src="../../assets/scientific-exploration.js"></script></head>
+<body>
+<header class="site-header"><div class="wrap header-inner"><a class="brand" href="../../">EARTHQUAKE <span>RESEARCH</span></a><div class="header-actions"><span class="header-note">Event report · Research results</span><nav aria-label="Select language" class="language-switch"><a href="index-zh.html" lang="zh-CN">中文</a><a aria-current="page" href="index.html" lang="en">English</a></nav></div></div></header>
+<main id="top">
+<section class="hero wrap">
+<div class="eyebrow">EVENT REPORT <span> / </span> US6000M0XL</div>
+<h1>2024 Noto earthquake</h1>
+<p class="subtitle">Noto Peninsula, Japan</p>
+<div aria-label="Earthquake information" class="event-meta">
+<div class="magnitude"><span>Catalog magnitude</span><strong>M<sub>w</sub> 7.5</strong></div>
+<div><span>Origin time</span><strong>2024-01-01<br/>07:10:09 UTC</strong></div>
+<div><span>Epicenter</span><strong>37.4874°N<br/>137.271°E</strong></div>
+<div><span>Catalog depth</span><strong>10 km</strong></div>
+</div>
+<p class="source-note">Catalog parameters from the <a href="https://earthquake.usgs.gov/earthquakes/eventpage/us6000m0xl/executive">USGS event page</a> (input snapshot).</p>
+</section>
+<nav aria-label="Analysis steps" class="section-nav"><div class="wrap nav-inner">
+<div aria-label="Select an analysis step" class="version-tabs" role="tablist">
+<button aria-controls="panel-automatic" aria-selected="true" class="version-tab" id="tab-automatic" role="tab" tabindex="0" type="button"><span>A</span> Automatic</button>
+<button aria-controls="panel-agent" aria-selected="false" class="version-tab" id="tab-agent" role="tab" tabindex="-1" type="button"><span>B</span> Agent-guided</button>
+<button aria-controls="panel-nearfield" aria-selected="false" class="version-tab" id="tab-nearfield" role="tab" tabindex="-1" type="button"><span>C</span> Joint inversion</button>
+<button aria-controls="panel-science" aria-selected="false" class="version-tab" id="tab-science" role="tab" tabindex="-1" type="button"><span>D</span> Exploration</button>
+</div><a class="references-link" href="#references">References &amp; data</a>
+</div></nav>
+<div class="wrap content"><p class="source-note">Draft report · Event-specific scientific review and missing computations are in progress.</p>
+<section class="section overview" id="overview">
+<div class="section-head"><p class="kicker">OVERVIEW</p><h2>Event overview</h2></div>
+<div class="section-body">
+<p class="lead">The 2024 Noto earthquake is examined with W-phase, back-projection, finite-fault and GNSS data.</p>
+<div class="status-note"><strong>Progress</strong><span>Automatic and reviewed far-field solutions and a GNSS joint model are available; the scientific question is a proposed test.</span></div>
+</div>
+</section>
+<div aria-labelledby="tab-automatic" id="panel-automatic" role="tabpanel" tabindex="0">
+<section aria-labelledby="automatic-title" class="stage-heading" id="automatic"><div class="stage-marker">A</div><div><p class="kicker">AUTOMATIC FAR-FIELD</p><h2 id="automatic-title">Automatic far-field analysis</h2><p>Waveforms → rules → inversion: W-phase mechanism, back-projection and finite fault.</p></div></section>
+<section class="section" id="mechanism">
+<div class="section-head"><p class="kicker">A · W-PHASE</p><h2>Focal mechanism</h2></div>
+<div class="section-body">
+<p>Adaptive W-phase selects T weight <strong>0</strong>: M<sub>w</sub> <strong>7.702</strong>; station-held-out Z/R L1 is 0.371. Randomly removing 10% of stations gives fixed-source p95 Kagan change 2.6°. Kagan angles to USGS and Global CMT are 23.9° and 24.8°. The 10 km source-depth node is at the search boundary.</p><p>The prior automatic ZR used 64 stations and 95 Z/R traces. The updated gate evaluated 68 candidate stations and 134 Z/R/T records, including 39 T records at zero weight. The FF and BP results below use their original inputs.</p><figure><img alt="Adaptive W-phase and catalog moment tensors" loading="lazy" src="figures/fm-tgate-comparison.png"/><figcaption>Full tensors; reference solutions are not used to choose T weight.</figcaption></figure><figure><img alt="Earlier saved moment tensor" loading="lazy" src="figures/mechanisms.webp"/><figcaption>Earlier saved ZR_v3/legacy mechanism and references.</figcaption></figure><p class="figure-links"><a href="data/fm-tgate.json">Adaptive W-phase tensor and diagnostics · JSON</a></p><details><summary>Tensor and station-held-out selection</summary><div class="details-body"><p>USE tensor (Mrr, Mtt, Mpp, Mrt, Mrp, Mtp), in 10<sup>20</sup> N m: 2.623, −0.972, −1.651, −1.139, −3.367, −1.513. Nodal planes 203°/72°/79° and 55°/21°/120°. Each T weight is tested with a fresh source search in each station-held-out fold.</p></div></details>
+</div>
+</section>
+<section class="section" id="bp">
+<div class="section-head"><p class="kicker">A · BACK-PROJECTION</p><h2>High-frequency radiation</h2></div>
+<div class="section-body">
+<p>Four arrays: NA 228, EU 356, AU 97 and AK 142 records. The supervised analysis recovered the AK direction. Peaks exceeding noise include competing spatial peaks.</p><p class="figure-links"><a href="data/bp-all-frames.csv">All BP frames</a></p><div class="empty-state"><span aria-hidden="true" class="empty-mark">—</span><div><h3>Not yet available</h3><p>A separate BP alignment plot is not available.</p></div></div>
+</div>
+</section>
+<section class="section" id="fault">
+<div class="section-head"><p class="kicker">A · FINITE FAULT</p><h2>Finite-fault models</h2></div>
+<div class="section-body">
+<p>Automatic far-field NP2: t95 = 72.4 s; t99 = 76.8 s.</p><p class="figure-links"><a href="data/ff-0750ac89b0e64a46.txt">Automatic NP2 model</a></p>
+</div>
+</section>
+<section class="section" id="automatic-integrated">
+<div class="section-head"><p class="kicker">A · INTEGRATED RESULTS</p><h2>BP–FF synthesis</h2></div>
+<div class="section-body">
+<figure><img alt="Automatic FF and BP" loading="lazy" src="figures/integrated-automatic.png"/><figcaption>Left: slip ≥1 m in red and four-array peaks above noise through each model’s t99; inset: station locations. AK windows are 5 s, NA/EU/AU 10 s. Right: BP statistics and FF moment rate are independently normalized; their time references differ.</figcaption></figure>
+</div>
+</section>
+</div>
+<div aria-labelledby="tab-agent" id="panel-agent" role="tabpanel" tabindex="0">
+<section class="section stage-section" id="agent">
+<div class="section-head"><div class="stage-marker small">B</div><p class="kicker">AGENT-GUIDED FAR-FIELD</p><h2>Agent-guided revision</h2></div>
+<div class="section-body">
+<p class="lead">The reviewed model uses waveform tests, same-event evidence and expert geometry.</p>
+<div class="status-note"><strong>Status</strong><span>An expert-guided B0 finite-fault model and comparisons are available.</span></div>
+<div class="agent-tier" id="agent-basic">
+<div class="tier-label">01 · SELF-CHECK &amp; TECTONICS</div><h3>Layer 1: module self-check and regional context</h3>
+<p>The 1–5 mHz W-phase candidate did not improve common prediction sufficiently, so the automatic mechanism was retained. Recovered AK data add an independent viewing direction.</p>
+</div>
+<div class="agent-tier" id="agent-advanced">
+<div class="tier-label">02 · PUBLISHED STUDIES &amp; HUMAN FEEDBACK</div><h3>Layer 2: published studies and human feedback</h3>
+<p>A published teleseismic study reports multiple rupture episodes on differently oriented segments. Guided by expert geometry, P25 was rebuilt with strike 60.38°, dip 38.55° and narrow rake; the moment penalty was set to zero. B0 has t95 = 75.0 s and t99 = 81.4 s. <a href="https://doi.org/10.1029/2024GL109224">Okuwaki et al. (2024)</a>. Widening rake improved training but worsened GNSS heldout RMS from 3.833 to 7.054 cm; the narrow-rake candidate was retained.</p><figure><img alt="B0 far-field FF and BP" loading="lazy" src="figures/integrated-farfield.png"/><figcaption>Left: slip ≥1 m in red and four-array peaks above noise through each model’s t99; inset: station locations. AK windows are 5 s, NA/EU/AU 10 s. Right: BP statistics and FF moment rate are independently normalized; their time references differ.</figcaption></figure><p class="figure-links"><a href="data/ff-7af2905c4d406e2d.txt">B0 model</a></p>
+</div>
+</div>
+</section>
+</div>
+<div aria-labelledby="tab-nearfield" id="panel-nearfield" role="tabpanel" tabindex="0">
+<section class="section stage-section" id="nearfield">
+<div class="section-head"><div class="stage-marker small">C</div><p class="kicker">JOINT INVERSION</p><h2>Near-field joint inversion</h2></div>
+<div class="section-body">
+<p>Adding 133 GNSS stations to the matched P25 geometry produces C0: scalar Mw 7.598, t95 = 59.7 s and t99 = 72.9 s. Matched training GNSS RMS changes 8.787 → 2.514 cm; refitting with 27 GNSS sites in 10 spatial blocks held out changes prediction RMS 5.741 → 3.833 cm. Far-field training cost increases 4.29%; these are internal tests on previously inspected observations.</p><p>Adding 475 LOS samples reduces LOS heldout RMS 26.037 → 21.510 cm but slightly worsens GNSS heldout RMS 3.833 → 3.905 cm; C2 LOS was not adopted.</p><figure><img alt="Joint FF and BP" loading="lazy" src="figures/integrated-joint.png"/><figcaption>Left: slip ≥1 m in red and four-array peaks above noise through each model’s t99; inset: station locations. AK windows are 5 s, NA/EU/AU 10 s. Right: BP statistics and FF moment rate are independently normalized; their time references differ.</figcaption></figure><p class="figure-links"><a href="data/ff-0520b151f026908a.txt">C0 model</a></p><details><summary>Waveform and GNSS fits</summary><div class="details-body"><figure><img alt="Paired B0 C0 waveform and GNSS fits" loading="lazy" src="figures/paired-fits.webp"/><figcaption>Paired B0/C0 fits.</figcaption></figure><figure><img alt="Selected P and SH waveform fits" loading="lazy" src="figures/ff-waveform-samples.png"/><figcaption>Three stations per wave type, sampled evenly in station-name order.</figcaption></figure></div></details>
+</div>
+</section>
+</div>
+<div aria-labelledby="tab-science" id="panel-science" role="tabpanel" tabindex="0">
+<section class="section science-exploration" id="scientific-exploration"></section>
+</div>
+<section class="section" id="references">
+<div class="section-head"><p class="kicker">REFERENCES &amp; DATA</p><h2>References &amp; data</h2></div>
+<div class="section-body">
+<div class="reference-grid"><div><h3>External references</h3><ul><li><a href="https://earthquake.usgs.gov/earthquakes/eventpage/us6000m0xl/executive">USGS event page</a></li><li><a href="https://pubmed.ncbi.nlm.nih.gov/37308501/">Nishimura et al. (2023)</a></li><li><a href="https://doi.org/10.1029/2024GL109224">Okuwaki et al. (2024)</a></li></ul></div><div><h3>Models and data</h3><ul><li><a href="data/ff-0750ac89b0e64a46.txt">Automatic NP2 far-field</a> / <a href="data/ff-7af2905c4d406e2d.txt">P25 B0 far-field</a> / <a href="data/ff-0520b151f026908a.txt">P25 C0 GNSS joint</a></li><li><a href="data/ff-models.json">Model metadata</a> / <a href="data/integrated-metrics.json">Time metrics</a> / <a href="data/fm-tgate.json">Adaptive W-phase</a> / <a href="data/bp-all-frames.csv">BP frames</a></li></ul></div></div>
+<details><summary>Data notes</summary><div class="details-body"><p>Model metadata include SHA-256 checksums.</p></div></details>
+<p class="updated">Results snapshot: 2026-12-04 · Event ID: us6000m0xl</p>
+</div>
+</section>
+</div>
+</main>
+<footer><div class="wrap">Earthquake research <span>·</span> Event report</div></footer>
+</body>
+</html>

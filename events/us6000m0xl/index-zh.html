@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="2024 能登半岛地震：W-phase、反投影与有限断层模型。" name="description"/>
+<title>2024 能登半岛地震 | 地震破裂分析</title>
+<link href="../../assets/style.css" rel="stylesheet"/>
+<script>document.documentElement.classList.add("js");</script>
+<script defer="" src="../../assets/tabs.js"></script>
+<link href="../../assets/scientific-exploration.css" rel="stylesheet"/><script defer="" src="scientific-exploration-data.js"></script><script defer="" src="../../assets/scientific-exploration.js"></script></head>
+<body>
+<header class="site-header"><div class="wrap header-inner"><a class="brand" href="../../index-zh.html">EARTHQUAKE <span>RESEARCH</span></a><div class="header-actions"><span class="header-note">事件报告 · 研究结果</span><nav aria-label="选择语言" class="language-switch"><a aria-current="page" href="index-zh.html" lang="zh-CN">中文</a><a href="index.html" lang="en">English</a></nav></div></div></header>
+<main id="top">
+<section class="hero wrap">
+<div class="eyebrow">EVENT REPORT <span> / </span> US6000M0XL</div>
+<h1>2024 能登半岛地震</h1>
+<p class="subtitle">Noto Peninsula, Japan</p>
+<div aria-label="地震基本信息" class="event-meta">
+<div class="magnitude"><span>目录震级</span><strong>M<sub>w</sub> 7.5</strong></div>
+<div><span>发震时间</span><strong>2024-01-01<br/>07:10:09 UTC</strong></div>
+<div><span>震中位置</span><strong>37.4874°N<br/>137.271°E</strong></div>
+<div><span>目录深度</span><strong>10 km</strong></div>
+</div>
+<p class="source-note">目录参数取自 <a href="https://earthquake.usgs.gov/earthquakes/eventpage/us6000m0xl/executive">USGS 事件页面</a>（输入快照）。</p>
+</section>
+<nav aria-label="分析步骤" class="section-nav"><div class="wrap nav-inner">
+<div aria-label="选择分析步骤" class="version-tabs" role="tablist">
+<button aria-controls="panel-automatic" aria-selected="true" class="version-tab" id="tab-automatic" role="tab" tabindex="0" type="button"><span>A</span> 自动远场</button>
+<button aria-controls="panel-agent" aria-selected="false" class="version-tab" id="tab-agent" role="tab" tabindex="-1" type="button"><span>B</span> Agent 修正</button>
+<button aria-controls="panel-nearfield" aria-selected="false" class="version-tab" id="tab-nearfield" role="tab" tabindex="-1" type="button"><span>C</span> 联合反演</button>
+<button aria-controls="panel-science" aria-selected="false" class="version-tab" id="tab-science" role="tab" tabindex="-1" type="button"><span>D</span> 科学探索</button>
+</div><a class="references-link" href="#references">参考与数据</a>
+</div></nav>
+<div class="wrap content"><p class="source-note">报告草稿 · 事件科学复核及缺失结果的补算正在进行。</p>
+<section class="section overview" id="overview">
+<div class="section-head"><p class="kicker">OVERVIEW</p><h2>事件概览</h2></div>
+<div class="section-body">
+<p class="lead">使用 W-phase、反投影、有限断层和 GNSS 数据分析 2024 年能登半岛地震。</p>
+<div class="status-note"><strong>当前进展</strong><span>已有自动及复核远场结果和 GNSS 联合模型；科学问题为待开展研究。</span></div>
+</div>
+</section>
+<div aria-labelledby="tab-automatic" id="panel-automatic" role="tabpanel" tabindex="0">
+<section aria-labelledby="automatic-title" class="stage-heading" id="automatic"><div class="stage-marker">A</div><div><p class="kicker">AUTOMATIC FAR-FIELD</p><h2 id="automatic-title">自动远场分析</h2><p>远震波形 → 规则 → 反演：W-phase 震源机制、反投影和有限断层。</p></div></section>
+<section class="section" id="mechanism">
+<div class="section-head"><p class="kicker">A · W-PHASE</p><h2>震源机制</h2></div>
+<div class="section-body">
+<p>自适应 W-phase 选择 T 权重 <strong>0</strong>：M<sub>w</sub> <strong>7.702</strong>，留站 Z/R L1 为 0.371。固定源随机移除 10% 台站时 Kagan 变化 95 分位为 2.6°；与 USGS 和 Global CMT 相差 23.9° 和 24.8°。10 km 源深节点位于搜索边界。</p><p>此前自动 ZR 使用 64 站、95 条 Z/R 记录；更新的权重筛选评估了 68 个候选台站和 134 条 Z/R/T 记录，其中 39 条 T 记录的权重为零。以下 FF 与 BP 仍使用原有输入。</p><figure><img alt="Adaptive W-phase and catalog moment tensors" loading="lazy" src="figures/fm-tgate-comparison.png"/><figcaption>完整矩张量；目录解不参与 T 权重选择。</figcaption></figure><figure><img alt="Earlier saved moment tensor" loading="lazy" src="figures/mechanisms.webp"/><figcaption>此前保存的 ZR_v3/legacy 机制与参考解。</figcaption></figure><p class="figure-links"><a href="data/fm-tgate.json">自适应 W-phase 矩张量与诊断 · JSON</a></p><details><summary>矩张量与留站选择</summary><div class="details-body"><p>USE 矩张量（Mrr、Mtt、Mpp、Mrt、Mrp、Mtp），单位 10<sup>20</sup> N m：2.623、−0.972、−1.651、−1.139、−3.367、−1.513；两节面分别为 203°/72°/79°、55°/21°/120°。各 T 权重均在各留站折中重新搜索源参数。</p></div></details>
+</div>
+</section>
+<section class="section" id="bp">
+<div class="section-head"><p class="kicker">A · BACK-PROJECTION</p><h2>高频辐射</h2></div>
+<div class="section-body">
+<p>四个台阵：NA 228、EU 356、AU 97、AK 142 条记录。监督分析恢复了 AK 方向。超噪声门的峰包括空间竞争峰。</p><p class="figure-links"><a href="data/bp-all-frames.csv">全部 BP 帧</a></p><div class="empty-state"><span aria-hidden="true" class="empty-mark">—</span><div><h3>尚未生成</h3><p>单独 BP 对齐图尚未生成。</p></div></div>
+</div>
+</section>
+<section class="section" id="fault">
+<div class="section-head"><p class="kicker">A · FINITE FAULT</p><h2>有限断层模型</h2></div>
+<div class="section-body">
+<p>自动远场 NP2：t95 = 72.4 秒，t99 = 76.8 秒。</p><p class="figure-links"><a href="data/ff-0750ac89b0e64a46.txt">自动 NP2 模型</a></p>
+</div>
+</section>
+<section class="section" id="automatic-integrated">
+<div class="section-head"><p class="kicker">A · INTEGRATED RESULTS</p><h2>BP–FF 综合</h2></div>
+<div class="section-body">
+<figure><img alt="Automatic FF and BP" loading="lazy" src="figures/integrated-automatic.png"/><figcaption>左：红色为有限断层滑动 ≥1 m，四阵列显示超噪声且在各模型 t99 前的峰，球形插图为台站位置。AK 用 5 秒窗，NA、EU、AU 用 10 秒窗。右：BP 统计量和 FF 矩率分别归一化，时间基准不同。</figcaption></figure>
+</div>
+</section>
+</div>
+<div aria-labelledby="tab-agent" id="panel-agent" role="tabpanel" tabindex="0">
+<section class="section stage-section" id="agent">
+<div class="section-head"><div class="stage-marker small">B</div><p class="kicker">AGENT-GUIDED FAR-FIELD</p><h2>Agent 引导修正</h2></div>
+<div class="section-body">
+<p class="lead">复核模型结合波形检验、同震证据和专家几何。</p>
+<div class="status-note"><strong>当前状态</strong><span>已有专家引导 B0 有限断层模型及对照。</span></div>
+<div class="agent-tier" id="agent-basic">
+<div class="tier-label">01 · SELF-CHECK &amp; TECTONICS</div><h3>第一层：模块自检与区域背景</h3>
+<p>1–5 mHz W-phase 候选在共同预测中改善不足，保留自动机制。补回 AK 波形后增加了一个观测方向。</p>
+</div>
+<div class="agent-tier" id="agent-advanced">
+<div class="tier-label">02 · PUBLISHED STUDIES &amp; HUMAN FEEDBACK</div><h3>第二层：发表研究与人工反馈</h3>
+<p>同震远场研究提出不同走向断层上的多个破裂阶段。根据专家几何，重建 P25 断层（走向 60.38°、倾角 38.55°、窄 rake），将矩罚设为零；B0 模型 t95 = 75.0 秒、t99 = 81.4 秒。<a href="https://doi.org/10.1029/2024GL109224">Okuwaki 等（2024）</a>。放宽 rake 改善训练拟合，但 GNSS 留站 RMS 从 3.833 增至 7.054 cm，因此保留窄 rake 候选。</p><figure><img alt="B0 far-field FF and BP" loading="lazy" src="figures/integrated-farfield.png"/><figcaption>左：红色为有限断层滑动 ≥1 m，四阵列显示超噪声且在各模型 t99 前的峰，球形插图为台站位置。AK 用 5 秒窗，NA、EU、AU 用 10 秒窗。右：BP 统计量和 FF 矩率分别归一化，时间基准不同。</figcaption></figure><p class="figure-links"><a href="data/ff-7af2905c4d406e2d.txt">B0 模型</a></p>
+</div>
+</div>
+</section>
+</div>
+<div aria-labelledby="tab-nearfield" id="panel-nearfield" role="tabpanel" tabindex="0">
+<section class="section stage-section" id="nearfield">
+<div class="section-head"><div class="stage-marker small">C</div><p class="kicker">JOINT INVERSION</p><h2>近场联合反演</h2></div>
+<div class="section-body">
+<p>在同一 P25 几何下加入 133 个 GNSS 站得到 C0：标量 Mw 7.598，t95 = 59.7 秒，t99 = 72.9 秒。配对 GNSS 训练 RMS 从 8.787 降至 2.514 cm；27 站分成 10 个空间块留出并重新反演后，预测 RMS 从 5.741 降至 3.833 cm。远场训练代价增加 4.29%；这是已查看数据上的内部检验。</p><p>加入 475 个 LOS 点使 LOS 留出 RMS 从 26.037 降至 21.510 cm，但 GNSS 留出 RMS 从 3.833 增至 3.905 cm，因此未采用 C2 LOS 候选。</p><figure><img alt="Joint FF and BP" loading="lazy" src="figures/integrated-joint.png"/><figcaption>左：红色为有限断层滑动 ≥1 m，四阵列显示超噪声且在各模型 t99 前的峰，球形插图为台站位置。AK 用 5 秒窗，NA、EU、AU 用 10 秒窗。右：BP 统计量和 FF 矩率分别归一化，时间基准不同。</figcaption></figure><p class="figure-links"><a href="data/ff-0520b151f026908a.txt">C0 模型</a></p><details><summary>波形与 GNSS 拟合</summary><div class="details-body"><figure><img alt="Paired B0 C0 waveform and GNSS fits" loading="lazy" src="figures/paired-fits.webp"/><figcaption>B0/C0 配对拟合。</figcaption></figure><figure><img alt="Selected P and SH waveform fits" loading="lazy" src="figures/ff-waveform-samples.png"/><figcaption>每类波形按台站名顺序等距选取三站。</figcaption></figure></div></details>
+</div>
+</section>
+</div>
+<div aria-labelledby="tab-science" id="panel-science" role="tabpanel" tabindex="0">
+<section class="section science-exploration" id="scientific-exploration"></section>
+</div>
+<section class="section" id="references">
+<div class="section-head"><p class="kicker">REFERENCES &amp; DATA</p><h2>参考与数据</h2></div>
+<div class="section-body">
+<div class="reference-grid"><div><h3>外部参考</h3><ul><li><a href="https://earthquake.usgs.gov/earthquakes/eventpage/us6000m0xl/executive">USGS 事件页面</a></li><li><a href="https://pubmed.ncbi.nlm.nih.gov/37308501/">Nishimura 等（2023）</a></li><li><a href="https://doi.org/10.1029/2024GL109224">Okuwaki 等（2024）</a></li></ul></div><div><h3>模型与数据下载</h3><ul><li><a href="data/ff-0750ac89b0e64a46.txt">自动 NP2 远场</a> / <a href="data/ff-7af2905c4d406e2d.txt">P25 B0 远场</a> / <a href="data/ff-0520b151f026908a.txt">P25 C0 GNSS 联合</a></li><li><a href="data/ff-models.json">模型元数据</a> / <a href="data/integrated-metrics.json">时间指标</a> / <a href="data/fm-tgate.json">自适应 W-phase</a> / <a href="data/bp-all-frames.csv">BP 帧</a></li></ul></div></div>
+<details><summary>数据说明</summary><div class="details-body"><p>模型元数据包含 SHA-256 校验值。</p></div></details>
+<p class="updated">结果快照: 2026-12-04 · 事件 ID: us6000m0xl</p>
+</div>
+</section>
+</div>
+</main>
+<footer><div class="wrap">Earthquake research <span>·</span> Event report</div></footer>
+</body>
+</html>

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="2023 Pazarcık earthquake rupture report" name="description"/>
+<title>2023 Pazarcık earthquake | Rupture Analysis</title>
+<link href="../../assets/style.css" rel="stylesheet"/>
+<script>document.documentElement.classList.add("js");</script>
+<script defer="" src="../../assets/tabs.js"></script>
+<link href="../../assets/scientific-exploration.css" rel="stylesheet"/><script defer="" src="scientific-exploration-data.js"></script><script defer="" src="../../assets/scientific-exploration.js"></script></head>
+<body>
+<header class="site-header"><div class="wrap header-inner"><a class="brand" href="../../">EARTHQUAKE <span>RESEARCH</span></a><div class="header-actions"><span class="header-note">Event report · Research results</span><nav aria-label="Select language" class="language-switch"><a href="index-zh.html" lang="zh-CN">中文</a><a aria-current="page" href="index.html" lang="en">English</a></nav></div></div></header>
+<main id="top">
+<section class="hero wrap">
+<div class="eyebrow">EVENT REPORT <span> / </span> US6000JLLZ</div>
+<h1>2023 Pazarcık earthquake</h1>
+<p class="subtitle">Türkiye</p>
+<div aria-label="Earthquake information" class="event-meta">
+<div class="magnitude"><span>Catalog magnitude</span><strong>M<sub>w</sub> 7.8</strong></div>
+<div><span>Origin time</span><strong>2023-02-06<br/>01:17:34 UTC</strong></div>
+<div><span>Epicenter</span><strong>37.2256°N<br/>37.0143°E</strong></div>
+<div><span>Catalog depth</span><strong>10 km</strong></div>
+</div>
+<p class="source-note">Catalog parameters from the <a href="https://earthquake.usgs.gov/earthquakes/eventpage/us6000jllz/executive">USGS event page</a> (input snapshot).</p>
+</section>
+<nav aria-label="Analysis steps" class="section-nav"><div class="wrap nav-inner">
+<div aria-label="Select an analysis step" class="version-tabs" role="tablist">
+<button aria-controls="panel-automatic" aria-selected="true" class="version-tab" id="tab-automatic" role="tab" tabindex="0" type="button"><span>A</span> Automatic</button>
+<button aria-controls="panel-agent" aria-selected="false" class="version-tab" id="tab-agent" role="tab" tabindex="-1" type="button"><span>B</span> Agent-guided</button>
+<button aria-controls="panel-nearfield" aria-selected="false" class="version-tab" id="tab-nearfield" role="tab" tabindex="-1" type="button"><span>C</span> Joint inversion</button>
+<button aria-controls="panel-science" aria-selected="false" class="version-tab" id="tab-science" role="tab" tabindex="-1" type="button"><span>D</span> Exploration</button>
+</div><a class="references-link" href="#references">References &amp; data</a>
+</div></nav>
+<div class="wrap content"><p class="source-note">Draft report · Event-specific scientific review and missing computations are in progress.</p>
+<section class="section overview" id="overview">
+<div class="section-head"><p class="kicker">OVERVIEW</p><h2>Event overview</h2></div>
+<div class="section-body">
+<p class="lead">Event report with W-phase, back-projection and finite-fault evidence.</p>
+<div class="status-note"><strong>Progress</strong><span>Draft report; the T-weight diagnostics use saved results.</span></div>
+</div>
+</section>
+<div aria-labelledby="tab-automatic" id="panel-automatic" role="tabpanel" tabindex="0">
+<section aria-labelledby="automatic-title" class="stage-heading" id="automatic"><div class="stage-marker">A</div><div><p class="kicker">AUTOMATIC FAR-FIELD</p><h2 id="automatic-title">Automatic far-field analysis</h2><p>Waveforms → rules → inversion: W-phase mechanism, back-projection and finite fault.</p></div></section>
+<section class="section" id="mechanism">
+<div class="section-head"><p class="kicker">A · W-PHASE</p><h2>Focal mechanism</h2></div>
+<div class="section-body">
+<p>The saved W-phase mechanism is the current campaign variant and may include a reviewed candidate; it is a conditional result. Variant: ZR_v3/legacy.</p><div class="metrics"><div><span>Catalogue magnitude</span><b>M<sub>w</sub> 7.8</b></div><div><span>W-phase magnitude</span><b>M<sub>w</sub> 7.826</b></div></div><figure><img alt="Moment tensor and saved references" loading="lazy" src="figures/mechanisms.webp"/><figcaption>Current saved campaign moment tensor and available reference solutions; see the saved campaign record for data and variant.</figcaption></figure><figure><img alt="W-phase observations and synthetics at selected stations" src="figures/fm-waveforms.webp"/><figcaption>Selected stations: observed and synthetic W-phase; original training windows.</figcaption></figure><p>Retained ZR automatic baseline: Mw 7.826, 10 km model depth, 44 Z/R traces from 30 stations.</p><p>Nodal planes (strike / dip / rake): 54.2° / 87.6° / 25.4° and 323.0° / 64.7° / 177.3°. Kagan angles relative to USGS and GCMT are 25.1° and 33.7°, respectively.</p><details><summary>Data-driven T-weight and stability check</summary><div class="details-body"><p>Selected T weight 0. The retained Mw is 7.826; random removal of 10% of stations produces a 22.6° Kagan p95, and folds differ from the full-data solution by up to 33.6°. Depth hits the 10 km search boundary.</p><p>The evaluated pool has 32 stations / 69 Z/R/T records; T has zero weight in the selected inversion. Selection uses held-out Z/R error and stability checks, not catalog agreement. The error is from internal cross-validation; the stability statistic fixes the source parameters.</p><p>The existing BP and finite-fault figures below are earlier saved model variants; they were not recomputed by this T-weight test.</p><figure><img alt="Cross validation and station removal tests by T weight" loading="lazy" src="figures/fm_weight_search.png"/><figcaption>Five source-researched folds; lower error is better. Right: p95 Kagan angle across 300 fixed-source 10%-station-removal tests.</figcaption></figure><p class="figure-links"><a href="data/fm-quality.json">FM quality report · JSON</a> · <a href="data/fm-weight-search.json">Weight tests and selected moment tensor · JSON</a></p></div></details>
+</div>
+</section>
+<section class="section" id="bp">
+<div class="section-head"><p class="kicker">A · BACK-PROJECTION</p><h2>High-frequency radiation</h2></div>
+<div class="section-body">
+<p>NA: 152 input records. The 0–120 s figure includes every saved peak above the noise threshold; broad or competing peaks are retained.</p><figure><img alt="Noise-exceeding BP peaks on map and distance-time" src="figures/bp-noise-peaks.png"/><figcaption>One maximum per overlapping 10 s window, sampled every 1 s. Positive distance is toward NE along 54.2°.</figcaption></figure><details><summary>Full-field response</summary><img alt="Uncensored BP field" src="figures/bp-fullfield.webp"/></details><p><a href="data/bp-all-frames.csv">Download all saved BP frames</a></p>
+</div>
+</section>
+<section class="section" id="fault">
+<div class="section-head"><p class="kicker">A · FINITE FAULT</p><h2>Finite-fault models</h2></div>
+<div class="section-body">
+<p>The recorded far-field baseline contains solutions for both nodal planes. The source-search depth reaches the 10 km boundary.</p><p>An expanded NP1 far-field trial uses a 49 × 9 grid and has t95 = 77.0 s. <a href="data/expanded-farfield-np1.txt">Download model</a></p><details><summary>Original finite fault and BP</summary><figure><img alt="Baseline finite fault and BP" src="figures/baseline-ff-bp.webp"/><figcaption>Original-grid NP1 far-field model with BP peaks above the noise threshold.</figcaption></figure></details>
+</div>
+</section>
+<section class="section" id="automatic-integrated">
+<div class="section-head"><p class="kicker">A · INTEGRATED RESULTS</p><h2>BP–FF synthesis</h2></div>
+<div class="section-body">
+<div class="empty-state"><span aria-hidden="true" class="empty-mark">—</span><div><h3>Not yet available</h3><p>No separate exported product; see BP–FF synthesis.</p></div></div>
+</div>
+</section>
+</div>
+<div aria-labelledby="tab-agent" id="panel-agent" role="tabpanel" tabindex="0">
+<section class="section stage-section" id="agent">
+<div class="section-head"><div class="stage-marker small">B</div><p class="kicker">AGENT-GUIDED FAR-FIELD</p><h2>Agent-guided revision</h2></div>
+<div class="section-body">
+<p class="lead">Saved supervised tests and model comparisons.</p>
+<div class="status-note"><strong>Status</strong><span>Prior results shown below; the T-weight search above is a separate campaign experiment.</span></div>
+<div class="agent-tier" id="agent-basic">
+<div class="tier-label">01 · SELF-CHECK &amp; TECTONICS</div><h3>Layer 1: module self-check and regional context</h3>
+<div class="empty-state"><span aria-hidden="true" class="empty-mark">—</span><div><h3>Not yet available</h3><p>This layer has not been separately run.</p></div></div>
+</div>
+<div class="agent-tier" id="agent-advanced">
+<div class="tier-label">02 · PUBLISHED STUDIES &amp; HUMAN FEEDBACK</div><h3>Layer 2: published studies and human feedback</h3>
+<figure><img alt="BP and finite fault map with source-time comparison" src="figures/integrated-farfield.png"/><figcaption>Left: expanded NP1 cells with slip ≥1 m (red) and above-noise NA BP peaks through model t99 (83.2 s); inset shows the actual NA stations. Right: independently normalized moment rate and BP contrast; dashed line marks model t99.</figcaption></figure><h3>1. Geometry and array review</h3><p>The original fault grid was expanded from 35 × 7 to 49 × 9 at fixed cell spacing and rerun. The AK array was restored with 108 records; NA + AK fusion was also tested.</p><p>Retain the current W-phase: the alternative did not improve common prediction sufficiently. BP above-noise peaks remain visible; wide and competing peaks carry lower spatial resolution.</p><p>Expanded far-field NP1: t95 = 77.0 s. <a href="data/expanded-farfield-np1.txt">Model</a></p><h3>2. Published event studies</h3><p><a href="https://www.nature.com/articles/s43247-023-01030-x">Xu et al. (2023)</a> resolve bilateral rupture and an approximately 100 s source process; <a href="https://doi.org/10.1126/science.adi1519">Ren et al. (2024)</a> infer episodic supershear on selected segments. These results motivate comparison with multi-segment geometry; no literature-informed rerun is claimed here.</p><p><a href="data/integrated-metrics.json">Model time metrics</a></p>
+</div>
+</div>
+</section>
+</div>
+<div aria-labelledby="tab-nearfield" id="panel-nearfield" role="tabpanel" tabindex="0">
+<section class="section stage-section" id="nearfield">
+<div class="section-head"><div class="stage-marker small">C</div><p class="kicker">JOINT INVERSION</p><h2>Near-field joint inversion</h2></div>
+<div class="section-body">
+<figure><img alt="BP and finite fault map with source-time comparison" src="figures/integrated-joint.png"/><figcaption>Left: expanded NP1 cells with slip ≥1 m (red) and above-noise NA BP peaks through model t99 (90.5 s); inset shows the actual NA stations. Right: independently normalized moment rate and BP contrast; dashed line marks model t99.</figcaption></figure><p>The expanded NP1 joint candidate uses teleseismic waves and 47 GNSS sites. Scalar Mw = 7.830; t95 = 82.0 s. <a href="data/expanded-gnss-np1.txt">Download model</a></p><p>GNSS training wRMS decreases from 3.114 to 1.982 cm when the grid is expanded; the 9-site held-out improvement interval spans zero.</p><figure><img alt="Original and expanded finite fault compared with BP" src="figures/boundary-ff-bp.webp"/><figcaption>Original and expanded GNSS joint models. The reference image highlights quality-screened BP peaks; all above-noise peaks are shown in panel A.</figcaption></figure><details><summary>Waveform and GNSS fit; moment rate</summary><img alt="Training waveform and GNSS residual distributions and moment rate" src="figures/ff-fits-stf.webp"/></details><p><a href="data/integrated-metrics.json">Model time metrics</a></p>
+</div>
+</section>
+</div>
+<div aria-labelledby="tab-science" id="panel-science" role="tabpanel" tabindex="0">
+<section class="section science-exploration" id="scientific-exploration"></section>
+</div>
+<section class="section" id="references">
+<div class="section-head"><p class="kicker">REFERENCES &amp; DATA</p><h2>References &amp; data</h2></div>
+<div class="section-body">
+<div class="reference-grid"><div><h3>External references</h3><ul><li><a href="https://earthquake.usgs.gov/earthquakes/eventpage/us6000jllz/executive">USGS event</a></li></ul></div><div><h3>Models and data</h3><ul><li><a href="data/ff-7f5f870b267e24de.txt">TXT</a></li><li><a href="data/ff-13a7d5b4e200d11a.txt">TXT</a></li><li><a href="data/ff-cc7423df678629a4.txt">TXT</a></li><li><a href="data/ff-6e041f8fca15e6fe.txt">TXT</a></li><li><a href="data/ff-37f5cedb6c1a569d.txt">TXT</a></li><li><a href="data/ff-1703bbfbbd6bae23.txt">TXT</a></li><li><a href="data/ff-b3278e9c8cbbece9.txt">TXT</a></li><li><a href="data/ff-db1fb2275fc63536.txt">TXT</a></li><li><a href="data/ff-5cb10f9b050664b1.txt">TXT</a></li><li><a href="data/ff-e58fc2280899bc4f.txt">TXT</a></li><li><a href="data/ff-1c3c995ba36da81b.txt">TXT</a></li><li><a href="data/ff-bafed872553bc3ef.txt">TXT</a></li><li><a href="data/ff-models.json">Model checksums and metadata</a></li><li><a href="data/fm-quality.json">FM quality report · JSON</a> / <a href="data/fm-weight-search.json">FM weight search · JSON</a></li></ul></div></div>
+<details><summary>Data notes</summary><div class="details-body"><p>Models shown are saved products; see individual captions for variant and data.</p></div></details>
+<p class="updated">Results snapshot: 2026-12-04 · Event ID: us6000jllz</p>
+</div>
+</section>
+</div>
+</main>
+<footer><div class="wrap">Earthquake research <span>·</span> Event report</div></footer>
+</body>
+</html>
