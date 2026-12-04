@@ -1,0 +1,105 @@
+{
+  "schema": "seed_sensitivity.v1",
+  "policy": "Same input observations, geometry and solver policy with different random seed. Internal objective coefficients are automatically calibrated from the random initial model; GNSS coefficients differ. Fits are in-sample.",
+  "input_identity": {
+    "tensor_info.json": true,
+    "tele_waves.json": true,
+    "surf_waves.json": true,
+    "segments_data.json": true,
+    "sampling_filter.json": true,
+    "model_space.json": true,
+    "waveforms_body.txt": true,
+    "waveforms_surf.txt": true,
+    "static_data.txt": true
+  },
+  "results": {
+    "seed_minus_7": {
+      "peak_slip_m": 4.37894684,
+      "edge_active_20pct": {
+        "first": 4,
+        "last": 0,
+        "upper": 0,
+        "lower": 0
+      },
+      "moment_rate": {
+        "moment_Nm": 2.4458365998099983e+21,
+        "integrated_Nm": 2.4458365998100004e+21,
+        "t05_s": 12.578287409127647,
+        "t50_s": 36.86207600952688,
+        "t95_s": 95.92540379524449,
+        "t95_minus_t05_s": 83.34711638611685,
+        "definition": "Native asymmetric-cosine rise/fall and subfault/vrupture boxcar; cumulative model moment quantiles, not BP significant duration."
+      },
+      "gnss_training_weighted_RMS_cm": 0.3841273715905045,
+      "waveform_training": {
+        "P": {
+          "n": 67,
+          "median_CC": 0.9078581707623443,
+          "median_relative_l2": 0.4382779205411084
+        },
+        "SH": {
+          "n": 30,
+          "median_CC": 0.8465096405123034,
+          "median_relative_l2": 0.7047595144841357
+        },
+        "Rayleigh": {
+          "n": 65,
+          "median_CC": 0.9428614069439929,
+          "median_relative_l2": 0.3595714350837588
+        },
+        "Love": {
+          "n": 29,
+          "median_CC": 0.8669467621916868,
+          "median_relative_l2": 0.5297331412783459
+        }
+      },
+      "solution_sha256": "9c0c567dc1ba24402bc8f2f677cb261b8b9cc6de5b1c26248d72fd221fc54cab"
+    },
+    "seed_minus_11": {
+      "peak_slip_m": 4.28287567,
+      "edge_active_20pct": {
+        "first": 4,
+        "last": 0,
+        "upper": 0,
+        "lower": 0
+      },
+      "moment_rate": {
+        "moment_Nm": 2.4464485578499985e+21,
+        "integrated_Nm": 2.44644855785e+21,
+        "t05_s": 12.277345907498662,
+        "t50_s": 36.5804644234228,
+        "t95_s": 96.92494565294714,
+        "t95_minus_t05_s": 84.64759974544849,
+        "definition": "Native asymmetric-cosine rise/fall and subfault/vrupture boxcar; cumulative model moment quantiles, not BP significant duration."
+      },
+      "gnss_training_weighted_RMS_cm": 0.4083903015649854,
+      "waveform_training": {
+        "P": {
+          "n": 67,
+          "median_CC": 0.9134852244493679,
+          "median_relative_l2": 0.4371936594083959
+        },
+        "SH": {
+          "n": 30,
+          "median_CC": 0.8506893604819465,
+          "median_relative_l2": 0.7039823191931434
+        },
+        "Rayleigh": {
+          "n": 65,
+          "median_CC": 0.9380969780468772,
+          "median_relative_l2": 0.373515633369639
+        },
+        "Love": {
+          "n": 29,
+          "median_CC": 0.8705595681683572,
+          "median_relative_l2": 0.5202068451274167
+        }
+      },
+      "solution_sha256": "f5edfe642dae086eb615973902308b020457939072fa8acad61d681be2816358"
+    }
+  },
+  "initial_GNSS_objective_coefficient": {
+    "seed_minus_7": 0.929174125,
+    "seed_minus_11": 0.945616722
+  }
+}

@@ -1,0 +1,376 @@
+{
+  "description": "Same 19x15 geometry and native B data, seed -7; cap changed 90\u2192120 s; native objective coefficients vary with model initialisation. Training metrics and diagnostic spatial distances only.",
+  "same_sha256_120_vs_90": {
+    "tensor_info.json": true,
+    "tele_waves.json": true,
+    "surf_waves.json": true,
+    "segments_data.json": true,
+    "sampling_filter.json": true,
+    "model_space.json": true,
+    "waveforms_body.txt": true,
+    "waveforms_surf.txt": true,
+    "annealing_prop.json": false
+  },
+  "models": {
+    "automatic": {
+      "geometry": {
+        "neighbours": [],
+        "strike": 244.56511451374493,
+        "dip": 16.62608027463565,
+        "rake": 97.04992542510307,
+        "rupture_vel": 2.5,
+        "min_vel": 1.0,
+        "max_vel": 3.125,
+        "delay_segment": 0,
+        "delta_strike": 19.103076898465247,
+        "delta_dip": 15.760038441233828,
+        "stk_subfaults": 15,
+        "dip_subfaults": 15,
+        "hyp_stk": 8,
+        "hyp_dip": 8
+      },
+      "peak_slip_m": 3.39673309,
+      "slip_area_20pct_peak_km2": 16257.52221834554,
+      "slip_area_ge_1m_km2": 12343.674276891985,
+      "edge_active_20pct": {
+        "first": 0,
+        "last": 2,
+        "upper": 0,
+        "lower": 1
+      },
+      "printed_rupture_initiation_time": {
+        "latest_onset_cap_s": 180.0,
+        "all_min_s": 0.0,
+        "all_median_s": 59.988213,
+        "all_max_s": 141.142059,
+        "all_count_at_cap": 0,
+        "moment_fraction_at_cap": 0.0,
+        "active_count": 54,
+        "active_count_at_cap": 0,
+        "active_min_s": 0.0,
+        "active_median_s": 26.513523499999998,
+        "active_max_s": 141.142059
+      },
+      "reported_objective_coefficients": {
+        "moment": 0.4763883,
+        "slip_smoothness": 0.000403426558,
+        "time_smoothness": 0.0346111804
+      },
+      "moment_rate": {
+        "moment_Nm": 2.445442687000001e+21,
+        "integrated_Nm": 2.4454426870000003e+21,
+        "t05_s": 12.990985739813224,
+        "t50_s": 36.786964670588176,
+        "t95_s": 104.84551072597115,
+        "t95_minus_t05_s": 91.85452498615793,
+        "definition": "Native asymmetric-cosine rise/fall and subfault/vrupture boxcar; cumulative model moment quantiles, not BP significant duration.",
+        "t99_s": 152.55304109344388
+      },
+      "waveform_training": {
+        "P": {
+          "n": 67,
+          "median_cc": 0.9100212808510579,
+          "median_relative_l2": 0.4261145502469675
+        },
+        "SH": {
+          "n": 30,
+          "median_cc": 0.8335287834302894,
+          "median_relative_l2": 0.7180816885784123
+        },
+        "Rayleigh": {
+          "n": 65,
+          "median_cc": 0.942430363691279,
+          "median_relative_l2": 0.3552566949835864
+        },
+        "Love": {
+          "n": 29,
+          "median_cc": 0.8863712140343696,
+          "median_relative_l2": 0.4995675124094807
+        }
+      },
+      "bp_0_160s_distance_to_active_cell_centers": {
+        "EU": {
+          "n": 144,
+          "median_distance_km": 39.061419572186864,
+          "fraction_within_40km": 0.5069444444444444
+        },
+        "NA": {
+          "n": 153,
+          "median_distance_km": 62.17021515467886,
+          "fraction_within_40km": 0.38562091503267976
+        }
+      },
+      "solution_sha256": "13445ab446fd52d2831298306d76b29edb2571f33ae95a1aa86620687ea8ae03"
+    },
+    "first_180": {
+      "geometry": {
+        "neighbours": [],
+        "strike": 244.56511451374493,
+        "dip": 16.62608027463565,
+        "rake": 97.04992542510307,
+        "rupture_vel": 2.5,
+        "min_vel": 1.0,
+        "max_vel": 3.125,
+        "delay_segment": 0,
+        "delta_strike": 19.103076898465247,
+        "delta_dip": 15.760038441233828,
+        "stk_subfaults": 19,
+        "dip_subfaults": 15,
+        "hyp_stk": 8,
+        "hyp_dip": 8
+      },
+      "peak_slip_m": 3.20955566,
+      "slip_area_20pct_peak_km2": 15354.326539548567,
+      "slip_area_ge_1m_km2": 12343.674276891985,
+      "edge_active_20pct": {
+        "first": 0,
+        "last": 1,
+        "upper": 0,
+        "lower": 0
+      },
+      "printed_rupture_initiation_time": {
+        "latest_onset_cap_s": 180.0,
+        "all_min_s": 0.0,
+        "all_median_s": 66.127113,
+        "all_max_s": 153.793884,
+        "all_count_at_cap": 0,
+        "moment_fraction_at_cap": 0.0,
+        "active_count": 51,
+        "active_count_at_cap": 0,
+        "active_min_s": 0.0,
+        "active_median_s": 22.531612,
+        "active_max_s": 152.554871
+      },
+      "reported_objective_coefficients": {
+        "moment": 0.4233333,
+        "slip_smoothness": 0.000365347078,
+        "time_smoothness": 0.0264987424
+      },
+      "moment_rate": {
+        "moment_Nm": 2.4434079797399996e+21,
+        "integrated_Nm": 2.4434079797399996e+21,
+        "t05_s": 13.358350315350355,
+        "t50_s": 37.335144603669825,
+        "t95_s": 153.20912976259098,
+        "t95_minus_t05_s": 139.85077944724063,
+        "definition": "Native asymmetric-cosine rise/fall and subfault/vrupture boxcar; cumulative model moment quantiles, not BP significant duration.",
+        "t99_s": 163.65187657324464
+      },
+      "waveform_training": {
+        "P": {
+          "n": 67,
+          "median_cc": 0.912421462824156,
+          "median_relative_l2": 0.41985469880295684
+        },
+        "SH": {
+          "n": 30,
+          "median_cc": 0.8191404732610357,
+          "median_relative_l2": 0.7306917494082283
+        },
+        "Rayleigh": {
+          "n": 65,
+          "median_cc": 0.9438768691659016,
+          "median_relative_l2": 0.34856000691567773
+        },
+        "Love": {
+          "n": 29,
+          "median_cc": 0.8919924728886599,
+          "median_relative_l2": 0.5138277613743213
+        }
+      },
+      "bp_0_160s_distance_to_active_cell_centers": {
+        "EU": {
+          "n": 144,
+          "median_distance_km": 52.262873477914795,
+          "fraction_within_40km": 0.4375
+        },
+        "NA": {
+          "n": 153,
+          "median_distance_km": 67.93583983300665,
+          "fraction_within_40km": 0.37254901960784315
+        }
+      },
+      "solution_sha256": "8a750d148d6be4687a863fed2b48cf44a5614c861917d962c23c81f0c827139d"
+    },
+    "second_90": {
+      "geometry": {
+        "neighbours": [],
+        "strike": 244.56511451374493,
+        "dip": 16.62608027463565,
+        "rake": 97.04992542510307,
+        "rupture_vel": 2.5,
+        "min_vel": 1.0,
+        "max_vel": 3.125,
+        "delay_segment": 0,
+        "delta_strike": 19.103076898465247,
+        "delta_dip": 15.760038441233828,
+        "stk_subfaults": 19,
+        "dip_subfaults": 15,
+        "hyp_stk": 8,
+        "hyp_dip": 8
+      },
+      "peak_slip_m": 3.13246735,
+      "slip_area_20pct_peak_km2": 17461.783123408175,
+      "slip_area_ge_1m_km2": 13547.935181954617,
+      "edge_active_20pct": {
+        "first": 0,
+        "last": 0,
+        "upper": 0,
+        "lower": 0
+      },
+      "printed_rupture_initiation_time": {
+        "latest_onset_cap_s": 90.0,
+        "all_min_s": 0.0,
+        "all_median_s": 55.377289,
+        "all_max_s": 90.0,
+        "all_count_at_cap": 4,
+        "moment_fraction_at_cap": 0.003400714747893405,
+        "active_count": 58,
+        "active_count_at_cap": 0,
+        "active_min_s": 0.0,
+        "active_median_s": 24.567854500000003,
+        "active_max_s": 55.078754
+      },
+      "reported_objective_coefficients": {
+        "moment": 0.6753878,
+        "slip_smoothness": 0.000577856496,
+        "time_smoothness": 0.0773470327
+      },
+      "moment_rate": {
+        "moment_Nm": 2.4046080327864985e+21,
+        "integrated_Nm": 2.4046080327865006e+21,
+        "t05_s": 13.253439139419887,
+        "t50_s": 37.0979183792466,
+        "t95_s": 89.09237299806443,
+        "t95_minus_t05_s": 75.83893385864455,
+        "definition": "Native asymmetric-cosine rise/fall and subfault/vrupture boxcar; cumulative model moment quantiles, not BP significant duration.",
+        "t99_s": 102.29521876344496
+      },
+      "waveform_training": {
+        "P": {
+          "n": 67,
+          "median_cc": 0.8995861299489132,
+          "median_relative_l2": 0.4513413908269686
+        },
+        "SH": {
+          "n": 30,
+          "median_cc": 0.8357291772042559,
+          "median_relative_l2": 0.7170676875146031
+        },
+        "Rayleigh": {
+          "n": 65,
+          "median_cc": 0.9426377921214479,
+          "median_relative_l2": 0.35203485496097303
+        },
+        "Love": {
+          "n": 29,
+          "median_cc": 0.8904256286569678,
+          "median_relative_l2": 0.5087367358521795
+        }
+      },
+      "bp_0_160s_distance_to_active_cell_centers": {
+        "EU": {
+          "n": 144,
+          "median_distance_km": 41.58799509770199,
+          "fraction_within_40km": 0.4791666666666667
+        },
+        "NA": {
+          "n": 153,
+          "median_distance_km": 56.151452742391776,
+          "fraction_within_40km": 0.42483660130718953
+        }
+      },
+      "solution_sha256": "72b767381b40b754b7057f28162f4af322d63f816135024251f907d0368725aa"
+    },
+    "second_120": {
+      "geometry": {
+        "neighbours": [],
+        "strike": 244.56511451374493,
+        "dip": 16.62608027463565,
+        "rake": 97.04992542510307,
+        "rupture_vel": 2.5,
+        "min_vel": 1.0,
+        "max_vel": 3.125,
+        "delay_segment": 0,
+        "delta_strike": 19.103076898465247,
+        "delta_dip": 15.760038441233828,
+        "stk_subfaults": 19,
+        "dip_subfaults": 15,
+        "hyp_stk": 8,
+        "hyp_dip": 8
+      },
+      "peak_slip_m": 3.69058807,
+      "slip_area_20pct_peak_km2": 14752.19608701725,
+      "slip_area_ge_1m_km2": 12343.674276891985,
+      "edge_active_20pct": {
+        "first": 0,
+        "last": 0,
+        "upper": 0,
+        "lower": 0
+      },
+      "printed_rupture_initiation_time": {
+        "latest_onset_cap_s": 120.0,
+        "all_min_s": 0.0,
+        "all_median_s": 61.699501,
+        "all_max_s": 118.533066,
+        "all_count_at_cap": 0,
+        "moment_fraction_at_cap": 0.0,
+        "active_count": 49,
+        "active_count_at_cap": 0,
+        "active_min_s": 0.0,
+        "active_median_s": 24.012018,
+        "active_max_s": 65.047386
+      },
+      "reported_objective_coefficients": {
+        "moment": 0.4952488,
+        "slip_smoothness": 0.000425979699,
+        "time_smoothness": 0.0402034745
+      },
+      "moment_rate": {
+        "moment_Nm": 2.433402016599999e+21,
+        "integrated_Nm": 2.4334020166000003e+21,
+        "t05_s": 12.814272765804631,
+        "t50_s": 36.65923423224932,
+        "t95_s": 95.9376379450459,
+        "t95_minus_t05_s": 83.12336517924128,
+        "definition": "Native asymmetric-cosine rise/fall and subfault/vrupture boxcar; cumulative model moment quantiles, not BP significant duration.",
+        "t99_s": 119.53217429784097
+      },
+      "waveform_training": {
+        "P": {
+          "n": 67,
+          "median_cc": 0.9090016049413354,
+          "median_relative_l2": 0.43262183477747995
+        },
+        "SH": {
+          "n": 30,
+          "median_cc": 0.8285315022393802,
+          "median_relative_l2": 0.7185454398911022
+        },
+        "Rayleigh": {
+          "n": 65,
+          "median_cc": 0.9440076805950259,
+          "median_relative_l2": 0.3571035914937467
+        },
+        "Love": {
+          "n": 29,
+          "median_cc": 0.883567048105198,
+          "median_relative_l2": 0.5068336716260943
+        }
+      },
+      "bp_0_160s_distance_to_active_cell_centers": {
+        "EU": {
+          "n": 144,
+          "median_distance_km": 45.7148941108054,
+          "fraction_within_40km": 0.4375
+        },
+        "NA": {
+          "n": 153,
+          "median_distance_km": 70.68392779884665,
+          "fraction_within_40km": 0.38562091503267976
+        }
+      },
+      "solution_sha256": "331255d975b9885de40c58d44cb127fc901cfbc1747961690a95ead523f1aa30"
+    }
+  }
+}

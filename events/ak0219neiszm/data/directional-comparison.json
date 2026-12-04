@@ -1,0 +1,313 @@
+{
+  "method": {
+    "coordinate": "NE-positive projection onto reverse of NP2 strike 244.565109 degrees; equirectangular approximation relative to epicenter 55.3635, -157.8876",
+    "bp": "Above-noise saved per-frame global peak; median along-strike position by BP window-centre time, and OLS regression of position on time from 5 to <60 s. Overlapping windows are not independent; slope is apparent peak migration, not a rupture-speed estimate.",
+    "ff": "Subfault bins by rupture initiation time, centroid weighted by each cell final scalar moment. This is not instantaneous moment-rate centroid; differences in FF onset and BP window-centre timing prevent exact temporal alignment.",
+    "interpretation": "Short-period BP radiation and long-period FF moment release need not be colocated; qualitative direction agreement is not proof of spatial identity or phase attribution."
+  },
+  "literature": [
+    {
+      "reference": "Vera et al. 2024",
+      "url": "https://doi.org/10.1029/2023JB027260",
+      "result": "Multi-array high-frequency radiation migrated east and encircled the main slip area for Chignik; this is a different multi-array analysis, potentially sharing seismic observations."
+    },
+    {
+      "reference": "Liu et al. 2022",
+      "url": "https://doi.org/10.1029/2021GL096004",
+      "result": "Predominantly northeastward unilateral rupture, about 110 s total with more than 86 percent of moment within 60 s; 60 s is not reported as the total end."
+    },
+    {
+      "reference": "Ye et al. 2022",
+      "url": "https://doi.org/10.1029/2021JB023676",
+      "result": "Main large-slip region extends approximately 170 km northeast, with about 60 s well resolved and minor poorly resolved moment rate continuing to about 70 s; joint seismic/GNSS inversion and tsunami-forward modeling."
+    }
+  ],
+  "bp": {
+    "NA": {
+      "bins": [
+        {
+          "time_interval_s": [
+            5,
+            20
+          ],
+          "n_frames": 13,
+          "median_time_s": 11.986148818714364,
+          "median_along_strike_km": 0.27447217090911824
+        },
+        {
+          "time_interval_s": [
+            20,
+            40
+          ],
+          "n_frames": 19,
+          "median_time_s": 31.44333925717817,
+          "median_along_strike_km": 41.05164646561017
+        },
+        {
+          "time_interval_s": [
+            40,
+            60
+          ],
+          "n_frames": 15,
+          "median_time_s": 51.54582000594691,
+          "median_along_strike_km": 100.08496862218323
+        }
+      ],
+      "apparent_migration_ols_km_s": 2.258443680185291
+    },
+    "EU": {
+      "bins": [
+        {
+          "time_interval_s": [
+            5,
+            20
+          ],
+          "n_frames": 14,
+          "median_time_s": 12.42478801327096,
+          "median_along_strike_km": -2.1630742645312306
+        },
+        {
+          "time_interval_s": [
+            20,
+            40
+          ],
+          "n_frames": 20,
+          "median_time_s": 31.174594123149156,
+          "median_along_strike_km": 33.4050216012284
+        },
+        {
+          "time_interval_s": [
+            40,
+            60
+          ],
+          "n_frames": 16,
+          "median_time_s": 49.20766616922464,
+          "median_along_strike_km": 83.67682498488298
+        }
+      ],
+      "apparent_migration_ols_km_s": 2.1664306861939338
+    }
+  },
+  "ff": {
+    "automatic": {
+      "source_file": "ff-np2-b.txt",
+      "bins": [
+        {
+          "onset_interval_s": [
+            0,
+            20
+          ],
+          "n_subfaults": 19,
+          "final_moment_fraction": 0.3896782390631427,
+          "moment_weighted_onset_s": 11.848664844152564,
+          "moment_weighted_along_strike_km": 10.98412534767912
+        },
+        {
+          "onset_interval_s": [
+            20,
+            40
+          ],
+          "n_subfaults": 37,
+          "final_moment_fraction": 0.30512531116211766,
+          "moment_weighted_onset_s": 29.537913117978157,
+          "moment_weighted_along_strike_km": 35.94528650622692
+        },
+        {
+          "onset_interval_s": [
+            40,
+            60
+          ],
+          "n_subfaults": 57,
+          "final_moment_fraction": 0.12246130964017149,
+          "moment_weighted_onset_s": 47.44523734250143,
+          "moment_weighted_along_strike_km": 71.52851044232793
+        },
+        {
+          "onset_interval_s": [
+            60,
+            90
+          ],
+          "n_subfaults": 82,
+          "final_moment_fraction": 0.12573440904362523,
+          "moment_weighted_onset_s": 73.27943212399619,
+          "moment_weighted_along_strike_km": 54.52067858151115
+        },
+        {
+          "onset_interval_s": [
+            90,
+            300
+          ],
+          "n_subfaults": 30,
+          "final_moment_fraction": 0.05700073109094297,
+          "moment_weighted_onset_s": 115.0143665669006,
+          "moment_weighted_along_strike_km": -94.36029315574609
+        }
+      ]
+    },
+    "part1_expanded": {
+      "source_file": "ff-agent-first.txt",
+      "bins": [
+        {
+          "onset_interval_s": [
+            0,
+            20
+          ],
+          "n_subfaults": 19,
+          "final_moment_fraction": 0.3525311806879087,
+          "moment_weighted_onset_s": 11.225530020187433,
+          "moment_weighted_along_strike_km": 4.430390633820293
+        },
+        {
+          "onset_interval_s": [
+            20,
+            40
+          ],
+          "n_subfaults": 44,
+          "final_moment_fraction": 0.3237025329205001,
+          "moment_weighted_onset_s": 28.170304633130563,
+          "moment_weighted_along_strike_km": 38.44766285872773
+        },
+        {
+          "onset_interval_s": [
+            40,
+            60
+          ],
+          "n_subfaults": 63,
+          "final_moment_fraction": 0.12805774149648766,
+          "moment_weighted_onset_s": 48.547252528100636,
+          "moment_weighted_along_strike_km": 59.384071450351215
+        },
+        {
+          "onset_interval_s": [
+            60,
+            90
+          ],
+          "n_subfaults": 70,
+          "final_moment_fraction": 0.09472223321650435,
+          "moment_weighted_onset_s": 73.17072608621176,
+          "moment_weighted_along_strike_km": 27.05231981172188
+        },
+        {
+          "onset_interval_s": [
+            90,
+            300
+          ],
+          "n_subfaults": 89,
+          "final_moment_fraction": 0.10098631167859919,
+          "moment_weighted_onset_s": 129.2220418223545,
+          "moment_weighted_along_strike_km": -122.72222141103762
+        }
+      ]
+    },
+    "part2_90s": {
+      "source_file": "ff-agent-second.txt",
+      "bins": [
+        {
+          "onset_interval_s": [
+            0,
+            20
+          ],
+          "n_subfaults": 20,
+          "final_moment_fraction": 0.3661742737254584,
+          "moment_weighted_onset_s": 11.855561697630545,
+          "moment_weighted_along_strike_km": 11.646778459290562
+        },
+        {
+          "onset_interval_s": [
+            20,
+            40
+          ],
+          "n_subfaults": 52,
+          "final_moment_fraction": 0.31824413092108517,
+          "moment_weighted_onset_s": 28.93320115707018,
+          "moment_weighted_along_strike_km": 45.310617268257694
+        },
+        {
+          "onset_interval_s": [
+            40,
+            60
+          ],
+          "n_subfaults": 92,
+          "final_moment_fraction": 0.1756991354208005,
+          "moment_weighted_onset_s": 48.838913878424805,
+          "moment_weighted_along_strike_km": 64.934859646253
+        },
+        {
+          "onset_interval_s": [
+            60,
+            90
+          ],
+          "n_subfaults": 117,
+          "final_moment_fraction": 0.13648174518476244,
+          "moment_weighted_onset_s": 73.04242434052796,
+          "moment_weighted_along_strike_km": -15.603504122239233
+        },
+        {
+          "onset_interval_s": [
+            90,
+            300
+          ],
+          "n_subfaults": 4,
+          "final_moment_fraction": 0.003400714747893405,
+          "moment_weighted_onset_s": 90.0,
+          "moment_weighted_along_strike_km": -202.0829984586793
+        }
+      ]
+    },
+    "part2_120s": {
+      "source_file": "ff-agent-second-120.txt",
+      "bins": [
+        {
+          "onset_interval_s": [
+            0,
+            20
+          ],
+          "n_subfaults": 18,
+          "final_moment_fraction": 0.3718164914090834,
+          "moment_weighted_onset_s": 11.69695454016539,
+          "moment_weighted_along_strike_km": 6.597871837247113
+        },
+        {
+          "onset_interval_s": [
+            20,
+            40
+          ],
+          "n_subfaults": 44,
+          "final_moment_fraction": 0.2941053679243508,
+          "moment_weighted_onset_s": 28.28471594019213,
+          "moment_weighted_along_strike_km": 34.747822867984446
+        },
+        {
+          "onset_interval_s": [
+            40,
+            60
+          ],
+          "n_subfaults": 75,
+          "final_moment_fraction": 0.16357172883260118,
+          "moment_weighted_onset_s": 47.276559221103405,
+          "moment_weighted_along_strike_km": 63.42125437486887
+        },
+        {
+          "onset_interval_s": [
+            60,
+            90
+          ],
+          "n_subfaults": 111,
+          "final_moment_fraction": 0.14047827891489392,
+          "moment_weighted_onset_s": 72.89833624964457,
+          "moment_weighted_along_strike_km": 29.918658598214872
+        },
+        {
+          "onset_interval_s": [
+            90,
+            300
+          ],
+          "n_subfaults": 37,
+          "final_moment_fraction": 0.030028132919070916,
+          "moment_weighted_onset_s": 101.45761708553793,
+          "moment_weighted_along_strike_km": -167.19498605124664
+        }
+      ]
+    }
+  }
+}

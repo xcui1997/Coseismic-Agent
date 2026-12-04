@@ -48,9 +48,9 @@
 <div class="section-body">
 <p>W-phase 反演使用 45 个台站的 69 条 Z/R 记录，点源 M<sub>w</sub> <strong>8.814</strong>。最佳双力偶与 Global CMT 的 Kagan 角为 5.11°，与 USGS Mww 为 20.22°。模型深度 10 km 位于搜索边界，不作为震源深度解释。</p>
 <figure><img alt="本研究震源机制及 USGS Mww、Global CMT 参考解" src="figures/mechanisms.svg"/><figcaption>本研究完整矩张量与 USGS Mww、Global CMT 参考解；M<sub>w</sub> 由各张量的标量矩计算。</figcaption></figure>
-<div class="metrics"><div><span>台站</span><b>45</b></div><div><span>Z/R 记录</span><b>69</b></div><div><span>波形相关系数中位数</span><b>0.952</b></div><div><span>pooled NRMSE</span><b>0.742</b></div></div>
+<div class="metrics"><div><span>台站</span><b>45</b></div><div><span>Z/R 记录</span><b>69</b></div><div><span>训练波形相关系数中位数</span><b>0.952</b></div><div><span>训练集 pooled NRMSE</span><b>0.742</b></div></div>
 <figure><img alt="中心显示全部实际使用台站，周围显示八个台站的观测与合成 W-phase 位移波形" src="figures/wphase_station.svg"/><figcaption>中央为全部使用台站；周围为按方位和震中距选取的 8 个台站的 Z/R 波形。浅蓝底为拟合窗，每组波形共用物理幅值尺度。</figcaption></figure>
-<details><summary>拟合指标与稳定性检验</summary><div class="details-body"><p>上方指标为训练集结果。相关系数衡量波形形状相似度；NRMSE 为归一化均方根误差，越小越好。独立审查集（19 站、37 条记录）的 pooled NRMSE 为 1.002，相关系数中位数为 0.586。</p><p>同一 45 站的五折预测中，噪声加权方案使等站均权归一化 L1 由 0.4914 增至 0.5196，因此保留自动解（质量筛选在分折前完成）。模型位置相对目录震中偏南 250 km、偏西 150 km。</p></div></details>
+<details><summary>拟合指标与稳定性检验</summary><div class="details-body"><p>上方指标为训练集结果。相关系数衡量波形形状相似度；NRMSE 为归一化均方根误差，越小越好。已查看审计集（19 站、37 条记录）的 pooled NRMSE 为 1.002，相关系数中位数为 0.586。</p><p>同一 45 站的五折预测中，噪声加权方案使等站均权归一化 L1 由 0.4914 增至 0.5196，因此保留自动解（质量筛选在分折前完成）。模型位置相对目录震中偏南 250 km、偏西 150 km。</p></div></details>
 </div>
 </section>
 <section class="section" id="bp">
@@ -79,7 +79,7 @@
 <div class="section-head"><p class="kicker">A · INTEGRATED RESULTS</p><h2>BP–FF 综合</h2></div>
 <div class="section-body">
 <p>NP2 滑动分布与 BP 峰值叠合，并对照矩率与 BP 高频能量的时间演化。</p>
-<figure><img alt="自动流程 NP2 的反投影峰值与有限断层滑动地图，以及源时间函数对照" src="figures/integrated_np2.png?v=20261204h"/><figcaption>a：滑动与 BP 峰，浅色为定位不稳定。b：FF 矩率与 BP 高频代理（各自归一化，显示至 400 s）；有限断层 99% 累计矩时间约 210 s。</figcaption></figure>
+<figure><img alt="自动流程 NP2 的反投影峰值与有限断层滑动地图，以及源时间函数对照" src="figures/integrated_np2.png?v=20261204h"/><figcaption>a：滑动与 BP 峰，浅色为定位不稳定。b：FF 矩率与 BP 高频代理（各自归一化，显示至 400 s）；210 s 为两层 Agent 扩展模型的 99% 累计矩平均时间。</figcaption></figure>
 <details><summary>NP1 对照</summary><div class="details-body"><figure><img alt="自动流程 NP1 的反投影峰值与有限断层滑动地图，以及源时间函数对照" src="figures/integrated_np1.png?v=20261204h"/><figcaption>NP1 结果，绘图方式同上。</figcaption></figure></div></details>
 </div>
 </section>
@@ -102,8 +102,8 @@
 <tr><th scope="row">FF</th><td>NP2 滑动向西南扩展并触及边界；测试东北缩短、西南延长的网格。</td></tr>
 </tbody></table></div>
 <h4>BP–FF 联合修正</h4>
-<p>BP 的西南向分布与 FF 西南边界滑动共同指示断层长度不足。保持观测、速度模型与随机种子不变，将 NP2 由 30 列向西南延至 36 列，再向下倾增加一行（36 × 10），每步重算 Green 函数并反演。</p>
-<figure><img alt="第一层延长断层和 BP 的联合图" src="figures/agent_joint_layer1_deep.png?v=20261204h"/><figcaption>a：扩展断层滑动与 BP 峰，浅色为定位不稳定。b：矩率与 BP 高频代理（各自归一化）；210 s 为两层 99% 累计矩时间。</figcaption></figure>
+<p>BP 的西南向分布与 FF 西南边界滑动提示检验更长断层。保持观测、速度模型与随机种子不变，将 NP2 由 30 列向西南延至 36 列，再向下倾增加一行（36 × 10），每步重算 Green 函数并反演。</p>
+<figure><img alt="第一层延长断层和 BP 的联合图" src="figures/agent_joint_layer1_deep.png?v=20261204h"/><figcaption>a：扩展断层滑动与 BP 峰，浅色为定位不稳定。b：矩率与 BP 高频代理（各自归一化）；210 s 为两层 99% 累计矩时间的均值。</figcaption></figure>
 <p>走向扩展使西南边界活动单元由 9 个减至 3 个；下倾扩展使下边界活动单元由 16 个减至 14 个，P、SH、Rayleigh、Love 波形相关中位数由 0.919、0.769、0.879、0.825 提高到 0.920、0.776、0.899、0.852。</p>
 <p>新增最深一行的部分单元明显偏离 Slab2 深度，且缺少深部独立观测，因此停止继续加深（<a href="data/agent-downdip-decision.json">依据</a>）。</p>
 <p class="figure-links"><a href="data/agent-layer1-extended-down-solution.txt">第一层滑动模型</a> · <a href="data/agent-layer1-extended-down-comparison.json">第一层对照数据</a></p>
