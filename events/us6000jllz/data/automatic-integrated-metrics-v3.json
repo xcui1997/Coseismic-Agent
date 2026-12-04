@@ -1,0 +1,17 @@
+{
+  "plane": "NP1",
+  "run": "original 35x7, far-field NP1, seed -7",
+  "slip_source": "data/ff-37f5cedb6c1a569d.txt",
+  "slip_source_sha256": "37f5cedb6c1a569dd656744a7bc5e670bd99abe5aea1472d58e5fc008ecbdd12",
+  "bp_source": "data/bp-all-frames.csv",
+  "bp_selection": "NA, noise_exceedance=True, 0 to 120 s peak-inferred source time; all peaks including competing peaks",
+  "bp_peak_count": 117,
+  "station_count": 152,
+  "t95_s": 76.00275314817686,
+  "t99_s": 82.4989701668394,
+  "moment_integral_error_relative": -9.82436354490801e-11,
+  "normalization": "FF moment rate and BP positive contrast separately normalized to their respective maxima; BP is not an STF",
+  "usgs_reference": "usgs-finite-fault-reference.json",
+  "map_cells": "red subfault centers have slip >= 1 m; centers taken from midpoint of each native 3x3 point-source grid, not from first point printed in Solucion.txt; boundary is extrapolated half-cell beyond outer centers; not interpolated surface",
+  "note": "BP times are peak-inferred: reference window start + half the window length minus mean delay at the interpolated peak; FF time is from model origin. The BP time is an estimator-specific peak assignment."
+}

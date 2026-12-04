@@ -87,20 +87,20 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "破裂如何穿越已知断层分段？"
       },
       "finding": {
-        "en": "The saved NP1 model is represented by one planar fault; NA back-projection provides time-dependent peaks on a separate scan grid. Their apparent distribution motivates testing curved and branching geometries.",
-        "zh": "现有 NP1 由单个平面表示；NA 反投影则给出独立扫描网格上的时间变化峰。两者的分布值得用弯曲和分支断层模型检验。"
+        "en": "The automatic NP1 uses one planar fault; the new supervised solution uses three published USGS segments. NA and AK back-projection provide complementary time-dependent peaks.",
+        "zh": "自动 NP1 使用单一平面；新的人工监督解采用 USGS 发表的三段几何。NA 和 AK 反投影给出互补的时间变化峰。"
       },
       "approach": {
-        "en": "First priority: connect rupture propagation with the mapped segmented fault system. A useful extension is to compare a single plane with independently constrained multi-segment geometry.",
-        "zh": "首要问题是将破裂传播与已知断层分段联系起来；可进一步比较单平面与独立几何约束的多段模型。"
+        "en": "Connect rupture propagation with the mapped segmented fault system; compare single-plane and three-segment solutions with additional observations.",
+        "zh": "将破裂传播与已知断层分段联系起来，并用更多观测对比单平面与三段解。"
       },
       "hypotheses": {
         "en": "Rupture continued across connected segments; it jumped between segments; or the apparent complexity reflects array resolution and a simplified model plane.",
         "zh": "破裂沿相连段连续扩展；在断层段间跳跃；或表观复杂性主要来自阵列分辨率和单平面简化。"
       },
       "test": {
-        "en": "Project all above-noise peaks onto mapped fault traces; compare NA and AK independently with synthetic point-spread and leave-one-array tests. Invert single-plane and segmented models against the same data, then evaluate withheld waveforms and surface displacement.",
-        "zh": "将超过噪声门的峰投影到已知断层，分别比较 NA 与 AK 并开展点扩散、删阵合成试验；用相同数据反演单平面和分段模型，再比较留出的波形与地表位移。"
+        "en": "Project all above-noise peaks onto mapped fault traces; compare NA and AK with synthetic point-spread and leave-one-array tests. Evaluate the existing single-plane and segmented trials using withheld waveforms and surface displacement.",
+        "zh": "将超过噪声门的峰投影到已知断层，比较 NA 与 AK 并开展点扩散、删阵合成试验；用留出的波形与地表位移评价已有单平面和分段试验。"
       },
       "preSources": [
         {
@@ -115,8 +115,8 @@ window.SCIENTIFIC_EXPLORATION = {
         {
           "id": "complex2023",
           "match": {
-            "en": "The published event study reports complex multi-fault rupture; the project has not yet tested that segmented geometry.",
-            "zh": "论文报告了本事件的多断层破裂；本项目尚未检验其分段几何。"
+            "en": "The published event study reports complex multi-fault rupture; its model differs from the USGS three-segment geometry used here.",
+            "zh": "论文报告了本事件的多断层破裂；其模型不同于此处使用的 USGS 三段几何。"
           }
         },
         {
@@ -140,8 +140,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "高频辐射与大滑动区在何处重合或分离？"
       },
       "finding": {
-        "en": "Above-noise BP peaks can be compared with expanded NP1 slip. BP tracks high-frequency radiation while FF describes moment release; the two measurements do not have identical spatial or temporal resolution.",
-        "zh": "可比较超过噪声门的 BP 峰与扩域 NP1 滑动；BP 表征高频辐射，FF 表征矩释放，两者分辨率不同。"
+        "en": "Above-noise NA and AK peaks can be compared with the new three-segment slip models. BP tracks high-frequency radiation while FF describes moment release; the two measurements have different resolution.",
+        "zh": "可比较 NA、AK 超噪声峰与新的三段滑动模型；BP 表征高频辐射，FF 表征矩释放，两者分辨率不同。"
       },
       "approach": {
         "en": "High priority: distinguish a material-property contrast or segment transition from apparent separation caused by the observing geometry.",

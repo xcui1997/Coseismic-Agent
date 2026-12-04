@@ -1,0 +1,22 @@
+{
+  "model": "three-segment body+surface+GNSS, no SAR trained",
+  "measurement": "Sentinel-1 P21 range pixel offset, both earthquakes",
+  "points": 579,
+  "raw_correction": "USGS Elbistan grid projection; see usgs-p21-range-provenance.json",
+  "ramp": "linear function of lon and lat, fitted on the same 579 SAR observations after fixing the GNSS model; in-sample nuisance calibration, not an independent blind prediction",
+  "corrected_vs_elastic_rmse_cm": 114.84183505060736,
+  "corrected_vs_elastic_plus_fitted_ramp_rmse_cm": 114.59804471212546,
+  "opposite_LOS_direction_rmse_cm": 135.17698044533634,
+  "ramp_coefficients_cm": [
+    3.8706119043279075,
+    4.662124389871301,
+    6.632473259108119
+  ],
+  "sign_test": "Same measurements used to fit both ramps; result is sensitivity only, not independent direction proof",
+  "median_absolute_residual_cm": 12.646037832484575,
+  "residual_above_200cm_count": 7,
+  "residual_above_500cm_count": 2,
+  "gnss_native_static_GF_closure_max_cm": 1.190424406161128e-06,
+  "color_scale": "\u00b1150 cm, values beyond shown saturated",
+  "large_residuals_are_retained": true
+}

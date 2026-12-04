@@ -1,0 +1,52 @@
+{
+  "event_id": "us6000jllz",
+  "array": "EU",
+  "status": "no_image_fewer_than_experimental_minimum",
+  "purpose": "Exploratory test of the frozen Europe-region acquisition candidates with the original four-stage CC thresholds; not an automatic workflow result.",
+  "screen": {
+    "distance_degrees": [
+      40,
+      90
+    ],
+    "frozen_candidate_cells_75km": 29,
+    "selected_sites_with_valid_long_waveforms_and_response": 21,
+    "empty_cells": 8,
+    "frozen_cell_exception": "29 candidate cells, below the standard 30-cell threshold",
+    "experimental_minimum_aligned_records": 15,
+    "standard_minimum_aligned_records": 30
+  },
+  "data": {
+    "P_relative_request_seconds": [
+      -900,
+      650
+    ],
+    "P_relative_required_seconds": [
+      -720,
+      500
+    ],
+    "selected_network_counts": {
+      "PM": 1,
+      "ES": 10,
+      "II": 1,
+      "VI": 5,
+      "DK": 2,
+      "GE": 1,
+      "PL": 1
+    },
+    "response_processed_records": 21
+  },
+  "preprocessing": {
+    "alignment": "Progressive four-stage stack-reference CC; original frequency bands and correlation cutoffs; only minimum-station gate changed for this experiment.",
+    "stage_1_cutoff": 0.7,
+    "stage_1_survivors": 8,
+    "result": "RuntimeError('Progressive four-stage alignment retention failure at stage 1: 8 < min_aligned_stations=15')",
+    "event_image_computed": false,
+    "noise_control_computed": false
+  },
+  "bindings_sha256": {
+    "frozen_metadata_selection": "799a36a7ad60a45fea5e50cde44d3b3c35f539e95d788e0aba23023dbbf23e60",
+    "long_window_download_result": "8287bd55b712a913667d2644111e2a280285ba84fec9d2b914d7ffb69fd45aff",
+    "preprocessing_status": "8c053b9e0b64ee90e4c9f6b6153adb7218baa10c2ac368f210fcf944d58c0102"
+  },
+  "provenance_clarification": "The station candidates came from a frozen equal-area metadata selection, not from an earlier aligned station membership. An inherited generic design sentence referring to legacy membership does not apply to this EU experiment."
+}
