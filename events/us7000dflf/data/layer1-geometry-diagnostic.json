@@ -1,0 +1,65 @@
+{
+  "schema": "kermadec.first_layer_diagnostic.v1",
+  "point": {
+    "latitude": -29.7228,
+    "longitude": -177.2794
+  },
+  "slab2_2018": {
+    "dip_deg": 21.90454410687268,
+    "strike_deg": 201.4447489506836,
+    "depth_km": 22.629895572448838,
+    "method": "bilinear interpolation at catalogue epicenter",
+    "source": "https://doi.org/10.5066/F7PV6JNV"
+  },
+  "automatic_zr_NP1": {
+    "strike_deg": 30.325387878200154,
+    "dip_deg": 53.42221379110225,
+    "rake_deg": 111.90990798253179,
+    "edge_diagnostic": {
+      "shape": [
+        9,
+        25
+      ],
+      "maximum_slip_m": 6.75605469,
+      "outermost_cell_moment_fraction": 0.16095481223292013,
+      "deepest_row_moment_fraction": 0.09783242045763746,
+      "deepest_row_maximum_slip_m": 3.3587316900000004,
+      "outermost_cell_maximum_slip_m": 3.3587316900000004
+    }
+  },
+  "automatic_zr_NP2": {
+    "strike_deg": 176.30890164634374,
+    "dip_deg": 41.83696939669941,
+    "rake_deg": 63.304386022302175,
+    "edge_diagnostic": {
+      "shape": [
+        11,
+        23
+      ],
+      "maximum_slip_m": 4.47958435,
+      "outermost_cell_moment_fraction": 0.1459691101622978,
+      "deepest_row_moment_fraction": 0.07209334479576303,
+      "deepest_row_maximum_slip_m": 2.2120993,
+      "outermost_cell_maximum_slip_m": 2.2120993
+    }
+  },
+  "adaptive_t075_FM_shallow_plane": {
+    "strike_deg": 189.4228140792412,
+    "dip_deg": 21.55307895828071,
+    "rake_deg": 79.20857812823532
+  },
+  "status": "diagnostic_of_saved_models_no_new_ff_inversion",
+  "source_sha256": {
+    "slab_depth_2018": "5520d98c092b34adfdc5796d5181425a662361f831d047bf279abc5efa7a39bf",
+    "slab_dip_2018": "6ff2f08737b7d9a4ec0a09e7808bf16a309b2d53590715b8a8a96d80c795fe43",
+    "slab_strike_2018": "4d9e0b83c9d7703095a3b8b9bec2b943b8bc0dfec6aff9429d2cd549523440b1",
+    "adaptive_fm_result": "f333b96a3dd955ced949f0b3d4948f2bb2bbad8bf3520c5b9c15231b9b2e641b",
+    "automatic_np1_slip": "a2a82d343dd4a1dd223ff955cbe66b292481add00949ef8ddb817f83ef93d8cc",
+    "automatic_np2_slip": "e61ef28dd5de7a3eb1cc8e5521893b9d436a3c6a05da4152ca12281321a47b67"
+  },
+  "notes": [
+    "Single-point slab dip is contextual, not a resolved physical fault plane.",
+    "Edge percentages are sums of native scalar subfault moments; corners counted once for outer ring.",
+    "The adaptive FM and automatic ZR FF use different sources and have not been jointly re-run."
+  ]
+}

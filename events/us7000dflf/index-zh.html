@@ -8,9 +8,9 @@
 <link href="../../assets/style.css" rel="stylesheet"/>
 <script>document.documentElement.classList.add("js");</script>
 <script defer="" src="../../assets/tabs.js"></script>
-<link href="../../assets/scientific-exploration.css" rel="stylesheet"/><script defer="" src="scientific-exploration-data.js"></script><script defer="" src="../../assets/scientific-exploration.js"></script></head>
+<link href="../../assets/scientific-exploration.css" rel="stylesheet"/><script defer="" src="scientific-exploration-data.js?v=20261204r4"></script><script defer="" src="../../assets/scientific-exploration.js"></script></head>
 <body>
-<header class="site-header"><div class="wrap header-inner"><a class="brand" href="../../index-zh.html">EARTHQUAKE <span>RESEARCH</span></a><div class="header-actions"><span class="header-note">事件报告 · 研究结果</span><nav aria-label="选择语言" class="language-switch"><a aria-current="page" href="index-zh.html?v=20261204r3" lang="zh-CN">中文</a><a href="index.html?v=20261204r3" lang="en">English</a></nav></div></div></header>
+<header class="site-header"><div class="wrap header-inner"><a class="brand" href="../../index-zh.html">EARTHQUAKE <span>RESEARCH</span></a><div class="header-actions"><span class="header-note">事件报告 · 研究结果</span><nav aria-label="选择语言" class="language-switch"><a aria-current="page" href="index-zh.html?v=20261204r4" lang="zh-CN">中文</a><a href="index.html?v=20261204r4" lang="en">English</a></nav></div></div></header>
 <main id="top">
 <section class="hero wrap">
 <div class="eyebrow">EVENT REPORT <span> / </span> US7000DFLF</div>
@@ -37,7 +37,7 @@
 <div class="section-head"><p class="kicker">OVERVIEW</p><h2>事件概览</h2></div>
 <div class="section-body">
 <p class="lead">2021 年克马德克地震发生在俯冲带。报告依次展示 W-phase 震源机制、高频辐射和有限断层结果，以及已有修正。</p>
-<div class="status-note"><strong>当前进展</strong><span>更新版 v3 · <a href="#bp">查看 BP 对齐与地图</a> · <a href="#fault">查看有限断层地图与拟合</a>。近场联合反演暂无结果。</span></div>
+<div class="status-note"><strong>当前进展</strong><span>更新版 v4 · <a href="#agent-basic">第一层检查</a> · <a href="#scientific-exploration">四个科学问题</a>。</span></div>
 </div>
 </section>
 <div aria-labelledby="tab-automatic" id="panel-automatic" role="tabpanel" tabindex="0">
@@ -79,10 +79,10 @@
 <div class="section-head"><div class="stage-marker small">B</div><p class="kicker">AGENT-GUIDED FAR-FIELD</p><h2>Agent 引导修正</h2></div>
 <div class="section-body">
 <p class="lead">已保存的人工监督 ZRT 试验，对照了修正后的机制、波形拟合与有限断层模型。</p>
-<div class="status-note"><strong>当前状态</strong><span>人工监督试验；Agent 自主两层尚未运行。</span></div>
+<div class="status-note"><strong>当前状态</strong><span>第一层包含自适应 FM 选权、区域检查及新计算的 NP2 有限断层敏感性模型；第二层展示独立的人工监督 ZRT 试验。</span></div>
 <div class="agent-tier" id="agent-basic">
 <div class="tier-label">01 · SELF-CHECK &amp; TECTONICS</div><h3>第一层：模块自检与区域背景</h3>
-<div class="empty-state"><span aria-hidden="true" class="empty-mark">—</span><div><h3>尚未生成</h3><p>本事件尚未运行 Agent 模块自检与区域背景检查。</p></div></div>
+<p><strong>FM · 已完成更新。</strong>留站检验选择 T 权重 0.75；与同一搜索中的权重 0 相比，留站 Z/R 误差降低 9.4%，删站 Kagan 角变化的 95 分位从 18.6° 降至 3.1°。自适应解 M<sub>w</sub> 8.078，源深度和持续时间也同时重新搜索。</p><p><strong>断层几何 · 区域核对。</strong>2018 年 Slab2 模型在震中处倾角为 21.9°；自适应 FM 浅倾节面为 21.6°，原自动 ZR 有限断层 NP2 则为 41.8°。较浅节面更适合作为俯冲界面敏感性试验的候选；震中单点比较不能单独确定整个断层几何。</p><p><strong>FF 边界与 BP。</strong>自动 NP2 最深一排包含总标量地震矩的 7.2%，最大滑动 2.21 m，值得向下倾方向扩面测试。NA、SA 超过噪声门的峰均保留，竞争峰表示定位不稳定；AU 无有效噪声阈值。比较不同阵列的位置时，需要区分 BP 与 FF 的时间定义。</p><p><strong>FF · 已完成敏感性模型。</strong>新 NP2 反演采用自适应 FM 节面（189.4° / 21.6° / 79.2°）、重新处理的远场体波和面波，网格约 252 × 156 km。所得 M<sub>w</sub> 8.077、最大滑动 4.57 m、FF t95 113 秒。最深一排占总地震矩 4.4%，原 NP2 为 7.2%；几何、源参数和输入记录均有变化，因此这是综合敏感性试验。</p><p><strong>结果解释。</strong>新模型的深边界矩占比降低；下图可直接比较滑动与各阵列 BP 峰。部分体波拟合仍有明显差异，尤其是一些 SH 记录。113 秒是 FF 释放 95% 地震矩的时刻，并非精确的破裂停止时间。</p><figure><img alt="区域板片与震源机制倾角比较及自动 NP2 边界滑动" loading="lazy" src="figures/layer1-geometry-diagnostic.png"/><figcaption>左：震中处 Slab2 与两套独立估计的断层几何。右：原自动 ZR NP2 子断层滑动，框线标出最深一排。</figcaption></figure><div class="metrics"><div><span>新 NP2 Mw</span><b>8.077</b></div><div><span>最大滑动</span><b>4.57 m</b></div><div><span>FF t95</span><b>113 s</b></div><div><span>深边界地震矩</span><b>4.4%</b></div></div><figure><img alt="新自适应 NP2 滑动和 BP 峰，以及矩率与 BP 响应" loading="lazy" src="figures/layer1_adaptive_stf_integrated.png"/><figcaption>新 NP2 滑动与原 BP 峰。NA、SA 符号超过噪声门，AU 空心方块为诊断峰。虚线为 FF t95；BP 是归一化峰响应，其窗口中心时间尚未与 FF 震源时钟校准。</figcaption></figure><p class="figure-links"><a href="data/layer1-geometry-diagnostic.json">几何与边界检查数据</a> · <a href="https://doi.org/10.5066/F7PV6JNV">Slab2 模型（2018）</a> · <a href="https://doi.org/10.1029/2012JB009711">北克马德克构造背景</a> · <a href="data/layer1-adaptive-np2-model.txt">自适应 NP2 模型</a> · <a href="data/layer1-adaptive-ff-diagnostic.json">新旧 NP2 诊断数据</a> · <a href="data/layer1_adaptive-ff-moment-rate.csv">自适应 NP2 矩率</a></p><details><summary>新 NP2 体波与面波拟合</summary><div class="details-body"><p>P、SH、Rayleigh 和 Love 每类按方位选取四条记录，与拟合优劣无关；展示的是训练波形。</p><figure><img alt="新 NP2 体波及面波观测与合成对照" loading="lazy" src="figures/layer1-adaptive-ff-waveforms.png"/><figcaption>黑线为观测、橙色虚线为合成；每对波形使用同一幅值尺度。</figcaption></figure><p class="figure-links"><a href="data/layer1-adaptive-ff-waveform-selection.json">波形选取记录</a></p></div></details>
 </div>
 <div class="agent-tier" id="agent-advanced">
 <div class="tier-label">02 · PUBLISHED STUDIES &amp; HUMAN FEEDBACK</div><h3>第二层：发表研究与人工反馈</h3>
@@ -107,7 +107,7 @@
 <div class="section-body">
 <div class="reference-grid"><div><h3>外部参考</h3><ul><li><a href="https://earthquake.usgs.gov/earthquakes/eventpage/us7000dflf/executive">USGS 地震事件与构造概述</a></li><li><a href="https://earthquake.usgs.gov/earthquakes/eventpage/us7000dflf/moment-tensor">USGS 矩张量产品</a></li><li><a href="https://www.globalcmt.org/CMTsearch.html">Global CMT 目录检索</a></li></ul></div><div><h3>模型与数据下载</h3><ul><li><a href="data/bp-peaks.csv">BP 峰值记录 · CSV</a></li><li>自动有限断层（ZR）：<a href="data/ff-np1-zr.txt">NP1 · TXT</a> / <a href="data/ff-np2-zr.txt">NP2 · TXT</a></li><li>人工监督有限断层（ZRT）：<a href="data/ff-np1-zrt.txt">NP1 · TXT</a> / <a href="data/ff-np2-zrt.txt">NP2 · TXT</a></li></ul></div></div>
 <details><summary>数据说明</summary><div class="details-body"><p>BP 峰：NA、SA 超过各自噪声门；AU 为无有效噪声门的诊断标记。地图使用原生模型解、实际台站坐标与原始 BP 峰数据。</p></div></details>
-<p class="updated">结果快照: 2026-12-04 · v3 · 事件 ID: us7000dflf</p>
+<p class="updated">结果快照: 2026-12-04 · v4 · 事件 ID: us7000dflf</p>
 </div>
 </section>
 </div>
