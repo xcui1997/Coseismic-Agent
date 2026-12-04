@@ -1,0 +1,106 @@
+{
+  "same_observations_and_native_weights_verified": {
+    "tele_waves.json": true,
+    "surf_waves.json": true,
+    "static_data.json": true,
+    "waveforms_body.txt": true,
+    "waveforms_surf.txt": true,
+    "static_data.txt": true
+  },
+  "training_GNSS_records": 47,
+  "old_single_plane_weighted_RMS_cm": 1.981928006454938,
+  "new_three_segment_weighted_RMS_cm": 1.6882776115899583,
+  "relative_reduction_percent": 14.816400692083176,
+  "new_component_RMSE_UNE_cm": [
+    2.464484256935317,
+    1.3056506309293143,
+    1.54406552260667
+  ],
+  "old_model_rake_range_deg": [
+    5.369553635176757,
+    45.36955363517676
+  ],
+  "new_each_segment_rake_range_deg": [
+    -20,
+    20
+  ],
+  "scope": "training comparison; geometry and rake search both changed, so fit change cannot be attributed to geometry alone",
+  "old_waveform_groups": {
+    "body": {
+      "P": {
+        "records": 45,
+        "positive_weight_records": 45,
+        "median_cc": 0.658847452842067,
+        "median_nrmse": 0.7511349925287665,
+        "pooled_nrmse": 0.7509307461290239,
+        "median_amplitude_ratio_syn_obs_L2": 0.7060096122678746
+      },
+      "SH": {
+        "records": 28,
+        "positive_weight_records": 28,
+        "median_cc": 0.650247302303194,
+        "median_nrmse": 0.7354492530136525,
+        "pooled_nrmse": 0.6832297676952648,
+        "median_amplitude_ratio_syn_obs_L2": 0.46497856867504295
+      }
+    },
+    "surf": {
+      "Love": {
+        "records": 28,
+        "positive_weight_records": 28,
+        "median_cc": 0.8971548262333449,
+        "median_nrmse": 0.508400912291405,
+        "pooled_nrmse": 0.5500417909080696,
+        "median_amplitude_ratio_syn_obs_L2": 0.9033976559565078
+      },
+      "Rayleigh": {
+        "records": 50,
+        "positive_weight_records": 50,
+        "median_cc": 0.8441385678075246,
+        "median_nrmse": 0.5702858269571411,
+        "pooled_nrmse": 0.5726340775847236,
+        "median_amplitude_ratio_syn_obs_L2": 0.9496430059702292
+      }
+    }
+  },
+  "new_waveform_groups": {
+    "body": {
+      "P": {
+        "records": 45,
+        "positive_weight_records": 45,
+        "median_cc": 0.7844501820346691,
+        "median_nrmse": 0.640943056210458,
+        "pooled_nrmse": 0.6402232154542896,
+        "median_amplitude_ratio_syn_obs_L2": 0.678912333701785
+      },
+      "SH": {
+        "records": 28,
+        "positive_weight_records": 28,
+        "median_cc": 0.7852251721802528,
+        "median_nrmse": 0.678071895926734,
+        "pooled_nrmse": 0.6950303778243213,
+        "median_amplitude_ratio_syn_obs_L2": 0.4731253342187905
+      }
+    },
+    "surf": {
+      "Love": {
+        "records": 28,
+        "positive_weight_records": 28,
+        "median_cc": 0.925707683520169,
+        "median_nrmse": 0.4594049269770573,
+        "pooled_nrmse": 0.48623542058238134,
+        "median_amplitude_ratio_syn_obs_L2": 0.7819828881468159
+      },
+      "Rayleigh": {
+        "records": 50,
+        "positive_weight_records": 50,
+        "median_cc": 0.888169508736252,
+        "median_nrmse": 0.5163583758903841,
+        "pooled_nrmse": 0.4842335966926777,
+        "median_amplitude_ratio_syn_obs_L2": 0.9359067175972011
+      }
+    }
+  },
+  "old_model_sha256": "bafed872553bc3ef2a61c744f53daa67d4ebb2a1130a6e55844941c6d3b89d15",
+  "new_model_sha256": "47cb13b9fa1da8ffbbd89bac15585f00a7612b7f54340b393e3b227e63e0146d"
+}

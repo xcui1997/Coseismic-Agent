@@ -1,0 +1,88 @@
+{
+  "status": "completed_actual_layered_FK_point_quadrature_sensitivity",
+  "method": "same fixed three-segment GNSS model and geometry, no new inversion; retain original three down-dip nodes, replace equally spaced 3 along-strike nodes with 5, 7 or 9, recreating native layered FK at six chosen SAR locations",
+  "only_along_strike_refined": true,
+  "point_distance_floor_km": 0.25,
+  "reason": "post-hoc test after large residual, no pixel-area integration or full resolution convergence",
+  "same_3x3_native_reconstruction_max_difference_m": 0.0,
+  "rows": [
+    {
+      "lon": 36.610982,
+      "lat": 37.01478,
+      "corrected_observed_m": 0.15609198,
+      "predictions_elastic_m": {
+        "3": 18.40021457984566,
+        "5": -5.2492442800592745,
+        "7": -1.3624206644759154,
+        "9": 3.8381957443360584
+      },
+      "difference_9x3_minus_3x3_m": -14.562018835509601,
+      "selection": "top five absolute residuals"
+    },
+    {
+      "lon": 36.467595,
+      "lat": 36.773405,
+      "corrected_observed_m": 0.43314648,
+      "predictions_elastic_m": {
+        "3": -17.058762203951705,
+        "5": -1.1446266273783856,
+        "7": 6.049597503717019,
+        "9": -4.686593534210574
+      },
+      "difference_9x3_minus_3x3_m": 12.372168669741132,
+      "selection": "top five absolute residuals"
+    },
+    {
+      "lon": 36.385992,
+      "lat": 36.635655,
+      "corrected_observed_m": 0.32790981,
+      "predictions_elastic_m": {
+        "3": 4.753385209016137,
+        "5": 0.3207439804643573,
+        "7": -1.2969802905305874,
+        "9": 1.4134735825735307
+      },
+      "difference_9x3_minus_3x3_m": -3.339911626442606,
+      "selection": "top five absolute residuals"
+    },
+    {
+      "lon": 35.49043,
+      "lat": 36.228143,
+      "corrected_observed_m": -3.93564348,
+      "predictions_elastic_m": {
+        "3": 0.039382932975325434,
+        "5": 0.039384359191219,
+        "7": 0.03938419744884668,
+        "9": 0.039382623615289665
+      },
+      "difference_9x3_minus_3x3_m": -3.0936003576897964e-07,
+      "selection": "top five absolute residuals"
+    },
+    {
+      "lon": 37.049959,
+      "lat": 37.475553,
+      "corrected_observed_m": -0.74619127,
+      "predictions_elastic_m": {
+        "3": 1.7663958347125983,
+        "5": 1.9726011983155158,
+        "7": 1.5762550415986334,
+        "9": 1.504272356386589
+      },
+      "difference_9x3_minus_3x3_m": -0.26212347832600935,
+      "selection": "top five absolute residuals"
+    },
+    {
+      "lon": 38.125009,
+      "lat": 37.592036,
+      "corrected_observed_m": -0.10553407,
+      "predictions_elastic_m": {
+        "3": -0.2504283972003967,
+        "5": -0.2503944058893471,
+        "7": -0.2503860369642923,
+        "9": -0.2503841433023748
+      },
+      "difference_9x3_minus_3x3_m": 4.4253898021928695e-05,
+      "selection": "near-zero residual control"
+    }
+  ]
+}

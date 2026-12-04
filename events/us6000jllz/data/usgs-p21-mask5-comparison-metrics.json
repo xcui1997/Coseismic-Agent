@@ -1,0 +1,36 @@
+{
+  "status": "actual_posthoc_near_fault_distance_sensitivity",
+  "selection": "distance >=5 km from shallow-row centerline, selected after seeing residuals; 459 fitted, 120 excluded from fit, not independent blind validation",
+  "native_ramp": "native 3-coefficient linear ramp fitted on 459 train points; reconstructed exactly in native UTM coordinate system and extended without refitting to 120 excluded points",
+  "reconstructed_training_total_max_error_cm": 9.644602488201315e-06,
+  "reference_model": "GNSS only ramp refitted using only 459 training SAR points; 579 SAR model uses its native all-579 ramp; all are in-sample or post-hoc diagnostics",
+  "results": {
+    "trained_ge5km": {
+      "count": 459,
+      "GNSS_only_rmse_cm": 37.99613329361209,
+      "full579_SAR_joint_rmse_cm": 34.7287986979372,
+      "masked459_SAR_joint_rmse_cm": 33.12064954468503,
+      "GNSS_only_median_abs_cm": 11.356623075012713,
+      "full579_SAR_joint_median_abs_cm": 7.847924920000001,
+      "masked459_SAR_joint_median_abs_cm": 8.13257692109553
+    },
+    "posthoc_excluded_lt5km": {
+      "count": 120,
+      "GNSS_only_rmse_cm": 240.5638984805599,
+      "full579_SAR_joint_rmse_cm": 27.035974965685405,
+      "masked459_SAR_joint_rmse_cm": 229.75204086642356,
+      "GNSS_only_median_abs_cm": 29.10328309584625,
+      "full579_SAR_joint_median_abs_cm": 13.420043385,
+      "masked459_SAR_joint_median_abs_cm": 18.757023734097157
+    },
+    "all_points": {
+      "count": 579,
+      "GNSS_only_rmse_cm": 114.62320814816557,
+      "full579_SAR_joint_rmse_cm": 33.280830882872294,
+      "masked459_SAR_joint_rmse_cm": 108.67257371228246,
+      "GNSS_only_median_abs_cm": 13.044906196290938,
+      "full579_SAR_joint_median_abs_cm": 8.763565921,
+      "masked459_SAR_joint_median_abs_cm": 9.390004297426131
+    }
+  }
+}

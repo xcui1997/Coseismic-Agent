@@ -1,0 +1,22 @@
+{
+  "status": "two_actual_conditional_inversions_compared",
+  "source": "Sentinel-1 P21 single LOS-range pixel offsets; not phase InSAR",
+  "common_observation": "2023-01-29 to 2023-02-10 includes both earthquakes",
+  "correction": "USGS Elbistan surface displacement projected to look vector and bilinearly interpolated; exclude <40 km from shallow Elbistan cells and >=5 cm nearest-vs-bilinear difference",
+  "dependency": "Elbistan model used SAR; both inversions and adjusted observations are not independent",
+  "metric": "in-sample root mean squared residual, cm; both competing models use fitted per-component linear ramps; GNSS-only ramp fitted post hoc on same SAR data as descriptive control",
+  "closure_max_abs_cm": 1.010874490958713e-05,
+  "components": [
+    {
+      "component": "range",
+      "count": 579,
+      "noSAR_elastic_only_rmse_cm": 114.84183505060736,
+      "noSAR_with_fitted_linear_ramp_rmse_cm": 114.59804471212546,
+      "joint_SAR_total_rmse_cm": 33.280830882872294,
+      "joint_SAR_elastic_only_rmse_cm": 34.28955149286984,
+      "median_abs_ramp_cm": 5.188493527624097
+    }
+  ],
+  "interpretation": "Conditional sensitivity with all 579 range points; near-fault quadrature instability affects inference. This is not the preferred model.",
+  "quadrature_audit": "usgs-p21-quadrature-sensitivity.json"
+}
