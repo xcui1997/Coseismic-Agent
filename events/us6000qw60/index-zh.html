@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="2025 年堪察加 Mw 8.8 地震：自动远场分析、Agent 引导修正、近场联合反演与科学探索。" name="description"/>
+<title>2025 堪察加地震 | 地震破裂分析</title>
+<link href="../../assets/style.css?v=20261203d" rel="stylesheet"/>
+<script>document.documentElement.classList.add("js");</script>
+<script defer="" src="../../assets/tabs.js?v=20261204m"></script>
+<link href="../../assets/scientific-exploration.css?v=20261204i" rel="stylesheet"/><script defer="" src="scientific-exploration-data.js?v=20261204k"></script><script defer="" src="../../assets/scientific-exploration.js?v=20261204i"></script></head>
+<body>
+<header class="site-header"><div class="wrap header-inner"><a class="brand" href="../../index-zh.html">EARTHQUAKE <span>RESEARCH</span></a><div class="header-actions"><span class="header-note">事件报告 · 研究结果</span><nav aria-label="选择语言" class="language-switch"><a aria-current="page" href="index-zh.html" lang="zh-CN">中文</a><a href="index.html" lang="en">English</a></nav></div></div></header>
+<main id="top">
+<section class="hero wrap">
+<div class="eyebrow">EVENT REPORT <span> / </span> US6000QW60</div>
+<h1>2025 堪察加地震</h1>
+<p class="subtitle">Kamchatka Peninsula, Russia</p>
+<div aria-label="地震基本信息" class="event-meta">
+<div class="magnitude"><span>目录震级</span><strong>M<sub>w</sub> 8.8</strong></div>
+<div><span>发震时间</span><strong>2025-07-29<br/>23:24:52 UTC</strong></div>
+<div><span>震中位置</span><strong>52.495°N<br/>160.240°E</strong></div>
+<div><span>目录深度</span><strong>35 km</strong></div>
+</div>
+<p class="source-note">目录参数取自 <a href="https://earthquake.usgs.gov/earthquakes/eventpage/us6000qw60/executive">USGS 事件页面</a>（输入快照）。</p>
+</section>
+<nav aria-label="分析步骤" class="section-nav"><div class="wrap nav-inner">
+<div aria-label="选择分析步骤" class="version-tabs" role="tablist">
+<button aria-controls="panel-automatic" aria-selected="true" class="version-tab" id="tab-automatic" role="tab" tabindex="0" type="button"><span>A</span> 自动远场</button>
+<button aria-controls="panel-agent" aria-selected="false" class="version-tab" id="tab-agent" role="tab" tabindex="-1" type="button"><span>B</span> Agent 修正</button>
+<button aria-controls="panel-nearfield" aria-selected="false" class="version-tab" id="tab-nearfield" role="tab" tabindex="-1" type="button"><span>C</span> 联合反演</button>
+<button aria-controls="panel-science" aria-selected="false" class="version-tab" id="tab-science" role="tab" tabindex="-1" type="button"><span>D</span> 科学探索</button>
+</div><a class="references-link" href="#references">参考与数据</a>
+</div></nav>
+<div class="wrap content">
+<section class="section overview" id="overview">
+<div class="section-head"><p class="kicker">OVERVIEW</p><h2>事件概览</h2></div>
+<div class="section-body">
+<p class="lead">2025 年 7 月 29 日，堪察加半岛东侧俯冲带发生 M<sub>w</sub> 8.8 地震。报告按四步组织：A 自动远场分析，B Agent 引导修正，C 近场联合反演，D 科学探索。</p>
+<div class="status-note"><strong>当前进展</strong><span>A、B 已完成，有限断层采用 NP2 并扩展为 36 × 10 网格；C 暂无结果；D 列出 5 个待检验问题。</span></div>
+</div>
+</section>
+<div aria-labelledby="tab-automatic" id="panel-automatic" role="tabpanel" tabindex="0">
+<section aria-labelledby="automatic-title" class="stage-heading" id="automatic"><div class="stage-marker">A</div><div><p class="kicker">AUTOMATIC FAR-FIELD</p><h2 id="automatic-title">自动远场分析</h2><p>远震波形 → 规则 → 反演：W-phase 震源机制、反投影和有限断层。</p></div></section>
+<section class="section" id="mechanism">
+<div class="section-head"><p class="kicker">A · W-PHASE</p><h2>震源机制</h2></div>
+<div class="section-body">
+<p>W-phase 反演使用 45 个台站的 69 条 Z/R 记录，点源 M<sub>w</sub> <strong>8.814</strong>。最佳双力偶与 Global CMT 的 Kagan 角为 5.11°，与 USGS Mww 为 20.22°。模型深度 10 km 位于搜索边界，不作为震源深度解释。</p>
+<figure><img alt="本研究震源机制及 USGS Mww、Global CMT 参考解" src="figures/mechanisms.svg"/><figcaption>本研究完整矩张量与 USGS Mww、Global CMT 参考解；M<sub>w</sub> 由各张量的标量矩计算。</figcaption></figure>
+<div class="metrics"><div><span>台站</span><b>45</b></div><div><span>Z/R 记录</span><b>69</b></div><div><span>波形相关系数中位数</span><b>0.952</b></div><div><span>pooled NRMSE</span><b>0.742</b></div></div>
+<figure><img alt="中心显示全部实际使用台站，周围显示八个台站的观测与合成 W-phase 位移波形" src="figures/wphase_station.svg"/><figcaption>中央为全部使用台站；周围为按方位和震中距选取的 8 个台站的 Z/R 波形。浅蓝底为拟合窗，每组波形共用物理幅值尺度。</figcaption></figure>
+<details><summary>拟合指标与稳定性检验</summary><div class="details-body"><p>上方指标为训练集结果。相关系数衡量波形形状相似度；NRMSE 为归一化均方根误差，越小越好。独立审查集（19 站、37 条记录）的 pooled NRMSE 为 1.002，相关系数中位数为 0.586。</p><p>同一 45 站的五折预测中，噪声加权方案使等站均权归一化 L1 由 0.4914 增至 0.5196，因此保留自动解（质量筛选在分折前完成）。模型位置相对目录震中偏南 250 km、偏西 150 km。</p></div></details>
+</div>
+</section>
+<section class="section" id="bp">
+<div class="section-head"><p class="kicker">A · BACK-PROJECTION</p><h2>高频辐射</h2></div>
+<div class="section-body">
+<p>北美、欧洲和澳大利亚三个阵列完成反投影成像，时间范围 0–220 s。</p>
+<div aria-label="选择阵列" class="array-switch" role="group"><button aria-pressed="true" data-bp-array="na" type="button">NA · 北美</button><button aria-pressed="false" data-bp-array="eu" type="button">EU · 欧洲</button><button aria-pressed="false" data-bp-array="au" type="button">AU · 澳大利亚</button></div>
+<figure><a href="figures/bp_alignment_matrix_na.webp" id="bp-matrix-link" rel="noopener" target="_blank"><img alt="北美阵列全部输入记录的互相关对齐前后振幅矩阵" id="bp-matrix" src="figures/bp_alignment_matrix_na.webp"/></a><figcaption>每行一条记录，按台站经度排序（NA 201、EU 417、AU 93 条）。左：首轮对齐前；右：四轮对齐并回中后。上排 −5–25 s，下排 −10–220 s，黄色为末轮 3–11 s 相关窗。频带 0.5–1 Hz，时间相对理论 P 到时。</figcaption></figure>
+<p class="figure-links"><a href="data/bp-alignment-matrix-na-records.csv">NA 行索引</a> / <a href="data/bp-alignment-matrix-eu-records.csv">EU</a> / <a href="data/bp-alignment-matrix-au-records.csv">AU</a></p>
+<details><summary>逐条波形</summary><div class="details-body"><p>可左右滚动或点击放大，每页最多 48 条。</p><div aria-label="全部配对波形，左右滚动或点击查看原图" class="alignment-pages" tabindex="0"><div data-alignment-pages="na"><a href="figures/bp_alignment_all_na_01.webp" rel="noopener" target="_blank"><img alt="NA array waveform pairs, page 1 of 5" loading="lazy" src="figures/bp_alignment_all_na_01.webp"/></a><a href="figures/bp_alignment_all_na_02.webp" rel="noopener" target="_blank"><img alt="NA array waveform pairs, page 2 of 5" loading="lazy" src="figures/bp_alignment_all_na_02.webp"/></a><a href="figures/bp_alignment_all_na_03.webp" rel="noopener" target="_blank"><img alt="NA array waveform pairs, page 3 of 5" loading="lazy" src="figures/bp_alignment_all_na_03.webp"/></a><a href="figures/bp_alignment_all_na_04.webp" rel="noopener" target="_blank"><img alt="NA array waveform pairs, page 4 of 5" loading="lazy" src="figures/bp_alignment_all_na_04.webp"/></a><a href="figures/bp_alignment_all_na_05.webp" rel="noopener" target="_blank"><img alt="NA array waveform pairs, page 5 of 5" loading="lazy" src="figures/bp_alignment_all_na_05.webp"/></a></div><div data-alignment-pages="eu" hidden=""><a href="figures/bp_alignment_all_eu_01.webp" rel="noopener" target="_blank"><img alt="EU array waveform pairs, page 1 of 9" loading="lazy" src="figures/bp_alignment_all_eu_01.webp"/></a><a href="figures/bp_alignment_all_eu_02.webp" rel="noopener" target="_blank"><img alt="EU array waveform pairs, page 2 of 9" loading="lazy" src="figures/bp_alignment_all_eu_02.webp"/></a><a href="figures/bp_alignment_all_eu_03.webp" rel="noopener" target="_blank"><img alt="EU array waveform pairs, page 3 of 9" loading="lazy" src="figures/bp_alignment_all_eu_03.webp"/></a><a href="figures/bp_alignment_all_eu_04.webp" rel="noopener" target="_blank"><img alt="EU array waveform pairs, page 4 of 9" loading="lazy" src="figures/bp_alignment_all_eu_04.webp"/></a><a href="figures/bp_alignment_all_eu_05.webp" rel="noopener" target="_blank"><img alt="EU array waveform pairs, page 5 of 9" loading="lazy" src="figures/bp_alignment_all_eu_05.webp"/></a><a href="figures/bp_alignment_all_eu_06.webp" rel="noopener" target="_blank"><img alt="EU array waveform pairs, page 6 of 9" loading="lazy" src="figures/bp_alignment_all_eu_06.webp"/></a><a href="figures/bp_alignment_all_eu_07.webp" rel="noopener" target="_blank"><img alt="EU array waveform pairs, page 7 of 9" loading="lazy" src="figures/bp_alignment_all_eu_07.webp"/></a><a href="figures/bp_alignment_all_eu_08.webp" rel="noopener" target="_blank"><img alt="EU array waveform pairs, page 8 of 9" loading="lazy" src="figures/bp_alignment_all_eu_08.webp"/></a><a href="figures/bp_alignment_all_eu_09.webp" rel="noopener" target="_blank"><img alt="EU array waveform pairs, page 9 of 9" loading="lazy" src="figures/bp_alignment_all_eu_09.webp"/></a></div><div data-alignment-pages="au" hidden=""><a href="figures/bp_alignment_all_au_01.webp" rel="noopener" target="_blank"><img alt="AU array waveform pairs, page 1 of 2" loading="lazy" src="figures/bp_alignment_all_au_01.webp"/></a><a href="figures/bp_alignment_all_au_02.webp" rel="noopener" target="_blank"><img alt="AU array waveform pairs, page 2 of 2" loading="lazy" src="figures/bp_alignment_all_au_02.webp"/></a></div></div></div></details>
+<figure class="map-figure"><img alt="反投影峰值地图、全球台站插图与沿走向时间距离图" src="figures/bp_map.png?v=20261204e"/><figcaption>0–220 s 内超过噪声门的全部 653 个峰值；颜色为源窗中心时间，浅色表示定位不稳定；圆、方、三角分别为 NA、EU、AU。插图为全部输入台站，五角星为震中。右图沿 NP1 走向（39.255°）投影，以震中为零、东北为正。BP 时间未经独立校准。</figcaption></figure>
+<p class="figure-links"><a href="data/bp-aligned-records.csv">台站与对齐数据</a></p>
+</div>
+</section>
+<section class="section" id="fault">
+<div class="section-head"><p class="kicker">A · FINITE FAULT</p><h2>有限断层模型</h2></div>
+<div class="section-body">
+<p>远震体波与面波反演两个候选断层面。<strong>NP2</strong>（走向 209.64°、倾角 22.91°）接近 USGS 参考模型（217°、6.5–28°），作为优选面；NP1 倾角为 67.38°。</p>
+<figure><img alt="NP1 与 NP2 有限断层滑动分布、USGS 参考边界和全球远场台站" src="figures/finite_fault_map.png"/><figcaption>黑线为模型网格投影，红虚线为 USGS 三段模型的外边界投影；插图为使用的 66 个远场台站。</figcaption></figure>
+<p class="figure-links"><a href="data/finite-fault-stations.csv">远场台站数据</a> · <a href="https://earthquake.usgs.gov/earthquakes/eventpage/us6000qw60/finite-fault">USGS 参考模型</a></p>
+<figure><img alt="两个候选断层面上有限断层滑动分布" src="figures/finite_fault.svg"/><figcaption>两个候选面的子断层滑动（共同色标）。星号为震源子断层，纵轴为相对震源的下倾距离。</figcaption></figure>
+<details><summary>NP2 体波与面波拟合</summary><div class="details-body"><p>NP2（种子 −7）训练拟合示例：体波与面波各按方位选取 16 条记录（BHZ、BHT 各 8 条）。每对观测与合成共同归一化，未做时移或增益调整。</p><figure><img alt="NP2 候选模型的体波观测与合成拟合" src="figures/ff_np2_body_fits.png"/><figcaption>体波。横轴为输入窗起点后的时间。</figcaption></figure><figure><img alt="NP2 候选模型的面波观测与合成拟合" src="figures/ff_np2_surf_fits.png"/><figcaption>面波。横轴同上。</figcaption></figure></div></details>
+</div>
+</section>
+<section class="section" id="automatic-integrated">
+<div class="section-head"><p class="kicker">A · INTEGRATED RESULTS</p><h2>BP–FF 综合</h2></div>
+<div class="section-body">
+<p>NP2 滑动分布与 BP 峰值叠合，并对照矩率与 BP 高频能量的时间演化。</p>
+<figure><img alt="自动流程 NP2 的反投影峰值与有限断层滑动地图，以及源时间函数对照" src="figures/integrated_np2.png?v=20261204h"/><figcaption>a：滑动与 BP 峰，浅色为定位不稳定。b：FF 矩率与 BP 高频代理（各自归一化，显示至 400 s）；有限断层 99% 累计矩时间约 210 s。</figcaption></figure>
+<details><summary>NP1 对照</summary><div class="details-body"><figure><img alt="自动流程 NP1 的反投影峰值与有限断层滑动地图，以及源时间函数对照" src="figures/integrated_np1.png?v=20261204h"/><figcaption>NP1 结果，绘图方式同上。</figcaption></figure></div></details>
+</div>
+</section>
+</div>
+<div aria-labelledby="tab-agent" id="panel-agent" role="tabpanel" tabindex="0">
+<section class="section stage-section" id="agent">
+<div class="section-head"><div class="stage-marker small">B</div><p class="kicker">AGENT-GUIDED FAR-FIELD</p><h2>Agent 引导修正</h2></div>
+<div class="section-body">
+<p class="lead">Agent 综合四类证据修正自动结果：第一层使用模块自检和震前区域背景，第二层加入本次地震的发表研究和人工反馈。</p>
+<div class="status-note"><strong>当前状态</strong><span>两层均将断层沿走向和下倾扩展至 36 × 10，西南边界触边减少、波形相关提高；下倾边界仍有滑动。</span></div>
+<div class="agent-tier" id="agent-basic">
+<div class="tier-label">01 · SELF-CHECK &amp; TECTONICS</div><h3>第一层：模块自检与区域背景</h3>
+<p>检查 FM、BP、FF 结果是否一致，并用震前构造选择断层面、评估破裂范围。震间 GPS 显示堪察加南段板块界面锁固（<a href="https://doi.org/10.1029/2005JB003648">Bürgmann 等，2005</a>）。</p>
+<h4>断层面选择：震前 Slab2 几何</h4>
+<p>震中附近 <a href="https://www.science.org/doi/10.1126/science.aat4723">Slab2</a> 走向 211.35°、倾角 15.59°。NP2 与板片面夹角 7.34°，NP1 为 82.83°，因此选用 NP2。</p>
+<details><summary>节面与板片几何对照</summary><div class="details-body"><figure><img alt="节面与震前 Slab2 模型几何对照" src="figures/slab2_plane_check.png"/><figcaption>取震中最近的 0.05° 网格节点。</figcaption></figure><p class="figure-links"><a href="data/slab2-plane-check.csv">几何检查数据 · CSV</a> · <a href="data/slab2-plane-check-manifest.json">来源与方法</a></p></div></details>
+<div class="review-table-wrap"><table class="review-table"><thead><tr><th scope="col">模块</th><th scope="col">发现与处理</th></tr></thead><tbody>
+<tr><th scope="row">FM</th><td>与 GCMT、USGS Mww 的 Kagan 角为 5.11° 和 20.22°，保留自动解。</td></tr>
+<tr><th scope="row">BP</th><td>高频辐射向西南延伸。</td></tr>
+<tr><th scope="row">FF</th><td>NP2 滑动向西南扩展并触及边界；测试东北缩短、西南延长的网格。</td></tr>
+</tbody></table></div>
+<h4>BP–FF 联合修正</h4>
+<p>BP 的西南向分布与 FF 西南边界滑动共同指示断层长度不足。保持观测、速度模型与随机种子不变，将 NP2 由 30 列向西南延至 36 列，再向下倾增加一行（36 × 10），每步重算 Green 函数并反演。</p>
+<figure><img alt="第一层延长断层和 BP 的联合图" src="figures/agent_joint_layer1_deep.png?v=20261204h"/><figcaption>a：扩展断层滑动与 BP 峰，浅色为定位不稳定。b：矩率与 BP 高频代理（各自归一化）；210 s 为两层 99% 累计矩时间。</figcaption></figure>
+<p>走向扩展使西南边界活动单元由 9 个减至 3 个；下倾扩展使下边界活动单元由 16 个减至 14 个，P、SH、Rayleigh、Love 波形相关中位数由 0.919、0.769、0.879、0.825 提高到 0.920、0.776、0.899、0.852。</p>
+<p>新增最深一行的部分单元明显偏离 Slab2 深度，且缺少深部独立观测，因此停止继续加深（<a href="data/agent-downdip-decision.json">依据</a>）。</p>
+<p class="figure-links"><a href="data/agent-layer1-extended-down-solution.txt">第一层滑动模型</a> · <a href="data/agent-layer1-extended-down-comparison.json">第一层对照数据</a></p>
+</div>
+<div class="agent-tier" id="agent-advanced">
+<div class="tier-label">02 · PUBLISHED STUDIES &amp; HUMAN FEEDBACK</div><h3>第二层：发表研究与人工反馈</h3>
+<p>在第一层基础上，参考本次地震的发表研究和研究者意见调整参数并重新反演。</p>
+<ul>
+<li><strong>FM：</strong>两个 Kagan 角均小于 25° 的历史参考阈值，机制不变。</li>
+<li><strong>文献：</strong><a href="https://doi.org/10.1126/science.aeb8232">Liu 等（2026，Science）</a>联合远震与 InSAR，认为大滑动区向西南延伸；<a href="https://doi.org/10.1029/2025GL120533">Zhu 等（2026）</a>与 <a href="https://doi.org/10.1186/s40562-026-00471-4">Tang 等（2026）</a>对近海沟滑动范围给出不同解释。</li>
+<li><strong>人工反馈：</strong>联合检查 BP、FF、西南扩展与断层边界。</li>
+</ul>
+<h4>BP–FF 联合修正</h4>
+<p>采用文献报道的破裂速度 2.2 km/s，重复第一层的走向和下倾扩展。</p>
+<figure><img alt="第二层延长断层和 BP 的联合图" src="figures/agent_joint_layer2_deep.png?v=20261204h"/><figcaption>a：扩展断层滑动与 BP 峰。b：矩率与 BP 高频代理；绘图方式同第一层。</figcaption></figure>
+<div class="review-table-wrap"><table class="review-table"><thead><tr><th scope="col">步骤</th><th scope="col">内容</th></tr></thead><tbody>
+<tr><th scope="row">依据</th><td>文献报道向西南的单侧破裂，破裂速度约 2.2 km/s；BP 与 FF 共同约束破裂范围。</td></tr>
+<tr><th scope="row">参数调整</th><td>破裂速度 2.2 km/s；走向 30 → 36 列，下倾 9 → 10 行。</td></tr>
+<tr><th scope="row">结果</th><td>相对 36 × 9，P、SH、Rayleigh、Love 波形相关中位数提高至 0.916、0.795、0.908、0.875；下倾边界活动单元由 15 个减至 11 个，仍触边。</td></tr>
+</tbody></table></div>
+<details><summary>走向延至 42 列的敏感性试验</summary><div class="details-body"><p>由 36 列再延至 42 列（42 × 9）。按固定阈值 2.334 m，西南末列活动单元由 2 个减至 0 个；按各模型峰值的 20%，由 3 个变为 4 个。面波拟合改善、P 波拟合下降，且新增部分超出 BP 峰的范围，因此只作敏感性对照。</p><figure><img alt="第二层 42 列走向延长试验与 BP 综合图" src="figures/agent_joint_layer2_42.png?v=20261204h"/><figcaption>42 × 9 模型，时间标记同为 210 s。</figcaption></figure><p class="figure-links"><a href="data/agent-layer2-extended-42-comparison.json">42 列对照数据</a> · <a href="data/agent-layer2-extended-42-solution.txt">42 列滑动模型</a></p></div></details>
+<p>两层 36 × 10 模型的 99% 累计矩时间均约 210 s，取其均值作为统一结束时间。</p>
+<p class="figure-links"><a href="data/agent-layer2-extended-down-solution.txt">第二层滑动模型</a> · <a href="data/agent-layer2-extended-down-comparison.json">第二层对照数据</a> · <a href="data/rupture-end-estimate.json">结束时间判据</a></p>
+</div>
+</div>
+</section>
+</div>
+<div aria-labelledby="tab-nearfield" id="panel-nearfield" role="tabpanel" tabindex="0">
+<section class="section stage-section" id="nearfield">
+<div class="section-head"><div class="stage-marker small">C</div><p class="kicker">JOINT INVERSION</p><h2>近场联合反演</h2></div>
+<div class="section-body">
+<div class="empty-state"><span aria-hidden="true" class="empty-mark">—</span><div><h3>暂无结果</h3><p>尚无 GNSS / InSAR 与远震数据的联合反演结果。</p></div></div>
+</div>
+</section>
+</div>
+<div aria-labelledby="tab-science" id="panel-science" role="tabpanel" tabindex="0">
+<section class="section science-exploration" id="scientific-exploration"></section>
+</div>
+<section class="section" id="references">
+<div class="section-head"><p class="kicker">REFERENCES &amp; DATA</p><h2>参考与数据</h2></div>
+<div class="section-body">
+<div class="reference-grid"><div><h3>外部参考</h3><ul><li><a href="https://earthquake.usgs.gov/earthquakes/eventpage/us6000qw60/executive">USGS 地震事件与构造概述</a></li><li><a href="https://earthquake.usgs.gov/earthquakes/eventpage/us6000qw60/moment-tensor">USGS 矩张量产品</a></li><li><a href="https://www.earthscope.org/geophysical-event/petropavlovsk-kamchatsky-russia-us6000qw60/">EarthScope（原 IRIS）事件与数据产品</a></li><li><a href="https://www.globalcmt.org/CMTsearch.html">Global CMT 目录检索</a></li></ul></div><div><h3>模型与数据下载</h3><ul><li><a href="data/wphase-automatic-solution.json">震源机制模型 · JSON</a></li><li><a href="data/bp-peak-records.csv">BP 峰值记录 · CSV</a></li><li>自动有限断层：<a href="data/finite-fault-np1-seed-7.txt">NP1 · TXT</a> / <a href="data/finite-fault-np2-seed-7.txt">NP2 · TXT</a></li><li>Agent 有限断层：<a href="data/agent-layer1-extended-down-solution.txt">第一层 · TXT</a> / <a href="data/agent-layer2-extended-down-solution.txt">第二层 · TXT</a></li></ul></div></div>
+<details><summary>数据说明</summary><div class="details-body"><p>BP 文件包含全部保存峰值及质量标记。自动有限断层为 NP1、NP2（种子 −7）；Agent 两层均为 NP2 的 36 × 10 扩展模型，使用相同震源机制。</p></div></details>
+<p class="updated">结果快照：2026-12-03 · 事件 ID：us6000qw60</p>
+</div>
+</section>
+</div>
+</main>
+<footer><div class="wrap">Earthquake research <span>·</span> Event report</div></footer>
+</body>
+</html>

@@ -1,0 +1,52 @@
+{
+  "source_dataset": "https://www.sciencebase.gov/catalog/item/5aa4060de4b0b1c392eaaee2",
+  "files": {
+    "kur_slab2_str_02.24.18.grd": {
+      "url": "https://apps.usgs.gov/shakemap_geodata/slabs/kur_slab2_str_02.24.18.grd",
+      "sha256": "1f3d0606dd4ac27f6c9b210f8cf4c3cfb8e6d358f5c1533db7a0100a3834921e"
+    },
+    "kur_slab2_dip_02.24.18.grd": {
+      "url": "https://apps.usgs.gov/shakemap_geodata/slabs/kur_slab2_dip_02.24.18.grd",
+      "sha256": "7b5380bfe8c81abd83ff058f4ee3d0be7eb50f829db9c48a75485a149c98eadb"
+    },
+    "kur_slab2_dep_02.24.18.grd": {
+      "url": "https://apps.usgs.gov/shakemap_geodata/slabs/kur_slab2_dep_02.24.18.grd",
+      "sha256": "f1687973a509b8f817e179aa3c4f95864e11de5d9f5212c47c55038afd76240c"
+    },
+    "kur_slab2_unc_02.24.18.grd": {
+      "url": "https://apps.usgs.gov/shakemap_geodata/slabs/kur_slab2_unc_02.24.18.grd",
+      "sha256": "b6f448db8874f8822fa1c2e4c638596b123fbc0004478894b5a689f55a86128c"
+    }
+  },
+  "method": "GMT grdtrack -nn, nearest 0.05-degree node to frozen epicenter; normal-angle is arccos of absolute normal dot product, range 0 to 90 degrees. Slab2 is a pre-2025 independent tectonic geometry, not independent waveform validation. Single location, no area sampling. Uncertainty grid is depth uncertainty, not orientation uncertainty.",
+  "sample": [
+    {
+      "plane": "NP1",
+      "strike_deg": 39.255324664423,
+      "dip_deg": 67.37729639277006,
+      "slab_strike_deg": 211.352310181,
+      "slab_dip_deg": 15.5900602341,
+      "plane_normal_angle_deg": 82.8313156252833,
+      "input_longitude_deg": 160.2395,
+      "input_latitude_deg": 52.4948,
+      "nearest_grid_longitude_deg": 160.25,
+      "nearest_grid_latitude_deg": 52.5,
+      "slab_depth_km_positive": 22.4333992004,
+      "slab_depth_uncertainty_km": 15.0933132172
+    },
+    {
+      "plane": "NP2",
+      "strike_deg": 209.64077527951918,
+      "dip_deg": 22.911917010521297,
+      "slab_strike_deg": 211.352310181,
+      "slab_dip_deg": 15.5900602341,
+      "plane_normal_angle_deg": 7.342812739845159,
+      "input_longitude_deg": 160.2395,
+      "input_latitude_deg": 52.4948,
+      "nearest_grid_longitude_deg": 160.25,
+      "nearest_grid_latitude_deg": 52.5,
+      "slab_depth_km_positive": 22.4333992004,
+      "slab_depth_uncertainty_km": 15.0933132172
+    }
+  ]
+}
