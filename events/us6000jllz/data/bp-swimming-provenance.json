@@ -1,0 +1,32 @@
+{
+  "event_id": "us6000jllz",
+  "array": "NA",
+  "records": 152,
+  "frequency_Hz": [
+    0.5,
+    2.0
+  ],
+  "reference_window_s": 10.0,
+  "beam_definition": "BMFM_zero_extended_fixed_reference_delay_stack_Parseval_energy",
+  "reference_window_applied": true,
+  "reference_window_flag_controls_kernel": true,
+  "kernel_swimming_validation_status": "not_evaluated_by_kernel",
+  "max_delay_span_over_window": 2.008459877536518,
+  "max_delay_span_s": 20.08459877536518,
+  "saved_peak_source_time_definition": "reference_start + window_length/2 - bilinear_interpolate(mean_delay, native_peak)",
+  "retiming_scope": "after peak selection, not a physical-source-time full-field transformation",
+  "display_receipt_status": "corrected_saved_result_display_only_no_kernel_change",
+  "saved_result_sha256": "5f52457daaa19140921cf7c64e6ccc6fe2535c686985560818bf3b55f6efa66c",
+  "peak_csv_sha256": "ef1ce969685bf0d2b88f014b18f3c605c44b74da49c554ca0d083fad94d19a0a",
+  "limitations": [
+    "Fixed-reference mitigation does not establish complete swimming removal.",
+    "The new ideal nonstationary fixed-source test is a limited control; finite-source, noisy-path and empirical-aftershock validation have not been established."
+  ],
+  "reference": "https://doi.org/10.5047/eps.2012.05.010",
+  "displayed_peak_count_0_to_120_s": 117,
+  "displayed_peak_median_delay_span_s": 2.183180572,
+  "displayed_peak_maximum_delay_span_s": 5.406154005,
+  "grid_cells_with_delay_span_at_least_window": 4362,
+  "grid_cells_total": 10201,
+  "synthetic_test": "bp-swimming-synthetic.json"
+}

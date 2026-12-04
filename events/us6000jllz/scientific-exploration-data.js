@@ -1,67 +1,281 @@
 window.SCIENTIFIC_EXPLORATION = {
   "cutoff": "2023-02-06 01:17:34 UTC",
   "intro": {
-    "en": "Questions remain to be tested.",
-    "zh": "以下问题仍待验证。"
+    "en": "Four questions connect pre-earthquake knowledge with this event’s FM, BP and finite-fault products. Later papers are shown separately as comparisons.",
+    "zh": "四个问题结合震前认识与本事件的 FM、BP 和有限断层结果；震后论文单独用于对照。"
   },
   "reviewNote": {
-    "en": "Research question · not scored",
-    "zh": "研究问题 · 未评分"
+    "en": "Order is qualitative research prioritization, not a literature score or an external scientist review.",
+    "zh": "排序为定性研究优先级，并非文献统计得分或外部科学家评审。"
   },
   "criteria": [],
   "sources": [
     {
-      "id": "duman",
-      "title": "Duman & Emre (2013)",
-      "url": "https://doi.org/10.1144/SP372.14",
-      "journal": "Geological Society, London, Special Publications",
-      "date": "2013",
+      "id": "bulut2012",
+      "title": "Bulut et al. (2012)",
+      "url": "https://doi.org/10.1029/2011JB008966",
+      "journal": "JGR: Solid Earth",
+      "date": "2012",
       "phase": "pre",
-      "authors": "Duman & Emre"
+      "authors": "Bulut et al."
+    },
+    {
+      "id": "guvercin2022",
+      "title": "Güvercin et al. (2022)",
+      "url": "https://doi.org/10.1093/gji/ggac045",
+      "journal": "Geophysical Journal International",
+      "date": "2022",
+      "phase": "pre",
+      "authors": "Güvercin et al."
+    },
+    {
+      "id": "pousse2020",
+      "title": "Pousse-Beltran et al. (2020)",
+      "url": "https://doi.org/10.1029/2020GL088136",
+      "journal": "Geophysical Research Letters",
+      "date": "2020",
+      "phase": "pre",
+      "authors": "Pousse-Beltran et al."
+    },
+    {
+      "id": "xu2023",
+      "title": "Xu et al. (2023)",
+      "url": "https://www.nature.com/articles/s43247-023-01030-x",
+      "journal": "Communications Earth & Environment",
+      "date": "2023",
+      "phase": "post",
+      "authors": "Xu et al."
+    },
+    {
+      "id": "complex2023",
+      "title": "Liu et al. (2023)",
+      "url": "https://www.nature.com/articles/s41467-023-41404-5",
+      "journal": "Nature Communications",
+      "date": "2023",
+      "phase": "post",
+      "authors": "Liu et al."
+    },
+    {
+      "id": "vavra2025",
+      "title": "Vavra et al. (2025)",
+      "url": "https://www.nature.com/articles/s43247-024-01969-5",
+      "journal": "Communications Earth & Environment",
+      "date": "2025",
+      "phase": "post",
+      "authors": "Vavra et al."
+    },
+    {
+      "id": "pulse2023",
+      "title": "Čejka et al. (2023)",
+      "url": "https://www.nature.com/articles/s43247-023-01076-x",
+      "journal": "Communications Earth & Environment",
+      "date": "2023",
+      "phase": "post",
+      "authors": "Čejka et al."
     }
   ],
   "questions": [
     {
-      "id": "question1",
+      "id": "segments",
       "rank": 1,
       "category": {
         "en": "Rupture process",
         "zh": "破裂过程"
       },
       "title": {
-        "en": "Rupture transfer across a fault junction",
-        "zh": "支断层与主断层之间的破裂转接"
+        "en": "How did rupture cross the mapped fault segments?",
+        "zh": "破裂如何穿越已知断层分段？"
       },
       "finding": {
-        "en": "How does a branching fault influence rupture direction and speed? Xu et al. (2023) and Ren et al. (2024) address related questions using different data.",
-        "zh": "分段断层交汇如何影响破裂方向与速度？Xu 等（2023）与 Ren 等（2024）以不同资料研究了相关问题。"
+        "en": "The saved NP1 model is represented by one planar fault; NA back-projection provides time-dependent peaks on a separate scan grid. Their apparent distribution motivates testing curved and branching geometries.",
+        "zh": "现有 NP1 由单个平面表示；NA 反投影则给出独立扫描网格上的时间变化峰。两者的分布值得用弯曲和分支断层模型检验。"
       },
       "approach": {
-        "en": "Compare event-specific point-spread functions and leave-one-array BP with near-field seismic and geodetic data; compare single-plane and multi-segment inversions with shared held-out observations. These tests have not been run.",
-        "zh": "比较事件点扩散函数与删阵 BP，并联合近场地震与大地测量数据；用共同留出观测比较单断层面与多段断层反演。上述检验尚未运行。"
+        "en": "First priority: connect rupture propagation with the mapped segmented fault system. A useful extension is to compare a single plane with independently constrained multi-segment geometry.",
+        "zh": "首要问题是将破裂传播与已知断层分段联系起来；可进一步比较单平面与独立几何约束的多段模型。"
       },
       "hypotheses": {
-        "en": "To be tested.",
-        "zh": "待验证。"
+        "en": "Rupture continued across connected segments; it jumped between segments; or the apparent complexity reflects array resolution and a simplified model plane.",
+        "zh": "破裂沿相连段连续扩展；在断层段间跳跃；或表观复杂性主要来自阵列分辨率和单平面简化。"
       },
       "test": {
-        "en": "Compare event-specific point-spread functions and leave-one-array BP with near-field seismic and geodetic data; compare single-plane and multi-segment inversions with shared held-out observations. These tests have not been run.",
-        "zh": "比较事件点扩散函数与删阵 BP，并联合近场地震与大地测量数据；用共同留出观测比较单断层面与多段断层反演。上述检验尚未运行。"
+        "en": "Project all above-noise peaks onto mapped fault traces; compare NA and AK independently with synthetic point-spread and leave-one-array tests. Invert single-plane and segmented models against the same data, then evaluate withheld waveforms and surface displacement.",
+        "zh": "将超过噪声门的峰投影到已知断层，分别比较 NA 与 AK 并开展点扩散、删阵合成试验；用相同数据反演单平面和分段模型，再比较留出的波形与地表位移。"
       },
       "preSources": [
         {
-          "id": "duman",
+          "id": "guvercin2022",
           "match": {
-            "en": "Pre-event East Anatolian fault segmentation.",
-            "zh": "震前东安纳托利亚断层分段认识。"
+            "en": "Documents the segmentation and kinematics of the East Anatolian Fault before 2023.",
+            "zh": "总结 2023 年前东安纳托利亚断层的分段与运动学。"
           }
         }
       ],
-      "postSources": []
+      "postSources": [
+        {
+          "id": "complex2023",
+          "match": {
+            "en": "The published event study reports complex multi-fault rupture; the project has not yet tested that segmented geometry.",
+            "zh": "论文报告了本事件的多断层破裂；本项目尚未检验其分段几何。"
+          }
+        },
+        {
+          "id": "xu2023",
+          "match": {
+            "en": "Uses back-projection to investigate rupture across multiple segments.",
+            "zh": "使用反投影研究多断层段破裂。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "radiation",
+      "rank": 2,
+      "category": {
+        "en": "Rupture process",
+        "zh": "破裂过程"
+      },
+      "title": {
+        "en": "Where does high-frequency radiation occur relative to large slip?",
+        "zh": "高频辐射与大滑动区在何处重合或分离？"
+      },
+      "finding": {
+        "en": "Above-noise BP peaks can be compared with expanded NP1 slip. BP tracks high-frequency radiation while FF describes moment release; the two measurements do not have identical spatial or temporal resolution.",
+        "zh": "可比较超过噪声门的 BP 峰与扩域 NP1 滑动；BP 表征高频辐射，FF 表征矩释放，两者分辨率不同。"
+      },
+      "approach": {
+        "en": "High priority: distinguish a material-property contrast or segment transition from apparent separation caused by the observing geometry.",
+        "zh": "高优先级：区分真实介质或断层段变化与观测几何造成的表观分离。"
+      },
+      "hypotheses": {
+        "en": "High-frequency radiation is concentrated on the edges of high slip or segment transitions; it overlaps the slip patches; or offset and late peaks arise from array response and scattering.",
+        "zh": "高频辐射集中于大滑动边缘或断层段转换处；与大滑动区重合；或偏移及晚期峰来自阵列响应与散射。"
+      },
+      "test": {
+        "en": "Compare NA and AK independently across frequency bands and model realizations; predict array response for each FF source and quantify spatial uncertainty before interpreting offsets. Inspect late competing peaks without removing peaks that exceed their noise gate.",
+        "zh": "分阵列、分频带并结合多套 FF 模型比较；为每个 FF 源预测阵列响应并量化空间不确定度，再解释间距。晚期竞争峰继续展示超过噪声门的结果。"
+      },
+      "preSources": [
+        {
+          "id": "pousse2020",
+          "match": {
+            "en": "Shows heterogeneous 2020 Elazığ rupture along the same fault system.",
+            "zh": "展示同一断层系统 2020 年埃拉泽地震的非均匀破裂。"
+          }
+        }
+      ],
+      "postSources": [
+        {
+          "id": "xu2023",
+          "match": {
+            "en": "Independent multi-array BP study reports complex propagation; it is not a validation of this project’s own peaks.",
+            "zh": "独立多阵列 BP 研究报告复杂传播；这不等同于对本项目峰值的验证。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cycle",
+      "rank": 3,
+      "category": {
+        "en": "Earthquake cycle",
+        "zh": "地震周期"
+      },
+      "title": {
+        "en": "How did accumulated strain and fault segmentation shape the event?",
+        "zh": "长期应变积累与断层分段如何影响本次破裂？"
+      },
+      "finding": {
+        "en": "The event’s large magnitude and spatially extended FF model motivate comparison with pre-event strain accumulation and the historical sequence; this project has not yet calculated segment-wise slip deficit.",
+        "zh": "本事件震级较大且 FF 模型空间范围较广，值得与震前应变积累和历史地震序列比较；本项目尚未计算各段滑动亏损。"
+      },
+      "approach": {
+        "en": "High priority for earthquake-cycle interpretation: test segment-specific loading rather than assuming uniform recurrence.",
+        "zh": "地震周期的重要问题：检验各段加载差异，不预设均匀重复周期。"
+      },
+      "hypotheses": {
+        "en": "Slip scales with accumulated segment deficit; cascading transfers rupture beyond a single segment’s deficit; or historical-event and coupling uncertainties preclude a clear distinction.",
+        "zh": "同震滑动随各段累积亏损变化；级联破裂使部分断层段滑动超过本段亏损；或历史事件与耦合不确定度使两者难以区分。"
+      },
+      "test": {
+        "en": "Compile pre-event geodetic rates and dated paleoseismic intervals; propagate their uncertainties into segment-level deficit ranges. Compare independent slip models at matched spatial resolution, testing sensitivity to uncertain rupture assignments.",
+        "zh": "整理震前大地测量速率与古地震年代，将其不确定度传播到分段滑动亏损；统一分辨率比较多套独立滑动模型，测试历史破裂归属对结论的影响。"
+      },
+      "preSources": [
+        {
+          "id": "bulut2012",
+          "match": {
+            "en": "Documents regional slip rates and historical seismicity.",
+            "zh": "提供区域滑动速率与历史地震活动背景。"
+          }
+        },
+        {
+          "id": "guvercin2022",
+          "match": {
+            "en": "Analyzes segment-dependent seismicity and deformation before the event.",
+            "zh": "分析震前各断层段地震活动与变形差异。"
+          }
+        }
+      ],
+      "postSources": [
+        {
+          "id": "vavra2025",
+          "match": {
+            "en": "Compares published 2023 slip models with historical and geodetic deficits, finding coseismic slip equal to or greater than accumulated deficit.",
+            "zh": "结合历史资料、大地测量与发表滑动模型，发现同震滑动达到或超过累计滑动亏损。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "hazard",
+      "rank": 4,
+      "category": {
+        "en": "Earthquake hazard",
+        "zh": "地震风险"
+      },
+      "title": {
+        "en": "How did rupture geometry and directivity shape strong shaking?",
+        "zh": "破裂几何和方向性如何影响强地面运动？"
+      },
+      "finding": {
+        "en": "The NP1 finite-fault model gives an extended far-field rupture scenario; near-field ground-motion predictions and station-by-station validation are not yet included in this report.",
+        "zh": "NP1 有限断层给出远场破裂情景；本报告尚无近场地震动预测及逐站验证。"
+      },
+      "approach": {
+        "en": "Hazard priority: use a realistic rupture ensemble to separate source effects from path and site amplification.",
+        "zh": "风险研究方向：通过多种破裂情景区分震源方向性与传播路径、场地放大。"
+      },
+      "hypotheses": {
+        "en": "Forward rupture directivity amplifies long-period pulses; local site or basin response dominates; or both act together.",
+        "zh": "正向破裂方向性增强长周期脉冲；局地场地或盆地响应占主导；或二者共同作用。"
+      },
+      "test": {
+        "en": "Forward-model candidate rupture geometries with site and velocity-model ensembles; compare held-out strong-motion stations for pulse timing, orientation, peak velocity and spectral response. Evaluate source, path and site terms separately.",
+        "zh": "对候选破裂几何及多套速度、场地模型进行正演；用留出的强震台站比较脉冲时间、方向、峰值速度与反应谱，并分别评估震源、路径和场地效应。"
+      },
+      "preSources": [
+        {
+          "id": "guvercin2022",
+          "match": {
+            "en": "Provides the segmented regional geometry needed for rupture and hazard scenarios.",
+            "zh": "提供建立破裂与风险情景所需的区域断层分段背景。"
+          }
+        }
+      ],
+      "postSources": [
+        {
+          "id": "pulse2023",
+          "match": {
+            "en": "The later study analyzes long-period directivity pulses and strong-motion modeling for this earthquake.",
+            "zh": "震后研究分析了本事件长周期方向性脉冲和强地震动模拟。"
+          }
+        }
+      ]
     }
   ],
   "methodNote": {
-    "en": "The tests are proposals.",
-    "zh": "以上验证为研究建议。"
+    "en": "Questions are formulated using pre-event context and this event’s products; later publications are comparisons only. Priorities are qualitative. Proposed tests remain future work.",
+    "zh": "问题由震前背景和本事件结果提出，后续论文仅作对照；排序为定性判断，验证试验为后续工作。"
   }
 };
