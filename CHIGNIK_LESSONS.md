@@ -13,7 +13,7 @@ These lessons come from the Mw 8.2 Chignik event report. They are a guide for su
 
 - Compare BP and finite-fault migration in a shared geographic and along-strike coordinate system, and report the direction and spatial discrepancies. BP high-frequency peaks and FF slip or moment rate are different observables; their time axes and spatial resolution also differ.
 - Show BP peaks on the principal map only over the displayed working time range, and identify the range explicitly. Preserve the full late-time scans in the expandable diagnostic instead of suppressing above-noise peaks based only on competing spatial maxima.
-- Define any displayed duration. In the Chignik working model, 95% and 99% of the cumulative moment occur at 95.9 and 119.5 s; the report marks t99 ≈ 120 s. Published source durations can use different data and definitions and should not be equated automatically.
+- Define any displayed duration. In the Chignik Agent working model, 95% and 99% of the cumulative moment occur at 95.9 and 119.5 s; the report marks t99 ≈ 120 s. The joint GNSS model has its own t99 ≈ 127 s, which sets the display range of its map. Published source durations can use different data and definitions and should not be equated automatically.
 - Contrast both direction and slip amplitude with published models. For example, Chignik's working-model peak slip is 3.69 m, whereas Ye et al. report approximately 12.9 m using different observations and constraints. Agreement in propagation direction does not imply agreement in slip amplitude.
 
 ## Late peaks and possible reflections
