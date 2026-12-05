@@ -101,6 +101,8 @@ def check_science(path):
         label=qid if nonempty(qid) else str(i)
         for key in ('category','title','finding','approach','hypotheses','test'):
             if not bilingual(q.get(key)):errors.append(f'D question {label}: {key} requires English and Chinese text')
+        if 'background' in q and not bilingual(q['background']):
+            errors.append(f'D question {label}: background requires English and Chinese text')
         for key,phase in (('preSources','pre'),('postSources','post')):
             entries=q.get(key)
             if not isinstance(entries,list):errors.append(f'D question {label}: {key} must be a list');continue

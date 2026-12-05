@@ -129,6 +129,10 @@ window.SCIENTIFIC_EXPLORATION = {
         "surface",
         "antoine2025"
       ],
+      "background": {
+        "en": "Before 2025, the Sagaing Fault was known as a major right-lateral plate-boundary fault. Historical accounts include the 1839 Mandalay-area earthquake and later large earthquakes on other sections; their precise rupture extents and segment boundaries are uncertain.",
+        "zh": "震前资料已将实皆断层识别为重要的右旋走滑板块边界；历史记录包括 1839 年曼德勒附近地震及其他断层段的后续大地震，但各次破裂的准确范围和分段边界仍不确定。"
+      },
       "researchHighlights": [
         {
           "sourceId": "surface",
@@ -190,6 +194,10 @@ window.SCIENTIFIC_EXPLORATION = {
         "ulrich2026",
         "lindsey2025"
       ],
+      "background": {
+        "en": "Pre-event mapping described a long right-lateral fault system whose trace is broadly continuous but contains changes in orientation and local structural complexity. The surface trace alone does not determine geometry at depth.",
+        "zh": "震前构造制图显示实皆断层总体连续，但局部走向存在变化和构造复杂性；地表迹线本身不能确定断层深部几何。"
+      },
       "researchHighlights": [
         {
           "sourceId": "ulrich2026",
@@ -262,6 +270,10 @@ window.SCIENTIFIC_EXPLORATION = {
         "wei2025",
         "surface"
       ],
+      "background": {
+        "en": "Before this event, the right-lateral Sagaing system and its large-earthquake potential were recognized from geology and historical seismicity. Those observations did not determine where this event would radiate high-frequency energy or how it would relate to slip.",
+        "zh": "震前地质与历史地震资料已认识到实皆右旋断层系统及其大地震潜势，但这些资料不能事先确定本次地震的高频辐射位置及其与滑动的关系。"
+      },
       "researchHighlights": [
         {
           "sourceId": "ulrich2026",
@@ -332,6 +344,10 @@ window.SCIENTIFIC_EXPLORATION = {
         "surface",
         "lindsey2025"
       ],
+      "background": {
+        "en": "Pre-event fault mapping and offset geomorphic markers established long-term right-lateral motion. Such cumulative offsets and spatial reference choices differ from a single event’s coseismic satellite displacement.",
+        "zh": "震前断层制图和错动地貌标志揭示了长期右旋运动；这种累计错动及其空间参考，与一次地震的卫星同震位移并不相同。"
+      },
       "researchHighlights": [
         {
           "sourceId": "lindsey2025",
@@ -349,6 +365,10 @@ window.SCIENTIFIC_EXPLORATION = {
     {
       "id": "pulse",
       "rank": 5,
+      "background": {
+        "en": "Before 2025, geological and geodetic studies established long-term right-lateral motion on the Sagaing system. Long-term fault motion does not by itself resolve either the local slip history or the duration of a future earthquake.",
+        "zh": "震前地质与大地测量研究已确认实皆断层系统的长期右旋运动；长期运动本身既不能解析未来地震的单点滑动历程，也不能确定全事件持续时间。"
+      },
       "category": {
         "en": "Local slip and event duration",
         "zh": "局部滑动与事件持续时间"

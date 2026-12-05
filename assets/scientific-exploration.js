@@ -100,6 +100,12 @@
     const result = scoreDetails(question);
     if (result.complete) top.append(node('span', 'sx-total', `${t('Provisional score', '初评')} ${result.total}/${result.maximum}`));
     content.append(top);
+    const background = local(question.background);
+    if (background) {
+      const p = node('p', 'sx-background');
+      p.append(node('strong', '', t('Pre-event context', '震前背景')), document.createTextNode(background));
+      content.append(p);
+    }
     addText(content, 'h4', 'sx-question-title', question.title);
     addText(content, 'p', 'sx-finding', question.finding);
     const plan = local(question.approach);

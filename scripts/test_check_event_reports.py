@@ -29,6 +29,14 @@ class ReportGateTests(unittest.TestCase):
             chunks.append(f'<section id="{sid}"{css}>{body}</section>')
         (self.pub/name).write_text(f'<html lang="{lang}"><head><script src="scientific-exploration-data.js"></script><script src="../../assets/scientific-exploration.js"></script></head><body>'+''.join(chunks)+'</body></html>')
     def test_complete(self):self.assertEqual(gate.check_event(self.root,'sample'),[])
+    def test_optional_background_requires_both_languages(self):
+        self.data['questions'][0]['background']={'en':'pre-event context','zh':'震前背景'};self.write_data()
+        self.assertEqual(gate.check_event(self.root,'sample'),[])
+        for language in ('en','zh'):
+            with self.subTest(language=language):
+                old=self.data['questions'][0]['background'].pop(language);self.write_data()
+                self.assertTrue(any('background requires English and Chinese' in x for x in gate.check_event(self.root,'sample')))
+                self.data['questions'][0]['background'][language]=old
     def valid_highlight(self):
         self.data['sources'].append({'id':'post','title':'Post-event study','url':'https://example.org/post','phase':'post'})
         self.data['questions'][0]['researchHighlights']=[{'sourceId':'post','finding':{'en':'finding','zh':'发现'},'learning':{'en':'learning','zh':'启示'}}]
