@@ -8,7 +8,7 @@
 
 本报告用长周期W-phase、高频反投影和双节面有限断层模型分析目录Mww 7.4的拉特群岛地震。保留的ZR主机制为Mw 7.367；更接近机构参考解的ZRT仍为条件备选，实际断层面和完整破裂路径尚未分辨。
 
-> **当前进展**: 已有FM、三个基线阵列的BP诊断和六个原生FF结果；所有FF科学发布仍为HELD。本例尚无合格事件匹配近场联合反演。本版运行保存证据的绘图与网页生成，没有新增反演。
+> **当前进展**: 用地理图及实际波形展示保存的FM、基线／补站BP和六个原生FF。本版恢复3月序列、取消按FF时刻裁剪BP，并区分campaign与此前单事件海报分支。FF科学发布仍为HELD，尚无事件匹配近场联合反演。
 
 ## 自动远场分析
 
@@ -60,11 +60,13 @@
 
 噪声超限与定位质量分别检验；定位门要求正对比、30公里外竞争峰比足够且非时空边界峰。NA较强相干不等于定位稳定。依峰位置走时修正得到不均匀的源窗中心估计，尚不能据此确定物理停止时刻或破裂速度。
 
-![图3 上：源窗中心估计0–120秒的全部峰以灰色保留，双门通过峰着色；共同局部坐标采用球面近似，仅作展示，星号为目录震中。下：每阵列全部481个参考窗按不均匀源时估计绘点，未连成轨迹。检出信号不等于定位可靠。](figures/bp-array-diagnostics.png)
+**此前为什么显得过早结束。**旧综合地图用FF t99=48.40秒选择BP时刻，这是不应存在的显示依赖。另一原因是后段峰即使超噪也常未通过定位门。在源窗中心(50,120\]秒内，AU／EU／NA仍有73／72／79个峰，其中71／72／79个超噪，双门均为零。图和完整扫描保留这些峰；彩点稀少或FF t99均不能确定停止时刻。
 
-***图3。**上：源窗中心估计0–120秒的全部峰以灰色保留，双门通过峰着色；共同局部坐标采用球面近似，仅作展示，星号为目录震中。下：每阵列全部481个参考窗按不均匀源时估计绘点，未连成轨迹。检出信号不等于定位可靠。*
+![基线AU69／EU380／NA107：地理图和时间—距离图在完整±5°搜索域中保留源窗中心估计0–120秒的全部峰。距离为目录震中到峰的WGS84测地线向保留ZR NP1走向55](figures/bp-A-baseline-geographic-time-distance-v2.png)
 
-[全部基线峰与门标记 · CSV](data/bp-all-frames.csv) · [实际设置与计数 · JSON](data/bp-processing-summary.json) · [BP诊断 · PDF](figures/bp-array-diagnostics.pdf)
+*基线AU69／EU380／NA107：地理图和时间—距离图在完整±5°搜索域中保留源窗中心估计0–120秒的全部峰。距离为目录震中到峰的WGS84测地线向保留ZR NP1走向55.229°投影，东北为正；只是候选坐标，未识别物理断层面。灰点低于噪声，空心点超噪但定位未通过，彩点为诊断双门通过；不按FF时刻裁剪。*
+
+[全部基线峰与门标记 · CSV](data/bp-all-frames.csv) · [实际设置与计数 · JSON](data/bp-processing-summary.json) · [BP诊断 · PDF](figures/bp-array-diagnostics.pdf) · [基线／补站全部1,924帧、双时标和坐标](data/bp-all-frames-v2.csv) · [完整0–480秒原生参考扫描](figures/bp-full-reference-0-480-v2.pdf) · [时标、投影、选择和门槛审计](data/BP_CORRECTION_SUMMARY.json)
 
 | 阵列 | 记录  | 超过噪声 | 双门通过 |
 | -- | --- | ---- | ---- |
@@ -88,6 +90,18 @@
 
 [全部保存对齐计数与定义](data/bp-alignment-summary.json) · [AU：全部初始行及八阶段](figures/bp-AU-alignment-all-steps.pdf) · [EU：全部初始行及八阶段](figures/bp-EU-alignment-all-steps.pdf) · [NA：全部初始行及八阶段](figures/bp-NA-alignment-all-steps.pdf) · [AU：逐记录决定](data/bp-alignment/AU_all_record_stage_metrics.csv) · [EU：逐记录决定](data/bp-alignment/EU_all_record_stage_metrics.csv) · [NA：逐记录决定](data/bp-alignment/NA_all_record_stage_metrics.csv)
 
+完整扫描、阵列地理与原诊断图
+
+![保留每个原生参考帧，包括弱峰与拒绝峰；最后通过的符号不是物理破裂结束。](figures/bp-full-reference-0-480-v2.png)
+
+*保留每个原生参考帧，包括弱峰与拒绝峰；最后通过的符号不是物理破裂结束。*
+
+![实际消费阵列台站；NA补站同时改变成员与对齐。](figures/bp-actual-array-geometry-v2.png)
+
+*实际消费阵列台站；NA补站同时改变成员与对齐。*
+
+[归档基线局部坐标／功率诊断图](figures/bp-array-diagnostics.pdf)
+
 ## 有限断层模型
 
 由保留ZR源实际准备并计算两个自动控制有限断层（FF）模型。每个模型消费149条远震记录：45条P、28条SH、49条Rayleigh、27条Love；没有使用GNSS、InSAR LOS或强震动。两面均为种子−7，尚未唯一选择断层面。
@@ -96,9 +110,17 @@
 
 > **发布状态**: 条件计算完成；科学发布HELD。两个自动模型在诊断模式下保留生产来源未知和准入失败记录；输出数组复核通过。来源证据缺失本身不证明数值错误。
 
+![自动ZR原生NP1／NP2地理投影与实际FF台站覆盖。单元边界由保存的中心点源几何得到，未人为增加图上宽度；自动与条件地图共用滑动色标。NP1接近直立，投影较窄不表示缺失滑动。](figures/automatic_ZR_GEOGRAPHIC_FOOTPRINTS.png)
+
+*自动ZR原生NP1／NP2地理投影与实际FF台站覆盖。单元边界由保存的中心点源几何得到，未人为增加图上宽度；自动与条件地图共用滑动色标。NP1接近直立，投影较窄不表示缺失滑动。*
+
 ![图4 实际自动ZR的NP1／NP2、种子−7，共用滑动色标。按声明的不对称余弦和子断层box约定重构保存单元的源时间函数。t95／t99为模型矩分位数，不是实测破裂结束。](figures/AUTOMATIC_ZR_TWO_PLANES_SLIP_STF.png)
 
 ***图4。**实际自动ZR的NP1／NP2、种子−7，共用滑动色标。按声明的不对称余弦和子断层box约定重构保存单元的源时间函数。t95／t99为模型矩分位数，不是实测破裂结束。*
+
+![自动ZR NP1：按固定90°方位扇区选择P、SH、Rayleigh和Love示例，不按拟合优劣。原生观测与合成在每对中共用实际幅值尺度并保留时标；未另作增益、时移、归一化或极性拟合。保留原生幅值单位，本轮未独立重建其绝对标定。](figures/automatic_ZR_NP1_REPRESENTATIVE_WAVEFORMS.png)
+
+*自动ZR NP1：按固定90°方位扇区选择P、SH、Rayleigh和Love示例，不按拟合优劣。原生观测与合成在每对中共用实际幅值尺度并保留时标；未另作增益、时移、归一化或极性拟合。保留原生幅值单位，本轮未独立重建其绝对标定。*
 
 [全部六个原生模型与几何](data/ff-six-runs.json) · [自动NP1模型](data/ff/automatic_ZR_NP1_seed-7/Solucion.txt) · [自动NP2模型](data/ff/automatic_ZR_NP2_seed-7/Solucion.txt)
 
@@ -111,6 +133,10 @@
 
 全部分数是未改原生时间窗上的训练诊断。CC为去均值相关；NRMSE=‖合成−观测‖₂／‖观测‖₂，越小越好，零预测基准为1；幅值比为‖合成‖₂／‖观测‖₂。面波相关高于体波，体波幅值偏小。这些指标不是原生小波目标函数或留出准确度。
 
+![自动ZR NP2：按固定90°方位扇区选择P、SH、Rayleigh和Love示例，不按拟合优劣。原生观测与合成在每对中共用实际幅值尺度并保留时标；未另作增益、时移、归一化或极性拟合。保留原生幅值单位，本轮未独立重建其绝对标定。](figures/automatic_ZR_NP2_REPRESENTATIVE_WAVEFORMS.png)
+
+*自动ZR NP2：按固定90°方位扇区选择P、SH、Rayleigh和Love示例，不按拟合优劣。原生观测与合成在每对中共用实际幅值尺度并保留时标；未另作增益、时移、归一化或极性拟合。保留原生幅值单位，本轮未独立重建其绝对标定。*
+
 ![图5 两个自动节面的全记录分波型指标。保留计数及幅值比，不用逐条归一化隐藏幅值差；节面间仍有取舍。](figures/AUTOMATIC_ZR_FIT_COMPARISON.png)
 
 ***图5。**两个自动节面的全记录分波型指标。保留计数及幅值比，不用逐条归一化隐藏幅值差；节面间仍有取舍。*
@@ -119,13 +145,17 @@
 
 ## BP–FF 综合
 
-综合图将自动ZR的NP1示例与未改变的三个阵列BP峰叠加，用于时空相容性观察，并非任一模型的独立验证。上节仍并列保留两个自动节面。
+上方BP与FF地理图保留各自原点及几何。此处按明确区分的时标比较低频FF矩率与高频BP检出；FF t99只标注模型矩分位。旧的按FF截取BP地图已被替代，不删观测来让两者持续时间一致。
 
-![图6 归档自动ZR NP1综合图。地图只画该模型t99=48](figures/rat_bp_ff_A.webp)
+![实际自动ZR NP1投影与基线BP峰在地理及走向—距离图中采用相同、明确的0–120秒源窗中心显示区间。保留全部弱峰及拒绝峰，不按FF矩分位选择点；表观重叠只是条件相容，非独立定位验证。](figures/automatic_ZR_BP_FF_FULL_WINDOW_SYNTHESIS.png)
 
-***图6。**归档自动ZR NP1综合图。地图只画该模型t99=48.40秒之前的超噪声BP峰；右图保留120秒内超噪声峰并淡化低定位质量点。该显示截断不能证明BP结束；双门结果及全扫描见图3与CSV。*
+*实际自动ZR NP1投影与基线BP峰在地理及走向—距离图中采用相同、明确的0–120秒源窗中心显示区间。保留全部弱峰及拒绝峰，不按FF矩分位选择点；表观重叠只是条件相容，非独立定位验证。*
 
-[归档综合图时间定义](data/ff-time-quantiles.json) · [未截断基线BP帧](data/bp-all-frames.csv)
+![保存的自动ZR矩率与全部基线BP源窗中心峰，显示至120秒；物理量及尺度各自独立，未平移时标或另拟合幅值。](figures/ff-bp-separate-clocks-v2.png)
+
+*保存的自动ZR矩率与全部基线BP源窗中心峰，显示至120秒；物理量及尺度各自独立，未平移时标或另拟合幅值。*
+
+[独立时标对照 · PDF](figures/ff-bp-separate-clocks-v2.pdf) · [未截断BP证据](data/bp-all-frames-v2.csv)
 
 ## Agent 引导修正
 
@@ -141,9 +171,15 @@ Agent复核检验机制敏感性、阵列几何及震源相关的有限断层备
 
 **区域背景。**目录深度与质心深度不同；震前阿留申大地测量背景可用于提出候选几何，不能直接确定本次物理断层面。点源机制与空间弥散BP峰不能替代近场断层证据。
 
+**已执行改善及边界。**补站NA127在(50,120\]秒有69个峰，全部超出该阵列噪声阈值，其中56.92秒一帧通过双门。其余后段定位失败包括相对响应弱和宽竞争峰。各阵列阈值及共享对齐尚不提供独立多方向确认；此campaign控制不能标成此前所有阿拉斯加分支的最新结果。
+
 ![图7 已保存完整重搜源T权重诊断。左为重搜源留出Z/R误差，右为300次固定源随机删站转角的95分位；这是条件敏感性而非置信区间，最终选择权重零。](figures/fm_weight_search.png)
 
 ***图7。**已保存完整重搜源T权重诊断。左为重搜源留出Z/R误差，右为300次固定源随机删站转角的95分位；这是条件敏感性而非置信区间，最终选择权重零。*
+
+![实际campaign NA107→127实验，使用相同显示坐标和0–120秒源窗中心区间；双门帧从0增至11，其中一帧为56](figures/bp-B-na-expansion-geographic-time-distance-v2.png)
+
+*实际campaign NA107→127实验，使用相同显示坐标和0–120秒源窗中心区间；双门帧从0增至11，其中一帧为56.92秒。成员和对齐同时改变；既非纯加站效应，也非后段破裂的独立确认。*
 
 [五种权重与选定张量](data/fm-weight-search.json) · [覆盖、杠杆与标记](data/fm-quality.json)
 
@@ -155,19 +191,43 @@ Agent复核检验机制敏感性、阵列几何及震源相关的有限断层备
 
 ### 第二层：发表研究与人工反馈
 
+**本轮落实的研究者反馈。**2026年12月4日，研究者指出本页与堪察加等大震页面差距、BP时间显示过短及遗漏邻近群震问题。对照发现已有证据未入页、跨模块时间掩码和分支／背景交接缺失。本版补回BP／FF地理图、实际FF波形示例、完整声明的BP显示区间及具体3月—11月问题；这是报告与证据修正，并非新反演或最终源面验收。
+
+**网页为什么还显得流程倒退。**此前单事件海报链使用AU83／EU438／NA584（1,105条）、0.5–1 Hz／10秒成像，并有后续物理时标／负参考时补算。campaign使用AU69／EU380／NA107、0.5–2 Hz／10秒及不同的噪声／定位门。v1网页遗漏前一条链，属于证据交接不完整，不能解释为已科学否决那些实验。下方恢复的v16图保留至120秒的全部显示后段峰；其基本QC不是实测噪声显著性。两链不静默替换，也不按站数判定优劣。
+
+**此前Agent实验实际学到什么。**固定EU438／NA584／AU83输入后，将成像频带提高至1–2 Hz虽缩窄理想点源响应，却使三个阵列的真实数据相干分数中位数均降低，AU删站子集敏感性还变差，因此仍保留0.5–1 Hz／10秒和实际负参考时补算。八方向理想运动源可恢复方向，真实迁移仍未分辨。仅有4个独立10秒P前噪声块，故此链没有经验噪声通过结论；此前0–40秒只是分析区间，不是破裂终止估计。
+
 **人工引导对照。**此前同站ZRT备选使用77条记录、Mw 7.409，相对USGS／Quick GCMT转角4.71°／4.65°。此前等站点共同ZR预测收益仅1.50%，后续权重检验又因稳定性拒绝全权重T。仅球图更像不足以替换ZR；本快照证据尚未建立本事件经同行评审破裂研究的独立核验。
 
 保存的四个ZRT下游FF覆盖两个节面与−7／−29两个种子，标量Mw约7.404。工程准入通过，科学发布仍为HELD。直接检查实际消费的原生文件发现，六次运行的体波／面波观测哈希相同、波形元数据一致，修正了旧报告笼统的时间窗不匹配提醒。但几何、单元间距和矩先验仍不同，不能将其视为仅改变几何或T权重的单因素试验；种子变化不是置信区间。
+
+**恢复具体科学线索。**AEC已在2026年3月11日记述11月震源以西的3月序列，最大事件为3月4日M6.4（us7000s211／aka2026eleqqg），比11月30日UTC M7.4早270.38天，约9个月。图中USGS的3月M≥4区域查询得到47条；这是明确定义的筛选，并非群震成员判定算法。
+
+**本轮新核查的来源分歧。**同一3月M6.4的USGS首选震源为52.3258°N、176.3707°E、10千米，AK震源为51.741°N、175.829°E、40千米，水平相差约74.8千米，两者深度均人工指定。因此与冻结11月震中的距离约81.6或90.9千米；这是目录震中距离，并非已测绘破裂间距。
+
+**当前可支持的解释。**区域块体旋转是值得检验的假说，尚非已证明的3月→11月因果链。两个图示窗口震级阈值和空间筛选不同，中间月份未取样；1965年俯冲巨震与2026年走滑序列不能直接视为同一破裂系统。
 
 ![图8 条件ZRT完整张量与机构参考；这是备选，不是保留的自动主解。](figures/mechanisms-zrt.webp)
 
 ***图8。**条件ZRT完整张量与机构参考；这是备选，不是保留的自动主解。*
 
-![图9 条件ZRT NP1、原生B分支、种子−7；保留全部早期基线BP帧，实心彩点同时通过噪声和定位门。FF矩率与BP相干是不同物理量，未扭曲时标使其一致；原生B目录名不定义报告B层。](figures/zrt-dual-gate-synthesis.png)
+![恢复v16海报分支：AU83／EU438／NA584、0](figures/bp-B2-poster-v16-geographic-time-distance-v2.png)
 
-***图9。**条件ZRT NP1、原生B分支、种子−7；保留全部早期基线BP帧，实心彩点同时通过噪声和定位门。FF矩率与BP相干是不同物理量，未扭曲时标使其一致；原生B目录名不定义报告B层。*
+*恢复v16海报分支：AU83／EU438／NA584、0.5–1 Hz／10秒，保留原生峰与修正后的实际保留站物理均值时标。0–120秒显示不依赖FF持续时间，全部653个原生参考帧可下载。空心彩点只表示归档基本QC，非经验噪声或科学通过；候选轴57.84°东北为正，未据此选择断层面。*
 
-[条件ZRT张量与决定](data/fm-alternative-selection.json) · [六次运行对照 · CSV](data/ff-six-runs.csv) · [完整BP扫描与ZRT示例 · PDF](data/bp-zrt-full-scan.pdf)
+![条件ZRT NP1／NP2使用各自保存几何，滑动色标与自动地图相同；未据此选择物理断层面。](figures/conditional_ZRT_GEOGRAPHIC_FOOTPRINTS.png)
+
+*条件ZRT NP1／NP2使用各自保存几何，滑动色标与自动地图相同；未据此选择物理断层面。*
+
+![保存目录背景及同一3月M6](figures/science_swarm_map_en.png)
+
+*保存目录背景及同一3月M6.4的两个震源。青色为3月M≥4区域选取，橙色为11月震后48小时M≥2.5时空选取；虚线连接表示震源分歧，并非迁移路径。计数与阈值不同，未据此判断因果成员。*
+
+![两个冻结窗口的UTC震级—时间图。两窗间隔不是已监测的静默期；270](figures/science_swarm_timeline_en.png)
+
+*两个冻结窗口的UTC震级—时间图。两窗间隔不是已监测的静默期；270.38天仅为标注的两个最大事件的时间差。*
+
+[条件ZRT张量与决定](data/fm-alternative-selection.json) · [六次运行对照 · CSV](data/ff-six-runs.csv) · [完整BP扫描与ZRT示例 · PDF](data/bp-zrt-full-scan.pdf) · [筛选、距离与时间定义](data/context_metrics.json) · [全部筛选目录事件](data/context_selected_events.csv) · [具名震前／震后来源](data/context_sources.json) · [3月M6.4完整震源产品快照](data/us7000s211_detail_20261204.geojson) · [区域背景地图 · 中文PDF](figures/science_swarm_map_zh.pdf) · [序列时间图 · 中文PDF](figures/science_swarm_timeline_zh.pdf) · [本轮相同目录查询复核](data/march_catalogue_reverification.json) · [海报／campaign分支核实谱系](data/version-lineage.json) · [恢复海报BP全部653帧](data/bp-poster-v16-all-frames.csv)
 
 备选台站拟合与双面FF模型
 
@@ -181,6 +241,16 @@ Agent复核检验机制敏感性、阵列几何及震源相关的有限断层备
 
 [ZRT NP1种子-7模型](data/ff/conditional_ZRT_NP1_seed-7/Solucion.txt) · [ZRT NP1种子-29模型](data/ff/conditional_ZRT_NP1_seed-29/Solucion.txt) · [ZRT NP2种子-7模型](data/ff/conditional_ZRT_NP2_seed-7/Solucion.txt) · [ZRT NP2种子-29模型](data/ff/conditional_ZRT_NP2_seed-29/Solucion.txt) · [ZRT FM完整训练波形](data/fm-zrt-legacy_training_ALL_WAVEFORMS.pdf)
 
+此前海报FF：另一条条件实验
+
+此前展示的NP1\_B60模型为Mw7.3275、153条／54站、25×12单元，其实验FM为85条／61站（Mw7.3245），不是campaign FM54条／36站或FF149条／52站。两套FF只共享39站；原上游许可未通过，未授予科学发布。东北面用于方向探索，其原生波形误差仍比竞争NP2\_B40高20.12%，不能称唯一优选物理面。
+
+![此前保存的NP1\_B60滑动／STF，保留原尺度与震源时标；它是不同的早先模型，并非第七个本轮campaign新反演。](figures/poster-v15-NP1-B60-slip-moment-rate.png)
+
+*此前保存的NP1\_B60滑动／STF，保留原尺度与震源时标；它是不同的早先模型，并非第七个本轮campaign新反演。*
+
+[此前原生模型](data/poster-v15-NP1-B60-Solucion.txt) · [此前153对波形](data/poster-v15-NP1-B60-all-waveforms.pdf)
+
 ## 近场联合反演
 
 <span class="empty-mark" aria-hidden="true">—</span>
@@ -191,9 +261,35 @@ Agent复核检验机制敏感性、阵列几何及震源相关的有限断层备
 
 ## D · 科学探索
 
-根据实际未分辨项提出三个可检验问题；它们是研究建议，不是已完成发现。
+恢复具体的震前序列科学问题。已完成目录对比和来源核查；重定位、应力转移及因果检验仍为待开展研究。
 
-### 1\. 破裂发生在哪个节面？
+### 1\. 3月群震与11月M7.4是否共享块体边界，或存在相互作用？
+
+**当前证据:** 真实3月序列比11月事件早约270天，目录震中相距约82–91千米。区域解释提示相似左旋运动，但3月震源差异仍妨碍唯一几何联系。
+
+**竞争解释:** H1：不同断层共同响应区域书架式变形；H2：3月滑动或间期无震变形改变11月受体应力；H3：表观邻近仅为无诊断力的背景活动。
+
+**方法:** 先核对US／AK震相，并在统一速度模型下对两个序列联合重定位、保留不确定性，再比较机制、剖面和独立断层迹线。
+
+**检验／状态:** 重定位须对目录／速度模型选择稳健；在固定震源与受体备选及其不确定性后再计算库仑应力，并以完备、同阈值目录对比背景模拟。另寻独立GNSS或海底观测检验无震运动。尚未运行；应力符号为正也不能独自证明触发。
+
+**震前背景:** [A Mysterious Earthquake Sequence Near Buldir Island](https://earthquake.alaska.edu/mysterious-earthquake-sequence-near-buldir-island); [The origin of summit basins of the Aleutian Ridge: Implications for block rotation of an arc massif](https://doi.org/10.1029/TC007i002p00327); [USGS ComCat M6.4, us7000s211 · all origin products](https://earthquake.usgs.gov/earthquakes/eventpage/us7000s211/executive)
+
+**震后证据:** [The Magnitude 7.4 Aleutian Earthquake: Tsunami Warning, Tectonics, and What Comes Next](https://earthquake.alaska.edu/magnitude-74-aleutian-earthquake-tsunami-warning-tectonics-and-what-comes-next)
+
+### 2\. 同一3月M6.4的US与AK震源为何相差约75千米？
+
+**当前证据:** ComCat别名明确关联同一事件，但位置与指定深度差异明显；差异的真实成因尚未查明。
+
+**竞争解释:** 台网几何、震相关联、速度结构或深度—震中权衡可能不同，尚未逐一证实。
+
+**方法:** 比较贡献震相、台站方位、走时残差、深度约束与速度模型，不默默选某一目录为真。
+
+**检验／状态:** 获取公开震相产品，执行同站／同模型控制，并将备选传播至块体和应力检验；尚未运行。
+
+**震前背景:** [USGS ComCat M6.4, us7000s211 · all origin products](https://earthquake.usgs.gov/earthquakes/eventpage/us7000s211/executive)
+
+### 3\. 破裂发生在哪个节面？
 
 **当前证据:** 两个自动FF节面都能解释部分训练波场，尚无独立近场确认。
 
@@ -203,7 +299,9 @@ Agent复核检验机制敏感性、阵列几何及震源相关的有限断层备
 
 **检验／状态:** 新观测前冻结数据角色与先验，以留出预测而非球图相似度检验；尚未运行。
 
-### 2\. 后段相干强、定位差的BP能量来自什么？
+**震前背景:** [Aleutian geodesy (2008)](https://doi.org/10.1029/2007JB005136)
+
+### 4\. 后段相干强、定位差的BP能量来自什么？
 
 **当前证据:** 原NA阵列459帧超噪、零帧通过定位门，补站部分改变结果。
 
@@ -213,7 +311,7 @@ Agent复核检验机制敏感性、阵列几何及震源相关的有限断层备
 
 **检验／状态:** 使用独立源位置及不变噪声算子；确定迁移速度或结束前须稳定校准源时，尚为建议。
 
-### 3\. 本次震源与拉特群岛历史破裂几何有何关系？
+### 5\. 本次震源与拉特群岛历史破裂几何有何关系？
 
 **当前证据:** 现有条件点源和单平面模型尚不能确定空间及应力关系。
 
@@ -223,6 +321,8 @@ Agent复核检验机制敏感性、阵列几何及震源相关的有限断层备
 
 **检验／状态:** 要求三维几何一致且对多个历史模型稳健；此处未作因果判断。
 
+**震前背景:** [Aleutian geodesy (2008)](https://doi.org/10.1029/2007JB005136)
+
 ## 参考与数据
 
 ### 外部参考
@@ -230,9 +330,14 @@ Agent复核检验机制敏感性、阵列几何及震源相关的有限断层备
   - [USGS事件与产品](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5/executive)
   - [Quick GCMT目录](https://www.globalcmt.org/quick.html)
   - [Cross与Freymueller：区域背景（2008）](https://doi.org/10.1029/2007JB005136)
+  - [A Mysterious Earthquake Sequence Near Buldir Island](https://earthquake.alaska.edu/mysterious-earthquake-sequence-near-buldir-island)
+  - [The Magnitude 7.4 Aleutian Earthquake: Tsunami Warning, Tectonics, and What Comes Next](https://earthquake.alaska.edu/magnitude-74-aleutian-earthquake-tsunami-warning-tectonics-and-what-comes-next)
+  - [The origin of summit basins of the Aleutian Ridge: Implications for block rotation of an arc massif](https://doi.org/10.1029/TC007i002p00327)
+  - [USGS ComCat M6.4, us7000s211 · all origin products](https://earthquake.usgs.gov/earthquakes/eventpage/us7000s211/executive)
 
 ### 模型与数据下载
 
+  - [科学展示防回退检查](data/scientific-presentation-check.json) / [序列背景与震源不确定性](data/context_metrics.json)
   - [冻结机构快照](data/official-reference-snapshot.json) / [主FM与决定](data/fm-primary-selection.json)
   - [当前T权重检验](data/fm-weight-search.json) / [当前FM质量](data/fm-quality.json)
   - [全部BP帧](data/bp-all-frames.csv) / [BP实际设置](data/bp-processing-summary.json)
@@ -244,4 +349,4 @@ Agent复核检验机制敏感性、阵列几何及震源相关的有限断层备
 
 波形和原生模型均为保存计算。两个自动ZR与四个条件ZRT是不同方案，不是六个独立地震。全部科学发布仍为HELD；工程准入通过不等于物理验收。此前独立阿拉斯加Mw约7.32的全GF实验使用不同队列／震源，不是本报告保留主解。图件保留原物理尺度，另有说明除外；渲染与链接通过不构成科学有效性证明。
 
-结果快照: 2026-12-04 · GitHub-format v1 · 事件 ID: us6000uee5
+结果快照: 2026-12-04 · Scientific presentation v2 · 事件 ID: us6000uee5

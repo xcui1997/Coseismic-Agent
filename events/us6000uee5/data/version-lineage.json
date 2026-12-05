@@ -1,0 +1,318 @@
+{
+  "schema": "rat_islands.version_lineage.v1",
+  "event_id": "us6000uee5",
+  "purpose": "Distinguish earlier poster experiments from the current campaign baseline; do not mix station counts, FM tensors, BP gates or FF models.",
+  "verified_facts": {
+    "poster_v15": {
+      "BP_selected_band_Hz": [
+        0.5,
+        1.0
+      ],
+      "BP_retained_records_by_array": {
+        "AU": 83,
+        "EU": 438,
+        "NA": 584
+      },
+      "BP_total_records": 1105,
+      "FF_selected_arm": "NP1_B60",
+      "FF_model": "analysis_runs/alaska_plane_revision_v15_20261202/np1_rake60/events/us6000uee5/ff/artifacts/NP1",
+      "FF_solution_sha256": "6c4e79de0c8f9ced0a3a60e5b0b17e7ff04318c1b0b672ff6e90e1ab5d09e024",
+      "FF_records": 153,
+      "FF_distinct_sites": 54,
+      "FF_phase_counts": {
+        "P": 47,
+        "SH": 29,
+        "Rayleigh": 49,
+        "Love": 28
+      },
+      "FF_metrics": {
+        "Mw": 7.327543798120201,
+        "maximum_slip_m": 5.06887329,
+        "total_moment_Nm": 1.2340015272e+20,
+        "moment_rate_t95_minus_t05_s": 36.60639195751879,
+        "moment_rate_quantile_times_s": {
+          "0.05": 4.791376041196296,
+          "0.5": 13.684964874659519,
+          "0.95": 41.39776799871508
+        },
+        "native_wavelet_misfit": 0.1947665929417432,
+        "native_objective": 0.203775898
+      },
+      "FF_geometry": {
+        "strike_deg": 57.83957140482278,
+        "dip_deg": 83.37645669814569,
+        "cells_along_strike": 25,
+        "cells_down_dip": 12,
+        "cell_strike_km": 4.2328781473424,
+        "cell_dip_km": 2.0134387915875176,
+        "length_km": 105.82195368356,
+        "width_km": 24.16126549905021,
+        "cell_center_depth_range_km": [
+          6.0,
+          28.0
+        ],
+        "hypocentral_cell_indices_zero_based": [
+          2,
+          12
+        ],
+        "outer_edge_moment_fraction_by_side": {
+          "strike_negative": 0.021869593679705458,
+          "strike_positive": 0.005704747639958999,
+          "updip": 0.09850116439953138,
+          "downdip": 0.048493633663308486
+        },
+        "nonzero_moment_cells": 300,
+        "max_slip_at_outer_edge": false,
+        "rake_prior_center_deg": 17.981041162466724,
+        "strike": 57.83957140482278,
+        "dip": 83.37645669814569,
+        "rake": 17.981041162466724
+      },
+      "FF_scope": "Frozen local W-phase 520-search full deviatoric tensor with DC-plane geometry; single seed -7, 250 native iterations; rake-prior sensitivity with original upstream FM permission failed.",
+      "FM_source": "experimental_local_wphase_520search",
+      "FM_scalar_moment_Nm": 1.2212982697883461e+20,
+      "FM_planes": [
+        {
+          "strike": 57.83957140482278,
+          "dip": 83.37645669814569,
+          "rake": 17.981041162466724
+        },
+        {
+          "strike": 325.6956605687759,
+          "dip": 72.1430323318528,
+          "rake": 173.03959884812673
+        }
+      ],
+      "original_upstream_FM_permission_passed": false,
+      "original_permission_observation_count": 148,
+      "original_permission_station_count": 78,
+      "scientific_release_granted": false,
+      "canonical_mechanism_updated": false,
+      "selection_interpretation": "NE NP1±60 candidate displayed conditionally for direction exploration. NP2±40 has lower waveform misfit; physical plane unresolved.",
+      "NP1_B60_waveform_misfit_higher_than_NP2_B40_percent": 20.115439893219488,
+      "FM_experimental_candidate_records": 85,
+      "FM_experimental_candidate_sites": 61,
+      "FM_experimental_candidate_Mw": 7.3245478278900515,
+      "FM_experimental_candidate_source_parameters": {
+        "time_shift": 20.0,
+        "north_shift": 0.0,
+        "east_shift": -50000.0,
+        "depth": 10000.0,
+        "duration": 60.0
+      },
+      "FM_source_parameters_informed_by_all85": true,
+      "FM_original_permission_is_distinct_from_candidate": true
+    },
+    "poster_v16": {
+      "BP_arm": "M10",
+      "BP_primary_display_window_s": [
+        0,
+        40
+      ],
+      "BP_description": "Actual fixed-cohort native fields plus genuinely computed negative-reference prefix; unchanged peak-review rules normalized on explicit physical0..40 support. QC is not empirical noise significance.",
+      "BP_source_time_mean_definition": "G+mean_retained_used; native G time also retained; original source gauge files untouched.",
+      "BP_original_QC_is_not_noise_significance": true,
+      "BP_old_late_fields_preserved": true,
+      "physical_direction_resolved": false,
+      "A_array_records": {
+        "EU": 397,
+        "NA": 467,
+        "AU": 83
+      },
+      "note": "A original automatic counts differ from fixed-cohort B; do not conflate either with campaign baseline arrays."
+    },
+    "campaign_and_published_v1": {
+      "FM_primary_variant": "ZR_v3/legacy",
+      "FM_primary_Mw": 7.367058012683817,
+      "FM_primary_sites": 36,
+      "FM_primary_records": 54,
+      "FM_alternative_variant": "ZRT_matched/legacy",
+      "FM_alternative_Mw": 7.408961628757695,
+      "FM_alternative_sites": 36,
+      "FM_alternative_records": 77,
+      "BP_retained_records_by_array": {
+        "AU": 69,
+        "EU": 380,
+        "NA": 107
+      },
+      "BP_total_records": 556,
+      "BP_scan_reference_window_start_s": [
+        0,
+        480
+      ],
+      "BP_frames_per_array": 481,
+      "BP_band_Hz": [
+        0.5,
+        2.0
+      ],
+      "BP_dual_gate_definition": "Above same-operator noise threshold plus localization quality; not the old basic-QC-only display.",
+      "FF_records": 149,
+      "FF_distinct_sites": 52,
+      "FF_runs": [
+        {
+          "label": "automatic_ZR_NP1_seed-7",
+          "variant": "automatic_ZR",
+          "plane": 1,
+          "seed": -7,
+          "run_directory": "campaign/ff_work/automatic_ZR_control_v1/events/us6000uee5/ff/runs_consumer_v2/NP1/B_seed-7",
+          "computation_status": "completed_conditional_native",
+          "scientific_release": "HELD",
+          "scalar_Mw": 7.36229681971635,
+          "maximum_slip_m": 4.47241028,
+          "consumed_records": {
+            "body": 73,
+            "surface": 76,
+            "P": 45,
+            "SH": 28,
+            "Rayleigh": 49,
+            "Love": 27,
+            "GNSS_sites": 0,
+            "LOS_points": 0
+          },
+          "solution_sha256": "7d2bba60ddc9f260b1c1578fbef19c17ffb9e85630a0514dc69ee04c1557e81b"
+        },
+        {
+          "label": "automatic_ZR_NP2_seed-7",
+          "variant": "automatic_ZR",
+          "plane": 2,
+          "seed": -7,
+          "run_directory": "campaign/ff_work/automatic_ZR_control_v1/events/us6000uee5/ff/runs_consumer_v2/NP2/B_seed-7",
+          "computation_status": "completed_conditional_native",
+          "scientific_release": "HELD",
+          "scalar_Mw": 7.363999488079626,
+          "maximum_slip_m": 5.015072630000001,
+          "consumed_records": {
+            "body": 73,
+            "surface": 76,
+            "P": 45,
+            "SH": 28,
+            "Rayleigh": 49,
+            "Love": 27,
+            "GNSS_sites": 0,
+            "LOS_points": 0
+          },
+          "solution_sha256": "8e2f52dbf9c68ce23d41d9816a77e76dec95205015482b9228dd802753777f60"
+        },
+        {
+          "label": "conditional_ZRT_NP1_seed-7",
+          "variant": "conditional_ZRT",
+          "plane": 1,
+          "seed": -7,
+          "run_directory": "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP1/B_seed-7",
+          "computation_status": "completed_conditional_native",
+          "scientific_release": "HELD",
+          "scalar_Mw": 7.403963073839332,
+          "maximum_slip_m": 5.0895098899999995,
+          "consumed_records": {
+            "body": 73,
+            "surface": 76,
+            "P": 45,
+            "SH": 28,
+            "Rayleigh": 49,
+            "Love": 27,
+            "GNSS_sites": 0,
+            "LOS_points": 0
+          },
+          "solution_sha256": "b9067e27a0574cede02e4d0825078017bd9bd69de79d7e5bc5b10763ed6165b9"
+        },
+        {
+          "label": "conditional_ZRT_NP1_seed-29",
+          "variant": "conditional_ZRT",
+          "plane": 1,
+          "seed": -29,
+          "run_directory": "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP1/B_seed-29",
+          "computation_status": "completed_conditional_native",
+          "scientific_release": "HELD",
+          "scalar_Mw": 7.403505341175849,
+          "maximum_slip_m": 5.1105368,
+          "consumed_records": {
+            "body": 73,
+            "surface": 76,
+            "P": 45,
+            "SH": 28,
+            "Rayleigh": 49,
+            "Love": 27,
+            "GNSS_sites": 0,
+            "LOS_points": 0
+          },
+          "solution_sha256": "7f48f56f3155c423c92fd43228a5f754730268ffdbd9eb35ccef16151e6fc45f"
+        },
+        {
+          "label": "conditional_ZRT_NP2_seed-7",
+          "variant": "conditional_ZRT",
+          "plane": 2,
+          "seed": -7,
+          "run_directory": "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP2/B_seed-7",
+          "computation_status": "completed_conditional_native",
+          "scientific_release": "HELD",
+          "scalar_Mw": 7.403646304510046,
+          "maximum_slip_m": 5.23831604,
+          "consumed_records": {
+            "body": 73,
+            "surface": 76,
+            "P": 45,
+            "SH": 28,
+            "Rayleigh": 49,
+            "Love": 27,
+            "GNSS_sites": 0,
+            "LOS_points": 0
+          },
+          "solution_sha256": "4b2c2723ece5a29ef6389d58812e9d9f8f4266d65f63ce545bcb4e60a1ad2d95"
+        },
+        {
+          "label": "conditional_ZRT_NP2_seed-29",
+          "variant": "conditional_ZRT",
+          "plane": 2,
+          "seed": -29,
+          "run_directory": "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP2/B_seed-29",
+          "computation_status": "completed_conditional_native",
+          "scientific_release": "HELD",
+          "scalar_Mw": 7.404327507233287,
+          "maximum_slip_m": 4.74788849,
+          "consumed_records": {
+            "body": 73,
+            "surface": 76,
+            "P": 45,
+            "SH": 28,
+            "Rayleigh": 49,
+            "Love": 27,
+            "GNSS_sites": 0,
+            "LOS_points": 0
+          },
+          "solution_sha256": "96b271d05fbdac39239a0e4d51b0255f277ccdc342d6ae645d2a7548233b920d"
+        }
+      ],
+      "FF_within_six_runs_written_observations_identical": {
+        "all_six_written_body_waveform_hashes_identical": true,
+        "all_six_written_surface_waveform_hashes_identical": true,
+        "metadata_differences_automatic_ZR_vs_conditional_ZRT": {
+          "tele_waves.json": [
+            "file"
+          ],
+          "surf_waves.json": [
+            "file"
+          ]
+        },
+        "limit": "Written observations and scoring windows are comparable; parent FM, geometry, scalar moment prior and model spacing differ between ZR and ZRT. This is not independent FM validation."
+      }
+    },
+    "cross_branch_FF_site_comparison": {
+      "common_sites": 39,
+      "poster_only_sites": 15,
+      "campaign_only_sites": 13,
+      "conclusion": "149 versus153 is not simply four removed records at an unchanged station cohort. Distinct processing/source branches require explicit matched controls before interpreting differences."
+    }
+  },
+  "omission_diagnosis": {
+    "demonstrated": "v1 assembly used campaign FM/BP/FF artifacts while v15/v16 had separate completed experiments and contextual science evidence; the pack did not carry those controls forward as separate branches.",
+    "permitted_inference": "Report assembly did not reconcile branch lineage and preserve prior scientific questions. This is an integration omission, not proof that the installed solver lost a capability.",
+    "not_demonstrated": [
+      "That earlier poster models are scientifically accepted or uniquely better.",
+      "That larger station count alone improves BP localization.",
+      "That the old catalogue scalar Mw or duration is interchangeable with current campaign results.",
+      "The exact historical reason each station was included/excluded across the independently prepared branches; needs acquisition/processing receipt comparison."
+    ]
+  },
+  "required_correction": "Restore earlier controls and swarm context as explicitly labelled B-layer experiments; preserve current A controls; explain branch differences rather than overwrite counts or substitute one model without validation.",
+  "derivation": "Read-only JSON audit, native metadata positive-weight station deduplication by network.station and rounded coordinates, and direct NPZ name-array counts. No inversion or native artifact mutation."
+}

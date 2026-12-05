@@ -1,0 +1,159 @@
+{
+  "event_id": "us6000uee5",
+  "origin": {
+    "latitude": 51.7693,
+    "longitude": 177.1494
+  },
+  "purpose": "Saved-result display correction, no new inversion or BP imaging",
+  "no_FF_time_clip": true,
+  "reference_scan_start_s": [
+    0,
+    480
+  ],
+  "reference_frames_per_cohort": 481,
+  "window_length_s": 10,
+  "step_s": 1,
+  "source_clock": "reference_start + 5 - interpolated mean physical delay at the native peak; irregular; not common-field resampling",
+  "noise_scope": "Each cohort own measured pre-event reference-window statistic; no source-grid recalibration claimed",
+  "distance_axis": "WGS84 geodesic to peak projected onto retained ZR candidate NP1 strike 55.2291895161 degrees; NE positive; epicenter origin; not an identified fault plane",
+  "display_interval_source_center_s": [
+    0,
+    120
+  ],
+  "original_A_map_used_FF_t99_s": 48.4,
+  "root_cause_display": "A used finite-fault t99 to clip the BP geographic map; B used old baseline cohorts, while the completed NA127 diagnostic was only linked.",
+  "gates": "both measured-noise and localization rule; localization weak response <0.1, competing peak beyond30km ratio<1.1, edge/time boundaries; diagnostic, not validated confidence",
+  "scientific_status": "HELD / diagnostic; no physical rupture cessation or uniquely validated trajectory",
+  "cohorts": {
+    "AU_baseline": {
+      "stations": 69,
+      "frames": 481,
+      "source_center_range_s": [
+        4.956572661260986,
+        498.7997136969783
+      ],
+      "full_noise_pass": 386,
+      "full_dual_pass": 13,
+      "early_all": 114,
+      "early_noise_pass": 112,
+      "early_dual_pass": 13,
+      "after50_to120_all": 73,
+      "after50_to120_noise_pass": 71,
+      "after50_to120_dual_pass": 0,
+      "dual_source_centers_s": [
+        5.967415409523915,
+        6.961566736842534,
+        7.8467676297222395,
+        8.36850241632162,
+        9.288757515161395,
+        10.343114756825106,
+        11.514530949198084,
+        12.437258292734722,
+        13.419034289230549,
+        14.482329550620703,
+        15.29126452717504,
+        16.227422621044923,
+        17.2680073232291
+      ],
+      "late_localization_reasons": {
+        "weak_relative_response": 73,
+        "competing_or_broad_peak": 38,
+        "space_boundary": 0,
+        "time_boundary": 0
+      }
+    },
+    "EU_baseline": {
+      "stations": 380,
+      "frames": 481,
+      "source_center_range_s": [
+        4.9504439608656625,
+        509.1847753737919
+      ],
+      "full_noise_pass": 426,
+      "full_dual_pass": 11,
+      "early_all": 118,
+      "early_noise_pass": 118,
+      "early_dual_pass": 11,
+      "after50_to120_all": 72,
+      "after50_to120_noise_pass": 72,
+      "after50_to120_dual_pass": 0,
+      "dual_source_centers_s": [
+        5.92714029146365,
+        6.933488375150706,
+        7.963644682134175,
+        8.95953607340881,
+        9.942591909122596,
+        11.13589500167416,
+        12.420315181555058,
+        13.467613899616232,
+        14.664848652827084,
+        15.735571928160578,
+        40.090877902021035
+      ],
+      "late_localization_reasons": {
+        "weak_relative_response": 72,
+        "competing_or_broad_peak": 54,
+        "space_boundary": 0,
+        "time_boundary": 0
+      }
+    },
+    "NA_baseline": {
+      "stations": 107,
+      "frames": 481,
+      "source_center_range_s": [
+        5.1849698402563,
+        496.00344904774937
+      ],
+      "full_noise_pass": 459,
+      "full_dual_pass": 0,
+      "early_all": 117,
+      "early_noise_pass": 117,
+      "early_dual_pass": 0,
+      "after50_to120_all": 79,
+      "after50_to120_noise_pass": 79,
+      "after50_to120_dual_pass": 0,
+      "dual_source_centers_s": [],
+      "late_localization_reasons": {
+        "weak_relative_response": 71,
+        "competing_or_broad_peak": 77,
+        "space_boundary": 3,
+        "time_boundary": 0
+      }
+    },
+    "NA_expanded_127": {
+      "stations": 127,
+      "frames": 481,
+      "source_center_range_s": [
+        5.251797947527068,
+        494.2177057668331
+      ],
+      "full_noise_pass": 450,
+      "full_dual_pass": 11,
+      "early_all": 108,
+      "early_noise_pass": 108,
+      "early_dual_pass": 11,
+      "after50_to120_all": 69,
+      "after50_to120_noise_pass": 69,
+      "after50_to120_dual_pass": 1,
+      "dual_source_centers_s": [
+        6.259260471643278,
+        7.315440604067125,
+        8.347518719163801,
+        9.352626754679127,
+        10.33037966310825,
+        11.41814827858304,
+        12.348625691955549,
+        13.390596783795647,
+        14.938291400202392,
+        16.84756011954075,
+        56.92154132504864
+      ],
+      "late_localization_reasons": {
+        "weak_relative_response": 62,
+        "competing_or_broad_peak": 59,
+        "space_boundary": 0,
+        "time_boundary": 0
+      }
+    }
+  }
+}

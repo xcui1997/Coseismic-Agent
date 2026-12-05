@@ -4,17 +4,321 @@
   "scope": "Formatting, source binding, output arrays, bilingual navigation and presentation; not scientific release acceptance",
   "scientific_release": "HELD",
   "new_inversions_in_this_report_build": 0,
-  "source_file_hash_checks": 305,
+  "source_file_hash_checks": 441,
   "source_hash_mismatches": [],
+  "scientific_presentation_check": {
+    "status": "PASS",
+    "scope": "Reporting regression and saved-evidence consistency, not scientific release",
+    "checks": [
+      {
+        "name": "No BP frame selected by FF duration",
+        "pass": true,
+        "evidence": {
+          "rows": 1924,
+          "expected": 1924
+        }
+      },
+      {
+        "name": "AU_baseline complete native reference scan",
+        "pass": true,
+        "evidence": {
+          "rows": 481
+        }
+      },
+      {
+        "name": "AU_baseline all0–120 peaks selected independent of FF",
+        "pass": true,
+        "evidence": {
+          "selected": 114,
+          "late_after50": 73
+        }
+      },
+      {
+        "name": "AU_baseline late weak peaks retained",
+        "pass": true,
+        "evidence": {
+          "late": 73,
+          "noise": 71,
+          "dual": 0
+        }
+      },
+      {
+        "name": "EU_baseline complete native reference scan",
+        "pass": true,
+        "evidence": {
+          "rows": 481
+        }
+      },
+      {
+        "name": "EU_baseline all0–120 peaks selected independent of FF",
+        "pass": true,
+        "evidence": {
+          "selected": 118,
+          "late_after50": 72
+        }
+      },
+      {
+        "name": "EU_baseline late weak peaks retained",
+        "pass": true,
+        "evidence": {
+          "late": 72,
+          "noise": 72,
+          "dual": 0
+        }
+      },
+      {
+        "name": "NA_baseline complete native reference scan",
+        "pass": true,
+        "evidence": {
+          "rows": 481
+        }
+      },
+      {
+        "name": "NA_baseline all0–120 peaks selected independent of FF",
+        "pass": true,
+        "evidence": {
+          "selected": 117,
+          "late_after50": 79
+        }
+      },
+      {
+        "name": "NA_baseline late weak peaks retained",
+        "pass": true,
+        "evidence": {
+          "late": 79,
+          "noise": 79,
+          "dual": 0
+        }
+      },
+      {
+        "name": "NA_expanded_127 complete native reference scan",
+        "pass": true,
+        "evidence": {
+          "rows": 481
+        }
+      },
+      {
+        "name": "NA_expanded_127 all0–120 peaks selected independent of FF",
+        "pass": true,
+        "evidence": {
+          "selected": 108,
+          "late_after50": 69
+        }
+      },
+      {
+        "name": "NA_expanded_127 late weak peaks retained",
+        "pass": true,
+        "evidence": {
+          "late": 69,
+          "noise": 69,
+          "dual": 1
+        }
+      },
+      {
+        "name": "Candidate-axis coordinates agree with original geography",
+        "pass": true,
+        "evidence": {
+          "azimuth_deg": 55.2291895161,
+          "positive": "NE",
+          "independent_spherical_check_max_error_km": 1.1441749458915638,
+          "tolerance_km": 2,
+          "producer": "WGS84 exact; no data reversal"
+        }
+      },
+      {
+        "name": "Declared display and scan clocks remain distinct",
+        "pass": true,
+        "evidence": {
+          "display_source_center_s": [
+            0,
+            120
+          ],
+          "full_native_reference_start_s": [
+            0,
+            480
+          ]
+        }
+      },
+      {
+        "name": "True native FF geometry validated",
+        "pass": true,
+        "evidence": {
+          "models": 4,
+          "sites": 52,
+          "unchanged_native_sources": true
+        }
+      },
+      {
+        "name": "FF source bytes unchanged",
+        "pass": true,
+        "evidence": {
+          "scientific_release": "HELD"
+        }
+      },
+      {
+        "name": "Synthesis geographic and temporal masks are identical",
+        "pass": true,
+        "evidence": {
+          "peaks": 349,
+          "source_interval_s": [
+            0,
+            120
+          ],
+          "FF_mask": false
+        }
+      },
+      {
+        "name": "Prior poster branch survives the handoff",
+        "pass": true,
+        "evidence": {
+          "frames": 653,
+          "arrays": {
+            "AU": 83,
+            "EU": 438,
+            "NA": 584
+          }
+        }
+      },
+      {
+        "name": "Poster basic QC is not campaign significance",
+        "pass": true,
+        "evidence": {
+          "independent_preP_noise_blocks": 4,
+          "physical_stop_certified": false
+        }
+      },
+      {
+        "name": "Poster AU late peaks retained",
+        "pass": true,
+        "evidence": {
+          "late_count": 73,
+          "noise_significance": "not calibrated"
+        }
+      },
+      {
+        "name": "Poster EU late peaks retained",
+        "pass": true,
+        "evidence": {
+          "late_count": 73,
+          "noise_significance": "not calibrated"
+        }
+      },
+      {
+        "name": "Poster NA late peaks retained",
+        "pass": true,
+        "evidence": {
+          "late_count": 77,
+          "noise_significance": "not calibrated"
+        }
+      },
+      {
+        "name": "en primary geographic, model, waveform and context views",
+        "pass": true,
+        "evidence": [
+          "bp-A-baseline-geographic-time-distance-v2.png",
+          "bp-B-na-expansion-geographic-time-distance-v2.png",
+          "bp-B2-poster-v16-geographic-time-distance-v2.png",
+          "automatic_ZR_GEOGRAPHIC_FOOTPRINTS.png",
+          "AUTOMATIC_ZR_TWO_PLANES_SLIP_STF.png",
+          "automatic_ZR_NP1_REPRESENTATIVE_WAVEFORMS.png",
+          "automatic_ZR_BP_FF_FULL_WINDOW_SYNTHESIS.png",
+          "ff-bp-separate-clocks-v2.png",
+          "science_swarm_map_en.png"
+        ]
+      },
+      {
+        "name": "en superseded FF-truncated map excluded",
+        "pass": true,
+        "evidence": {
+          "excluded": [
+            "rat_bp_ff_A.webp",
+            "zrt-dual-gate-synthesis.png"
+          ]
+        }
+      },
+      {
+        "name": "zh primary geographic, model, waveform and context views",
+        "pass": true,
+        "evidence": [
+          "bp-A-baseline-geographic-time-distance-v2.png",
+          "bp-B-na-expansion-geographic-time-distance-v2.png",
+          "bp-B2-poster-v16-geographic-time-distance-v2.png",
+          "automatic_ZR_GEOGRAPHIC_FOOTPRINTS.png",
+          "AUTOMATIC_ZR_TWO_PLANES_SLIP_STF.png",
+          "automatic_ZR_NP1_REPRESENTATIVE_WAVEFORMS.png",
+          "automatic_ZR_BP_FF_FULL_WINDOW_SYNTHESIS.png",
+          "ff-bp-separate-clocks-v2.png",
+          "science_swarm_map_en.png"
+        ]
+      },
+      {
+        "name": "zh superseded FF-truncated map excluded",
+        "pass": true,
+        "evidence": {
+          "excluded": [
+            "rat_bp_ff_A.webp",
+            "zrt-dual-gate-synthesis.png"
+          ]
+        }
+      },
+      {
+        "name": "Recovered specific scientific questions inherited",
+        "pass": true,
+        "evidence": [
+          "march-november",
+          "catalog-origin",
+          "fault-plane",
+          "late-bp",
+          "history"
+        ]
+      },
+      {
+        "name": "Swarm question retains attributed pre/post sources",
+        "pass": true,
+        "evidence": [
+          "aleutian",
+          "AEC_March2026",
+          "AEC_Nov2026",
+          "Geist1988",
+          "USGS_March_detail"
+        ]
+      },
+      {
+        "name": "Context query has an actual current receipt",
+        "pass": true,
+        "evidence": {
+          "receipt": "data/march_catalogue_reverification.json"
+        }
+      },
+      {
+        "name": "Research questions remain unscored",
+        "pass": true,
+        "evidence": {
+          "causal_test": "not run",
+          "near_field": "not completed",
+          "scientific_release": "HELD"
+        }
+      },
+      {
+        "name": "Prior branch audit retained: VERSION_LINEAGE.json",
+        "pass": true,
+        "evidence": {
+          "sha256": "6d6f6b61ce7e44b10cbcedb131d383e51361d2b45aa9378d59162b5b2a4c22b8"
+        }
+      }
+    ],
+    "new_inversions": 0,
+    "scientific_release": "HELD"
+  },
   "browser_status": "PASS",
   "browser_checks": 63,
   "visual_review": "Desktop and mobile screenshots; first screen, FM, alignment, both FF planes, dense tables, science and all-page PDF montages inspected",
-  "scientific_review": "Independent read-only review of all six FF models, provenance, source variants, waveform hashes and missing near-field state: no blocking issue",
+  "scientific_review": "Saved native models, BP window retention and projection, physical waveform pairs and recovered catalogue context reviewed; no physical cessation or causal sequence link certified",
   "source_snapshot_note": "Original source hashes are retained in private evidence; portable JSON path strings are rewritten to campaign/report-source identifiers and exported file hashes are listed separately.",
   "reproduction": "python -I -B 33_us6000uee5/build.py; python -I -B _shared/check_report.py 33_us6000uee5",
   "local_links": "PASS",
-  "html_local_link_count": 182,
-  "markdown_local_link_count": 146,
+  "html_local_link_count": 260,
+  "markdown_local_link_count": 202,
   "canonical_structure_check": "PASS 33_us6000uee5\n1/1 pass",
   "bilingual_section_ids_identical": true
 }
