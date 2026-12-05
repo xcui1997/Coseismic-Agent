@@ -26,7 +26,7 @@ def page(zh):
         report = f'events/{eid}/index-zh.html' if zh else f'events/{eid}/'
         if eid == 'us7000dflf': report += '?v=20261204r5'
         if eid == 'us6000jllz': report += '?v=20261204p4'
-        if eid == 'us6000m0xl': report += '?v=20261204n2'
+        if eid == 'us6000m0xl': report += '?v=20261204n3'
         status = tr('Report','报告') if eid in ('ak0219neiszm', 'us6000jllz') else tr('Draft','草稿')
         rows.append(f'<tr><th scope="row"><div class="poster-event"><img src="assets/poster_fm/{eid}.png" alt="{html.escape(e["name"])} full moment tensor mechanism" width="74" height="74"><span><a href="{report}">{html.escape(name)}</a><br><small>{status} · {eid}</small></span></div></th>'
                     f'<td>{e["origin_utc"][:10]}</td><td>{e["catalog_mw"]:.1f}</td><td>{f["mw"]:.3f}</td>'
