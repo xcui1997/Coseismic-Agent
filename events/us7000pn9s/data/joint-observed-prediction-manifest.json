@@ -1,0 +1,61 @@
+{
+  "event_id": "us7000pn9s",
+  "case": "J1_seed-7",
+  "data_source_files": [
+    {
+      "path": "/data/xincui/Aspect/analysis_runs/mandalay_joint_revision_v11_20261202/analysis/J1_seed-7/nearfield_observed_predictions.csv",
+      "sha256": "5fbb39a16f1eee2cc518e28786784b44c05a0e77f30d3549b01f319acaa1cd23"
+    },
+    {
+      "path": "/data/xincui/Aspect/analysis_runs/mandalay_joint_revision_v11_20261202/analysis/J1_seed-7/heldout_S2_NS.csv",
+      "sha256": "5ce3ce40fc6f2f50ef40516e328177b491e70f0ed3e05f1557a3519e0ebcfa49"
+    },
+    {
+      "path": "/data/xincui/Aspect/analysis_runs/mandalay_joint_revision_v11_20261202/analysis/J1_seed-7/heldout_S2_EW.csv",
+      "sha256": "451fb58b5d8ad813d90dbde7f957edbd9fe5e8e43a1277bdde4ad1c8437be4a0"
+    }
+  ],
+  "notes": "Phase LOS is used in J1 training; optical S2 not in objective, previously inspected and spatially related to radar. Prediction is exact saved-model GF raw slip-only with no ramp refit. The residual is observed minus predicted. Each row has one shared symmetric colour scale covering every value; no interpolation and no clipping. Latitude and longitude axes are independently scaled and must not be used to judge map geometry. Native release hold remains.",
+  "rows": [
+    {
+      "dataset": "phase_033D",
+      "n": 307,
+      "rmse_m": 0.06745139628132879,
+      "common_color_limits_m": [
+        -0.5,
+        0.5
+      ],
+      "color_clipped": false
+    },
+    {
+      "dataset": "phase_070A",
+      "n": 486,
+      "rmse_m": 0.06212893828075723,
+      "common_color_limits_m": [
+        -0.3,
+        0.3
+      ],
+      "color_clipped": false
+    },
+    {
+      "dataset": "S2_NS",
+      "n": 663,
+      "rmse_m": 1.2519082348415562,
+      "common_color_limits_m": [
+        -4.0,
+        4.0
+      ],
+      "color_clipped": false
+    },
+    {
+      "dataset": "S2_EW",
+      "n": 663,
+      "rmse_m": 0.8291071596356293,
+      "common_color_limits_m": [
+        -2.5,
+        2.5
+      ],
+      "color_clipped": false
+    }
+  ]
+}

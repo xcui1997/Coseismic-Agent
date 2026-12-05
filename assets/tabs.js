@@ -33,7 +33,7 @@
     tab.addEventListener('click', () => {
       activate(index);
       const top = panels[index].getBoundingClientRect().top + window.scrollY - document.querySelector('.section-nav').offsetHeight - 12;
-      if (window.scrollY > top) window.scrollTo({top, behavior: 'smooth'});
+      window.scrollTo({top: Math.max(0, top), behavior: 'smooth'});
     });
     tab.addEventListener('keydown', event => {
       let target;

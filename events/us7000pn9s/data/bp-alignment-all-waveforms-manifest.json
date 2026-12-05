@@ -1,0 +1,34 @@
+{
+  "arrays": {
+    "AU": {
+      "records": 77,
+      "pages": 20
+    },
+    "EU": {
+      "records": 246,
+      "pages": 62
+    },
+    "NA": {
+      "records": 121,
+      "pages": 31
+    }
+  },
+  "records": 444,
+  "pages": 113,
+  "pairing": "trace_uid; final xori exactly equals imaging input",
+  "filter": "fourth-order Butterworth 0.5–1 Hz, zero phase; entire trace before crop",
+  "sampling_hz": 10,
+  "windows_seconds": [
+    [
+      -5,
+      25
+    ],
+    [
+      -10,
+      150
+    ]
+  ],
+  "scaling": "per record and per window, joint maximum absolute before/after amplitude",
+  "extra_alignment_or_polarity_change": false,
+  "matrix_crosscheck": "row identity, coordinates and both scales checked against published matrix CSV"
+}
