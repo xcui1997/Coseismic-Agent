@@ -50,6 +50,23 @@ class ReportGateTests(unittest.TestCase):
     def test_empty_section_fails(self):
         p=self.pub/'index.html';p.write_text(p.read_text().replace('<section id="bp"><p>Content</p></section>','<section id="bp"><p></p></section>'))
         self.assertTrue(any('bp has no content' in x for x in gate.check_event(self.root,'sample')))
+    def test_waveform_manifest_exposes_missing_alignment_display(self):
+        (self.pub/'data').mkdir()
+        (self.pub/'data'/'bp-alignment-all-waveforms-manifest.json').write_text(json.dumps({'arrays':{'AU':{'records':3}}}))
+        errors=gate.check_event(self.root,'sample')
+        self.assertTrue(any('missing switch' in x for x in errors))
+        self.assertTrue(any('missing inline waveform pages' in x for x in errors))
+        self.assertTrue(any('matrix not displayed' in x for x in errors))
+    def test_waveform_manifest_with_browser_alignment_display(self):
+        (self.pub/'data').mkdir(); (self.pub/'figures').mkdir()
+        (self.pub/'data'/'bp-alignment-all-waveforms-manifest.json').write_text(json.dumps({'arrays':{'AU':{'records':3}}}))
+        (self.pub/'figures'/'bp_alignment_matrix_au.webp').write_bytes(b'image')
+        (self.pub/'figures'/'bp_alignment_all_au_01.webp').write_bytes(b'image')
+        display=('<button data-bp-array="au">AU</button><img id="bp-matrix" src="figures/bp_alignment_matrix_au.webp">'
+                 '<div data-alignment-pages="au"><a href="figures/bp_alignment_all_au_01.webp">waveforms</a></div>')
+        for name in ('index.html','index-zh.html'):
+            path=self.pub/name;path.write_text(path.read_text().replace('<section id="bp"><p>Content</p>', '<section id="bp"><p>Content</p>'+display))
+        self.assertEqual(gate.check_event(self.root,'sample'),[])
     def test_local_science_renderer_is_allowed(self):
         (self.pub/'scientific-exploration.js').write_text('// local renderer')
         for name in ('index.html','index-zh.html'):

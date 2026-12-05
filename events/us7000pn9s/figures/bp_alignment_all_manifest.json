@@ -1,0 +1,40 @@
+{
+  "NA": {
+    "records": 121,
+    "pages": 3,
+    "records_per_page": 48,
+    "webp_pattern": "bp_alignment_all_na_NN.webp"
+  },
+  "EU": {
+    "records": 246,
+    "pages": 6,
+    "records_per_page": 48,
+    "webp_pattern": "bp_alignment_all_eu_NN.webp"
+  },
+  "AU": {
+    "records": 77,
+    "pages": 2,
+    "records_per_page": 48,
+    "webp_pattern": "bp_alignment_all_au_NN.webp"
+  },
+  "processing": {
+    "time_seconds": [
+      -10,
+      150
+    ],
+    "sampling_hz": 10,
+    "filter": "fourth-order Butterworth bandpass 0.5-1 Hz, zero-phase applied to full records before windowing",
+    "scaling": "each pair divided by its joint maximum absolute amplitude, separately in the long and zoom windows",
+    "sorting": "longitude, then latitude",
+    "zoom_seconds": [
+      -5,
+      25
+    ],
+    "final_cc_window_seconds": [
+      3,
+      11
+    ],
+    "pairing": "exact trace_uid, final xori equals imaging input xori",
+    "extra_alignment_or_polarity_change": false
+  }
+}

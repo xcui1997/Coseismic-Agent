@@ -33,18 +33,26 @@ class Page(HTMLParser):
     def __init__(self):
         super().__init__(convert_charrefs=True)
         self.ids=[]; self.refs=[]; self.lang=None; self.stack=[]; self.content=set(); self.mounts=[]
+        self.bp_arrays=set(); self.bp_groups=set(); self.bp_page_links=set(); self.bp_matrix=False
     def handle_starttag(self,tag,attrs):
         d=dict(attrs); ident=d.get('id'); classes=set(d.get('class','').split())
         if tag=='html': self.lang=d.get('lang','')
         if ident:
             self.ids.append(ident)
             if ident=='scientific-exploration': self.mounts.append((tag,classes))
+        in_bp=any(item[1]=='bp' for item in self.stack)
+        if in_bp:
+            if tag=='button' and d.get('data-bp-array'): self.bp_arrays.add(d['data-bp-array'].lower())
+            if d.get('data-alignment-pages'): self.bp_groups.add(d['data-alignment-pages'].lower())
+            if tag=='img' and ident=='bp-matrix' and d.get('src'): self.bp_matrix=True
+            if tag=='a' and d.get('href'):
+                self.bp_page_links.update(x[3] for x in self.stack if x[3])
         for attr in ('href','src'):
             if d.get(attr): self.refs.append((attr,d[attr]))
         # An actual image is meaningful content; empty markup alone is not.
         if tag=='img' and d.get('src'):
             self.content.update({x[1] for x in self.stack if x[1]}.intersection(CONTENT))
-        if tag not in VOID: self.stack.append((tag,ident,classes))
+        if tag not in VOID: self.stack.append((tag,ident,classes,d.get('data-alignment-pages','').lower()))
     def handle_data(self,data):
         if not data.strip() or any('section-head' in x[2] or x[0] in ('script','style') for x in self.stack):return
         self.content.update({x[1] for x in self.stack if x[1]}.intersection(CONTENT))
@@ -153,6 +161,24 @@ def check_event(root,event):
         for sid in ORDER:
             if pages['en'].ids.count(sid)!=pages['zh'].ids.count(sid):
                 errors.append(f'English and Chinese section mismatch: {sid}')
+    # If a report explicitly publishes complete waveform-pair data, require
+    # its browser presentation too; unavailable BP remains a valid state.
+    manifest=folder/'data'/'bp-alignment-all-waveforms-manifest.json'
+    if manifest.is_file():
+        try:
+            data=json.loads(manifest.read_text(encoding='utf-8'))
+            entries=data['arrays']
+            if not isinstance(entries,dict): raise ValueError('arrays must be an object')
+            expected={str(k).lower() for k,v in entries.items() if isinstance(v,dict) and isinstance(v.get('records'),int) and v['records']>0}
+            if not expected: raise ValueError('no non-empty waveform arrays')
+        except (OSError,ValueError,KeyError,TypeError) as exc:
+            errors.append(f'{manifest.name}: invalid waveform manifest: {exc}'); expected=set()
+        for lang,page in pages.items():
+            for array in sorted(expected):
+                if array not in page.bp_arrays: errors.append(f'{lang}: BP alignment array {array} missing switch')
+                if array not in page.bp_groups or array not in page.bp_page_links: errors.append(f'{lang}: BP alignment array {array} missing inline waveform pages')
+                if not (folder/'figures'/f'bp_alignment_matrix_{array}.webp').is_file(): errors.append(f'{lang}: BP alignment matrix image for {array} missing')
+            if expected and not page.bp_matrix: errors.append(f'{lang}: BP alignment matrix not displayed')
     errors.extend(check_science(folder/'scientific-exploration-data.js'))
     return errors
 

@@ -1,0 +1,128 @@
+{
+  "description": "Zero-lag within-array leave-one-out correlations before and after four-stage BP alignment for final imaging records only.",
+  "limitations": "Same final 3–11 s window as alignment; retained cohort only, so these are descriptive training-window consistency checks, not independent validation or evidence that discarded traces improved. Do not use to establish rupture location, duration, absolute clock or polarity.",
+  "source_base": "/data/xincui/Aspect/handoff/three_layer_rupture_campaign_20261202/bp_noise/prepared/us7000pn9s",
+  "processing": {
+    "trace_pairing": "exact trace_uid; final xori must exactly equal imaging xori",
+    "sampling_hz": 10,
+    "filter": "fourth-order Butterworth 0.5–1 Hz, zero-phase; full trace before window crop",
+    "nominal_p_sample": 7200,
+    "window_samples_start_inclusive_end_exclusive": [
+      7230,
+      7310
+    ],
+    "window_seconds_including_start_excluding_end": [
+      3,
+      11
+    ],
+    "statistic": "demean and L2-normalize each trace in the window; correlate at zero lag against equal-energy sum of all other selected traces in the array",
+    "separate_before_after_stacks": true,
+    "additional_time_shifts": false,
+    "quantiles": [
+      0.1,
+      0.5,
+      0.9
+    ]
+  },
+  "arrays": {
+    "NA": {
+      "before_candidate_records": 121,
+      "imaging_retained_records": 121,
+      "not_in_final_imaging_cohort": 0,
+      "before_cc_quantiles": [
+        -0.7419364664804889,
+        0.18794955894201226,
+        0.8794640436644661
+      ],
+      "after_cc_quantiles": [
+        0.9066637183444287,
+        0.9675981781979477,
+        0.9917217257627434
+      ],
+      "median_individual_cc_change": 0.7767353852781725,
+      "individual_cc_increased_count": 120,
+      "individual_cc_decreased_count": 1,
+      "individual_cc_unchanged_count": 0,
+      "inputs": {
+        "before": {
+          "path": "/data/xincui/Aspect/handoff/three_layer_rupture_campaign_20261202/bp_noise/prepared/us7000pn9s/NA/native/velocity/processed/alignment_steps/stage_1/before.npz",
+          "sha256": "7ab81da0f093aee801e08a384be3d040300e5976ffa94909e0b2bd85f5314661"
+        },
+        "after": {
+          "path": "/data/xincui/Aspect/handoff/three_layer_rupture_campaign_20261202/bp_noise/prepared/us7000pn9s/NA/native/velocity/processed/alignment_steps/final_recentered.npz",
+          "sha256": "c4095cd01d784ae006a7424065ae89212b4b8737d81ad27c494620b9b15a6cca"
+        },
+        "imaging": {
+          "path": "/data/xincui/Aspect/handoff/three_layer_rupture_campaign_20261202/bp_noise/prepared/us7000pn9s/NA/imaging/full/processed/ret_aligned.npz",
+          "sha256": "76257249705904b02de229e10bdf22ec68ece13e091cc6771d6ed031a7b96552"
+        }
+      }
+    },
+    "EU": {
+      "before_candidate_records": 255,
+      "imaging_retained_records": 246,
+      "not_in_final_imaging_cohort": 9,
+      "before_cc_quantiles": [
+        -0.6117117956035657,
+        0.43935750484768354,
+        0.8591740090292324
+      ],
+      "after_cc_quantiles": [
+        0.7030909903842817,
+        0.8896946934945713,
+        0.9581761742142261
+      ],
+      "median_individual_cc_change": 0.42065561864862244,
+      "individual_cc_increased_count": 230,
+      "individual_cc_decreased_count": 16,
+      "individual_cc_unchanged_count": 0,
+      "inputs": {
+        "before": {
+          "path": "/data/xincui/Aspect/handoff/three_layer_rupture_campaign_20261202/bp_noise/prepared/us7000pn9s/EU/native/velocity/processed/alignment_steps/stage_1/before.npz",
+          "sha256": "f1cd60d77ffc717e9b8cbeb6b5d7f6e8ef02f0087066345d7d581e81144fa936"
+        },
+        "after": {
+          "path": "/data/xincui/Aspect/handoff/three_layer_rupture_campaign_20261202/bp_noise/prepared/us7000pn9s/EU/native/velocity/processed/alignment_steps/final_recentered.npz",
+          "sha256": "fd68f24a7c9af30e4db4714c4287ececc461e4670d805dadb095285643a6888e"
+        },
+        "imaging": {
+          "path": "/data/xincui/Aspect/handoff/three_layer_rupture_campaign_20261202/bp_noise/prepared/us7000pn9s/EU/imaging/full/processed/ret_aligned.npz",
+          "sha256": "8a2598c1c312a7fb447b8281d6b44cbb12dc1ca56309810f2516cfa389b32c70"
+        }
+      }
+    },
+    "AU": {
+      "before_candidate_records": 78,
+      "imaging_retained_records": 77,
+      "not_in_final_imaging_cohort": 1,
+      "before_cc_quantiles": [
+        -0.7008634402326915,
+        0.18992601284615562,
+        0.8127324284069151
+      ],
+      "after_cc_quantiles": [
+        0.6186908140480557,
+        0.8599631731632117,
+        0.9449639313120735
+      ],
+      "median_individual_cc_change": 0.6102834221741955,
+      "individual_cc_increased_count": 74,
+      "individual_cc_decreased_count": 3,
+      "individual_cc_unchanged_count": 0,
+      "inputs": {
+        "before": {
+          "path": "/data/xincui/Aspect/handoff/three_layer_rupture_campaign_20261202/bp_noise/prepared/us7000pn9s/AU/native/velocity/processed/alignment_steps/stage_1/before.npz",
+          "sha256": "4e52a55dc4399644a3ded8681c877d5c68710a5936563bc11a2e4eb2bc76c19f"
+        },
+        "after": {
+          "path": "/data/xincui/Aspect/handoff/three_layer_rupture_campaign_20261202/bp_noise/prepared/us7000pn9s/AU/native/velocity/processed/alignment_steps/final_recentered.npz",
+          "sha256": "ac1de0d1482104c8045617264dd8118be391360b22a9b4e28a066441e3062088"
+        },
+        "imaging": {
+          "path": "/data/xincui/Aspect/handoff/three_layer_rupture_campaign_20261202/bp_noise/prepared/us7000pn9s/AU/imaging/full/processed/ret_aligned.npz",
+          "sha256": "a608391fae08ab56e2604b64be1c4c77ecadf70a6c065c7d52d8c9c4a67a1a77"
+        }
+      }
+    }
+  }
+}
