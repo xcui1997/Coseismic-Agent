@@ -1,0 +1,103 @@
+{
+  "status": "diagnostic_candidate_only",
+  "native_ff_gate": {
+    "proposal_type": "one_sided_strike_length_expansion",
+    "reason": "main slip patch touches strike boundary",
+    "active_slip_threshold_fraction": 0.2,
+    "touched_strike_sides": [
+      "left"
+    ],
+    "coordinate_convention": {
+      "left": "first strike-index column / negative strike-coordinate side",
+      "right": "last strike-index column / positive strike-coordinate side"
+    },
+    "baseline": {
+      "stk_subfaults": 35,
+      "hyp_stk": 18,
+      "target_length_km": 203.86,
+      "delta_strike_km": 5.8246
+    },
+    "parameter_patch": {
+      "stk_subfaults": 41,
+      "hyp_stk": 24,
+      "target_length_km": 238.808,
+      "delta_strike": 5.8246,
+      "expansion_left_subfaults": 6,
+      "expansion_right_subfaults": 0,
+      "dip_subfaults": 7,
+      "hyp_dip": 3,
+      "delta_dip": 4.242857142857143,
+      "strike": 357.9153409190945,
+      "dip": 43.31694108998629,
+      "rake": -179.22154074857522,
+      "rupture_vel": 2.5
+    },
+    "fair_comparison_rule": "Rerun this expanded candidate against the NEIC-default baseline with the same waveform data, BP/reference/FM gates, and plane-family decision rules before promotion."
+  },
+  "qualified_bp_projected_range_km": [
+    -310.217592718,
+    138.201837355
+  ],
+  "projection_counts_by_array": {
+    "NA": {
+      "noise_exceeding_frames": 125,
+      "noise_and_spatial_gate_frames": 0,
+      "qualified_south_of_nominal_edge": 0,
+      "qualified_north_of_nominal_edge": 0,
+      "qualified_projected_range_km": null
+    },
+    "EU": {
+      "noise_exceeding_frames": 130,
+      "noise_and_spatial_gate_frames": 44,
+      "qualified_south_of_nominal_edge": 29,
+      "qualified_north_of_nominal_edge": 8,
+      "qualified_projected_range_km": [
+        -295.859491817,
+        138.201837355
+      ]
+    },
+    "AU": {
+      "noise_exceeding_frames": 101,
+      "noise_and_spatial_gate_frames": 56,
+      "qualified_south_of_nominal_edge": 40,
+      "qualified_north_of_nominal_edge": 0,
+      "qualified_projected_range_km": [
+        -310.217592718,
+        44.2898591782
+      ]
+    }
+  },
+  "bp_coverage_sensitivity_candidate": {
+    "stk_subfaults": 82,
+    "hyp_stk": 56,
+    "add_negative_strike_cells": 38,
+    "add_positive_strike_cells": 9,
+    "delta_strike_km": 5.82457503392872,
+    "strike_length_km": 477.615152782155,
+    "nominal_negative_edge_km": -323.2639143830439,
+    "nominal_positive_edge_km": 154.35123839911108,
+    "buffer_cells": 2,
+    "bp_informed": true
+  },
+  "actions": [
+    "run_candidate_only_in_isolated_workspace_after_input_and_GF_checks",
+    "compare_same_waveform_cohort_and_fit_metrics_to_baseline",
+    "rerun_edge_and_BP_consistency_checks",
+    "retain_diagnostic_hold_pending_independent_BP_validation"
+  ],
+  "limitations": [
+    "not a first-layer scheduler execution; independent postprocess of actual native FF gate",
+    "BP peaks are diagnostic, not admitted as physical rupture endpoints or formal priors",
+    "10 s windows overlap by 9 s; frame counts are not independent measurements",
+    "along-strike projection is not 2-D fault-polygon containment",
+    "2-cell buffer is illustrative and not a measured resolution",
+    "candidate has not been inverted and may exceed available native GF or memory capacity",
+    "no duration or rupture-stop confirmation from uncalibrated BP time"
+  ],
+  "input_sha256": {
+    "agent-native-ff-boundary-gate.json": "ff5601bf62af48e21f2f97718fd29bd1159e0a8e7d9916b3b3cb64461f9adc0f",
+    "agent-boundary-audit.json": "dc3704ec39a8fd405429dcaaee494d3c6d0f7684d90b713111af871a1bb32c88",
+    "ff-np2.txt": "7b1ec6e61e1b94336face4854f07901c40d0d7025b569ece88c2ec8df44f37b9"
+  },
+  "native_gate_source_hash_verified_at_execution": true
+}

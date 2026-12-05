@@ -1,0 +1,1942 @@
+{
+  "status": "diagnostic comparison only; source provenance unknown; HELD",
+  "input_identity": {
+    "tensor_info.json": {
+      "baseline": "25b38cda0ecbcad29ebd924fdf00e2e89c7a384b870117aa4ddbcc62db6ac434",
+      "trial": "25b38cda0ecbcad29ebd924fdf00e2e89c7a384b870117aa4ddbcc62db6ac434",
+      "identical": true
+    },
+    "tele_waves.json": {
+      "baseline": "4036072f40602d216153b9a425df134cc258efbd4f7e3749157717f5796c49fc",
+      "trial": "4036072f40602d216153b9a425df134cc258efbd4f7e3749157717f5796c49fc",
+      "identical": true
+    },
+    "surf_waves.json": {
+      "baseline": "25ca4887c81124eb65beb5911dc65169f4dfb0b09334ec59b67f3d73db1592e4",
+      "trial": "25ca4887c81124eb65beb5911dc65169f4dfb0b09334ec59b67f3d73db1592e4",
+      "identical": true
+    },
+    "sampling_filter.json": {
+      "baseline": "eb928793c23b52120157a5d3828701ca903722ba4bcbc50a4c2a911268361fd3",
+      "trial": "eb928793c23b52120157a5d3828701ca903722ba4bcbc50a4c2a911268361fd3",
+      "identical": true
+    },
+    "annealing.txt": {
+      "baseline": "e0979a8fdf61669e9de8152064122fb91aa327635af80188a4bef3b5a7b7b3f6",
+      "trial": "e0979a8fdf61669e9de8152064122fb91aa327635af80188a4bef3b5a7b7b3f6",
+      "identical": true
+    },
+    "waveforms_body.txt": {
+      "baseline": "042a886be1d062c437f33e508b5625f678756f4bc294d71be0fb527d62434c5f",
+      "trial": "042a886be1d062c437f33e508b5625f678756f4bc294d71be0fb527d62434c5f",
+      "identical": true
+    },
+    "waveforms_surf.txt": {
+      "baseline": "e72adebca8aafb72029f0604d1cff5aeda43459c645c691132f8b42db5111240",
+      "trial": "e72adebca8aafb72029f0604d1cff5aeda43459c645c691132f8b42db5111240",
+      "identical": true
+    },
+    "instrumental_response.txt": {
+      "baseline": "99c0fcfe35561b6c13c9f538c84bfbefdb076d2a4e29483c2892c890308a2e77",
+      "trial": "99c0fcfe35561b6c13c9f538c84bfbefdb076d2a4e29483c2892c890308a2e77",
+      "identical": true
+    },
+    "channels_body.txt": {
+      "baseline": "6c55985c17e7e46dcae2f591e153dbd887e1540247ba3a19633d948f1a76fdf4",
+      "trial": "6c55985c17e7e46dcae2f591e153dbd887e1540247ba3a19633d948f1a76fdf4",
+      "identical": true
+    },
+    "channels_surf.txt": {
+      "baseline": "036e3466e6332f46569b00a566c93e9be51c01f6628cb5d188ee9c2333390ba1",
+      "trial": "036e3466e6332f46569b00a566c93e9be51c01f6628cb5d188ee9c2333390ba1",
+      "identical": true
+    },
+    "wavelets_body.txt": {
+      "baseline": "5cd5a96ce29340dd13bbba8867c1457fd29964fb85f9b0da255bd64f116ba8d0",
+      "trial": "5cd5a96ce29340dd13bbba8867c1457fd29964fb85f9b0da255bd64f116ba8d0",
+      "identical": true
+    },
+    "wavelets_surf.txt": {
+      "baseline": "9f83507bd08c17730107016ab9e0f9904c8232499729ae0486e5f32dc7b8581b",
+      "trial": "9f83507bd08c17730107016ab9e0f9904c8232499729ae0486e5f32dc7b8581b",
+      "identical": true
+    }
+  },
+  "common_cells_test": {
+    "old_shape": [
+      7,
+      35,
+      9,
+      7
+    ],
+    "new_shape": [
+      7,
+      90,
+      9,
+      7
+    ],
+    "new_common_column_slice": "43:78",
+    "max_abs_xyz_difference": 3.552713678800501e-15,
+    "max_abs_reference_time_difference_s": 2.842170943040401e-14
+  },
+  "results": {
+    "baseline": {
+      "grid": {
+        "neighbours": [],
+        "strike": 357.9153409190945,
+        "dip": 43.31694108998629,
+        "rake": -179.22154074857522,
+        "rupture_vel": 2.5,
+        "min_vel": 1.0,
+        "max_vel": 3.125,
+        "delay_segment": 0,
+        "delta_strike": 5.82457503392872,
+        "delta_dip": 4.242857142857143,
+        "stk_subfaults": 35,
+        "dip_subfaults": 7,
+        "hyp_stk": 18,
+        "hyp_dip": 3
+      },
+      "peak_slip_m": 14.474991460000002,
+      "active_edge_20pct": {
+        "first": 7,
+        "last": 0,
+        "upper": 28,
+        "lower": 8
+      },
+      "moment_rate": {
+        "moment_Nm": 8.583295998100003e+20,
+        "integrated_Nm": 8.5832959981e+20,
+        "t05_s": 12.556478981109635,
+        "t50_s": 46.543212510510095,
+        "t95_s": 89.15961653013696,
+        "t95_minus_t05_s": 76.60313754902732,
+        "definition": "Native asymmetric-cosine rise/fall and subfault/vrupture boxcar; cumulative model moment quantiles, not BP significant duration.",
+        "t90_s": 85.33482262929117,
+        "cumulative_moment_fraction_at_90s": 0.9573926672871506,
+        "t99_s": 93.66175651773398,
+        "t99_minus_t05_s": 81.10527753662434,
+        "outer_boundary_moment_fraction": 0.18056222008923709,
+        "south_edge_moment_fraction": 0.04360664016280607,
+        "north_edge_moment_fraction": 0.001308001169071322,
+        "upper_edge_moment_fraction": 0.06994488249419517,
+        "lower_edge_moment_fraction": 0.07297053055593611
+      },
+      "last_positive_s": 101.10000000000001,
+      "waveform_metrics": {
+        "P": {
+          "n": 38,
+          "median_correlation": 0.8109318115213957,
+          "median_relative_l2": 0.6104079092889656
+        },
+        "SH": {
+          "n": 29,
+          "median_correlation": 0.7914285527073959,
+          "median_relative_l2": 0.7099522994210538
+        },
+        "Rayleigh": {
+          "n": 47,
+          "median_correlation": 0.861773392894429,
+          "median_relative_l2": 0.5679722119859449
+        },
+        "Love": {
+          "n": 28,
+          "median_correlation": 0.8351464072723022,
+          "median_relative_l2": 0.6331835122240587
+        }
+      },
+      "per_trace": {
+        "P": [
+          {
+            "station": "TIXI",
+            "component": "BHZ",
+            "corr": 0.658756646612374,
+            "relative_l2": 0.8261019627268308
+          },
+          {
+            "station": "COLA",
+            "component": "BHZ",
+            "corr": 0.8595761012252734,
+            "relative_l2": 0.5293748045697795
+          },
+          {
+            "station": "HIA",
+            "component": "BHZ",
+            "corr": 0.8039268220775454,
+            "relative_l2": 0.6251326334873841
+          },
+          {
+            "station": "MA2",
+            "component": "BHZ",
+            "corr": 0.8680074266023089,
+            "relative_l2": 0.48436777051192537
+          },
+          {
+            "station": "PET",
+            "component": "BHZ",
+            "corr": 0.9263568864800797,
+            "relative_l2": 0.36979406434551765
+          },
+          {
+            "station": "MDJ",
+            "component": "BHZ",
+            "corr": 0.9584344218172287,
+            "relative_l2": 0.46815741246689874
+          },
+          {
+            "station": "YSS",
+            "component": "BHZ",
+            "corr": 0.8989153794855116,
+            "relative_l2": 0.5717659889811543
+          },
+          {
+            "station": "ERM",
+            "component": "BHZ",
+            "corr": 0.7908355092399391,
+            "relative_l2": 0.682456199127659
+          },
+          {
+            "station": "INU",
+            "component": "BHZ",
+            "corr": 0.8308998558081434,
+            "relative_l2": 0.622424600005001
+          },
+          {
+            "station": "GUMO",
+            "component": "BHZ",
+            "corr": 0.4741957531994245,
+            "relative_l2": 0.8617927757614318
+          },
+          {
+            "station": "TARA",
+            "component": "BHZ",
+            "corr": 0.5542964925035857,
+            "relative_l2": 0.7929060340987388
+          },
+          {
+            "station": "SANVU",
+            "component": "BHZ",
+            "corr": 0.8179368009652461,
+            "relative_l2": 0.558387580965804
+          },
+          {
+            "station": "PMG",
+            "component": "BHZ",
+            "corr": 0.8423735309809592,
+            "relative_l2": 0.5603480399394256
+          },
+          {
+            "station": "NOUC",
+            "component": "BHZ",
+            "corr": 0.8409826041694429,
+            "relative_l2": 0.5272282593869648
+          },
+          {
+            "station": "WRAB",
+            "component": "BHZ",
+            "corr": 0.8219750459286863,
+            "relative_l2": 0.5901329691344518
+          },
+          {
+            "station": "CAN",
+            "component": "BHZ",
+            "corr": 0.9063247069007859,
+            "relative_l2": 0.4801732271835566
+          },
+          {
+            "station": "TAU",
+            "component": "BHZ",
+            "corr": 0.8621095192492332,
+            "relative_l2": 0.5031270875394311
+          },
+          {
+            "station": "MBWA",
+            "component": "BHZ",
+            "corr": 0.7335170702906965,
+            "relative_l2": 0.7539000760014019
+          },
+          {
+            "station": "NWAO",
+            "component": "BHZ",
+            "corr": 0.6111421100079746,
+            "relative_l2": 0.7741863965220048
+          },
+          {
+            "station": "CASY",
+            "component": "BHZ",
+            "corr": 0.6781565964702556,
+            "relative_l2": 0.9312967398867549
+          },
+          {
+            "station": "COCO",
+            "component": "BHZ",
+            "corr": 0.41614125409915864,
+            "relative_l2": 0.9545927001690775
+          },
+          {
+            "station": "DGAR",
+            "component": "BHZ",
+            "corr": 0.6622699739449708,
+            "relative_l2": 0.7665958304909857
+          },
+          {
+            "station": "TSUM",
+            "component": "BHZ",
+            "corr": 0.33805985108985076,
+            "relative_l2": 0.8816572424580996
+          },
+          {
+            "station": "KMBO",
+            "component": "BHZ",
+            "corr": 0.41268710561737737,
+            "relative_l2": 0.8516961220525483
+          },
+          {
+            "station": "FURI",
+            "component": "BHZ",
+            "corr": -0.30683698716976787,
+            "relative_l2": 1.2164303052515653
+          },
+          {
+            "station": "EDA",
+            "component": "BHZ",
+            "corr": 0.6313549947957161,
+            "relative_l2": 0.7565897088651292
+          },
+          {
+            "station": "RAYN",
+            "component": "BHZ",
+            "corr": 0.8226681883415047,
+            "relative_l2": 0.5232229552030201
+          },
+          {
+            "station": "TAM",
+            "component": "BHZ",
+            "corr": 0.8713790816152763,
+            "relative_l2": 0.5663267366742224
+          },
+          {
+            "station": "GNI",
+            "component": "BHZ",
+            "corr": 0.8001927242300184,
+            "relative_l2": 0.5392480416214104
+          },
+          {
+            "station": "AQU",
+            "component": "BHZ",
+            "corr": 0.8934155038397401,
+            "relative_l2": 0.4961089674668447
+          },
+          {
+            "station": "PAB",
+            "component": "BHZ",
+            "corr": 0.8205848302596909,
+            "relative_l2": 0.62892713475031
+          },
+          {
+            "station": "KIEV",
+            "component": "BHZ",
+            "corr": 0.9102917397260901,
+            "relative_l2": 0.5983912185729302
+          },
+          {
+            "station": "OBN",
+            "component": "BHZ",
+            "corr": 0.8950532483753256,
+            "relative_l2": 0.5375997382590666
+          },
+          {
+            "station": "VSU",
+            "component": "BHZ",
+            "corr": 0.8811858132468225,
+            "relative_l2": 0.5663648272817723
+          },
+          {
+            "station": "ARTI",
+            "component": "BHZ",
+            "corr": 0.7915459664259112,
+            "relative_l2": 0.5661564741595073
+          },
+          {
+            "station": "LVZ",
+            "component": "BHZ",
+            "corr": 0.7765549144810948,
+            "relative_l2": 0.7365940941173839
+          },
+          {
+            "station": "KEV",
+            "component": "BHZ",
+            "corr": 0.7777976387104002,
+            "relative_l2": 0.6976733958806893
+          },
+          {
+            "station": "ALE",
+            "component": "BHZ",
+            "corr": 0.5865414368415992,
+            "relative_l2": 0.8851082575841411
+          }
+        ],
+        "SH": [
+          {
+            "station": "TIXI",
+            "component": "BHT",
+            "corr": 0.9312937018696521,
+            "relative_l2": 0.5433987984070281
+          },
+          {
+            "station": "BILL",
+            "component": "BHT",
+            "corr": 0.9093414518455907,
+            "relative_l2": 0.5667668047935834
+          },
+          {
+            "station": "MA2",
+            "component": "BHT",
+            "corr": 0.8821001568202169,
+            "relative_l2": 0.4838574822574482
+          },
+          {
+            "station": "YSS",
+            "component": "BHT",
+            "corr": 0.7914285527073959,
+            "relative_l2": 0.6129993630054993
+          },
+          {
+            "station": "ERM",
+            "component": "BHT",
+            "corr": 0.7819967321967128,
+            "relative_l2": 0.7015597500204177
+          },
+          {
+            "station": "MIDW",
+            "component": "BHT",
+            "corr": 0.765429891827186,
+            "relative_l2": 0.6387497934642776
+          },
+          {
+            "station": "TARA",
+            "component": "BHT",
+            "corr": 0.7269033426929441,
+            "relative_l2": 0.754761727591165
+          },
+          {
+            "station": "FUNA",
+            "component": "BHT",
+            "corr": 0.7566303279960175,
+            "relative_l2": 0.6885960130488012
+          },
+          {
+            "station": "PMG",
+            "component": "BHT",
+            "corr": 0.9154365388816166,
+            "relative_l2": 0.7656060181370903
+          },
+          {
+            "station": "WRAB",
+            "component": "BHT",
+            "corr": 0.7225788439849354,
+            "relative_l2": 0.8519252130345758
+          },
+          {
+            "station": "TAU",
+            "component": "BHT",
+            "corr": 0.7490862988825202,
+            "relative_l2": 0.7216487377469996
+          },
+          {
+            "station": "NWAO",
+            "component": "BHT",
+            "corr": 0.8701619554673671,
+            "relative_l2": 0.7651641437533753
+          },
+          {
+            "station": "CASY",
+            "component": "BHT",
+            "corr": 0.716316037168439,
+            "relative_l2": 0.7704926523709992
+          },
+          {
+            "station": "PAF",
+            "component": "BHT",
+            "corr": 0.8350953995879019,
+            "relative_l2": 0.7892036342033876
+          },
+          {
+            "station": "CRZF",
+            "component": "BHT",
+            "corr": 0.8224496998035808,
+            "relative_l2": 0.8135116440408322
+          },
+          {
+            "station": "ROCAM",
+            "component": "BHT",
+            "corr": 0.7771361004386677,
+            "relative_l2": 0.8541570100111201
+          },
+          {
+            "station": "RER",
+            "component": "BHT",
+            "corr": 0.674712400451694,
+            "relative_l2": 0.7189034124819154
+          },
+          {
+            "station": "ABPO",
+            "component": "BHT",
+            "corr": 0.8527014495210975,
+            "relative_l2": 0.6864292516864582
+          },
+          {
+            "station": "LSZ",
+            "component": "BHT",
+            "corr": 0.728799074067463,
+            "relative_l2": 0.7437528658600122
+          },
+          {
+            "station": "KMBO",
+            "component": "BHT",
+            "corr": 0.8918357571980479,
+            "relative_l2": 0.628063271241118
+          },
+          {
+            "station": "FURI",
+            "component": "BHT",
+            "corr": 0.5796857451676589,
+            "relative_l2": 0.7099522994210538
+          },
+          {
+            "station": "EDA",
+            "component": "BHT",
+            "corr": 0.967249087449122,
+            "relative_l2": 0.6382766374280319
+          },
+          {
+            "station": "RAYN",
+            "component": "BHT",
+            "corr": 0.861921204189185,
+            "relative_l2": 0.6126645015424579
+          },
+          {
+            "station": "TAM",
+            "component": "BHT",
+            "corr": 0.8821286995271721,
+            "relative_l2": 0.6830945534781673
+          },
+          {
+            "station": "CUC",
+            "component": "BHT",
+            "corr": 0.638836688519628,
+            "relative_l2": 0.77129977433147
+          },
+          {
+            "station": "KIEV",
+            "component": "BHT",
+            "corr": 0.7253323276151947,
+            "relative_l2": 0.727493550024394
+          },
+          {
+            "station": "ESK",
+            "component": "BHT",
+            "corr": 0.5130788385482258,
+            "relative_l2": 0.8316864927271712
+          },
+          {
+            "station": "LVZ",
+            "component": "BHT",
+            "corr": 0.8170365655391728,
+            "relative_l2": 0.6277710323973643
+          },
+          {
+            "station": "ALE",
+            "component": "BHT",
+            "corr": 0.8487910380097934,
+            "relative_l2": 0.6344676803856201
+          }
+        ],
+        "Rayleigh": [
+          {
+            "station": "TIXI",
+            "component": "BHZ",
+            "corr": 0.8319367727591538,
+            "relative_l2": 1.0250301091001686
+          },
+          {
+            "station": "COLA",
+            "component": "BHZ",
+            "corr": 0.908014391950439,
+            "relative_l2": 0.5679722119859449
+          },
+          {
+            "station": "HIA",
+            "component": "BHZ",
+            "corr": 0.9433208477148423,
+            "relative_l2": 0.4840128316091118
+          },
+          {
+            "station": "MA2",
+            "component": "BHZ",
+            "corr": 0.9561524609675228,
+            "relative_l2": 0.6458694008981865
+          },
+          {
+            "station": "PET",
+            "component": "BHZ",
+            "corr": 0.9631482739557053,
+            "relative_l2": 0.37428331306789925
+          },
+          {
+            "station": "MDJ",
+            "component": "BHZ",
+            "corr": 0.9770605937397918,
+            "relative_l2": 0.23019726339330127
+          },
+          {
+            "station": "YSS",
+            "component": "BHZ",
+            "corr": 0.956518795749953,
+            "relative_l2": 0.2973596213776236
+          },
+          {
+            "station": "ERM",
+            "component": "BHZ",
+            "corr": 0.979243763895864,
+            "relative_l2": 0.20496700719055724
+          },
+          {
+            "station": "MAJO",
+            "component": "BHZ",
+            "corr": 0.9762722491296155,
+            "relative_l2": 0.29166222090320726
+          },
+          {
+            "station": "INU",
+            "component": "BHZ",
+            "corr": 0.9303093610802915,
+            "relative_l2": 0.6052037597208427
+          },
+          {
+            "station": "MIDW",
+            "component": "BHZ",
+            "corr": 0.9266078831295925,
+            "relative_l2": 0.44967514953159105
+          },
+          {
+            "station": "GUMO",
+            "component": "BHZ",
+            "corr": 0.9420396619897335,
+            "relative_l2": 0.36342214250721044
+          },
+          {
+            "station": "FUNA",
+            "component": "BHZ",
+            "corr": 0.861773392894429,
+            "relative_l2": 0.5501079528417947
+          },
+          {
+            "station": "SANVU",
+            "component": "BHZ",
+            "corr": 0.7923641304292969,
+            "relative_l2": 0.6139234691721545
+          },
+          {
+            "station": "DAV",
+            "component": "BHZ",
+            "corr": 0.846057279673569,
+            "relative_l2": 0.5571270947315978
+          },
+          {
+            "station": "PMG",
+            "component": "BHZ",
+            "corr": 0.7879253421593817,
+            "relative_l2": 0.6222619266266779
+          },
+          {
+            "station": "NOUC",
+            "component": "BHZ",
+            "corr": 0.7872736538326336,
+            "relative_l2": 0.629874741709478
+          },
+          {
+            "station": "WRAB",
+            "component": "BHZ",
+            "corr": 0.6007720790419264,
+            "relative_l2": 0.8426492900139885
+          },
+          {
+            "station": "KAPI",
+            "component": "BHZ",
+            "corr": 0.7021368115502101,
+            "relative_l2": 0.7126180434617385
+          },
+          {
+            "station": "TAU",
+            "component": "BHZ",
+            "corr": 0.516455650875455,
+            "relative_l2": 0.896282737598146
+          },
+          {
+            "station": "MBWA",
+            "component": "BHZ",
+            "corr": 0.6458403652292611,
+            "relative_l2": 0.801209589011463
+          },
+          {
+            "station": "NWAO",
+            "component": "BHZ",
+            "corr": 0.6019206647350505,
+            "relative_l2": 0.9419519734589403
+          },
+          {
+            "station": "CASY",
+            "component": "BHZ",
+            "corr": -0.4838474538681604,
+            "relative_l2": 1.6381852388827922
+          },
+          {
+            "station": "COCO",
+            "component": "BHZ",
+            "corr": -0.7706958054617985,
+            "relative_l2": 1.1635571035039876
+          },
+          {
+            "station": "PAF",
+            "component": "BHZ",
+            "corr": 0.41704170849359384,
+            "relative_l2": 0.9155400237538592
+          },
+          {
+            "station": "CRZF",
+            "component": "BHZ",
+            "corr": 0.2698676746197422,
+            "relative_l2": 1.331289620614586
+          },
+          {
+            "station": "ROCAM",
+            "component": "BHZ",
+            "corr": 0.6675441311999234,
+            "relative_l2": 0.7451788336641725
+          },
+          {
+            "station": "RER",
+            "component": "BHZ",
+            "corr": 0.7464350495118279,
+            "relative_l2": 0.6662344183799709
+          },
+          {
+            "station": "ABPO",
+            "component": "BHZ",
+            "corr": 0.8372446275074966,
+            "relative_l2": 0.5602049222392137
+          },
+          {
+            "station": "BOSA",
+            "component": "BHZ",
+            "corr": 0.6964580047057333,
+            "relative_l2": 0.7176726150727877
+          },
+          {
+            "station": "LBTB",
+            "component": "BHZ",
+            "corr": 0.8134624547923271,
+            "relative_l2": 0.5817204385987903
+          },
+          {
+            "station": "TSUM",
+            "component": "BHZ",
+            "corr": 0.857239067703471,
+            "relative_l2": 0.5374321709446737
+          },
+          {
+            "station": "KMBO",
+            "component": "BHZ",
+            "corr": 0.7689765493573933,
+            "relative_l2": 0.6399116826749052
+          },
+          {
+            "station": "EDA",
+            "component": "BHZ",
+            "corr": 0.655048753108282,
+            "relative_l2": 0.7579832418946133
+          },
+          {
+            "station": "UOSS",
+            "component": "BHZ",
+            "corr": 0.9706804880746249,
+            "relative_l2": 0.2658180241323715
+          },
+          {
+            "station": "TAM",
+            "component": "BHZ",
+            "corr": 0.9381079652553433,
+            "relative_l2": 0.3477039362513882
+          },
+          {
+            "station": "GNI",
+            "component": "BHZ",
+            "corr": 0.9482504505359239,
+            "relative_l2": 0.37945695294998144
+          },
+          {
+            "station": "TIRR",
+            "component": "BHZ",
+            "corr": 0.9291348927241442,
+            "relative_l2": 0.4674453691282515
+          },
+          {
+            "station": "PAB",
+            "component": "BHZ",
+            "corr": 0.955181695852182,
+            "relative_l2": 0.32685788987605596
+          },
+          {
+            "station": "SSB",
+            "component": "BHZ",
+            "corr": 0.9517014659599646,
+            "relative_l2": 0.376753302656357
+          },
+          {
+            "station": "KIEV",
+            "component": "BHZ",
+            "corr": 0.9222926680917973,
+            "relative_l2": 0.5645392740183943
+          },
+          {
+            "station": "OBN",
+            "component": "BHZ",
+            "corr": 0.9416376718486367,
+            "relative_l2": 0.5193089068795459
+          },
+          {
+            "station": "ESK",
+            "component": "BHZ",
+            "corr": 0.8837564082614373,
+            "relative_l2": 0.6031950925583851
+          },
+          {
+            "station": "ARTI",
+            "component": "BHZ",
+            "corr": 0.9497630057372206,
+            "relative_l2": 0.40692446921195835
+          },
+          {
+            "station": "LVZ",
+            "component": "BHZ",
+            "corr": 0.9086705233211358,
+            "relative_l2": 0.5393910200369414
+          },
+          {
+            "station": "KEV",
+            "component": "BHZ",
+            "corr": 0.9073232045618208,
+            "relative_l2": 0.4877337146396292
+          },
+          {
+            "station": "ALE",
+            "component": "BHZ",
+            "corr": 0.27908825226383455,
+            "relative_l2": 0.9634158419645055
+          }
+        ],
+        "Love": [
+          {
+            "station": "TIXI",
+            "component": "BHT",
+            "corr": 0.9643915154782222,
+            "relative_l2": 0.463893066289758
+          },
+          {
+            "station": "HIA",
+            "component": "BHT",
+            "corr": 0.9554887820439836,
+            "relative_l2": 0.42659572626930065
+          },
+          {
+            "station": "MA2",
+            "component": "BHT",
+            "corr": 0.9527829343014926,
+            "relative_l2": 0.6157697409599434
+          },
+          {
+            "station": "MDJ",
+            "component": "BHT",
+            "corr": 0.30800677036679497,
+            "relative_l2": 0.9549923081342555
+          },
+          {
+            "station": "ERM",
+            "component": "BHT",
+            "corr": 0.6829492984219804,
+            "relative_l2": 0.8539236128500441
+          },
+          {
+            "station": "INU",
+            "component": "BHT",
+            "corr": 0.8141089424202985,
+            "relative_l2": 1.1265178183620466
+          },
+          {
+            "station": "TARA",
+            "component": "BHT",
+            "corr": 0.9055824344717898,
+            "relative_l2": 0.4268914823850009
+          },
+          {
+            "station": "PMG",
+            "component": "BHT",
+            "corr": 0.8553734633972031,
+            "relative_l2": 0.5230754032716706
+          },
+          {
+            "station": "WRAB",
+            "component": "BHT",
+            "corr": 0.8086015713705033,
+            "relative_l2": 0.7575759353794612
+          },
+          {
+            "station": "TAU",
+            "component": "BHT",
+            "corr": 0.500183162081886,
+            "relative_l2": 0.8659810095649066
+          },
+          {
+            "station": "NWAO",
+            "component": "BHT",
+            "corr": 0.5421028271571766,
+            "relative_l2": 0.8632951219265511
+          },
+          {
+            "station": "CASY",
+            "component": "BHT",
+            "corr": 0.634530056943696,
+            "relative_l2": 0.8038666559400547
+          },
+          {
+            "station": "PAF",
+            "component": "BHT",
+            "corr": 0.7045297342420256,
+            "relative_l2": 0.7424154071598764
+          },
+          {
+            "station": "CRZF",
+            "component": "BHT",
+            "corr": 0.5624435698529895,
+            "relative_l2": 1.038978918561495
+          },
+          {
+            "station": "ROCAM",
+            "component": "BHT",
+            "corr": 0.3672576344899973,
+            "relative_l2": 0.9734374217914162
+          },
+          {
+            "station": "RER",
+            "component": "BHT",
+            "corr": 0.8711304421055647,
+            "relative_l2": 0.6070378125640005
+          },
+          {
+            "station": "BOSA",
+            "component": "BHT",
+            "corr": 0.6069652310222519,
+            "relative_l2": 0.7951152597683949
+          },
+          {
+            "station": "LSZ",
+            "component": "BHT",
+            "corr": 0.7950167661190658,
+            "relative_l2": 0.6077332022624756
+          },
+          {
+            "station": "KMBO",
+            "component": "BHT",
+            "corr": 0.9005191739032337,
+            "relative_l2": 0.44250349393436655
+          },
+          {
+            "station": "FURI",
+            "component": "BHT",
+            "corr": 0.9472033628677708,
+            "relative_l2": 0.3368239758659473
+          },
+          {
+            "station": "EDA",
+            "component": "BHT",
+            "corr": 0.9388901994727163,
+            "relative_l2": 0.37827130569530565
+          },
+          {
+            "station": "UOSS",
+            "component": "BHT",
+            "corr": 0.8914428421997549,
+            "relative_l2": 0.48022342864892914
+          },
+          {
+            "station": "TAM",
+            "component": "BHT",
+            "corr": 0.9315911798767592,
+            "relative_l2": 0.3686087007453814
+          },
+          {
+            "station": "GNI",
+            "component": "BHT",
+            "corr": 0.8315301123370097,
+            "relative_l2": 0.5869052735867671
+          },
+          {
+            "station": "SSB",
+            "component": "BHT",
+            "corr": 0.8295879522519095,
+            "relative_l2": 0.7149922601781683
+          },
+          {
+            "station": "OBN",
+            "component": "BHT",
+            "corr": 0.8387627022075946,
+            "relative_l2": 0.6505972834881739
+          },
+          {
+            "station": "KEV",
+            "component": "BHT",
+            "corr": 0.9563252319200295,
+            "relative_l2": 0.7172193350249456
+          },
+          {
+            "station": "ALE",
+            "component": "BHT",
+            "corr": 0.9487647983283412,
+            "relative_l2": 0.6042988762204662
+          }
+        ]
+      },
+      "solution_sha256": "7b1ec6e61e1b94336face4854f07901c40d0d7025b569ece88c2ec8df44f37b9"
+    },
+    "trial": {
+      "grid": {
+        "neighbours": [],
+        "strike": 357.9153409190945,
+        "dip": 43.31694108998629,
+        "rake": -179.22154074857522,
+        "rupture_vel": 2.5,
+        "min_vel": 1.0,
+        "max_vel": 3.125,
+        "delay_segment": 0,
+        "delta_strike": 5.82457503392872,
+        "delta_dip": 4.242857142857143,
+        "stk_subfaults": 90,
+        "dip_subfaults": 7,
+        "hyp_stk": 61,
+        "hyp_dip": 3
+      },
+      "peak_slip_m": 15.99340332,
+      "active_edge_20pct": {
+        "first": 0,
+        "last": 7,
+        "upper": 8,
+        "lower": 26
+      },
+      "moment_rate": {
+        "moment_Nm": 8.86095672679999e+20,
+        "integrated_Nm": 8.860956726799999e+20,
+        "t05_s": 14.818214486905381,
+        "t50_s": 49.85550401712612,
+        "t95_s": 163.95015690151814,
+        "t95_minus_t05_s": 149.13194241461275,
+        "definition": "Native asymmetric-cosine rise/fall and subfault/vrupture boxcar; cumulative model moment quantiles, not BP significant duration.",
+        "t90_s": 159.6299092633588,
+        "cumulative_moment_fraction_at_90s": 0.7151552472513346,
+        "t99_s": 169.0144957408796,
+        "t99_minus_t05_s": 154.1962812539742,
+        "outer_boundary_moment_fraction": 0.3410289677603801,
+        "south_edge_moment_fraction": 0.0008690050563852392,
+        "north_edge_moment_fraction": 0.06131418048310517,
+        "upper_edge_moment_fraction": 0.0457121085215229,
+        "lower_edge_moment_fraction": 0.24350697128268478
+      },
+      "last_positive_s": 173.48,
+      "waveform_metrics": {
+        "P": {
+          "n": 38,
+          "median_correlation": 0.736183349395463,
+          "median_relative_l2": 0.7340672080350827
+        },
+        "SH": {
+          "n": 29,
+          "median_correlation": 0.6434688918735323,
+          "median_relative_l2": 0.8196657785604141
+        },
+        "Rayleigh": {
+          "n": 47,
+          "median_correlation": 0.9113085514553952,
+          "median_relative_l2": 0.5596933072235586
+        },
+        "Love": {
+          "n": 28,
+          "median_correlation": 0.883447798785864,
+          "median_relative_l2": 0.6104041303661139
+        }
+      },
+      "per_trace": {
+        "P": [
+          {
+            "station": "TIXI",
+            "component": "BHZ",
+            "corr": 0.5808850290636772,
+            "relative_l2": 0.9653964927034853
+          },
+          {
+            "station": "COLA",
+            "component": "BHZ",
+            "corr": 0.7393433402095758,
+            "relative_l2": 0.8188052900757782
+          },
+          {
+            "station": "HIA",
+            "component": "BHZ",
+            "corr": 0.7446555699220576,
+            "relative_l2": 0.7353122404135533
+          },
+          {
+            "station": "MA2",
+            "component": "BHZ",
+            "corr": 0.659333605138774,
+            "relative_l2": 0.7956343873274467
+          },
+          {
+            "station": "PET",
+            "component": "BHZ",
+            "corr": 0.6991152522906552,
+            "relative_l2": 0.7328221756566123
+          },
+          {
+            "station": "MDJ",
+            "component": "BHZ",
+            "corr": 0.7616968172948766,
+            "relative_l2": 0.7418758153841933
+          },
+          {
+            "station": "YSS",
+            "component": "BHZ",
+            "corr": 0.6621428134017902,
+            "relative_l2": 0.8026808620077323
+          },
+          {
+            "station": "ERM",
+            "component": "BHZ",
+            "corr": 0.536998896146845,
+            "relative_l2": 0.86012190830942
+          },
+          {
+            "station": "INU",
+            "component": "BHZ",
+            "corr": 0.39690145633143237,
+            "relative_l2": 1.0359348959710901
+          },
+          {
+            "station": "GUMO",
+            "component": "BHZ",
+            "corr": 0.47220181007711437,
+            "relative_l2": 0.9858604792140805
+          },
+          {
+            "station": "TARA",
+            "component": "BHZ",
+            "corr": 0.5107668944460139,
+            "relative_l2": 0.8607568544599198
+          },
+          {
+            "station": "SANVU",
+            "component": "BHZ",
+            "corr": 0.7741939531161467,
+            "relative_l2": 0.6906108011321921
+          },
+          {
+            "station": "PMG",
+            "component": "BHZ",
+            "corr": 0.7888512509792028,
+            "relative_l2": 0.65359887320324
+          },
+          {
+            "station": "NOUC",
+            "component": "BHZ",
+            "corr": 0.7925372742346456,
+            "relative_l2": 0.6785471017191289
+          },
+          {
+            "station": "WRAB",
+            "component": "BHZ",
+            "corr": 0.824447038849766,
+            "relative_l2": 0.615860991249954
+          },
+          {
+            "station": "CAN",
+            "component": "BHZ",
+            "corr": 0.8895053252598569,
+            "relative_l2": 0.5547542700865344
+          },
+          {
+            "station": "TAU",
+            "component": "BHZ",
+            "corr": 0.8437900355365334,
+            "relative_l2": 0.5992876646140315
+          },
+          {
+            "station": "MBWA",
+            "component": "BHZ",
+            "corr": 0.7823707758845457,
+            "relative_l2": 0.6642041970484436
+          },
+          {
+            "station": "NWAO",
+            "component": "BHZ",
+            "corr": 0.7349066364272265,
+            "relative_l2": 0.6692005360284232
+          },
+          {
+            "station": "CASY",
+            "component": "BHZ",
+            "corr": 0.6592409262810156,
+            "relative_l2": 1.3338880091920982
+          },
+          {
+            "station": "COCO",
+            "component": "BHZ",
+            "corr": 0.45224470364868774,
+            "relative_l2": 0.9253078780348896
+          },
+          {
+            "station": "DGAR",
+            "component": "BHZ",
+            "corr": 0.5365180351245445,
+            "relative_l2": 0.9159907144902097
+          },
+          {
+            "station": "TSUM",
+            "component": "BHZ",
+            "corr": 0.33330282059596267,
+            "relative_l2": 1.0260989595881065
+          },
+          {
+            "station": "KMBO",
+            "component": "BHZ",
+            "corr": 0.41875683567899863,
+            "relative_l2": 0.972209997538525
+          },
+          {
+            "station": "FURI",
+            "component": "BHZ",
+            "corr": 0.03379896884211063,
+            "relative_l2": 1.180101439490767
+          },
+          {
+            "station": "EDA",
+            "component": "BHZ",
+            "corr": 0.5914978378566563,
+            "relative_l2": 0.8333729799040162
+          },
+          {
+            "station": "RAYN",
+            "component": "BHZ",
+            "corr": 0.713120638228327,
+            "relative_l2": 0.6813577219763182
+          },
+          {
+            "station": "TAM",
+            "component": "BHZ",
+            "corr": 0.8034637652125864,
+            "relative_l2": 0.7082701731582969
+          },
+          {
+            "station": "GNI",
+            "component": "BHZ",
+            "corr": 0.7374600623636994,
+            "relative_l2": 0.6496911805331284
+          },
+          {
+            "station": "AQU",
+            "component": "BHZ",
+            "corr": 0.8011543952969223,
+            "relative_l2": 0.6616538348845937
+          },
+          {
+            "station": "PAB",
+            "component": "BHZ",
+            "corr": 0.7741131054877012,
+            "relative_l2": 0.7487086381120164
+          },
+          {
+            "station": "KIEV",
+            "component": "BHZ",
+            "corr": 0.8751014142320498,
+            "relative_l2": 0.6614476964822186
+          },
+          {
+            "station": "OBN",
+            "component": "BHZ",
+            "corr": 0.8204947940632177,
+            "relative_l2": 0.6315831361846433
+          },
+          {
+            "station": "VSU",
+            "component": "BHZ",
+            "corr": 0.8531052337143473,
+            "relative_l2": 0.639660327216838
+          },
+          {
+            "station": "ARTI",
+            "component": "BHZ",
+            "corr": 0.7156590117912013,
+            "relative_l2": 0.636104063466193
+          },
+          {
+            "station": "LVZ",
+            "component": "BHZ",
+            "corr": 0.7871966984611563,
+            "relative_l2": 0.7205818766141421
+          },
+          {
+            "station": "KEV",
+            "component": "BHZ",
+            "corr": 0.7722642319209327,
+            "relative_l2": 0.7131346229652317
+          },
+          {
+            "station": "ALE",
+            "component": "BHZ",
+            "corr": 0.5306817771378707,
+            "relative_l2": 0.9745042508272295
+          }
+        ],
+        "SH": [
+          {
+            "station": "TIXI",
+            "component": "BHT",
+            "corr": 0.5656220216301806,
+            "relative_l2": 0.8196657785604141
+          },
+          {
+            "station": "BILL",
+            "component": "BHT",
+            "corr": 0.5720930516622029,
+            "relative_l2": 0.7860009610167955
+          },
+          {
+            "station": "MA2",
+            "component": "BHT",
+            "corr": 0.6038345530318603,
+            "relative_l2": 0.7403152731941713
+          },
+          {
+            "station": "YSS",
+            "component": "BHT",
+            "corr": 0.824273050760308,
+            "relative_l2": 0.6061405780424842
+          },
+          {
+            "station": "ERM",
+            "component": "BHT",
+            "corr": 0.6963114290956346,
+            "relative_l2": 0.7929654782971179
+          },
+          {
+            "station": "MIDW",
+            "component": "BHT",
+            "corr": 0.8662513532051446,
+            "relative_l2": 0.5392377748698598
+          },
+          {
+            "station": "TARA",
+            "component": "BHT",
+            "corr": 0.92892844084955,
+            "relative_l2": 0.6733334054239428
+          },
+          {
+            "station": "FUNA",
+            "component": "BHT",
+            "corr": 0.9085654026385181,
+            "relative_l2": 0.5209931803062094
+          },
+          {
+            "station": "PMG",
+            "component": "BHT",
+            "corr": 0.912975318994487,
+            "relative_l2": 0.746591743439421
+          },
+          {
+            "station": "WRAB",
+            "component": "BHT",
+            "corr": 0.6858513753267756,
+            "relative_l2": 0.7953795709232133
+          },
+          {
+            "station": "TAU",
+            "component": "BHT",
+            "corr": 0.2990404574885253,
+            "relative_l2": 0.9242965541578813
+          },
+          {
+            "station": "NWAO",
+            "component": "BHT",
+            "corr": 0.4573557781077776,
+            "relative_l2": 0.9341700876081277
+          },
+          {
+            "station": "CASY",
+            "component": "BHT",
+            "corr": 0.935719333756217,
+            "relative_l2": 0.8297557374593559
+          },
+          {
+            "station": "PAF",
+            "component": "BHT",
+            "corr": 0.6301654905090833,
+            "relative_l2": 0.888804778535411
+          },
+          {
+            "station": "CRZF",
+            "component": "BHT",
+            "corr": 0.8106692193228147,
+            "relative_l2": 0.8232389855892288
+          },
+          {
+            "station": "ROCAM",
+            "component": "BHT",
+            "corr": 0.7010223866155856,
+            "relative_l2": 0.8213523432874646
+          },
+          {
+            "station": "RER",
+            "component": "BHT",
+            "corr": 0.5543159030696633,
+            "relative_l2": 0.8368175156269316
+          },
+          {
+            "station": "ABPO",
+            "component": "BHT",
+            "corr": 0.605343559853341,
+            "relative_l2": 0.8243066704462382
+          },
+          {
+            "station": "LSZ",
+            "component": "BHT",
+            "corr": 0.5989418491510277,
+            "relative_l2": 0.8474281232337989
+          },
+          {
+            "station": "KMBO",
+            "component": "BHT",
+            "corr": 0.718470955188713,
+            "relative_l2": 0.7695213171634524
+          },
+          {
+            "station": "FURI",
+            "component": "BHT",
+            "corr": 0.39754143545049564,
+            "relative_l2": 0.8470210767000909
+          },
+          {
+            "station": "EDA",
+            "component": "BHT",
+            "corr": 0.8517916192688614,
+            "relative_l2": 0.7468385655484331
+          },
+          {
+            "station": "RAYN",
+            "component": "BHT",
+            "corr": 0.7918971708194368,
+            "relative_l2": 0.7221226809952704
+          },
+          {
+            "station": "TAM",
+            "component": "BHT",
+            "corr": 0.7764010996956388,
+            "relative_l2": 0.7787524372537342
+          },
+          {
+            "station": "CUC",
+            "component": "BHT",
+            "corr": 0.4824969968909657,
+            "relative_l2": 0.8570575569319668
+          },
+          {
+            "station": "KIEV",
+            "component": "BHT",
+            "corr": 0.6434688918735323,
+            "relative_l2": 0.8048251179918062
+          },
+          {
+            "station": "ESK",
+            "component": "BHT",
+            "corr": 0.5006648752251532,
+            "relative_l2": 0.8590457044701089
+          },
+          {
+            "station": "LVZ",
+            "component": "BHT",
+            "corr": 0.3891279081946144,
+            "relative_l2": 0.8831194768308738
+          },
+          {
+            "station": "ALE",
+            "component": "BHT",
+            "corr": 0.40246104919473563,
+            "relative_l2": 0.8539716699210571
+          }
+        ],
+        "Rayleigh": [
+          {
+            "station": "TIXI",
+            "component": "BHZ",
+            "corr": 0.8313006297672504,
+            "relative_l2": 0.621783006866601
+          },
+          {
+            "station": "COLA",
+            "component": "BHZ",
+            "corr": 0.8951570786934295,
+            "relative_l2": 0.45057767759801237
+          },
+          {
+            "station": "HIA",
+            "component": "BHZ",
+            "corr": 0.9061732639752211,
+            "relative_l2": 0.44454650405864055
+          },
+          {
+            "station": "MA2",
+            "component": "BHZ",
+            "corr": 0.9113085514553952,
+            "relative_l2": 0.41492423792420174
+          },
+          {
+            "station": "PET",
+            "component": "BHZ",
+            "corr": 0.9228321903194515,
+            "relative_l2": 0.4306033882164627
+          },
+          {
+            "station": "MDJ",
+            "component": "BHZ",
+            "corr": 0.9228999101645382,
+            "relative_l2": 0.49795907363871633
+          },
+          {
+            "station": "YSS",
+            "component": "BHZ",
+            "corr": 0.9026915186446772,
+            "relative_l2": 0.5375329144579122
+          },
+          {
+            "station": "ERM",
+            "component": "BHZ",
+            "corr": 0.929041728301122,
+            "relative_l2": 0.5491698063388302
+          },
+          {
+            "station": "MAJO",
+            "component": "BHZ",
+            "corr": 0.8992514771787542,
+            "relative_l2": 0.659269242369993
+          },
+          {
+            "station": "INU",
+            "component": "BHZ",
+            "corr": 0.9262179173195004,
+            "relative_l2": 0.42847985349198914
+          },
+          {
+            "station": "MIDW",
+            "component": "BHZ",
+            "corr": 0.9036156463178544,
+            "relative_l2": 0.7123678146078399
+          },
+          {
+            "station": "GUMO",
+            "component": "BHZ",
+            "corr": 0.9437056654218025,
+            "relative_l2": 0.3336969099457382
+          },
+          {
+            "station": "FUNA",
+            "component": "BHZ",
+            "corr": 0.9505546279098266,
+            "relative_l2": 0.5596933072235586
+          },
+          {
+            "station": "SANVU",
+            "component": "BHZ",
+            "corr": 0.9357320475563848,
+            "relative_l2": 0.5502435707686422
+          },
+          {
+            "station": "DAV",
+            "component": "BHZ",
+            "corr": 0.9667022704319916,
+            "relative_l2": 0.5336268611007732
+          },
+          {
+            "station": "PMG",
+            "component": "BHZ",
+            "corr": 0.9435053993599455,
+            "relative_l2": 0.5587475808113822
+          },
+          {
+            "station": "NOUC",
+            "component": "BHZ",
+            "corr": 0.9478325093922054,
+            "relative_l2": 0.5774472956112623
+          },
+          {
+            "station": "WRAB",
+            "component": "BHZ",
+            "corr": 0.8315454527395654,
+            "relative_l2": 0.5938022651940761
+          },
+          {
+            "station": "KAPI",
+            "component": "BHZ",
+            "corr": 0.9085879985000338,
+            "relative_l2": 0.5691548465699221
+          },
+          {
+            "station": "TAU",
+            "component": "BHZ",
+            "corr": 0.7539799322540203,
+            "relative_l2": 0.6818258304933178
+          },
+          {
+            "station": "MBWA",
+            "component": "BHZ",
+            "corr": 0.8410201747027671,
+            "relative_l2": 0.5715919239282053
+          },
+          {
+            "station": "NWAO",
+            "component": "BHZ",
+            "corr": 0.8046109283629642,
+            "relative_l2": 0.5939540850371056
+          },
+          {
+            "station": "CASY",
+            "component": "BHZ",
+            "corr": -0.5158842735936919,
+            "relative_l2": 1.5230685649755442
+          },
+          {
+            "station": "COCO",
+            "component": "BHZ",
+            "corr": -0.7566793987063305,
+            "relative_l2": 1.1574733694109918
+          },
+          {
+            "station": "PAF",
+            "component": "BHZ",
+            "corr": 0.6215573089580438,
+            "relative_l2": 0.8259769783228058
+          },
+          {
+            "station": "CRZF",
+            "component": "BHZ",
+            "corr": 0.49148578753139144,
+            "relative_l2": 0.9206780973919515
+          },
+          {
+            "station": "ROCAM",
+            "component": "BHZ",
+            "corr": 0.8513813138868003,
+            "relative_l2": 0.6631354510814669
+          },
+          {
+            "station": "RER",
+            "component": "BHZ",
+            "corr": 0.9098237596469649,
+            "relative_l2": 0.6242861517959363
+          },
+          {
+            "station": "ABPO",
+            "component": "BHZ",
+            "corr": 0.9512900808153752,
+            "relative_l2": 0.6069756029340467
+          },
+          {
+            "station": "BOSA",
+            "component": "BHZ",
+            "corr": 0.8738003574020423,
+            "relative_l2": 0.6766003999237253
+          },
+          {
+            "station": "LBTB",
+            "component": "BHZ",
+            "corr": 0.941428347684667,
+            "relative_l2": 0.597045065634319
+          },
+          {
+            "station": "TSUM",
+            "component": "BHZ",
+            "corr": 0.9170149747565194,
+            "relative_l2": 0.6953667439593466
+          },
+          {
+            "station": "KMBO",
+            "component": "BHZ",
+            "corr": 0.774833471614403,
+            "relative_l2": 0.7893062529328846
+          },
+          {
+            "station": "EDA",
+            "component": "BHZ",
+            "corr": 0.5277552758809405,
+            "relative_l2": 0.8497228107951514
+          },
+          {
+            "station": "UOSS",
+            "component": "BHZ",
+            "corr": 0.8913973658725693,
+            "relative_l2": 0.5232515292003639
+          },
+          {
+            "station": "TAM",
+            "component": "BHZ",
+            "corr": 0.8560762743192321,
+            "relative_l2": 0.5649957905197743
+          },
+          {
+            "station": "GNI",
+            "component": "BHZ",
+            "corr": 0.9142056467279077,
+            "relative_l2": 0.42194164117617117
+          },
+          {
+            "station": "TIRR",
+            "component": "BHZ",
+            "corr": 0.9159518385783755,
+            "relative_l2": 0.4101525431703081
+          },
+          {
+            "station": "PAB",
+            "component": "BHZ",
+            "corr": 0.9342080967034418,
+            "relative_l2": 0.3980479798796266
+          },
+          {
+            "station": "SSB",
+            "component": "BHZ",
+            "corr": 0.949089506689792,
+            "relative_l2": 0.3409580848305491
+          },
+          {
+            "station": "KIEV",
+            "component": "BHZ",
+            "corr": 0.9408497616091132,
+            "relative_l2": 0.33893511661798303
+          },
+          {
+            "station": "OBN",
+            "component": "BHZ",
+            "corr": 0.9554931540834165,
+            "relative_l2": 0.29571170705568917
+          },
+          {
+            "station": "ESK",
+            "component": "BHZ",
+            "corr": 0.9166969397330498,
+            "relative_l2": 0.3996399933792957
+          },
+          {
+            "station": "ARTI",
+            "component": "BHZ",
+            "corr": 0.9645744751129974,
+            "relative_l2": 0.272469706570249
+          },
+          {
+            "station": "LVZ",
+            "component": "BHZ",
+            "corr": 0.9305266461653443,
+            "relative_l2": 0.36711993613292004
+          },
+          {
+            "station": "KEV",
+            "component": "BHZ",
+            "corr": 0.9294821887081773,
+            "relative_l2": 0.37138143165120646
+          },
+          {
+            "station": "ALE",
+            "component": "BHZ",
+            "corr": 0.43972792370943703,
+            "relative_l2": 0.8986907905454963
+          }
+        ],
+        "Love": [
+          {
+            "station": "TIXI",
+            "component": "BHT",
+            "corr": 0.948083058619002,
+            "relative_l2": 0.3183282611699481
+          },
+          {
+            "station": "HIA",
+            "component": "BHT",
+            "corr": 0.9300442693893166,
+            "relative_l2": 0.43735609457278174
+          },
+          {
+            "station": "MA2",
+            "component": "BHT",
+            "corr": 0.9078299017496082,
+            "relative_l2": 0.42115901952920715
+          },
+          {
+            "station": "MDJ",
+            "component": "BHT",
+            "corr": 0.1683089974421616,
+            "relative_l2": 1.0144875903060546
+          },
+          {
+            "station": "ERM",
+            "component": "BHT",
+            "corr": 0.5506410239070937,
+            "relative_l2": 0.8735998030925514
+          },
+          {
+            "station": "INU",
+            "component": "BHT",
+            "corr": 0.6853443666867955,
+            "relative_l2": 0.8714743652343505
+          },
+          {
+            "station": "TARA",
+            "component": "BHT",
+            "corr": 0.934379931599338,
+            "relative_l2": 0.5437824269935368
+          },
+          {
+            "station": "PMG",
+            "component": "BHT",
+            "corr": 0.9336515929319584,
+            "relative_l2": 0.5980187141658967
+          },
+          {
+            "station": "WRAB",
+            "component": "BHT",
+            "corr": 0.8712669635022431,
+            "relative_l2": 0.7634910438963879
+          },
+          {
+            "station": "TAU",
+            "component": "BHT",
+            "corr": 0.7641534055337228,
+            "relative_l2": 0.753485831531157
+          },
+          {
+            "station": "NWAO",
+            "component": "BHT",
+            "corr": 0.7750303974845475,
+            "relative_l2": 0.6820520830011387
+          },
+          {
+            "station": "CASY",
+            "component": "BHT",
+            "corr": 0.8269507079931491,
+            "relative_l2": 0.6031230924281865
+          },
+          {
+            "station": "PAF",
+            "component": "BHT",
+            "corr": 0.8863747495899548,
+            "relative_l2": 0.523388371256231
+          },
+          {
+            "station": "CRZF",
+            "component": "BHT",
+            "corr": 0.786985505290498,
+            "relative_l2": 0.6176851683040412
+          },
+          {
+            "station": "ROCAM",
+            "component": "BHT",
+            "corr": 0.40151461770734465,
+            "relative_l2": 0.9181655782806325
+          },
+          {
+            "station": "RER",
+            "component": "BHT",
+            "corr": 0.9253455890142258,
+            "relative_l2": 0.6215220825116304
+          },
+          {
+            "station": "BOSA",
+            "component": "BHT",
+            "corr": 0.8119310999147313,
+            "relative_l2": 0.6960304534828646
+          },
+          {
+            "station": "LSZ",
+            "component": "BHT",
+            "corr": 0.9294379521111734,
+            "relative_l2": 0.5639891730949969
+          },
+          {
+            "station": "KMBO",
+            "component": "BHT",
+            "corr": 0.949527241848341,
+            "relative_l2": 0.5393834692966701
+          },
+          {
+            "station": "FURI",
+            "component": "BHT",
+            "corr": 0.9090506315847461,
+            "relative_l2": 0.5013687346536168
+          },
+          {
+            "station": "EDA",
+            "component": "BHT",
+            "corr": 0.8657138462447378,
+            "relative_l2": 0.6383308761306709
+          },
+          {
+            "station": "UOSS",
+            "component": "BHT",
+            "corr": 0.9158394566732824,
+            "relative_l2": 0.503091677941949
+          },
+          {
+            "station": "TAM",
+            "component": "BHT",
+            "corr": 0.9070442941938232,
+            "relative_l2": 0.5304948962788747
+          },
+          {
+            "station": "GNI",
+            "component": "BHT",
+            "corr": 0.8805208479817733,
+            "relative_l2": 0.6998514162294484
+          },
+          {
+            "station": "SSB",
+            "component": "BHT",
+            "corr": 0.6693987953812299,
+            "relative_l2": 0.7963794743660443
+          },
+          {
+            "station": "OBN",
+            "component": "BHT",
+            "corr": 0.7811669263566335,
+            "relative_l2": 0.6356723839211285
+          },
+          {
+            "station": "KEV",
+            "component": "BHT",
+            "corr": 0.944135359930861,
+            "relative_l2": 0.426255778313001
+          },
+          {
+            "station": "ALE",
+            "component": "BHT",
+            "corr": 0.9293630951566016,
+            "relative_l2": 0.4021495930909134
+          }
+        ]
+      },
+      "solution_sha256": "c3ec0624640304b562582cb722d48f98a467886e8a5705b3cedcd5d058c6e135"
+    }
+  }
+}

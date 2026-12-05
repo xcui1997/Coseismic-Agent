@@ -1,0 +1,65 @@
+{
+  "event_id": "us7000pn9s",
+  "scope": "Saved A NP2, not an expanded-grid re-inversion; BP displayed native 0–120 s noise-exceeding windows.",
+  "geometry": {
+    "along_strike_cells": 35,
+    "down_dip_cells": 7,
+    "cell_width_km": 5.82457503392872,
+    "hypocentral_cell_1_based": 18,
+    "nominal_south_edge_km": -101.9300630937526,
+    "nominal_north_edge_km": 101.9300630937526
+  },
+  "boundary": {
+    "south_edge_slip_m": [
+      3.29862396,
+      5.481019290000001,
+      6.9464038100000005,
+      8.41277893,
+      8.79317871,
+      7.739683230000001,
+      5.0084954800000006
+    ],
+    "south_edge_moment_fraction": 0.043606640162806076,
+    "north_edge_moment_fraction": 0.0013080011690713225
+  },
+  "bp": {
+    "NA": {
+      "noise_exceeding_frames": 125,
+      "noise_and_spatial_gate_frames": 0,
+      "qualified_south_of_nominal_edge": 0,
+      "qualified_north_of_nominal_edge": 0,
+      "qualified_projected_range_km": null
+    },
+    "EU": {
+      "noise_exceeding_frames": 130,
+      "noise_and_spatial_gate_frames": 44,
+      "qualified_south_of_nominal_edge": 29,
+      "qualified_north_of_nominal_edge": 8,
+      "qualified_projected_range_km": [
+        -295.859491817,
+        138.201837355
+      ]
+    },
+    "AU": {
+      "noise_exceeding_frames": 101,
+      "noise_and_spatial_gate_frames": 56,
+      "qualified_south_of_nominal_edge": 40,
+      "qualified_north_of_nominal_edge": 0,
+      "qualified_projected_range_km": [
+        -310.217592718,
+        44.2898591782
+      ]
+    }
+  },
+  "limitations": [
+    "10 s BP windows overlap by 9 s, so frame counts are not independent samples.",
+    "The along-strike scalar projection against nominal model edges is a diagnostic and not a geographic polygon containment test.",
+    "BP quality gates do not establish resolution or calibrate its time axis; a peak outside the grid does not by itself demonstrate physical slip there.",
+    "The nonzero boundary slip motivates a larger-grid sensitivity experiment but does not prove where the rupture stopped."
+  ],
+  "inputs_sha256": {
+    "ff-np2.txt": "7b1ec6e61e1b94336face4854f07901c40d0d7025b569ece88c2ec8df44f37b9",
+    "ff-np2-geometry.json": "2c91706eefaf8cfa11a0fdbb947368fdf22a2b758c6de8597e9de16777777c19",
+    "bp-displayed-peaks.csv": "5fcc9daa444ee7b3ff426e7e8a528509de98d38e6040146f4103bef725638604"
+  }
+}

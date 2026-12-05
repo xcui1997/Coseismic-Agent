@@ -1,0 +1,39 @@
+{
+  "schema": "coseismic-agent.agentic_proposal.ff_boundary_extension.v1",
+  "created_at": "2026-12-05T00:39:34.225509+00:00",
+  "event": "us7000pn9s",
+  "selected_plane": "NP2",
+  "source_gate": "/data/xincui/Aspect/handoff/three_layer_rupture_campaign_20261202/mandalay_agent_boundary_check_20261204/events/us7000pn9s/ff/results/qc/ff_boundary_extension_gate.json",
+  "proposal_type": "one_sided_strike_length_expansion",
+  "reason": "main slip patch touches strike boundary",
+  "active_slip_threshold_fraction": 0.2,
+  "touched_strike_sides": [
+    "left"
+  ],
+  "coordinate_convention": {
+    "left": "first strike-index column / negative strike-coordinate side",
+    "right": "last strike-index column / positive strike-coordinate side"
+  },
+  "baseline": {
+    "stk_subfaults": 35,
+    "hyp_stk": 18,
+    "target_length_km": 203.86,
+    "delta_strike_km": 5.8246
+  },
+  "parameter_patch": {
+    "stk_subfaults": 41,
+    "hyp_stk": 24,
+    "target_length_km": 238.808,
+    "delta_strike": 5.8246,
+    "expansion_left_subfaults": 6,
+    "expansion_right_subfaults": 0,
+    "dip_subfaults": 7,
+    "hyp_dip": 3,
+    "delta_dip": 4.242857142857143,
+    "strike": 357.9153409190945,
+    "dip": 43.31694108998629,
+    "rake": -179.22154074857522,
+    "rupture_vel": 2.5
+  },
+  "fair_comparison_rule": "Rerun this expanded candidate against the NEIC-default baseline with the same waveform data, BP/reference/FM gates, and plane-family decision rules before promotion."
+}

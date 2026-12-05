@@ -2,7 +2,16 @@
   "event": "us7000pn9s",
   "status": "display of prior A NP2 seed \u22127 and existing BP frames; no inversion",
   "spatial": "NP2 native cell slip, interpolated only to saved point-source half-cell coordinates. Geographic latitude north and longitude east positive. All noise-exceeding BP peaks with native source-window centers 0\u2013120 s; full-opacity passes both noise and spatial gates, faint means fails spatial gate. Shapes NA circle, EU triangle, AU square. NA identifier parsed literally, not a missing value.",
-  "temporal": "FF moment rate normalized by its own maximum; BP raw coherence ratio normalized by each array full-scan maximum. BP and FF are physically different; BP native window center is not calibrated absolute source time, FF model time is origin-referenced. Curves are not time aligned. All frames in 0\u2013120 s shown in b without the map noise gate.",
+  "ff_duration": {
+    "t05_s": 12.561477577666224,
+    "t90_s": 85.3398225304192,
+    "fraction_at_90_s": 0.9573483537091322,
+    "t95_s": 89.16461921010828,
+    "t99_s": 93.66676522719374,
+    "t05_to_t95_s": 76.60314163244206,
+    "definition": "cumulative integral of saved NP2 scalar moment rate"
+  },
+  "temporal": "FF moment rate shown in physical units; BP raw coherence ratio normalized by each array full-scan maximum. BP and FF are physically different; BP native window center is not calibrated absolute source time, FF model time is origin-referenced. Curves are not time aligned. All frames in 0\u2013120 s shown in b without the map noise gate.",
   "input_frames": {
     "NA": 481,
     "EU": 481,
