@@ -100,7 +100,9 @@
     const result = scoreDetails(question);
     if (result.complete) top.append(node('span', 'sx-total', `${t('Provisional score', '初评')} ${result.total}/${result.maximum}`));
     content.append(top);
-    const background = local(question.background);
+    // Pre-event context: explicit background, else the declared pre-event sources' own summaries (no new text).
+    const background = local(question.background) || (question.preSources || [])
+      .filter(ref => (sources.get(ref.id) || {}).phase === 'pre').map(ref => local(ref.match)).filter(Boolean).join(' ');
     if (background) {
       const p = node('p', 'sx-background');
       p.append(node('strong', '', t('Pre-event context', '震前背景')), document.createTextNode(background));
@@ -116,7 +118,10 @@
     }
 
     // Published findings are supplied by the event data, never inferred here.
-    (question.researchHighlights || []).forEach(highlight => {
+    // Post-event studies: explicit researchHighlights, else one card per declared post-event source with its summary.
+    const highlights = (question.researchHighlights || []).length ? question.researchHighlights
+      : (question.postSources || []).filter(ref => local(ref.match)).map(ref => ({ sourceId: ref.id, finding: ref.match }));
+    highlights.forEach(highlight => {
       const source = sources.get(highlight.sourceId);
       if (!source || source.phase !== 'post') return;
       const box = node('div', 'sx-research-highlight');
@@ -139,10 +144,10 @@
       content.append(box);
     });
 
-    const details = node('details', 'sx-question-details');
-    const summary = node('summary', '', t('Evidence, tests & assessment', '展开依据、验证与评分'));
-    details.append(summary);
-    const body = node('div', 'sx-detail-body');
+    if (!highlights.length) {
+      content.append(node('p', 'sx-research-pending', t('Post-event studies: not yet assessed for this question.', '震后研究：本问题尚未逐项评估。')));
+    }
+    // Competing explanations and the validation plan are shown expanded (compact layout 2026-12-04).
     const hypothesis = local(question.hypotheses);
     const test = local(question.test);
     if (hypothesis || test) {
@@ -153,8 +158,12 @@
         cell.append(node('h5', '', label), node('p', '', text));
         methods.append(cell);
       });
-      body.append(methods);
+      content.append(methods);
     }
+    const details = node('details', 'sx-question-details');
+    const summary = node('summary', '', t('Assessment & sources', '评分与资料来源'));
+    details.append(summary);
+    const body = node('div', 'sx-detail-body');
     const audit = node('div', 'sx-audit');
     if (criteria.length) {
       audit.append(node('h5', '', t('Provisional assessment', '问题初评')));
@@ -202,18 +211,32 @@
   }
   addText(mount, 'p', 'sx-review-note', data.reviewNote);
 
+  // Optional event-specific context remains part of the data-driven D panel.
+  // Older event data without these fields retain exactly the same rendering.
+  (data.contextParagraphs || []).forEach(value => addText(mount, 'p', 'sx-intro', value));
+  (data.contextFigures || []).forEach(figure => {
+    const url = safeLink(local(figure.src));
+    if (!url) return;
+    const element = node('figure', '');
+    const anchor = node('a', '');
+    anchor.href = url;
+    anchor.target = '_blank';
+    anchor.rel = 'noopener noreferrer';
+    const img = node('img', '');
+    img.src = url;
+    img.alt = local(figure.alt) || local(figure.caption);
+    img.loading = 'lazy';
+    anchor.append(img);
+    element.append(anchor);
+    addText(element, 'figcaption', '', figure.caption);
+    mount.append(element);
+  });
+
   const questions = [...(data.questions || [])].sort((a, b) => (a.rank || 999) - (b.rank || 999));
   const list = node('div', 'sx-list');
-  questions.slice(0, 3).forEach((question, i) => list.append(questionCard(question, i)));
+  // All questions are shown expanded (compact layout 2026-12-04); only evidence/scoring stays collapsed per question.
+  questions.forEach((question, i) => list.append(questionCard(question, i)));
   mount.append(list);
-  if (questions.length > 3) {
-    const more = node('details', 'sx-more');
-    more.append(node('summary', '', t('More research questions', '展开更多科学问题')));
-    const extra = node('div', 'sx-list sx-extra');
-    questions.slice(3).forEach((question, i) => extra.append(questionCard(question, i + 3)));
-    more.append(extra);
-    mount.append(more);
-  }
   if (local(data.methodNote)) {
     const detail = node('details', 'sx-method-note');
     detail.append(node('summary', '', t('How the questions are assessed', '评分与资料方法')));

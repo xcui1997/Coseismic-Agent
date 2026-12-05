@@ -10,7 +10,7 @@ from coseismic_agent.workspace.layout import build_event_workspace
 from coseismic_agent.ff.boundary_gate import write_ff_boundary_extension_gate
 from coseismic_agent.ff.bp_ff_boundary_diagnostic import write_bp_ff_boundary_diagnostic
 
-BASE = Path('/data/xincui/Aspect/handoff/event_review_magnitude_20261203/13_us7000pn9s/public/data')
+BASE = Path('<project>/handoff/event_review_magnitude_20261203/13_us7000pn9s/public/data')
 class OverlayTests(unittest.TestCase):
     def setUp(self):
         self.tmp = TemporaryDirectory()

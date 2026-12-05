@@ -4,9 +4,9 @@
 
 ## 证据与边界
 
-1. 项目事件报告的科学问题明确提出变更预应力、摩擦和起裂位置，并对照留出波形、形变和多方位 BP；同时注明“这项检验尚未实施”。来源：`/data/xincui/Aspect/handoff/event_review_magnitude_20261203/13_us7000pn9s/report_content.py`，SHA-256 `1d99de2aae20650a1a2939819c51c4bb21c7adf7c5aa1616adc2c77975ddb80d`。
-2. `/data/xincui/Aspect/analysis_runs/mandalay_joint_revision_v11_20261202/PREREGISTRATION.json`（SHA-256 `5985d925d4abb4e5df146226ccfad630bbd6dcdba38358ed823c56cb1ca25566`）是 T0/J1 远场与 InSAR 的**运动学联合反演**冻结计划。它规定的 `native_vmin_vmax_km_s`、破裂时间支持和上升时间不构成动力学应力或摩擦律。其 `GEOMETRY_PRIOR.json`（SHA-256 `d4547c5f04081d2cbbade4450e527a66f74e227f271d2ea4c0358dc6aad7d520`）使用震后地表迹线和假设倾角；不能作为独立震前验证。联合反演完成清单明确 `scientific_release_granted=false`、`modern_production_admitted=false`。
-3. 在当前 PATH 上检查 `SeisSol`、`seissol`、`xspecfem3D`、`xspecfem2D`，无可执行文件；检查 `/data/xincui/coseismic-agent-v6/{install,bin,project}` 和 `/data/xincui/quakeflow` 五层目录中相应命名，以及事件目录、项目 scripts/skills 的文件名和关键词，未找到事件适用求解器或动力学预注册。事件联合反演、联合审计和来源研究文本中检索 `prestress`、`pre-stress`、`dynamic rupture`、`friction`、`slip weakening`、`traction` 等，未找到可执行的动力学设置。MPI 可用不等于动力学求解器已安装或验证。
+1. 项目事件报告的科学问题明确提出变更预应力、摩擦和起裂位置，并对照留出波形、形变和多方位 BP；同时注明“这项检验尚未实施”。来源：`<project>/handoff/event_review_magnitude_20261203/13_us7000pn9s/report_content.py`，SHA-256 `1d99de2aae20650a1a2939819c51c4bb21c7adf7c5aa1616adc2c77975ddb80d`。
+2. `<project>/analysis_runs/mandalay_joint_revision_v11_20261202/PREREGISTRATION.json`（SHA-256 `5985d925d4abb4e5df146226ccfad630bbd6dcdba38358ed823c56cb1ca25566`）是 T0/J1 远场与 InSAR 的**运动学联合反演**冻结计划。它规定的 `native_vmin_vmax_km_s`、破裂时间支持和上升时间不构成动力学应力或摩擦律。其 `GEOMETRY_PRIOR.json`（SHA-256 `d4547c5f04081d2cbbade4450e527a66f74e227f271d2ea4c0358dc6aad7d520`）使用震后地表迹线和假设倾角；不能作为独立震前验证。联合反演完成清单明确 `scientific_release_granted=false`、`modern_production_admitted=false`。
+3. 在当前 PATH 上检查 `SeisSol`、`seissol`、`xspecfem3D`、`xspecfem2D`，无可执行文件；检查 `<coseismic-agent-v6>/{install,bin,project}` 和 `<data>/quakeflow` 五层目录中相应命名，以及事件目录、项目 scripts/skills 的文件名和关键词，未找到事件适用求解器或动力学预注册。事件联合反演、联合审计和来源研究文本中检索 `prestress`、`pre-stress`、`dynamic rupture`、`friction`、`slip weakening`、`traction` 等，未找到可执行的动力学设置。MPI 可用不等于动力学求解器已安装或验证。
 4. 已有事件匹配的观测和几何候选：v11 的 InSAR 相位、雷达距离偏移、远场波形和留出光学位移，但雷达和光学空间相关；强震动在 v11 中被排除，且该研究的生产准入和科学发布未获通过。这些资料可供设计新的检验，不自动构成已批准的动力学输入或独立验证集。
 
 ## 文献资源不是独立震前测量

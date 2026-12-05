@@ -13,7 +13,7 @@ from pathlib import Path
 import numpy as np
 from scipy.signal import butter, sosfiltfilt
 
-DEFAULT_SOURCE = Path('/data/xincui/Aspect/handoff/three_layer_rupture_campaign_20261202/bp_noise/prepared/us7000pn9s')
+DEFAULT_SOURCE = Path('<project>/handoff/three_layer_rupture_campaign_20261202/bp_noise/prepared/us7000pn9s')
 
 
 def sha256(path):

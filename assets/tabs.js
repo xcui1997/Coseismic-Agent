@@ -84,3 +84,16 @@
     else updateLanguageLinks(tabs.findIndex(tab => tab.getAttribute('aria-selected') === 'true'));
   });
 })();
+
+// Generic per-array panels from the template (data-array-group): one panel visible at a time.
+document.addEventListener('DOMContentLoaded', () => {
+  document.querySelectorAll('[data-array-group]').forEach(group => {
+    const buttons = [...group.querySelectorAll('[data-array-key]')];
+    const panels = [...group.querySelectorAll('[data-array-panel]')];
+    const show = key => {
+      buttons.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.arrayKey === key)));
+      panels.forEach(p => { p.hidden = p.dataset.arrayPanel !== key; });
+    };
+    buttons.forEach(b => b.addEventListener('click', () => show(b.dataset.arrayKey)));
+  });
+});
