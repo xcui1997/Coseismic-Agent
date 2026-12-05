@@ -34,3 +34,15 @@
 details.aux { margin-top: 0.9rem; }
 details.aux > summary { font-weight: 600; }
 .slot-summary { font-size: 1.02rem; }
+
+/* A–D step tabs as large bordered buttons (2026-12-04, all events) */
+.js .version-tabs{gap:10px;padding:10px 0;flex-wrap:wrap}
+.version-tab{border:1.5px solid #9cb5bf;border-radius:8px;background:#fff;color:#143b4b;font-size:16px;font-weight:700;padding:10px 18px;display:inline-flex;align-items:center;box-shadow:0 1px 2px rgba(20,59,75,.08)}
+.version-tab span{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:#e6eef1;color:#143b4b;font-size:15px;margin-right:9px}
+.version-tab:hover{border-color:#225b70;background:#f4f7f8;color:#143b4b}
+.version-tab[aria-selected="true"]{border-color:#cb6b44;background:#cb6b44;color:#fff}
+.version-tab[aria-selected="true"] span{background:#fff;color:#b65b36}
+.version-tab:focus-visible{outline:3px solid #225b70;outline-offset:2px}
+@media(max-width:760px){.js .version-tabs{gap:6px;padding:8px 0}.version-tab{font-size:14px;padding:8px 10px}.version-tab span{width:22px;height:22px;font-size:13px;margin-right:6px}}
+@media(max-width:760px){.js .version-tabs{display:grid;grid-template-columns:1fr 1fr;flex:1 1 100%}.version-tab{justify-content:flex-start}.nav-inner{flex-wrap:wrap}}
+@media(max-width:760px){.js .version-tabs{width:100%;min-width:0;box-sizing:border-box}.version-tab{min-width:0;white-space:normal;box-sizing:border-box}.version-tabs+.references-link{width:100%}}
