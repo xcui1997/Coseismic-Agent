@@ -1,0 +1,171 @@
+{
+  "event": "us6000m0xl",
+  "overlay_model": "B0 far-field P25 model, saved point-source locations with slip >= 1 m; not verified cell centres or fault outlines",
+  "overlay_model_file": "ff-7af2905c4d406e2d.txt",
+  "display_end_s": 81.4,
+  "display_end_definition": "B0 far-field moment-rate t99 rounded to 0.1 s; display choice, not a proven physical rupture stop",
+  "source_time": "reference-window start + half-window - grid-specific station-mean delay in source_time_gauge.npz; peak-node values reproduce PEAKS_event.csv",
+  "bin_edges_s": [
+    0,
+    25,
+    50,
+    81.4
+  ],
+  "frame_gate": "saved per-frame normalized peak statistic > saved array-specific noise threshold",
+  "field": "at each time and grid node: saved power divided by maximum saved power for that frame; retain >= 0.5; take maximum over admitted frames in each pixel-specific source-time bin",
+  "interpretation": "Temporal max envelope, not summed energy or a spatial probability; frame normalization removes relative amplitude comparisons. Noise gate applies to frame maximum, not individual map pixels. Native 0.1-degree nodes displayed nearest-neighbour without interpolation. Overlapping frames are not independent.",
+  "arrays": {
+    "NA": {
+      "noise_gate": 2.5466207192099892,
+      "saved_frames": 481,
+      "grid_nodes": [
+        101,
+        101
+      ],
+      "grid_spacing_degrees": [
+        0.10000000000000142,
+        0.09999999999999432
+      ],
+      "bins": [
+        {
+          "source_time_s": [
+            0.0,
+            25.0
+          ],
+          "frames_contributing": 25,
+          "spatial_grid_nodes": 232
+        },
+        {
+          "source_time_s": [
+            25.0,
+            50.0
+          ],
+          "frames_contributing": 37,
+          "spatial_grid_nodes": 383
+        },
+        {
+          "source_time_s": [
+            50.0,
+            81.4
+          ],
+          "frames_contributing": 42,
+          "spatial_grid_nodes": 1183
+        }
+      ]
+    },
+    "EU": {
+      "noise_gate": 2.8767978675050263,
+      "saved_frames": 481,
+      "grid_nodes": [
+        101,
+        101
+      ],
+      "grid_spacing_degrees": [
+        0.10000000000000142,
+        0.09999999999999432
+      ],
+      "bins": [
+        {
+          "source_time_s": [
+            0.0,
+            25.0
+          ],
+          "frames_contributing": 24,
+          "spatial_grid_nodes": 171
+        },
+        {
+          "source_time_s": [
+            25.0,
+            50.0
+          ],
+          "frames_contributing": 34,
+          "spatial_grid_nodes": 290
+        },
+        {
+          "source_time_s": [
+            50.0,
+            81.4
+          ],
+          "frames_contributing": 44,
+          "spatial_grid_nodes": 1082
+        }
+      ]
+    },
+    "AU": {
+      "noise_gate": 2.860731164493139,
+      "saved_frames": 481,
+      "grid_nodes": [
+        101,
+        101
+      ],
+      "grid_spacing_degrees": [
+        0.10000000000000142,
+        0.09999999999999432
+      ],
+      "bins": [
+        {
+          "source_time_s": [
+            0.0,
+            25.0
+          ],
+          "frames_contributing": 22,
+          "spatial_grid_nodes": 75
+        },
+        {
+          "source_time_s": [
+            25.0,
+            50.0
+          ],
+          "frames_contributing": 38,
+          "spatial_grid_nodes": 206
+        },
+        {
+          "source_time_s": [
+            50.0,
+            81.4
+          ],
+          "frames_contributing": 64,
+          "spatial_grid_nodes": 1914
+        }
+      ]
+    },
+    "AK": {
+      "noise_gate": 3.043212206181897,
+      "saved_frames": 481,
+      "grid_nodes": [
+        101,
+        101
+      ],
+      "grid_spacing_degrees": [
+        0.10000000000000142,
+        0.09999999999999432
+      ],
+      "bins": [
+        {
+          "source_time_s": [
+            0.0,
+            25.0
+          ],
+          "frames_contributing": 29,
+          "spatial_grid_nodes": 236
+        },
+        {
+          "source_time_s": [
+            25.0,
+            50.0
+          ],
+          "frames_contributing": 33,
+          "spatial_grid_nodes": 339
+        },
+        {
+          "source_time_s": [
+            50.0,
+            81.4
+          ],
+          "frames_contributing": 52,
+          "spatial_grid_nodes": 1238
+        }
+      ]
+    }
+  }
+}
