@@ -1,0 +1,96 @@
+{
+  "plan": {
+    "scope": "Two 59/60 station geographic blocks, unchanging recorded physical IASP91 delay library, 0.75Hz Ricker injected independently at hypocentral grid node 50,50; actual normalized recorded station noise is sampled at 3 retained nonoverlapping 10s reference windows, -450,-400,-350. Synthetic clean only, plus real recorded noise with synthetic amplitudes 2*median station noise RMS; no FF or observed BP peak consulted to choose source node. Identical installed 10s fixed-reference BMFM grid operator. Model/clock self-consistency check, not actual location accuracy.",
+    "groups": [
+      "geographic_low",
+      "geographic_high"
+    ],
+    "times": [
+      -450.0,
+      -400.0,
+      -350.0
+    ],
+    "clean_and_recorded_noise_plus_amplitude_multiple": [
+      0,
+      2
+    ],
+    "interpretation": "finite three-block sample, equal synthetic amplitude, no propagation or alignment errors; mainshock alignment shared"
+  },
+  "plan_sha256": "662f9409f7b25e267c2033822ee85ebaea5845570721fd4c64a92a3709766273",
+  "physical_library_sha256": "6088c2499ed0434370a1dce54a4223353c155d6b679abcad796938ced85dab4a",
+  "trials": [
+    {
+      "group": "geographic_low",
+      "stations": 59,
+      "experiment": "clean",
+      "median_noise_rms": 0.0054224423259375265,
+      "source_recovered_grid_errors_km": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "peak_ratio_over30km": [
+        1.0705878205943449,
+        1.0705878205943435,
+        1.0705878205943435
+      ],
+      "output": "campaign/rat_na_coverage_20261202/PSF_geographic_low_clean.npz",
+      "sha256": "5ae364d62eaade79937eb40ac29e36d0b5259d80401de70621dd8ecccfbd8ec4"
+    },
+    {
+      "group": "geographic_low",
+      "stations": 59,
+      "experiment": "noise_plus2",
+      "median_noise_rms": 0.0054224423259375265,
+      "source_recovered_grid_errors_km": [
+        0.0,
+        11.119492664456596,
+        11.119492664455889
+      ],
+      "peak_ratio_over30km": [
+        1.063366977838848,
+        1.0577147751244063,
+        1.0590883856583053
+      ],
+      "output": "campaign/rat_na_coverage_20261202/PSF_geographic_low_noise_plus2.npz",
+      "sha256": "5a6aa163aeb78523668f22b240261f51a6b1b0319790b14a3c3ab101b3473f89"
+    },
+    {
+      "group": "geographic_high",
+      "stations": 60,
+      "experiment": "clean",
+      "median_noise_rms": 0.006155585129610241,
+      "source_recovered_grid_errors_km": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "peak_ratio_over30km": [
+        1.3106372907616215,
+        1.3106372907616144,
+        1.3106372907616144
+      ],
+      "output": "campaign/rat_na_coverage_20261202/PSF_geographic_high_clean.npz",
+      "sha256": "251303d51756bc5f685555847f2f47987f1c920c0fafcaba7236e8ff66a82da7"
+    },
+    {
+      "group": "geographic_high",
+      "stations": 60,
+      "experiment": "noise_plus2",
+      "median_noise_rms": 0.006155585129610241,
+      "source_recovered_grid_errors_km": [
+        6.881068227283201,
+        6.881068227283201,
+        0.0
+      ],
+      "peak_ratio_over30km": [
+        1.1655991472545286,
+        1.1790548102906109,
+        1.233096142290744
+      ],
+      "output": "campaign/rat_na_coverage_20261202/PSF_geographic_high_noise_plus2.npz",
+      "sha256": "ef5a8af27edb49fdbb0bde9ddd8b2457c7f906eb675106da1452ff2a1854f7bf"
+    }
+  ],
+  "status": "completed"
+}

@@ -1,0 +1,1436 @@
+{
+  "event_id": "us6000uee5",
+  "rank": null,
+  "name": "Rat Islands 2026-11-30",
+  "catalog_origin": {
+    "time_utc": "2026-11-30T03:07:41.480000Z",
+    "latitude": 51.7693,
+    "longitude": 177.1494,
+    "depth_km": 10,
+    "origin_type": "Frozen pre-acquisition Rat identity"
+  },
+  "frozen_queue_event": {
+    "event_id": "us6000uee5",
+    "origin_time": "2026-11-30T03:07:41.480000+00:00",
+    "lat": 51.7693,
+    "lon": 177.1494,
+    "depth_km": 10,
+    "magnitude": 7.4,
+    "source_catalog": "USGS ComCat frozen identity",
+    "event_name": "295 km ESE of Attu Station, Alaska",
+    "magnitude_type": "mww",
+    "region": "295 km ESE of Attu Station, Alaska"
+  },
+  "reference_detail_magnitude": 7.4,
+  "reference_detail_magnitude_type": "mww",
+  "usgs_mww": {
+    "tensor_Nm": {
+      "mrr": -1.468e+19,
+      "mtt": -1.0441e+20,
+      "mpp": 1.1909e+20,
+      "mrt": 6.667e+19,
+      "mrp": -2.304e+19,
+      "mtp": 4.823e+19
+    },
+    "tensor_basis": "USE: r=up, theta=south, phi=east",
+    "tensor_NED_Nm": [
+      [
+        -1.0441e+20,
+        -4.823e+19,
+        6.667e+19
+      ],
+      [
+        -4.823e+19,
+        1.1909e+20,
+        2.304e+19
+      ],
+      [
+        6.667e+19,
+        2.304e+19,
+        -1.468e+19
+      ]
+    ],
+    "M0_Nm": 1.4124996530973024e+20,
+    "Mw": 7.366658899887323,
+    "M0_definition": "sqrt(0.5 * sum_ij(Mij**2)), full tensor",
+    "Mw_definition": "(2/3)*(log10(M0_Nm)-9.1)",
+    "nodal_planes": [
+      {
+        "strike_deg": 233.12709361967586,
+        "dip_deg": 67.92767148722436,
+        "rake_deg": -17.123854625562462
+      },
+      {
+        "strike_deg": 329.73112787099353,
+        "dip_deg": 74.16553945394861,
+        "rake_deg": -157.0082632775899
+      }
+    ],
+    "nodal_planes_definition": "Best double-couple projection, sorted by increasing dip; no physical fault plane chosen.",
+    "trace_Nm": 0.0,
+    "epsilon": -0.13801076808826976,
+    "DC_eigenvalue_fraction": 0.7239784638234605,
+    "status": "available",
+    "catalog": "USGS W-phase Mww",
+    "product_id": "urn:usgs-product:us:moment-tensor:us_6000uee5_mww:1796009151040",
+    "code": "us_6000uee5_mww",
+    "version_update_time_ms": 1796009151040,
+    "version_update_time_utc": "2026-11-30T03:25:51.040000Z",
+    "source_url": "https://earthquake.usgs.gov/product/moment-tensor/us_6000uee5_mww/us/1796009151040/quakeml.xml",
+    "detail_source_url": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000uee5&format=geojson",
+    "raw_detail_file": "campaign/references/raw/us6000uee5_detail_current.geojson",
+    "raw_detail_sha256": "b09274aa39f9625af9af1b6b0a42f29d2a647c8e560eefa151287c1c4fef3efb",
+    "frozen_product_file": "campaign/references/raw/us6000uee5_Mww_product.json",
+    "frozen_product_sha256": "292bee484a662a349ed22c1f43c32c9992b5520cc4cf4fea1ed343246c0df208",
+    "catalog_Mw": 7.4,
+    "catalog_scalar_moment_Nm": 1.41e+20,
+    "hypocenter": {
+      "time_utc": "2026-11-30T03:07:42.600000Z",
+      "latitude": 51.7864,
+      "longitude": 176.9888,
+      "depth_km": 19.2,
+      "origin_type": "USGS origin carried by selected Mww product"
+    },
+    "centroid": {
+      "time_utc": "2026-11-30T03:07:55.900000Z",
+      "latitude": 51.7864,
+      "longitude": 176.9888,
+      "depth_km": 11.5,
+      "origin_type": "USGS derived W-phase centroid"
+    },
+    "centroid_delay_from_product_origin_s": 13.3,
+    "centroid_delay_from_frozen_queue_origin_s": 14.42,
+    "source_time_function": {
+      "type": "triangle",
+      "duration_s": 37.0
+    },
+    "selection_rule": "Source us, UPDATE, complete six-component Mww; latest updateTime then preferredWeight/code. No Mwc/Mwb fallback.",
+    "raw_properties": {
+      "beachball-source": "us",
+      "depth": "19.2",
+      "derived-depth": "11.5",
+      "derived-eventtime": "2026-11-30T03:07:55.900Z",
+      "derived-latitude": "51.7864",
+      "derived-longitude": "176.9888",
+      "derived-magnitude": "7.4",
+      "derived-magnitude-type": "Mww",
+      "evaluation-status": "preliminary",
+      "eventParametersPublicID": "quakeml:us.anss.org/eventparameters/6000uee5/1796009155",
+      "eventsource": "us",
+      "eventsourcecode": "6000uee5",
+      "eventtime": "2026-11-30T03:07:42.600Z",
+      "latitude": "51.7864",
+      "longitude": "176.9888",
+      "n-axis-azimuth": "2",
+      "n-axis-length": "2.07685E+19",
+      "n-axis-plunge": "62",
+      "nodal-plane-1-dip": "74.17",
+      "nodal-plane-1-rake": "-157.01",
+      "nodal-plane-1-strike": "329.73",
+      "nodal-plane-2-dip": "67.93",
+      "nodal-plane-2-rake": "-17.12",
+      "nodal-plane-2-strike": "233.13",
+      "p-axis-azimuth": "193",
+      "p-axis-length": "-1.50484E+20",
+      "p-axis-plunge": "27",
+      "pdl-client-version": "Version 3.6.0 2026-08-20",
+      "percent-double-couple": "0.724",
+      "quakeml-publicid": "quakeml:us.anss.org/focalmechanism/6000uee5/mww",
+      "review-status": "reviewed",
+      "scalar-moment": "1.41E+20",
+      "sourcetime-decaytime": "18",
+      "sourcetime-duration": "37",
+      "sourcetime-risetime": "19",
+      "sourcetime-type": "triangle",
+      "t-axis-azimuth": "100",
+      "t-axis-length": "1.29716E+20",
+      "t-axis-plunge": "4",
+      "tensor-mpp": "1.1909E+20",
+      "tensor-mrp": "-2.304E+19",
+      "tensor-mrr": "-1.468E+19",
+      "tensor-mrt": "6.667E+19",
+      "tensor-mtp": "4.823E+19",
+      "tensor-mtt": "-1.0441E+20"
+    },
+    "quakeml_fetch_status": "downloaded",
+    "raw_quakeml_file": "campaign/references/raw/us6000uee5_Mww_quakeml.xml",
+    "raw_quakeml_sha256": "f0f97e6dafbab6791a314a91c8e8746906613fbaf3f2c3767f61e231bb5bfa08",
+    "quakeml_tensor_Nm": {
+      "mrr": -1.468e+19,
+      "mtt": -1.0441e+20,
+      "mpp": 1.1909e+20,
+      "mrt": 6.667e+19,
+      "mrp": -2.304e+19,
+      "mtp": 4.823e+19
+    },
+    "data_used": [],
+    "waveform_ids": [
+      {
+        "channelCode": "BHE",
+        "locationCode": "--",
+        "networkCode": "AV",
+        "stationCode": "ACH",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.99",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "LH1",
+        "locationCode": "10",
+        "networkCode": "IU",
+        "stationCode": "ADK",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "1",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "LH2",
+        "locationCode": "10",
+        "networkCode": "IU",
+        "stationCode": "ADK",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.99",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "LHZ",
+        "locationCode": "10",
+        "networkCode": "IU",
+        "stationCode": "ADK",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.99",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "LHZ",
+        "locationCode": "10",
+        "networkCode": "IU",
+        "stationCode": "AFI",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.91",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "BHE",
+        "locationCode": "--",
+        "networkCode": "AV",
+        "stationCode": "AKBB",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.98",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "LHZ",
+        "locationCode": "00",
+        "networkCode": "US",
+        "stationCode": "AMTX",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.94",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "LHE",
+        "locationCode": "--",
+        "networkCode": "AK",
+        "stationCode": "ANM",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.97",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "LHN",
+        "locationCode": "--",
+        "networkCode": "AK",
+        "stationCode": "ANM",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.97",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "LHE",
+        "locationCode": "--",
+        "networkCode": "AK",
+        "stationCode": "ATKA",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.97",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "LHN",
+        "locationCode": "--",
+        "networkCode": "AK",
+        "stationCode": "ATKA",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.97",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "LHZ",
+        "locationCode": "--",
+        "networkCode": "AK",
+        "stationCode": "ATKA",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.97",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "LHZ",
+        "locationCode": "00",
+        "networkCode": "US",
+        "stationCode": "BMO",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.98",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "LHE",
+        "locationCode": "--",
+        "networkCode": "AK",
+        "stationCode": "BPAW",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.98",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "LHZ",
+        "locationCode": "00",
+        "networkCode": "US",
+        "stationCode": "BW06",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.98",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "LHE",
+        "locationCode": "--",
+        "networkCode": "AK",
+        "stationCode": "CAST",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.98",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "LHZ",
+        "locationCode": "--",
+        "networkCode": "AK",
+        "stationCode": "CAST",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.98",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "HHE",
+        "locationCode": "--",
+        "networkCode": "CN",
+        "stationCode": "CLRS",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.9",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "LHE",
+        "locationCode": "--",
+        "networkCode": "AK",
+        "stationCode": "COLD",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.99",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "LHZ",
+        "locationCode": "10",
+        "networkCode": "IU",
+        "stationCode": "COR",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.99",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "HHE",
+        "locationCode": "--",
+        "networkCode": "CN",
+        "stationCode": "DAWY",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.98",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "HHZ",
+        "locationCode": "--",
+        "networkCode": "CN",
+        "stationCode": "DAWY",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.89",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "LHZ",
+        "locationCode": "00",
+        "networkCode": "US",
+        "stationCode": "DUG",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.99",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "LHZ",
+        "locationCode": "00",
+        "networkCode": "US",
+        "stationCode": "ELK",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.99",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "HHZ",
+        "locationCode": "--",
+        "networkCode": "CN",
+        "stationCode": "EPLO",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.9",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "BHE",
+        "locationCode": "--",
+        "networkCode": "AK",
+        "stationCode": "FALS",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.9",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "LHE",
+        "locationCode": "--",
+        "networkCode": "AK",
+        "stationCode": "GCSA",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.97",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "LHN",
+        "locationCode": "--",
+        "networkCode": "AK",
+        "stationCode": "GCSA",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.9",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "LHZ",
+        "locationCode": "--",
+        "networkCode": "AK",
+        "stationCode": "GCSA",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.98",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "LHZ",
+        "locationCode": "--",
+        "networkCode": "CI",
+        "stationCode": "GLA",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.99",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "HHE",
+        "locationCode": "--",
+        "networkCode": "CN",
+        "stationCode": "HYT",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.99",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "BHN",
+        "locationCode": "--",
+        "networkCode": "IM",
+        "stationCode": "IL31",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.97",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "HHN",
+        "locationCode": "--",
+        "networkCode": "CN",
+        "stationCode": "ILON",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.99",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "LH1",
+        "locationCode": "10",
+        "networkCode": "IU",
+        "stationCode": "INCN",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.98",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "LHZ",
+        "locationCode": "10",
+        "networkCode": "IU",
+        "stationCode": "INCN",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.94",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "LHZ",
+        "locationCode": "00",
+        "networkCode": "BK",
+        "stationCode": "JCC",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.95",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "BHE",
+        "locationCode": "--",
+        "networkCode": "JP",
+        "stationCode": "JTM",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.75",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "LHZ",
+        "locationCode": "10",
+        "networkCode": "IU",
+        "stationCode": "KBS",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.74",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "LHZ",
+        "locationCode": "10",
+        "networkCode": "IU",
+        "stationCode": "KEV",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.94",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "LHZ",
+        "locationCode": "00",
+        "networkCode": "US",
+        "stationCode": "LAO",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.99",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "HHZ",
+        "locationCode": "--",
+        "networkCode": "CI",
+        "stationCode": "LCP",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "1",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "HHZ",
+        "locationCode": "--",
+        "networkCode": "CN",
+        "stationCode": "LDAQ",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.95",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "HHE",
+        "locationCode": "--",
+        "networkCode": "CN",
+        "stationCode": "LLLB",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.98",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "HHN",
+        "locationCode": "--",
+        "networkCode": "CN",
+        "stationCode": "LLLB",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "1",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "HHZ",
+        "locationCode": "--",
+        "networkCode": "CN",
+        "stationCode": "LLLB",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.98",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "HHZ",
+        "locationCode": "--",
+        "networkCode": "CI",
+        "stationCode": "LUC2",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.98",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "LH2",
+        "locationCode": "10",
+        "networkCode": "IU",
+        "stationCode": "MA2",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.99",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "LH1",
+        "locationCode": "10",
+        "networkCode": "IU",
+        "stationCode": "MAJO",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.99",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "LHZ",
+        "locationCode": "10",
+        "networkCode": "IU",
+        "stationCode": "MAJO",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.97",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "LHZ",
+        "locationCode": "--",
+        "networkCode": "AK",
+        "stationCode": "MCK",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.98",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "BHE",
+        "locationCode": "--",
+        "networkCode": "AV",
+        "stationCode": "MGOD",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.99",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "BHN",
+        "locationCode": "--",
+        "networkCode": "AV",
+        "stationCode": "MGOD",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.97",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "LHZ",
+        "locationCode": "00",
+        "networkCode": "IU",
+        "stationCode": "MIDW",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.99",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "HHE",
+        "locationCode": "--",
+        "networkCode": "CN",
+        "stationCode": "MOBC",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.98",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "HHN",
+        "locationCode": "--",
+        "networkCode": "CN",
+        "stationCode": "MOBC",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.74",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "HHZ",
+        "locationCode": "--",
+        "networkCode": "CN",
+        "stationCode": "MOBC",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.98",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "LHZ",
+        "locationCode": "00",
+        "networkCode": "US",
+        "stationCode": "MSO",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.89",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "LHZ",
+        "locationCode": "00",
+        "networkCode": "US",
+        "stationCode": "MVCO",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.98",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "LHE",
+        "locationCode": "--",
+        "networkCode": "AK",
+        "stationCode": "NIKH",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.99",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "LHN",
+        "locationCode": "--",
+        "networkCode": "AK",
+        "stationCode": "NIKH",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.96",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "LHZ",
+        "locationCode": "--",
+        "networkCode": "AK",
+        "stationCode": "NIKH",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.98",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "BHZ",
+        "locationCode": "--",
+        "networkCode": "AV",
+        "stationCode": "OKFG",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.99",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "HHZ",
+        "locationCode": "--",
+        "networkCode": "CN",
+        "stationCode": "PGC",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.99",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "LHE",
+        "locationCode": "--",
+        "networkCode": "AK",
+        "stationCode": "RC01",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.98",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "LHE",
+        "locationCode": "--",
+        "networkCode": "AK",
+        "stationCode": "RDOG",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.82",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "LHN",
+        "locationCode": "--",
+        "networkCode": "AK",
+        "stationCode": "RDOG",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.89",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "LHZ",
+        "locationCode": "--",
+        "networkCode": "AK",
+        "stationCode": "RDOG",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.98",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "BHN",
+        "locationCode": "--",
+        "networkCode": "CI",
+        "stationCode": "SMR",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.7",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "LHE",
+        "locationCode": "--",
+        "networkCode": "AK",
+        "stationCode": "SWD",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "1",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "LHZ",
+        "locationCode": "10",
+        "networkCode": "IU",
+        "stationCode": "TATO",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.98",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "LHZ",
+        "locationCode": "10",
+        "networkCode": "IU",
+        "stationCode": "ULN",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.93",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "LHE",
+        "locationCode": "--",
+        "networkCode": "AK",
+        "stationCode": "UNV",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.99",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "LHN",
+        "locationCode": "--",
+        "networkCode": "AK",
+        "stationCode": "UNV",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.84",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "LHZ",
+        "locationCode": "--",
+        "networkCode": "AK",
+        "stationCode": "UNV",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "1",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "LHZ",
+        "locationCode": "00",
+        "networkCode": "IU",
+        "stationCode": "YAK",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.97",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "LH1",
+        "locationCode": "10",
+        "networkCode": "IU",
+        "stationCode": "YAK",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.98",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "BHN",
+        "locationCode": "00",
+        "networkCode": "BK",
+        "stationCode": "YBH",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.98",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "BHZ",
+        "locationCode": "00",
+        "networkCode": "BK",
+        "stationCode": "YBH",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "1",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "BHN",
+        "locationCode": "--",
+        "networkCode": "CN",
+        "stationCode": "YKAW3",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.78",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "BHZ",
+        "locationCode": "--",
+        "networkCode": "CN",
+        "stationCode": "YKAW3",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.98",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "LHZ",
+        "locationCode": "00",
+        "networkCode": "IU",
+        "stationCode": "YSS",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.99",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "BH2",
+        "locationCode": "10",
+        "networkCode": "IU",
+        "stationCode": "YSS",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.81",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "BHZ",
+        "locationCode": "--",
+        "networkCode": "AV",
+        "stationCode": "GSTR",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.92",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "BHZ",
+        "locationCode": "--",
+        "networkCode": "AV",
+        "stationCode": "TASE",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.95",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "LHE",
+        "locationCode": "--",
+        "networkCode": "AK",
+        "stationCode": "O18K",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "1",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "LHN",
+        "locationCode": "--",
+        "networkCode": "AK",
+        "stationCode": "O18K",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.85",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "LHE",
+        "locationCode": "--",
+        "networkCode": "AK",
+        "stationCode": "I23K",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.99",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "LHZ",
+        "locationCode": "--",
+        "networkCode": "AK",
+        "stationCode": "I23K",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "1",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "LHE",
+        "locationCode": "--",
+        "networkCode": "AK",
+        "stationCode": "Q23K",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.95",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "LHZ",
+        "locationCode": "--",
+        "networkCode": "AK",
+        "stationCode": "Q23K",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.98",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "LHE",
+        "locationCode": "--",
+        "networkCode": "AK",
+        "stationCode": "K20K",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.97",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "LHN",
+        "locationCode": "--",
+        "networkCode": "AK",
+        "stationCode": "K20K",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.97",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "LHZ",
+        "locationCode": "--",
+        "networkCode": "AK",
+        "stationCode": "N18K",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.99",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "LHE",
+        "locationCode": "--",
+        "networkCode": "AK",
+        "stationCode": "S31K",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.88",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "LHN",
+        "locationCode": "--",
+        "networkCode": "AK",
+        "stationCode": "S31K",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.92",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "LHZ",
+        "locationCode": "--",
+        "networkCode": "AK",
+        "stationCode": "S31K",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.95",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "LHN",
+        "locationCode": "--",
+        "networkCode": "AK",
+        "stationCode": "U33K",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.98",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "LHZ",
+        "locationCode": "--",
+        "networkCode": "AK",
+        "stationCode": "U33K",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.98",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "LHE",
+        "locationCode": "--",
+        "networkCode": "AK",
+        "stationCode": "I21K",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.98",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "LHN",
+        "locationCode": "--",
+        "networkCode": "AK",
+        "stationCode": "I21K",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.95",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "LHE",
+        "locationCode": "--",
+        "networkCode": "AK",
+        "stationCode": "TOLK",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.92",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "BHZ",
+        "locationCode": "--",
+        "networkCode": "CN",
+        "stationCode": "SCHQ",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.99",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "LHE",
+        "locationCode": "--",
+        "networkCode": "AK",
+        "stationCode": "C23K",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.91",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "LHN",
+        "locationCode": "--",
+        "networkCode": "AK",
+        "stationCode": "C23K",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.99",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "LHZ",
+        "locationCode": "--",
+        "networkCode": "AK",
+        "stationCode": "C23K",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "1",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "LHN",
+        "locationCode": "--",
+        "networkCode": "AK",
+        "stationCode": "C26K",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "1",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "LHZ",
+        "locationCode": "--",
+        "networkCode": "AK",
+        "stationCode": "C26K",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "1",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "LHZ",
+        "locationCode": "--",
+        "networkCode": "AK",
+        "stationCode": "E25K",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "1",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "LHZ",
+        "locationCode": "--",
+        "networkCode": "AK",
+        "stationCode": "F15K",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.98",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "LHE",
+        "locationCode": "--",
+        "networkCode": "AK",
+        "stationCode": "H16K",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.97",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "LHN",
+        "locationCode": "--",
+        "networkCode": "AK",
+        "stationCode": "H16K",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.97",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "LHZ",
+        "locationCode": "--",
+        "networkCode": "AK",
+        "stationCode": "H16K",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.98",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "LHE",
+        "locationCode": "--",
+        "networkCode": "AK",
+        "stationCode": "M16K",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.99",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "LHN",
+        "locationCode": "--",
+        "networkCode": "AK",
+        "stationCode": "M16K",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.89",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "LHZ",
+        "locationCode": "--",
+        "networkCode": "AK",
+        "stationCode": "M16K",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.93",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "BHE",
+        "locationCode": "--",
+        "networkCode": "AV",
+        "stationCode": "WESP",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.98",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "BHZ",
+        "locationCode": "--",
+        "networkCode": "AV",
+        "stationCode": "WESP",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.99",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "LHE",
+        "locationCode": "--",
+        "networkCode": "AK",
+        "stationCode": "M14K",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "1",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "LHN",
+        "locationCode": "--",
+        "networkCode": "AK",
+        "stationCode": "M14K",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.86",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "LHZ",
+        "locationCode": "--",
+        "networkCode": "AK",
+        "stationCode": "M14K",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.94",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "HHE",
+        "locationCode": "--",
+        "networkCode": "CN",
+        "stationCode": "INK",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.88",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "HHZ",
+        "locationCode": "--",
+        "networkCode": "CN",
+        "stationCode": "INK",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.98",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "HHZ",
+        "locationCode": "--",
+        "networkCode": "PQ",
+        "stationCode": "OGILY",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.99",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "BHE",
+        "locationCode": "--",
+        "networkCode": "AV",
+        "stationCode": "ANPB",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "1",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      },
+      {
+        "channelCode": "BHE",
+        "locationCode": "--",
+        "networkCode": "AV",
+        "stationCode": "VNSO",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanOffset": "0",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWaveformFit": "0.98",
+        "{http://anss.org/xmlns/tensor/0.1}MTChanWeight": "1"
+      }
+    ],
+    "waveform_id_count": 125,
+    "waveform_id_unique_station_count": 80
+  },
+  "gcmt": {
+    "status": "unavailable",
+    "catalog": "GCMT official final monthly NDK",
+    "reason": "http_unavailable",
+    "http_status": 404,
+    "attempted_source_url": "https://www.ldeo.columbia.edu/~gcmt/projects/CMT/catalog/NEW_MONTHLY/2026/nov26.ndk",
+    "raw_http_body_file": "campaign/references/raw/nov26.ndk.http_body",
+    "raw_http_body_sha256": "80c3fe2ae1062abf56456f52518bd670f9ec3917b7f85e152b347ac6b6faf880",
+    "quick_not_silently_substituted": true
+  },
+  "gcmt_quick": {
+    "tensor_Nm": {
+      "mrr": -1.3e+19,
+      "mtt": -1.01e+20,
+      "mpp": 1.14e+20,
+      "mrt": 6.52e+19,
+      "mrp": -1.85e+19,
+      "mtp": 4.27e+19
+    },
+    "tensor_basis": "USE: r=up, theta=south, phi=east",
+    "tensor_NED_Nm": [
+      [
+        -1.01e+20,
+        -4.27e+19,
+        6.52e+19
+      ],
+      [
+        -4.27e+19,
+        1.14e+20,
+        1.85e+19
+      ],
+      [
+        6.52e+19,
+        1.85e+19,
+        -1.3e+19
+      ]
+    ],
+    "M0_Nm": 1.3453467954397482e+20,
+    "Mw": 7.352556165733582,
+    "M0_definition": "sqrt(0.5 * sum_ij(Mij**2)), full tensor",
+    "Mw_definition": "(2/3)*(log10(M0_Nm)-9.1)",
+    "nodal_planes": [
+      {
+        "strike_deg": 232.30985177941554,
+        "dip_deg": 68.88364726466953,
+        "rake_deg": -17.988699982248892
+      },
+      {
+        "strike_deg": 328.98187576941183,
+        "dip_deg": 73.25625339079028,
+        "rake_deg": -157.90066801752667
+      }
+    ],
+    "nodal_planes_definition": "Best double-couple projection, sorted by increasing dip; no physical fault plane chosen.",
+    "trace_Nm": 0.0,
+    "epsilon": -0.14950155025924514,
+    "DC_eigenvalue_fraction": 0.7009968994815097,
+    "status": "available",
+    "catalog": "GCMT official Quick CMT NDK",
+    "solution_status": "quick_not_final",
+    "product_id": "C202611300307A",
+    "version": "V10",
+    "creation_stamp_raw": "Q-20261130054701",
+    "source_url": "https://www.ldeo.columbia.edu/~gcmt/projects/CMT/catalog/NEW_QUICK/qcmt.ndk",
+    "source_catalog_file": "campaign/references/raw/qcmt_20261202.ndk.http_body",
+    "source_catalog_sha256": "cda7c72f576acfa4268da85400245043f3582cbff6ac31c6d4759f900672e2af",
+    "raw_product_file": "campaign/references/raw/C202611300307A_quick.ndk",
+    "raw_product_sha256": "ec272400b5444295fef4b9a9189f52529c8015c4cf158e9953bd85310bac3704",
+    "hypocenter": {
+      "time_utc": "2026-11-30T03:07:41.500000Z",
+      "latitude": 51.77,
+      "longitude": 177.15,
+      "depth_km": 10.0,
+      "origin_type": "hypocenter"
+    },
+    "centroid": {
+      "time_utc": "2026-11-30T03:07:53.600000Z",
+      "latitude": 51.95,
+      "longitude": 177.06,
+      "depth_km": 16.0,
+      "origin_type": "centroid"
+    },
+    "centroid_delay_from_gcmt_hypocenter_s": 12.1,
+    "centroid_delay_from_frozen_queue_origin_s": 12.12,
+    "catalog_scalar_moment_Nm": 1.332e+20,
+    "catalog_Mw": 7.35,
+    "source_time_function": {
+      "type": "triangle",
+      "duration_s": 23.0,
+      "half_duration_s": 11.5,
+      "interpretation": "NDK TRIHD duration, not independently measured rupture duration"
+    },
+    "match_rule": {
+      "reference_origin": "Frozen pre-acquisition Rat identity",
+      "max_absolute_time_difference_s": 60,
+      "max_epicentral_distance_km": 500,
+      "number_of_matching_events": 1,
+      "selection": "Exactly one origin/epicenter match; no local tensor, waveform fit or magnitude criterion.",
+      "absolute_time_difference_s": 0.02,
+      "epicentral_distance_km": 0.08821212357053074
+    },
+    "data_used": [
+      {
+        "wave_type": "body waves",
+        "station_count": 140,
+        "component_count": 382,
+        "shortest_period_s": 50.0
+      },
+      {
+        "wave_type": "surface waves",
+        "station_count": 140,
+        "component_count": 365,
+        "shortest_period_s": 50.0
+      },
+      {
+        "wave_type": "mantle waves",
+        "station_count": 135,
+        "component_count": 362,
+        "shortest_period_s": 150.0
+      }
+    ],
+    "ndk_manual_unit_conversion": {
+      "exponent_dyne_cm": 27,
+      "conversion_to_Nm": "NDK coefficient * 10**(exponent-7)",
+      "tensor_Nm": {
+        "mrr": -1.3e+19,
+        "mtt": -1.01e+20,
+        "mpp": 1.1399999999999998e+20,
+        "mrt": 6.52e+19,
+        "mrp": -1.85e+19,
+        "mtp": 4.27e+19
+      }
+    },
+    "uniform_vs_catalog_M0_relative_difference": 0.010020116696507708
+  },
+  "reference_comparability_alerts": [],
+  "source_scope": "2026-11-30 03:07 UTC Rat Islands mainshock equivalent CMT; excludes March 2026 seismicity and any unsupported subdivision into discrete physical subevents.",
+  "scope": "External official reference extraction only; no local inversion result or source selection read. External agencies may share waveforms; references used in B are supervision, not independent validation.",
+  "created_at_utc": "2026-12-02T08:29:24.543571+00:00"
+}

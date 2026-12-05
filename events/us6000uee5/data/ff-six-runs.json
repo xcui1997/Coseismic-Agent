@@ -1,0 +1,847 @@
+{
+  "schema": "rat_islands_github.saved_native_ff_assets.v1",
+  "scope": "Reporting from six existing completed native runs. No new acquisition, forward run or inversion.",
+  "event_id": "us6000uee5",
+  "plane_selection": "None; same prescribed seed shown on both automatic ZR planes. Conditional ZRT alternatives remain distinct.",
+  "STF_definition": "Analytically integrated asymmetric-cosine rise/fall convolved with continuous uniform[0,max(dx,dy)/vrupt] subfault display box; fractional t_rup retained. This is saved-model STF reconstruction, not a BP radiation duration or a new inversion.",
+  "STF_rate_definition": "Exact derivative of the same asymmetric-cosine CDF integral used by existing v7 numerical-review helper, convolved with continuous uniform subfault box; sampled every 0.025 s for plots. The quantiles use analytic integration/root finding and preserve fractional onsets.",
+  "scientific_limits": [
+    "All six scientific releases HELD.",
+    "Automatic ZR native admission fail and producer source ledger unknown, distinct from verified completed native outputs.",
+    "Conditional ZRT admission pass is an engineering provenance status, not scientific acceptance.",
+    "Both fault planes unresolved; seed variation is not a confidence interval.",
+    "Scalar moments sum positive subfault moments; net moment is Frobenius norm of summed double-couple tensors / sqrt(2).",
+    "Model STF quantiles and support do not establish physical rupture stopping time or BP radiation duration.",
+    "Far-field fits are in-sample diagnostics using native written windows; no new gain/lag.",
+    "No qualified event-matched near-field joint FF was used for this event."
+  ],
+  "runs": [
+    {
+      "label": "automatic_ZR_NP1_seed-7",
+      "variant": "automatic_ZR",
+      "plane": 1,
+      "seed": -7,
+      "native_branch_label": "B",
+      "native_branch_label_is_not_agent_layer": true,
+      "run_directory": "campaign/ff_work/automatic_ZR_control_v1/events/us6000uee5/ff/runs_consumer_v2/NP1/B_seed-7",
+      "computation_status": "completed_conditional_native",
+      "scientific_release": "HELD",
+      "execution_mode": "diagnostic",
+      "source_ledger_status": "unknown",
+      "native_admission_status": "fail",
+      "native_admission_post_status": "pass",
+      "scalar_M0_Nm": 1.3913783120999999e+20,
+      "scalar_Mw": 7.36229681971635,
+      "net_M0_Nm": 1.3608941531092353e+20,
+      "net_Mw": 7.355882898796734,
+      "maximum_slip_m": 4.47241028,
+      "STF": {
+        "scalar_M0_Nm": 1.3913783120999999e+20,
+        "t05_s": 4.9877488355052675,
+        "t50_s": 12.708753510602632,
+        "t95_s": 45.0100641076217,
+        "t95_minus_t05_s": 40.02231527211644,
+        "exact_CDF_mass_fraction": 1.0000000000000004,
+        "latest_model_support_s": 55.48982867681488,
+        "definition": "Analytically integrated asymmetric-cosine rise/fall convolved with continuous uniform[0,max(dx,dy)/vrupt] subfault display box; fractional t_rup retained. This is saved-model STF reconstruction, not a BP radiation duration or a new inversion.",
+        "t99_s": 48.40445984884216
+      },
+      "grid": {
+        "neighbours": [],
+        "strike": 55.22918951611924,
+        "dip": 89.48909456228039,
+        "rake": 30.592134975523468,
+        "rupture_vel": 2.5,
+        "min_vel": 1.0,
+        "max_vel": 3.125,
+        "delay_segment": 0,
+        "delta_strike": 4.115921692037199,
+        "delta_dip": 3.3,
+        "stk_subfaults": 27,
+        "dip_subfaults": 9,
+        "hyp_stk": 14,
+        "hyp_dip": 3
+      },
+      "consumed_records": {
+        "body": 73,
+        "surface": 76,
+        "P": 45,
+        "SH": 28,
+        "Rayleigh": 49,
+        "Love": 27,
+        "GNSS_sites": 0,
+        "LOS_points": 0
+      },
+      "moment_weight": 0.1,
+      "max_source_duration_bound_s": 180,
+      "STF_plot_integral_relative_error": 2.1715962361668062e-13,
+      "solution_sha256": "7d2bba60ddc9f260b1c1578fbef19c17ffb9e85630a0514dc69ee04c1557e81b",
+      "native_input_depth_km": [
+        3.400262389738958,
+        29.799212830783127
+      ],
+      "source_bindings": {
+        "campaign/ff_work/automatic_ZR_control_v1/events/us6000uee5/ff/runs_consumer_v2/NP1/B_seed-7/Solucion.txt": "7d2bba60ddc9f260b1c1578fbef19c17ffb9e85630a0514dc69ee04c1557e81b",
+        "campaign/ff_work/automatic_ZR_control_v1/events/us6000uee5/ff/runs_consumer_v2/NP1/B_seed-7/point_sources.txt": "4cb1fdacf089937f0b18f386609bf6f9566ff9b35fe972613829765c72141faf",
+        "campaign/ff_work/automatic_ZR_control_v1/events/us6000uee5/ff/runs_consumer_v2/NP1/B_seed-7/segments_data.json": "023ff2fe540bae47c5a9914d023d437b66ad53939a8750fab03ffb57cbeb29f3",
+        "campaign/ff_work/automatic_ZR_control_v1/events/us6000uee5/ff/runs_consumer_v2/NP1/B_seed-7/NET_MOMENT_TENSOR.json": "d497285bc5ee465ce9a62541160a8cfb3bb5bafd1db725ea77d9193ded9ada3c",
+        "campaign/ff_work/automatic_ZR_control_v1/events/us6000uee5/ff/runs_consumer_v2/NP1/B_seed-7/RUN_STATUS.json": "13cc2fdc8bf405aba22fe5973965491516a77c4a6d8f7bdbba4aaf6096425591",
+        "campaign/ff_work/automatic_ZR_control_v1/events/us6000uee5/ff/runs_consumer_v2/NP1/B_seed-7/native_admission.json": "eb32bef76d7724cafc2d16e90342970f0d3c829480bb67eeaaa065886740d7c7",
+        "campaign/ff_work/automatic_ZR_control_v1/events/us6000uee5/ff/runs_consumer_v2/NP1/B_seed-7/native_admission_post.json": "53f362675b72eb22cb8852573ea44036af35de64b46c9ac5303d92a0ff57ba0c"
+      }
+    },
+    {
+      "label": "automatic_ZR_NP2_seed-7",
+      "variant": "automatic_ZR",
+      "plane": 2,
+      "seed": -7,
+      "native_branch_label": "B",
+      "native_branch_label_is_not_agent_layer": true,
+      "run_directory": "campaign/ff_work/automatic_ZR_control_v1/events/us6000uee5/ff/runs_consumer_v2/NP2/B_seed-7",
+      "computation_status": "completed_conditional_native",
+      "scientific_release": "HELD",
+      "execution_mode": "diagnostic",
+      "source_ledger_status": "unknown",
+      "native_admission_status": "fail",
+      "native_admission_post_status": "pass",
+      "scalar_M0_Nm": 1.3995848479500001e+20,
+      "scalar_Mw": 7.363999488079626,
+      "net_M0_Nm": 1.351873750598383e+20,
+      "net_Mw": 7.3539574236056175,
+      "maximum_slip_m": 5.015072630000001,
+      "STF": {
+        "scalar_M0_Nm": 1.3995848479500001e+20,
+        "t05_s": 4.433474732457648,
+        "t50_s": 14.372932412480212,
+        "t95_s": 39.757004169049495,
+        "t95_minus_t05_s": 35.32352943659185,
+        "exact_CDF_mass_fraction": 1.0000000000000002,
+        "latest_model_support_s": 55.37840167681488,
+        "definition": "Analytically integrated asymmetric-cosine rise/fall convolved with continuous uniform[0,max(dx,dy)/vrupt] subfault display box; fractional t_rup retained. This is saved-model STF reconstruction, not a BP radiation duration or a new inversion.",
+        "t99_s": 48.015325436727146
+      },
+      "grid": {
+        "neighbours": [],
+        "strike": 324.92714233696444,
+        "dip": 59.40921171115656,
+        "rake": 179.40648972488583,
+        "rupture_vel": 2.5,
+        "min_vel": 1.0,
+        "max_vel": 3.125,
+        "delay_segment": 0,
+        "delta_strike": 4.115921692037199,
+        "delta_dip": 3.3,
+        "stk_subfaults": 27,
+        "dip_subfaults": 9,
+        "hyp_stk": 14,
+        "hyp_dip": 3
+      },
+      "consumed_records": {
+        "body": 73,
+        "surface": 76,
+        "P": 45,
+        "SH": 28,
+        "Rayleigh": 49,
+        "Love": 27,
+        "GNSS_sites": 0,
+        "LOS_points": 0
+      },
+      "moment_weight": 0.1,
+      "max_source_duration_bound_s": 180,
+      "STF_plot_integral_relative_error": 3.0548896745585807e-12,
+      "solution_sha256": "8e2f52dbf9c68ce23d41d9816a77e76dec95205015482b9228dd802753777f60",
+      "native_input_depth_km": [
+        4.318562544759198,
+        27.04431236572241
+      ],
+      "source_bindings": {
+        "campaign/ff_work/automatic_ZR_control_v1/events/us6000uee5/ff/runs_consumer_v2/NP2/B_seed-7/Solucion.txt": "8e2f52dbf9c68ce23d41d9816a77e76dec95205015482b9228dd802753777f60",
+        "campaign/ff_work/automatic_ZR_control_v1/events/us6000uee5/ff/runs_consumer_v2/NP2/B_seed-7/point_sources.txt": "da350eb7f337f8870185167b7a423c1e62c866f1271315c748c756c577a88643",
+        "campaign/ff_work/automatic_ZR_control_v1/events/us6000uee5/ff/runs_consumer_v2/NP2/B_seed-7/segments_data.json": "31aaf98b0cc483e94a35c60249e121c3bf72a379d9d3b7658855a66a962dd8e3",
+        "campaign/ff_work/automatic_ZR_control_v1/events/us6000uee5/ff/runs_consumer_v2/NP2/B_seed-7/NET_MOMENT_TENSOR.json": "7caabed078d9d3f95b3ce449ac50c2981203296ab53105d4e2d790b6f960adee",
+        "campaign/ff_work/automatic_ZR_control_v1/events/us6000uee5/ff/runs_consumer_v2/NP2/B_seed-7/RUN_STATUS.json": "85231b68065382cc358a1dc2326d315f55289b703b94fa7eaf0f579e1138a089",
+        "campaign/ff_work/automatic_ZR_control_v1/events/us6000uee5/ff/runs_consumer_v2/NP2/B_seed-7/native_admission.json": "d7700b878abcc1d937fc9eef25817bd46d6c4cbdb832f8ce3ae3c0c0856594ec",
+        "campaign/ff_work/automatic_ZR_control_v1/events/us6000uee5/ff/runs_consumer_v2/NP2/B_seed-7/native_admission_post.json": "4dad736ddae008d618b93993e4ef9d6ec7fff67c573bb100ad91f2e25c3982a2"
+      }
+    },
+    {
+      "label": "conditional_ZRT_NP1_seed-7",
+      "variant": "conditional_ZRT",
+      "plane": 1,
+      "seed": -7,
+      "native_branch_label": "B",
+      "native_branch_label_is_not_agent_layer": true,
+      "run_directory": "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP1/B_seed-7",
+      "computation_status": "completed_conditional_native",
+      "scientific_release": "HELD",
+      "execution_mode": "diagnostic",
+      "source_ledger_status": "pass",
+      "native_admission_status": "pass",
+      "native_admission_post_status": "pass",
+      "scalar_M0_Nm": 1.6067363193e+20,
+      "scalar_Mw": 7.403963073839332,
+      "net_M0_Nm": 1.5612228643116427e+20,
+      "net_Mw": 7.395643268636591,
+      "maximum_slip_m": 5.0895098899999995,
+      "STF": {
+        "scalar_M0_Nm": 1.6067363193e+20,
+        "t05_s": 4.0621304651183845,
+        "t50_s": 14.077074815768617,
+        "t95_s": 49.08980852671251,
+        "t95_minus_t05_s": 45.02767806159412,
+        "exact_CDF_mass_fraction": 0.9999999999999996,
+        "latest_model_support_s": 63.14301004809421,
+        "definition": "Analytically integrated asymmetric-cosine rise/fall convolved with continuous uniform[0,max(dx,dy)/vrupt] subfault display box; fractional t_rup retained. This is saved-model STF reconstruction, not a BP radiation duration or a new inversion.",
+        "t99_s": 53.82932307949242
+      },
+      "grid": {
+        "neighbours": [],
+        "strike": 229.85172271714592,
+        "dip": 65.39547266906027,
+        "rake": -21.025363683011065,
+        "rupture_vel": 2.5,
+        "min_vel": 1.0,
+        "max_vel": 3.125,
+        "delay_segment": 0,
+        "delta_strike": 4.319355120235544,
+        "delta_dip": 3.3,
+        "stk_subfaults": 27,
+        "dip_subfaults": 9,
+        "hyp_stk": 14,
+        "hyp_dip": 3
+      },
+      "consumed_records": {
+        "body": 73,
+        "surface": 76,
+        "P": 45,
+        "SH": 28,
+        "Rayleigh": 49,
+        "Love": 27,
+        "GNSS_sites": 0,
+        "LOS_points": 0
+      },
+      "moment_weight": 0.1,
+      "max_source_duration_bound_s": 180,
+      "STF_plot_integral_relative_error": -4.749201032439032e-12,
+      "solution_sha256": "b9067e27a0574cede02e4d0825078017bd9bd69de79d7e5bc5b10763ed6165b9",
+      "native_input_depth_km": [
+        3.9992587940711823,
+        28.002223617786456
+      ],
+      "source_bindings": {
+        "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP1/B_seed-7/Solucion.txt": "b9067e27a0574cede02e4d0825078017bd9bd69de79d7e5bc5b10763ed6165b9",
+        "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP1/B_seed-7/point_sources.txt": "7a59b6e5770ecf8a6f2e94af6d9b9040d02897a8287b7a6a94b8f7fcd22a1610",
+        "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP1/B_seed-7/segments_data.json": "421bbc23227a9686de6fe27d76d2f60249339dd43e4e2fe3d7c455dd074855c2",
+        "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP1/B_seed-7/NET_MOMENT_TENSOR.json": "3e6af58cee23f33cd9d076d0cdc2b55ae5aece6f113c3e5218b712634506a0fa",
+        "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP1/B_seed-7/RUN_STATUS.json": "125398cb17f41e3727df43afa9b0ddb6aa9bb3cbeadde3a74ae3df62f74eca47",
+        "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP1/B_seed-7/native_admission.json": "4c02c21dee2d9b7f6f767a1ab46a9fb4aadb86bd3cc188c0b5cc66de31059a6e",
+        "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP1/B_seed-7/native_admission_post.json": "aed04db167a66aaf3068800e9c40a9ced80fdefd1c8d7d44582198ebb5aeffe5"
+      }
+    },
+    {
+      "label": "conditional_ZRT_NP1_seed-29",
+      "variant": "conditional_ZRT",
+      "plane": 1,
+      "seed": -29,
+      "native_branch_label": "B",
+      "native_branch_label_is_not_agent_layer": true,
+      "run_directory": "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP1/B_seed-29",
+      "computation_status": "completed_conditional_native",
+      "scientific_release": "HELD",
+      "execution_mode": "diagnostic",
+      "source_ledger_status": "pass",
+      "native_admission_status": "pass",
+      "native_admission_post_status": "pass",
+      "scalar_M0_Nm": 1.60419815221e+20,
+      "scalar_Mw": 7.403505341175849,
+      "net_M0_Nm": 1.5611831635894043e+20,
+      "net_Mw": 7.395635906021803,
+      "maximum_slip_m": 5.1105368,
+      "STF": {
+        "scalar_M0_Nm": 1.60419815221e+20,
+        "t05_s": 4.17203847509825,
+        "t50_s": 14.48490665570935,
+        "t95_s": 51.22101246115893,
+        "t95_minus_t05_s": 47.04897398606068,
+        "exact_CDF_mass_fraction": 0.9999999999999998,
+        "latest_model_support_s": 61.10262404809421,
+        "definition": "Analytically integrated asymmetric-cosine rise/fall convolved with continuous uniform[0,max(dx,dy)/vrupt] subfault display box; fractional t_rup retained. This is saved-model STF reconstruction, not a BP radiation duration or a new inversion.",
+        "t99_s": 54.97986548482793
+      },
+      "grid": {
+        "neighbours": [],
+        "strike": 229.85172271714592,
+        "dip": 65.39547266906027,
+        "rake": -21.025363683011065,
+        "rupture_vel": 2.5,
+        "min_vel": 1.0,
+        "max_vel": 3.125,
+        "delay_segment": 0,
+        "delta_strike": 4.319355120235544,
+        "delta_dip": 3.3,
+        "stk_subfaults": 27,
+        "dip_subfaults": 9,
+        "hyp_stk": 14,
+        "hyp_dip": 3
+      },
+      "consumed_records": {
+        "body": 73,
+        "surface": 76,
+        "P": 45,
+        "SH": 28,
+        "Rayleigh": 49,
+        "Love": 27,
+        "GNSS_sites": 0,
+        "LOS_points": 0
+      },
+      "moment_weight": 0.1,
+      "max_source_duration_bound_s": 180,
+      "STF_plot_integral_relative_error": -4.036215806024757e-12,
+      "solution_sha256": "7f48f56f3155c423c92fd43228a5f754730268ffdbd9eb35ccef16151e6fc45f",
+      "native_input_depth_km": [
+        3.9992587940711823,
+        28.002223617786456
+      ],
+      "source_bindings": {
+        "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP1/B_seed-29/Solucion.txt": "7f48f56f3155c423c92fd43228a5f754730268ffdbd9eb35ccef16151e6fc45f",
+        "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP1/B_seed-29/point_sources.txt": "7a59b6e5770ecf8a6f2e94af6d9b9040d02897a8287b7a6a94b8f7fcd22a1610",
+        "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP1/B_seed-29/segments_data.json": "421bbc23227a9686de6fe27d76d2f60249339dd43e4e2fe3d7c455dd074855c2",
+        "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP1/B_seed-29/NET_MOMENT_TENSOR.json": "0de3032288aafdbe6f5787ac6821f92a59087b5e0698a4a3a46369a330cc0d96",
+        "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP1/B_seed-29/RUN_STATUS.json": "181a681609deb77414b398f72f2916faefdef7005b7f2ac075deef3ecfe86af6",
+        "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP1/B_seed-29/native_admission.json": "b82fa0b1d530a10d126918f1e41792b489d85276d429e53afafa038bfe8e4bbb",
+        "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP1/B_seed-29/native_admission_post.json": "ccac0faa1c69f0dceaf83c1f12944f6002b434fe05a6492ddc8b1556aacfcf61"
+      }
+    },
+    {
+      "label": "conditional_ZRT_NP2_seed-7",
+      "variant": "conditional_ZRT",
+      "plane": 2,
+      "seed": -7,
+      "native_branch_label": "B",
+      "native_branch_label_is_not_agent_layer": true,
+      "run_directory": "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP2/B_seed-7",
+      "computation_status": "completed_conditional_native",
+      "scientific_release": "HELD",
+      "execution_mode": "diagnostic",
+      "source_ledger_status": "pass",
+      "native_admission_status": "pass",
+      "native_admission_post_status": "pass",
+      "scalar_M0_Nm": 1.6049793785e+20,
+      "scalar_Mw": 7.403646304510046,
+      "net_M0_Nm": 1.5658609699540972e+20,
+      "net_Mw": 7.396502132792824,
+      "maximum_slip_m": 5.23831604,
+      "STF": {
+        "scalar_M0_Nm": 1.6049793785e+20,
+        "t05_s": 4.328288738034198,
+        "t50_s": 13.003339661826102,
+        "t95_s": 49.47179955866431,
+        "t95_minus_t05_s": 45.14351082063011,
+        "exact_CDF_mass_fraction": 0.9999999999999992,
+        "latest_model_support_s": 60.43801204809422,
+        "definition": "Analytically integrated asymmetric-cosine rise/fall convolved with continuous uniform[0,max(dx,dy)/vrupt] subfault display box; fractional t_rup retained. This is saved-model STF reconstruction, not a BP radiation duration or a new inversion.",
+        "t99_s": 52.72607294706415
+      },
+      "grid": {
+        "neighbours": [],
+        "strike": 328.94391627503643,
+        "dip": 70.96140372587713,
+        "rake": -153.86769588319186,
+        "rupture_vel": 2.5,
+        "min_vel": 1.0,
+        "max_vel": 3.125,
+        "delay_segment": 0,
+        "delta_strike": 4.319355120235544,
+        "delta_dip": 3.3,
+        "stk_subfaults": 27,
+        "dip_subfaults": 9,
+        "hyp_stk": 14,
+        "hyp_dip": 3
+      },
+      "consumed_records": {
+        "body": 73,
+        "surface": 76,
+        "P": 45,
+        "SH": 28,
+        "Rayleigh": 49,
+        "Love": 27,
+        "GNSS_sites": 0,
+        "LOS_points": 0
+      },
+      "moment_weight": 0.1,
+      "max_source_duration_bound_s": 180,
+      "STF_plot_integral_relative_error": 4.483302618041307e-12,
+      "solution_sha256": "4b2c2723ece5a29ef6389d58812e9d9f8f4266d65f63ce545bcb4e60a1ad2d95",
+      "native_input_depth_km": [
+        3.761026283597488,
+        28.716921149207536
+      ],
+      "source_bindings": {
+        "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP2/B_seed-7/Solucion.txt": "4b2c2723ece5a29ef6389d58812e9d9f8f4266d65f63ce545bcb4e60a1ad2d95",
+        "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP2/B_seed-7/point_sources.txt": "228afa52efe02c607f2bd912f6f0142a27e86692aba34b9e43a7babc701b31ee",
+        "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP2/B_seed-7/segments_data.json": "98ef7d8cf6531927de73acbffa2c77ab4d2f52dc39bb63c8bdaff447cf4b3701",
+        "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP2/B_seed-7/NET_MOMENT_TENSOR.json": "0d581aee9a73b4c6fa73a0ca50325130a41eb5e2394e9ea6c951b0ddda83f143",
+        "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP2/B_seed-7/RUN_STATUS.json": "ff6a0208fa273cc4705edd1e506f0e3c4a17bb4598077788f7a2608acd7e3c37",
+        "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP2/B_seed-7/native_admission.json": "04c6a51dfc9997b24b9a145003404f06eee88cff3cb475e483a861145220cb10",
+        "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP2/B_seed-7/native_admission_post.json": "50bc53b70e8d99ba2d5742960c1fa6397011220ad5ccaa9b3ad5e64fe828a447"
+      }
+    },
+    {
+      "label": "conditional_ZRT_NP2_seed-29",
+      "variant": "conditional_ZRT",
+      "plane": 2,
+      "seed": -29,
+      "native_branch_label": "B",
+      "native_branch_label_is_not_agent_layer": true,
+      "run_directory": "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP2/B_seed-29",
+      "computation_status": "completed_conditional_native",
+      "scientific_release": "HELD",
+      "execution_mode": "diagnostic",
+      "source_ledger_status": "pass",
+      "native_admission_status": "pass",
+      "native_admission_post_status": "pass",
+      "scalar_M0_Nm": 1.60876000507e+20,
+      "scalar_Mw": 7.404327507233287,
+      "net_M0_Nm": 1.5704042967298972e+20,
+      "net_Mw": 7.3973409832346455,
+      "maximum_slip_m": 4.74788849,
+      "STF": {
+        "scalar_M0_Nm": 1.60876000507e+20,
+        "t05_s": 4.333795226970176,
+        "t50_s": 12.924268658002177,
+        "t95_s": 49.1290149236066,
+        "t95_minus_t05_s": 44.79521969663642,
+        "exact_CDF_mass_fraction": 0.9999999999999996,
+        "latest_model_support_s": 57.334809048094215,
+        "definition": "Analytically integrated asymmetric-cosine rise/fall convolved with continuous uniform[0,max(dx,dy)/vrupt] subfault display box; fractional t_rup retained. This is saved-model STF reconstruction, not a BP radiation duration or a new inversion.",
+        "t99_s": 52.107777034168514
+      },
+      "grid": {
+        "neighbours": [],
+        "strike": 328.94391627503643,
+        "dip": 70.96140372587713,
+        "rake": -153.86769588319186,
+        "rupture_vel": 2.5,
+        "min_vel": 1.0,
+        "max_vel": 3.125,
+        "delay_segment": 0,
+        "delta_strike": 4.319355120235544,
+        "delta_dip": 3.3,
+        "stk_subfaults": 27,
+        "dip_subfaults": 9,
+        "hyp_stk": 14,
+        "hyp_dip": 3
+      },
+      "consumed_records": {
+        "body": 73,
+        "surface": 76,
+        "P": 45,
+        "SH": 28,
+        "Rayleigh": 49,
+        "Love": 27,
+        "GNSS_sites": 0,
+        "LOS_points": 0
+      },
+      "moment_weight": 0.1,
+      "max_source_duration_bound_s": 180,
+      "STF_plot_integral_relative_error": -6.714517830630484e-12,
+      "solution_sha256": "96b271d05fbdac39239a0e4d51b0255f277ccdc342d6ae645d2a7548233b920d",
+      "native_input_depth_km": [
+        3.761026283597488,
+        28.716921149207536
+      ],
+      "source_bindings": {
+        "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP2/B_seed-29/Solucion.txt": "96b271d05fbdac39239a0e4d51b0255f277ccdc342d6ae645d2a7548233b920d",
+        "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP2/B_seed-29/point_sources.txt": "228afa52efe02c607f2bd912f6f0142a27e86692aba34b9e43a7babc701b31ee",
+        "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP2/B_seed-29/segments_data.json": "98ef7d8cf6531927de73acbffa2c77ab4d2f52dc39bb63c8bdaff447cf4b3701",
+        "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP2/B_seed-29/NET_MOMENT_TENSOR.json": "6a4f2a3206ec16208fa0b7d0198f8922ec9123ffad5131a1cdadfa5334eee397",
+        "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP2/B_seed-29/RUN_STATUS.json": "a19aa253e4f824b7f54bffaa3eb37187670083f860045208e10b3c977435be5a",
+        "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP2/B_seed-29/native_admission.json": "140549b54b4782813f9a0decf46fe5ac5017eef22820279010c7bb162c8ad271",
+        "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP2/B_seed-29/native_admission_post.json": "17b192a97ed9c55c33c277eb4da2a1b3117fc059ce73528f19802980a7631f70"
+      }
+    }
+  ],
+  "fit_groups": [
+    {
+      "label": "automatic_ZR_NP1_seed-7",
+      "variant": "automatic_ZR",
+      "plane": 1,
+      "seed": -7,
+      "body": {
+        "P": {
+          "records": 45,
+          "positive_weight_records": 45,
+          "median_cc": 0.6634194351170217,
+          "median_nrmse": 0.7648741368271175,
+          "pooled_nrmse": 0.7357060200124357,
+          "median_amplitude_ratio_syn_obs_L2": 0.5229664469491033
+        },
+        "SH": {
+          "records": 28,
+          "positive_weight_records": 28,
+          "median_cc": 0.8199871499238205,
+          "median_nrmse": 0.7250064580929123,
+          "pooled_nrmse": 0.7053136687540071,
+          "median_amplitude_ratio_syn_obs_L2": 0.4676513520401726
+        }
+      },
+      "surface": {
+        "Love": {
+          "records": 27,
+          "positive_weight_records": 27,
+          "median_cc": 0.9070481447711342,
+          "median_nrmse": 0.46006843425619814,
+          "pooled_nrmse": 0.46919546186077826,
+          "median_amplitude_ratio_syn_obs_L2": 0.957972421217484
+        },
+        "Rayleigh": {
+          "records": 49,
+          "positive_weight_records": 49,
+          "median_cc": 0.928373358080656,
+          "median_nrmse": 0.45490439342619704,
+          "pooled_nrmse": 0.39892650304689364,
+          "median_amplitude_ratio_syn_obs_L2": 0.9436652952239233
+        }
+      },
+      "records_file": "report-source/prepared_assets/ff/automatic_ZR_NP1_seed-7/all_record_time_domain_metrics.json"
+    },
+    {
+      "label": "automatic_ZR_NP2_seed-7",
+      "variant": "automatic_ZR",
+      "plane": 2,
+      "seed": -7,
+      "body": {
+        "P": {
+          "records": 45,
+          "positive_weight_records": 45,
+          "median_cc": 0.7814317961048542,
+          "median_nrmse": 0.6902851409643437,
+          "pooled_nrmse": 0.6549955129388441,
+          "median_amplitude_ratio_syn_obs_L2": 0.5505512069701021
+        },
+        "SH": {
+          "records": 28,
+          "positive_weight_records": 28,
+          "median_cc": 0.749251585393396,
+          "median_nrmse": 0.7797443771015842,
+          "pooled_nrmse": 0.7474337429617607,
+          "median_amplitude_ratio_syn_obs_L2": 0.39077826151516704
+        }
+      },
+      "surface": {
+        "Love": {
+          "records": 27,
+          "positive_weight_records": 27,
+          "median_cc": 0.8927757466899819,
+          "median_nrmse": 0.49614630177334895,
+          "pooled_nrmse": 0.4740996884931363,
+          "median_amplitude_ratio_syn_obs_L2": 0.9348775523931124
+        },
+        "Rayleigh": {
+          "records": 49,
+          "positive_weight_records": 49,
+          "median_cc": 0.9306570367570359,
+          "median_nrmse": 0.4002253742523979,
+          "pooled_nrmse": 0.3668653224121738,
+          "median_amplitude_ratio_syn_obs_L2": 0.9093762317088134
+        }
+      },
+      "records_file": "report-source/prepared_assets/ff/automatic_ZR_NP2_seed-7/all_record_time_domain_metrics.json"
+    },
+    {
+      "label": "conditional_ZRT_NP1_seed-7",
+      "variant": "conditional_ZRT",
+      "plane": 1,
+      "seed": -7,
+      "body": {
+        "P": {
+          "records": 45,
+          "positive_weight_records": 45,
+          "median_cc": 0.8307684955109882,
+          "median_nrmse": 0.5993867046987902,
+          "pooled_nrmse": 0.6158228329454185,
+          "median_amplitude_ratio_syn_obs_L2": 0.6909250768783813
+        },
+        "SH": {
+          "records": 28,
+          "positive_weight_records": 28,
+          "median_cc": 0.8565154004033914,
+          "median_nrmse": 0.6873925728417462,
+          "pooled_nrmse": 0.6933932103108168,
+          "median_amplitude_ratio_syn_obs_L2": 0.4482505529273225
+        }
+      },
+      "surface": {
+        "Love": {
+          "records": 27,
+          "positive_weight_records": 27,
+          "median_cc": 0.8861041999630908,
+          "median_nrmse": 0.5440110012071874,
+          "pooled_nrmse": 0.5193689087983132,
+          "median_amplitude_ratio_syn_obs_L2": 1.0517743876333598
+        },
+        "Rayleigh": {
+          "records": 49,
+          "positive_weight_records": 49,
+          "median_cc": 0.9263657078718216,
+          "median_nrmse": 0.4807963995573468,
+          "pooled_nrmse": 0.42680681794969594,
+          "median_amplitude_ratio_syn_obs_L2": 1.1326590944729515
+        }
+      },
+      "records_file": "report-source/prepared_assets/ff/conditional_ZRT_NP1_seed-7/all_record_time_domain_metrics.json"
+    },
+    {
+      "label": "conditional_ZRT_NP1_seed-29",
+      "variant": "conditional_ZRT",
+      "plane": 1,
+      "seed": -29,
+      "body": {
+        "P": {
+          "records": 45,
+          "positive_weight_records": 45,
+          "median_cc": 0.8297368150564499,
+          "median_nrmse": 0.5938752218297391,
+          "pooled_nrmse": 0.6181860629127376,
+          "median_amplitude_ratio_syn_obs_L2": 0.6945769894226115
+        },
+        "SH": {
+          "records": 28,
+          "positive_weight_records": 28,
+          "median_cc": 0.8547889323481324,
+          "median_nrmse": 0.689160596506937,
+          "pooled_nrmse": 0.6947092820983084,
+          "median_amplitude_ratio_syn_obs_L2": 0.4491162918504171
+        }
+      },
+      "surface": {
+        "Love": {
+          "records": 27,
+          "positive_weight_records": 27,
+          "median_cc": 0.884686333035742,
+          "median_nrmse": 0.5444138481617768,
+          "pooled_nrmse": 0.5188821998508876,
+          "median_amplitude_ratio_syn_obs_L2": 1.0457811217766633
+        },
+        "Rayleigh": {
+          "records": 49,
+          "positive_weight_records": 49,
+          "median_cc": 0.9271947335305551,
+          "median_nrmse": 0.48235314643462956,
+          "pooled_nrmse": 0.4239479307155114,
+          "median_amplitude_ratio_syn_obs_L2": 1.1195576012706074
+        }
+      },
+      "records_file": "report-source/prepared_assets/ff/conditional_ZRT_NP1_seed-29/all_record_time_domain_metrics.json"
+    },
+    {
+      "label": "conditional_ZRT_NP2_seed-7",
+      "variant": "conditional_ZRT",
+      "plane": 2,
+      "seed": -7,
+      "body": {
+        "P": {
+          "records": 45,
+          "positive_weight_records": 45,
+          "median_cc": 0.8283920566561527,
+          "median_nrmse": 0.631240697807338,
+          "pooled_nrmse": 0.5931053814147548,
+          "median_amplitude_ratio_syn_obs_L2": 0.6477905726067423
+        },
+        "SH": {
+          "records": 28,
+          "positive_weight_records": 28,
+          "median_cc": 0.843183766860778,
+          "median_nrmse": 0.6718888038100306,
+          "pooled_nrmse": 0.669753383429312,
+          "median_amplitude_ratio_syn_obs_L2": 0.48189869911345473
+        }
+      },
+      "surface": {
+        "Love": {
+          "records": 27,
+          "positive_weight_records": 27,
+          "median_cc": 0.8967055481520158,
+          "median_nrmse": 0.5157860705043996,
+          "pooled_nrmse": 0.5216381011202595,
+          "median_amplitude_ratio_syn_obs_L2": 1.1086531406324667
+        },
+        "Rayleigh": {
+          "records": 49,
+          "positive_weight_records": 49,
+          "median_cc": 0.9333281867060906,
+          "median_nrmse": 0.44596564275774436,
+          "pooled_nrmse": 0.4004110062087998,
+          "median_amplitude_ratio_syn_obs_L2": 1.0486805261497958
+        }
+      },
+      "records_file": "report-source/prepared_assets/ff/conditional_ZRT_NP2_seed-7/all_record_time_domain_metrics.json"
+    },
+    {
+      "label": "conditional_ZRT_NP2_seed-29",
+      "variant": "conditional_ZRT",
+      "plane": 2,
+      "seed": -29,
+      "body": {
+        "P": {
+          "records": 45,
+          "positive_weight_records": 45,
+          "median_cc": 0.8313427215059237,
+          "median_nrmse": 0.625026286949785,
+          "pooled_nrmse": 0.5904080467935496,
+          "median_amplitude_ratio_syn_obs_L2": 0.6468315138652483
+        },
+        "SH": {
+          "records": 28,
+          "positive_weight_records": 28,
+          "median_cc": 0.8503550352562407,
+          "median_nrmse": 0.6707000402338481,
+          "pooled_nrmse": 0.6692120614548908,
+          "median_amplitude_ratio_syn_obs_L2": 0.4846345093757075
+        }
+      },
+      "surface": {
+        "Love": {
+          "records": 27,
+          "positive_weight_records": 27,
+          "median_cc": 0.8973597478217376,
+          "median_nrmse": 0.5148210937183936,
+          "pooled_nrmse": 0.5245870261884746,
+          "median_amplitude_ratio_syn_obs_L2": 1.1127046169662325
+        },
+        "Rayleigh": {
+          "records": 49,
+          "positive_weight_records": 49,
+          "median_cc": 0.9329673102333065,
+          "median_nrmse": 0.4479409381322564,
+          "pooled_nrmse": 0.4048015117941965,
+          "median_amplitude_ratio_syn_obs_L2": 1.0629947282212908
+        }
+      },
+      "records_file": "report-source/prepared_assets/ff/conditional_ZRT_NP2_seed-29/all_record_time_domain_metrics.json"
+    }
+  ],
+  "source_bindings": {
+    "campaign/ff_independent_review/review_existing_v7.py": "f2a1de4eda7ca95f2681181619eeb09c63ea43e33aadee78ecd4b263bacdee60",
+    "campaign/implementation/bpff_plot_overlay.py": "79e16b3140e2dbd27e1943e2bc18a0b29f93c174d23add13bbb3dd954991c0cf",
+    "campaign/ff_work/automatic_ZR_control_v1/events/us6000uee5/ff/runs_consumer_v2/NP1/B_seed-7/RUN_STATUS.json": "13cc2fdc8bf405aba22fe5973965491516a77c4a6d8f7bdbba4aaf6096425591",
+    "campaign/ff_work/automatic_ZR_control_v1/events/us6000uee5/ff/runs_consumer_v2/NP1/B_seed-7/segments_data.json": "023ff2fe540bae47c5a9914d023d437b66ad53939a8750fab03ffb57cbeb29f3",
+    "campaign/ff_work/automatic_ZR_control_v1/events/us6000uee5/ff/runs_consumer_v2/NP1/B_seed-7/tensor_info.json": "5508d134b3eb1efab741bb32de253766634b18491c69a5fad1700ac76e10a531",
+    "campaign/ff_work/automatic_ZR_control_v1/events/us6000uee5/ff/runs_consumer_v2/NP1/B_seed-7/Solucion.txt": "7d2bba60ddc9f260b1c1578fbef19c17ffb9e85630a0514dc69ee04c1557e81b",
+    "campaign/ff_work/automatic_ZR_control_v1/events/us6000uee5/ff/runs_consumer_v2/NP1/B_seed-7/point_sources.txt": "4cb1fdacf089937f0b18f386609bf6f9566ff9b35fe972613829765c72141faf",
+    "campaign/ff_work/automatic_ZR_control_v1/events/us6000uee5/ff/runs_consumer_v2/NP1/B_seed-7/NET_MOMENT_TENSOR.json": "d497285bc5ee465ce9a62541160a8cfb3bb5bafd1db725ea77d9193ded9ada3c",
+    "campaign/ff_work/automatic_ZR_control_v1/events/us6000uee5/ff/runs_consumer_v2/NP1/B_seed-7/native_admission.json": "eb32bef76d7724cafc2d16e90342970f0d3c829480bb67eeaaa065886740d7c7",
+    "campaign/ff_work/automatic_ZR_control_v1/events/us6000uee5/ff/runs_consumer_v2/NP1/B_seed-7/native_admission_post.json": "53f362675b72eb22cb8852573ea44036af35de64b46c9ac5303d92a0ff57ba0c",
+    "campaign/ff_work/automatic_ZR_control_v1/events/us6000uee5/ff/runs_consumer_v2/NP1/B_seed-7/annealing_prop.json": "a04a35e67d73d5da23a65c823fe8e17fe074de94aef2f3fba039cb10520f350e",
+    "campaign/ff_work/automatic_ZR_control_v1/events/us6000uee5/ff/runs_consumer_v2/NP1/B_seed-7/tele_waves.json": "e8ae4eab8b49e011d682abd8b48f8df8ad7ea0effcf298ac8474325326ce8fb1",
+    "campaign/ff_work/automatic_ZR_control_v1/events/us6000uee5/ff/runs_consumer_v2/NP1/B_seed-7/surf_waves.json": "558fa5718d9c5c178fa49041dd1e77224324b93bacdcf9e34f8760edb87b39e2",
+    "campaign/ff_work/automatic_ZR_control_v1/events/us6000uee5/ff/runs_consumer_v2/NP1/B_seed-7/waveforms_body.txt": "b60159baca109efa9f94b133998c9a0c070cb1d587a3767b4ec42b114b338c39",
+    "campaign/ff_work/automatic_ZR_control_v1/events/us6000uee5/ff/runs_consumer_v2/NP1/B_seed-7/waveforms_surf.txt": "f06950014af101d6b25cea07034c221c1299d8c0b21bfd5c11a29564050741fc",
+    "campaign/ff_work/automatic_ZR_control_v1/events/us6000uee5/ff/runs_consumer_v2/NP1/B_seed-7/synthetics_body.txt": "488bab8e882ac79f3380efef5e5da37852dc60bb4b1798c22e4307665119e036",
+    "campaign/ff_work/automatic_ZR_control_v1/events/us6000uee5/ff/runs_consumer_v2/NP1/B_seed-7/synthetics_surf.txt": "3566c5b51d04ed52385293f342753039445d347257495dfda303dcd5e18106b1",
+    "campaign/three_layer_acceptance_v1/current_waveforms_v1/us6000uee5/automatic_ZR_NP1/ALL_NATIVE_WAVEFORMS.pdf": "22e7d948dad1ec5b2165a7d5387c648fd5dcc354d97f5ae5f45c8953adb1643c",
+    "campaign/three_layer_acceptance_v1/current_waveforms_v1/us6000uee5/automatic_ZR_NP1/ALL_RECORD_METRICS.json": "1699993b8fdb8c0eb7c7bb6bc5081d45065b4b56d58a43e4c08dfe5ce2074962",
+    "campaign/three_layer_acceptance_v1/current_waveforms_v1/us6000uee5/automatic_ZR_NP1/FIT_DISTRIBUTIONS.png": "e062d898afb295bb7a35c55f412c37a524c6968abe91d1a5b419dcebf18fffa1",
+    "campaign/three_layer_acceptance_v1/current_waveforms_v1/us6000uee5/automatic_ZR_NP1/FIT_DISTRIBUTIONS.pdf": "71d65a754f9d6f934f6303cc67c8d8b4c2d4df959cf9cc63dda8bdc0b5a0ad23",
+    "campaign/three_layer_acceptance_v1/current_waveforms_v1/us6000uee5/automatic_ZR_NP1/FIGURES.json": "2aaa2e3ac458de85dc54a4d134a61d14613f5d18c796297bc7fabadf0b278f77",
+    "campaign/ff_work/automatic_ZR_control_v1/events/us6000uee5/ff/runs_consumer_v2/NP2/B_seed-7/RUN_STATUS.json": "85231b68065382cc358a1dc2326d315f55289b703b94fa7eaf0f579e1138a089",
+    "campaign/ff_work/automatic_ZR_control_v1/events/us6000uee5/ff/runs_consumer_v2/NP2/B_seed-7/segments_data.json": "31aaf98b0cc483e94a35c60249e121c3bf72a379d9d3b7658855a66a962dd8e3",
+    "campaign/ff_work/automatic_ZR_control_v1/events/us6000uee5/ff/runs_consumer_v2/NP2/B_seed-7/tensor_info.json": "5508d134b3eb1efab741bb32de253766634b18491c69a5fad1700ac76e10a531",
+    "campaign/ff_work/automatic_ZR_control_v1/events/us6000uee5/ff/runs_consumer_v2/NP2/B_seed-7/Solucion.txt": "8e2f52dbf9c68ce23d41d9816a77e76dec95205015482b9228dd802753777f60",
+    "campaign/ff_work/automatic_ZR_control_v1/events/us6000uee5/ff/runs_consumer_v2/NP2/B_seed-7/point_sources.txt": "da350eb7f337f8870185167b7a423c1e62c866f1271315c748c756c577a88643",
+    "campaign/ff_work/automatic_ZR_control_v1/events/us6000uee5/ff/runs_consumer_v2/NP2/B_seed-7/NET_MOMENT_TENSOR.json": "7caabed078d9d3f95b3ce449ac50c2981203296ab53105d4e2d790b6f960adee",
+    "campaign/ff_work/automatic_ZR_control_v1/events/us6000uee5/ff/runs_consumer_v2/NP2/B_seed-7/native_admission.json": "d7700b878abcc1d937fc9eef25817bd46d6c4cbdb832f8ce3ae3c0c0856594ec",
+    "campaign/ff_work/automatic_ZR_control_v1/events/us6000uee5/ff/runs_consumer_v2/NP2/B_seed-7/native_admission_post.json": "4dad736ddae008d618b93993e4ef9d6ec7fff67c573bb100ad91f2e25c3982a2",
+    "campaign/ff_work/automatic_ZR_control_v1/events/us6000uee5/ff/runs_consumer_v2/NP2/B_seed-7/annealing_prop.json": "a04a35e67d73d5da23a65c823fe8e17fe074de94aef2f3fba039cb10520f350e",
+    "campaign/ff_work/automatic_ZR_control_v1/events/us6000uee5/ff/runs_consumer_v2/NP2/B_seed-7/tele_waves.json": "e8ae4eab8b49e011d682abd8b48f8df8ad7ea0effcf298ac8474325326ce8fb1",
+    "campaign/ff_work/automatic_ZR_control_v1/events/us6000uee5/ff/runs_consumer_v2/NP2/B_seed-7/surf_waves.json": "558fa5718d9c5c178fa49041dd1e77224324b93bacdcf9e34f8760edb87b39e2",
+    "campaign/ff_work/automatic_ZR_control_v1/events/us6000uee5/ff/runs_consumer_v2/NP2/B_seed-7/waveforms_body.txt": "b60159baca109efa9f94b133998c9a0c070cb1d587a3767b4ec42b114b338c39",
+    "campaign/ff_work/automatic_ZR_control_v1/events/us6000uee5/ff/runs_consumer_v2/NP2/B_seed-7/waveforms_surf.txt": "f06950014af101d6b25cea07034c221c1299d8c0b21bfd5c11a29564050741fc",
+    "campaign/ff_work/automatic_ZR_control_v1/events/us6000uee5/ff/runs_consumer_v2/NP2/B_seed-7/synthetics_body.txt": "85590025703e4a79c21938e936bb16b97fd97951889339a37efa2787835fa652",
+    "campaign/ff_work/automatic_ZR_control_v1/events/us6000uee5/ff/runs_consumer_v2/NP2/B_seed-7/synthetics_surf.txt": "7b4c2b04819e344be4da0ccf6a8a962ba4ba455c03ea81a47ef746c2686d74d6",
+    "campaign/three_layer_acceptance_v1/current_waveforms_v1/us6000uee5/automatic_ZR_NP2/ALL_NATIVE_WAVEFORMS.pdf": "444647de3a980524e2e10b3734c4a716c4b6155de15b9461ef291fad43c51061",
+    "campaign/three_layer_acceptance_v1/current_waveforms_v1/us6000uee5/automatic_ZR_NP2/ALL_RECORD_METRICS.json": "992a42d5bf3e381056e5d06d1804687d3138bfde750792078799609d85871f12",
+    "campaign/three_layer_acceptance_v1/current_waveforms_v1/us6000uee5/automatic_ZR_NP2/FIT_DISTRIBUTIONS.png": "311f784e87c1bea312007f1747f61dd3ef2b97b320bf3b934f5dd02acd215516",
+    "campaign/three_layer_acceptance_v1/current_waveforms_v1/us6000uee5/automatic_ZR_NP2/FIT_DISTRIBUTIONS.pdf": "896e3f4aab959469095c97e2dd8cadb7bf7dcbee8c4ce76d1394749f380b3edf",
+    "campaign/three_layer_acceptance_v1/current_waveforms_v1/us6000uee5/automatic_ZR_NP2/FIGURES.json": "eff475bdfda104022d1365a620823d4244774204f7b2e2ca41868c67b15876f3",
+    "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP1/B_seed-7/RUN_STATUS.json": "125398cb17f41e3727df43afa9b0ddb6aa9bb3cbeadde3a74ae3df62f74eca47",
+    "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP1/B_seed-7/segments_data.json": "421bbc23227a9686de6fe27d76d2f60249339dd43e4e2fe3d7c455dd074855c2",
+    "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP1/B_seed-7/tensor_info.json": "f404d6b75ed032cb725a61da9b0ffe75cf83809d28da3eb16a2629ab386e4612",
+    "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP1/B_seed-7/Solucion.txt": "b9067e27a0574cede02e4d0825078017bd9bd69de79d7e5bc5b10763ed6165b9",
+    "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP1/B_seed-7/point_sources.txt": "7a59b6e5770ecf8a6f2e94af6d9b9040d02897a8287b7a6a94b8f7fcd22a1610",
+    "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP1/B_seed-7/NET_MOMENT_TENSOR.json": "3e6af58cee23f33cd9d076d0cdc2b55ae5aece6f113c3e5218b712634506a0fa",
+    "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP1/B_seed-7/native_admission.json": "4c02c21dee2d9b7f6f767a1ab46a9fb4aadb86bd3cc188c0b5cc66de31059a6e",
+    "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP1/B_seed-7/native_admission_post.json": "aed04db167a66aaf3068800e9c40a9ced80fdefd1c8d7d44582198ebb5aeffe5",
+    "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP1/B_seed-7/annealing_prop.json": "bfccf8deb1a54a158cd200700a596d8d22cf83a18aa76bd94ba4d9dcb5e12b54",
+    "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP1/B_seed-7/tele_waves.json": "0a07fccc1c157dbaed13961ec50a54683d61c46c9c56c3a106dcd8b46062c45e",
+    "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP1/B_seed-7/surf_waves.json": "c043cf1ca0b2d88e7c9f99eca8a5de512cdc681cb0eafe1364f86756446348f2",
+    "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP1/B_seed-7/waveforms_body.txt": "b60159baca109efa9f94b133998c9a0c070cb1d587a3767b4ec42b114b338c39",
+    "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP1/B_seed-7/waveforms_surf.txt": "f06950014af101d6b25cea07034c221c1299d8c0b21bfd5c11a29564050741fc",
+    "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP1/B_seed-7/synthetics_body.txt": "bac5fcc35ea6eeb33ac30910f0aefaaed0ad9f0fe6788ed2c53c97fa5707d855",
+    "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP1/B_seed-7/synthetics_surf.txt": "88e0d5ea4ab80fa9e7beec7b5e61cfa02288b10d25fcc76560c9fc756b9eb5dc",
+    "campaign/ff_waveform_figures/us6000uee5/NP1_B_seed-7/ALL_NATIVE_WAVEFORMS.pdf": "0783572a6e99e4479e06b6e2f73ee137ce5322af504a14a2154d3ba549c07204",
+    "campaign/ff_waveform_figures/us6000uee5/NP1_B_seed-7/ALL_RECORD_METRICS.json": "68d2c026ccae4d7939c4ee8cce7725ba58a0042574a4a3421d6fb5eb05ec69e7",
+    "campaign/ff_waveform_figures/us6000uee5/NP1_B_seed-7/FIT_DISTRIBUTIONS.png": "7406feb2eec21e3624b9414b1777989ddea333142d7e70acc3cbc7e7e5c7c0fe",
+    "campaign/ff_waveform_figures/us6000uee5/NP1_B_seed-7/FIT_DISTRIBUTIONS.pdf": "9a359c36d065ab40a6ae0c045559eed547e61ee99f09ccc2e01d6279e44dc59c",
+    "campaign/ff_waveform_figures/us6000uee5/NP1_B_seed-7/FIGURES.json": "15660db4a2a6287d51792dfb5476102188d852725254ec0b097d2c3e4c52bd5e",
+    "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP1/B_seed-29/RUN_STATUS.json": "181a681609deb77414b398f72f2916faefdef7005b7f2ac075deef3ecfe86af6",
+    "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP1/B_seed-29/segments_data.json": "421bbc23227a9686de6fe27d76d2f60249339dd43e4e2fe3d7c455dd074855c2",
+    "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP1/B_seed-29/tensor_info.json": "f404d6b75ed032cb725a61da9b0ffe75cf83809d28da3eb16a2629ab386e4612",
+    "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP1/B_seed-29/Solucion.txt": "7f48f56f3155c423c92fd43228a5f754730268ffdbd9eb35ccef16151e6fc45f",
+    "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP1/B_seed-29/point_sources.txt": "7a59b6e5770ecf8a6f2e94af6d9b9040d02897a8287b7a6a94b8f7fcd22a1610",
+    "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP1/B_seed-29/NET_MOMENT_TENSOR.json": "0de3032288aafdbe6f5787ac6821f92a59087b5e0698a4a3a46369a330cc0d96",
+    "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP1/B_seed-29/native_admission.json": "b82fa0b1d530a10d126918f1e41792b489d85276d429e53afafa038bfe8e4bbb",
+    "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP1/B_seed-29/native_admission_post.json": "ccac0faa1c69f0dceaf83c1f12944f6002b434fe05a6492ddc8b1556aacfcf61",
+    "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP1/B_seed-29/annealing_prop.json": "bfccf8deb1a54a158cd200700a596d8d22cf83a18aa76bd94ba4d9dcb5e12b54",
+    "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP1/B_seed-29/tele_waves.json": "0a07fccc1c157dbaed13961ec50a54683d61c46c9c56c3a106dcd8b46062c45e",
+    "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP1/B_seed-29/surf_waves.json": "c043cf1ca0b2d88e7c9f99eca8a5de512cdc681cb0eafe1364f86756446348f2",
+    "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP1/B_seed-29/waveforms_body.txt": "b60159baca109efa9f94b133998c9a0c070cb1d587a3767b4ec42b114b338c39",
+    "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP1/B_seed-29/waveforms_surf.txt": "f06950014af101d6b25cea07034c221c1299d8c0b21bfd5c11a29564050741fc",
+    "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP1/B_seed-29/synthetics_body.txt": "fb12685e02a4bead293b404634efd0f65e40d7af1241277b433aaddde77461ad",
+    "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP1/B_seed-29/synthetics_surf.txt": "1b91843c2541713747b883f8b53323ac6406f32df8aa1f292fbc6796eb91ff87",
+    "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP2/B_seed-7/RUN_STATUS.json": "ff6a0208fa273cc4705edd1e506f0e3c4a17bb4598077788f7a2608acd7e3c37",
+    "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP2/B_seed-7/segments_data.json": "98ef7d8cf6531927de73acbffa2c77ab4d2f52dc39bb63c8bdaff447cf4b3701",
+    "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP2/B_seed-7/tensor_info.json": "f404d6b75ed032cb725a61da9b0ffe75cf83809d28da3eb16a2629ab386e4612",
+    "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP2/B_seed-7/Solucion.txt": "4b2c2723ece5a29ef6389d58812e9d9f8f4266d65f63ce545bcb4e60a1ad2d95",
+    "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP2/B_seed-7/point_sources.txt": "228afa52efe02c607f2bd912f6f0142a27e86692aba34b9e43a7babc701b31ee",
+    "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP2/B_seed-7/NET_MOMENT_TENSOR.json": "0d581aee9a73b4c6fa73a0ca50325130a41eb5e2394e9ea6c951b0ddda83f143",
+    "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP2/B_seed-7/native_admission.json": "04c6a51dfc9997b24b9a145003404f06eee88cff3cb475e483a861145220cb10",
+    "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP2/B_seed-7/native_admission_post.json": "50bc53b70e8d99ba2d5742960c1fa6397011220ad5ccaa9b3ad5e64fe828a447",
+    "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP2/B_seed-7/annealing_prop.json": "bfccf8deb1a54a158cd200700a596d8d22cf83a18aa76bd94ba4d9dcb5e12b54",
+    "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP2/B_seed-7/tele_waves.json": "0a07fccc1c157dbaed13961ec50a54683d61c46c9c56c3a106dcd8b46062c45e",
+    "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP2/B_seed-7/surf_waves.json": "c043cf1ca0b2d88e7c9f99eca8a5de512cdc681cb0eafe1364f86756446348f2",
+    "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP2/B_seed-7/waveforms_body.txt": "b60159baca109efa9f94b133998c9a0c070cb1d587a3767b4ec42b114b338c39",
+    "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP2/B_seed-7/waveforms_surf.txt": "f06950014af101d6b25cea07034c221c1299d8c0b21bfd5c11a29564050741fc",
+    "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP2/B_seed-7/synthetics_body.txt": "54cca47220363acdf76d1fe9777590620867caff4f65676fb180e2195760b700",
+    "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP2/B_seed-7/synthetics_surf.txt": "de1fda59fb461af676ece2a1294a9b541bae99728a87dbb8e1b8bf52fea25161",
+    "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP2/B_seed-29/RUN_STATUS.json": "a19aa253e4f824b7f54bffaa3eb37187670083f860045208e10b3c977435be5a",
+    "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP2/B_seed-29/segments_data.json": "98ef7d8cf6531927de73acbffa2c77ab4d2f52dc39bb63c8bdaff447cf4b3701",
+    "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP2/B_seed-29/tensor_info.json": "f404d6b75ed032cb725a61da9b0ffe75cf83809d28da3eb16a2629ab386e4612",
+    "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP2/B_seed-29/Solucion.txt": "96b271d05fbdac39239a0e4d51b0255f277ccdc342d6ae645d2a7548233b920d",
+    "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP2/B_seed-29/point_sources.txt": "228afa52efe02c607f2bd912f6f0142a27e86692aba34b9e43a7babc701b31ee",
+    "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP2/B_seed-29/NET_MOMENT_TENSOR.json": "6a4f2a3206ec16208fa0b7d0198f8922ec9123ffad5131a1cdadfa5334eee397",
+    "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP2/B_seed-29/native_admission.json": "140549b54b4782813f9a0decf46fe5ac5017eef22820279010c7bb162c8ad271",
+    "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP2/B_seed-29/native_admission_post.json": "17b192a97ed9c55c33c277eb4da2a1b3117fc059ce73528f19802980a7631f70",
+    "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP2/B_seed-29/annealing_prop.json": "bfccf8deb1a54a158cd200700a596d8d22cf83a18aa76bd94ba4d9dcb5e12b54",
+    "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP2/B_seed-29/tele_waves.json": "0a07fccc1c157dbaed13961ec50a54683d61c46c9c56c3a106dcd8b46062c45e",
+    "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP2/B_seed-29/surf_waves.json": "c043cf1ca0b2d88e7c9f99eca8a5de512cdc681cb0eafe1364f86756446348f2",
+    "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP2/B_seed-29/waveforms_body.txt": "b60159baca109efa9f94b133998c9a0c070cb1d587a3767b4ec42b114b338c39",
+    "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP2/B_seed-29/waveforms_surf.txt": "f06950014af101d6b25cea07034c221c1299d8c0b21bfd5c11a29564050741fc",
+    "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP2/B_seed-29/synthetics_body.txt": "055fa2429889eb3c2bd4e43acfbd90f7ea91fffbfa876f62768eb8438e7d081f",
+    "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP2/B_seed-29/synthetics_surf.txt": "a85f1dde5901e37ffd41481ff9267f1adbc41c7f6011c1a81858e3563f254fee"
+  },
+  "script_sha256": "705eae98f87a918b423576cb66d9d4024337333586ca5d735298731ddf8f3547",
+  "shared_farfield_input_check": {
+    "all_six_written_body_waveform_hashes_identical": true,
+    "all_six_written_surface_waveform_hashes_identical": true,
+    "metadata_differences_automatic_ZR_vs_conditional_ZRT": {
+      "tele_waves.json": [
+        "file"
+      ],
+      "surf_waves.json": [
+        "file"
+      ]
+    },
+    "limit": "Written observations and scoring windows are comparable; parent FM, geometry, scalar moment prior and model spacing differ between ZR and ZRT. This is not independent FM validation."
+  }
+}

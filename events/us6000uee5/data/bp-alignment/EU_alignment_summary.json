@@ -1,0 +1,185 @@
+{
+  "array": "EU",
+  "initial_records": 515,
+  "initial_physical_sites": 515,
+  "waveform_QC_records": 496,
+  "final_records": 380,
+  "final_physical_sites": 380,
+  "stage_populations": [
+    {
+      "stage_index": 1,
+      "label": "Broadband input",
+      "records": 515,
+      "physical_sites": 515
+    },
+    {
+      "stage_index": 2,
+      "label": "Exact theoretical P",
+      "records": 515,
+      "physical_sites": 515
+    },
+    {
+      "stage_index": 3,
+      "label": "Waveform QC",
+      "records": 496,
+      "physical_sites": 496
+    },
+    {
+      "stage_index": 4,
+      "label": "CC 1: 0.1–0.25 Hz",
+      "records": 473,
+      "physical_sites": 473
+    },
+    {
+      "stage_index": 5,
+      "label": "CC 2: 0.25–0.5 Hz + cap",
+      "records": 468,
+      "physical_sites": 468
+    },
+    {
+      "stage_index": 6,
+      "label": "CC 3: 0.5–1 Hz",
+      "records": 382,
+      "physical_sites": 382
+    },
+    {
+      "stage_index": 7,
+      "label": "CC 4: 0.5–1 Hz",
+      "records": 380,
+      "physical_sites": 380
+    },
+    {
+      "stage_index": 8,
+      "label": "Final: remove common median",
+      "records": 380,
+      "physical_sites": 380
+    }
+  ],
+  "CC_stages": [
+    {
+      "band_hz": [
+        0.1,
+        0.25
+      ],
+      "cc_median": 0.9591483559045023,
+      "cutoff": 0.7,
+      "lag_range_sec": 1.49,
+      "reference": "stack",
+      "shift_p90_abs_sec": 0.9515966386554622,
+      "stage": 1,
+      "stations_after": 473,
+      "stations_before": 496,
+      "ts_sec": 713.0,
+      "window_sec": 30.0,
+      "window_start_relative_P_s": -7.0,
+      "window_end_relative_P_s": 23.0,
+      "cc_median_all_tested": 0.9576138650266266,
+      "cc_median_retained": 0.9591483559045023,
+      "raw_lag_p90_abs_all_s": 1.0392436974789916,
+      "raw_lag_max_abs_s": 1.49,
+      "raw_lag_search_boundary_hits_all": 24,
+      "raw_lag_search_boundary_hits_retained": 10,
+      "raw_lag_search_boundary_fraction_all": 0.04838709677419355,
+      "rejected": 23
+    },
+    {
+      "band_hz": [
+        0.25,
+        0.5
+      ],
+      "cc_median": 0.9677487448566237,
+      "cutoff": 0.6,
+      "lag_range_sec": 0.6,
+      "low_frequency_cap_hit_count": 12,
+      "low_frequency_cap_sec": 1.49,
+      "reference": "stack",
+      "shift_p90_abs_sec": 0.22499999999999998,
+      "stage": 2,
+      "stations_after": 468,
+      "stations_before": 473,
+      "ts_sec": 720.0,
+      "window_sec": 15.0,
+      "window_start_relative_P_s": 0.0,
+      "window_end_relative_P_s": 15.0,
+      "cc_median_all_tested": 0.9672693895300319,
+      "cc_median_retained": 0.9677487448566237,
+      "raw_lag_p90_abs_all_s": 0.22499999999999998,
+      "raw_lag_max_abs_s": 0.6,
+      "raw_lag_search_boundary_hits_all": 5,
+      "raw_lag_search_boundary_hits_retained": 1,
+      "raw_lag_search_boundary_fraction_all": 0.010570824524312896,
+      "rejected": 5
+    },
+    {
+      "band_hz": [
+        0.5,
+        1.0
+      ],
+      "cc_median": 0.8602838671275039,
+      "cutoff": 0.6,
+      "lag_range_sec": 0.1,
+      "reference": "stack",
+      "shift_p90_abs_sec": 0.12375000000000001,
+      "stage": 3,
+      "stations_after": 382,
+      "stations_before": 468,
+      "ts_sec": 723.0,
+      "window_sec": 8.0,
+      "window_start_relative_P_s": 3.0,
+      "window_end_relative_P_s": 11.0,
+      "cc_median_all_tested": 0.8276111703983033,
+      "cc_median_retained": 0.8602838671275039,
+      "raw_lag_p90_abs_all_s": 0.1,
+      "raw_lag_max_abs_s": 0.1,
+      "raw_lag_search_boundary_hits_all": 250,
+      "raw_lag_search_boundary_hits_retained": 169,
+      "raw_lag_search_boundary_fraction_all": 0.5341880341880342,
+      "rejected": 86
+    },
+    {
+      "band_hz": [
+        0.5,
+        1.0
+      ],
+      "cc_median": 0.8776144597957931,
+      "cutoff": 0.6,
+      "lag_range_sec": 0.1,
+      "reference": "stack",
+      "shift_p90_abs_sec": 0.09,
+      "stage": 4,
+      "stations_after": 380,
+      "stations_before": 382,
+      "ts_sec": 723.0,
+      "window_sec": 8.0,
+      "window_start_relative_P_s": 3.0,
+      "window_end_relative_P_s": 11.0,
+      "cc_median_all_tested": 0.877497639233304,
+      "cc_median_retained": 0.8776144597957931,
+      "raw_lag_p90_abs_all_s": 0.1,
+      "raw_lag_max_abs_s": 0.1,
+      "raw_lag_search_boundary_hits_all": 49,
+      "raw_lag_search_boundary_hits_retained": 49,
+      "raw_lag_search_boundary_fraction_all": 0.12827225130890052,
+      "rejected": 2
+    }
+  ],
+  "removed_common_median_s": -0.003602941176470517,
+  "final_refinement_median_s": 0.0,
+  "final_refinement_p90_abs_s": 0.9090861344537816,
+  "final_refinement_max_abs_s": 1.6301470588235296,
+  "final_CC_median": 0.8776144597957931,
+  "sampling_Hz": 10.0,
+  "P_target_record_s": 720.0,
+  "preprocess_band_Hz": [
+    0.05,
+    2.5
+  ],
+  "source_ret_sha256": "d60823effccbaa8a34e0ffb5cca0cd671f7cfe529d73ab3f382fda7da71a8221",
+  "actual_imaging_records": 380,
+  "zero_RMS_input_trace_uids": [
+    "7B.A338A.00.HHZ|1796008063300000000|100|125001",
+    "7B.A335A.00.HHZ|1796008060990000000|100|125001",
+    "HL.LIA..HHZ|1796008097760000000|100|125001"
+  ],
+  "zero_RMS_display_policy": "Zero-valued input rows divided by 1; samples remain exactly zero. All other rows use initial RMS."
+}

@@ -1,0 +1,107 @@
+{
+  "schema": "three_layer.actual_FF_net_tensor.v1",
+  "event_id": "us6000uee5",
+  "branch": "B",
+  "plane": 1,
+  "seed": -7,
+  "run_directory": "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP1/B_seed-7",
+  "subfault_count": 243,
+  "sum_scalar_M0_Nm": 1.6067363192999995e+20,
+  "scalar_sum_Mw": 7.403963073839332,
+  "net_tensor_NED_Nm": [
+    [
+      -1.1425989872304215e+20,
+      -3.96141604043885e+19,
+      6.249346412856191e+19
+    ],
+    [
+      -3.96141604043885e+19,
+      1.4812943143336283e+20,
+      2.8758554860574888e+19
+    ],
+    [
+      6.24934641285619e+19,
+      2.8758554860574888e+19,
+      -3.3869532710320554e+19
+    ]
+  ],
+  "net_tensor_USE_Nm": [
+    [
+      -3.3869532710320554e+19,
+      6.24934641285619e+19,
+      -2.8758554860574888e+19
+    ],
+    [
+      6.249346412856191e+19,
+      -1.1425989872304215e+20,
+      3.96141604043885e+19
+    ],
+    [
+      -2.8758554860574888e+19,
+      3.96141604043885e+19,
+      1.4812943143336283e+20
+    ]
+  ],
+  "net_Frobenius_M0_Nm": 1.5612228643116427e+20,
+  "net_tensor_Mw": 7.395643268636591,
+  "tensor_norm_over_scalar_sum": 0.9716733514755019,
+  "net_epsilon": -3.5623357351047764e-16,
+  "relative_trace": 8.395470178935077e-16,
+  "net_best_DC_planes_sdr_deg": [
+    [
+      229.85171500000004,
+      65.39546999999997,
+      -16.65118952239005
+    ],
+    [
+      326.94994826350575,
+      74.8986579536189,
+      -154.45339877465062
+    ]
+  ],
+  "comparison_to_released_FM": {
+    "Kagan_closest_DC_orientation_deg": 4.37417737368164,
+    "full_MT_Frobenius_shape_angle_deg": 18.391478970418316,
+    "note": "Kagan is the eigenframe/best-DC orientation comparison, not a full non-DC tensor distance; shape angle compares the full signed tensors after amplitude normalization.",
+    "FM_Frobenius_M0_Nm": 1.6347164884902733e+20,
+    "delta_net_Mw": -0.013318360121104579,
+    "dependency": "Local FM supplies candidate geometry and weak moment prior(moment_weight0.1). Agreement with it is conditional compatibility, not independent validation."
+  },
+  "agency_comparisons": {
+    "usgs_mww": {
+      "Kagan_closest_DC_orientation_deg": 4.3114345532188265,
+      "full_MT_Frobenius_shape_angle_deg": 9.11934382573875,
+      "note": "Kagan is the eigenframe/best-DC orientation comparison, not a full non-DC tensor distance; shape angle compares the full signed tensors after amplitude normalization.",
+      "reference_Mw": 7.366658899887323,
+      "delta_net_Mw": 0.028984368749267887,
+      "reference_kind": "USGS W-phase Mww",
+      "reference_status": "available",
+      "source_url": "https://earthquake.usgs.gov/product/moment-tensor/us_6000uee5_mww/us/1796009151040/quakeml.xml",
+      "supervision_limit": "External comparison; no model selected from this angle. Reference waveforms need not be disjoint."
+    },
+    "gcmt_quick": {
+      "Kagan_closest_DC_orientation_deg": 4.7487916095092055,
+      "full_MT_Frobenius_shape_angle_deg": 9.232147692512376,
+      "note": "Kagan is the eigenframe/best-DC orientation comparison, not a full non-DC tensor distance; shape angle compares the full signed tensors after amplitude normalization.",
+      "reference_Mw": 7.352556165733582,
+      "delta_net_Mw": 0.043087102903007914,
+      "reference_kind": "GCMT official Quick CMT NDK",
+      "reference_status": "available",
+      "source_url": "https://www.ldeo.columbia.edu/~gcmt/projects/CMT/catalog/NEW_QUICK/qcmt.ndk",
+      "supervision_limit": "External comparison; no model selected from this angle. Reference waveforms need not be disjoint."
+    }
+  },
+  "source_bindings": {
+    "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP1/B_seed-7/RUN_STATUS.json": "125398cb17f41e3727df43afa9b0ddb6aa9bb3cbeadde3a74ae3df62f74eca47",
+    "campaign/ff_work/round01_managed_v2/events/us6000uee5/ff/runs_consumer_v2/NP1/B_seed-7/Solucion.txt": "b9067e27a0574cede02e4d0825078017bd9bd69de79d7e5bc5b10763ed6165b9",
+    "campaign/ff_plans/round01_managed_v2/us6000uee5/PLAN.json": "1cbd2895c955138a970a65938409da4b8bfb4fc0fc5d508ca859309940df71d3",
+    "campaign/ff_plans/round01_managed_v2/us6000uee5/bridge/FM_TO_FF_BRIDGE.json": "14bc9614bc35771d1b0c577b354d7e3dcc878b47235e1465b414a96690fb5e3b",
+    "campaign/fm_release/us6000uee5/rev02/RELEASE.json": "83933eaabe1d00ada277d066f032573eac773a0c5cbdbf93c7bb0a57d471faf6",
+    "campaign/fm_release/us6000uee5/rev02/SELECTED_FM.json": "f6a285d4398c24f2405c6a1f770e23ab243fba6c5add6e21d2174d6b83fc2b26",
+    "campaign/implementation/bpff_ff_mechanism_closure.py": "732a569100b87dea2de5ae597b56d455225235e42ae45b3fbee451692c09dcf6",
+    "campaign/references/us6000uee5.json": "40822f26f59e434e7fff299ef28fb3a95fc000d0e9a57ef13467f05b1c0ca268"
+  },
+  "method": "Each saved subfault moment(dyne cm→N m) times its actual saved strike/dip/rake double-couple tensor, summed in a single NED geographic basis. Finite Solucion output precision is retained. No scalar-sum substitution for tensor norm.",
+  "limits": "This is the integrated zero-frequency static tensor of the fitted finite-fault model, conditional on the selected geometry, source/data processing and rake bounds. It is not a new unconstrained long-period inversion or an independent agency waveform validation.",
+  "scientific_release": "HELD"
+}
