@@ -1,0 +1,177 @@
+{
+  "event_id": "us6000m0xl",
+  "model": "Automatic NP2 B_seed-7",
+  "selection_rule": "Within each positive-weight wave type, sort by station name, then network and component; select evenly spaced indices including both endpoints. No fit metrics used.",
+  "observation_role": "Native saved in-sample waveform and synthetic pair",
+  "display": "Time from native saved window start. No time shift, resampling, gain adjustment or independent normalization; each pair shares physical y axis.",
+  "input_sha256": {
+    "tele_waves.json": "bd6b2e8f8c92f290f3cb297164750e549412dca845a75086598b4503a59792fa",
+    "waveforms_body.txt": "ff60ac04a54cb5b894620b49556054f00e2197d4ebbd1f7932b0fd3245a0f130",
+    "synthetics_body.txt": "4ed64472a84f5a4f176c3d42cda4410075bbe8e857e710585fb30f043a6b5ba0",
+    "surf_waves.json": "4ada71cebdbf43fddab569193dd965334785baf0d3dff09307deea7a5c29d178",
+    "waveforms_surf.txt": "f32d09edbc01d49f299d9389faf29d1f1c352bf86b8f9d16cef62bb988134dd8",
+    "synthetics_surf.txt": "681c1fbcb99653d923f89f93acfd4e7b91de6d1549e332499b16843d69a2836f"
+  },
+  "families": {
+    "P": {
+      "positive_weight_records": 57,
+      "selected_sorted_indices_zero_based": [
+        0,
+        28,
+        56
+      ],
+      "selected": [
+        {
+          "station": "AAK",
+          "network": "II",
+          "component": "BHZ",
+          "distance_deg": 47.365014911683396,
+          "azimuth_deg": 297.00169382883206,
+          "duration_samples": 339,
+          "dt_s": 0.2,
+          "trace_weight": 1.0
+        },
+        {
+          "station": "LAO",
+          "network": "US",
+          "component": "BHZ",
+          "distance_deg": 78.72324088547211,
+          "azimuth_deg": 398.7265002253987,
+          "duration_samples": 339,
+          "dt_s": 0.2,
+          "trace_weight": 1.0
+        },
+        {
+          "station": "XPFO",
+          "network": "II",
+          "component": "BHZ",
+          "distance_deg": 81.51247131204832,
+          "azimuth_deg": 413.9111867392248,
+          "duration_samples": 339,
+          "dt_s": 0.2,
+          "trace_weight": 1.0
+        }
+      ]
+    },
+    "SH": {
+      "positive_weight_records": 32,
+      "selected_sorted_indices_zero_based": [
+        0,
+        16,
+        31
+      ],
+      "selected": [
+        {
+          "station": "AAK",
+          "network": "II",
+          "component": "BHT",
+          "distance_deg": 47.365014911683396,
+          "azimuth_deg": 297.00169382883206,
+          "duration_samples": 339,
+          "dt_s": 0.2,
+          "trace_weight": 0.5
+        },
+        {
+          "station": "NWAO",
+          "network": "IU",
+          "component": "BHT",
+          "distance_deg": 72.60929017593583,
+          "azimuth_deg": 197.47192823913332,
+          "duration_samples": 339,
+          "dt_s": 0.2,
+          "trace_weight": 0.5
+        },
+        {
+          "station": "WRAB",
+          "network": "II",
+          "component": "BHT",
+          "distance_deg": 57.26578113027518,
+          "azimuth_deg": 183.2395702582,
+          "duration_samples": 339,
+          "dt_s": 0.2,
+          "trace_weight": 0.5
+        }
+      ]
+    },
+    "Rayleigh": {
+      "positive_weight_records": 54,
+      "selected_sorted_indices_zero_based": [
+        0,
+        26,
+        53
+      ],
+      "selected": [
+        {
+          "station": "AAK",
+          "network": "II",
+          "component": "BHZ",
+          "distance_deg": 47.365014911683396,
+          "azimuth_deg": 297.00169382883206,
+          "duration_samples": 900,
+          "dt_s": 4.0,
+          "trace_weight": 1.0
+        },
+        {
+          "station": "KURK",
+          "network": "II",
+          "component": "BHZ",
+          "distance_deg": 43.04401786727296,
+          "azimuth_deg": 307.45781579084496,
+          "duration_samples": 900,
+          "dt_s": 4.0,
+          "trace_weight": 1.0
+        },
+        {
+          "station": "XPFO",
+          "network": "II",
+          "component": "BHZ",
+          "distance_deg": 81.51247131204832,
+          "azimuth_deg": 413.9111867392248,
+          "duration_samples": 900,
+          "dt_s": 4.0,
+          "trace_weight": 1.0
+        }
+      ]
+    },
+    "Love": {
+      "positive_weight_records": 31,
+      "selected_sorted_indices_zero_based": [
+        0,
+        15,
+        30
+      ],
+      "selected": [
+        {
+          "station": "AAK",
+          "network": "II",
+          "component": "BHT",
+          "distance_deg": 47.365014911683396,
+          "azimuth_deg": 297.00169382883206,
+          "duration_samples": 900,
+          "dt_s": 4.0,
+          "trace_weight": 1.0
+        },
+        {
+          "station": "KONO",
+          "network": "IU",
+          "component": "BHT",
+          "distance_deg": 73.97948246635075,
+          "azimuth_deg": 335.4286786272242,
+          "duration_samples": 900,
+          "dt_s": 4.0,
+          "trace_weight": 1.0
+        },
+        {
+          "station": "WRAB",
+          "network": "II",
+          "component": "BHT",
+          "distance_deg": 57.26578113027518,
+          "azimuth_deg": 183.2395702582,
+          "duration_samples": 900,
+          "dt_s": 4.0,
+          "trace_weight": 1.0
+        }
+      ]
+    }
+  }
+}
