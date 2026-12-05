@@ -56,17 +56,29 @@
 
 保存的规则波束形成诊断使用AU 69、EU 380、NA 107条垂直记录。这是冻结的基线阵列；后续补站检验放在B。保存的campaign回执携带条件源上下文，不能据此宣称已独立验证自动ZR的BP基线。
 
-全响应去除得到速度，随后10 Hz重采样、0.05–2.5 Hz预处理和四阶段事件P波对齐。保留IASP91 P预测和共同中位偏移参考。BMFM成像使用0.5–2 Hz、覆盖±5°的101×101网格、10秒窗及0–480秒的1秒扫描步长。481帧互相重叠，格距不是真实分辨率。
+去响应得到速度，10 Hz重采样及0.05～2.5 Hz预处理。下方直接展示保存的四阶段P波对齐结果，可按参考事件方式切换AU／EU／NA。BMFM成像使用0.5～2 Hz、±5°范围101×101网格、10秒窗及0～480秒的1秒步长；格距不是真实分辨率。
 
 噪声超限与定位质量分别检验；定位门要求正对比、30公里外竞争峰比足够且非时空边界峰。NA较强相干不等于定位稳定。依峰位置走时修正得到不均匀的源窗中心估计，尚不能据此确定物理停止时刻或破裂速度。
 
 **联合展示时长：50秒。**要求BP支持与每个自动FF模型均保留至少99%的各自累计量，共同终点向上取整至5秒。BP99为40.62秒，FF99包络为48.40秒；地理与时间—距离主图均止于50秒。这是明确的展示选择，不是校准后的破裂结束估计。
 
+![NA阵列107条相同最终记录原生CC对齐前后](figures/bp_alignment_matrix_na.webp)
+
+*NA · 北美 ·107 · 相同最终成像记录按台站经度排序，左为CC前（已通过波形QC），右为原生四轮CC及共同中位重置后：NA107、EU380、AU69条。上排为相对理论P波−5～25秒，下排−10～220秒；金色为实际末轮CC的3～11秒窗。两侧完整保存速度波形均作0.5～1 Hz展示滤波，BP成像仍为0.5～2 Hz。每行前后及长短窗共用最初宽频−10～45秒的一个RMS除数，色标±1.5 RMS饱和。图示保留记录的对齐，不能独立验证定位精度；此处记录时间与BP的0～50秒源时展示窗不同。*
+
+![EU阵列380条相同最终记录原生CC对齐前后](figures/bp_alignment_matrix_eu.webp)
+
+*EU · 欧洲 ·380 · 相同最终成像记录按台站经度排序，左为CC前（已通过波形QC），右为原生四轮CC及共同中位重置后：NA107、EU380、AU69条。上排为相对理论P波−5～25秒，下排−10～220秒；金色为实际末轮CC的3～11秒窗。两侧完整保存速度波形均作0.5～1 Hz展示滤波，BP成像仍为0.5～2 Hz。每行前后及长短窗共用最初宽频−10～45秒的一个RMS除数，色标±1.5 RMS饱和。图示保留记录的对齐，不能独立验证定位精度；此处记录时间与BP的0～50秒源时展示窗不同。*
+
+![AU阵列69条相同最终记录原生CC对齐前后](figures/bp_alignment_matrix_au.webp)
+
+*AU · 澳洲 ·69 · 相同最终成像记录按台站经度排序，左为CC前（已通过波形QC），右为原生四轮CC及共同中位重置后：NA107、EU380、AU69条。上排为相对理论P波−5～25秒，下排−10～220秒；金色为实际末轮CC的3～11秒窗。两侧完整保存速度波形均作0.5～1 Hz展示滤波，BP成像仍为0.5～2 Hz。每行前后及长短窗共用最初宽频−10～45秒的一个RMS除数，色标±1.5 RMS饱和。图示保留记录的对齐，不能独立验证定位精度；此处记录时间与BP的0～50秒源时展示窗不同。*
+
 ![采用堪察加式地理／时间—距离双栏及实际阵列全球插图。AU三角形、EU方形、NA菱形共用连续源时颜色；符号大小取各阵列完整扫描相对波束量，定位质量用透明度及细边表示，不作空心／实心圆分类。两图保留相同的联合0–50秒内峰；候选走向55](figures/bp-A-baseline-reference-style-v3.png)
 
 *采用堪察加式地理／时间—距离双栏及实际阵列全球插图。AU三角形、EU方形、NA菱形共用连续源时颜色；符号大小取各阵列完整扫描相对波束量，定位质量用透明度及细边表示，不作空心／实心圆分类。两图保留相同的联合0–50秒内峰；候选走向55.229°、东北为正。*
 
-[全部基线峰与门标记 · CSV](data/bp-all-frames.csv) · [实际设置与计数 · JSON](data/bp-processing-summary.json) · [基线／补站全部1,924帧、双时标和坐标](data/bp-all-frames-v2.csv) · [完整0–480秒原生参考扫描](figures/bp-full-reference-0-480-v2.pdf) · [时标、投影、选择和门槛审计](data/BP_CORRECTION_SUMMARY.json) · [自动分支联合时长决定](data/joint-duration/A_automatic_ZR_JOINT_DURATION.json)
+[对齐来源、队列与展示设置](data/alignment-matrices/ALIGNMENT_DISPLAY.json) · [NA对齐 · PDF](figures/bp_alignment_matrix_na.pdf) · [EU对齐 · PDF](figures/bp_alignment_matrix_eu.pdf) · [AU对齐 · PDF](figures/bp_alignment_matrix_au.pdf) · [全部基线峰与门标记 · CSV](data/bp-all-frames.csv) · [实际设置与计数 · JSON](data/bp-processing-summary.json) · [基线／补站全部1,924帧、双时标和坐标](data/bp-all-frames-v2.csv) · [完整0–480秒原生参考扫描](figures/bp-full-reference-0-480-v2.pdf) · [时标、投影、选择和门槛审计](data/BP_CORRECTION_SUMMARY.json) · [自动分支联合时长决定](data/joint-duration/A_automatic_ZR_JOINT_DURATION.json)
 
 | 阵列 | 记录  | 超过噪声 | 双门通过 |
 | -- | --- | ---- | ---- |
@@ -74,7 +86,7 @@
 | EU | 380 | 426  | 11   |
 | NA | 107 | 459  | 0    |
 
-四阶段对齐与逐记录证据
+完整对齐阶段、剔除记录及原始决定表
 
 对齐频带／窗长依次为0.10–0.25 Hz／30秒、0.25–0.50 Hz／15秒、两轮0.50–1.00 Hz／8秒。CC门槛为0.7、0.6、0.6、0.6；lag范围为±1.49、±0.60、±0.10、±0.10秒。实际对齐导出另给各轮计数与触边记录；高P波相关不能验证后续成像。
 
@@ -163,11 +175,15 @@
 
 *条件BP／FF联合诊断：共同时间密度、1秒格二维配对分布及累计覆盖。FF限制曲线取全部四个展示备选的逐时最小累计份额；55秒共同覆盖99%，未拟合时移。*
 
+![实际补站NA127的CC对齐前后](figures/bp_alignment_matrix_na_expanded.webp)
+
+*补站NA分支：相同127条最终记录的原生对齐前后（264条输入、波形QC后261条）。这是下方修正BP实际使用的条件分支；AU69和EU380沿用A中基线对齐。展示滤波、固定RMS除数及相对P波记录窗同A；未重新估计对齐。*
+
 ![修正AU69／EU380／NA127 BP，仅在选定0–55秒内按相同参考风格展示。](figures/bp-B-na-expanded-reference-style-v3.png)
 
 *修正AU69／EU380／NA127 BP，仅在选定0–55秒内按相同参考风格展示。*
 
-[联合选择与敏感性](data/joint-duration/JOINT_DURATION_SUMMARY.json) · [精确1秒配对联合数据](data/joint-duration/B1_ZRT_NA127_paired_1s_joint_distribution.csv) · [展示窗外仍保留的完整BP帧](data/bp-all-frames-v2.csv)
+[联合选择与敏感性](data/joint-duration/JOINT_DURATION_SUMMARY.json) · [精确1秒配对联合数据](data/joint-duration/B1_ZRT_NA127_paired_1s_joint_distribution.csv) · [展示窗外仍保留的完整BP帧](data/bp-all-frames-v2.csv) · [补站NA127对齐 · PDF](figures/bp_alignment_matrix_na_expanded.pdf)
 
 自动及此前海报联合自检
 
@@ -362,4 +378,4 @@ W-phase分量权重及覆盖自检
 
 波形和原生模型均为保存计算。两个自动ZR与四个条件ZRT是不同方案，不是六个独立地震。全部科学发布仍为HELD；工程准入通过不等于物理验收。此前独立阿拉斯加Mw约7.32的全GF实验使用不同队列／震源，不是本报告保留主解。图件保留原物理尺度，另有说明除外；渲染与链接通过不构成科学有效性证明。
 
-结果快照: 2026-12-04 · Joint BP–FF duration v3 · 事件 ID: us6000uee5
+结果快照: 2026-12-04 · Visible BP alignment v4 · 事件 ID: us6000uee5

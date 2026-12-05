@@ -311,6 +311,99 @@
         "scores": "not invented",
         "near_field": "not completed"
       }
+    },
+    {
+      "name": "Alignment sources remain unchanged",
+      "pass": true,
+      "evidence": {
+        "native_source_files": 24
+      }
+    },
+    {
+      "name": "Alignment display has no new shift or inversion",
+      "pass": true,
+      "evidence": {
+        "display_filter_hz": [
+          0.5,
+          1.0
+        ],
+        "record_windows": [
+          [
+            -5.0,
+            25.0
+          ],
+          [
+            -10.0,
+            220.0
+          ]
+        ]
+      }
+    },
+    {
+      "name": "AU displayed cohort matches actual final records",
+      "pass": true,
+      "evidence": {
+        "final_records": 69,
+        "initial_records": 77,
+        "waveform_QC_records": 76
+      }
+    },
+    {
+      "name": "EU displayed cohort matches actual final records",
+      "pass": true,
+      "evidence": {
+        "final_records": 380,
+        "initial_records": 515,
+        "waveform_QC_records": 496
+      }
+    },
+    {
+      "name": "NA displayed cohort matches actual final records",
+      "pass": true,
+      "evidence": {
+        "final_records": 107,
+        "initial_records": 209,
+        "waveform_QC_records": 207
+      }
+    },
+    {
+      "name": "NA_EXPANDED displayed cohort matches actual final records",
+      "pass": true,
+      "evidence": {
+        "final_records": 127,
+        "initial_records": 264,
+        "waveform_QC_records": 261
+      }
+    },
+    {
+      "name": "en alignment is visible before primary BP map",
+      "pass": true,
+      "evidence": {
+        "default_matrix": "figures/bp_alignment_matrix_na.webp"
+      }
+    },
+    {
+      "name": "en revised NA127 alignment visible with revised BP",
+      "pass": true,
+      "evidence": {
+        "records": 127,
+        "not_baseline_NA107": true
+      }
+    },
+    {
+      "name": "zh alignment is visible before primary BP map",
+      "pass": true,
+      "evidence": {
+        "default_matrix": "figures/bp_alignment_matrix_na.webp"
+      }
+    },
+    {
+      "name": "zh revised NA127 alignment visible with revised BP",
+      "pass": true,
+      "evidence": {
+        "records": 127,
+        "not_baseline_NA107": true
+      }
     }
   ]
 }

@@ -4,7 +4,7 @@
   "scope": "Formatting, source binding, output arrays, bilingual navigation and presentation; not scientific release acceptance",
   "scientific_release": "HELD",
   "new_inversions_in_this_report_build": 0,
-  "source_file_hash_checks": 431,
+  "source_file_hash_checks": 459,
   "source_hash_mismatches": [],
   "scientific_presentation_check": {
     "status": "PASS",
@@ -319,18 +319,111 @@
           "scores": "not invented",
           "near_field": "not completed"
         }
+      },
+      {
+        "name": "Alignment sources remain unchanged",
+        "pass": true,
+        "evidence": {
+          "native_source_files": 24
+        }
+      },
+      {
+        "name": "Alignment display has no new shift or inversion",
+        "pass": true,
+        "evidence": {
+          "display_filter_hz": [
+            0.5,
+            1.0
+          ],
+          "record_windows": [
+            [
+              -5.0,
+              25.0
+            ],
+            [
+              -10.0,
+              220.0
+            ]
+          ]
+        }
+      },
+      {
+        "name": "AU displayed cohort matches actual final records",
+        "pass": true,
+        "evidence": {
+          "final_records": 69,
+          "initial_records": 77,
+          "waveform_QC_records": 76
+        }
+      },
+      {
+        "name": "EU displayed cohort matches actual final records",
+        "pass": true,
+        "evidence": {
+          "final_records": 380,
+          "initial_records": 515,
+          "waveform_QC_records": 496
+        }
+      },
+      {
+        "name": "NA displayed cohort matches actual final records",
+        "pass": true,
+        "evidence": {
+          "final_records": 107,
+          "initial_records": 209,
+          "waveform_QC_records": 207
+        }
+      },
+      {
+        "name": "NA_EXPANDED displayed cohort matches actual final records",
+        "pass": true,
+        "evidence": {
+          "final_records": 127,
+          "initial_records": 264,
+          "waveform_QC_records": 261
+        }
+      },
+      {
+        "name": "en alignment is visible before primary BP map",
+        "pass": true,
+        "evidence": {
+          "default_matrix": "figures/bp_alignment_matrix_na.webp"
+        }
+      },
+      {
+        "name": "en revised NA127 alignment visible with revised BP",
+        "pass": true,
+        "evidence": {
+          "records": 127,
+          "not_baseline_NA107": true
+        }
+      },
+      {
+        "name": "zh alignment is visible before primary BP map",
+        "pass": true,
+        "evidence": {
+          "default_matrix": "figures/bp_alignment_matrix_na.webp"
+        }
+      },
+      {
+        "name": "zh revised NA127 alignment visible with revised BP",
+        "pass": true,
+        "evidence": {
+          "records": 127,
+          "not_baseline_NA107": true
+        }
       }
     ]
   },
   "browser_status": "PASS",
-  "browser_checks": 63,
-  "visual_review": "Desktop/mobile tabs, new BP and joint-distribution source figures, bilingual B2 PDF pages, and scientific-context placement inspected",
+  "browser_checks": 81,
+  "visual_review": "AU/EU/NA alignment matrices, actual array switching and primary BP placement, desktop/mobile bilingual tabs, PDF alignment exports and prior BP/FF figures inspected",
   "scientific_review": "Joint BP/FF display selection independently reproduced; reference-style symbol/timing receipts, source arrays and concise B2/D context separation checked; no physical cessation or causal sequence link certified",
   "source_snapshot_note": "Original source hashes are retained in private evidence; portable JSON path strings are rewritten to campaign/report-source identifiers and exported file hashes are listed separately.",
   "reproduction": "python -I -B 33_us6000uee5/build.py; python -I -B _shared/check_report.py 33_us6000uee5",
   "local_links": "PASS",
-  "html_local_link_count": 252,
-  "markdown_local_link_count": 198,
+  "html_local_link_count": 270,
+  "markdown_local_link_count": 216,
   "canonical_structure_check": "PASS 33_us6000uee5\n1/1 pass",
   "bilingual_section_ids_identical": true
 }
