@@ -173,7 +173,7 @@ Compare the saved module checks, conditional FF models and revised BP together.
 
 **Joint BP–FF self-check.** The same 1-s intervals pair independently area-normalized FF moment density with BP diagnostic-support density. The2-D color scale counts paired time intervals; it is not a posterior probability. A common cumulative-coverage test chooses the display end, rather than two unrelated marginal scores.
 
-**Conditional revised window: 55 s.** With NA127 replacing NA107, BP99 is 42.97 s; all four conditional ZRT FF models require up to 54.98 s. The joint99% rule therefore selects 55 s. About0.473% of the weighted BP support remains outside this window, including the 56.92 s NA peak. It remains in the complete data. A99.5% or uniform-eligible-weight check selects 60 s, so55 s is not a unique physical duration.
+**End time = 55 s under the current joint 99% display rule.** The proposed 30/35/40-s endpoints are compared below. At 40 s, BP retains 98.56% but the four FF models retain 84.63–88.70%, omitting 11.30–15.37% of their saved moment. The rule therefore still selects 55 s; this is a conservative display endpoint, not a calibrated physical rupture-stop time.
 
 Conditional FF results are shown directly below with the revised BP. Four saved ZRT runs (NP1/NP2, seeds −7/−29) use 149 native observations from 52 sites on 27×9 grids. Scalar Mw is 7.404; peak slip spans 4.75–5.24 m. Engineering admission passes; scientific release remains HELD and the fault plane is unresolved. These are saved conditional runs, not an improvement established by new human feedback.
 
@@ -181,9 +181,13 @@ Conditional FF results are shown directly below with the revised BP. Four saved 
 
 *Conditional BP/FF joint diagnosis: common-time density, paired1-s2-D distribution and cumulative coverage. The limiting FF cumulative curve is the pointwise minimum across all four displayed alternatives. Fifty-five seconds jointly covers99%; no lag is fitted.*
 
-![Conditional FF and revised AU69/EU380/NA127 BP shown together over 0–55 s](figures/bp-ff-B1-joint-geographic-activity-v3.png)
+![Explicit comparison of 30,35,40 and55-second end times](figures/B1_ENDTIME_SELECTION.png)
 
-*Conditional FF and revised AU69/EU380/NA127 BP shown together over 0–55 s. Left: native NP1 seed −7 slip plus exact alternative-plane outline and BP peaks; right: all four FF moment densities and three BP support densities, each area-normalized. This is a diagnostic comparison, not a joint inversion or preferred-plane determination.*
+*Blue band: proposed 30–40 s. Red: current 55-s endpoint, from BP t99=42.97 s and the longest FF t99=54.98 s, rounded upward to 5 s. The table reports full-total retained and omitted fractions for every candidate; it does not renormalize truncated curves. Complete tails are visible in this selection diagnostic; primary BP maps stop at the selected endpoint.*
+
+![Conditional FF and revised AU69/EU380/NA127 BP shown together over 0–55 s](figures/bp-ff-B1-joint-endtime-v6.png)
+
+*Conditional FF and revised AU69/EU380/NA127 BP shown together through 55 s. The red vertical line and END TIME label mark the current joint 99% display endpoint. Native NP1 seed −7 slip and NP2 outline are paired with all four FF and three BP activity densities; normalization uses the full saved curves. No time shift or preferred-plane claim.*
 
 ![Conditional native FF, seed −7: NP1 and NP2 use the same slip scale and physical scalar moment-rate axis](figures/CONDITIONAL_ZRT_TWO_PLANES_SLIP_STF.png)
 
@@ -193,11 +197,11 @@ Conditional FF results are shown directly below with the revised BP. Four saved 
 
 *Expanded-coverage NA branch: the same 127 final records before and after native alignment (264 admitted, 261 after waveform QC). It is the actual conditional branch used by the revised BP below; AU69 and EU380 retain the baseline alignment shown in A. Display filtering, fixed RMS divisor and P-relative record windows match A; no extra alignment was estimated.*
 
-![Revised AU69/EU380/NA127 BP, displayed only within the selected 0–55 s interval in the same reference style](figures/bp-B-na-expanded-reference-style-v3.png)
+![Revised AU69/EU380/NA127 BP, displayed only within the selected 0–55 s interval in the same reference style](figures/bp-B-na-expanded-endtime-v6.png)
 
-*Revised AU69/EU380/NA127 BP, displayed only within the selected 0–55 s interval in the same reference style.*
+*Revised AU69/EU380/NA127 BP in the same reference layout. The red END TIME=55 s marker labels the joint display endpoint; both map and time–distance plot stop there. All later peaks remain in the complete scan.*
 
-[Joint selection and sensitivity](data/joint-duration/JOINT_DURATION_SUMMARY.json) · [Exact 1-s paired joint data](data/joint-duration/B1_ZRT_NA127_paired_1s_joint_distribution.csv) · [Complete BP frames beyond the display](data/bp-all-frames-v2.csv) · [Expanded NA127 alignment · PDF](figures/bp_alignment_matrix_na_expanded.pdf) · [All six native FF runs](data/ff-six-runs.csv) · [Full-population FF fits](data/ff-fit-groups.json) · [Conditional NP1 waveform fits](figures/conditional_ZRT_NP1_REPRESENTATIVE_WAVEFORMS.pdf) · [Conditional NP2 waveform fits](figures/conditional_ZRT_NP2_REPRESENTATIVE_WAVEFORMS.pdf)
+[End-time candidates and all-model coverage · CSV](data/endtime/ENDTIME_CANDIDATES.csv) · [Explicit end-time decision](data/endtime/ENDTIME_SELECTION.json) · [End-time choice figure · PDF](figures/B1_ENDTIME_SELECTION.pdf) · [Joint selection and sensitivity](data/joint-duration/JOINT_DURATION_SUMMARY.json) · [Exact 1-s paired joint data](data/joint-duration/B1_ZRT_NA127_paired_1s_joint_distribution.csv) · [Complete BP frames beyond the display](data/bp-all-frames-v2.csv) · [Expanded NA127 alignment · PDF](figures/bp_alignment_matrix_na_expanded.pdf) · [All six native FF runs](data/ff-six-runs.csv) · [Full-population FF fits](data/ff-fit-groups.json) · [Conditional NP1 waveform fits](figures/conditional_ZRT_NP1_REPRESENTATIVE_WAVEFORMS.pdf) · [Conditional NP2 waveform fits](figures/conditional_ZRT_NP2_REPRESENTATIVE_WAVEFORMS.pdf)
 
 Automatic and earlier poster joint checks
 
@@ -384,4 +388,4 @@ Data notes
 
 All waveforms and native models are saved calculations. Two automatic-ZR and four conditional-ZRT runs are separate variants, not six independent earthquakes. All scientific releases remain HELD. Admission pass describes provenance/engineering checks, not physical acceptance. The independent earlier Alaska Mw≈7.32 full-GF experiment uses a different cohort/source and is not the retained result here. Figures use their original physical scales unless explicitly labelled otherwise. Rendering and link checks do not establish scientific validity.
 
-Results snapshot: 2026-12-04 · Reference BP order and visible agent FF v5 · Event ID: us6000uee5
+Results snapshot: 2026-12-04 · Explicit agent end-time choice v6 · Event ID: us6000uee5

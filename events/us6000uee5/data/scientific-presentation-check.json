@@ -240,7 +240,7 @@
       "pass": true,
       "evidence": [
         "bp-A-baseline-reference-style-v3.png",
-        "bp-B-na-expanded-reference-style-v3.png",
+        "bp-B-na-expanded-endtime-v6.png",
         "B1_ZRT_NA127_JOINT_DISTRIBUTION.png",
         "bp-ff-A-joint-geographic-activity-v3.png"
       ]
@@ -260,7 +260,7 @@
       "pass": true,
       "evidence": [
         "bp-A-baseline-reference-style-v3.png",
-        "bp-B-na-expanded-reference-style-v3.png",
+        "bp-B-na-expanded-endtime-v6.png",
         "B1_ZRT_NA127_JOINT_DISTRIBUTION.png",
         "bp-ff-A-joint-geographic-activity-v3.png"
       ]
@@ -412,6 +412,18 @@
       }
     },
     {
+      "name": "en proposed endtime comparison directly visible",
+      "pass": true,
+      "evidence": {
+        "proposed_s": [
+          30,
+          35,
+          40
+        ],
+        "joint99_display_end_s": 55
+      }
+    },
+    {
       "name": "zh alignment is visible before primary BP map",
       "pass": true,
       "evidence": {
@@ -444,6 +456,53 @@
           2
         ],
         "scientific_release": "HELD"
+      }
+    },
+    {
+      "name": "zh proposed endtime comparison directly visible",
+      "pass": true,
+      "evidence": {
+        "proposed_s": [
+          30,
+          35,
+          40
+        ],
+        "joint99_display_end_s": 55
+      }
+    },
+    {
+      "name": "Endtime candidates independently integrated against complete totals",
+      "pass": true,
+      "evidence": {
+        "normalization": "All fractions use complete saved distributions; no renormalization after truncation",
+        "proposed_interval_s": [
+          30,
+          40
+        ]
+      }
+    },
+    {
+      "name": "55s remains explicit design-rule endpoint rather than physical stop",
+      "pass": true,
+      "evidence": {
+        "BP_t99_s": 42.97015293969571,
+        "max_FF_t99_s": 54.98016372307053
+      }
+    },
+    {
+      "name": "BP labelled endpoint preserves coordinates and native window",
+      "pass": true,
+      "evidence": {
+        "endtime_label": "END TIME = 55 s",
+        "same_peak_ids": true
+      }
+    },
+    {
+      "name": "BP_FF labelled endpoint preserves coordinates and native window",
+      "pass": true,
+      "evidence": {
+        "endtime_label": "END TIME = 55 s",
+        "same_peak_ids": true
       }
     }
   ]

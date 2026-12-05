@@ -100,6 +100,12 @@
     const result = scoreDetails(question);
     if (result.complete) top.append(node('span', 'sx-total', `${t('Provisional score', '初评')} ${result.total}/${result.maximum}`));
     content.append(top);
+    const background = local(question.background);
+    if (background) {
+      const p = node('p', 'sx-background');
+      p.append(node('strong', '', t('Pre-event context', '震前背景')), document.createTextNode(background));
+      content.append(p);
+    }
     addText(content, 'h4', 'sx-question-title', question.title);
     addText(content, 'p', 'sx-finding', question.finding);
     const plan = local(question.approach);
@@ -108,6 +114,30 @@
       p.append(node('span', '', t('Explore', '探索方向')), document.createTextNode(plan));
       content.append(p);
     }
+
+    // Published findings are supplied by the event data, never inferred here.
+    (question.researchHighlights || []).forEach(highlight => {
+      const source = sources.get(highlight.sourceId);
+      if (!source || source.phase !== 'post') return;
+      const box = node('div', 'sx-research-highlight');
+      box.append(node('span', 'sx-research-label', t('Post-event research · key finding', '震后研究 · 核心发现')));
+      const title = node('div', 'sx-research-title');
+      const url = safeLink(source.url);
+      const link = node(url ? 'a' : 'span', '', local(source.title));
+      if (url) { link.href = url; link.target = '_blank'; link.rel = 'noopener noreferrer'; }
+      title.append(link);
+      const metadata = [local(source.authors), local(source.journal), source.date].filter(Boolean).join(' · ');
+      if (metadata) title.append(node('span', 'sx-research-meta', metadata));
+      box.append(title);
+      addText(box, 'p', 'sx-research-finding', highlight.finding);
+      const learning = local(highlight.learning);
+      if (learning) {
+        const p = node('p', 'sx-research-learning');
+        p.append(node('strong', '', t('What we need to learn and test', '本项目要学习与检验')), document.createTextNode(learning));
+        box.append(p);
+      }
+      content.append(box);
+    });
 
     const details = node('details', 'sx-question-details');
     const summary = node('summary', '', t('Evidence, tests & assessment', '展开依据、验证与评分'));

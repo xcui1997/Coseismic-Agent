@@ -4,7 +4,7 @@
   "scope": "Formatting, source binding, output arrays, bilingual navigation and presentation; not scientific release acceptance",
   "scientific_release": "HELD",
   "new_inversions_in_this_report_build": 0,
-  "source_file_hash_checks": 459,
+  "source_file_hash_checks": 474,
   "source_hash_mismatches": [],
   "scientific_presentation_check": {
     "status": "PASS",
@@ -248,7 +248,7 @@
         "pass": true,
         "evidence": [
           "bp-A-baseline-reference-style-v3.png",
-          "bp-B-na-expanded-reference-style-v3.png",
+          "bp-B-na-expanded-endtime-v6.png",
           "B1_ZRT_NA127_JOINT_DISTRIBUTION.png",
           "bp-ff-A-joint-geographic-activity-v3.png"
         ]
@@ -268,7 +268,7 @@
         "pass": true,
         "evidence": [
           "bp-A-baseline-reference-style-v3.png",
-          "bp-B-na-expanded-reference-style-v3.png",
+          "bp-B-na-expanded-endtime-v6.png",
           "B1_ZRT_NA127_JOINT_DISTRIBUTION.png",
           "bp-ff-A-joint-geographic-activity-v3.png"
         ]
@@ -420,6 +420,18 @@
         }
       },
       {
+        "name": "en proposed endtime comparison directly visible",
+        "pass": true,
+        "evidence": {
+          "proposed_s": [
+            30,
+            35,
+            40
+          ],
+          "joint99_display_end_s": 55
+        }
+      },
+      {
         "name": "zh alignment is visible before primary BP map",
         "pass": true,
         "evidence": {
@@ -453,18 +465,65 @@
           ],
           "scientific_release": "HELD"
         }
+      },
+      {
+        "name": "zh proposed endtime comparison directly visible",
+        "pass": true,
+        "evidence": {
+          "proposed_s": [
+            30,
+            35,
+            40
+          ],
+          "joint99_display_end_s": 55
+        }
+      },
+      {
+        "name": "Endtime candidates independently integrated against complete totals",
+        "pass": true,
+        "evidence": {
+          "normalization": "All fractions use complete saved distributions; no renormalization after truncation",
+          "proposed_interval_s": [
+            30,
+            40
+          ]
+        }
+      },
+      {
+        "name": "55s remains explicit design-rule endpoint rather than physical stop",
+        "pass": true,
+        "evidence": {
+          "BP_t99_s": 42.97015293969571,
+          "max_FF_t99_s": 54.98016372307053
+        }
+      },
+      {
+        "name": "BP labelled endpoint preserves coordinates and native window",
+        "pass": true,
+        "evidence": {
+          "endtime_label": "END TIME = 55 s",
+          "same_peak_ids": true
+        }
+      },
+      {
+        "name": "BP_FF labelled endpoint preserves coordinates and native window",
+        "pass": true,
+        "evidence": {
+          "endtime_label": "END TIME = 55 s",
+          "same_peak_ids": true
+        }
       }
     ]
   },
   "browser_status": "PASS",
-  "browser_checks": 93,
-  "visual_review": "Reference BP reading order, directly visible agent BP–FF and both-plane FF, shortened unassessed B2, matrix switching, desktop/mobile bilingual tabs and PDF output inspected",
+  "browser_checks": 97,
+  "visual_review": "Explicit B1 endpoint labels, candidate30/35/40s comparison and full-total coverage table, reference reading order, directly visible FF, desktop/mobile bilingual pages and PDF output inspected",
   "scientific_review": "Joint BP/FF display selection independently reproduced; reference-style symbol/timing receipts, source arrays and concise B2/D context separation checked; no physical cessation or causal sequence link certified",
   "source_snapshot_note": "Original source hashes are retained in private evidence; portable JSON path strings are rewritten to campaign/report-source identifiers and exported file hashes are listed separately.",
   "reproduction": "python -I -B 33_us6000uee5/build.py; python -I -B _shared/check_report.py 33_us6000uee5",
   "local_links": "PASS",
-  "html_local_link_count": 290,
-  "markdown_local_link_count": 236,
+  "html_local_link_count": 300,
+  "markdown_local_link_count": 244,
   "canonical_structure_check": "PASS 33_us6000uee5\n1/1 pass",
   "bilingual_section_ids_identical": true
 }

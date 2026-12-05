@@ -173,7 +173,7 @@
 
 **BP–FF联合自检。**在相同1秒时间格内，配对各自面积归一化的FF矩密度与BP诊断支持密度；二维颜色表示配对时间格数，不是后验概率。以共同累计覆盖条件选展示终点，不再用两张无关的边缘评分图代替联合诊断。
 
-**条件修正展示窗：55秒。**NA127替代NA107后，BP99为42.97秒，四个条件ZRT FF模型最多需54.98秒，联合99%规则据此选择55秒。窗外仍有约0.473%的加权BP支持，包括56.92秒NA峰，完整数据保留该峰。99.5%或合格帧等权检验会选60秒，因此55秒不是唯一物理时长。
+**End time＝55秒（当前联合99%展示判据）。**下图比较30／35／40秒候选。40秒保留BP支持98.56%，但四个FF仅保留84.63～88.70%的矩，尚余11.30～15.37%。因此现有规则仍选55秒；这是保守展示终点，不是校准后的物理破裂结束时刻。
 
 下方直接展示条件FF及修正BP。保存的四个ZRT方案（NP1／NP2，种子−7／−29）使用52站149条原生观测和27×9网格，标量Mw约7.404，峰值滑动4.75～5.24米。工程准入通过，科学发布仍为HELD，断层面尚未分辨；这些是已有条件计算结果。
 
@@ -181,9 +181,13 @@
 
 *条件BP／FF联合诊断：共同时间密度、1秒格二维配对分布及累计覆盖。FF限制曲线取全部四个展示备选的逐时最小累计份额；55秒共同覆盖99%，未拟合时移。*
 
-![条件FF与修正AU69／EU380／NA127 BP在0～55秒同时展示。左：原生NP1、种子−7滑动、另一节面真实轮廓及BP峰；右：四个FF矩密度与三个阵列BP支持密度，各自面积归一化。这是诊断对照，不是联合反演，也不确定优选断层面。](figures/bp-ff-B1-joint-geographic-activity-v3.png)
+![30、35、40及55秒end time明确比较](figures/B1_ENDTIME_SELECTION.png)
 
-*条件FF与修正AU69／EU380／NA127 BP在0～55秒同时展示。左：原生NP1、种子−7滑动、另一节面真实轮廓及BP峰；右：四个FF矩密度与三个阵列BP支持密度，各自面积归一化。这是诊断对照，不是联合反演，也不确定优选断层面。*
+*蓝色带为建议的30～40秒候选区间；红线为当前55秒终点，由BP t99＝42.97秒与最长FF t99＝54.98秒共同约束、向上取整至5秒。表格给出各候选相对完整总量的保留／截去比例，未对截断曲线重新归一化。此选时诊断保留完整尾部，BP主图止于选定终点。*
+
+![条件FF与修正AU69／EU380／NA127 BP在0～55秒同时展示。左：原生NP1、种子−7滑动、另一节面真实轮廓及BP峰；右：四个FF矩密度与三个阵列BP支持密度，各自面积归一化。这是诊断对照，不是联合反演，也不确定优选断层面。](figures/bp-ff-B1-joint-endtime-v6.png)
+
+*条件FF与修正AU69／EU380／NA127 BP共同展示到55秒，红色竖线及END TIME标签明确标出当前联合99%展示终点。原生NP1、种子−7滑动及NP2轮廓，与四个FF和三个阵列BP活动密度配对；归一化使用完整保存曲线。未拟合时移，也未确定优选节面。*
 
 ![条件原生FF、种子−7：NP1与NP2共用滑动色标及物理标量矩率轴，峰值滑动5](figures/CONDITIONAL_ZRT_TWO_PLANES_SLIP_STF.png)
 
@@ -193,11 +197,11 @@
 
 *补站NA分支：相同127条最终记录的原生对齐前后（264条输入、波形QC后261条）。这是下方修正BP实际使用的条件分支；AU69和EU380沿用A中基线对齐。展示滤波、固定RMS除数及相对P波记录窗同A；未重新估计对齐。*
 
-![修正AU69／EU380／NA127 BP，仅在选定0–55秒内按相同参考风格展示。](figures/bp-B-na-expanded-reference-style-v3.png)
+![修正AU69／EU380／NA127 BP，仅在选定0–55秒内按相同参考风格展示。](figures/bp-B-na-expanded-endtime-v6.png)
 
-*修正AU69／EU380／NA127 BP，仅在选定0–55秒内按相同参考风格展示。*
+*修正AU69／EU380／NA127 BP采用相同参考排版；红色END TIME＝55秒标注联合展示终点，地图和时间—距离图均止于此处，后续峰保留在完整扫描中。*
 
-[联合选择与敏感性](data/joint-duration/JOINT_DURATION_SUMMARY.json) · [精确1秒配对联合数据](data/joint-duration/B1_ZRT_NA127_paired_1s_joint_distribution.csv) · [展示窗外仍保留的完整BP帧](data/bp-all-frames-v2.csv) · [补站NA127对齐 · PDF](figures/bp_alignment_matrix_na_expanded.pdf) · [六个原生FF方案](data/ff-six-runs.csv) · [全记录FF拟合](data/ff-fit-groups.json) · [条件NP1波形拟合](figures/conditional_ZRT_NP1_REPRESENTATIVE_WAVEFORMS.pdf) · [条件NP2波形拟合](figures/conditional_ZRT_NP2_REPRESENTATIVE_WAVEFORMS.pdf)
+[End time候选与全模型覆盖 · CSV](data/endtime/ENDTIME_CANDIDATES.csv) · [明确end time选择](data/endtime/ENDTIME_SELECTION.json) · [End time选择图 · PDF](figures/B1_ENDTIME_SELECTION.pdf) · [联合选择与敏感性](data/joint-duration/JOINT_DURATION_SUMMARY.json) · [精确1秒配对联合数据](data/joint-duration/B1_ZRT_NA127_paired_1s_joint_distribution.csv) · [展示窗外仍保留的完整BP帧](data/bp-all-frames-v2.csv) · [补站NA127对齐 · PDF](figures/bp_alignment_matrix_na_expanded.pdf) · [六个原生FF方案](data/ff-six-runs.csv) · [全记录FF拟合](data/ff-fit-groups.json) · [条件NP1波形拟合](figures/conditional_ZRT_NP1_REPRESENTATIVE_WAVEFORMS.pdf) · [条件NP2波形拟合](figures/conditional_ZRT_NP2_REPRESENTATIVE_WAVEFORMS.pdf)
 
 自动及此前海报联合自检
 
@@ -384,4 +388,4 @@ W-phase分量权重及覆盖自检
 
 波形和原生模型均为保存计算。两个自动ZR与四个条件ZRT是不同方案，不是六个独立地震。全部科学发布仍为HELD；工程准入通过不等于物理验收。此前独立阿拉斯加Mw约7.32的全GF实验使用不同队列／震源，不是本报告保留主解。图件保留原物理尺度，另有说明除外；渲染与链接通过不构成科学有效性证明。
 
-结果快照: 2026-12-04 · Reference BP order and visible agent FF v5 · 事件 ID: us6000uee5
+结果快照: 2026-12-04 · Explicit agent end-time choice v6 · 事件 ID: us6000uee5
