@@ -1,0 +1,233 @@
+{
+  "B0": {
+    "model_sha256": "7af2905c4d406e2d4bfb7de1657f400b9ded2f23ebba6827a806b455c82ec0e3",
+    "min_velocity_km_s": 1.0,
+    "max_velocity_km_s": 3.125,
+    "STF": {
+      "scalar_M0_Nm": 3.0881362775e+20,
+      "t05_s": 15.05225405166428,
+      "t50_s": 32.72930784952639,
+      "t95_s": 75.03561719748377,
+      "t95_minus_t05_s": 59.983363145819496,
+      "exact_CDF_mass_fraction": 0.9999999999999989,
+      "latest_model_support_s": 98.73872572413792,
+      "definition": "Analytically integrated asymmetric-cosine rise/fall convolved with continuous uniform[0,max(dx,dy)/vrupt] subfault display box; fractional t_rup retained. This is saved-model STF reconstruction, not a BP radiation duration or a new inversion.",
+      "t99_s": 81.39328192834759,
+      "moment_fraction_60_s": 0.8807785716231851
+    },
+    "fit": {
+      "body": {
+        "P": {
+          "records": 57,
+          "positive_weight_records": 57,
+          "median_cc": 0.8234948201683941,
+          "median_nrmse": 0.5904874635768246,
+          "pooled_nrmse": 0.5733296293869924,
+          "median_amplitude_ratio_syn_obs_L2": 0.8500357917873372
+        },
+        "SH": {
+          "records": 32,
+          "positive_weight_records": 32,
+          "median_cc": 0.7386174984329528,
+          "median_nrmse": 0.6895839425965602,
+          "pooled_nrmse": 0.6475040457835209,
+          "median_amplitude_ratio_syn_obs_L2": 0.5525260538392947
+        }
+      },
+      "surf": {
+        "Love": {
+          "records": 31,
+          "positive_weight_records": 31,
+          "median_cc": 0.8980292718950491,
+          "median_nrmse": 0.4976999834056589,
+          "pooled_nrmse": 0.4578298048090107,
+          "median_amplitude_ratio_syn_obs_L2": 1.067972514928745
+        },
+        "Rayleigh": {
+          "records": 54,
+          "positive_weight_records": 54,
+          "median_cc": 0.9514341735649402,
+          "median_nrmse": 0.34209533901149425,
+          "pooled_nrmse": 0.3694695367745141,
+          "median_amplitude_ratio_syn_obs_L2": 0.8965481241028175
+        }
+      }
+    },
+    "modelling_summary": "\nModelling Report\n\n averaged misfit error  0.13966993681810350     \n moment error   1.43684185    \n slip smoothness penalization   17.2887764    \n time smoothness penalization  0.357265919    \n objective function value  0.161622509    \n total moment of the inversion   3.08813666E+27\n\nmoment error coefficient 0.0000000\n slip smoothness penalization coefficient   4.56064998E-04\n time smoothness penalization coefficient   3.93761806E-02\n\nAmount of variables:  720\n Amount of data values:         8674\n",
+    "GNSS_prediction": {
+      "RMSE_UNE_cm": [
+        10.464341751234535,
+        7.592792900289047,
+        8.978151215147776
+      ],
+      "weighted_RMS_UNE_cm": [
+        10.464341751234535,
+        7.592792900289047,
+        8.978151215147776
+      ],
+      "pooled_weighted_RMS_cm": 8.786556263111375,
+      "native_static_normalized_misfit": 0.07257049603171745,
+      "native_max_abs_observation_cm": 121.07615000001033,
+      "maximum_vector_residual_cm": 110.23502059755937
+    },
+    "fault_boundary": {
+      "shape_dip_strike": [
+        8,
+        18
+      ],
+      "definition": "Scalar subfault moments on union of downdip bottom row and the two along-strike edge columns divided by total scalar subfault moment; shallow top row alone is not an artificial edge; corner cells are counted once. Indexing is zero-based, shallow to deep in dip.",
+      "bottom_row_index": 7,
+      "along_strike_column_indices": [
+        0,
+        17
+      ],
+      "unique_edge_cell_count": 32,
+      "artificial_boundary_moment_fraction": 0.04699087600417595,
+      "maximum_slip_m": 3.13242035
+    }
+  },
+  "velocity_control": {
+    "model_sha256": "ee64cc809917ab4e92c8c0d15c78cf87ef386ebe065b02f890869b26beaea066",
+    "min_velocity_km_s": 2.2,
+    "max_velocity_km_s": 3.125,
+    "STF": {
+      "scalar_M0_Nm": 2.7431507623300003e+20,
+      "t05_s": 15.27412899935073,
+      "t50_s": 31.558715046693827,
+      "t95_s": 46.26122614512165,
+      "t95_minus_t05_s": 30.987097145770917,
+      "exact_CDF_mass_fraction": 1.0000000000000002,
+      "latest_model_support_s": 61.50776072413793,
+      "definition": "Analytically integrated asymmetric-cosine rise/fall convolved with continuous uniform[0,max(dx,dy)/vrupt] subfault display box; fractional t_rup retained. This is saved-model STF reconstruction, not a BP radiation duration or a new inversion.",
+      "t99_s": 52.78235400422615,
+      "moment_fraction_60_s": 0.9999964689078056
+    },
+    "fit": {
+      "body": {
+        "P": {
+          "records": 57,
+          "positive_weight_records": 57,
+          "median_cc": 0.7962749655888733,
+          "median_nrmse": 0.6322816587540394,
+          "pooled_nrmse": 0.6091623356759429,
+          "median_amplitude_ratio_syn_obs_L2": 0.8600300698881518
+        },
+        "SH": {
+          "records": 32,
+          "positive_weight_records": 32,
+          "median_cc": 0.7661740849101105,
+          "median_nrmse": 0.6847440356950104,
+          "pooled_nrmse": 0.663141214128676,
+          "median_amplitude_ratio_syn_obs_L2": 0.5822450659415885
+        }
+      },
+      "surf": {
+        "Love": {
+          "records": 31,
+          "positive_weight_records": 31,
+          "median_cc": 0.9125388017347518,
+          "median_nrmse": 0.41919813931811356,
+          "pooled_nrmse": 0.4160331463236188,
+          "median_amplitude_ratio_syn_obs_L2": 1.0052357858851848
+        },
+        "Rayleigh": {
+          "records": 54,
+          "positive_weight_records": 54,
+          "median_cc": 0.9548438616888697,
+          "median_nrmse": 0.3407075646782124,
+          "pooled_nrmse": 0.3615443812865005,
+          "median_amplitude_ratio_syn_obs_L2": 0.8528811319566967
+        }
+      }
+    },
+    "modelling_summary": "\nModelling Report\n\n averaged misfit error  0.14531011084438983     \n moment error   1.56470561    \n slip smoothness penalization   14.2256289    \n time smoothness penalization   5.89255691E-02\n objective function value  0.169942275    \n total moment of the inversion   2.74315097E+27\n\nmoment error coefficient 0.0000000\n slip smoothness penalization coefficient   6.16849749E-04\n time smoothness penalization coefficient  0.269103646    \n\nAmount of variables:  720\n Amount of data values:         8674\n",
+    "GNSS_prediction": {
+      "RMSE_UNE_cm": [
+        13.115438474139506,
+        7.808790928889647,
+        16.01633337959279
+      ],
+      "weighted_RMS_UNE_cm": [
+        13.115438474139506,
+        7.808790928889647,
+        16.01633337959279
+      ],
+      "pooled_weighted_RMS_cm": 12.704448258493349,
+      "native_static_normalized_misfit": 0.10492940400311923,
+      "native_max_abs_observation_cm": 121.07615000001033,
+      "maximum_vector_residual_cm": 134.79450367515963
+    },
+    "fault_boundary": {
+      "shape_dip_strike": [
+        8,
+        18
+      ],
+      "definition": "Scalar subfault moments on union of downdip bottom row and the two along-strike edge columns divided by total scalar subfault moment; shallow top row alone is not an artificial edge; corner cells are counted once. Indexing is zero-based, shallow to deep in dip.",
+      "bottom_row_index": 7,
+      "along_strike_column_indices": [
+        0,
+        17
+      ],
+      "unique_edge_cell_count": 32,
+      "artificial_boundary_moment_fraction": 0.13849803902403804,
+      "maximum_slip_m": 2.47733353
+    }
+  },
+  "slip_comparison": {
+    "pearson_cell_slip_correlation": 0.4140982749798579,
+    "cellwise_L1_change_over_B0": 0.7329692993982122
+  },
+  "experimental_design": {
+    "name": "Short-duration sensitivity test",
+    "event": "us6000m0xl",
+    "input_difference": "Minimum rupture velocity 1.0 to 2.2 km/s; maximum 3.125 km/s",
+    "same_inputs": "P25 geometry, waveform data, processing, weights, starting seed and other explicit configuration",
+    "regularization": "Native program recalculates regularization coefficients from initial model: time coefficient 0.0393761806 to 0.269103646",
+    "duration": "60 s is a working interpretation, not a hard imposed cutoff; both STF curves are complete",
+    "GNSS": "Far-field models are evaluated against GNSS, not fitted to GNSS",
+    "trace_selection": "The trace closest to the median change in per-record NRMSE, separately for each family; full fitted window, native amplitudes, no extra alignment or gain",
+    "selected_traces": [
+      {
+        "family": "P",
+        "station": "HNR",
+        "channel": "BHZ",
+        "sample_count": 339,
+        "sampling_interval_s": 0.2,
+        "selection": "closest to median change in per-record NRMSE for this wave family",
+        "B0_nrmse": 0.5977671300531068,
+        "short_nrmse": 0.6353008970216907
+      },
+      {
+        "family": "SH",
+        "station": "RAR",
+        "channel": "BHT",
+        "sample_count": 339,
+        "sampling_interval_s": 0.2,
+        "selection": "closest to median change in per-record NRMSE for this wave family",
+        "B0_nrmse": 0.9656418946518175,
+        "short_nrmse": 0.9598944936107169
+      },
+      {
+        "family": "Rayleigh",
+        "station": "FUTU",
+        "channel": "BHZ",
+        "sample_count": 900,
+        "sampling_interval_s": 4.0,
+        "selection": "closest to median change in per-record NRMSE for this wave family",
+        "B0_nrmse": 0.27844929650051436,
+        "short_nrmse": 0.28281540186745596
+      },
+      {
+        "family": "Love",
+        "station": "LSA",
+        "channel": "BHT",
+        "sample_count": 900,
+        "sampling_interval_s": 4.0,
+        "selection": "closest to median change in per-record NRMSE for this wave family",
+        "B0_nrmse": 0.4771217570542229,
+        "short_nrmse": 0.45163438581562343
+      }
+    ],
+    "model_file": "ff-layer2-60s.txt"
+  }
+}
