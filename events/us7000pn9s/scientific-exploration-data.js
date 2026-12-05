@@ -1,8 +1,8 @@
 window.SCIENTIFIC_EXPLORATION = {
   "cutoff": "2025-03-28 06:20:52 UTC",
   "intro": {
-    "en": "These research questions use historical context and model diagnostics; the controlled geometry comparison is complete, while the proposed dynamic test has not started.",
-    "zh": "以下问题结合历史背景和模型诊断提出；受控几何对照已完成，动力学试验尚未启动。"
+    "en": "Start with the pre-event tectonic and historical context, then distinguish post-event published findings from the local models. Amber boxes identify important research points previously omitted or insufficiently developed in our review and the work still needed to learn from them.",
+    "zh": "先根据震前构造和历史背景提出问题，再区分震后发表研究与本项目结果。琥珀色框标出此前回顾遗漏或讨论不足的重要研究要点，以及本项目尚需学习和检验的内容。"
   },
   "reviewNote": {
     "en": "Research questions · not scored",
@@ -12,12 +12,12 @@ window.SCIENTIFIC_EXPLORATION = {
   "sources": [
     {
       "id": "gap",
-      "title": "Seismic gap breached by the 2025 Mw7.7 Mandalay earthquake",
+      "title": "Seismic gap breached by the 2025 Mw 7.7 Mandalay (Myanmar) earthquake",
       "url": "https://www.nature.com/articles/s41561-025-01861-7",
       "journal": "Nature Geoscience",
-      "date": "2025",
+      "date": "2025-11-14",
       "phase": "post",
-      "authors": "Published event study"
+      "authors": "Li et al."
     },
     {
       "id": "he",
@@ -30,10 +30,10 @@ window.SCIENTIFIC_EXPLORATION = {
     },
     {
       "id": "surface",
-      "title": "Goldberg et al. — measured surface rupture",
-      "url": "https://pubs.usgs.gov/publication/70272081",
-      "journal": "USGS publication",
-      "date": "2025",
+      "title": "Ultralong, supershear rupture of the 2025 Mw 7.7 Mandalay earthquake reveals unaccounted risk",
+      "url": "https://doi.org/10.1126/science.ady3581",
+      "journal": "Science",
+      "date": "2025-10-30",
       "phase": "post",
       "authors": "Goldberg et al."
     },
@@ -45,6 +45,51 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2016",
       "phase": "pre",
       "authors": "Soe Thura Tun & Watkinson"
+    },
+    {
+      "id": "wei2025",
+      "title": "Supershear rupture sustained through a thick fault zone in the 2025 Mw 7.8 Mandalay earthquake",
+      "url": "https://doi.org/10.1126/science.adz2101",
+      "journal": "Science",
+      "date": "2025-10-30",
+      "phase": "post",
+      "authors": "Wei et al."
+    },
+    {
+      "id": "latour2025",
+      "title": "Direct estimation of earthquake source properties from a single CCTV camera",
+      "url": "https://doi.org/10.1126/science.adz1705",
+      "journal": "Science",
+      "date": "2025-10-30",
+      "phase": "post",
+      "authors": "Latour et al."
+    },
+    {
+      "id": "lindsey2025",
+      "title": "Mature fault mechanics revealed by the highly efficient 2025 Mandalay earthquake",
+      "url": "https://www.nature.com/articles/s41467-025-65942-2",
+      "journal": "Nature Communications",
+      "date": "2025-12-08",
+      "phase": "post",
+      "authors": "Lindsey et al."
+    },
+    {
+      "id": "ulrich2026",
+      "title": "On predictability of slip, rupture geometry, and speed of the 2025 M7.8 Mandalay, Myanmar, earthquake",
+      "url": "https://www.nature.com/articles/s41467-026-77203-x",
+      "journal": "Nature Communications",
+      "date": "2026-10-14",
+      "phase": "post",
+      "authors": "Ulrich et al."
+    },
+    {
+      "id": "antoine2025",
+      "title": "The 2025 Mw7.7 Mandalay, Myanmar, earthquake reveals a complex earthquake cycle with clustering and variable segmentation on the Sagaing Fault",
+      "url": "https://doi.org/10.1073/pnas.2514378122",
+      "journal": "PNAS",
+      "date": "2025-08-11",
+      "phase": "post",
+      "authors": "Antoine et al."
     }
   ],
   "questions": [
@@ -80,7 +125,33 @@ window.SCIENTIFIC_EXPLORATION = {
       ],
       "postSources": [
         "gap",
-        "he"
+        "he",
+        "surface",
+        "antoine2025"
+      ],
+      "researchHighlights": [
+        {
+          "sourceId": "surface",
+          "finding": {
+            "en": "Goldberg et al. mapped a 475 km rupture, reported Rayleigh Mach-wave and kinematic evidence for supershear propagation, and showed that common magnitude–length scaling misses such long events.",
+            "zh": "Goldberg 等测绘约 475 km 地表破裂，并利用 Rayleigh Mach 波和运动学模型讨论超剪切传播；该长度超出常用震级—长度关系的预期。"
+          },
+          "learning": {
+            "en": "The earlier local review did not explicitly compare the mapped length, scaling and independent Mach-wave evidence with BP and fault coverage. Assemble the external observations and uncertainty before using them to select a model; shared data prevent an independence claim.",
+            "zh": "此前本项目没有明确把地表破裂长度、尺度关系和 Mach 波证据与 BP、有限断层覆盖范围并列比较。应先整理外部观测及其不确定性，再用于模型选择；若数据重合不能称为独立验证。"
+          }
+        },
+        {
+          "sourceId": "antoine2025",
+          "finding": {
+            "en": "Antoine et al. combined surface deformation and simplified earthquake-cycle simulations to explore irregular recurrence and variable segmentation, rather than assuming the same historical segments always rupture together.",
+            "zh": "Antoine 等结合地表形变和简化地震循环模拟，讨论不规则复发与可变分段，而非假定历史分段总以相同方式组合破裂。"
+          },
+          "learning": {
+            "en": "Our historical segment labels are not physical barriers; comparing alternative histories and simulation assumptions is proposed and has not been run locally.",
+            "zh": "历史分段标签不能直接视为物理障碍；本项目尚未实施不同历史方案和循环模拟假设的比较。"
+          }
+        }
       ]
     },
     {
@@ -115,7 +186,44 @@ window.SCIENTIFIC_EXPLORATION = {
       ],
       "postSources": [
         "gap",
-        "surface"
+        "surface",
+        "ulrich2026",
+        "lindsey2025"
+      ],
+      "researchHighlights": [
+        {
+          "sourceId": "ulrich2026",
+          "finding": {
+            "en": "Ulrich et al. compare pre-event and coseismic deformation and infer a changing, helix-like subsurface geometry; their post-event dynamic ensemble is constrained by the coseismic slip model and other observations.",
+            "zh": "Ulrich 等对比震前与同震形变，推断断层深部几何沿走向变化、呈螺旋状；其震后动力学模型集合受到同震滑动模型及其他观测约束。"
+          },
+          "learning": {
+            "en": "This 2026 study motivates depth-dependent geometry sensitivity tests. It is retrospective evidence about possible predictability, not a documented successful pre-earthquake forecast; the local study has not tested its geometry.",
+            "zh": "这篇 2026 年研究提示应检验深度变化几何。论文属于对可预见性的震后回顾，不是已记录的成功震前预测；本项目尚未测试其几何。"
+          }
+        },
+        {
+          "sourceId": "gap",
+          "finding": {
+            "en": "Li et al. used two fault planes in a Bayesian finite-fault inversion and tested dynamic stress-barrier scenarios; their comparison links overshoot to model-dependent stress and nucleation conditions.",
+            "zh": "Li 等在贝叶斯有限断层反演中使用两个断层面，并测试了动态应力障碍情景；越过空区的解释依赖所设应力与起裂条件。"
+          },
+          "learning": {
+            "en": "The two-plane representation is a defensible parameterization, not proof of a physical discontinuity or of the preferred local dip; compare geometry priors and uncertainties against continuous geometry.",
+            "zh": "双面是有文献依据的参数化，并不能证明真实断裂必然不连续或证明本项目所取倾角正确；应与连续几何比较先验和不确定性。"
+          }
+        },
+        {
+          "sourceId": "lindsey2025",
+          "finding": {
+            "en": "Lindsey et al. inferred a long, continuous fault following the mapped trace, with a north-to-south change in preferred dip and no apparent shallow-slip deficit; this is a distinct geodetic parameterization.",
+            "zh": "Lindsey 等沿测绘迹线采用长而连续的断层，并得到南北倾角变化及无明显浅部滑动亏损；这是另一种近场几何参数化。"
+          },
+          "learning": {
+            "en": "The local two-plane/straight-bend tests did not explore the paper’s continuous geometry and dip variation. Testing them with matched data and weights remains future work.",
+            "zh": "本项目的双面及直线—弯折试验尚未覆盖论文的连续几何及倾角变化；使用共同数据和权重检验仍待完成。"
+          }
+        }
       ]
     },
     {
@@ -149,7 +257,45 @@ window.SCIENTIFIC_EXPLORATION = {
         "sagaing-pre"
       ],
       "postSources": [
-        "gap"
+        "gap",
+        "ulrich2026",
+        "wei2025",
+        "surface"
+      ],
+      "researchHighlights": [
+        {
+          "sourceId": "ulrich2026",
+          "finding": {
+            "en": "The preferred model in Ulrich et al.’s 180-scenario ensemble has southward supershear at depth but subshear rupture near the surface; other combinations and uncertainty remain possible.",
+            "zh": "Ulrich 等对 180 组动力学情景的优选模型显示，南向深部破裂超剪切、浅部仍为亚剪切；其他模型组合及不确定性仍然存在。"
+          },
+          "learning": {
+            "en": "Do not force a single rupture speed at every depth or equate the preferred simulation with a measurement. The local workflow has not run a comparable depth-dependent dynamic ensemble.",
+            "zh": "不应强制所有深度采用同一破裂速度，也不能把优选模拟直接当作实测。本项目尚未运行可比较的深度变化动力学模型集合。"
+          }
+        },
+        {
+          "sourceId": "wei2025",
+          "finding": {
+            "en": "Wei et al. report a supershear segment coincident with an approximately 2 km thick low-velocity fault zone and suggest a role for fault and basin structure.",
+            "zh": "Wei 等报告超剪切段与约 2 km 厚的低速断层带相对应，并提出断层带和盆地结构可能参与调制传播。"
+          },
+          "learning": {
+            "en": "Our BP–FF comparison omitted explicit fault-zone and basin structure; the published association is not causal proof and the local BP alone cannot establish supershear. A comparable structural sensitivity test is not yet run.",
+            "zh": "此前 BP–FF 对照没有显式考虑断层带及盆地结构；论文中的空间对应不等于因果证明，本项目 BP 单独也不能确认超剪切。相应结构敏感性检验尚未实施。"
+          }
+        },
+        {
+          "sourceId": "surface",
+          "finding": {
+            "en": "Goldberg et al. combine kinematic inversion with observed Rayleigh Mach-wave evidence to support supershear propagation; this is a different observable from array peak locations.",
+            "zh": "Goldberg 等将运动学反演与观测到的 Rayleigh Mach 波结合，支持超剪切传播；这与阵列峰值位置属于不同观测量。"
+          },
+          "learning": {
+            "en": "Assess whether suitable independent regional waveform evidence exists before judging rupture speed; our uncalibrated BP display is not a speed measurement.",
+            "zh": "判断破裂速度前应检查是否存在合适、独立的区域波形证据；本项目未校准的 BP 展示本身不是速度测量。"
+          }
+        }
       ]
     },
     {
@@ -183,7 +329,68 @@ window.SCIENTIFIC_EXPLORATION = {
         "sagaing-pre"
       ],
       "postSources": [
-        "surface"
+        "surface",
+        "lindsey2025"
+      ],
+      "researchHighlights": [
+        {
+          "sourceId": "lindsey2025",
+          "finding": {
+            "en": "Lindsey et al. fit optical and SAR observations with a long continuous fault, considered dip variation and estimated dataset-specific long-wavelength ramps while accounting for their trade-off with deep slip.",
+            "zh": "Lindsey 等用长连续断层拟合光学和雷达观测，考虑倾角变化，并估计各数据集的长波长趋势项，同时讨论该项与深部滑动的权衡。"
+          },
+          "learning": {
+            "en": "The present no-ramp comparison does not separate referencing errors from geometry or slip. Future ramp tests must keep evaluation data distinct and report the extra degrees of freedom; the current S2 comparison has already been seen.",
+            "zh": "当前无趋势项对照不能将参考误差与几何、滑动效应分开。未来检验趋势项须保留独立评价数据并报告新增自由度；现有 S2 已被查看。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "pulse",
+      "rank": 5,
+      "category": {
+        "en": "Local slip and event duration",
+        "zh": "局部滑动与事件持续时间"
+      },
+      "title": {
+        "en": "Can local slip-pulse observations constrain the source time function?",
+        "zh": "局部滑动脉冲观测能否约束整个事件的震源时间函数？"
+      },
+      "finding": {
+        "en": "Local pulse duration, whole-event cumulative-moment duration and BP window time are different quantities. Our joint model has a long low-amplitude tail whose physical interpretation is unresolved.",
+        "zh": "单点滑动持续时间、全事件累计矩持续时间与 BP 窗口时间是不同量。本项目联合模型有低幅长尾，其物理成因尚未确定。"
+      },
+      "approach": {
+        "en": "Use the measured local slip-rate function as a point-specific benchmark, and separately compare whole-event moment-rate curves and calibrated radiation timelines.",
+        "zh": "将实测局部滑动率作为特定位置的基准，并分别比较全事件矩率和校准后的辐射时间线。"
+      },
+      "hypotheses": {
+        "en": "A short local pulse can occur while rupture propagates for much longer; the model tail may also reflect time-window, geometry or regularization choices.",
+        "zh": "破裂长距离传播时，单点滑动仍可能很短；模型长尾也可能受时间上限、几何或正则化选择影响。"
+      },
+      "test": {
+        "en": "Compare local model slip histories at the CCTV position after resolving coordinates and smoothing, repeat with alternative source-time functions, and test independent waveforms; this comparison has not been done.",
+        "zh": "在核准摄像位置及平滑影响后，比较该位置的模型滑动时间历程，再用不同震源时间函数和独立波形测试；本项目尚未完成。"
+      },
+      "preSources": [
+        "sagaing-pre"
+      ],
+      "postSources": [
+        "latour2025"
+      ],
+      "researchHighlights": [
+        {
+          "sourceId": "latour2025",
+          "finding": {
+            "en": "Latour et al. measure about 1.4 s of local slip and approximately 3 m of displacement at a single CCTV location; they infer a local pulse and compare it with the much longer local slip duration in an existing USGS finite-fault model.",
+            "zh": "Latour 等从一个摄像点测得约 1.4 秒的局部滑动及约 3 米位移，推断该点滑动呈脉冲，并与既有 USGS 有限断层模型中更长的局部滑动持续时间比较。"
+          },
+          "learning": {
+            "en": "This key point was omitted from our prior literature review. The 1.4 s is one location’s slip duration, not the total earthquake duration and not validation of our STF. The inversion-based mechanical parameters depend on model assumptions.",
+            "zh": "此前文献回顾遗漏了这一关键观测。1.4 秒是单个地点的滑动持续时间，不是整个地震的持续时间，也不能直接验证本项目的 STF；反演得到的力学参数依赖模型假设。"
+          }
+        }
       ]
     }
   ],

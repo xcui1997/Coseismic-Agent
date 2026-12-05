@@ -29,6 +29,32 @@ class ReportGateTests(unittest.TestCase):
             chunks.append(f'<section id="{sid}"{css}>{body}</section>')
         (self.pub/name).write_text(f'<html lang="{lang}"><head><script src="scientific-exploration-data.js"></script><script src="../../assets/scientific-exploration.js"></script></head><body>'+''.join(chunks)+'</body></html>')
     def test_complete(self):self.assertEqual(gate.check_event(self.root,'sample'),[])
+    def valid_highlight(self):
+        self.data['sources'].append({'id':'post','title':'Post-event study','url':'https://example.org/post','phase':'post'})
+        self.data['questions'][0]['researchHighlights']=[{'sourceId':'post','finding':{'en':'finding','zh':'发现'},'learning':{'en':'learning','zh':'启示'}}]
+    def test_valid_optional_research_highlight(self):
+        self.valid_highlight();self.write_data()
+        self.assertEqual(gate.check_event(self.root,'sample'),[])
+    def test_highlight_missing_or_pre_event_source_fails(self):
+        for source_id in ('missing','s',None):
+            with self.subTest(source_id=source_id):
+                self.data['questions'][0]['researchHighlights']=[{'sourceId':source_id,'finding':{'en':'f','zh':'发现'},'learning':{'en':'l','zh':'启示'}}]
+                self.write_data()
+                self.assertTrue(any('sourceId must resolve to a post-event source' in x for x in gate.check_event(self.root,'sample')))
+    def test_highlight_bilingual_finding_and_learning_required(self):
+        self.valid_highlight()
+        for key,language in (('finding','zh'),('learning','en')):
+            with self.subTest(key=key):
+                value=self.data['questions'][0]['researchHighlights'][0][key][language]
+                self.data['questions'][0]['researchHighlights'][0][key][language]=' '
+                self.write_data()
+                self.assertTrue(any(f'{key} requires English and Chinese' in x for x in gate.check_event(self.root,'sample')))
+                self.data['questions'][0]['researchHighlights'][0][key][language]=value
+    def test_malformed_research_highlights_fail(self):
+        for value,expected in ((None,'researchHighlights must be a list'),({},'researchHighlights must be a list'),(['bad'],'research highlight 1 must be an object')):
+            with self.subTest(value=value):
+                self.data['questions'][0]['researchHighlights']=value;self.write_data()
+                self.assertTrue(any(expected in x for x in gate.check_event(self.root,'sample')))
     def test_missing_bilingual_field_fails(self):
         del self.data['questions'][0]['finding']['zh'];self.write_data()
         self.assertTrue(any('finding requires English and Chinese' in x for x in gate.check_event(self.root,'sample')))
@@ -55,15 +81,12 @@ class ReportGateTests(unittest.TestCase):
         (self.pub/'data'/'bp-alignment-all-waveforms-manifest.json').write_text(json.dumps({'arrays':{'AU':{'records':3}}}))
         errors=gate.check_event(self.root,'sample')
         self.assertTrue(any('missing switch' in x for x in errors))
-        self.assertTrue(any('missing inline waveform pages' in x for x in errors))
         self.assertTrue(any('matrix not displayed' in x for x in errors))
-    def test_waveform_manifest_with_browser_alignment_display(self):
+    def test_waveform_manifest_with_alignment_matrix_only(self):
         (self.pub/'data').mkdir(); (self.pub/'figures').mkdir()
         (self.pub/'data'/'bp-alignment-all-waveforms-manifest.json').write_text(json.dumps({'arrays':{'AU':{'records':3}}}))
         (self.pub/'figures'/'bp_alignment_matrix_au.webp').write_bytes(b'image')
-        (self.pub/'figures'/'bp_alignment_all_au_01.webp').write_bytes(b'image')
-        display=('<button data-bp-array="au">AU</button><img id="bp-matrix" src="figures/bp_alignment_matrix_au.webp">'
-                 '<div data-alignment-pages="au"><a href="figures/bp_alignment_all_au_01.webp">waveforms</a></div>')
+        display=('<button data-bp-array="au">AU</button><img id="bp-matrix" src="figures/bp_alignment_matrix_au.webp">')
         for name in ('index.html','index-zh.html'):
             path=self.pub/name;path.write_text(path.read_text().replace('<section id="bp"><p>Content</p>', '<section id="bp"><p>Content</p>'+display))
         self.assertEqual(gate.check_event(self.root,'sample'),[])

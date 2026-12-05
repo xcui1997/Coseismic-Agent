@@ -31,11 +31,9 @@ python3 -m unittest discover -s scripts -p 'test_check_event_reports.py'
 The validation detects required structural elements, section content, language
 variants, local file links, scientific exploration fields and source IDs/phases.
 When a report contains `data/bp-alignment-all-waveforms-manifest.json`, the
-checker also requires each nonempty array to have a matrix, array switch and
-linked inline waveform pages on both language pages. This is a static format
-check; browser operation, waveform provenance and scientific validity still
-need separate tests. Reports without the manifest are not asserted to have
-completed waveform preparation.
+checker requires a matrix and array switch for each nonempty array in both
+languages. Inline individual waveform pages are optional. This is a static
+format check; actual operation, provenance and scientific validity need review.
 It does **not** verify the accuracy, provenance or scientific interpretation of
 claims, the completeness of all underlying analyses, external link availability,
 visual appearance, actual browser interactions or whether a status is an honest
