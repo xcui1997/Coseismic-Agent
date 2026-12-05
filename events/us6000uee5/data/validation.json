@@ -291,11 +291,12 @@
         }
       },
       {
-        "name": "B2 is concise result evaluation",
+        "name": "B2 states unassessed comparison without invented feedback",
         "pass": true,
         "evidence": {
-          "paragraphs": 3,
-          "primary_figures": 0
+          "paragraphs": 1,
+          "primary_figures": 0,
+          "scientific_feedback_revision_claimed": false
         }
       },
       {
@@ -399,6 +400,26 @@
         }
       },
       {
+        "name": "en BP matches reference reading order",
+        "pass": true,
+        "evidence": {
+          "intro_paragraphs": 1,
+          "order": "alignment → row index → folded waveform evidence → BP map"
+        }
+      },
+      {
+        "name": "en agent FF and BP are directly visible together",
+        "pass": true,
+        "evidence": {
+          "joint_interval_s": 55,
+          "conditional_FF_planes": [
+            1,
+            2
+          ],
+          "scientific_release": "HELD"
+        }
+      },
+      {
         "name": "zh alignment is visible before primary BP map",
         "pass": true,
         "evidence": {
@@ -412,18 +433,38 @@
           "records": 127,
           "not_baseline_NA107": true
         }
+      },
+      {
+        "name": "zh BP matches reference reading order",
+        "pass": true,
+        "evidence": {
+          "intro_paragraphs": 1,
+          "order": "alignment → row index → folded waveform evidence → BP map"
+        }
+      },
+      {
+        "name": "zh agent FF and BP are directly visible together",
+        "pass": true,
+        "evidence": {
+          "joint_interval_s": 55,
+          "conditional_FF_planes": [
+            1,
+            2
+          ],
+          "scientific_release": "HELD"
+        }
       }
     ]
   },
   "browser_status": "PASS",
-  "browser_checks": 81,
-  "visual_review": "AU/EU/NA alignment matrices, actual array switching and primary BP placement, desktop/mobile bilingual tabs, PDF alignment exports and prior BP/FF figures inspected",
+  "browser_checks": 93,
+  "visual_review": "Reference BP reading order, directly visible agent BP–FF and both-plane FF, shortened unassessed B2, matrix switching, desktop/mobile bilingual tabs and PDF output inspected",
   "scientific_review": "Joint BP/FF display selection independently reproduced; reference-style symbol/timing receipts, source arrays and concise B2/D context separation checked; no physical cessation or causal sequence link certified",
   "source_snapshot_note": "Original source hashes are retained in private evidence; portable JSON path strings are rewritten to campaign/report-source identifiers and exported file hashes are listed separately.",
   "reproduction": "python -I -B 33_us6000uee5/build.py; python -I -B _shared/check_report.py 33_us6000uee5",
   "local_links": "PASS",
-  "html_local_link_count": 270,
-  "markdown_local_link_count": 216,
+  "html_local_link_count": 290,
+  "markdown_local_link_count": 236,
   "canonical_structure_check": "PASS 33_us6000uee5\n1/1 pass",
   "bilingual_section_ids_identical": true
 }

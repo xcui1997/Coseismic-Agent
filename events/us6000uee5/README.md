@@ -54,37 +54,21 @@ Five folds separate physical sites and re-search source parameters. Upstream QC 
 
 ## High-frequency radiation
 
-Saved rule-based beamforming diagnostics use 69 AU, 380 EU and 107 NA vertical records. These are the frozen baseline arrays; later expanded coverage tests are kept in B. The saved campaign receipts carry a conditional source context, so this is not evidence for a separately validated automatic-ZR BP baseline.
-
-Response removal gives velocity, resampled to 10 Hz and preprocessed at 0.05–2.5 Hz. The visible matrices below show the saved four-stage P-wave alignment, with AU/EU/NA selection as in the reference event. BMFM imaging uses 0.5–2 Hz, a 101×101 grid over ±5°, a 10-s window and 1-s scan steps over 0–480 s. Grid spacing is not measured resolution.
-
-Noise exceedance and localization quality are separate tests. The latter requires positive contrast, an adequate peak/competitor ratio beyond 30 km and no time/spatial boundary peak. Strong coherence in NA does not resolve a stable source. Peak-dependent travel-time corrections yield irregular estimated source-window centers; they do not establish a calibrated physical stop or rupture velocity.
-
-**Joint display duration: 50 s.** BP support and every automatic FF model must each retain at least 99% of their cumulative quantity; the common end is rounded upward to 5 s. BP99 is 40.62 s and the FF99 envelope is 48.40 s. Both geographic and time–distance panels stop at 50 s. This is a declared display choice, not a calibrated rupture-stop estimate.
+The saved baseline uses NA107, EU380 and AU69 vertical records. Compare the same final records before/after alignment below, followed by the geographic and time–distance BP result. The jointly selected BP–FF display interval is 0–50 s.
 
 ![NA 107 matched final records before and after native CC alignment](figures/bp_alignment_matrix_na.webp)
 
-*NA · North America ·107 · Same final imaging records before CC (left) and after four native CC rounds plus recentering (right), ordered by station longitude: NA107, EU380, AU69. Top: −5–25 s; bottom: −10–220 s relative to nominal P. Gold: actual final CC window, 3–11 s. A 0.5–1 Hz display filter is applied to full saved velocity traces on both sides; imaging remains 0.5–2 Hz. Each row uses one original broadband −10–45 s RMS divisor for both sides and windows; colors saturate at ±1.5 RMS. This shows alignment of retained records, not independently validated location accuracy. Record time here is distinct from the 0–50 s BP source-time display.*
+*NA · North America ·107 · Matched final records, ordered by station longitude: NA107, EU380, AU69. Left: before CC (after waveform QC); right: four rounds plus recentering. Top −5–25 s, bottom −10–220 s from nominal P; gold: actual final CC window, 3–11 s. Both sides use a 0.5–1 Hz display filter and one original −10–45 s broadband RMS divisor per row, shared across both windows; colors saturate at ±1.5 RMS. Record time is distinct from the BP source-time display; cross-station physical amplitudes are not comparable.*
 
 ![EU 380 matched final records before and after native CC alignment](figures/bp_alignment_matrix_eu.webp)
 
-*EU · Europe ·380 · Same final imaging records before CC (left) and after four native CC rounds plus recentering (right), ordered by station longitude: NA107, EU380, AU69. Top: −5–25 s; bottom: −10–220 s relative to nominal P. Gold: actual final CC window, 3–11 s. A 0.5–1 Hz display filter is applied to full saved velocity traces on both sides; imaging remains 0.5–2 Hz. Each row uses one original broadband −10–45 s RMS divisor for both sides and windows; colors saturate at ±1.5 RMS. This shows alignment of retained records, not independently validated location accuracy. Record time here is distinct from the 0–50 s BP source-time display.*
+*EU · Europe ·380 · Matched final records, ordered by station longitude: NA107, EU380, AU69. Left: before CC (after waveform QC); right: four rounds plus recentering. Top −5–25 s, bottom −10–220 s from nominal P; gold: actual final CC window, 3–11 s. Both sides use a 0.5–1 Hz display filter and one original −10–45 s broadband RMS divisor per row, shared across both windows; colors saturate at ±1.5 RMS. Record time is distinct from the BP source-time display; cross-station physical amplitudes are not comparable.*
 
 ![AU 69 matched final records before and after native CC alignment](figures/bp_alignment_matrix_au.webp)
 
-*AU · Australia ·69 · Same final imaging records before CC (left) and after four native CC rounds plus recentering (right), ordered by station longitude: NA107, EU380, AU69. Top: −5–25 s; bottom: −10–220 s relative to nominal P. Gold: actual final CC window, 3–11 s. A 0.5–1 Hz display filter is applied to full saved velocity traces on both sides; imaging remains 0.5–2 Hz. Each row uses one original broadband −10–45 s RMS divisor for both sides and windows; colors saturate at ±1.5 RMS. This shows alignment of retained records, not independently validated location accuracy. Record time here is distinct from the 0–50 s BP source-time display.*
+*AU · Australia ·69 · Matched final records, ordered by station longitude: NA107, EU380, AU69. Left: before CC (after waveform QC); right: four rounds plus recentering. Top −5–25 s, bottom −10–220 s from nominal P; gold: actual final CC window, 3–11 s. Both sides use a 0.5–1 Hz display filter and one original −10–45 s broadband RMS divisor per row, shared across both windows; colors saturate at ±1.5 RMS. Record time is distinct from the BP source-time display; cross-station physical amplitudes are not comparable.*
 
-![Kamchatka-style paired geographic/time–distance view, with the actual global array inset](figures/bp-A-baseline-reference-style-v3.png)
-
-*Kamchatka-style paired geographic/time–distance view, with the actual global array inset. AU triangles, EU squares and NA diamonds share continuous source-time colors. Symbol size uses each array’s full-scan relative beam statistic; localization quality uses opacity and a fine edge. No hollow/filled-circle classification. Map and time plot contain identical peaks within the jointly selected 0–50 s window; NE-positive candidate strike55.229°.*
-
-[Alignment sources, cohorts and display settings](data/alignment-matrices/ALIGNMENT_DISPLAY.json) · [NA alignment · PDF](figures/bp_alignment_matrix_na.pdf) · [EU alignment · PDF](figures/bp_alignment_matrix_eu.pdf) · [AU alignment · PDF](figures/bp_alignment_matrix_au.pdf) · [All baseline peaks and gate flags · CSV](data/bp-all-frames.csv) · [Executed settings and counts · JSON](data/bp-processing-summary.json) · [All 1,924 baseline/expanded frames, both clocks and coordinates](data/bp-all-frames-v2.csv) · [Complete 0–480 s native reference scan](figures/bp-full-reference-0-480-v2.pdf) · [Time, projection, selection and gate audit](data/BP_CORRECTION_SUMMARY.json) · [Joint automatic duration decision](data/joint-duration/A_automatic_ZR_JOINT_DURATION.json)
-
-| Array | Records | Above noise | Both gates |
-| ----- | ------- | ----------- | ---------- |
-| AU    | 69      | 386         | 13         |
-| EU    | 380     | 426         | 11         |
-| NA    | 107     | 459         | 0          |
+[NA row index](data/alignment-matrices/bp-alignment-matrix-na-records.csv) · [EU row index](data/alignment-matrices/bp-alignment-matrix-eu-records.csv) · [AU row index](data/alignment-matrices/bp-alignment-matrix-au-records.csv)
 
 Complete alignment stages, exclusions and original decision tables
 
@@ -101,6 +85,26 @@ Actual admitted / QC / CC1 / CC2 / CC3 / CC4 counts are AU 77/76/75/73/69/69, EU
 *Alignment supplement B: same final sites before/after alignment. Each station uses one divisor from its initial −10 to +45 s RMS for every stage; the color scale saturates at ±3 RMS. This display does not compare physical amplitudes across stations.*
 
 [All saved alignment counts and definitions](data/bp-alignment-summary.json) · [AU: all initial rows and eight stages](figures/bp-AU-alignment-all-steps.pdf) · [EU: all initial rows and eight stages](figures/bp-EU-alignment-all-steps.pdf) · [NA: all initial rows and eight stages](figures/bp-NA-alignment-all-steps.pdf) · [AU: record-level decisions](data/bp-alignment/AU_all_record_stage_metrics.csv) · [EU: record-level decisions](data/bp-alignment/EU_all_record_stage_metrics.csv) · [NA: record-level decisions](data/bp-alignment/NA_all_record_stage_metrics.csv)
+
+![Kamchatka-style paired geographic/time–distance view, with the actual global array inset](figures/bp-A-baseline-reference-style-v3.png)
+
+*Same above-noise peaks in both panels within the joint 0–50 s interval. Color: source-window center; opacity and fine edge: localization quality. NA diamonds, EU squares, AU triangles; size: within-array full-scan relative beam statistic. Inset: actual stations. Distance is projected from the epicentre along candidate strike 55.229°, NE positive; no time shift or location change. Later diffuse peaks do not establish a resolved rupture trajectory.*
+
+[Complete BP data](data/bp-all-frames-v2.csv) · [Joint 50-s selection](data/joint-duration/A_automatic_ZR_JOINT_DURATION.json)
+
+Executed processing, display selection and quality gates
+
+Saved rule-based beamforming diagnostics use 69 AU, 380 EU and 107 NA vertical records. These are the frozen baseline arrays; later expanded coverage tests are kept in B. The saved campaign receipts carry a conditional source context, so this is not evidence for a separately validated automatic-ZR BP baseline.
+
+Response removal gives velocity, resampled to 10 Hz and preprocessed at 0.05–2.5 Hz. The matrices above show the saved four-stage P-wave alignment, with AU/EU/NA selection as in the reference event. BMFM imaging uses 0.5–2 Hz, a 101×101 grid over ±5°, a 10-s window and 1-s scan steps over 0–480 s. Grid spacing is not measured resolution.
+
+Noise exceedance and localization quality are separate tests. The latter requires positive contrast, an adequate peak/competitor ratio beyond 30 km and no time/spatial boundary peak. Strong coherence in NA does not resolve a stable source. Peak-dependent travel-time corrections yield irregular estimated source-window centers; they do not establish a calibrated physical stop or rupture velocity.
+
+**Joint display duration: 50 s.** BP support and every automatic FF model must each retain at least 99% of their cumulative quantity; the common end is rounded upward to 5 s. BP99 is 40.62 s and the FF99 envelope is 48.40 s. Both geographic and time–distance panels stop at 50 s. This is a declared display choice, not a calibrated rupture-stop estimate.
+
+Across the complete native reference scan, above-noise frames number 386/426/459 for AU/EU/NA; frames passing both noise and localization gates number 13/11/0. These are frame counts, distinct from the 69/380/107 input records; the displayed interval is a subset of the complete scan.
+
+[Alignment sources, cohorts and display settings](data/alignment-matrices/ALIGNMENT_DISPLAY.json) · [NA alignment · PDF](figures/bp_alignment_matrix_na.pdf) · [EU alignment · PDF](figures/bp_alignment_matrix_eu.pdf) · [AU alignment · PDF](figures/bp_alignment_matrix_au.pdf) · [All baseline peaks and gate flags · CSV](data/bp-all-frames.csv) · [Executed settings and counts · JSON](data/bp-processing-summary.json) · [All 1,924 baseline/expanded frames, both clocks and coordinates](data/bp-all-frames-v2.csv) · [Complete 0–480 s native reference scan](figures/bp-full-reference-0-480-v2.pdf) · [Time, projection, selection and gate audit](data/BP_CORRECTION_SUMMARY.json) · [Joint automatic duration decision](data/joint-duration/A_automatic_ZR_JOINT_DURATION.json)
 
 Complete scans and original decisions
 
@@ -161,7 +165,7 @@ Automatic BP and FF are compared in their native coordinates on the jointly sele
 
 ## Agent-guided revision
 
-Evaluate the saved results with joint module diagnostics, published comparisons and researcher feedback.
+Compare the saved module checks, conditional FF models and revised BP together.
 
 > **Status**: Joint display windows:A50 s, revised 55 s, earlier poster45 s. No new inversion or scientific release.
 
@@ -171,9 +175,19 @@ Evaluate the saved results with joint module diagnostics, published comparisons 
 
 **Conditional revised window: 55 s.** With NA127 replacing NA107, BP99 is 42.97 s; all four conditional ZRT FF models require up to 54.98 s. The joint99% rule therefore selects 55 s. About0.473% of the weighted BP support remains outside this window, including the 56.92 s NA peak. It remains in the complete data. A99.5% or uniform-eligible-weight check selects 60 s, so55 s is not a unique physical duration.
 
+Conditional FF results are shown directly below with the revised BP. Four saved ZRT runs (NP1/NP2, seeds −7/−29) use 149 native observations from 52 sites on 27×9 grids. Scalar Mw is 7.404; peak slip spans 4.75–5.24 m. Engineering admission passes; scientific release remains HELD and the fault plane is unresolved. These are saved conditional runs, not an improvement established by new human feedback.
+
 ![Conditional BP/FF joint diagnosis: common-time density, paired1-s2-D distribution and cumulative coverage](figures/B1_ZRT_NA127_JOINT_DISTRIBUTION.png)
 
 *Conditional BP/FF joint diagnosis: common-time density, paired1-s2-D distribution and cumulative coverage. The limiting FF cumulative curve is the pointwise minimum across all four displayed alternatives. Fifty-five seconds jointly covers99%; no lag is fitted.*
+
+![Conditional FF and revised AU69/EU380/NA127 BP shown together over 0–55 s](figures/bp-ff-B1-joint-geographic-activity-v3.png)
+
+*Conditional FF and revised AU69/EU380/NA127 BP shown together over 0–55 s. Left: native NP1 seed −7 slip plus exact alternative-plane outline and BP peaks; right: all four FF moment densities and three BP support densities, each area-normalized. This is a diagnostic comparison, not a joint inversion or preferred-plane determination.*
+
+![Conditional native FF, seed −7: NP1 and NP2 use the same slip scale and physical scalar moment-rate axis](figures/CONDITIONAL_ZRT_TWO_PLANES_SLIP_STF.png)
+
+*Conditional native FF, seed −7: NP1 and NP2 use the same slip scale and physical scalar moment-rate axis. Maximum slip 5.09/5.24 m; t99 is 53.83/52.73 s. Other seeds and complete waveform scores remain linked; neither plane is preferred.*
 
 ![Actual expanded NA127 before and after CC alignment](figures/bp_alignment_matrix_na_expanded.webp)
 
@@ -183,7 +197,7 @@ Evaluate the saved results with joint module diagnostics, published comparisons 
 
 *Revised AU69/EU380/NA127 BP, displayed only within the selected 0–55 s interval in the same reference style.*
 
-[Joint selection and sensitivity](data/joint-duration/JOINT_DURATION_SUMMARY.json) · [Exact 1-s paired joint data](data/joint-duration/B1_ZRT_NA127_paired_1s_joint_distribution.csv) · [Complete BP frames beyond the display](data/bp-all-frames-v2.csv) · [Expanded NA127 alignment · PDF](figures/bp_alignment_matrix_na_expanded.pdf)
+[Joint selection and sensitivity](data/joint-duration/JOINT_DURATION_SUMMARY.json) · [Exact 1-s paired joint data](data/joint-duration/B1_ZRT_NA127_paired_1s_joint_distribution.csv) · [Complete BP frames beyond the display](data/bp-all-frames-v2.csv) · [Expanded NA127 alignment · PDF](figures/bp_alignment_matrix_na_expanded.pdf) · [All six native FF runs](data/ff-six-runs.csv) · [Full-population FF fits](data/ff-fit-groups.json) · [Conditional NP1 waveform fits](figures/conditional_ZRT_NP1_REPRESENTATIVE_WAVEFORMS.pdf) · [Conditional NP2 waveform fits](figures/conditional_ZRT_NP2_REPRESENTATIVE_WAVEFORMS.pdf)
 
 Automatic and earlier poster joint checks
 
@@ -223,16 +237,6 @@ The original 107-site NA array has 459 above-noise frames but no dual-gate frame
 
 [Coverage experiment results](data/bp-na-expanded-control.json) · [Actual BMFM point-source controls](data/bp-na-psf-control.json) · [Shared-station alignment changes](data/bp-na-alignment-changes.csv)
 
-### Layer 2: published studies and human feedback
-
-**Earlier work and reference products.** The retained ZR mechanism differs from USGS/Quick GCMT by 26.53°/25.42°; the ZRT alternative reduces these angles to 4.71°/4.65°. However, its source-researched stability does not justify replacing ZR. The two FF planes remain unresolved. Regional papers and the agency interpretation supply comparison context, not independent confirmation of our plane.
-
-**Researcher feedback applied.** Match the Kamchatka BP layout; use a BP–FF joint distribution to choose duration; stop primary BP plots at that duration; remove hollow/filled-circle coding. Layer1 now shows the diagnosis and sensitivity. Regional background and sequence-interaction questions are in D.
-
-**Assessment.** Geographic, timing and waveform evidence are now directly comparable. The revision changes presentation and diagnostic selection; physical fault-plane choice and near-field validation remain open. FF scientific release remains HELD.
-
-[Joint diagnosis and current revised BP](#agent-basic) · [Scientific context and questions](#scientific-exploration) · [USGS mechanism product](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5/moment-tensor) · [Quick GCMT](https://www.globalcmt.org/quick.html)
-
 Conditional source and FF alternatives
 
 Four saved ZRT FF alternatives use the same 149 native observations as the automatic controls, but source geometry and moment priors differ. Their engineering admission passes; scientific release remains HELD. A closer reference mechanism is not a demonstrated predictive improvement.
@@ -249,10 +253,6 @@ Four saved ZRT FF alternatives use the same 149 native observations as the autom
 
 Alternative station fits and both FF planes
 
-![Figure 10](figures/CONDITIONAL_ZRT_TWO_PLANES_SLIP_STF.png)
-
-***Figure 10.** Conditional ZRT NP1 and NP2 at seed −7. Shared slip scale within this figure; the two alternatives do not identify the physical plane. The other seed is retained in the six-run table.*
-
 ![Figure 11](figures/fm-zrt-stationfits.png)
 
 ***Figure 11.** Conditional ZRT native training waveforms at spatially selected sites; 36 sites / 77 records. This is a distinct input cohort from the 54-record retained ZR fit.*
@@ -268,6 +268,12 @@ The earlier displayed NP1\_B60 model has Mw7.3275,153 records at 54 sites and 25
 *Saved earlier NP1\_B60 slip/STF, on its original scales and source clock. This is an earlier distinct model, not a seventh new campaign inversion.*
 
 [Earlier native model](data/poster-v15-NP1-B60-Solucion.txt) · [Earlier153 waveform pairs](data/poster-v15-NP1-B60-all-waveforms.pdf)
+
+### Layer 2: published studies and human feedback
+
+The USGS/Quick GCMT mechanism comparison is available with the module evidence. A study-by-study assessment of published work on this event is not yet complete; no additional literature- or human-feedback-based scientific revision is claimed here.
+
+[Module evidence and conditional FF](#agent-basic) · [USGS mechanism](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5/moment-tensor) · [Quick GCMT](https://www.globalcmt.org/quick.html)
 
 ## Near-field joint inversion
 
@@ -378,4 +384,4 @@ Data notes
 
 All waveforms and native models are saved calculations. Two automatic-ZR and four conditional-ZRT runs are separate variants, not six independent earthquakes. All scientific releases remain HELD. Admission pass describes provenance/engineering checks, not physical acceptance. The independent earlier Alaska Mw≈7.32 full-GF experiment uses a different cohort/source and is not the retained result here. Figures use their original physical scales unless explicitly labelled otherwise. Rendering and link checks do not establish scientific validity.
 
-Results snapshot: 2026-12-04 · Visible BP alignment v4 · Event ID: us6000uee5
+Results snapshot: 2026-12-04 · Reference BP order and visible agent FF v5 · Event ID: us6000uee5
