@@ -1,0 +1,1123 @@
+{
+  "schema": "task.mandalay.bend_control.comparison.v1",
+  "utc": "2026-12-05T00:01:31.328989+00:00",
+  "status": "completed_conditional_diagnostic",
+  "prior": "Retain identical near-vertical geometry, hypocenter, two segment connection, data and parameter choices except straightening second segment.",
+  "limitations": [
+    "No causal proof or dynamic rupture test.",
+    "Both models already informed by same post-event trace and all waveform records used for training.",
+    "Optical S2 is outside the objective but was previously inspected and is spatially correlated with radar; not independent blind validation.",
+    "Two seeds measure optimization sensitivity, not uncertainty interval."
+  ],
+  "scientific_release_granted": false,
+  "cases": {
+    "J1_seed-7": {
+      "waveform_fits": {
+        "P": {
+          "bent": {
+            "n": 38,
+            "median_CC": 0.5241534276684038,
+            "median_full_native_window_NRMSE": 0.8041651103425983
+          },
+          "straight": {
+            "n": 38,
+            "median_CC": 0.538616368458119,
+            "median_full_native_window_NRMSE": 0.7634739884206605
+          }
+        },
+        "SH": {
+          "bent": {
+            "n": 29,
+            "median_CC": 0.586207301099451,
+            "median_full_native_window_NRMSE": 0.7540436981678599
+          },
+          "straight": {
+            "n": 29,
+            "median_CC": 0.5954480300651104,
+            "median_full_native_window_NRMSE": 0.7911451944379775
+          }
+        },
+        "Rayleigh": {
+          "bent": {
+            "n": 47,
+            "median_CC": 0.9321436953066542,
+            "median_full_native_window_NRMSE": 0.40386661183185596
+          },
+          "straight": {
+            "n": 47,
+            "median_CC": 0.9340427735529099,
+            "median_full_native_window_NRMSE": 0.4069024295673182
+          }
+        },
+        "Love": {
+          "bent": {
+            "n": 28,
+            "median_CC": 0.9150462516947492,
+            "median_full_native_window_NRMSE": 0.460593969700942
+          },
+          "straight": {
+            "n": 28,
+            "median_CC": 0.8997328806627111,
+            "median_full_native_window_NRMSE": 0.4718996598239076
+          }
+        }
+      },
+      "training_nearfield": {
+        "phase_033D": {
+          "bent": {
+            "kind": "published_InSAR_LOS",
+            "points": 307,
+            "raw_slip_only": {
+              "n": 307,
+              "RMSE_m": 0.06745139628132879,
+              "VR_uncentred": 0.6853627996753451,
+              "bias_m": -0.051622255010708225,
+              "residual_p05_p50_p95_m": [
+                -0.11969958958642578,
+                -0.048148412472991946,
+                0.010097228612483956
+              ]
+            },
+            "membership": "in_sample_J1",
+            "native_squared_residual_weight": 1.8029315960912051,
+            "nominal_median_sigma_m": 0.1,
+            "native_ramp_inclusive": {
+              "n": 307,
+              "RMSE_m": 0.04064347976103794,
+              "VR_uncentred": 0.8857621691786369,
+              "bias_m": -0.005895547856456026,
+              "residual_p05_p50_p95_m": [
+                -0.05875113162000001,
+                -0.010650448000000003,
+                0.07265532739999991
+              ]
+            },
+            "ramp_coefficients_cm": [
+              2.7774691581726074,
+              -6.646552085876465,
+              -4.666238784790039
+            ],
+            "native_coefficients_at_49cm": 0
+          },
+          "straight": {
+            "kind": "published_InSAR_LOS",
+            "points": 307,
+            "raw_slip_only": {
+              "n": 307,
+              "RMSE_m": 0.10561539866724488,
+              "VR_uncentred": 0.22859461549776472,
+              "bias_m": -0.02347648145108151,
+              "residual_p05_p50_p95_m": [
+                -0.23701197946704103,
+                -0.010893914546508801,
+                0.12544047037658687
+              ]
+            },
+            "membership": "in_sample_J1",
+            "native_squared_residual_weight": 1.8029315960912051,
+            "nominal_median_sigma_m": 0.1,
+            "native_ramp_inclusive": {
+              "n": 307,
+              "RMSE_m": 0.09988518395917531,
+              "VR_uncentred": 0.31002980908320243,
+              "bias_m": 0.029468589301,
+              "residual_p05_p50_p95_m": [
+                -0.15060593041,
+                0.035388324799999996,
+                0.17230875394999995
+              ]
+            },
+            "ramp_coefficients_cm": [
+              15.96785831451416,
+              -0.4299957752227783,
+              -5.937265396118164
+            ],
+            "native_coefficients_at_49cm": 0
+          }
+        },
+        "phase_070A": {
+          "bent": {
+            "kind": "published_InSAR_LOS",
+            "points": 486,
+            "raw_slip_only": {
+              "n": 486,
+              "RMSE_m": 0.06212893828075723,
+              "VR_uncentred": 0.423609296047033,
+              "bias_m": 0.02254026635125501,
+              "residual_p05_p50_p95_m": [
+                -0.08491718030799866,
+                0.026292218484039315,
+                0.10252618351631164
+              ]
+            },
+            "membership": "in_sample_J1",
+            "native_squared_residual_weight": 1.1388888888888888,
+            "nominal_median_sigma_m": 0.1,
+            "native_ramp_inclusive": {
+              "n": 486,
+              "RMSE_m": 0.05689358141543748,
+              "VR_uncentred": 0.5166567586164696,
+              "bias_m": 0.004660748080886832,
+              "residual_p05_p50_p95_m": [
+                -0.082852913725,
+                0.011569134930000008,
+                0.0837842617
+              ]
+            },
+            "ramp_coefficients_cm": [
+              6.267193794250488,
+              -1.5314754247665405,
+              1.5876140594482422
+            ],
+            "native_coefficients_at_49cm": 0
+          },
+          "straight": {
+            "kind": "published_InSAR_LOS",
+            "points": 486,
+            "raw_slip_only": {
+              "n": 486,
+              "RMSE_m": 0.06231706908628185,
+              "VR_uncentred": 0.420113307618887,
+              "bias_m": 0.014441675972394687,
+              "residual_p05_p50_p95_m": [
+                -0.09479582388313293,
+                0.022221620579414368,
+                0.09408434029346466
+              ]
+            },
+            "membership": "in_sample_J1",
+            "native_squared_residual_weight": 1.1388888888888888,
+            "nominal_median_sigma_m": 0.1,
+            "native_ramp_inclusive": {
+              "n": 486,
+              "RMSE_m": 0.055020239317463186,
+              "VR_uncentred": 0.5479629271832712,
+              "bias_m": -0.0020375107482983523,
+              "residual_p05_p50_p95_m": [
+                -0.09364292825000001,
+                0.007176039420000002,
+                0.07370155315
+              ]
+            },
+            "ramp_coefficients_cm": [
+              -2.90149188041687,
+              -6.871174335479736,
+              1.2300019264221191
+            ],
+            "native_coefficients_at_49cm": 0
+          }
+        },
+        "range_offset_033D": {
+          "bent": {
+            "kind": "radar_range_pixel_offset_not_phase",
+            "points": 346,
+            "raw_slip_only": {
+              "n": 346,
+              "RMSE_m": 0.050650911390015374,
+              "VR_uncentred": 0.8138091335159922,
+              "bias_m": 0.008001577662559755,
+              "residual_p05_p50_p95_m": [
+                -0.08159340155661107,
+                0.014905640964508048,
+                0.08641311002731322
+              ]
+            },
+            "membership": "in_sample_J1",
+            "native_squared_residual_weight": 6.398843930635838,
+            "nominal_median_sigma_m": 0.05,
+            "native_ramp_inclusive": {
+              "n": 346,
+              "RMSE_m": 0.0514895616310548,
+              "VR_uncentred": 0.8075923952198676,
+              "bias_m": 0.005457589783382371,
+              "residual_p05_p50_p95_m": [
+                -0.09348715565,
+                0.014313608655,
+                0.07789986292499998
+              ]
+            },
+            "ramp_coefficients_cm": [
+              -1.1448060274124146,
+              -1.0701643228530884,
+              0.35038530826568604
+            ],
+            "native_coefficients_at_49cm": 0
+          },
+          "straight": {
+            "kind": "radar_range_pixel_offset_not_phase",
+            "points": 346,
+            "raw_slip_only": {
+              "n": 346,
+              "RMSE_m": 0.08323678512107122,
+              "VR_uncentred": 0.49717780397222067,
+              "bias_m": 0.03171720881640609,
+              "residual_p05_p50_p95_m": [
+                -0.08140830581426621,
+                0.02191845848917961,
+                0.1698563307285309
+              ]
+            },
+            "membership": "in_sample_J1",
+            "native_squared_residual_weight": 6.398843930635838,
+            "nominal_median_sigma_m": 0.05,
+            "native_ramp_inclusive": {
+              "n": 346,
+              "RMSE_m": 0.07074167410545242,
+              "VR_uncentred": 0.636809474265401,
+              "bias_m": -0.0074270461319855515,
+              "residual_p05_p50_p95_m": [
+                -0.135293377925,
+                -0.0030528677999999993,
+                0.10089232855
+              ]
+            },
+            "ramp_coefficients_cm": [
+              -9.680130004882812,
+              3.350410223007202,
+              5.418896198272705
+            ],
+            "native_coefficients_at_49cm": 0
+          }
+        },
+        "range_offset_070A": {
+          "bent": {
+            "kind": "radar_range_pixel_offset_not_phase",
+            "points": 716,
+            "raw_slip_only": {
+              "n": 716,
+              "RMSE_m": 0.1024271764925161,
+              "VR_uncentred": 0.3892476908935729,
+              "bias_m": 0.031822386721968236,
+              "residual_p05_p50_p95_m": [
+                -0.18593815776586534,
+                0.058487658235430715,
+                0.13938790924072267
+              ]
+            },
+            "membership": "in_sample_J1",
+            "native_squared_residual_weight": 3.0921787709497206,
+            "nominal_median_sigma_m": 0.05,
+            "native_ramp_inclusive": {
+              "n": 716,
+              "RMSE_m": 0.0636116240815554,
+              "VR_uncentred": 0.7644366711330323,
+              "bias_m": -0.016596398549842177,
+              "residual_p05_p50_p95_m": [
+                -0.1146039435,
+                -0.023235207500000007,
+                0.08085144741750001
+              ]
+            },
+            "ramp_coefficients_cm": [
+              -5.96316385269165,
+              18.98072052001953,
+              6.218125820159912
+            ],
+            "native_coefficients_at_49cm": 0
+          },
+          "straight": {
+            "kind": "radar_range_pixel_offset_not_phase",
+            "points": 716,
+            "raw_slip_only": {
+              "n": 716,
+              "RMSE_m": 0.10043280909156874,
+              "VR_uncentred": 0.41280015075988497,
+              "bias_m": 0.026092720737425534,
+              "residual_p05_p50_p95_m": [
+                -0.18687125551581385,
+                0.053679743137359626,
+                0.12871501784324646
+              ]
+            },
+            "membership": "in_sample_J1",
+            "native_squared_residual_weight": 3.0921787709497206,
+            "nominal_median_sigma_m": 0.05,
+            "native_ramp_inclusive": {
+              "n": 716,
+              "RMSE_m": 0.06139876427893798,
+              "VR_uncentred": 0.7805407066419152,
+              "bias_m": 0.006587125150702516,
+              "residual_p05_p50_p95_m": [
+                -0.0990834585,
+                0.004640271050000002,
+                0.10202951657499999
+              ]
+            },
+            "ramp_coefficients_cm": [
+              -5.014059066772461,
+              15.607199668884277,
+              3.091118812561035
+            ],
+            "native_coefficients_at_49cm": 0
+          }
+        },
+        "range_offset_106D": {
+          "bent": {
+            "kind": "radar_range_pixel_offset_not_phase",
+            "points": 792,
+            "raw_slip_only": {
+              "n": 792,
+              "RMSE_m": 0.15683708966885263,
+              "VR_uncentred": 0.3268216278568231,
+              "bias_m": -0.14556633774291491,
+              "residual_p05_p50_p95_m": [
+                -0.23890332501411435,
+                -0.1452994343185425,
+                -0.05222058017730722
+              ]
+            },
+            "membership": "in_sample_J1",
+            "native_squared_residual_weight": 2.7954545454545454,
+            "nominal_median_sigma_m": 0.05,
+            "native_ramp_inclusive": {
+              "n": 792,
+              "RMSE_m": 0.04908679447661983,
+              "VR_uncentred": 0.9340580251415728,
+              "bias_m": 0.0021996364579116153,
+              "residual_p05_p50_p95_m": [
+                -0.07188201529999999,
+                0.0009597254999999943,
+                0.08279802149999999
+              ]
+            },
+            "ramp_coefficients_cm": [
+              0.33795690536499023,
+              8.448668479919434,
+              -14.572867393493652
+            ],
+            "native_coefficients_at_49cm": 0
+          },
+          "straight": {
+            "kind": "radar_range_pixel_offset_not_phase",
+            "points": 792,
+            "raw_slip_only": {
+              "n": 792,
+              "RMSE_m": 0.15551469743037563,
+              "VR_uncentred": 0.33812575130509914,
+              "bias_m": -0.13792406798189966,
+              "residual_p05_p50_p95_m": [
+                -0.2425978055987358,
+                -0.13839961710453033,
+                -0.0312526420860291
+              ]
+            },
+            "membership": "in_sample_J1",
+            "native_squared_residual_weight": 2.7954545454545454,
+            "nominal_median_sigma_m": 0.05,
+            "native_ramp_inclusive": {
+              "n": 792,
+              "RMSE_m": 0.06428592193746768,
+              "VR_uncentred": 0.8868995434119828,
+              "bias_m": -0.007324258078409093,
+              "residual_p05_p50_p95_m": [
+                -0.08835820545000002,
+                -0.012767151799999994,
+                0.08943568450499957
+              ]
+            },
+            "ramp_coefficients_cm": [
+              3.5612988471984863,
+              8.832598686218262,
+              -12.864142417907715
+            ],
+            "native_coefficients_at_49cm": 0
+          }
+        },
+        "range_offset_143A": {
+          "bent": {
+            "kind": "radar_range_pixel_offset_not_phase",
+            "points": 621,
+            "raw_slip_only": {
+              "n": 621,
+              "RMSE_m": 0.14883229251153093,
+              "VR_uncentred": 0.2243747139713025,
+              "bias_m": 0.04003257747879291,
+              "residual_p05_p50_p95_m": [
+                -0.2382213592529297,
+                0.048955027360916135,
+                0.25382248043060307
+              ]
+            },
+            "membership": "in_sample_J1",
+            "native_squared_residual_weight": 3.5652173913043477,
+            "nominal_median_sigma_m": 0.05,
+            "native_ramp_inclusive": {
+              "n": 621,
+              "RMSE_m": 0.05349385988063106,
+              "VR_uncentred": 0.8998005153575791,
+              "bias_m": 0.007316202942096621,
+              "residual_p05_p50_p95_m": [
+                -0.074203921,
+                0.012386052000000002,
+                0.07961446800000001
+              ]
+            },
+            "ramp_coefficients_cm": [
+              6.853307723999023,
+              40.6634635925293,
+              3.1310248374938965
+            ],
+            "native_coefficients_at_49cm": 0
+          },
+          "straight": {
+            "kind": "radar_range_pixel_offset_not_phase",
+            "points": 621,
+            "raw_slip_only": {
+              "n": 621,
+              "RMSE_m": 0.1439713369953079,
+              "VR_uncentred": 0.27421215316527014,
+              "bias_m": 0.04392325234717309,
+              "residual_p05_p50_p95_m": [
+                -0.20059613308906557,
+                0.051622454948425295,
+                0.24922758697509767
+              ]
+            },
+            "membership": "in_sample_J1",
+            "native_squared_residual_weight": 3.5652173913043477,
+            "nominal_median_sigma_m": 0.05,
+            "native_ramp_inclusive": {
+              "n": 621,
+              "RMSE_m": 0.0558914787537056,
+              "VR_uncentred": 0.8906172553577502,
+              "bias_m": -0.0006052743368067636,
+              "residual_p05_p50_p95_m": [
+                -0.09336748700000003,
+                0.005083212599999998,
+                0.0749472696
+              ]
+            },
+            "ramp_coefficients_cm": [
+              -0.4982673227787018,
+              31.383825302124023,
+              4.017031192779541
+            ],
+            "native_coefficients_at_49cm": 0
+          }
+        }
+      },
+      "heldout_S2": {
+        "NS": {
+          "bent": {
+            "n": 663,
+            "RMSE_m": 1.2519082348415562,
+            "VR_uncentred": 0.34781323254159124,
+            "bias_m": 1.1669989459901697,
+            "residual_p05_p50_p95_m": [
+              0.3285541802082061,
+              1.265301092529297,
+              1.7237902667846676
+            ]
+          },
+          "straight": {
+            "n": 663,
+            "RMSE_m": 1.3036647108059065,
+            "VR_uncentred": 0.2927730366926605,
+            "bias_m": 1.129925744631941,
+            "residual_p05_p50_p95_m": [
+              -0.11052102621459958,
+              1.2510703533935548,
+              1.895935168052673
+            ]
+          }
+        },
+        "EW": {
+          "bent": {
+            "n": 663,
+            "RMSE_m": 0.8291071596356293,
+            "VR_uncentred": 0.04557480271117853,
+            "bias_m": -0.7010367116034444,
+            "residual_p05_p50_p95_m": [
+              -1.3778741458921433,
+              -0.7235775713348389,
+              0.015204207313537364
+            ]
+          },
+          "straight": {
+            "n": 663,
+            "RMSE_m": 0.8107895552525576,
+            "VR_uncentred": 0.08728149390743645,
+            "bias_m": -0.687368154765096,
+            "residual_p05_p50_p95_m": [
+              -1.3391171843743326,
+              -0.7218546905231477,
+              0.021577180943965865
+            ]
+          }
+        }
+      },
+      "P_CC_gate": {
+        "bent": {
+          "threshold": 0.5,
+          "actual_median_CC": 0.5241534276684038,
+          "passed": true,
+          "failure_is_preserved": true
+        },
+        "straight": {
+          "threshold": 0.5,
+          "actual_median_CC": 0.538616368458119,
+          "passed": true,
+          "failure_is_preserved": true
+        }
+      },
+      "source_files_sha256": {
+        "bent": "17f460ba8ddf53b6328ff3592ba941852760d77678354e8b7c7bdf1e652adc33",
+        "straight": "989659a14fcbbff86bcde7281348b0a0cab5ea6519e16acf1988d068cf470a89"
+      }
+    },
+    "J1_seed-29": {
+      "waveform_fits": {
+        "P": {
+          "bent": {
+            "n": 38,
+            "median_CC": 0.5233819872255219,
+            "median_full_native_window_NRMSE": 0.7833771876853752
+          },
+          "straight": {
+            "n": 38,
+            "median_CC": 0.5818377453500757,
+            "median_full_native_window_NRMSE": 0.7621087996335358
+          }
+        },
+        "SH": {
+          "bent": {
+            "n": 29,
+            "median_CC": 0.5596086272448114,
+            "median_full_native_window_NRMSE": 0.7808151158371412
+          },
+          "straight": {
+            "n": 29,
+            "median_CC": 0.5983417740877447,
+            "median_full_native_window_NRMSE": 0.7623115444475675
+          }
+        },
+        "Rayleigh": {
+          "bent": {
+            "n": 47,
+            "median_CC": 0.9312586492608124,
+            "median_full_native_window_NRMSE": 0.40665992784316407
+          },
+          "straight": {
+            "n": 47,
+            "median_CC": 0.927906784529682,
+            "median_full_native_window_NRMSE": 0.4199395448677086
+          }
+        },
+        "Love": {
+          "bent": {
+            "n": 28,
+            "median_CC": 0.9156851877813121,
+            "median_full_native_window_NRMSE": 0.45667885338696956
+          },
+          "straight": {
+            "n": 28,
+            "median_CC": 0.9052574591584142,
+            "median_full_native_window_NRMSE": 0.4950600914871466
+          }
+        }
+      },
+      "training_nearfield": {
+        "phase_033D": {
+          "bent": {
+            "kind": "published_InSAR_LOS",
+            "points": 307,
+            "raw_slip_only": {
+              "n": 307,
+              "RMSE_m": 0.06977649467549969,
+              "VR_uncentred": 0.6632973945539056,
+              "bias_m": -0.05386631801838689,
+              "residual_p05_p50_p95_m": [
+                -0.1250897503166504,
+                -0.054761880810546865,
+                0.00982959814276123
+              ]
+            },
+            "membership": "in_sample_J1",
+            "native_squared_residual_weight": 1.8029315960912051,
+            "nominal_median_sigma_m": 0.1,
+            "native_ramp_inclusive": {
+              "n": 307,
+              "RMSE_m": 0.04126115720000482,
+              "VR_uncentred": 0.8822635360112605,
+              "bias_m": 0.008520819455472315,
+              "residual_p05_p50_p95_m": [
+                -0.05327521650000003,
+                0.00566755332,
+                0.0685404712
+              ]
+            },
+            "ramp_coefficients_cm": [
+              -1.379797101020813,
+              -3.7081713676452637,
+              -6.172780513763428
+            ],
+            "native_coefficients_at_49cm": 0
+          },
+          "straight": {
+            "kind": "published_InSAR_LOS",
+            "points": 307,
+            "raw_slip_only": {
+              "n": 307,
+              "RMSE_m": 0.09493429947179542,
+              "VR_uncentred": 0.3767325010859358,
+              "bias_m": -0.003259587892615229,
+              "residual_p05_p50_p95_m": [
+                -0.18894004235647582,
+                -0.00216233146499634,
+                0.14816025974556732
+              ]
+            },
+            "membership": "in_sample_J1",
+            "native_squared_residual_weight": 1.8029315960912051,
+            "nominal_median_sigma_m": 0.1,
+            "native_ramp_inclusive": {
+              "n": 307,
+              "RMSE_m": 0.0922977156540694,
+              "VR_uncentred": 0.4108714286631755,
+              "bias_m": -0.021122253942104232,
+              "residual_p05_p50_p95_m": [
+                -0.17583055218000002,
+                -0.019872730300000002,
+                0.12247789280999995
+              ]
+            },
+            "ramp_coefficients_cm": [
+              9.683786392211914,
+              -0.3369109630584717,
+              1.3966739177703857
+            ],
+            "native_coefficients_at_49cm": 0
+          }
+        },
+        "phase_070A": {
+          "bent": {
+            "kind": "published_InSAR_LOS",
+            "points": 486,
+            "raw_slip_only": {
+              "n": 486,
+              "RMSE_m": 0.06261516433073878,
+              "VR_uncentred": 0.4145522338580344,
+              "bias_m": 0.021458689965534787,
+              "residual_p05_p50_p95_m": [
+                -0.09196958690090179,
+                0.025988417713546756,
+                0.1040003636372757
+              ]
+            },
+            "membership": "in_sample_J1",
+            "native_squared_residual_weight": 1.1388888888888888,
+            "nominal_median_sigma_m": 0.1,
+            "native_ramp_inclusive": {
+              "n": 486,
+              "RMSE_m": 0.058772418529818564,
+              "VR_uncentred": 0.48420606745857586,
+              "bias_m": 0.01197933810413786,
+              "residual_p05_p50_p95_m": [
+                -0.086307378775,
+                0.015125240799999998,
+                0.099510838
+              ]
+            },
+            "ramp_coefficients_cm": [
+              -11.959102630615234,
+              -17.515796661376953,
+              -0.04666721075773239
+            ],
+            "native_coefficients_at_49cm": 0
+          },
+          "straight": {
+            "kind": "published_InSAR_LOS",
+            "points": 486,
+            "raw_slip_only": {
+              "n": 486,
+              "RMSE_m": 0.06402763533851931,
+              "VR_uncentred": 0.3878412952631879,
+              "bias_m": 0.019901415258751404,
+              "residual_p05_p50_p95_m": [
+                -0.08915906041751862,
+                0.027596580208740226,
+                0.09711053043308257
+              ]
+            },
+            "membership": "in_sample_J1",
+            "native_squared_residual_weight": 1.1388888888888888,
+            "nominal_median_sigma_m": 0.1,
+            "native_ramp_inclusive": {
+              "n": 486,
+              "RMSE_m": 0.06414043757869044,
+              "VR_uncentred": 0.3856824243113983,
+              "bias_m": -0.014951050697691358,
+              "residual_p05_p50_p95_m": [
+                -0.128684338775,
+                -0.005701278349999998,
+                0.074991532075
+              ]
+            },
+            "ramp_coefficients_cm": [
+              -13.323159217834473,
+              -19.347366333007812,
+              2.388401985168457
+            ],
+            "native_coefficients_at_49cm": 0
+          }
+        },
+        "range_offset_033D": {
+          "bent": {
+            "kind": "radar_range_pixel_offset_not_phase",
+            "points": 346,
+            "raw_slip_only": {
+              "n": 346,
+              "RMSE_m": 0.05091086716798885,
+              "VR_uncentred": 0.8118930536075356,
+              "bias_m": 0.008314006192535644,
+              "residual_p05_p50_p95_m": [
+                -0.08159752895474434,
+                0.014677076559066773,
+                0.08188881588935851
+              ]
+            },
+            "membership": "in_sample_J1",
+            "native_squared_residual_weight": 6.398843930635838,
+            "nominal_median_sigma_m": 0.05,
+            "native_ramp_inclusive": {
+              "n": 346,
+              "RMSE_m": 0.04735461816354525,
+              "VR_uncentred": 0.837254674717688,
+              "bias_m": 0.001796721410926589,
+              "residual_p05_p50_p95_m": [
+                -0.08935548762500001,
+                0.009370205595,
+                0.06606863399999999
+              ]
+            },
+            "ramp_coefficients_cm": [
+              -4.778336048126221,
+              2.9479336738586426,
+              1.4666798114776611
+            ],
+            "native_coefficients_at_49cm": 0
+          },
+          "straight": {
+            "kind": "radar_range_pixel_offset_not_phase",
+            "points": 346,
+            "raw_slip_only": {
+              "n": 346,
+              "RMSE_m": 0.08765295919325516,
+              "VR_uncentred": 0.44240738941577273,
+              "bias_m": 0.03345538138842339,
+              "residual_p05_p50_p95_m": [
+                -0.0813249634334445,
+                0.021208743493556975,
+                0.1769868385052681
+              ]
+            },
+            "membership": "in_sample_J1",
+            "native_squared_residual_weight": 6.398843930635838,
+            "nominal_median_sigma_m": 0.05,
+            "native_ramp_inclusive": {
+              "n": 346,
+              "RMSE_m": 0.0743405291108291,
+              "VR_uncentred": 0.5989161822797604,
+              "bias_m": -0.003310770035040464,
+              "residual_p05_p50_p95_m": [
+                -0.13194378897499998,
+                -0.0015581677999999995,
+                0.11111069512500002
+              ]
+            },
+            "ramp_coefficients_cm": [
+              -9.174505233764648,
+              2.934934139251709,
+              5.0890655517578125
+            ],
+            "native_coefficients_at_49cm": 0
+          }
+        },
+        "range_offset_070A": {
+          "bent": {
+            "kind": "radar_range_pixel_offset_not_phase",
+            "points": 716,
+            "raw_slip_only": {
+              "n": 716,
+              "RMSE_m": 0.10212888917527357,
+              "VR_uncentred": 0.3927997637551297,
+              "bias_m": 0.031334785561535815,
+              "residual_p05_p50_p95_m": [
+                -0.18595658051848413,
+                0.05860564653396606,
+                0.13476547675609588
+              ]
+            },
+            "membership": "in_sample_J1",
+            "native_squared_residual_weight": 3.0921787709497206,
+            "nominal_median_sigma_m": 0.05,
+            "native_ramp_inclusive": {
+              "n": 716,
+              "RMSE_m": 0.06201790778039801,
+              "VR_uncentred": 0.7760923472681888,
+              "bias_m": 0.0022707434019343577,
+              "residual_p05_p50_p95_m": [
+                -0.101949259,
+                -0.0016601439999999953,
+                0.10025441398525
+              ]
+            },
+            "ramp_coefficients_cm": [
+              -6.197541236877441,
+              16.299474716186523,
+              4.1749420166015625
+            ],
+            "native_coefficients_at_49cm": 0
+          },
+          "straight": {
+            "kind": "radar_range_pixel_offset_not_phase",
+            "points": 716,
+            "raw_slip_only": {
+              "n": 716,
+              "RMSE_m": 0.10283873238004179,
+              "VR_uncentred": 0.38432978333840573,
+              "bias_m": 0.02827772646575521,
+              "residual_p05_p50_p95_m": [
+                -0.1873192344892025,
+                0.05671106014728547,
+                0.13507340081214905
+              ]
+            },
+            "membership": "in_sample_J1",
+            "native_squared_residual_weight": 3.0921787709497206,
+            "nominal_median_sigma_m": 0.05,
+            "native_ramp_inclusive": {
+              "n": 716,
+              "RMSE_m": 0.06169259033828074,
+              "VR_uncentred": 0.7784352195798255,
+              "bias_m": 0.005774610365085194,
+              "residual_p05_p50_p95_m": [
+                -0.09091805150000001,
+                0.002063831850000003,
+                0.10812943751750001
+              ]
+            },
+            "ramp_coefficients_cm": [
+              -3.2020211219787598,
+              20.24410057067871,
+              3.4638710021972656
+            ],
+            "native_coefficients_at_49cm": 0
+          }
+        },
+        "range_offset_106D": {
+          "bent": {
+            "kind": "radar_range_pixel_offset_not_phase",
+            "points": 792,
+            "raw_slip_only": {
+              "n": 792,
+              "RMSE_m": 0.15693126171884067,
+              "VR_uncentred": 0.32601297194605017,
+              "bias_m": -0.14547131751159034,
+              "residual_p05_p50_p95_m": [
+                -0.23920270341539385,
+                -0.14608711732685567,
+                -0.053454385932922406
+              ]
+            },
+            "membership": "in_sample_J1",
+            "native_squared_residual_weight": 2.7954545454545454,
+            "nominal_median_sigma_m": 0.05,
+            "native_ramp_inclusive": {
+              "n": 792,
+              "RMSE_m": 0.05126621157301417,
+              "VR_uncentred": 0.9280724850429792,
+              "bias_m": 0.011378816329583331,
+              "residual_p05_p50_p95_m": [
+                -0.0685700883,
+                0.009831736550000001,
+                0.09231096102499993
+              ]
+            },
+            "ramp_coefficients_cm": [
+              -0.3635176718235016,
+              6.973414421081543,
+              -15.513422966003418
+            ],
+            "native_coefficients_at_49cm": 0
+          },
+          "straight": {
+            "kind": "radar_range_pixel_offset_not_phase",
+            "points": 792,
+            "raw_slip_only": {
+              "n": 792,
+              "RMSE_m": 0.15613730590095307,
+              "VR_uncentred": 0.33281546969407705,
+              "bias_m": -0.13929694478037974,
+              "residual_p05_p50_p95_m": [
+                -0.24625326257562635,
+                -0.13915016139984132,
+                -0.03032458564567567
+              ]
+            },
+            "membership": "in_sample_J1",
+            "native_squared_residual_weight": 2.7954545454545454,
+            "nominal_median_sigma_m": 0.05,
+            "native_ramp_inclusive": {
+              "n": 792,
+              "RMSE_m": 0.06645974323967353,
+              "VR_uncentred": 0.8791212603403435,
+              "bias_m": 0.008001616086565655,
+              "residual_p05_p50_p95_m": [
+                -0.0818019979,
+                0.003792462499999996,
+                0.1174745995099999
+              ]
+            },
+            "ramp_coefficients_cm": [
+              10.645591735839844,
+              7.687933921813965,
+              -14.599736213684082
+            ],
+            "native_coefficients_at_49cm": 0
+          }
+        },
+        "range_offset_143A": {
+          "bent": {
+            "kind": "radar_range_pixel_offset_not_phase",
+            "points": 621,
+            "raw_slip_only": {
+              "n": 621,
+              "RMSE_m": 0.14761112980359048,
+              "VR_uncentred": 0.23705044362019256,
+              "bias_m": 0.03975040094409815,
+              "residual_p05_p50_p95_m": [
+                -0.23828111454725268,
+                0.051457280750274656,
+                0.24830711093902585
+              ]
+            },
+            "membership": "in_sample_J1",
+            "native_squared_residual_weight": 3.5652173913043477,
+            "nominal_median_sigma_m": 0.05,
+            "native_ramp_inclusive": {
+              "n": 621,
+              "RMSE_m": 0.050078525588869174,
+              "VR_uncentred": 0.9121866219720272,
+              "bias_m": -0.006694379253779387,
+              "residual_p05_p50_p95_m": [
+                -0.09555499199999995,
+                0.0016677491700000007,
+                0.05707815900000002
+              ]
+            },
+            "ramp_coefficients_cm": [
+              1.5107206106185913,
+              34.76509094238281,
+              4.278348445892334
+            ],
+            "native_coefficients_at_49cm": 0
+          },
+          "straight": {
+            "kind": "radar_range_pixel_offset_not_phase",
+            "points": 621,
+            "raw_slip_only": {
+              "n": 621,
+              "RMSE_m": 0.14938720719010928,
+              "VR_uncentred": 0.2185801619463158,
+              "bias_m": 0.04497411198746346,
+              "residual_p05_p50_p95_m": [
+                -0.22027453079223636,
+                0.056619132910966874,
+                0.24874380229949955
+              ]
+            },
+            "membership": "in_sample_J1",
+            "native_squared_residual_weight": 3.5652173913043477,
+            "nominal_median_sigma_m": 0.05,
+            "native_ramp_inclusive": {
+              "n": 621,
+              "RMSE_m": 0.06258902590140192,
+              "VR_uncentred": 0.862831622615843,
+              "bias_m": -0.0027109028414782615,
+              "residual_p05_p50_p95_m": [
+                -0.09937100300000004,
+                -0.0008512030000000087,
+                0.08939523000000002
+              ]
+            },
+            "ramp_coefficients_cm": [
+              8.288100242614746,
+              40.996517181396484,
+              4.704702377319336
+            ],
+            "native_coefficients_at_49cm": 0
+          }
+        }
+      },
+      "heldout_S2": {
+        "NS": {
+          "bent": {
+            "n": 663,
+            "RMSE_m": 1.2514509393349418,
+            "VR_uncentred": 0.34828960548839816,
+            "bias_m": 1.1673982723018665,
+            "residual_p05_p50_p95_m": [
+              0.3131245113525391,
+              1.2601664355468751,
+              1.7179945440673825
+            ]
+          },
+          "straight": {
+            "n": 663,
+            "RMSE_m": 1.3070481533986436,
+            "VR_uncentred": 0.289097295613179,
+            "bias_m": 1.1324522840414435,
+            "residual_p05_p50_p95_m": [
+              -0.12257013104248039,
+              1.2508959020996093,
+              1.93243778691101
+            ]
+          }
+        },
+        "EW": {
+          "bent": {
+            "n": 663,
+            "RMSE_m": 0.826318428014038,
+            "VR_uncentred": 0.05198449160048568,
+            "bias_m": -0.6984755624593514,
+            "residual_p05_p50_p95_m": [
+              -1.3758561312103272,
+              -0.7277436392211913,
+              0.02819755955559008
+            ]
+          },
+          "straight": {
+            "n": 663,
+            "RMSE_m": 0.8191134101784189,
+            "VR_uncentred": 0.06844470730366858,
+            "bias_m": -0.6947897107639049,
+            "residual_p05_p50_p95_m": [
+              -1.3518584296337366,
+              -0.7293023680496216,
+              0.01789101655578614
+            ]
+          }
+        }
+      },
+      "P_CC_gate": {
+        "bent": {
+          "threshold": 0.5,
+          "actual_median_CC": 0.5233819872255219,
+          "passed": true,
+          "failure_is_preserved": true
+        },
+        "straight": {
+          "threshold": 0.5,
+          "actual_median_CC": 0.5818377453500757,
+          "passed": true,
+          "failure_is_preserved": true
+        }
+      },
+      "source_files_sha256": {
+        "bent": "4c72742636e9c689c6955f65fff00bdc2c18830477b2d6ccba54bd9d5e925c18",
+        "straight": "52275ec32d4f63ea00a116285e867b192b749947cdd274ee052c94faf86be8c2"
+      }
+    }
+  }
+}

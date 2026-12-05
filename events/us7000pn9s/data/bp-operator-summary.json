@@ -1,0 +1,469 @@
+{
+  "status": "completed_actual_three_array_operator_psf_group_sensitivity_HELD",
+  "event_id": "us7000pn9s",
+  "cases": {
+    "AU": {
+      "result": "/data/xincui/Aspect/handoff/three_layer_rupture_campaign_20261202/bp_regression_diagnostic/mandalay_reference_control_20261204/AU/RESULT.json",
+      "result_sha256": "d41676b1f87f85d20fdffe820be5dce2e972ac0bca38154b34697083b199c7be",
+      "records": 77,
+      "unique_site_names": 77,
+      "time_support": {
+        "demeaned": {
+          "earliest_s": 702.5512891068012,
+          "latest_s": 869.5186860572691,
+          "trace_length_s": 1250.1
+        },
+        "physical": {
+          "earliest_s": 665.3330726692316,
+          "latest_s": 900.6454989704094,
+          "trace_length_s": 1250.1
+        }
+      },
+      "quality_counts": {
+        "legacy_time_domain": 61,
+        "fixed_reference_Parseval": 56,
+        "physical_source_clock_time_domain": 84
+      },
+      "closure": {
+        "saved_beam_definition": "BMFM_zero_extended_fixed_reference_delay_stack_Parseval_energy",
+        "common_frames": 121,
+        "legacy_to_saved_relative_L2": 0.18301519043955133,
+        "reference_to_saved_relative_L2": 1.3470067298674667e-17,
+        "scope": "Exact retained observations/cache/filter consumed here. A discrepancy flags a different historical implementation, numerical boundary, or unknown execution input; it is not automatically excused."
+      },
+      "psf": [
+        {
+          "operator": "legacy_time_domain",
+          "true_latlon": [
+            22.011,
+            95.9363
+          ],
+          "peak_grid_latlon": [
+            22.011,
+            95.9363
+          ],
+          "peak_offset_km": 0.0,
+          "grid_cells_ge_half_positive_peak": 12,
+          "peak_over30km_competitor": 2.6671483002658256,
+          "scope": "Deterministic unit-amplitude .75Hz Ricker point source on actual geographic delays. Tests operator/aperture, not real source resolution or physical m/s calibration."
+        },
+        {
+          "operator": "fixed_reference_Parseval",
+          "true_latlon": [
+            22.011,
+            95.9363
+          ],
+          "peak_grid_latlon": [
+            22.011,
+            95.9363
+          ],
+          "peak_offset_km": 0.0,
+          "grid_cells_ge_half_positive_peak": 15,
+          "peak_over30km_competitor": 2.6036534011424073,
+          "scope": "Deterministic unit-amplitude .75Hz Ricker point source on actual geographic delays. Tests operator/aperture, not real source resolution or physical m/s calibration."
+        },
+        {
+          "operator": "physical_source_clock_time_domain",
+          "true_latlon": [
+            22.011,
+            95.9363
+          ],
+          "peak_grid_latlon": [
+            22.011,
+            95.9363
+          ],
+          "peak_offset_km": 0.0,
+          "grid_cells_ge_half_positive_peak": 14,
+          "peak_over30km_competitor": 2.5787120126023138,
+          "scope": "Deterministic unit-amplitude .75Hz Ricker point source on actual geographic delays. Tests operator/aperture, not real source resolution or physical m/s calibration."
+        },
+        {
+          "operator": "legacy_time_domain",
+          "true_latlon": [
+            22.011,
+            96.1363
+          ],
+          "peak_grid_latlon": [
+            22.011,
+            96.1363
+          ],
+          "peak_offset_km": 0.0,
+          "grid_cells_ge_half_positive_peak": 15,
+          "peak_over30km_competitor": 2.5501935069092414,
+          "scope": "Deterministic unit-amplitude .75Hz Ricker point source on actual geographic delays. Tests operator/aperture, not real source resolution or physical m/s calibration."
+        },
+        {
+          "operator": "fixed_reference_Parseval",
+          "true_latlon": [
+            22.011,
+            96.1363
+          ],
+          "peak_grid_latlon": [
+            22.011,
+            96.1363
+          ],
+          "peak_offset_km": 0.0,
+          "grid_cells_ge_half_positive_peak": 14,
+          "peak_over30km_competitor": 2.6044855646183476,
+          "scope": "Deterministic unit-amplitude .75Hz Ricker point source on actual geographic delays. Tests operator/aperture, not real source resolution or physical m/s calibration."
+        },
+        {
+          "operator": "physical_source_clock_time_domain",
+          "true_latlon": [
+            22.011,
+            96.1363
+          ],
+          "peak_grid_latlon": [
+            22.011,
+            96.1363
+          ],
+          "peak_offset_km": 0.0,
+          "grid_cells_ge_half_positive_peak": 17,
+          "peak_over30km_competitor": 2.495320629591667,
+          "scope": "Deterministic unit-amplitude .75Hz Ricker point source on actual geographic delays. Tests operator/aperture, not real source resolution or physical m/s calibration."
+        }
+      ],
+      "group_peak_separation": [
+        {
+          "operator": "legacy_time_domain",
+          "median_km": 10.487447991647235,
+          "p90_km": 127.10060636901261,
+          "maximum_km": 389.54966819263393,
+          "scope": "Same reference-start0..60s with each group actual gauge; neither source-clock alignment nor independent source validation is asserted."
+        },
+        {
+          "operator": "fixed_reference_Parseval",
+          "median_km": 10.467954845408546,
+          "p90_km": 137.2033086704146,
+          "maximum_km": 337.14445764577584,
+          "scope": "Same reference-start0..60s with each group actual gauge; neither source-clock alignment nor independent source validation is asserted."
+        },
+        {
+          "operator": "physical_source_clock_time_domain",
+          "median_km": 11.119492664455535,
+          "p90_km": 230.7111349770082,
+          "maximum_km": 397.6156474535738,
+          "scope": "Same reference-start0..60s with each group actual gauge; neither source-clock alignment nor independent source validation is asserted."
+        }
+      ],
+      "group_records": {
+        "0": 38,
+        "1": 39
+      },
+      "seconds": 120.03701639175415
+    },
+    "EU": {
+      "result": "/data/xincui/Aspect/handoff/three_layer_rupture_campaign_20261202/bp_regression_diagnostic/mandalay_reference_control_20261204/EU/RESULT.json",
+      "result_sha256": "9e69b2d94336727f91df9f44f3b9e3f3299d1afe3d2be020e7c045aaf14bfb39",
+      "records": 246,
+      "unique_site_names": 246,
+      "time_support": {
+        "demeaned": {
+          "earliest_s": 709.4052217909893,
+          "latest_s": 861.520802400773,
+          "trace_length_s": 1250.1
+        },
+        "physical": {
+          "earliest_s": 671.2403813710314,
+          "latest_s": 896.4476378523672,
+          "trace_length_s": 1250.1
+        }
+      },
+      "quality_counts": {
+        "legacy_time_domain": 46,
+        "fixed_reference_Parseval": 44,
+        "physical_source_clock_time_domain": 42
+      },
+      "closure": {
+        "saved_beam_definition": "BMFM_zero_extended_fixed_reference_delay_stack_Parseval_energy",
+        "common_frames": 121,
+        "legacy_to_saved_relative_L2": 0.08699972956961942,
+        "reference_to_saved_relative_L2": 1.2848029890394117e-16,
+        "scope": "Exact retained observations/cache/filter consumed here. A discrepancy flags a different historical implementation, numerical boundary, or unknown execution input; it is not automatically excused."
+      },
+      "psf": [
+        {
+          "operator": "legacy_time_domain",
+          "true_latlon": [
+            22.011,
+            95.9363
+          ],
+          "peak_grid_latlon": [
+            22.011,
+            95.9363
+          ],
+          "peak_offset_km": 0.0,
+          "grid_cells_ge_half_positive_peak": 45,
+          "peak_over30km_competitor": 1.4583161383529577,
+          "scope": "Deterministic unit-amplitude .75Hz Ricker point source on actual geographic delays. Tests operator/aperture, not real source resolution or physical m/s calibration."
+        },
+        {
+          "operator": "fixed_reference_Parseval",
+          "true_latlon": [
+            22.011,
+            95.9363
+          ],
+          "peak_grid_latlon": [
+            22.011,
+            95.9363
+          ],
+          "peak_offset_km": 0.0,
+          "grid_cells_ge_half_positive_peak": 45,
+          "peak_over30km_competitor": 1.4322362528104073,
+          "scope": "Deterministic unit-amplitude .75Hz Ricker point source on actual geographic delays. Tests operator/aperture, not real source resolution or physical m/s calibration."
+        },
+        {
+          "operator": "physical_source_clock_time_domain",
+          "true_latlon": [
+            22.011,
+            95.9363
+          ],
+          "peak_grid_latlon": [
+            22.011,
+            95.9363
+          ],
+          "peak_offset_km": 0.0,
+          "grid_cells_ge_half_positive_peak": 45,
+          "peak_over30km_competitor": 1.4582531316671954,
+          "scope": "Deterministic unit-amplitude .75Hz Ricker point source on actual geographic delays. Tests operator/aperture, not real source resolution or physical m/s calibration."
+        },
+        {
+          "operator": "legacy_time_domain",
+          "true_latlon": [
+            22.011,
+            96.1363
+          ],
+          "peak_grid_latlon": [
+            22.011,
+            96.1363
+          ],
+          "peak_offset_km": 0.0,
+          "grid_cells_ge_half_positive_peak": 45,
+          "peak_over30km_competitor": 1.4277502886513862,
+          "scope": "Deterministic unit-amplitude .75Hz Ricker point source on actual geographic delays. Tests operator/aperture, not real source resolution or physical m/s calibration."
+        },
+        {
+          "operator": "fixed_reference_Parseval",
+          "true_latlon": [
+            22.011,
+            96.1363
+          ],
+          "peak_grid_latlon": [
+            22.011,
+            96.1363
+          ],
+          "peak_offset_km": 0.0,
+          "grid_cells_ge_half_positive_peak": 45,
+          "peak_over30km_competitor": 1.432274059626224,
+          "scope": "Deterministic unit-amplitude .75Hz Ricker point source on actual geographic delays. Tests operator/aperture, not real source resolution or physical m/s calibration."
+        },
+        {
+          "operator": "physical_source_clock_time_domain",
+          "true_latlon": [
+            22.011,
+            96.1363
+          ],
+          "peak_grid_latlon": [
+            22.011,
+            96.1363
+          ],
+          "peak_offset_km": 0.0,
+          "grid_cells_ge_half_positive_peak": 47,
+          "peak_over30km_competitor": 1.4416356187231292,
+          "scope": "Deterministic unit-amplitude .75Hz Ricker point source on actual geographic delays. Tests operator/aperture, not real source resolution or physical m/s calibration."
+        }
+      ],
+      "group_peak_separation": [
+        {
+          "operator": "legacy_time_domain",
+          "median_km": 10.44817471486555,
+          "p90_km": 15.213917192494067,
+          "maximum_km": 24.542215669377835,
+          "scope": "Same reference-start0..60s with each group actual gauge; neither source-clock alignment nor independent source validation is asserted."
+        },
+        {
+          "operator": "fixed_reference_Parseval",
+          "median_km": 10.219477289676611,
+          "p90_km": 15.213917192494067,
+          "maximum_km": 15.241987953910092,
+          "scope": "Same reference-start0..60s with each group actual gauge; neither source-clock alignment nor independent source validation is asserted."
+        },
+        {
+          "operator": "physical_source_clock_time_domain",
+          "median_km": 15.18997741343897,
+          "p90_km": 566.4858487866045,
+          "maximum_km": 700.837258771511,
+          "scope": "Same reference-start0..60s with each group actual gauge; neither source-clock alignment nor independent source validation is asserted."
+        }
+      ],
+      "group_records": {
+        "0": 128,
+        "1": 118
+      },
+      "seconds": 258.50844836235046
+    },
+    "NA": {
+      "result": "/data/xincui/Aspect/handoff/three_layer_rupture_campaign_20261202/bp_regression_diagnostic/mandalay_reference_control_20261204/NA/RESULT.json",
+      "result_sha256": "dd9eff5abd63ca280132ca4698fc7b73a38b0f2534c42b7b2930c1c5b4cba3c2",
+      "records": 121,
+      "unique_site_names": 121,
+      "time_support": {
+        "demeaned": {
+          "earliest_s": 715.3502605345401,
+          "latest_s": 855.0646935329322,
+          "trace_length_s": 1250.1
+        },
+        "physical": {
+          "earliest_s": 679.7425038865947,
+          "latest_s": 887.2932987312006,
+          "trace_length_s": 1250.1
+        }
+      },
+      "quality_counts": {
+        "legacy_time_domain": 1,
+        "fixed_reference_Parseval": 0,
+        "physical_source_clock_time_domain": 9
+      },
+      "closure": {
+        "saved_beam_definition": "BMFM_zero_extended_fixed_reference_delay_stack_Parseval_energy",
+        "common_frames": 121,
+        "legacy_to_saved_relative_L2": 0.07650079075527949,
+        "reference_to_saved_relative_L2": 1.929765643396072e-17,
+        "scope": "Exact retained observations/cache/filter consumed here. A discrepancy flags a different historical implementation, numerical boundary, or unknown execution input; it is not automatically excused."
+      },
+      "psf": [
+        {
+          "operator": "legacy_time_domain",
+          "true_latlon": [
+            22.011,
+            95.9363
+          ],
+          "peak_grid_latlon": [
+            22.011,
+            95.9363
+          ],
+          "peak_offset_km": 0.0,
+          "grid_cells_ge_half_positive_peak": 96,
+          "peak_over30km_competitor": 1.224963813098747,
+          "scope": "Deterministic unit-amplitude .75Hz Ricker point source on actual geographic delays. Tests operator/aperture, not real source resolution or physical m/s calibration."
+        },
+        {
+          "operator": "fixed_reference_Parseval",
+          "true_latlon": [
+            22.011,
+            95.9363
+          ],
+          "peak_grid_latlon": [
+            22.011,
+            95.9363
+          ],
+          "peak_offset_km": 0.0,
+          "grid_cells_ge_half_positive_peak": 101,
+          "peak_over30km_competitor": 1.1947682546212768,
+          "scope": "Deterministic unit-amplitude .75Hz Ricker point source on actual geographic delays. Tests operator/aperture, not real source resolution or physical m/s calibration."
+        },
+        {
+          "operator": "physical_source_clock_time_domain",
+          "true_latlon": [
+            22.011,
+            95.9363
+          ],
+          "peak_grid_latlon": [
+            22.011,
+            95.9363
+          ],
+          "peak_offset_km": 0.0,
+          "grid_cells_ge_half_positive_peak": 98,
+          "peak_over30km_competitor": 1.2221424999221675,
+          "scope": "Deterministic unit-amplitude .75Hz Ricker point source on actual geographic delays. Tests operator/aperture, not real source resolution or physical m/s calibration."
+        },
+        {
+          "operator": "legacy_time_domain",
+          "true_latlon": [
+            22.011,
+            96.1363
+          ],
+          "peak_grid_latlon": [
+            22.011,
+            96.1363
+          ],
+          "peak_offset_km": 0.0,
+          "grid_cells_ge_half_positive_peak": 102,
+          "peak_over30km_competitor": 1.1976746794876383,
+          "scope": "Deterministic unit-amplitude .75Hz Ricker point source on actual geographic delays. Tests operator/aperture, not real source resolution or physical m/s calibration."
+        },
+        {
+          "operator": "fixed_reference_Parseval",
+          "true_latlon": [
+            22.011,
+            96.1363
+          ],
+          "peak_grid_latlon": [
+            22.011,
+            96.1363
+          ],
+          "peak_offset_km": 0.0,
+          "grid_cells_ge_half_positive_peak": 101,
+          "peak_over30km_competitor": 1.194842697063272,
+          "scope": "Deterministic unit-amplitude .75Hz Ricker point source on actual geographic delays. Tests operator/aperture, not real source resolution or physical m/s calibration."
+        },
+        {
+          "operator": "physical_source_clock_time_domain",
+          "true_latlon": [
+            22.011,
+            96.1363
+          ],
+          "peak_grid_latlon": [
+            22.011,
+            96.1363
+          ],
+          "peak_offset_km": 0.0,
+          "grid_cells_ge_half_positive_peak": 104,
+          "peak_over30km_competitor": 1.1774109203516938,
+          "scope": "Deterministic unit-amplitude .75Hz Ricker point source on actual geographic delays. Tests operator/aperture, not real source resolution or physical m/s calibration."
+        }
+      ],
+      "group_peak_separation": [
+        {
+          "operator": "legacy_time_domain",
+          "median_km": 23.56903275104205,
+          "p90_km": 279.7079972088244,
+          "maximum_km": 352.2207540089526,
+          "scope": "Same reference-start0..60s with each group actual gauge; neither source-clock alignment nor independent source validation is asserted."
+        },
+        {
+          "operator": "fixed_reference_Parseval",
+          "median_km": 15.213917192493167,
+          "p90_km": 278.1790289933289,
+          "maximum_km": 341.3304429874402,
+          "scope": "Same reference-start0..60s with each group actual gauge; neither source-clock alignment nor independent source validation is asserted."
+        },
+        {
+          "operator": "physical_source_clock_time_domain",
+          "median_km": 23.380189294021232,
+          "p90_km": 252.02076874273894,
+          "maximum_km": 456.37417358680113,
+          "scope": "Same reference-start0..60s with each group actual gauge; neither source-clock alignment nor independent source validation is asserted."
+        }
+      ],
+      "group_records": {
+        "0": 63,
+        "1": 58
+      },
+      "seconds": 93.06199741363525
+    }
+  },
+  "source_plan": "/data/xincui/Aspect/handoff/three_layer_rupture_campaign_20261202/bp_regression_diagnostic/mandalay_reference_control_20261204/PLAN.md",
+  "source_plan_sha256": "dc5e9ecfee1f36184873e8e05aa2338a57aa8d467d189d16033491f6fa65d39b",
+  "runner": "/data/xincui/Aspect/handoff/three_layer_rupture_campaign_20261202/bp_regression_diagnostic/mandalay_reference_control_20261204/run.py",
+  "runner_sha256": "2c38bf4aaa821331cdde792fb15b0d09bb526f610f1f6c19aa261975856eef1f",
+  "summary_script_sha256": "f402db13bde3fd15ba959092dc0e7d7571346595369e4e955055dd360a130833",
+  "limitations": [
+    "Spatial gates do not include a new noise calibration.",
+    "Fixed and legacy use station-demeaned delay; physical uses full delay and a different source-time convention.",
+    "Windows overlap and frames are not independent.",
+    "Point-source experiments are deterministic, idealized and do not measure real-data resolution.",
+    "Subarray reference-start comparisons with separate gauges are not common-source-clock or independent validation.",
+    "No new scientific release or new event-data admission is implied."
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "schema": "task.mandalay.straight_bend_diagnostic.prereg.v1",
+  "created_utc": "2026-12-04T23:23:49.774904+00:00",
+  "objective": "Compare bend with straight, two-segment joint kinematic models as diagnostic. Second segment strike only is changed from 172.115873 to first segment strike 178.399615 degrees; same two numerical segments and connection retained. This is not a full dip/depth/segmentation or dynamic rupture experiment.",
+  "cases": [
+    "J1_seed-7",
+    "J1_seed-29"
+  ],
+  "control": "/data/xincui/Aspect/analysis_runs/mandalay_joint_revision_v11_20261202/runs",
+  "predeclared_comparisons": [
+    "P SH Rayleigh Love per-record median CC and normalized RMSE",
+    "033D and 070A phase raw and native-ramp training residual",
+    "S2 NS and EW raw exact non-rounded saved-model forward prediction"
+  ],
+  "holdout_limit": "S2 was excluded from inversion but has been seen previously, correlated spatially with radar; no held-out far-field records in this comparison.",
+  "hard_gates": [
+    "Exactly one model-input change: second segment strike. Verify all other segments_data values exactly identical.",
+    "Same byte-hashed observation, annealing, fixed native parameter files; regenerated geometry-dependent files/GF.",
+    "Validate generated complete GF, freshness, and input non-drift.",
+    "Run native admission and preserve its existing failures; no promotion.",
+    "S2 observations never included in training; verify native track counts.",
+    "Exact non-integer saved-model GF predictions checked against native integer replay, with original no-ramp heldout data."
+  ],
+  "limitations": [
+    "Retains prior v11 model/data/weight/ramp settings and surface-trace-derived prior. No new blind far-field dataset; nonblind S2. Two seeds not confidence interval.",
+    "Previous model selected with prior S2 evidence, not a prospective blind study.",
+    "Scientific release remains false."
+  ],
+  "release": false
+}

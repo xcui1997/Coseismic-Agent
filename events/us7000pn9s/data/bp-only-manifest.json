@@ -1,0 +1,46 @@
+{
+  "status": "display_and_qc_of_existing_bp_no_new_inversion",
+  "event_id": "us7000pn9s",
+  "input_csv": "/data/xincui/Aspect/handoff/three_layer_rupture_campaign_20261202/bp_regression_diagnostic/visual/corrected_ffbp_v1/us7000pn9s/ALL_ORIGINAL_BP_FRAMES_CORRECTED.csv",
+  "input_csv_sha256": "d0dfdcd53204c0703e28135a668166c0eede309a07b5384af09a4ccacea0e7fa",
+  "input_receipt": "/data/xincui/Aspect/handoff/three_layer_rupture_campaign_20261202/bp_regression_diagnostic/visual/corrected_ffbp_v1/us7000pn9s/DISPLAY_RECEIPT.json",
+  "input_receipt_sha256": "ec9f4d92db9fef4154b39b98df97b622fa2d136dde8afc1a86fc98c76e1bb1e5",
+  "script": "/data/xincui/Aspect/analysis_runs/mandalay_bp_only_20261204/plot_bp_only.py",
+  "reproduction": "/data/xincui/coseismic-agent-v6/envs/ff-env/bin/python /data/xincui/Aspect/analysis_runs/mandalay_bp_only_20261204/plot_bp_only.py",
+  "arrays": {
+    "AU": {
+      "all_frames": 481,
+      "noise_exceedance": 404,
+      "basic_quality": 56,
+      "pass_both_gates": 56,
+      "not_pass_both_gates": 425,
+      "noise_threshold": 2.538680599518727
+    },
+    "EU": {
+      "all_frames": 481,
+      "noise_exceedance": 460,
+      "basic_quality": 44,
+      "pass_both_gates": 44,
+      "not_pass_both_gates": 437,
+      "noise_threshold": 2.4113819442897655
+    },
+    "NA": {
+      "all_frames": 481,
+      "noise_exceedance": 447,
+      "basic_quality": 0,
+      "pass_both_gates": 0,
+      "not_pass_both_gates": 481,
+      "noise_threshold": 2.1409848789236787
+    }
+  },
+  "window_seconds": 10,
+  "scan_step_seconds": 1,
+  "projection_azimuth_deg": 357.9153409190945,
+  "hypocentre_lon_lat": [
+    95.9363,
+    22.011
+  ],
+  "time_note": "native continuous peak centre; u + W/2 minus interpolated mean delay; not the raw window start",
+  "contrast_note": "positive spatial-median-subtracted contrast normalized to each array full-scan peak; not physical energy",
+  "interpretation": "Overlapping frames are not independent; passing these gates does not establish spatial resolution."
+}

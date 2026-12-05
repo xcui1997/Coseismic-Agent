@@ -1,0 +1,108 @@
+{
+  "scope": "One previously exposed W-phase held-out radial trace at an FF station; not blind validation or FF-band prediction.",
+  "station": "II.DGAR",
+  "nslc_id": "II.DGAR.00.R",
+  "selection": "primary heldout from frozen source selection, but previously exposed in source result primary_seen_audit; not a blind or independent validation",
+  "ff_station_records": [
+    {
+      "nslc": "/data/xincui/Aspect/handoff/three_layer_rupture_campaign_20261202/ff_work/round01_managed_v2/events/us7000pn9s/ff/artifacts/project/data/P/processed_II_DGAR_BHZ.sac",
+      "component": "BHZ"
+    }
+  ],
+  "prefix_comparison_relative_prediction_l2": {
+    "4000": 5.962258041030982e-08,
+    "16000": 1.580469795442424e-05
+  },
+  "numeric_convergence_passed": true,
+  "window_operator_symmetry": {
+    "status": "passed",
+    "private_actual_converter": true,
+    "include_last": true,
+    "records": [
+      {
+        "nslc_id": "II.DGAR.00.R",
+        "n": 56,
+        "taper_operator_sha256": "2ea08de9b8f77f8205818652ae9992f1b96305039176c9c9fdb36d8a4b2bfde6"
+      }
+    ]
+  },
+  "processing_freqlimits_hz": [
+    0.0011111111111111111,
+    0.0016666666666666668,
+    0.006666666666666667,
+    0.01
+  ],
+  "metrics": {
+    "cc": 0.7638059325522258,
+    "nrmse": 0.6447817711180945,
+    "normalized_L1": 0.6664549312177127,
+    "amplitude_ratio_l2": 0.7835331281231663
+  },
+  "source_parameters": {
+    "north_shift": -100000.0,
+    "east_shift": 25000.0,
+    "depth": 10000.0,
+    "duration": 100.0,
+    "time_shift": 40.0
+  },
+  "source_coefficients": [
+    -90.77986456568122,
+    82.9438347701922,
+    -590.1067939124958,
+    635.860365609519,
+    47.58115937552638
+  ],
+  "source_results_path": "/data/xincui/Aspect/handoff/three_layer_rupture_campaign_20261202/fm_t_weight_gate_runs_20261204/search/us7000pn9s/w0_cap0.25/RESULTS.json",
+  "bindings": {
+    "/data/xincui/Aspect/handoff/three_layer_rupture_campaign_20261202/data/us7000pn9s/v3/prepared/records.json": "c1ad52f1460f79fc92f0210ebeb40c0c73e04f3309519c5b4f9a93d66d63153e",
+    "/data/xincui/Aspect/handoff/three_layer_rupture_campaign_20261202/data/us7000pn9s/v3/prepared/observations.npz": "feebd63547bd6bb1efb1b2e6c199c9dbea30a0c5570c248a32094bc8eb80e70c",
+    "/data/xincui/Aspect/handoff/three_layer_rupture_campaign_20261202/data/us7000pn9s/v3/prepared/PREP.json": "be907ca05ba0ff1b1cd806f7c94586aeff646127c7b576044d90fd750805baba",
+    "/data/xincui/Aspect/handoff/three_layer_rupture_campaign_20261202/data/us7000pn9s/v3/prepared/SELECTION.json": "cd6c78feea8d6ef0fd8c8ac67d0950a96ad317d05c359620a3e2e453d88acbc0",
+    "/data/xincui/Aspect/handoff/three_layer_rupture_campaign_20261202/data/us7000pn9s/v3/prepared/MEASURED_NOISE.json": "4050f5e0bf632a6e705cd23d0c72e0978991cf4ee478691fb224b2d0483fbd26",
+    "/data/xincui/Aspect/handoff/three_layer_rupture_campaign_20261202/fm_t_weight_gate_runs_20261204/search/us7000pn9s/w0_cap0.25/RESULTS.json": "7b9e656319a0e2b52e5c47519d1faa92faf3cb80be60cfb46985f99a8b5319e5",
+    "/data/xincui/Aspect/handoff/three_layer_rupture_campaign_20261202/ff_work/round01_managed_v2/events/us7000pn9s/ff/runs_consumer_v2/NP2/B_seed-7/tele_waves.json": "4036072f40602d216153b9a425df134cc258efbd4f7e3749157717f5796c49fc",
+    "/data/xincui/Aspect/handoff/three_layer_rupture_campaign_20261202/ff_work/round01_managed_v2/events/us7000pn9s/ff/runs_consumer_v2/NP2/B_seed-7/surf_waves.json": "25ca4887c81124eb65beb5911dc65169f4dfb0b09334ec59b67f3d73db1592e4",
+    "/data/xincui/Aspect/handoff/three_layer_rupture_campaign_20261202/mandalay_layer1_audit_20261204/forward_dgar.py": "89aaac5c94af135e09815570a2205da35d54701598fca62889f7b298c4fbbfdb",
+    "/data/xincui/Aspect/handoff/three_layer_rupture_campaign_20261202/implementation/private_operator.py": "3eceeaf637398fe9337106b483cf2f208606950f5f313d05fe68ee743dcb19f3",
+    "/data/xincui/Aspect/handoff/three_layer_rupture_campaign_20261202/implementation/source_search.py": "c263e213e2d2381213405c52e2d63d093ee1baacfe25322fe55fee0b33f587a6",
+    "gf_bindings": {
+      "10000.0": {
+        "store_path": "/data/xincui/Aspect/handoff/wphase_quality_source_reanalysis_20261201/gf/depth_10km/trapezoid20/store",
+        "source_depth_convention": "QSSP numerical source.depth equals actual GF depth; fixed research convention, physical convergence unresolved.",
+        "metadata_sha256": {
+          "/data/xincui/Aspect/handoff/wphase_corrected32_campaign_20261201/gf_active/depth_10km/trapezoid20/STORE_MANIFEST.json": "2664edda3c2142a8cee6e5506d7d7a78fe6164ac0fe55b73f8dfd562792468ee",
+          "/data/xincui/Aspect/handoff/wphase_corrected32_campaign_20261201/gf_active/depth_10km/BUILD_CONTEXT.json": "0dccc02a934eb416726a131974c416cfd7d72eed56dd6d0a3d5f0fda1372d972",
+          "/data/xincui/Aspect/handoff/wphase_corrected32_campaign_20261201/gf_active/depth_10km/GF_CLOSURE.json": "cce185b2363d9008b147af568f875d962dcadf3acb387e3d88a4fa667d02f7b2",
+          "/data/xincui/Aspect/handoff/wphase_corrected32_campaign_20261201/gf_active/depth_10km/RAW_INTEGRATION_CLOSURE.json": "b1dd42ac4926b42c71ec2e805a6f963df05bb8d977ed047c9a6b9495128f9630"
+        },
+        "qssp_input_sha256": {
+          "/data/xincui/Aspect/handoff/wphase_corrected32_campaign_20261201/gf_active/depth_10km/raw/basis0/input": "9fdf2197ec45e741948d17fb1d1aea5000efc092a4e217602813508583850b20",
+          "/data/xincui/Aspect/handoff/wphase_corrected32_campaign_20261201/gf_active/depth_10km/raw/basis1/input": "47f9f85ba08414850fab864f7a0aa4d3b76b5ffe3e66c24313f1981e895ecda2",
+          "/data/xincui/Aspect/handoff/wphase_corrected32_campaign_20261201/gf_active/depth_10km/raw/basis2/input": "0609862b405b804c6d98677e94b670ccf3ddc06fef3a4d7f0f4b4346a1c273c8",
+          "/data/xincui/Aspect/handoff/wphase_corrected32_campaign_20261201/gf_active/depth_10km/raw/basis3/input": "9e945c5c6e500bd077814346e653e35af03c590c82e6fcb3e9ba821c53e31d21",
+          "/data/xincui/Aspect/handoff/wphase_corrected32_campaign_20261201/gf_active/depth_10km/velocity_basis0/input": "9842582c0b103da344a1320667c89577231632bc5ebec48843aa2a76c7bf5014",
+          "/data/xincui/Aspect/handoff/wphase_corrected32_campaign_20261201/gf_active/depth_10km/velocity_basis1/input": "45415bbd305fc3a7f2734030a000b9c14ebc60a1c219774d8b7939fbf386c6b8",
+          "/data/xincui/Aspect/handoff/wphase_corrected32_campaign_20261201/gf_active/depth_10km/velocity_basis2/input": "a8226361e84ce6309ccf515ba4bdbfa4d1ed795240fc98ade8c246bf72782479",
+          "/data/xincui/Aspect/handoff/wphase_corrected32_campaign_20261201/gf_active/depth_10km/velocity_basis3/input": "d5e458da26c5e15b4f833f2498c69c753c1bf75328d8225bb940540f05a22196"
+        },
+        "store_files_sha256": {
+          "/data/xincui/Aspect/handoff/wphase_quality_source_reanalysis_20261201/gf/depth_10km/trapezoid20/store/config": "60a0c298a559d69830d0257d3b3535455a9d01327305385fbb45ae5a3055a329",
+          "/data/xincui/Aspect/handoff/wphase_quality_source_reanalysis_20261201/gf/depth_10km/trapezoid20/store/extra/qssp": "e582cb1a31f79fb1c3c95c898ccddcf9c09ae2cde33322594c0ea88c68299164",
+          "/data/xincui/Aspect/handoff/wphase_quality_source_reanalysis_20261201/gf/depth_10km/trapezoid20/store/index": "60609d0d08d5855c2f655eac6d79f7c6424a3cf22bc9801129db6893873fd4fe",
+          "/data/xincui/Aspect/handoff/wphase_quality_source_reanalysis_20261201/gf/depth_10km/trapezoid20/store/traces": "44eb0a90a34b3d7dd13fc8d15e4b5553580c2d343bc861151a649a0176a57ab2"
+        },
+        "spectra_sha256": {
+          "/data/xincui/Aspect/handoff/wphase_quality_source_reanalysis_20261201/gf/depth_10km/raw/spectra/E_ak135_10": "d5867539719b0837bafe687724d2a8619cb0a7dc0f0117de50b94f1a0ea7dfb0",
+          "/data/xincui/Aspect/handoff/wphase_quality_source_reanalysis_20261201/gf/depth_10km/raw/spectra/F_ak135_10": "24563cda09e1d2266416172204e86ee34eadd022cc9daa690ad23212f4112549",
+          "/data/xincui/Aspect/handoff/wphase_quality_source_reanalysis_20261201/gf/depth_10km/raw/spectra/G_ak135_10": "2d3b3ec1c1252860bc71cd69ebec5a06b0222f8585940ba173f028fb3065aaf3",
+          "/data/xincui/Aspect/handoff/wphase_quality_source_reanalysis_20261201/gf/depth_10km/raw/spectra/P_ak135_10": "3f7060859d09f1de0ac2a8e2b6fa64cdd6166778d10e4959fac6087d84f85ad5",
+          "/data/xincui/Aspect/handoff/wphase_quality_source_reanalysis_20261201/gf/depth_10km/raw/spectra/Q_ak135_10": "bff97b4a0a4c555439682f74674b4b94e0e4d7d4ad65d80dae6c57c7842d6bde",
+          "/data/xincui/Aspect/handoff/wphase_quality_source_reanalysis_20261201/gf/depth_10km/raw/spectra/U_ak135_10": "219cb78c0b22297e7af3d538000f363661f9a8b65175b9290fc79400f06874a7",
+          "/data/xincui/Aspect/handoff/wphase_quality_source_reanalysis_20261201/gf/depth_10km/raw/spectra/V_ak135_10": "19f1f6725101160e4bf56d9499318c463667f4792020c0f290739797d0a28c81",
+          "/data/xincui/Aspect/handoff/wphase_quality_source_reanalysis_20261201/gf/depth_10km/raw/spectra/W_ak135_10": "e832c6959d55ba8e124a0d80d22b710c52aa30fc102fc334752730f4f780b387"
+        }
+      }
+    },
+    "arrays_sha256": "822187d912428d0cb0676ec9635184d5c896c8c67e6c9941ebd18c9b57bee3b2"
+  }
+}
