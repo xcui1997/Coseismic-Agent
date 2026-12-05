@@ -172,6 +172,27 @@
   }
   addText(mount, 'p', 'sx-review-note', data.reviewNote);
 
+  // Optional event-specific context remains part of the data-driven D panel.
+  // Older event data without these fields retain exactly the same rendering.
+  (data.contextParagraphs || []).forEach(value => addText(mount, 'p', 'sx-intro', value));
+  (data.contextFigures || []).forEach(figure => {
+    const url = safeLink(local(figure.src));
+    if (!url) return;
+    const element = node('figure', '');
+    const anchor = node('a', '');
+    anchor.href = url;
+    anchor.target = '_blank';
+    anchor.rel = 'noopener noreferrer';
+    const img = node('img', '');
+    img.src = url;
+    img.alt = local(figure.alt) || local(figure.caption);
+    img.loading = 'lazy';
+    anchor.append(img);
+    element.append(anchor);
+    addText(element, 'figcaption', '', figure.caption);
+    mount.append(element);
+  });
+
   const questions = [...(data.questions || [])].sort((a, b) => (a.rank || 999) - (b.rank || 999));
   const list = node('div', 'sx-list');
   questions.slice(0, 3).forEach((question, i) => list.append(questionCard(question, i)));

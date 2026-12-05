@@ -1,0 +1,108 @@
+{
+  "code": "A_automatic_ZR",
+  "title": "A · automatic ZR + baseline AU69/EU380/NA107",
+  "display_start_s": 0,
+  "display_end_s": 50,
+  "method": "Earliest time retaining 99% of every displayed FF model cumulative moment and 99% of the equal-active-array BP diagnostic support; round upward to 5 s. BP 10-s window width is already included by box integration, so no second padding is added.",
+  "bp_definition": "Per eligible frame: max(raw coherence / own conditional noise threshold - 1, 0) times saved localization-and-noise dual gate. Spread across its 10-s source window; normalize each active array by total area, then equal-array mean. Native overlapping windows are descriptive weights, not independent samples. NA107 has no eligible support and is explicitly unavailable, not a zero-duration measurement.",
+  "active_arrays": [
+    "AU",
+    "EU"
+  ],
+  "unavailable_arrays": [
+    "NA"
+  ],
+  "native_time_preserved": true,
+  "fitted_lag_s": 0,
+  "probability_interpretation": false,
+  "calibrated_physical_rupture_stop": false,
+  "fraction": 0.99,
+  "grid_dt_s": 0.1,
+  "bp_window_s": 10,
+  "same_time_bin_joint_sample_definition": "One paired (FF normalized moment density, BP normalized diagnostic-support density) per 1-s interval. Histogram color counts seconds, not independent events or posterior probability.",
+  "sensitivity": [
+    {
+      "fraction": 0.95,
+      "ff_quantile_s": {
+        "ZR NP1": 45.00990989193599,
+        "ZR NP2": 39.756727859997675
+      },
+      "bp_quantile_s": 19.387177298496322,
+      "joint_unrounded_s": 45.00990989193599,
+      "display_end_s": 50
+    },
+    {
+      "fraction": 0.99,
+      "ff_quantile_s": {
+        "ZR NP1": 48.4046384842497,
+        "ZR NP2": 48.015360945456514
+      },
+      "bp_quantile_s": 40.620514658393205,
+      "joint_unrounded_s": 48.4046384842497,
+      "display_end_s": 50
+    },
+    {
+      "fraction": 0.995,
+      "ff_quantile_s": {
+        "ZR NP1": 49.37874077294646,
+        "ZR NP2": 49.57838090531554
+      },
+      "bp_quantile_s": 42.855696280205926,
+      "joint_unrounded_s": 49.57838090531554,
+      "display_end_s": 50
+    }
+  ],
+  "uniform_eligible_weight_sensitivity": {
+    "bp_t99_s": 42.89087790202202,
+    "display_end_s": 50
+  },
+  "ff_fraction_at_display_end": {
+    "ZR NP1": 0.9967937330249053,
+    "ZR NP2": 0.9961886106879115
+  },
+  "bp_fraction_at_display_end": 1.0,
+  "bp_support_fraction_outside_display": 0.0,
+  "ff_moment_fraction_outside_display": {
+    "ZR NP1": 0.0032062669750947403,
+    "ZR NP2": 0.0038113893120884645
+  },
+  "arrays": {
+    "AU": {
+      "total_native_frames": 481,
+      "eligible_nonnegative_frames": 13,
+      "equal_array_weight": 0.5,
+      "t99_support_s": 21.032306781733176,
+      "last_eligible_center_s": 17.2680073232291,
+      "last_eligible_window_end_s": 22.2680073232291,
+      "after_display_all_frames": 440,
+      "after_display_eligible_frames": 0,
+      "eligible_centers_after_display_s": [],
+      "unavailable_is_not_evidence_of_cessation": false
+    },
+    "EU": {
+      "total_native_frames": 481,
+      "eligible_nonnegative_frames": 11,
+      "equal_array_weight": 0.5,
+      "t99_support_s": 42.85569628020895,
+      "last_eligible_center_s": 40.090877902021035,
+      "last_eligible_window_end_s": 45.090877902021035,
+      "after_display_all_frames": 435,
+      "after_display_eligible_frames": 0,
+      "eligible_centers_after_display_s": [],
+      "unavailable_is_not_evidence_of_cessation": false
+    },
+    "NA": {
+      "total_native_frames": 481,
+      "eligible_nonnegative_frames": 0,
+      "equal_array_weight": 0,
+      "t99_support_s": null,
+      "last_eligible_center_s": null,
+      "last_eligible_window_end_s": null,
+      "after_display_all_frames": 443,
+      "after_display_eligible_frames": 0,
+      "eligible_centers_after_display_s": [],
+      "unavailable_is_not_evidence_of_cessation": true
+    }
+  },
+  "lower_panel_ff_definition": "Panel b uses the equal, unweighted mean of displayed alternative FF density curves solely for paired-time visualization; it is not posterior model averaging. Panel c uses the pointwise minimum cumulative fraction across all displayed FF alternatives, so the 99% rule must hold for every alternative."
+}

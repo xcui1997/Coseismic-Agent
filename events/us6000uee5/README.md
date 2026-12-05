@@ -8,7 +8,7 @@
 
 The catalog Mww 7.4 Rat Islands earthquake is examined using long-period W-phase, high-frequency back-projection and two-plane finite-fault models. The retained ZR mechanism has Mw 7.367. A closer-matching ZRT alternative remains conditional; the physical fault plane and complete rupture path are unresolved.
 
-> **Progress**: Saved FM, baseline and expanded-array BP, and six native FF runs are rendered with geographic and physical waveform evidence. This revision restores the March sequence, removes FF-dependent BP clipping and separates campaign results from the earlier single-event poster branch. Scientific FF release remains HELD; no event-matched near-field joint inversion has been completed.
+> **Progress**: Saved FM, BP and six native FF runs are available. Primary BP figures now use a common BP–FF support rule to select their display duration. Scientific FF release remains HELD; no event-matched near-field joint inversion has been completed.
 
 ## Automatic far-field analysis
 
@@ -60,13 +60,13 @@ Full response removal produces velocity, followed by 10 Hz resampling, a 0.05–
 
 Noise exceedance and localization quality are separate tests. The latter requires positive contrast, an adequate peak/competitor ratio beyond 30 km and no time/spatial boundary peak. Strong coherence in NA does not resolve a stable source. Peak-dependent travel-time corrections yield irregular estimated source-window centers; they do not establish a calibrated physical stop or rupture velocity.
 
-**Why the previous view ended early.** The old synthesis map selected BP times using FF t99=48.40 s. That was an inappropriate display dependency. Separately, most late peaks fail localization even when they exceed measured noise. In source centers (50,120\] s, AU/EU/NA still contain 73/72/79 peaks, of which 71/72/79 exceed noise and none pass both gates. These are retained visibly and in the full scan; neither the sparse colored symbols nor FF t99 establishes a stop.
+**Joint display duration: 50 s.** BP support and every automatic FF model must each retain at least 99% of their cumulative quantity; the common end is rounded upward to 5 s. BP99 is 40.62 s and the FF99 envelope is 48.40 s. Both geographic and time–distance panels stop at 50 s. This is a declared display choice, not a calibrated rupture-stop estimate.
 
-![Baseline AU69 / EU380 / NA107: matching geographic and time–distance views retain every peak with estimated source-window center 0–120 s across the full ±5° search domain](figures/bp-A-baseline-geographic-time-distance-v2.png)
+![Kamchatka-style paired geographic/time–distance view, with the actual global array inset](figures/bp-A-baseline-reference-style-v3.png)
 
-*Baseline AU69 / EU380 / NA107: matching geographic and time–distance views retain every peak with estimated source-window center 0–120 s across the full ±5° search domain. Distance is WGS84 epicenter-to-peak projection onto retained ZR NP1 strike55.229°; northeast is positive. This is a candidate coordinate, not identification of the physical plane. Gray = below noise; hollow = above noise but failed localization; colored = both diagnostic gates. No FF time mask.*
+*Kamchatka-style paired geographic/time–distance view, with the actual global array inset. AU triangles, EU squares and NA diamonds share continuous source-time colors. Symbol size uses each array’s full-scan relative beam statistic; localization quality uses opacity and a fine edge. No hollow/filled-circle classification. Map and time plot contain identical peaks within the jointly selected 0–50 s window; NE-positive candidate strike55.229°.*
 
-[All baseline peaks and gate flags · CSV](data/bp-all-frames.csv) · [Executed settings and counts · JSON](data/bp-processing-summary.json) · [BP diagnostics · PDF](figures/bp-array-diagnostics.pdf) · [All 1,924 baseline/expanded frames, both clocks and coordinates](data/bp-all-frames-v2.csv) · [Complete 0–480 s native reference scan](figures/bp-full-reference-0-480-v2.pdf) · [Time, projection, selection and gate audit](data/BP_CORRECTION_SUMMARY.json)
+[All baseline peaks and gate flags · CSV](data/bp-all-frames.csv) · [Executed settings and counts · JSON](data/bp-processing-summary.json) · [All 1,924 baseline/expanded frames, both clocks and coordinates](data/bp-all-frames-v2.csv) · [Complete 0–480 s native reference scan](figures/bp-full-reference-0-480-v2.pdf) · [Time, projection, selection and gate audit](data/BP_CORRECTION_SUMMARY.json) · [Joint automatic duration decision](data/joint-duration/A_automatic_ZR_JOINT_DURATION.json)
 
 | Array | Records | Above noise | Both gates |
 | ----- | ------- | ----------- | ---------- |
@@ -90,17 +90,11 @@ Actual admitted / QC / CC1 / CC2 / CC3 / CC4 counts are AU 77/76/75/73/69/69, EU
 
 [All saved alignment counts and definitions](data/bp-alignment-summary.json) · [AU: all initial rows and eight stages](figures/bp-AU-alignment-all-steps.pdf) · [EU: all initial rows and eight stages](figures/bp-EU-alignment-all-steps.pdf) · [NA: all initial rows and eight stages](figures/bp-NA-alignment-all-steps.pdf) · [AU: record-level decisions](data/bp-alignment/AU_all_record_stage_metrics.csv) · [EU: record-level decisions](data/bp-alignment/EU_all_record_stage_metrics.csv) · [NA: record-level decisions](data/bp-alignment/NA_all_record_stage_metrics.csv)
 
-Full scan, array geography and original diagnostics
+Complete scans and original decisions
 
-![Every native reference frame is retained, including weak and rejected peaks](figures/bp-full-reference-0-480-v2.png)
+The native0–480 s reference scan and all weak or rejected peaks remain available below. Main figures apply the declared joint display interval; records outside it are preserved, not reclassified.
 
-*Every native reference frame is retained, including weak and rejected peaks. The last accepted symbol is not physical rupture cessation.*
-
-![Actually consumed array stations; NA expansion changed both membership and alignment](figures/bp-actual-array-geometry-v2.png)
-
-*Actually consumed array stations; NA expansion changed both membership and alignment.*
-
-[Archived baseline offset/power diagnostic](figures/bp-array-diagnostics.pdf)
+[All 1,924 campaign frames and both clocks](data/bp-all-frames-v2.csv) · [Archived full scan](figures/bp-full-reference-0-480-v2.pdf) · [All 653 earlier poster frames](data/bp-poster-v16-all-frames.csv)
 
 ## Finite-fault models
 
@@ -145,25 +139,55 @@ All scores are in-sample diagnostics on unchanged native time windows. CC is dem
 
 ## BP–FF synthesis
 
-The geographic BP and FF views above retain their own origins and geometry. Here low-frequency FF moment rate is compared with high-frequency BP detection on explicitly different clocks. FF t99 is a model moment annotation only. The old FF-limited BP map is superseded; no observation is dropped to make BP and FF share a duration.
+Automatic BP and FF are compared in their native coordinates on the jointly selected 0–50 s display. The selection jointly retains99% of each diagnostic distribution; it does not force waveform timing or prove physical cessation. The complete joint diagnosis appears in layer1.
 
-![Actual automatic-ZR NP1 footprint and baseline BP peaks share a declared0–120 s source-center display in both geographic and strike–distance panels](figures/automatic_ZR_BP_FF_FULL_WINDOW_SYNTHESIS.png)
+![Automatic native FF slip and baseline BP within the same joint0–50 s window; time densities are separately normalized by their own total area](figures/bp-ff-A-joint-geographic-activity-v3.png)
 
-*Actual automatic-ZR NP1 footprint and baseline BP peaks share a declared0–120 s source-center display in both geographic and strike–distance panels. All weak and rejected peaks remain visible; no FF moment quantile selects a point. Shared apparent overlap is conditional compatibility, not independent location validation.*
+*Automatic native FF slip and baseline BP within the same joint0–50 s window; time densities are separately normalized by their own total area.*
 
-![Saved automatic-ZR moment rates and all baseline BP source-center peaks through120 s](figures/ff-bp-separate-clocks-v2.png)
-
-*Saved automatic-ZR moment rates and all baseline BP source-center peaks through120 s. Separate physical quantities and scales; no time shift or fitted amplitude adjustment.*
-
-[Separate-clock comparison · PDF](figures/ff-bp-separate-clocks-v2.pdf) · [Uncut BP evidence](data/bp-all-frames-v2.csv)
+[Paired BP/FF time densities](data/joint-duration/A_automatic_ZR_joint_time_density.csv) · [All branch duration decisions](data/joint-duration/JOINT_DURATION_SUMMARY.json)
 
 ## Agent-guided revision
 
-Agent-guided review tests mechanism sensitivity, array geometry and source-dependent finite-fault alternatives. A changed result is adopted only within its demonstrated predictive and provenance limits.
+Evaluate the saved results with joint module diagnostics, published comparisons and researcher feedback.
 
-> **Status**: The latest full-source T-weight test retains the original ZR tensor. Earlier ZRT-based FF alternatives are reported separately; no new final fault plane or calibrated BP trajectory is claimed.
+> **Status**: Joint display windows:A50 s, revised 55 s, earlier poster45 s. No new inversion or scientific release.
 
 ### Layer 1: module self-check and regional context
+
+**Joint BP–FF self-check.** The same 1-s intervals pair independently area-normalized FF moment density with BP diagnostic-support density. The2-D color scale counts paired time intervals; it is not a posterior probability. A common cumulative-coverage test chooses the display end, rather than two unrelated marginal scores.
+
+**Conditional revised window: 55 s.** With NA127 replacing NA107, BP99 is 42.97 s; all four conditional ZRT FF models require up to 54.98 s. The joint99% rule therefore selects 55 s. About0.473% of the weighted BP support remains outside this window, including the 56.92 s NA peak. It remains in the complete data. A99.5% or uniform-eligible-weight check selects 60 s, so55 s is not a unique physical duration.
+
+![Conditional BP/FF joint diagnosis: common-time density, paired1-s2-D distribution and cumulative coverage](figures/B1_ZRT_NA127_JOINT_DISTRIBUTION.png)
+
+*Conditional BP/FF joint diagnosis: common-time density, paired1-s2-D distribution and cumulative coverage. The limiting FF cumulative curve is the pointwise minimum across all four displayed alternatives. Fifty-five seconds jointly covers99%; no lag is fitted.*
+
+![Revised AU69/EU380/NA127 BP, displayed only within the selected 0–55 s interval in the same reference style](figures/bp-B-na-expanded-reference-style-v3.png)
+
+*Revised AU69/EU380/NA127 BP, displayed only within the selected 0–55 s interval in the same reference style.*
+
+[Joint selection and sensitivity](data/joint-duration/JOINT_DURATION_SUMMARY.json) · [Exact 1-s paired joint data](data/joint-duration/B1_ZRT_NA127_paired_1s_joint_distribution.csv) · [Complete BP frames beyond the display](data/bp-all-frames-v2.csv)
+
+Automatic and earlier poster joint checks
+
+The automatic branch selects 50 s. The separate earlier poster source/cohort selects 45 s; its BP weights use archived basic QC and relative response because an empirical noise threshold is unavailable. These branch-specific supports are not pooled.
+
+![Automatic joint support and 50 s selection](figures/A_automatic_ZR_JOINT_DISTRIBUTION.png)
+
+*Automatic joint support and 50 s selection.*
+
+![Earlier poster joint support and 45 s selection; diagnostic basic QC, not noise significance](figures/B2_poster_M10_JOINT_DISTRIBUTION.png)
+
+*Earlier poster joint support and 45 s selection; diagnostic basic QC, not noise significance.*
+
+![Earlier poster AU83/EU438/NA584, same reference style and joint0–45 s display](figures/bp-B2-poster-reference-style-v3.png)
+
+*Earlier poster AU83/EU438/NA584, same reference style and joint0–45 s display.*
+
+[Distinct source/cohort lineage](data/version-lineage.json) · [Complete earlier poster scan](data/bp-poster-v16-all-frames.csv)
+
+W-phase component-weight and coverage checks
 
 **Data-driven T test.** Five T weights (0, 0.25, 0.5, 0.75, 1) were evaluated with source-researched physical-site folds and 300 fixed-source 10%-site-removal tests. Weight 1 slightly lowers pooled held-out Z/R L1 (0.618841 → 0.613630), but p95 rotation worsens from 12.22° to 23.21°. The combined gate therefore retains weight 0. This newer pooled score is distinct from the earlier equal-site 1.50% comparison.
 
@@ -171,15 +195,9 @@ Agent-guided review tests mechanism sensitivity, array geometry and source-depen
 
 **Regional context.** Catalog and centroid depths are different quantities. Prior Aleutian geodetic context can motivate candidate geometries, but it does not determine this earthquake’s physical plane; a point-source mechanism and spatially diffuse BP peaks cannot replace near-field fault evidence.
 
-**Executed improvement and its limit.** The expanded NA127 run has69 peaks in(50,120\] s, all above its noise threshold, with one dual-gate peak at56.92 s. The remaining late localization failures include weak relative response and competing broad peaks. Array-specific thresholds and shared alignment do not provide independent multi-direction confirmation. This campaign control must not be labelled the newest result of every prior Alaska branch.
-
 ![Figure 7](figures/fm_weight_search.png)
 
 ***Figure 7.** Saved full-source T-weight diagnostics. Left: source-researched held-out Z/R errors. Right: the 95th percentile of 300 fixed-source random site-removal rotations. These are conditional sensitivity tests, not confidence intervals. The selected weight is zero.*
-
-![Actual campaign NA107→127 experiment, with identical display axes and0–120 s source-center window](figures/bp-B-na-expansion-geographic-time-distance-v2.png)
-
-*Actual campaign NA107→127 experiment, with identical display axes and0–120 s source-center window. Dual-gate frames rise from0 to11; one lies at56.92 s. Membership and alignment both change; this is neither a pure added-station effect nor independent late-rupture confirmation.*
 
 [Five weights and selected tensor](data/fm-weight-search.json) · [Coverage, leverage and flags](data/fm-quality.json)
 
@@ -191,43 +209,27 @@ The original 107-site NA array has 459 above-noise frames but no dual-gate frame
 
 ### Layer 2: published studies and human feedback
 
-**Researcher feedback addressed in this revision.** On4 December2026 the researcher flagged missing parity with the Kamchatka/other large-event pages, shortened BP coverage and the lost nearby-swarm question. The comparison found existing evidence omitted from the page, a cross-module time mask, and incomplete branch/context handoff. The revised page restores geographic BP/FF views, actual FF waveform examples, the complete displayed BP window and the specific March–November question. This is a report/evidence correction, not a new inversion or final source-plane acceptance.
+**Earlier work and reference products.** The retained ZR mechanism differs from USGS/Quick GCMT by 26.53°/25.42°; the ZRT alternative reduces these angles to 4.71°/4.65°. However, its source-researched stability does not justify replacing ZR. The two FF planes remain unresolved. Regional papers and the agency interpretation supply comparison context, not independent confirmation of our plane.
 
-**Why the webpage also looked like a regression.** The earlier single-event poster chain used AU83/EU438/NA584 (1,105 records),0.5–1 Hz/10 s imaging and later physical-clock/prefix controls. The campaign uses AU69/EU380/NA107,0.5–2 Hz/10 s and a different noise/localization gate. The v1 page omitted the earlier chain; this was incomplete evidence handoff, not demonstrated rejection of those experiments. The restored v16 view below retains all displayed late peaks through120 s. Its basic QC is not measured noise significance. No branch is silently substituted or called superior from station count alone.
+**Researcher feedback applied.** Match the Kamchatka BP layout; use a BP–FF joint distribution to choose duration; stop primary BP plots at that duration; remove hollow/filled-circle coding. Layer1 now shows the diagnosis and sensitivity. Regional background and sequence-interaction questions are in D.
 
-**What the prior Agent experiments learned.** At fixed EU438/NA584/AU83 inputs, raising the imaging band to1–2 Hz sharpened ideal point-source responses but reduced real-data median coherent fraction in all arrays; AU station-subset sensitivity worsened. The selected result remained0.5–1 Hz/10 s with a real negative-reference prefix. Eight-direction ideal moving-source tests recovered direction, while real migration remains unresolved. Only four independent10 s pre-P noise blocks were available, so no empirical noise-pass claim is made for this branch. Its previous0–40 s view was an analysis interval, not a rupture-stop estimate.
+**Assessment.** Geographic, timing and waveform evidence are now directly comparable. The revision changes presentation and diagnostic selection; physical fault-plane choice and near-field validation remain open. FF scientific release remains HELD.
 
-**Human-guided comparison.** The earlier same-site ZRT candidate uses 77 records, has Mw 7.409 and rotations 4.71°/4.65° to USGS/Quick GCMT. The earlier equal-site common-ZR prediction gain is only 1.50%, and the later weight test above rejects full T on stability. A more similar beachball alone does not justify replacing ZR. No event-specific peer-reviewed rupture study is established in the frozen evidence used here.
+[Joint diagnosis and current revised BP](#agent-basic) · [Scientific context and questions](#scientific-exploration) · [USGS mechanism product](https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5/moment-tensor) · [Quick GCMT](https://www.globalcmt.org/quick.html)
 
-The four saved ZRT-derived FF runs cover both planes and seeds −7/−29, with scalar Mw about 7.404. Their engineering admission passes, while scientific release remains HELD. A direct check of consumed native files finds identical body/surface observation hashes and matching waveform metadata across all six runs, correcting the earlier report’s broad window-mismatch warning. Geometry, cell spacing and the moment prior still differ, so this is not a single-factor geometry or T-weight test. Seed variation is not a confidence interval.
+Conditional source and FF alternatives
 
-**Recovered scientific lead.** A March sequence west of the November source was already documented by AEC on 11 March 2026. Its largest event is the 4 March M6.4 (us7000s211 / aka2026eleqqg). It precedes the 30 November UTC M7.4 by 270.38 days, approximately nine months. The USGS March selection shown here has 47 M≥4 events; this is a stated regional query, not a swarm-membership algorithm.
-
-**Newly checked source disagreement.** For that same March M6.4, the USGS preferred origin is 52.3258°N, 176.3707°E, 10 km; the AK origin is 51.741°N, 175.829°E, 40 km. Horizontal separation is about 74.8 km; both depths are operator assigned. Epicentral distance to the frozen November origin is therefore about 81.6 or 90.9 km. These are catalogue epicentral distances, not distances between mapped ruptures.
-
-**Permitted interpretation.** Regional block rotation is a viable hypothesis to test, not a demonstrated March-to-November causal chain. The two plotted windows have different magnitude thresholds and spatial selections; intervening months are not sampled. The 1965 megathrust and the 2026 strike-slip sequence must not be treated as the same rupture system.
+Four saved ZRT FF alternatives use the same 149 native observations as the automatic controls, but source geometry and moment priors differ. Their engineering admission passes; scientific release remains HELD. A closer reference mechanism is not a demonstrated predictive improvement.
 
 ![Figure 8](figures/mechanisms-zrt.webp)
 
 ***Figure 8.** The conditional ZRT full tensor and agency references. This is an alternative, not the retained automatic result.*
 
-![Restored v16 poster branch: AU83/EU438/NA584,0](figures/bp-B2-poster-v16-geographic-time-distance-v2.png)
-
-*Restored v16 poster branch: AU83/EU438/NA584,0.5–1 Hz/10 s, original native peaks and corrected retained-physical-mean clock. The0–120 s view is independent of FF duration; all653 native reference frames remain downloadable. Hollow color denotes archived basic QC only, not an empirical noise or scientific pass. Candidate axis57.84° is NE-positive and does not select a fault plane.*
-
 ![Conditional ZRT NP1/NP2 footprints from their own saved geometry; same slip scale as the automatic map](figures/conditional_ZRT_GEOGRAPHIC_FOOTPRINTS.png)
 
 *Conditional ZRT NP1/NP2 footprints from their own saved geometry; same slip scale as the automatic map. No physical plane is selected.*
 
-![Saved catalogue context with both origin solutions for the same March M6](figures/science_swarm_map_en.png)
-
-*Saved catalogue context with both origin solutions for the same March M6.4. Teal: March M≥4 regional selection; orange: first-48-hour M≥2.5 space-time selection around November. The dashed connector marks origin disagreement, not migration. Counts and thresholds differ; no causal membership is inferred.*
-
-![UTC magnitude–time views for the two frozen windows](figures/science_swarm_timeline_en.png)
-
-*UTC magnitude–time views for the two frozen windows. The gap is not a monitored quiet interval; 270.38 days is elapsed time between the two largest marked events.*
-
-[Conditional ZRT tensor and decision](data/fm-alternative-selection.json) · [Six-run comparison · CSV](data/ff-six-runs.csv) · [Full BP scan with ZRT example · PDF](data/bp-zrt-full-scan.pdf) · [Selections, distances and time definitions](data/context_metrics.json) · [All selected catalogue events](data/context_selected_events.csv) · [Attributed pre/post sources](data/context_sources.json) · [March M6.4 complete origin-product snapshot](data/us7000s211_detail_20261204.geojson) · [Regional context map · Chinese PDF](figures/science_swarm_map_zh.pdf) · [Sequence timeline · Chinese PDF](figures/science_swarm_timeline_zh.pdf) · [Repeated current catalogue query](data/march_catalogue_reverification.json) · [Verified poster/campaign branch lineage](data/version-lineage.json) · [All653 restored poster BP frames](data/bp-poster-v16-all-frames.csv)
+[Six native FF variants](data/ff-six-runs.csv) · [Full-population fit comparison](data/ff-fit-groups.json)
 
 Alternative station fits and both FF planes
 
@@ -243,7 +245,7 @@ Alternative station fits and both FF planes
 
 Earlier poster FF: a distinct conditional experiment
 
-The earlier displayed NP1\_B60 model has Mw7.3275,153 records at54 sites and25×12 cells. Its experimental FM uses85 records at61 sites (Mw7.3245); it is not the campaign FM54/36 or FF149/52. The two FF cohorts share only39 sites. Original upstream permission was not passed and no scientific release was granted. The NE plane was displayed for directional exploration; its native waveform error is20.12% higher than the competing NP2\_B40, so it is not a uniquely preferred physical plane.
+The earlier displayed NP1\_B60 model has Mw7.3275,153 records at 54 sites and 25×12 cells. Its experimental FM uses85 records at 61 sites (Mw7.3245); it is not the campaign FM54/36 or FF149/52. The two FF cohorts share only39 sites. Original upstream permission was not passed and no scientific release was granted. The NE plane was displayed for directional exploration; its native waveform error is 20.12% higher than the competing NP2\_B40, so it is not a uniquely preferred physical plane.
 
 ![Saved earlier NP1\_B60 slip/STF, on its original scales and source clock](figures/poster-v15-NP1-B60-slip-moment-rate.png)
 
@@ -261,7 +263,17 @@ No qualified event-matched GNSS, InSAR or near-field waveform dataset was admitt
 
 ## D · Scientific exploration
 
-A specific pre-mainshock sequence has been restored to the scientific questions. Catalogue comparison and source verification are completed; relocation, stress transfer and causal tests remain proposed.
+Regional evidence motivates the following testable questions. Location comparison is completed; relocation, stress-transfer and causal tests remain proposed.
+
+The March sequence precedes the November mainshock by 270.38 days. Its47-event M≥4 regional selection and the November48-hour catalogue are shown below with different declared thresholds. The same March M6.4 has US/AK origins separated by 74.8 km, limiting a unique spatial link.
+
+![Saved catalogue context with both origin solutions for the same March M6](figures/science_swarm_map_en.png)
+
+*Saved catalogue context with both origin solutions for the same March M6.4. Teal: March M≥4 regional selection; orange: first-48-hour M≥2.5 space-time selection around November. The dashed connector marks origin disagreement, not migration. Counts and thresholds differ; no causal membership is inferred.*
+
+![UTC magnitude–time views for the two frozen windows](figures/science_swarm_timeline_en.png)
+
+*UTC magnitude–time views for the two frozen windows. The gap is not a monitored quiet interval; 270.38 days is elapsed time between the two largest marked events.*
 
 ### 1\. Do the March sequence and November M7.4 share a block boundary or interact?
 
@@ -337,6 +349,7 @@ A specific pre-mainshock sequence has been restored to the scientific questions.
 
 ### Models and data
 
+  - [Joint duration decisions](data/joint-duration/JOINT_DURATION_SUMMARY.json)
   - [Scientific presentation regression checks](data/scientific-presentation-check.json) / [Sequence context and origin uncertainty](data/context_metrics.json)
   - [Frozen agency snapshot](data/official-reference-snapshot.json) / [Primary FM and decision](data/fm-primary-selection.json)
   - [Current T-weight test](data/fm-weight-search.json) / [Current FM quality](data/fm-quality.json)
@@ -349,4 +362,4 @@ Data notes
 
 All waveforms and native models are saved calculations. Two automatic-ZR and four conditional-ZRT runs are separate variants, not six independent earthquakes. All scientific releases remain HELD. Admission pass describes provenance/engineering checks, not physical acceptance. The independent earlier Alaska Mw≈7.32 full-GF experiment uses a different cohort/source and is not the retained result here. Figures use their original physical scales unless explicitly labelled otherwise. Rendering and link checks do not establish scientific validity.
 
-Results snapshot: 2026-12-04 · Scientific presentation v2 · Event ID: us6000uee5
+Results snapshot: 2026-12-04 · Joint BP–FF duration v3 · Event ID: us6000uee5

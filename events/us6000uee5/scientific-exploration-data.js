@@ -1,8 +1,8 @@
 window.SCIENTIFIC_EXPLORATION = {
   "cutoff": "2026-11-30 03:07:41.480 UTC",
   "intro": {
-    "en": "A specific pre-mainshock sequence has been restored to the scientific questions. Catalogue comparison and source verification are completed; relocation, stress transfer and causal tests remain proposed.",
-    "zh": "恢复具体的震前序列科学问题。已完成目录对比和来源核查；重定位、应力转移及因果检验仍为待开展研究。"
+    "en": "Regional evidence motivates the following testable questions. Location comparison is completed; relocation, stress-transfer and causal tests remain proposed.",
+    "zh": "区域证据引出下列可检验问题。已完成目录位置对比；重定位、应力转移及因果检验仍待开展。"
   },
   "reviewNote": {
     "en": "Proposed · not scored",
@@ -288,5 +288,41 @@ window.SCIENTIFIC_EXPLORATION = {
   "methodNote": {
     "en": "Specific prior questions are retained unless their exclusion is documented. Catalogue retrieval is retrospective: occurrence before the mainshock does not make today’s revised products a frozen prospective prediction. March and November selections have different thresholds; intervening months were not sampled. Relocation, stress transfer, complete-rate and causal tests remain proposed.",
     "zh": "保留先前具体问题，排除时须记明理由。目录是回溯获取：事件发生于主震前，不等于今天修订产品构成冻结的前瞻预测。3月和11月筛选阈值不同，中间月份未取样；重定位、应力转移、完整发生率与因果检验仍待开展。"
-  }
+  },
+  "contextParagraphs": [
+    {
+      "en": "The March sequence precedes the November mainshock by 270.38 days. Its47-event M≥4 regional selection and the November48-hour catalogue are shown below with different declared thresholds. The same March M6.4 has US/AK origins separated by 74.8 km, limiting a unique spatial link.",
+      "zh": "3月序列比11月主震早270.38天。下图分别展示3月47条M≥4区域筛选及11月震后48小时目录，阈值不同。同一3月M6.4的US／AK震源相差74.8千米，限制了唯一空间联系。"
+    }
+  ],
+  "contextFigures": [
+    {
+      "src": {
+        "en": "figures/science_swarm_map_en.png",
+        "zh": "figures/science_swarm_map_zh.png"
+      },
+      "alt": {
+        "en": "Saved catalogue context with both origin solutions for the same March M6.4. Teal: March M≥4 regional selection; orange: first-48-hour M≥2.5 space-time selection around November. The dashed connector marks origin disagreement, not migration. Counts and thresholds differ; no causal membership is inferred.",
+        "zh": "保存目录背景及同一3月M6.4的两个震源。青色为3月M≥4区域选取，橙色为11月震后48小时M≥2.5时空选取；虚线连接表示震源分歧，并非迁移路径。计数与阈值不同，未据此判断因果成员。"
+      },
+      "caption": {
+        "en": "Saved catalogue context with both origin solutions for the same March M6.4. Teal: March M≥4 regional selection; orange: first-48-hour M≥2.5 space-time selection around November. The dashed connector marks origin disagreement, not migration. Counts and thresholds differ; no causal membership is inferred.",
+        "zh": "保存目录背景及同一3月M6.4的两个震源。青色为3月M≥4区域选取，橙色为11月震后48小时M≥2.5时空选取；虚线连接表示震源分歧，并非迁移路径。计数与阈值不同，未据此判断因果成员。"
+      }
+    },
+    {
+      "src": {
+        "en": "figures/science_swarm_timeline_en.png",
+        "zh": "figures/science_swarm_timeline_zh.png"
+      },
+      "alt": {
+        "en": "UTC magnitude–time views for the two frozen windows. The gap is not a monitored quiet interval; 270.38 days is elapsed time between the two largest marked events.",
+        "zh": "两个冻结窗口的UTC震级—时间图。两窗间隔不是已监测的静默期；270.38天仅为标注的两个最大事件的时间差。"
+      },
+      "caption": {
+        "en": "UTC magnitude–time views for the two frozen windows. The gap is not a monitored quiet interval; 270.38 days is elapsed time between the two largest marked events.",
+        "zh": "两个冻结窗口的UTC震级—时间图。两窗间隔不是已监测的静默期；270.38天仅为标注的两个最大事件的时间差。"
+      }
+    }
+  ]
 };

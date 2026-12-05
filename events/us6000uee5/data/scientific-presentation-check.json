@@ -1,304 +1,316 @@
 {
   "status": "PASS",
-  "scope": "Reporting regression and saved-evidence consistency, not scientific release",
+  "scope": "Joint display selection, native-evidence preservation and section responsibilities; not scientific release",
+  "new_inversions": 0,
+  "scientific_release": "HELD",
   "checks": [
     {
-      "name": "No BP frame selected by FF duration",
+      "name": "Complete native evidence preserved: bp-all-frames-v2.csv",
       "pass": true,
       "evidence": {
         "rows": 1924,
-        "expected": 1924
+        "sha256": "541de1ce57aeee0c9e7376303987db4b60dfd57153e2a1fcda58901d70ee0610"
       }
     },
     {
-      "name": "AU_baseline complete native reference scan",
+      "name": "North America retained by parser: bp-all-frames-v2.csv",
       "pass": true,
       "evidence": {
-        "rows": 481
+        "NA_rows": 962
       }
     },
     {
-      "name": "AU_baseline all0–120 peaks selected independent of FF",
+      "name": "Complete native evidence preserved: bp-poster-v16-all-frames.csv",
       "pass": true,
       "evidence": {
-        "selected": 114,
-        "late_after50": 73
+        "rows": 653,
+        "sha256": "e0d985fbf3e18a26ea744e8f6ee8923a74ac902ad15bced6cfb8a3b159b31e4d"
       }
     },
     {
-      "name": "AU_baseline late weak peaks retained",
+      "name": "North America retained by parser: bp-poster-v16-all-frames.csv",
       "pass": true,
       "evidence": {
-        "late": 73,
-        "noise": 71,
-        "dual": 0
+        "NA_rows": 218
       }
     },
     {
-      "name": "EU_baseline complete native reference scan",
+      "name": "A independent joint99% coverage",
       "pass": true,
       "evidence": {
-        "rows": 481
-      }
-    },
-    {
-      "name": "EU_baseline all0–120 peaks selected independent of FF",
-      "pass": true,
-      "evidence": {
-        "selected": 118,
-        "late_after50": 72
-      }
-    },
-    {
-      "name": "EU_baseline late weak peaks retained",
-      "pass": true,
-      "evidence": {
-        "late": 72,
-        "noise": 72,
-        "dual": 0
-      }
-    },
-    {
-      "name": "NA_baseline complete native reference scan",
-      "pass": true,
-      "evidence": {
-        "rows": 481
-      }
-    },
-    {
-      "name": "NA_baseline all0–120 peaks selected independent of FF",
-      "pass": true,
-      "evidence": {
-        "selected": 117,
-        "late_after50": 79
-      }
-    },
-    {
-      "name": "NA_baseline late weak peaks retained",
-      "pass": true,
-      "evidence": {
-        "late": 79,
-        "noise": 79,
-        "dual": 0
-      }
-    },
-    {
-      "name": "NA_expanded_127 complete native reference scan",
-      "pass": true,
-      "evidence": {
-        "rows": 481
-      }
-    },
-    {
-      "name": "NA_expanded_127 all0–120 peaks selected independent of FF",
-      "pass": true,
-      "evidence": {
-        "selected": 108,
-        "late_after50": 69
-      }
-    },
-    {
-      "name": "NA_expanded_127 late weak peaks retained",
-      "pass": true,
-      "evidence": {
-        "late": 69,
-        "noise": 69,
-        "dual": 1
-      }
-    },
-    {
-      "name": "Candidate-axis coordinates agree with original geography",
-      "pass": true,
-      "evidence": {
-        "azimuth_deg": 55.2291895161,
-        "positive": "NE",
-        "independent_spherical_check_max_error_km": 1.1441749458915638,
-        "tolerance_km": 2,
-        "producer": "WGS84 exact; no data reversal"
-      }
-    },
-    {
-      "name": "Declared display and scan clocks remain distinct",
-      "pass": true,
-      "evidence": {
-        "display_source_center_s": [
-          0,
-          120
-        ],
-        "full_native_reference_start_s": [
-          0,
-          480
-        ]
-      }
-    },
-    {
-      "name": "True native FF geometry validated",
-      "pass": true,
-      "evidence": {
-        "models": 4,
-        "sites": 52,
-        "unchanged_native_sources": true
-      }
-    },
-    {
-      "name": "FF source bytes unchanged",
-      "pass": true,
-      "evidence": {
-        "scientific_release": "HELD"
-      }
-    },
-    {
-      "name": "Synthesis geographic and temporal masks are identical",
-      "pass": true,
-      "evidence": {
-        "peaks": 349,
-        "source_interval_s": [
-          0,
-          120
-        ],
-        "FF_mask": false
-      }
-    },
-    {
-      "name": "Prior poster branch survives the handoff",
-      "pass": true,
-      "evidence": {
-        "frames": 653,
-        "arrays": {
-          "AU": 83,
-          "EU": 438,
-          "NA": 584
+        "end_s": 50,
+        "retained_fractions": {
+          "ff_ZR NP1_density_s-1": 0.9967937330249048,
+          "ff_ZR NP2_density_s-1": 0.9961886106879128,
+          "bp_equal_array_density_s-1": 1.000000000000003
         }
       }
     },
     {
-      "name": "Poster basic QC is not campaign significance",
+      "name": "A duration consumes BP and every FF model",
       "pass": true,
       "evidence": {
-        "independent_preP_noise_blocks": 4,
-        "physical_stop_certified": false
+        "end_s": 50,
+        "bp99_s": 40.620514658393205,
+        "ff99_s": {
+          "ZR NP1": 48.4046384842497,
+          "ZR NP2": 48.015360945456514
+        }
       }
     },
     {
-      "name": "Poster AU late peaks retained",
+      "name": "A actual paired1s joint data supplied",
       "pass": true,
       "evidence": {
-        "late_count": 73,
-        "noise_significance": "not calibrated"
+        "intervals": 600,
+        "probability": false
       }
     },
     {
-      "name": "Poster EU late peaks retained",
+      "name": "A independent method/product review",
       "pass": true,
       "evidence": {
-        "late_count": 73,
-        "noise_significance": "not calibrated"
+        "review": "JOINT_DURATION_INDEPENDENT_REVIEW.json"
       }
     },
     {
-      "name": "Poster NA late peaks retained",
+      "name": "B1 independent joint99% coverage",
       "pass": true,
       "evidence": {
-        "late_count": 77,
-        "noise_significance": "not calibrated"
+        "end_s": 55,
+        "retained_fractions": {
+          "ff_ZRT NP1 seed-7_density_s-1": 0.9946425901706796,
+          "ff_ZRT NP1 seed-29_density_s-1": 0.9901676240873565,
+          "ff_ZRT NP2 seed-7_density_s-1": 0.998244557313677,
+          "ff_ZRT NP2 seed-29_density_s-1": 0.9998059598187946,
+          "bp_equal_array_density_s-1": 0.9952674956227839
+        }
       }
     },
     {
-      "name": "en primary geographic, model, waveform and context views",
-      "pass": true,
-      "evidence": [
-        "bp-A-baseline-geographic-time-distance-v2.png",
-        "bp-B-na-expansion-geographic-time-distance-v2.png",
-        "bp-B2-poster-v16-geographic-time-distance-v2.png",
-        "automatic_ZR_GEOGRAPHIC_FOOTPRINTS.png",
-        "AUTOMATIC_ZR_TWO_PLANES_SLIP_STF.png",
-        "automatic_ZR_NP1_REPRESENTATIVE_WAVEFORMS.png",
-        "automatic_ZR_BP_FF_FULL_WINDOW_SYNTHESIS.png",
-        "ff-bp-separate-clocks-v2.png",
-        "science_swarm_map_en.png"
-      ]
-    },
-    {
-      "name": "en superseded FF-truncated map excluded",
+      "name": "B1 duration consumes BP and every FF model",
       "pass": true,
       "evidence": {
-        "excluded": [
-          "rat_bp_ff_A.webp",
-          "zrt-dual-gate-synthesis.png"
-        ]
+        "end_s": 55,
+        "bp99_s": 42.97015293969571,
+        "ff99_s": {
+          "ZRT NP1 seed-7": 53.82959106724158,
+          "ZRT NP1 seed-29": 54.98016372307053,
+          "ZRT NP2 seed-7": 52.72672176387092,
+          "ZRT NP2 seed-29": 52.10797423400657
+        }
       }
     },
     {
-      "name": "zh primary geographic, model, waveform and context views",
-      "pass": true,
-      "evidence": [
-        "bp-A-baseline-geographic-time-distance-v2.png",
-        "bp-B-na-expansion-geographic-time-distance-v2.png",
-        "bp-B2-poster-v16-geographic-time-distance-v2.png",
-        "automatic_ZR_GEOGRAPHIC_FOOTPRINTS.png",
-        "AUTOMATIC_ZR_TWO_PLANES_SLIP_STF.png",
-        "automatic_ZR_NP1_REPRESENTATIVE_WAVEFORMS.png",
-        "automatic_ZR_BP_FF_FULL_WINDOW_SYNTHESIS.png",
-        "ff-bp-separate-clocks-v2.png",
-        "science_swarm_map_en.png"
-      ]
-    },
-    {
-      "name": "zh superseded FF-truncated map excluded",
+      "name": "B1 actual paired1s joint data supplied",
       "pass": true,
       "evidence": {
-        "excluded": [
-          "rat_bp_ff_A.webp",
-          "zrt-dual-gate-synthesis.png"
-        ]
+        "intervals": 600,
+        "probability": false
       }
     },
     {
-      "name": "Recovered specific scientific questions inherited",
-      "pass": true,
-      "evidence": [
-        "march-november",
-        "catalog-origin",
-        "fault-plane",
-        "late-bp",
-        "history"
-      ]
-    },
-    {
-      "name": "Swarm question retains attributed pre/post sources",
-      "pass": true,
-      "evidence": [
-        "aleutian",
-        "AEC_March2026",
-        "AEC_Nov2026",
-        "Geist1988",
-        "USGS_March_detail"
-      ]
-    },
-    {
-      "name": "Context query has an actual current receipt",
+      "name": "B1 independent method/product review",
       "pass": true,
       "evidence": {
-        "receipt": "data/march_catalogue_reverification.json"
+        "review": "JOINT_DURATION_INDEPENDENT_REVIEW.json"
       }
     },
     {
-      "name": "Research questions remain unscored",
+      "name": "B2 independent joint99% coverage",
       "pass": true,
       "evidence": {
-        "causal_test": "not run",
-        "near_field": "not completed",
+        "end_s": 45,
+        "retained_fractions": {
+          "ff_poster NP1 B60_density_s-1": 0.9948901634019545,
+          "bp_equal_array_density_s-1": 0.9940069378029105
+        }
+      }
+    },
+    {
+      "name": "B2 duration consumes BP and every FF model",
+      "pass": true,
+      "evidence": {
+        "end_s": 45,
+        "bp99_s": 43.78686757086453,
+        "ff99_s": {
+          "poster NP1 B60": 44.431599981631905
+        }
+      }
+    },
+    {
+      "name": "B2 actual paired1s joint data supplied",
+      "pass": true,
+      "evidence": {
+        "intervals": 600,
+        "probability": false
+      }
+    },
+    {
+      "name": "B2 independent method/product review",
+      "pass": true,
+      "evidence": {
+        "review": "JOINT_DURATION_INDEPENDENT_REVIEW.json"
+      }
+    },
+    {
+      "name": "BP uses the reference layout with no circle coding",
+      "pass": true,
+      "evidence": {
+        "durations_s": {
+          "A": 50,
+          "B": 55,
+          "B2": 45
+        }
+      }
+    },
+    {
+      "name": "bp-A-baseline-reference-style-v3 map/time share joint crop and noncircular symbols",
+      "pass": true,
+      "evidence": {
+        "duration_s": 50,
+        "points": 125,
+        "symbols": {
+          "NA": "d",
+          "EU": "s",
+          "AU": "t"
+        }
+      }
+    },
+    {
+      "name": "bp-B-na-expanded-reference-style-v3 map/time share joint crop and noncircular symbols",
+      "pass": true,
+      "evidence": {
+        "duration_s": 55,
+        "points": 143,
+        "symbols": {
+          "NA": "d",
+          "EU": "s",
+          "AU": "t"
+        }
+      }
+    },
+    {
+      "name": "bp-B-na-original-control-reference-style-v3 map/time share joint crop and noncircular symbols",
+      "pass": true,
+      "evidence": {
+        "duration_s": 55,
+        "points": 43,
+        "symbols": {
+          "NA": "d",
+          "EU": "s",
+          "AU": "t"
+        }
+      }
+    },
+    {
+      "name": "bp-B2-poster-reference-style-v3 map/time share joint crop and noncircular symbols",
+      "pass": true,
+      "evidence": {
+        "duration_s": 45,
+        "points": 148,
+        "symbols": {
+          "NA": "d",
+          "EU": "s",
+          "AU": "t"
+        }
+      }
+    },
+    {
+      "name": "Joint geographic/activity views apply the same selected end",
+      "pass": true,
+      "evidence": {
+        "branches": [
+          "A",
+          "B1",
+          "B2"
+        ],
+        "physical_termination": false
+      }
+    },
+    {
+      "name": "Native FF geometry and waveforms remain bound",
+      "pass": true,
+      "evidence": {
         "scientific_release": "HELD"
       }
     },
     {
-      "name": "Prior branch audit retained: VERSION_LINEAGE.json",
+      "name": "en primary views updated",
+      "pass": true,
+      "evidence": [
+        "bp-A-baseline-reference-style-v3.png",
+        "bp-B-na-expanded-reference-style-v3.png",
+        "B1_ZRT_NA127_JOINT_DISTRIBUTION.png",
+        "bp-ff-A-joint-geographic-activity-v3.png"
+      ]
+    },
+    {
+      "name": "en previous full-range BP primary views removed",
+      "pass": true,
+      "evidence": [
+        "bp-A-baseline-geographic-time-distance-v2.png",
+        "bp-B-na-expansion-geographic-time-distance-v2.png",
+        "automatic_ZR_BP_FF_FULL_WINDOW_SYNTHESIS.png",
+        "ff-bp-separate-clocks-v2.png"
+      ]
+    },
+    {
+      "name": "zh primary views updated",
+      "pass": true,
+      "evidence": [
+        "bp-A-baseline-reference-style-v3.png",
+        "bp-B-na-expanded-reference-style-v3.png",
+        "B1_ZRT_NA127_JOINT_DISTRIBUTION.png",
+        "bp-ff-A-joint-geographic-activity-v3.png"
+      ]
+    },
+    {
+      "name": "zh previous full-range BP primary views removed",
+      "pass": true,
+      "evidence": [
+        "bp-A-baseline-geographic-time-distance-v2.png",
+        "bp-B-na-expansion-geographic-time-distance-v2.png",
+        "automatic_ZR_BP_FF_FULL_WINDOW_SYNTHESIS.png",
+        "ff-bp-separate-clocks-v2.png"
+      ]
+    },
+    {
+      "name": "Joint distribution is the module self-check primary view",
       "pass": true,
       "evidence": {
-        "sha256": "6d6f6b61ce7e44b10cbcedb131d383e51361d2b45aa9378d59162b5b2a4c22b8"
+        "primary": "B1_ZRT_NA127_JOINT_DISTRIBUTION.png"
+      }
+    },
+    {
+      "name": "B2 is concise result evaluation",
+      "pass": true,
+      "evidence": {
+        "paragraphs": 3,
+        "primary_figures": 0
+      }
+    },
+    {
+      "name": "Regional background and figures are in D",
+      "pass": true,
+      "evidence": {
+        "context_figures": 2,
+        "questions": [
+          "march-november",
+          "catalog-origin",
+          "fault-plane",
+          "late-bp",
+          "history"
+        ]
+      }
+    },
+    {
+      "name": "Scientific questions and missing near-field state retained",
+      "pass": true,
+      "evidence": {
+        "scores": "not invented",
+        "near_field": "not completed"
       }
     }
-  ],
-  "new_inversions": 0,
-  "scientific_release": "HELD"
+  ]
 }

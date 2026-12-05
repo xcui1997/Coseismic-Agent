@@ -1,0 +1,104 @@
+{
+  "code": "B2_poster_M10",
+  "title": "B2 · poster NP1 B60 + M10 AU83/EU438/NA584",
+  "display_start_s": 0,
+  "display_end_s": 45,
+  "method": "Earliest time retaining 99% of every displayed FF model cumulative moment and 99% of the equal-active-array BP diagnostic support; round upward to 5 s. BP 10-s window width is already included by box integration, so no second padding is added.",
+  "bp_definition": "Saved archive_native_basic_qc_pass times native relative_response, normalized within each original native piece as archived. No empirical pre-P noise gate is available for this poster branch; this is conditional basic-QC support only. Spread each frame across its 10-s source window; normalize active arrays by full positive-time area and use equal-array mean. No campaign noise threshold, FF source, station membership or clock is substituted.",
+  "active_arrays": [
+    "AU",
+    "EU",
+    "NA"
+  ],
+  "unavailable_arrays": [],
+  "native_time_preserved": true,
+  "fitted_lag_s": 0,
+  "probability_interpretation": false,
+  "calibrated_physical_rupture_stop": false,
+  "fraction": 0.99,
+  "grid_dt_s": 0.1,
+  "bp_window_s": 10,
+  "same_time_bin_joint_sample_definition": "One paired (FF normalized moment density, BP normalized diagnostic-support density) per 1-s interval. Histogram color counts seconds, not independent events or posterior probability.",
+  "sensitivity": [
+    {
+      "fraction": 0.95,
+      "ff_quantile_s": {
+        "poster NP1 B60": 41.402731211781855
+      },
+      "bp_quantile_s": 38.37505240188752,
+      "joint_unrounded_s": 41.402731211781855,
+      "display_end_s": 45
+    },
+    {
+      "fraction": 0.99,
+      "ff_quantile_s": {
+        "poster NP1 B60": 44.431599981631905
+      },
+      "bp_quantile_s": 43.78686757086453,
+      "joint_unrounded_s": 44.431599981631905,
+      "display_end_s": 45
+    },
+    {
+      "fraction": 0.995,
+      "ff_quantile_s": {
+        "poster NP1 B60": 45.018471763072576
+      },
+      "bp_quantile_s": 45.3437709879954,
+      "joint_unrounded_s": 45.3437709879954,
+      "display_end_s": 50
+    }
+  ],
+  "uniform_eligible_weight_sensitivity": {
+    "bp_t99_s": 45.899974071058445,
+    "display_end_s": 50
+  },
+  "ff_fraction_at_display_end": {
+    "poster NP1 B60": 0.9948901634019555
+  },
+  "bp_fraction_at_display_end": 0.9940069378029097,
+  "bp_support_fraction_outside_display": 0.005993062197090282,
+  "ff_moment_fraction_outside_display": {
+    "poster NP1 B60": 0.005109836598044537
+  },
+  "arrays": {
+    "AU": {
+      "total_native_frames": 218,
+      "eligible_nonnegative_frames": 23,
+      "equal_array_weight": 0.3333333333333333,
+      "t99_support_s": 25.066747157942704,
+      "last_eligible_center_s": 22.622944105036147,
+      "last_eligible_window_end_s": 27.622944105036147,
+      "after_display_all_frames": 139,
+      "after_display_eligible_frames": 0,
+      "eligible_centers_after_display_s": [],
+      "unavailable_is_not_evidence_of_cessation": false
+    },
+    "EU": {
+      "total_native_frames": 217,
+      "eligible_nonnegative_frames": 32,
+      "equal_array_weight": 0.3333333333333333,
+      "t99_support_s": 42.308934129522044,
+      "last_eligible_center_s": 42.490651539685416,
+      "last_eligible_window_end_s": 47.490651539685416,
+      "after_display_all_frames": 142,
+      "after_display_eligible_frames": 0,
+      "eligible_centers_after_display_s": [],
+      "unavailable_is_not_evidence_of_cessation": false
+    },
+    "NA": {
+      "total_native_frames": 218,
+      "eligible_nonnegative_frames": 38,
+      "equal_array_weight": 0.3333333333333333,
+      "t99_support_s": 45.50537284848065,
+      "last_eligible_center_s": 45.38612964085272,
+      "last_eligible_window_end_s": 50.38612964085272,
+      "after_display_all_frames": 145,
+      "after_display_eligible_frames": 1,
+      "eligible_centers_after_display_s": [
+        45.38612964085272
+      ],
+      "unavailable_is_not_evidence_of_cessation": false
+    }
+  },
+  "lower_panel_ff_definition": "Panel b uses the equal, unweighted mean of displayed alternative FF density curves solely for paired-time visualization; it is not posterior model averaging. Panel c uses the pointwise minimum cumulative fraction across all displayed FF alternatives, so the 99% rule must hold for every alternative."
+}
