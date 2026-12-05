@@ -1,0 +1,71 @@
+{
+  "status": "PASS",
+  "event_id": "us7000pn9s",
+  "source_csv": "bp-peaks.csv",
+  "source_sha256": "d0dfdcd53204c0703e28135a668166c0eede309a07b5384af09a4ccacea0e7fa",
+  "displayed_csv": "bp-displayed-peaks.csv",
+  "displayed_sha256": "5fcc9daa444ee7b3ff426e7e8a528509de98d38e6040146f4103bef725638604",
+  "origin_lon_lat": [
+    95.9363,
+    22.011
+  ],
+  "axis_azimuth_deg_clockwise_from_north": 357.9153409190945,
+  "axis_positive": "north-northwest",
+  "projection_formula": "east=(lon-lon0)*111.2*cos(lat0); north=(lat-lat0)*111.2; d=east*sin(az)+north*cos(az), degrees converted to radians",
+  "synthetic_endpoint_checks_km": {
+    "epicentre": 0.0,
+    "one_degree_north": 111.12640442551097,
+    "one_degree_south": -111.12640442551097
+  },
+  "plotted_longitude_latitude_range": {
+    "longitude": [
+      93.82634976248876,
+      98.2963580608699
+    ],
+    "latitude": [
+      18.380943149847326,
+      23.34270778763909
+    ]
+  },
+  "plotted_along_strike_km_range": [
+    -401.4491108204045,
+    150.07129628298682
+  ],
+  "map_extent_lon_lat": [
+    93.5,
+    98.65,
+    18,
+    23.8
+  ],
+  "time_limits_s": [
+    0.0,
+    120.0
+  ],
+  "distance_limits_km": [
+    -450,
+    200
+  ],
+  "counts": {
+    "NA": {
+      "noise_exceeding": 125,
+      "noise_and_spatial": 0
+    },
+    "EU": {
+      "noise_exceeding": 130,
+      "noise_and_spatial": 44
+    },
+    "AU": {
+      "noise_exceeding": 101,
+      "noise_and_spatial": 56
+    }
+  },
+  "station_record_counts": {
+    "NA": 121,
+    "EU": 246,
+    "AU": 77
+  },
+  "color": "viridis, 0 s purple to 120 s yellow; raw native source_center_s",
+  "quality_encoding": "saturated: both gates; transparent: noise only; array shapes NA circle, EU triangle, AU square",
+  "orientation_assessment": "Old standalone bp_only and automatic_integrated plotted original longitude/latitude north-up and used the same north-positive 357.915-degree distance axis. No geographic reversal established. A different chosen positive strike direction is a sign convention, not a coordinate flip.",
+  "limitations": "native source-clock gauge is uncalibrated; 0\u2013120 s is a display window and not a rupture duration; 10 s windows overlap by 9 s; noise and quality gates do not establish resolution."
+}

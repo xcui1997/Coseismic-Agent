@@ -95,8 +95,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "断层弯折是否影响传播和浅部滑动分配？"
       },
       "finding": {
-        "en": "The later joint experiment uses a two-segment trace-based prior; its longer slip support is conditional on that geometry and is not a direct measurement of rupture length.",
-        "zh": "较晚的联合试验使用由迹线构造的双段几何先验；较长的滑动支持范围受该几何条件约束，并非破裂长度的直接测量。"
+        "en": "In the completed straight–bend diagnostic, the straight geometry improves P-wave training correlations but worsens 033D radar training and the previously seen S2 north–south prediction for both seeds. C reports the comparison; these mixed results do not establish a causal effect on rupture.",
+        "zh": "已完成的直线—弯折诊断中，直线几何在两个种子下均提高 P 波训练相关，但 033D 雷达训练拟合及已见 S2 南北向预测变差。C 给出具体比较；这些混合结果不能证明对破裂传播的因果影响。"
       },
       "approach": {
         "en": "Compare continuous and segmented geometries at matched resolution and with common observations.",

@@ -1,0 +1,20 @@
+name: Event report format
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  check-changed-event-reports:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Check format gate tests
+        run: python3 -m unittest discover -s scripts -p 'test_check_event_reports.py'
+      - name: Check changed reports
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha || github.event.before }}
+          HEAD_SHA: ${{ github.sha }}
+        run: python3 scripts/check_event_reports.py --changed "$BASE_SHA" "$HEAD_SHA"
