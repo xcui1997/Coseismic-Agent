@@ -1,0 +1,1485 @@
+{
+ "event_id": "us6000t7zp",
+ "method": "NNXS fix 2026-12-06: old (published, single > 50-column segment, green_tele TDEL overflow) vs new (connected <= 50-column segments)\nfor every rerun job. usage: summarize_nnxs.py us6000t7zp|us60007idc\nOld metrics are recomputed from the published run directories with the SAME code as the new ones (event 31: replay_lib.metrics as in\nrecheck/downdip summaries; event 10: cand_20261206/implementation/evaluate_cand.py definitions incl. its response stage map for SH/P), so\nold-vs-new differences are only the runs, not the metric code. Writes <event folder>/nnxs_fix_20261206/NNXS_FIX_RESULTS.json.",
+ "guard": {
+  "path": "<project>/handoff/three_layer_rupture_campaign_20261202/implementation/ff_nnxs_split.py",
+  "sha256": "0e8ba6101469cef0469e7bb457b3282028058ffe4f745e8243d1a69ad4f230f1"
+ },
+ "self_test": "<project>/handoff/codex_event_campaign_20261205/runs/us6000t7zp_claude/nnxs_fix_20261206/self_test/NNXS_SELF_TEST.json",
+ "policy": "W69 native replay (data files byte-identical to src), installed SH-fixed green_tele via shared GF cache (ff_shared_gf), installed run_modelling, replay plane policy (slip x2, step 51, 250 it, min dur 180 s, seed -7 unless stated), plane files without the guard byte-identical to the published run (precheck), guarded plane passes installed verify_native_geometry(surface=True); diagnostic (native admission not re-run), as the published 12-06 runs.",
+ "runs": {
+  "XG_NP1": {
+   "purpose": "NNXS-fixed rerun of recheck XG_NP1 (58x7, 3.125 km/s)",
+   "ref": "<project>/handoff/codex_event_campaign_20261205/runs/us6000t7zp_claude/recheck_20261206/runs/XG_NP1",
+   "new_dir": "<project>/handoff/codex_event_campaign_20261205/runs/us6000t7zp_claude/nnxs_fix_20261206/runs/XG_NP1",
+   "seed": -7,
+   "nnxs_plan": {
+    "schema": "coseismic.ff_nnxs_split.v1",
+    "reason": "green_tele NNXS=50",
+    "original_columns": 58,
+    "original_hyp_stk": 15,
+    "sizes": [
+     29,
+     29
+    ],
+    "offsets": [
+     0,
+     29
+    ],
+    "dip_subfaults": 7
+   },
+   "geometry_echo": "pass",
+   "comparison": {
+    "objective": {
+     "old": 0.175391957,
+     "new": 0.174106166,
+     "diff": -0.0012857909999999806,
+     "rel_change": -0.007330957599155933
+    },
+    "avg_misfit": {
+     "old": 0.15302734039446494,
+     "new": 0.15263190004775387,
+     "diff": -0.0003954403467110734
+    },
+    "P_cc": {
+     "old": 0.7712069034935878,
+     "new": 0.806377623908127,
+     "diff": 0.03517072041453917
+    },
+    "SH_cc": {
+     "old": 0.7937563179431241,
+     "new": 0.7328446048097864,
+     "diff": -0.06091171313333765
+    },
+    "Mw": {
+     "old": 7.571594027061165,
+     "new": 7.571199104329832,
+     "diff": -0.00039492273133312494
+    },
+    "peak_slip_m": {
+     "old": 3.43276886,
+     "new": 3.06662933,
+     "diff": -0.3661395299999999
+    },
+    "centroid_lat": {
+     "old": 10.43484016664906,
+     "new": 10.443605088607779,
+     "diff": 0.008764921958718475
+    },
+    "centroid_lon": {
+     "old": -67.79611036308056,
+     "new": -67.7617713519927,
+     "diff": 0.034339011087851645
+    },
+    "centroid_depth_km": {
+     "old": 15.521683078462965,
+     "new": 14.249635196672322,
+     "diff": -1.2720478817906429
+    },
+    "centroid_along_strike_km_from_hyp": {
+     "old": 84.97945010830394,
+     "new": 88.80741839545908,
+     "diff": 3.8279682871551444
+    },
+    "t95_s": {
+     "old": 162.8549296224355,
+     "new": 164.89586850958727,
+     "diff": 2.040938887151782
+    },
+    "main_pulse_end_s": {
+     "old": 86.4,
+     "new": 88.77,
+     "diff": 2.3699999999999903
+    },
+    "syn_SH_over_P": {
+     "old": 10.394060838922552,
+     "new": 9.977403541604726,
+     "diff": -0.4166572973178262
+    },
+    "obs_SH_over_P": {
+     "old": 10.886043131178761,
+     "new": 10.886043131178761,
+     "diff": 0.0
+    },
+    "P_syn_over_obs": {
+     "old": 0.558448939878027,
+     "new": 0.5517226613139621,
+     "diff": -0.006726278564064936
+    },
+    "SH_syn_over_obs": {
+     "old": 0.6195000304289238,
+     "new": 0.6259057638277875,
+     "diff": 0.006405733398863744
+    },
+    "centroid_shift_km": 3.8794170029506785
+   },
+   "old_solution_sha256": "4fc3784a47496decab4778921b2ca253b476c1646ab37fa7e75ec1e59baaebcf",
+   "new_solution_sha256": "abd85a8617951636ccf9ff5882565d5379628a02ea0f2663fc57d01253159c06",
+   "old_edges": {
+    "strike_start_col": 0.007400341652621243,
+    "strike_end_col": 0.003722305760235777,
+    "down_dip_row": 0.1080291997711008,
+    "up_dip_row": 0.1406325052449619
+   },
+   "new_edges": {
+    "strike_start_col": 0.009580971168031863,
+    "strike_end_col": 0.01235173211304696,
+    "down_dip_row": 0.0848867215508697,
+    "up_dip_row": 0.17438337779236018
+   },
+   "old_W26": [
+    "down_dip_row",
+    "up_dip_row"
+   ],
+   "new_W26": [
+    "up_dip_row"
+   ]
+  },
+  "XG6_NP1": {
+   "purpose": "NNXS-fixed rerun of recheck XG6_NP1 (58x7, 6.0 km/s)",
+   "ref": "<project>/handoff/codex_event_campaign_20261205/runs/us6000t7zp_claude/recheck_20261206/runs/XG6_NP1",
+   "new_dir": "<project>/handoff/codex_event_campaign_20261205/runs/us6000t7zp_claude/nnxs_fix_20261206/runs/XG6_NP1",
+   "seed": -7,
+   "nnxs_plan": {
+    "schema": "coseismic.ff_nnxs_split.v1",
+    "reason": "green_tele NNXS=50",
+    "original_columns": 58,
+    "original_hyp_stk": 15,
+    "sizes": [
+     29,
+     29
+    ],
+    "offsets": [
+     0,
+     29
+    ],
+    "dip_subfaults": 7
+   },
+   "geometry_echo": "pass",
+   "comparison": {
+    "objective": {
+     "old": 0.178613946,
+     "new": 0.173055455,
+     "diff": -0.005558490999999999,
+     "rel_change": -0.031120139969361624
+    },
+    "avg_misfit": {
+     "old": 0.15329676646890905,
+     "new": 0.15224667814471068,
+     "diff": -0.0010500883241983672
+    },
+    "P_cc": {
+     "old": 0.8331753963518025,
+     "new": 0.8397155235530722,
+     "diff": 0.00654012720126973
+    },
+    "SH_cc": {
+     "old": 0.7568111944267089,
+     "new": 0.768631170247205,
+     "diff": 0.011819975820496098
+    },
+    "Mw": {
+     "old": 7.568800326482997,
+     "new": 7.5712507547412935,
+     "diff": 0.0024504282582968884
+    },
+    "peak_slip_m": {
+     "old": 2.77651093,
+     "new": 3.28424805,
+     "diff": 0.5077371199999998
+    },
+    "centroid_lat": {
+     "old": 10.435069125329575,
+     "new": 10.446596995820421,
+     "diff": 0.011527870490846581
+    },
+    "centroid_lon": {
+     "old": -67.81709614346619,
+     "new": -67.74679239362031,
+     "diff": 0.07030374984587695
+    },
+    "centroid_depth_km": {
+     "old": 14.858551268718669,
+     "new": 13.910212066193871,
+     "diff": -0.9483392025247976
+    },
+    "centroid_along_strike_km_from_hyp": {
+     "old": 82.70314900629674,
+     "new": 90.4717014875514,
+     "diff": 7.768552481254659
+    },
+    "t95_s": {
+     "old": 89.02092980793756,
+     "new": 146.88547247110054,
+     "diff": 57.86454266316298
+    },
+    "main_pulse_end_s": {
+     "old": 86.97,
+     "new": 85.85000000000001,
+     "diff": -1.1199999999999903
+    },
+    "syn_SH_over_P": {
+     "old": 10.396524884480026,
+     "new": 10.689908916474057,
+     "diff": 0.2933840319940302
+    },
+    "obs_SH_over_P": {
+     "old": 10.886043131178761,
+     "new": 10.886043131178761,
+     "diff": 0.0
+    },
+    "P_syn_over_obs": {
+     "old": 0.5921092796642451,
+     "new": 0.587676176267549,
+     "diff": -0.004433103396696114
+    },
+    "SH_syn_over_obs": {
+     "old": 0.648658817699647,
+     "new": 0.6485625733816488,
+     "diff": -9.624431799815092e-05
+    },
+    "centroid_shift_km": 7.793909158545608
+   },
+   "old_solution_sha256": "f8530e336797242fa7128096e9ac2fd99ba1ffef779a888eef0ecd6505ad66c9",
+   "new_solution_sha256": "02f2cabfc0bfce7ed45f0cfb3d950c767344cd2eeb79863539325a54631c32b5",
+   "old_edges": {
+    "strike_start_col": 0.00812035711761147,
+    "strike_end_col": 0.0015531890576621432,
+    "down_dip_row": 0.09358605882996422,
+    "up_dip_row": 0.16024490255178103
+   },
+   "new_edges": {
+    "strike_start_col": 0.007598077456086873,
+    "strike_end_col": 0.009934118419436165,
+    "down_dip_row": 0.059015748804718715,
+    "up_dip_row": 0.1665826582751711
+   },
+   "old_W26": [
+    "up_dip_row"
+   ],
+   "new_W26": [
+    "up_dip_row"
+   ]
+  },
+  "DD_NP1": {
+   "purpose": "NNXS-fixed rerun of down-dip DD_NP1 (58x10, 3.125 km/s)",
+   "ref": "<project>/handoff/codex_event_campaign_20261205/runs/us6000t7zp_claude/downdip_20261206/runs/DD_NP1",
+   "new_dir": "<project>/handoff/codex_event_campaign_20261205/runs/us6000t7zp_claude/nnxs_fix_20261206/runs/DD_NP1",
+   "seed": -7,
+   "nnxs_plan": {
+    "schema": "coseismic.ff_nnxs_split.v1",
+    "reason": "green_tele NNXS=50",
+    "original_columns": 58,
+    "original_hyp_stk": 15,
+    "sizes": [
+     29,
+     29
+    ],
+    "offsets": [
+     0,
+     29
+    ],
+    "dip_subfaults": 10
+   },
+   "geometry_echo": "pass",
+   "comparison": {
+    "objective": {
+     "old": 0.180623487,
+     "new": 0.173863798,
+     "diff": -0.006759688999999985,
+     "rel_change": -0.03742419721971144
+    },
+    "avg_misfit": {
+     "old": 0.15552843944377343,
+     "new": 0.15333867130612464,
+     "diff": -0.00218976813764879
+    },
+    "P_cc": {
+     "old": 0.8249149291786539,
+     "new": 0.795051877158292,
+     "diff": -0.02986305202036199
+    },
+    "SH_cc": {
+     "old": 0.7665605205654233,
+     "new": 0.7888707705111607,
+     "diff": 0.02231024994573738
+    },
+    "Mw": {
+     "old": 7.570348135195823,
+     "new": 7.571899678115994,
+     "diff": 0.0015515429201711228
+    },
+    "peak_slip_m": {
+     "old": 3.23498199,
+     "new": 3.8529092400000002,
+     "diff": 0.6179272500000002
+    },
+    "centroid_lat": {
+     "old": 10.425820269069389,
+     "new": 10.43678266133861,
+     "diff": 0.0109623922692208
+    },
+    "centroid_lon": {
+     "old": -67.8330028760042,
+     "new": -67.7907938306857,
+     "diff": 0.04220904531850067
+    },
+    "centroid_depth_km": {
+     "old": 16.78288115166299,
+     "new": 15.171618476773904,
+     "diff": -1.6112626748890868
+    },
+    "centroid_along_strike_km_from_hyp": {
+     "old": 80.85955932674077,
+     "new": 85.57071396520892,
+     "diff": 4.711154638468159
+    },
+    "t95_s": {
+     "old": 153.14990727907613,
+     "new": 165.3651184614357,
+     "diff": 12.215211182359582
+    },
+    "main_pulse_end_s": {
+     "old": 87.73,
+     "new": 86.9,
+     "diff": -0.8299999999999983
+    },
+    "syn_SH_over_P": {
+     "old": 10.038557589264261,
+     "new": 10.5663811382693,
+     "diff": 0.5278235490050385
+    },
+    "obs_SH_over_P": {
+     "old": 10.886043131178761,
+     "new": 10.886043131178761,
+     "diff": 0.0
+    },
+    "P_syn_over_obs": {
+     "old": 0.556073776609513,
+     "new": 0.5630921439608579,
+     "diff": 0.0070183673513449785
+    },
+    "SH_syn_over_obs": {
+     "old": 0.6195614821426495,
+     "new": 0.6231552931722092,
+     "diff": 0.0035938110295596903
+    },
+    "centroid_shift_km": 4.773969167066329
+   },
+   "old_solution_sha256": "e8771a0ef7a00dc6d500f49c7a520617f41337f8157020d393fe442834676302",
+   "new_solution_sha256": "07e0f26c95475d9b5b86d258a99fa60e8d24de611c63d0f56f5ff4cccea0f693",
+   "old_edges": {
+    "strike_start_col": 0.011783190589226484,
+    "strike_end_col": 0.01590114656060019,
+    "down_dip_row": 0.032729586241147884,
+    "up_dip_row": 0.14169391857979163
+   },
+   "new_edges": {
+    "strike_start_col": 0.006491371239355895,
+    "strike_end_col": 0.018806914672632284,
+    "down_dip_row": 0.02425212020543982,
+    "up_dip_row": 0.15710191744071686
+   },
+   "old_W26": [
+    "up_dip_row"
+   ],
+   "new_W26": [
+    "up_dip_row"
+   ]
+  },
+  "DD6_NP1": {
+   "purpose": "NNXS-fixed rerun of down-dip DD6_NP1 (58x10, 6.0 km/s)",
+   "ref": "<project>/handoff/codex_event_campaign_20261205/runs/us6000t7zp_claude/downdip_20261206/runs/DD6_NP1",
+   "new_dir": "<project>/handoff/codex_event_campaign_20261205/runs/us6000t7zp_claude/nnxs_fix_20261206/runs/DD6_NP1",
+   "seed": -7,
+   "nnxs_plan": {
+    "schema": "coseismic.ff_nnxs_split.v1",
+    "reason": "green_tele NNXS=50",
+    "original_columns": 58,
+    "original_hyp_stk": 15,
+    "sizes": [
+     29,
+     29
+    ],
+    "offsets": [
+     0,
+     29
+    ],
+    "dip_subfaults": 10
+   },
+   "geometry_echo": "pass",
+   "comparison": {
+    "objective": {
+     "old": 0.182309881,
+     "new": 0.175869271,
+     "diff": -0.006440610000000013,
+     "rel_change": -0.03532781637875137
+    },
+    "avg_misfit": {
+     "old": 0.1543836476542664,
+     "new": 0.1557873455340939,
+     "diff": 0.001403697879827498
+    },
+    "P_cc": {
+     "old": 0.8334573392261915,
+     "new": 0.8274296139406399,
+     "diff": -0.006027725285551622
+    },
+    "SH_cc": {
+     "old": 0.7971028048997136,
+     "new": 0.7236975664063725,
+     "diff": -0.07340523849334113
+    },
+    "Mw": {
+     "old": 7.5711430959407515,
+     "new": 7.567484632152484,
+     "diff": -0.0036584637882679516
+    },
+    "peak_slip_m": {
+     "old": 2.8739642300000003,
+     "new": 2.5251963799999997,
+     "diff": -0.34876785000000066
+    },
+    "centroid_lat": {
+     "old": 10.429791799963033,
+     "new": 10.433414882954605,
+     "diff": 0.003623082991571991
+    },
+    "centroid_lon": {
+     "old": -67.80766390816866,
+     "new": -67.81478189147303,
+     "diff": -0.007117983304368636
+    },
+    "centroid_depth_km": {
+     "old": 16.489400460846262,
+     "new": 15.348469813599744,
+     "diff": -1.1409306472465186
+    },
+    "centroid_along_strike_km_from_hyp": {
+     "old": 83.66133609978817,
+     "new": 82.92318479183706,
+     "diff": -0.7381513079511137
+    },
+    "t95_s": {
+     "old": 153.92813941074675,
+     "new": 84.89453437415972,
+     "diff": -69.03360503658703
+    },
+    "main_pulse_end_s": {
+     "old": 88.83,
+     "new": 89.92,
+     "diff": 1.0900000000000034
+    },
+    "syn_SH_over_P": {
+     "old": 10.853172101250962,
+     "new": 10.490991535200076,
+     "diff": -0.36218056605088655
+    },
+    "obs_SH_over_P": {
+     "old": 10.886043131178761,
+     "new": 10.886043131178761,
+     "diff": 0.0
+    },
+    "P_syn_over_obs": {
+     "old": 0.5766168110583432,
+     "new": 0.5819910624802787,
+     "diff": 0.005374251421935483
+    },
+    "SH_syn_over_obs": {
+     "old": 0.6500282133046233,
+     "new": 0.6413103976744514,
+     "diff": -0.008717815630171932
+    },
+    "centroid_shift_km": 0.8764424206024304
+   },
+   "old_solution_sha256": "016bba04d9b374a170304c7a161100884057ea3e096265bf0661a4d0fafc5c86",
+   "new_solution_sha256": "001ed2a40245b8336c66a725879da18f0609a298a86c68e3424263fb7b4a3b83",
+   "old_edges": {
+    "strike_start_col": 0.01012908598792807,
+    "strike_end_col": 0.0020198028664242494,
+    "down_dip_row": 0.031624979492982576,
+    "up_dip_row": 0.13905995446032252
+   },
+   "new_edges": {
+    "strike_start_col": 0.012987329175095937,
+    "strike_end_col": 0.0022067268889971368,
+    "down_dip_row": 0.02321212202547846,
+    "up_dip_row": 0.15232626250838865
+   },
+   "old_W26": [
+    "up_dip_row"
+   ],
+   "new_W26": [
+    "up_dip_row"
+   ]
+  },
+  "XG_NP2": {
+   "purpose": "NNXS-fixed rerun of recheck XG_NP2 (58x7, 3.125 km/s)",
+   "ref": "<project>/handoff/codex_event_campaign_20261205/runs/us6000t7zp_claude/recheck_20261206/runs/XG_NP2",
+   "new_dir": "<project>/handoff/codex_event_campaign_20261205/runs/us6000t7zp_claude/nnxs_fix_20261206/runs/XG_NP2",
+   "seed": -7,
+   "nnxs_plan": {
+    "schema": "coseismic.ff_nnxs_split.v1",
+    "reason": "green_tele NNXS=50",
+    "original_columns": 58,
+    "original_hyp_stk": 15,
+    "sizes": [
+     29,
+     29
+    ],
+    "offsets": [
+     0,
+     29
+    ],
+    "dip_subfaults": 7
+   },
+   "geometry_echo": "pass",
+   "comparison": {
+    "objective": {
+     "old": 0.195613459,
+     "new": 0.190874934,
+     "diff": -0.0047385249999999934,
+     "rel_change": -0.024223921115775544
+    },
+    "avg_misfit": {
+     "old": 0.1770203444989267,
+     "new": 0.17709674816970195,
+     "diff": 7.640367077524357e-05
+    },
+    "P_cc": {
+     "old": 0.5794579616717892,
+     "new": 0.6371558414759098,
+     "diff": 0.057697879804120555
+    },
+    "SH_cc": {
+     "old": 0.6807415448267444,
+     "new": 0.7458560360773949,
+     "diff": 0.0651144912506505
+    },
+    "Mw": {
+     "old": 7.571496942168197,
+     "new": 7.572172836598527,
+     "diff": 0.0006758944303300041
+    },
+    "peak_slip_m": {
+     "old": 4.32264679,
+     "new": 3.92962769,
+     "diff": -0.3930191000000005
+    },
+    "centroid_lat": {
+     "old": 9.990399471841744,
+     "new": 9.93800517152344,
+     "diff": -0.05239430031830494
+    },
+    "centroid_lon": {
+     "old": -68.53667438340428,
+     "new": -68.53221539299933,
+     "diff": 0.004458990404941687
+    },
+    "centroid_depth_km": {
+     "old": 16.251539746857055,
+     "new": 15.32659660067255,
+     "diff": -0.9249431461845052
+    },
+    "centroid_along_strike_km_from_hyp": {
+     "old": 43.985722982498416,
+     "new": 49.82749016912324,
+     "diff": 5.841767186624821
+    },
+    "t95_s": {
+     "old": 162.4140767646978,
+     "new": 158.07369270076282,
+     "diff": -4.340384063934977
+    },
+    "main_pulse_end_s": {
+     "old": 80.4,
+     "new": 63.730000000000004,
+     "diff": -16.67
+    },
+    "syn_SH_over_P": {
+     "old": 15.365317014507774,
+     "new": 14.165075727377445,
+     "diff": -1.2002412871303285
+    },
+    "obs_SH_over_P": {
+     "old": 10.886043131178761,
+     "new": 10.886043131178761,
+     "diff": 0.0
+    },
+    "P_syn_over_obs": {
+     "old": 0.5073278324771386,
+     "new": 0.49567018534341667,
+     "diff": -0.011657647133721971
+    },
+    "SH_syn_over_obs": {
+     "old": 0.7203593810942955,
+     "new": 0.7447484614775943,
+     "diff": 0.02438908038329879
+    },
+    "centroid_shift_km": 5.846148689797104
+   },
+   "old_solution_sha256": "d9b84465b82514d1e8eaa77c4df46d2112a7a97aba872e2a950f3616303b549e",
+   "new_solution_sha256": "fb6681861209ee52b444a15686948d2964094e03bd72e396dbc5b0d088b49388",
+   "old_edges": {
+    "strike_start_col": 0.025269836538882106,
+    "strike_end_col": 0.006976485941389963,
+    "down_dip_row": 0.07391351686809382,
+    "up_dip_row": 0.10758874676874304
+   },
+   "new_edges": {
+    "strike_start_col": 0.02228233431458871,
+    "strike_end_col": 0.01251064116512503,
+    "down_dip_row": 0.06271058880717795,
+    "up_dip_row": 0.1231024827492439
+   },
+   "old_W26": [],
+   "new_W26": []
+  },
+  "XG6_NP2": {
+   "purpose": "NNXS-fixed rerun of recheck XG6_NP2 (58x7, 6.0 km/s)",
+   "ref": "<project>/handoff/codex_event_campaign_20261205/runs/us6000t7zp_claude/recheck_20261206/runs/XG6_NP2",
+   "new_dir": "<project>/handoff/codex_event_campaign_20261205/runs/us6000t7zp_claude/nnxs_fix_20261206/runs/XG6_NP2",
+   "seed": -7,
+   "nnxs_plan": {
+    "schema": "coseismic.ff_nnxs_split.v1",
+    "reason": "green_tele NNXS=50",
+    "original_columns": 58,
+    "original_hyp_stk": 15,
+    "sizes": [
+     29,
+     29
+    ],
+    "offsets": [
+     0,
+     29
+    ],
+    "dip_subfaults": 7
+   },
+   "geometry_echo": "pass",
+   "comparison": {
+    "objective": {
+     "old": 0.196577519,
+     "new": 0.193712607,
+     "diff": -0.0028649119999999972,
+     "rel_change": -0.014573955427731272
+    },
+    "avg_misfit": {
+     "old": 0.17577776351159743,
+     "new": 0.17714947864569972,
+     "diff": 0.0013717151341022804
+    },
+    "P_cc": {
+     "old": 0.5473200969886185,
+     "new": 0.6114609978999704,
+     "diff": 0.06414090091135194
+    },
+    "SH_cc": {
+     "old": 0.7150440400607008,
+     "new": 0.7035546542112091,
+     "diff": -0.011489385849491662
+    },
+    "Mw": {
+     "old": 7.571309959016734,
+     "new": 7.571468992386006,
+     "diff": 0.00015903336927181044
+    },
+    "peak_slip_m": {
+     "old": 3.81932678,
+     "new": 3.48852814,
+     "diff": -0.3307986399999998
+    },
+    "centroid_lat": {
+     "old": 9.935475237168856,
+     "new": 9.900050763672867,
+     "diff": -0.035424473495988096
+    },
+    "centroid_lon": {
+     "old": -68.53132935937644,
+     "new": -68.52987093841475,
+     "diff": 0.0014584209616970156
+    },
+    "centroid_depth_km": {
+     "old": 14.62793634790106,
+     "new": 15.564653096154547,
+     "diff": 0.9367167482534882
+    },
+    "centroid_along_strike_km_from_hyp": {
+     "old": 50.11428970822693,
+     "new": 54.05270199472748,
+     "diff": 3.938412286500551
+    },
+    "t95_s": {
+     "old": 168.3412836216571,
+     "new": 158.9911662367667,
+     "diff": -9.35011738489041
+    },
+    "main_pulse_end_s": {
+     "old": 85.21000000000001,
+     "new": 80.83,
+     "diff": -4.38000000000001
+    },
+    "syn_SH_over_P": {
+     "old": 14.39742222703235,
+     "new": 13.994025320285942,
+     "diff": -0.4033969067464085
+    },
+    "obs_SH_over_P": {
+     "old": 10.886043131178761,
+     "new": 10.886043131178761,
+     "diff": 0.0
+    },
+    "P_syn_over_obs": {
+     "old": 0.5026411504925121,
+     "new": 0.4947396205678164,
+     "diff": -0.007901529924695727
+    },
+    "SH_syn_over_obs": {
+     "old": 0.7230782972814755,
+     "new": 0.7586986609434448,
+     "diff": 0.0356203636619693
+    },
+    "centroid_shift_km": 3.942084594254991
+   },
+   "old_solution_sha256": "8410e71371c9816516618a40144e6ae3299ed2a22481ad1486b932a6bd495515",
+   "new_solution_sha256": "76e7a8a29f0a1b3d3463ffd5908016d0ed1ce52ee39148394bebe3a6f8ca705e",
+   "old_edges": {
+    "strike_start_col": 0.027758899513784525,
+    "strike_end_col": 0.013962367150568538,
+    "down_dip_row": 0.049586906398421775,
+    "up_dip_row": 0.1339798484459973
+   },
+   "new_edges": {
+    "strike_start_col": 0.02644883030536804,
+    "strike_end_col": 0.023225063222496577,
+    "down_dip_row": 0.06604244491925698,
+    "up_dip_row": 0.1237203706802149
+   },
+   "old_W26": [],
+   "new_W26": []
+  },
+  "DD_NP2": {
+   "purpose": "NNXS-fixed rerun of down-dip DD_NP2 (58x10, 3.125 km/s)",
+   "ref": "<project>/handoff/codex_event_campaign_20261205/runs/us6000t7zp_claude/downdip_20261206/runs/DD_NP2",
+   "new_dir": "<project>/handoff/codex_event_campaign_20261205/runs/us6000t7zp_claude/nnxs_fix_20261206/runs/DD_NP2",
+   "seed": -7,
+   "nnxs_plan": {
+    "schema": "coseismic.ff_nnxs_split.v1",
+    "reason": "green_tele NNXS=50",
+    "original_columns": 58,
+    "original_hyp_stk": 15,
+    "sizes": [
+     29,
+     29
+    ],
+    "offsets": [
+     0,
+     29
+    ],
+    "dip_subfaults": 10
+   },
+   "geometry_echo": "pass",
+   "comparison": {
+    "objective": {
+     "old": 0.201359972,
+     "new": 0.199505895,
+     "diff": -0.0018540770000000095,
+     "rel_change": -0.00920777342976592
+    },
+    "avg_misfit": {
+     "old": 0.17774466707177788,
+     "new": 0.17676021591220298,
+     "diff": -0.0009844511595749061
+    },
+    "P_cc": {
+     "old": 0.5908988104757367,
+     "new": 0.5748215284872122,
+     "diff": -0.016077281988524428
+    },
+    "SH_cc": {
+     "old": 0.6821482939715403,
+     "new": 0.7546077587387424,
+     "diff": 0.07245946476720211
+    },
+    "Mw": {
+     "old": 7.571908255423692,
+     "new": 7.571500976256926,
+     "diff": -0.0004072791667653064
+    },
+    "peak_slip_m": {
+     "old": 4.36214966,
+     "new": 3.42136536,
+     "diff": -0.9407843000000002
+    },
+    "centroid_lat": {
+     "old": 9.96647951854579,
+     "new": 9.981260783255605,
+     "diff": 0.014781264709814224
+    },
+    "centroid_lon": {
+     "old": -68.53836499983518,
+     "new": -68.53593488226726,
+     "diff": 0.0024301175679255493
+    },
+    "centroid_depth_km": {
+     "old": 19.60216799959206,
+     "new": 16.114089668283334,
+     "diff": -3.4880783313087242
+    },
+    "centroid_along_strike_km_from_hyp": {
+     "old": 46.62543727543386,
+     "new": 45.004482779028976,
+     "diff": -1.6209544964048845
+    },
+    "t95_s": {
+     "old": 166.5878580739757,
+     "new": 160.92883312780228,
+     "diff": -5.6590249461734174
+    },
+    "main_pulse_end_s": {
+     "old": 78.26,
+     "new": 64.45,
+     "diff": -13.810000000000002
+    },
+    "syn_SH_over_P": {
+     "old": 14.298118830046802,
+     "new": 15.23965614664403,
+     "diff": 0.9415373165972287
+    },
+    "obs_SH_over_P": {
+     "old": 10.886043131178761,
+     "new": 10.886043131178761,
+     "diff": 0.0
+    },
+    "P_syn_over_obs": {
+     "old": 0.5080183486514245,
+     "new": 0.47315583296969105,
+     "diff": -0.03486251568173343
+    },
+    "SH_syn_over_obs": {
+     "old": 0.7047751810811232,
+     "new": 0.7750602898638741,
+     "diff": 0.07028510878275085
+    },
+    "centroid_shift_km": 1.664935631625859
+   },
+   "old_solution_sha256": "2f6b340e91fe9cd4ae465236328948f8008d807351fab561097170a11ec15cd8",
+   "new_solution_sha256": "b84693632e6315e9d25f43e7e75f02a09e45c002e24e47f743fc19a4925ef2a4",
+   "old_edges": {
+    "strike_start_col": 0.030828169103697445,
+    "strike_end_col": 0.04787957286606256,
+    "down_dip_row": 0.036997508550863686,
+    "up_dip_row": 0.10741379346387936
+   },
+   "new_edges": {
+    "strike_start_col": 0.02761395495782691,
+    "strike_end_col": 0.001713465991935999,
+    "down_dip_row": 0.0212683613489967,
+    "up_dip_row": 0.14698930997154952
+   },
+   "old_W26": [],
+   "new_W26": []
+  },
+  "DD6_NP2": {
+   "purpose": "NNXS-fixed rerun of down-dip DD6_NP2 (58x10, 6.0 km/s)",
+   "ref": "<project>/handoff/codex_event_campaign_20261205/runs/us6000t7zp_claude/downdip_20261206/runs/DD6_NP2",
+   "new_dir": "<project>/handoff/codex_event_campaign_20261205/runs/us6000t7zp_claude/nnxs_fix_20261206/runs/DD6_NP2",
+   "seed": -7,
+   "nnxs_plan": {
+    "schema": "coseismic.ff_nnxs_split.v1",
+    "reason": "green_tele NNXS=50",
+    "original_columns": 58,
+    "original_hyp_stk": 15,
+    "sizes": [
+     29,
+     29
+    ],
+    "offsets": [
+     0,
+     29
+    ],
+    "dip_subfaults": 10
+   },
+   "geometry_echo": "pass",
+   "comparison": {
+    "objective": {
+     "old": 0.197827935,
+     "new": 0.199466988,
+     "diff": 0.0016390530000000014,
+     "rel_change": 0.008285245458382818
+    },
+    "avg_misfit": {
+     "old": 0.17784175097188834,
+     "new": 0.17851390555550867,
+     "diff": 0.0006721545836203269
+    },
+    "P_cc": {
+     "old": 0.6358500440745289,
+     "new": 0.6208727355758978,
+     "diff": -0.014977308498631103
+    },
+    "SH_cc": {
+     "old": 0.723781755656863,
+     "new": 0.7275040981612032,
+     "diff": 0.003722342504340226
+    },
+    "Mw": {
+     "old": 7.571149878475897,
+     "new": 7.571283274796043,
+     "diff": 0.00013339632014641722
+    },
+    "peak_slip_m": {
+     "old": 3.51761261,
+     "new": 3.44005402,
+     "diff": -0.0775585900000002
+    },
+    "centroid_lat": {
+     "old": 9.892792936086263,
+     "new": 9.969367093774988,
+     "diff": 0.07657415768872511
+    },
+    "centroid_lon": {
+     "old": -68.53341734976351,
+     "new": -68.53724056934323,
+     "diff": -0.003823219579714987
+    },
+    "centroid_depth_km": {
+     "old": 19.668921849868916,
+     "new": 18.245934227884074,
+     "diff": -1.4229876219848414
+    },
+    "centroid_along_strike_km_from_hyp": {
+     "old": 54.8313206691222,
+     "new": 46.31365492568168,
+     "diff": -8.517665743440517
+    },
+    "t95_s": {
+     "old": 163.9821021440308,
+     "new": 158.68955556029897,
+     "diff": -5.29254658373182
+    },
+    "main_pulse_end_s": {
+     "old": 61.690000000000005,
+     "new": 65.85,
+     "diff": 4.1599999999999895
+    },
+    "syn_SH_over_P": {
+     "old": 14.118128754118029,
+     "new": 13.984556867779782,
+     "diff": -0.13357188633824713
+    },
+    "obs_SH_over_P": {
+     "old": 10.886043131178761,
+     "new": 10.886043131178761,
+     "diff": 0.0
+    },
+    "P_syn_over_obs": {
+     "old": 0.48823933926760604,
+     "new": 0.4977010819147293,
+     "diff": 0.009461742647123239
+    },
+    "SH_syn_over_obs": {
+     "old": 0.6888318806198083,
+     "new": 0.7191243036066488,
+     "diff": 0.03029242298684054
+    },
+    "centroid_shift_km": 8.52457348699233
+   },
+   "old_solution_sha256": "7b2f13b09a4e20e2755f5fbc5ff594fd144e14e6be0f658b9156a1691afb7b24",
+   "new_solution_sha256": "ca1d8f715da488c27117fc4d8c14a68a75aa212ecb65ca1f519d4a4da8ea80d0",
+   "old_edges": {
+    "strike_start_col": 0.02433735086239541,
+    "strike_end_col": 0.026378607524401073,
+    "down_dip_row": 0.053447578048595484,
+    "up_dip_row": 0.10547969554604518
+   },
+   "new_edges": {
+    "strike_start_col": 0.035956573027575156,
+    "strike_end_col": 0.026447864546473954,
+    "down_dip_row": 0.03166654863405294,
+    "up_dip_row": 0.11698631114052305
+   },
+   "old_W26": [],
+   "new_W26": []
+  },
+  "XG_NP1_s11": {
+   "purpose": "seed replica (paired with the doublet regularization-fixed reruns)",
+   "ref": "<project>/handoff/codex_event_campaign_20261205/runs/us6000t7zp_claude/recheck_20261206/runs/XG_NP1",
+   "new_dir": "<project>/handoff/codex_event_campaign_20261205/runs/us6000t7zp_claude/nnxs_fix_20261206/runs/XG_NP1_s11",
+   "seed": -11,
+   "nnxs_plan": {
+    "schema": "coseismic.ff_nnxs_split.v1",
+    "reason": "green_tele NNXS=50",
+    "original_columns": 58,
+    "original_hyp_stk": 15,
+    "sizes": [
+     29,
+     29
+    ],
+    "offsets": [
+     0,
+     29
+    ],
+    "dip_subfaults": 7
+   },
+   "geometry_echo": "pass",
+   "comparison": {
+    "objective": {
+     "old": 0.175391957,
+     "new": 0.174658149,
+     "diff": -0.0007338079999999747,
+     "rel_change": -0.0041838178474738995
+    },
+    "avg_misfit": {
+     "old": 0.15302734039446494,
+     "new": 0.15127325633415092,
+     "diff": -0.0017540840603140206
+    },
+    "P_cc": {
+     "old": 0.7712069034935878,
+     "new": 0.7928075660014189,
+     "diff": 0.021600662507831103
+    },
+    "SH_cc": {
+     "old": 0.7937563179431241,
+     "new": 0.7675950961874984,
+     "diff": -0.02616122175562563
+    },
+    "Mw": {
+     "old": 7.571594027061165,
+     "new": 7.571645329655326,
+     "diff": 5.130259416130656e-05
+    },
+    "peak_slip_m": {
+     "old": 3.43276886,
+     "new": 4.25953583,
+     "diff": 0.82676697
+    },
+    "centroid_lat": {
+     "old": 10.43484016664906,
+     "new": 10.438047657650573,
+     "diff": 0.003207491001512963
+    },
+    "centroid_lon": {
+     "old": -67.79611036308056,
+     "new": -67.80345782528624,
+     "diff": -0.007347462205686384
+    },
+    "centroid_depth_km": {
+     "old": 15.521683078462965,
+     "new": 14.481187624937377,
+     "diff": -1.0404954535255886
+    },
+    "centroid_along_strike_km_from_hyp": {
+     "old": 84.97945010830394,
+     "new": 84.21113869330281,
+     "diff": -0.7683114150011221
+    },
+    "t95_s": {
+     "old": 162.8549296224355,
+     "new": 168.6626681922308,
+     "diff": 5.807738569795305
+    },
+    "main_pulse_end_s": {
+     "old": 86.4,
+     "new": 87.22,
+     "diff": 0.8199999999999932
+    },
+    "syn_SH_over_P": {
+     "old": 10.394060838922552,
+     "new": 10.270299671285484,
+     "diff": -0.12376116763706868
+    },
+    "obs_SH_over_P": {
+     "old": 10.886043131178761,
+     "new": 10.886043131178761,
+     "diff": 0.0
+    },
+    "P_syn_over_obs": {
+     "old": 0.558448939878027,
+     "new": 0.5642521726015184,
+     "diff": 0.005803232723491369
+    },
+    "SH_syn_over_obs": {
+     "old": 0.6195000304289238,
+     "new": 0.6156972574903508,
+     "diff": -0.003802772938573007
+    },
+    "centroid_shift_km": 0.8790503005433874
+   },
+   "old_solution_sha256": "4fc3784a47496decab4778921b2ca253b476c1646ab37fa7e75ec1e59baaebcf",
+   "new_solution_sha256": "902f0cf8afd0cf10d29d702b2b00ebdd98af8965a7598fc7125cad17af8617bd",
+   "old_edges": {
+    "strike_start_col": 0.007400341652621243,
+    "strike_end_col": 0.003722305760235777,
+    "down_dip_row": 0.1080291997711008,
+    "up_dip_row": 0.1406325052449619
+   },
+   "new_edges": {
+    "strike_start_col": 0.014370762980795515,
+    "strike_end_col": 0.012327868714801182,
+    "down_dip_row": 0.08033888272190819,
+    "up_dip_row": 0.15491223823620276
+   },
+   "old_W26": [
+    "down_dip_row",
+    "up_dip_row"
+   ],
+   "new_W26": [
+    "up_dip_row"
+   ]
+  },
+  "XG_NP1_s3": {
+   "purpose": "seed replica (paired with the doublet regularization-fixed reruns)",
+   "ref": "<project>/handoff/codex_event_campaign_20261205/runs/us6000t7zp_claude/recheck_20261206/runs/XG_NP1",
+   "new_dir": "<project>/handoff/codex_event_campaign_20261205/runs/us6000t7zp_claude/nnxs_fix_20261206/runs/XG_NP1_s3",
+   "seed": -3,
+   "nnxs_plan": {
+    "schema": "coseismic.ff_nnxs_split.v1",
+    "reason": "green_tele NNXS=50",
+    "original_columns": 58,
+    "original_hyp_stk": 15,
+    "sizes": [
+     29,
+     29
+    ],
+    "offsets": [
+     0,
+     29
+    ],
+    "dip_subfaults": 7
+   },
+   "geometry_echo": "pass",
+   "comparison": {
+    "objective": {
+     "old": 0.175391957,
+     "new": 0.176107213,
+     "diff": 0.0007152560000000252,
+     "rel_change": 0.004078043327836437
+    },
+    "avg_misfit": {
+     "old": 0.15302734039446494,
+     "new": 0.15687797282620602,
+     "diff": 0.00385063243174108
+    },
+    "P_cc": {
+     "old": 0.7712069034935878,
+     "new": 0.8156545258635577,
+     "diff": 0.04444762236996991
+    },
+    "SH_cc": {
+     "old": 0.7937563179431241,
+     "new": 0.777791155971656,
+     "diff": -0.015965161971468023
+    },
+    "Mw": {
+     "old": 7.571594027061165,
+     "new": 7.568788887218269,
+     "diff": -0.0028051398428958763
+    },
+    "peak_slip_m": {
+     "old": 3.43276886,
+     "new": 3.13407562,
+     "diff": -0.29869323999999997
+    },
+    "centroid_lat": {
+     "old": 10.43484016664906,
+     "new": 10.429897098218104,
+     "diff": -0.0049430684309559325
+    },
+    "centroid_lon": {
+     "old": -67.79611036308056,
+     "new": -67.8453526209695,
+     "diff": -0.04924225788894887
+    },
+    "centroid_depth_km": {
+     "old": 15.521683078462965,
+     "new": 15.374758049532383,
+     "diff": -0.1469250289305819
+    },
+    "centroid_along_strike_km_from_hyp": {
+     "old": 84.97945010830394,
+     "new": 79.5600273038272,
+     "diff": -5.4194228044767385
+    },
+    "t95_s": {
+     "old": 162.8549296224355,
+     "new": 85.7899063175061,
+     "diff": -77.0650233049294
+    },
+    "main_pulse_end_s": {
+     "old": 86.4,
+     "new": 91.36,
+     "diff": 4.959999999999994
+    },
+    "syn_SH_over_P": {
+     "old": 10.394060838922552,
+     "new": 10.55708322729694,
+     "diff": 0.16302238837438843
+    },
+    "obs_SH_over_P": {
+     "old": 10.886043131178761,
+     "new": 10.886043131178761,
+     "diff": 0.0
+    },
+    "P_syn_over_obs": {
+     "old": 0.558448939878027,
+     "new": 0.5633029123880899,
+     "diff": 0.0048539725100629205
+    },
+    "SH_syn_over_obs": {
+     "old": 0.6195000304289238,
+     "new": 0.6278427055727975,
+     "diff": 0.008342675143873768
+    },
+    "centroid_shift_km": 5.412671765041081
+   },
+   "old_solution_sha256": "4fc3784a47496decab4778921b2ca253b476c1646ab37fa7e75ec1e59baaebcf",
+   "new_solution_sha256": "4d58bd50a21bd81c9916de3d44c73be6b7244c69f338b19bf8878588030406d3",
+   "old_edges": {
+    "strike_start_col": 0.007400341652621243,
+    "strike_end_col": 0.003722305760235777,
+    "down_dip_row": 0.1080291997711008,
+    "up_dip_row": 0.1406325052449619
+   },
+   "new_edges": {
+    "strike_start_col": 0.010989609473284053,
+    "strike_end_col": 0.009376918072631446,
+    "down_dip_row": 0.0892581083045168,
+    "up_dip_row": 0.13696006701943392
+   },
+   "old_W26": [
+    "down_dip_row",
+    "up_dip_row"
+   ],
+   "new_W26": [
+    "up_dip_row"
+   ]
+  }
+ },
+ "R1": {
+  "XG": {
+   "published_pct": 11.53,
+   "old_recomputed": {
+    "margin_pct": 11.529321153534998,
+    "lower_plane": "NP1"
+   },
+   "new": {
+    "margin_pct": 9.631346428017942,
+    "lower_plane": "NP1"
+   },
+   "sign_unchanged": true,
+   "above_5pct_new": true
+  },
+  "XG6": {
+   "published_pct": 10.06,
+   "old_recomputed": {
+    "margin_pct": 10.057206283321243,
+    "lower_plane": "NP1"
+   },
+   "new": {
+    "margin_pct": 11.936723982494522,
+    "lower_plane": "NP1"
+   },
+   "sign_unchanged": true,
+   "above_5pct_new": true
+  },
+  "DD": {
+   "published_pct": 11.48,
+   "old_recomputed": {
+    "margin_pct": 11.480503086511668,
+    "lower_plane": "NP1"
+   },
+   "new": {
+    "margin_pct": 14.748381948955224,
+    "lower_plane": "NP1"
+   },
+   "sign_unchanged": true,
+   "above_5pct_new": true
+  },
+  "DD6": {
+   "published_pct": 8.51,
+   "old_recomputed": {
+    "margin_pct": 8.511910552999595,
+    "lower_plane": "NP1"
+   },
+   "new": {
+    "margin_pct": 13.417760172554544,
+    "lower_plane": "NP1"
+   },
+   "sign_unchanged": true,
+   "above_5pct_new": true
+  },
+  "mixed_DDNP1_vs_XGNP2": {
+   "old": {
+    "margin_pct": 8.29901595244919,
+    "lower_plane": "NP1"
+   },
+   "new": {
+    "margin_pct": 9.78417370130151,
+    "lower_plane": "NP1"
+   }
+  },
+  "mixed_DD6NP1_vs_XG6NP2": {
+   "old": {
+    "margin_pct": 7.826036593156461,
+    "lower_plane": "NP1"
+   },
+   "new": {
+    "margin_pct": 10.145795168503323,
+    "lower_plane": "NP1"
+   }
+  }
+ },
+ "downdip_adoption_rule_3pct": {
+  "DD_NP1_vs_XG_NP1": {
+   "old_rel_change": 0.029827650534739243,
+   "new_rel_change": -0.0013920701694160149,
+   "adopted_new": false,
+   "new_bottom_row_XG": 0.0848867215508697,
+   "new_bottom_row_DD": 0.02425212020543982
+  },
+  "DD_NP2_vs_XG_NP2": {
+   "old_rel_change": 0.029376879430366848,
+   "new_rel_change": 0.04521788596924933,
+   "adopted_new": false,
+   "new_bottom_row_XG": 0.06271058880717795,
+   "new_bottom_row_DD": 0.0212683613489967
+  },
+  "DD6_NP1_vs_XG6_NP1": {
+   "old_rel_change": 0.020692309210838505,
+   "new_rel_change": 0.01625962036273284,
+   "adopted_new": false,
+   "new_bottom_row_XG": 0.059015748804718715,
+   "new_bottom_row_DD": 0.02321212202547846
+  },
+  "DD6_NP2_vs_XG6_NP2": {
+   "old_rel_change": 0.0063609308244449055,
+   "new_rel_change": 0.02970576406521648,
+   "adopted_new": false,
+   "new_bottom_row_XG": 0.06604244491925698,
+   "new_bottom_row_DD": 0.03166654863405294
+  }
+ },
+ "XG_NP1_seed_replicas": {
+  "objectives": {
+   "XG_NP1": 0.174106166,
+   "XG_NP1_s11": 0.174658149,
+   "XG_NP1_s3": 0.176107213
+  },
+  "spread_rel": 0.011493257510477865
+ },
+ "doublet_check": {
+  "note": "doublet runs re-run with the regularization-aliasing fix (doublet_lib, 2026-12-06T09:45Z); single front = NNXS-fixed XG_NP1 (same plane, data, Vr 3.125, seed-paired). Pre-fix doublet/SF objectives listed for reference.",
+  "runs": {
+   "D20_K30_rf": {
+    "objective": 0.172492236,
+    "seed": -7,
+    "delay_s": 20.0,
+    "seg_Mw": [
+     7.319389170945206,
+     7.407263935924025
+    ],
+    "moment_fraction_seg2": 0.5753000193719062,
+    "gain_vs_single_front_same_seed": 0.009269803804651085
+   },
+   "D20_K30_rf_s11": {
+    "objective": 0.169551224,
+    "seed": -11,
+    "delay_s": 20.0,
+    "seg_Mw": [
+     7.30149869824935,
+     7.4192958182375985
+    ],
+    "moment_fraction_seg2": 0.600333968814399,
+    "gain_vs_single_front_same_seed": 0.02923954610328552
+   },
+   "D20_K30_rf_s3": {
+    "objective": 0.169338703,
+    "seed": -3,
+    "delay_s": 20.0,
+    "seg_Mw": [
+     7.295262624074693,
+     7.422249327545689
+    ],
+    "moment_fraction_seg2": 0.6079245625181703,
+    "gain_vs_single_front_same_seed": 0.03843403052434885
+   },
+   "D23_K30_rf": {
+    "objective": 0.171648815,
+    "seed": -7,
+    "delay_s": 23.0,
+    "seg_Mw": [
+     7.308320575850375,
+     7.414583525039874
+    ],
+    "moment_fraction_seg2": 0.5907385220137303,
+    "gain_vs_single_front_same_seed": 0.01411409518948339
+   },
+   "D23_K30_rf_s11": {
+    "objective": 0.170648754,
+    "seed": -11,
+    "delay_s": 23.0,
+    "seg_Mw": [
+     7.329952365308667,
+     7.396009067551693
+    ],
+    "moment_fraction_seg2": 0.5567918054247023,
+    "gain_vs_single_front_same_seed": 0.022955670966145408
+   },
+   "D23_K30_rf_s3": {
+    "objective": 0.170435548,
+    "seed": -3,
+    "delay_s": 23.0,
+    "seg_Mw": [
+     7.321695511295401,
+     7.404240747970574
+    ],
+    "moment_fraction_seg2": 0.5707963919088179,
+    "gain_vs_single_front_same_seed": 0.03220575070937055
+   },
+   "D32_K30_rf": {
+    "objective": 0.175061747,
+    "seed": -7,
+    "delay_s": 32.246999979019165,
+    "seg_Mw": [
+     7.3671136322094775,
+     7.366146334324915
+    ],
+    "moment_fraction_seg2": 0.49916476864333514,
+    "gain_vs_single_front_same_seed": -0.0054884960248908305
+   }
+  },
+  "pre_fix_objectives": {
+   "D20_K30": 0.170224994,
+   "D23_K30": 0.169562683,
+   "D32_K30": 0.174885631,
+   "SF_K30": 0.175284609,
+   "D20_K30_s11": 0.173335642,
+   "D20_K30_s3": 0.16994673,
+   "SF_K30_s11": 0.176671073,
+   "SF_K30_s3": 0.173733488
+  },
+  "paired_gain": {
+   "D20": {
+    "paired_gains": [
+     0.009269803804651085,
+     0.02923954610328552,
+     0.03843403052434885
+    ],
+    "mean": 0.025647793477428488,
+    "all_positive": true,
+    "D3_pass": false
+   },
+   "D23": {
+    "paired_gains": [
+     0.01411409518948339,
+     0.022955670966145408,
+     0.03220575070937055
+    ],
+    "mean": 0.02309183895499978,
+    "all_positive": true,
+    "D3_pass": false
+   }
+  }
+ }
+}

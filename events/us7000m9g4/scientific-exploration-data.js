@@ -366,8 +366,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "2024 年花莲地震破裂的是东倾 LVF、西倾 CRF/离岸构造，还是两者都有？"
       },
       "finding": {
-        "en": "Far-field single-plane FF: margins 4.3% (ZR, NW-dipping), 1.6% (GCMT, E-dipping), 2.2% (selector) → unresolved. Near-field GNSS separates the planes of each pair but its preference flips with geometry; the GCMT E-dipping plane gives the best combined teleseismic + GNSS fit, and every single plane leaves χ² far above the data count.",
-        "zh": "远场单面 FF：差距 4.3%（ZR，西北倾）、1.6%（GCMT，东倾）、2.2%（选择器）→ 未分辨。近场 GNSS 能区分每对节面，但偏好随几何翻转；GCMT 东倾节面的远震 + GNSS 综合拟合最好，而每个单一节面的 χ² 都远大于数据个数。"
+        "en": "Far-field single-plane FF (patched green_tele): margins 3.4% (ZR, NW-dipping), 6.4% (GCMT, E-dipping); selector 2.2% NW-dipping (old binary) → sign changes with geometry, unresolved. Near-field GNSS separates the planes of each pair but its preference flips with geometry; the GCMT E-dipping plane gives the best combined teleseismic + GNSS fit, and every single plane leaves χ² far above the data count.",
+        "zh": "远场单面 FF（修正版 green_tele）：差距 3.4%（ZR，西北倾）、6.4%（GCMT，东倾）；选择器 2.2% 偏西北倾（旧版）→ 随几何变号，未分辨。近场 GNSS 能区分每对节面，但偏好随几何翻转；GCMT 东倾节面的远震 + GNSS 综合拟合最好，而每个单一节面的 χ² 都远大于数据个数。"
       },
       "approach": {
         "en": "Run a two-fault joint model (east-dipping 60–70° LVF + west-dipping 35–40° conjugate) with the same teleseismic data and the 98 GNSS steps, keeping the 20 held-out sites; compare with the single-plane runs by held-out χ² and teleseismic objective.",

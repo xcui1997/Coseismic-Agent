@@ -287,8 +287,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "滑动延伸多深：集中在约 10 km 以上（本项目 FF），还是深达约 30 km（GCMT 质心 32 km）？"
       },
       "finding": {
-        "en": "Baseline slip is shallow (top-row moment 17.2%–15.8%, peaks at 2–10 km) with ~10% in the bottom row at 30 km; the down-dip expanded grid (to ~45 km) changes the objective by -0.4% / +1.2%. W-phase centroid depths 10–13.5 km vs GCMT 32 km.",
-        "zh": "基线滑动浅（顶行矩 17.2%–15.8%，峰值在 2–10 km），30 km 处底行约 10%；向下扩网（至约 45 km）使目标函数变化 -0.4% / +1.2%。W-phase 质心深度 10–13.5 km，GCMT 32 km。"
+        "en": "Baseline slip is shallow (top-row moment 17.2%–15.8%, peaks at 2–10 km) with ~10% in the bottom row at 30 km; the down-dip expanded grid (to ~45 km) changes the objective by +0.1% / +0.6% (patched green_tele; old GF -0.4% / +1.2%). W-phase centroid depths 10–13.5 km vs GCMT 32 km.",
+        "zh": "基线滑动浅（顶行矩 17.2%–15.8%，峰值在 2–10 km），30 km 处底行约 10%；向下扩网（至约 45 km）使目标函数变化 +0.1% / +0.6%（修补 green_tele；旧 GF -0.4% / +1.2%）。W-phase 质心深度 10–13.5 km，GCMT 32 km。"
       },
       "approach": {
         "en": "Estimate the plate age at the epicentre and the 600 °C isotherm; test slip depth with depth phases (pP/sP) on high-SNR records and with the GNSS amplitude ratio near vs far.",

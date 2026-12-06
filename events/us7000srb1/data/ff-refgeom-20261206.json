@@ -1,0 +1,713 @@
+{
+ "schema": "srb1_refgeom_newbin_20261206.v1",
+ "folder": "<project>/handoff/codex_event_campaign_20261205/runs/us7000srb1_claude/refgeom_newbin_20261206",
+ "green_tele_sha256": "2143b2408d4cf4b9ec8bac8874fdc3672aa9aec8967b4cef853cba555b0990e2",
+ "reference_choice": {
+  "chosen": "Global CMT (official final monthly NDK, jun26.ndk)",
+  "why": "W47 (BRIEF) names the GCMT planes for the reference-geometry candidate; USGS Mww and GCMT agree here (both dips 44-47 deg, within 3 deg of ZR; M0 within 2 % (USGS) / 5 % (GCMT) of ZR; Kagan ZR-GCMT 6.6 deg < ZR-USGS 10.8 deg), so audit section 6 item 3 (disagreeing references) does not arise. W47 itself is not triggered (dip diff <= 3 deg, M0 diff < 25 %); run on request as a labelled B-layer test.",
+  "gcmt_planes": [
+   "353.9/46.0/97.0 (paired with ZR NP1 348/44/88)",
+   "163.9/44.4/82.8 (paired with ZR NP2 171/46/92)"
+  ],
+  "usgs_planes": [
+   "358.9/46.9/102.7",
+   "160.6/44.6/76.8"
+  ],
+  "references_file": "<project>/handoff/three_layer_rupture_campaign_20261202/references/us7000srb1.json"
+ },
+ "method": "native replays of the paired patched baseline inputs (byte-identical data; hash-checked against the recorded 12-06 input hashes); plane jobs regenerate the grid with the installed fault_plane writer (ZR moment tensor, M0 prior and hypocentre unchanged; surface-safety check), ff_runner_zr policy, seed -7, 250 iterations; diagnostic, own workspace (W72); native admission not re-run",
+ "jobs": {
+  "CTRLR_NP1": {
+   "status": "completed",
+   "purpose": "replay control: native replay of the managed patched baseline PB_NP1 inputs with the installed patched green_tele; Solucion must be byte-identical to PB_NP1 (proves replay == managed baseline for pairing)",
+   "plane": null,
+   "cpu_affinity": [
+    100
+   ],
+   "gf_seconds": 0.008538961410522461,
+   "run_modelling_seconds": 618.0872237682343,
+   "data_identical_to_src": true,
+   "n_data_files": 15,
+   "metrics": {
+    "strike": 348.0800414005363,
+    "dip": 43.87329585382533,
+    "max_vel": 3.125,
+    "grid": "15x15 cells 11.87x9.79 km",
+    "Mw": 7.777907731623847,
+    "M0_Nm": 5.846037507799996e+20,
+    "t95_s": 62.85325274627264,
+    "main_pulse_end_s": 19.78,
+    "peak_slip_m": 4.67350372,
+    "centroid_depth_km": 55.58454418328901,
+    "objective": 0.186463609,
+    "avg_misfit": 0.16317502584137564,
+    "P_cc": 0.8209083250483529,
+    "SH_cc": 0.23734170961590562,
+    "P_syn_over_obs": 0.4562075002695851,
+    "SH_syn_over_obs": 0.24768227101236126,
+    "syn_SH_over_P": 0.740729248410201,
+    "obs_SH_over_P": 1.604585098163945,
+    "n_P": 50,
+    "n_SH": 31,
+    "edge_fractions": {
+     "strike_start_col": 0.027755942308530117,
+     "strike_end_col": 0.009916727513747479,
+     "down_dip_row": 0.032588797069092935,
+     "up_dip_row": 0.012843050510679105
+    },
+    "W26_triggered_edges": [],
+    "along_strike_L_slip30_km": 47.464947532089774,
+    "solution_sha256": "eead522131b5f25e07f7b9d2334ee187c701772e591e376ce0a1de3c278891ee"
+   },
+   "grid_geometry": {
+    "strike": 348.0800414005363,
+    "dip": 43.87329585382533,
+    "rake": 88.16429762348045,
+    "max_vel": 3.125,
+    "stk_subfaults": 15,
+    "dip_subfaults": 15,
+    "delta_strike": 11.866236883022443,
+    "delta_dip": 9.789645428493515,
+    "hyp_stk": 8,
+    "hyp_dip": 8
+   }
+  },
+  "REF6_NP1": {
+   "status": "completed",
+   "purpose": "REF_NP1 at the 6.0 km/s labelled speed (W47 speed-flip check)",
+   "plane": {
+    "strike": 353.8947467463115,
+    "dip": 46.00642322192831,
+    "rake": 96.97075695944751
+   },
+   "cpu_affinity": [
+    105
+   ],
+   "gf_seconds": 30.209232807159424,
+   "run_modelling_seconds": 615.8423907756805,
+   "data_identical_to_src": true,
+   "n_data_files": 15,
+   "metrics": {
+    "strike": 353.8947467463115,
+    "dip": 46.00642322192831,
+    "max_vel": 6.0,
+    "grid": "15x15 cells 11.87x9.79 km",
+    "Mw": 7.77598275268089,
+    "M0_Nm": 5.807298223400001e+20,
+    "t95_s": 55.75944532873593,
+    "main_pulse_end_s": 18.02,
+    "peak_slip_m": 4.53147919,
+    "centroid_depth_km": 53.51155396285642,
+    "objective": 0.178138733,
+    "avg_misfit": 0.16146533222275358,
+    "P_cc": 0.8263651529949744,
+    "SH_cc": 0.37429712470545135,
+    "P_syn_over_obs": 0.49053847075291657,
+    "SH_syn_over_obs": 0.261304353873417,
+    "syn_SH_over_P": 0.759634048246433,
+    "obs_SH_over_P": 1.604585098163945,
+    "n_P": 50,
+    "n_SH": 31,
+    "edge_fractions": {
+     "strike_start_col": 0.04987984926153983,
+     "strike_end_col": 0.009691000157910027,
+     "down_dip_row": 0.015520449533110162,
+     "up_dip_row": 0.014613029628486297
+    },
+    "W26_triggered_edges": [],
+    "along_strike_L_slip30_km": 59.33118441511222,
+    "solution_sha256": "d311997a938b1c7216d9cf47516081bec9e3d685719ce0e39771eb4811a1bea4"
+   },
+   "grid_geometry": {
+    "strike": 353.8947467463115,
+    "dip": 46.00642322192831,
+    "rake": 96.97075695944751,
+    "max_vel": 6.0,
+    "stk_subfaults": 15,
+    "dip_subfaults": 15,
+    "delta_strike": 11.866236883022443,
+    "delta_dip": 9.789645428493515,
+    "hyp_stk": 8,
+    "hyp_dip": 8
+   }
+  },
+  "REF6_NP2": {
+   "status": "completed",
+   "purpose": "REF_NP2 at the 6.0 km/s labelled speed",
+   "plane": {
+    "strike": 163.911250662956,
+    "dip": 44.43051910580993,
+    "rake": 82.8353278709089
+   },
+   "cpu_affinity": [
+    106
+   ],
+   "gf_seconds": 20.57426118850708,
+   "run_modelling_seconds": 621.055422782898,
+   "data_identical_to_src": true,
+   "n_data_files": 15,
+   "metrics": {
+    "strike": 163.911250662956,
+    "dip": 44.43051910580993,
+    "max_vel": 6.0,
+    "grid": "15x15 cells 11.87x9.79 km",
+    "Mw": 7.778171126581939,
+    "M0_Nm": 5.851358266499999e+20,
+    "t95_s": 59.43580727524238,
+    "main_pulse_end_s": 18.330000000000002,
+    "peak_slip_m": 4.51556458,
+    "centroid_depth_km": 51.666508121440714,
+    "objective": 0.178409144,
+    "avg_misfit": 0.15928265036432226,
+    "P_cc": 0.8136052901528157,
+    "SH_cc": 0.44886940386008894,
+    "P_syn_over_obs": 0.48849151196565027,
+    "SH_syn_over_obs": 0.2530303028385045,
+    "syn_SH_over_P": 0.7938549104756084,
+    "obs_SH_over_P": 1.604585098163945,
+    "n_P": 50,
+    "n_SH": 31,
+    "edge_fractions": {
+     "strike_start_col": 0.014747429753881061,
+     "strike_end_col": 0.030799481383969034,
+     "down_dip_row": 0.022903783001508683,
+     "up_dip_row": 0.017313862420630502
+    },
+    "W26_triggered_edges": [],
+    "along_strike_L_slip30_km": 59.33118441511222,
+    "solution_sha256": "2faa76abb059363c0f58923cf310bfc0631f0c659177703b77cb0e89692bb510"
+   },
+   "grid_geometry": {
+    "strike": 163.911250662956,
+    "dip": 44.43051910580993,
+    "rake": 82.8353278709089,
+    "max_vel": 6.0,
+    "stk_subfaults": 15,
+    "dip_subfaults": 15,
+    "delta_strike": 11.866236883022443,
+    "delta_dip": 9.789645428493515,
+    "hyp_stk": 8,
+    "hyp_dip": 8
+   }
+  },
+  "REF_NP1": {
+   "status": "completed",
+   "purpose": "W47 reference geometry: Global CMT (official monthly NDK) plane 354/46/97 paired by geometry with ZR NP1 348/44/88; ZR moment tensor, M0 prior, hypocentre, data and setup unchanged (geometry-only), patched GF, 3.125 km/s, diagnostic replay in own frozen-prior workspace (W72)",
+   "plane": {
+    "strike": 353.8947467463115,
+    "dip": 46.00642322192831,
+    "rake": 96.97075695944751
+   },
+   "cpu_affinity": [
+    101
+   ],
+   "gf_seconds": 20.514164209365845,
+   "run_modelling_seconds": 613.5066776275635,
+   "data_identical_to_src": true,
+   "n_data_files": 15,
+   "metrics": {
+    "strike": 353.8947467463115,
+    "dip": 46.00642322192831,
+    "max_vel": 3.125,
+    "grid": "15x15 cells 11.87x9.79 km",
+    "Mw": 7.777505417240828,
+    "M0_Nm": 5.8379198188999967e+20,
+    "t95_s": 61.44218191753984,
+    "main_pulse_end_s": 18.03,
+    "peak_slip_m": 4.72746613,
+    "centroid_depth_km": 52.4149158875045,
+    "objective": 0.184887275,
+    "avg_misfit": 0.1616292973850631,
+    "P_cc": 0.8306299991868398,
+    "SH_cc": 0.3875345057326309,
+    "P_syn_over_obs": 0.4793118378393047,
+    "SH_syn_over_obs": 0.24467423276121722,
+    "syn_SH_over_P": 0.7463576078278681,
+    "obs_SH_over_P": 1.604585098163945,
+    "n_P": 50,
+    "n_SH": 31,
+    "edge_fractions": {
+     "strike_start_col": 0.03961542932660164,
+     "strike_end_col": 0.009246488933479588,
+     "down_dip_row": 0.014341862786285416,
+     "up_dip_row": 0.011742937403500898
+    },
+    "W26_triggered_edges": [],
+    "along_strike_L_slip30_km": 59.33118441511222,
+    "solution_sha256": "7e9498af410db6ddf6ff9dfa9e0f616ef76d1e522565b202526702fba1ec9c40"
+   },
+   "grid_geometry": {
+    "strike": 353.8947467463115,
+    "dip": 46.00642322192831,
+    "rake": 96.97075695944751,
+    "max_vel": 3.125,
+    "stk_subfaults": 15,
+    "dip_subfaults": 15,
+    "delta_strike": 11.866236883022443,
+    "delta_dip": 9.789645428493515,
+    "hyp_stk": 8,
+    "hyp_dip": 8
+   }
+  },
+  "REF_NP2": {
+   "status": "completed",
+   "purpose": "W47 reference geometry: Global CMT plane 164/44/83 paired by geometry with ZR NP2 171/46/92; otherwise as REF_NP1",
+   "plane": {
+    "strike": 163.911250662956,
+    "dip": 44.43051910580993,
+    "rake": 82.8353278709089
+   },
+   "cpu_affinity": [
+    103
+   ],
+   "gf_seconds": 30.1720871925354,
+   "run_modelling_seconds": 623.2500710487366,
+   "data_identical_to_src": true,
+   "n_data_files": 15,
+   "metrics": {
+    "strike": 163.911250662956,
+    "dip": 44.43051910580993,
+    "max_vel": 3.125,
+    "grid": "15x15 cells 11.87x9.79 km",
+    "Mw": 7.778369980478595,
+    "M0_Nm": 5.8553784594e+20,
+    "t95_s": 60.93346548682242,
+    "main_pulse_end_s": 19.01,
+    "peak_slip_m": 4.4395517,
+    "centroid_depth_km": 50.19906520565602,
+    "objective": 0.184110597,
+    "avg_misfit": 0.15875945097049732,
+    "P_cc": 0.8231909681167495,
+    "SH_cc": 0.46762272936462507,
+    "P_syn_over_obs": 0.4903034994285766,
+    "SH_syn_over_obs": 0.2553698823286117,
+    "syn_SH_over_P": 0.8113682008068753,
+    "obs_SH_over_P": 1.604585098163945,
+    "n_P": 50,
+    "n_SH": 31,
+    "edge_fractions": {
+     "strike_start_col": 0.005496935035570384,
+     "strike_end_col": 0.03712395151009152,
+     "down_dip_row": 0.020333925607978608,
+     "up_dip_row": 0.02239765830839884
+    },
+    "W26_triggered_edges": [],
+    "along_strike_L_slip30_km": 59.33118441511222,
+    "solution_sha256": "b82fdcb3ce2255cfb331b9612155902f47ceed0e03d94801baf41e19ccc86229"
+   },
+   "grid_geometry": {
+    "strike": 163.911250662956,
+    "dip": 44.43051910580993,
+    "rake": 82.8353278709089,
+    "max_vel": 3.125,
+    "stk_subfaults": 15,
+    "dip_subfaults": 15,
+    "delta_strike": 11.866236883022443,
+    "delta_dip": 9.789645428493515,
+    "hyp_stk": 8,
+    "hyp_dip": 8
+   }
+  },
+  "STEEP_NP1": {
+   "status": "completed",
+   "purpose": "labelled dip-sensitivity (not W47): ZR NP1 strike/rake with dip +10 deg (54 deg, the REPORT_v2_depth SH/P + SH CC suggestion); ZR MT/M0 prior; 3.125 km/s",
+   "plane": {
+    "strike": 348.0800414005363,
+    "dip": 53.87329585382533,
+    "rake": 88.16429762348045
+   },
+   "cpu_affinity": [
+    108
+   ],
+   "gf_seconds": 20.239628314971924,
+   "run_modelling_seconds": 586.6879453659058,
+   "data_identical_to_src": true,
+   "n_data_files": 15,
+   "metrics": {
+    "strike": 348.0800414005363,
+    "dip": 53.87329585382533,
+    "max_vel": 3.125,
+    "grid": "15x15 cells 11.87x9.31 km",
+    "Mw": 7.77677224035778,
+    "M0_Nm": 5.823155137829998e+20,
+    "t95_s": 55.242303671974256,
+    "main_pulse_end_s": 19.19,
+    "peak_slip_m": 4.83443878,
+    "centroid_depth_km": 54.78402737208242,
+    "objective": 0.185890242,
+    "avg_misfit": 0.16373439733181627,
+    "P_cc": 0.8300761240561291,
+    "SH_cc": 0.4629978891536117,
+    "P_syn_over_obs": 0.44343114842559406,
+    "SH_syn_over_obs": 0.38548499377012724,
+    "syn_SH_over_P": 1.525296788047739,
+    "obs_SH_over_P": 1.604585098163945,
+    "n_P": 50,
+    "n_SH": 31,
+    "edge_fractions": {
+     "strike_start_col": 0.02419729797075407,
+     "strike_end_col": 0.008319874166714048,
+     "down_dip_row": 0.03754274887504848,
+     "up_dip_row": 0.017481744619624786
+    },
+    "W26_triggered_edges": [],
+    "along_strike_L_slip30_km": 59.33118441511222,
+    "solution_sha256": "e344784a908d8677f91702c01097698fc1ec8c87f0926cb562fc0960f838f6ea"
+   },
+   "grid_geometry": {
+    "strike": 348.0800414005363,
+    "dip": 53.87329585382533,
+    "rake": 88.16429762348045,
+    "max_vel": 3.125,
+    "stk_subfaults": 15,
+    "dip_subfaults": 15,
+    "delta_strike": 11.866236883022443,
+    "delta_dip": 9.313693895618787,
+    "hyp_stk": 8,
+    "hyp_dip": 8
+   }
+  },
+  "STEEP_NP2": {
+   "status": "completed",
+   "purpose": "labelled dip-sensitivity (not W47): ZR NP2 strike/rake with dip +10 deg (56 deg); ZR MT/M0 prior; 3.125 km/s",
+   "plane": {
+    "strike": 170.62573135181523,
+    "dip": 56.154967706118676,
+    "rake": 91.76402919695697
+   },
+   "cpu_affinity": [
+    110
+   ],
+   "gf_seconds": 20.395827531814575,
+   "run_modelling_seconds": 575.2149608135223,
+   "data_identical_to_src": true,
+   "n_data_files": 15,
+   "metrics": {
+    "strike": 170.62573135181523,
+    "dip": 56.154967706118676,
+    "max_vel": 3.125,
+    "grid": "15x15 cells 11.87x9.06 km",
+    "Mw": 7.777841206160373,
+    "M0_Nm": 5.844694413330003e+20,
+    "t95_s": 61.786543728757145,
+    "main_pulse_end_s": 61.32,
+    "peak_slip_m": 4.2379483,
+    "centroid_depth_km": 54.75274027121448,
+    "objective": 0.194596693,
+    "avg_misfit": 0.17481073691693003,
+    "P_cc": 0.8079924112514014,
+    "SH_cc": -0.0760120890311252,
+    "P_syn_over_obs": 0.3577337985065669,
+    "SH_syn_over_obs": 0.3096309709158908,
+    "syn_SH_over_P": 1.802652247512916,
+    "obs_SH_over_P": 1.604585098163945,
+    "n_P": 50,
+    "n_SH": 31,
+    "edge_fractions": {
+     "strike_start_col": 0.017894001671237586,
+     "strike_end_col": 0.028454726327641445,
+     "down_dip_row": 0.04769726700581565,
+     "up_dip_row": 0.01552089193801245
+    },
+    "W26_triggered_edges": [],
+    "along_strike_L_slip30_km": 59.33118441511222,
+    "solution_sha256": "25ce38a3ab9b0ce0eb8734c5fa1b5ddc3c27c3b789d9b0920996d9679bf7a716"
+   },
+   "grid_geometry": {
+    "strike": 170.62573135181523,
+    "dip": 56.154967706118676,
+    "rake": 91.76402919695697,
+    "max_vel": 3.125,
+    "stk_subfaults": 15,
+    "dip_subfaults": 15,
+    "delta_strike": 11.866236883022443,
+    "delta_dip": 9.05765974816428,
+    "hyp_stk": 8,
+    "hyp_dip": 8
+   }
+  }
+ },
+ "pairs": {
+  "ZR_3125": {
+   "jobs": [
+    "PB_NP1",
+    "PB_NP2"
+   ],
+   "objectives": [
+    0.186463609,
+    0.188422024
+   ],
+   "R1_objective_pct": 1.0502934114076872,
+   "lower": "NP1",
+   "R1_misfit_pct": 0.9153703886300563
+  },
+  "ZR_60": {
+   "jobs": [
+    "PB6_NP1",
+    "PB6_NP2"
+   ],
+   "objectives": [
+    0.178190619,
+    0.178838089
+   ],
+   "R1_objective_pct": 0.3633580733001501,
+   "lower": "NP1",
+   "R1_misfit_pct": 0.946461120906621
+  },
+  "GCMT_3125": {
+   "jobs": [
+    "REF_NP1",
+    "REF_NP2"
+   ],
+   "objectives": [
+    0.184887275,
+    0.184110597
+   ],
+   "R1_objective_pct": 0.42185404460993786,
+   "lower": "NP2",
+   "R1_misfit_pct": 1.8076696518049127
+  },
+  "GCMT_60": {
+   "jobs": [
+    "REF6_NP1",
+    "REF6_NP2"
+   ],
+   "objectives": [
+    0.178138733,
+    0.178409144
+   ],
+   "R1_objective_pct": 0.1517979809590305,
+   "lower": "NP1",
+   "R1_misfit_pct": 1.3703199020351164
+  },
+  "STEEP_3125": {
+   "jobs": [
+    "STEEP_NP1",
+    "STEEP_NP2"
+   ],
+   "objectives": [
+    0.185890242,
+    0.194596693
+   ],
+   "R1_objective_pct": 4.68365144201597,
+   "lower": "NP1",
+   "R1_misfit_pct": 6.76482142152878
+  }
+ },
+ "vs_zr": {
+  "REF_NP1": {
+   "vs": "PB_NP1",
+   "objective_change_pct": -0.845384259402604,
+   "misfit_change_pct": -0.9472824951871961,
+   "SH_cc": [
+    0.23734170961590562,
+    0.3875345057326309
+   ],
+   "P_cc": [
+    0.8209083250483529,
+    0.8306299991868398
+   ],
+   "syn_SH_over_P": [
+    0.740729248410201,
+    0.7463576078278681
+   ],
+   "obs_SH_over_P": 1.604585098163945,
+   "Mw": [
+    7.777907731623847,
+    7.777505417240828
+   ],
+   "t95": [
+    62.85325274627264,
+    61.44218191753984
+   ],
+   "main_pulse_end": [
+    19.78,
+    18.03
+   ],
+   "peak": [
+    4.67350372,
+    4.72746613
+   ]
+  },
+  "REF_NP2": {
+   "vs": "PB_NP2",
+   "objective_change_pct": -2.2881757177175888,
+   "misfit_change_pct": -1.8154358194632403,
+   "SH_cc": [
+    0.25764568377552044,
+    0.46762272936462507
+   ],
+   "P_cc": [
+    0.8138679996135063,
+    0.8231909681167495
+   ],
+   "syn_SH_over_P": [
+    0.7087398509014824,
+    0.8113682008068753
+   ],
+   "obs_SH_over_P": 1.604585098163945,
+   "Mw": [
+    7.777758994841727,
+    7.778369980478595
+   ],
+   "t95": [
+    68.01309300173531,
+    60.93346548682242
+   ],
+   "main_pulse_end": [
+    20.12,
+    19.01
+   ],
+   "peak": [
+    4.8482080100000005,
+    4.4395517
+   ]
+  },
+  "REF6_NP1": {
+   "vs": "PB6_NP1",
+   "objective_change_pct": -0.02911825565856674,
+   "misfit_change_pct": -0.8446327917434604,
+   "SH_cc": [
+    0.22017582455793472,
+    0.37429712470545135
+   ],
+   "P_cc": [
+    0.8343442722819798,
+    0.8263651529949744
+   ],
+   "syn_SH_over_P": [
+    0.7205194216487304,
+    0.759634048246433
+   ],
+   "obs_SH_over_P": 1.604585098163945,
+   "Mw": [
+    7.776333828734058,
+    7.77598275268089
+   ],
+   "t95": [
+    57.51330246761777,
+    55.75944532873593
+   ],
+   "main_pulse_end": [
+    19.54,
+    18.02
+   ],
+   "peak": [
+    4.24144653,
+    4.53147919
+   ]
+  },
+  "REF6_NP2": {
+   "vs": "PB6_NP2",
+   "objective_change_pct": -0.23985103083942194,
+   "misfit_change_pct": -1.2592302116574583,
+   "SH_cc": [
+    0.29796910504424634,
+    0.44886940386008894
+   ],
+   "P_cc": [
+    0.826753429610813,
+    0.8136052901528157
+   ],
+   "syn_SH_over_P": [
+    0.7135678166866842,
+    0.7938549104756084
+   ],
+   "obs_SH_over_P": 1.604585098163945,
+   "Mw": [
+    7.777691079701928,
+    7.778171126581939
+   ],
+   "t95": [
+    59.09333316177148,
+    59.43580727524238
+   ],
+   "main_pulse_end": [
+    19.46,
+    18.330000000000002
+   ],
+   "peak": [
+    4.74777924,
+    4.51556458
+   ]
+  },
+  "STEEP_NP1": {
+   "vs": "PB_NP1",
+   "objective_change_pct": -0.3074953890868759,
+   "misfit_change_pct": 0.3428045974292804,
+   "SH_cc": [
+    0.23734170961590562,
+    0.4629978891536117
+   ],
+   "P_cc": [
+    0.8209083250483529,
+    0.8300761240561291
+   ],
+   "syn_SH_over_P": [
+    0.740729248410201,
+    1.525296788047739
+   ],
+   "obs_SH_over_P": 1.604585098163945,
+   "Mw": [
+    7.777907731623847,
+    7.77677224035778
+   ],
+   "t95": [
+    62.85325274627264,
+    55.242303671974256
+   ],
+   "main_pulse_end": [
+    19.78,
+    19.19
+   ],
+   "peak": [
+    4.67350372,
+    4.83443878
+   ]
+  },
+  "STEEP_NP2": {
+   "vs": "PB_NP2",
+   "objective_change_pct": 3.2770420723216453,
+   "misfit_change_pct": 8.111459905822048,
+   "SH_cc": [
+    0.25764568377552044,
+    -0.0760120890311252
+   ],
+   "P_cc": [
+    0.8138679996135063,
+    0.8079924112514014
+   ],
+   "syn_SH_over_P": [
+    0.7087398509014824,
+    1.802652247512916
+   ],
+   "obs_SH_over_P": 1.604585098163945,
+   "Mw": [
+    7.777758994841727,
+    7.777841206160373
+   ],
+   "t95": [
+    68.01309300173531,
+    61.786543728757145
+   ],
+   "main_pulse_end": [
+    20.12,
+    61.32
+   ],
+   "peak": [
+    4.8482080100000005,
+    4.2379483
+   ]
+  }
+ },
+ "replay_control_identical_to_PB_NP1": true,
+ "W62_sign": {
+  "ZR_3125": "NP1",
+  "GCMT_3125": "NP2",
+  "same_sign_3125": false,
+  "ZR_60": "NP1",
+  "GCMT_60": "NP1",
+  "same_sign_60": true,
+  "any_margin_ge_5": false
+ }
+}

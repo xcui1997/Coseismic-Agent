@@ -1,0 +1,789 @@
+{
+ "event_id": "us60007idc",
+ "method": "NNXS fix 2026-12-06: old (published, single > 50-column segment, green_tele TDEL overflow) vs new (connected <= 50-column segments)\nfor every rerun job. usage: summarize_nnxs.py us6000t7zp|us60007idc\nOld metrics are recomputed from the published run directories with the SAME code as the new ones (event 31: replay_lib.metrics as in\nrecheck/downdip summaries; event 10: cand_20261206/implementation/evaluate_cand.py definitions incl. its response stage map for SH/P), so\nold-vs-new differences are only the runs, not the metric code. Writes <event folder>/nnxs_fix_20261206/NNXS_FIX_RESULTS.json.",
+ "guard": {
+  "path": "<project>/handoff/three_layer_rupture_campaign_20261202/implementation/ff_nnxs_split.py",
+  "sha256": "0e8ba6101469cef0469e7bb457b3282028058ffe4f745e8243d1a69ad4f230f1"
+ },
+ "self_test": "<project>/handoff/codex_event_campaign_20261205/runs/us6000t7zp_claude/nnxs_fix_20261206/self_test/NNXS_SELF_TEST.json",
+ "policy": "W69 native replay (data files byte-identical to src), installed SH-fixed green_tele via shared GF cache (ff_shared_gf), installed run_modelling, replay plane policy (slip x2, step 51, 250 it, min dur 180 s, seed -7 unless stated), plane files without the guard byte-identical to the published run (precheck), guarded plane passes installed verify_native_geometry(surface=True); diagnostic (native admission not re-run), as the published 12-06 runs.",
+ "runs": {
+  "LG1_NP1_B": {
+   "purpose": "NNXS-fixed rerun of the W58 longer grid (57x7), slip weight 0.15",
+   "ref": "<project>/handoff/codex_event_campaign_20261205/runs/us60007idc_claude/cand_20261206/zr_longgrid_np1/us60007idc/ff/runs_consumer_v2/NP1/B_seed-7",
+   "new_dir": "<project>/handoff/codex_event_campaign_20261205/runs/us60007idc_claude/nnxs_fix_20261206/runs/LG1_NP1_B",
+   "nnxs_plan": {
+    "schema": "coseismic.ff_nnxs_split.v1",
+    "reason": "green_tele NNXS=50",
+    "original_columns": 57,
+    "original_hyp_stk": 29,
+    "sizes": [
+     29,
+     28
+    ],
+    "offsets": [
+     0,
+     29
+    ],
+    "dip_subfaults": 7
+   },
+   "geometry_echo": "pass",
+   "comparison": {
+    "objective": {
+     "old": 0.195630476,
+     "new": 0.199004382,
+     "diff": 0.00337390600000001,
+     "rel_change": 0.01724632106911609
+    },
+    "avg_misfit": {
+     "old": 0.18416397444152194,
+     "new": 0.18623747300113036,
+     "diff": 0.002073498559608422
+    },
+    "P_cc": {
+     "old": 0.7514897282065504,
+     "new": 0.7413271390441528,
+     "diff": -0.01016258916239754
+    },
+    "SH_cc": {
+     "old": 0.8377547215889969,
+     "new": 0.8077853150419396,
+     "diff": -0.029969406547057265
+    },
+    "Mw": {
+     "old": 7.751452815528628,
+     "new": 7.751910800575119,
+     "diff": 0.00045798504649052774
+    },
+    "peak_slip_m": {
+     "old": 7.6367590299999994,
+     "new": 7.22714661,
+     "diff": -0.4096124199999993
+    },
+    "centroid_lat": {
+     "old": 19.322581945366213,
+     "new": 19.344548852295237,
+     "diff": 0.021966906929023367
+    },
+    "centroid_lon": {
+     "old": -79.205540808078,
+     "new": -79.1111431803807,
+     "diff": 0.09439762769730464
+    },
+    "centroid_depth_km": {
+     "old": 15.544357420864872,
+     "new": 16.22843372693653,
+     "diff": 0.6840763060716579
+    },
+    "centroid_along_strike_km_from_hyp": {
+     "old": 50.0672179638376,
+     "new": 39.885887704261506,
+     "diff": -10.181330259576093
+    },
+    "t95_s": {
+     "old": 74.08189203929516,
+     "new": 80.34243312976669,
+     "diff": 6.260541090471534
+    },
+    "main_pulse_end_s": {
+     "old": 46.980000000000004,
+     "new": 56.88,
+     "diff": 9.899999999999999
+    },
+    "syn_SH_over_P": {
+     "old": 20.847714604810857,
+     "new": 19.74237046248247,
+     "diff": -1.1053441423283878
+    },
+    "obs_SH_over_P": {
+     "old": 13.377256980018753,
+     "new": 13.377256980018753,
+     "diff": 0.0
+    },
+    "P_syn_over_obs": {
+     "old": 0.36178746316142646,
+     "new": 0.3529017962008129,
+     "diff": -0.008885666960613547
+    },
+    "SH_syn_over_obs": {
+     "old": 0.45358834876793414,
+     "new": 0.45418810245561625,
+     "diff": 0.0005997536876821141
+    },
+    "centroid_shift_km": 10.20154707238766,
+    "L50_km": {
+     "old": 26.189039845617998,
+     "new": 26.189039845617998
+    },
+    "L20_km": {
+     "old": 36.66465578386519,
+     "new": 36.66465578386519
+    },
+    "L90_km": {
+     "old": 188.56108688844958,
+     "new": 199.03670282669677
+    },
+    "edge_first_col": {
+     "old": 0.002374726963051699,
+     "new": 0.003958266113149793
+    },
+    "edge_last_col": {
+     "old": 0.006303280962178681,
+     "new": 0.010632096655031323
+    },
+    "edge_bottom_row": {
+     "old": 0.05710128959645156,
+     "new": 0.0771024241322734
+    }
+   },
+   "old_solution_sha256": "93083ea93b382766a91d724abdb32b65da14b604a953d65118a6b4a76d2ed6d6",
+   "new_solution_sha256": "2ac88ebe3d286d9f02eaf51e355a34f64605c82f3273589f254bd51bbbf7f9e6",
+   "solution_byte_identical": false,
+   "gain_vs_patched_baseline": {
+    "old": -0.04253911099285127,
+    "new": -0.02602643308991266
+   }
+  },
+  "LG1_NP1_B_sw0.05": {
+   "purpose": "NNXS-fixed rerun of the W58 longer grid + low smoothing (57x7), slip weight 0.05",
+   "ref": "<project>/handoff/codex_event_campaign_20261205/runs/us60007idc_claude/cand_20261206/zr_longgrid_np1/us60007idc/ff/runs_consumer_v2/NP1/B_sw0.05_seed-7",
+   "new_dir": "<project>/handoff/codex_event_campaign_20261205/runs/us60007idc_claude/nnxs_fix_20261206/runs/LG1_NP1_B_sw0.05",
+   "nnxs_plan": {
+    "schema": "coseismic.ff_nnxs_split.v1",
+    "reason": "green_tele NNXS=50",
+    "original_columns": 57,
+    "original_hyp_stk": 29,
+    "sizes": [
+     29,
+     28
+    ],
+    "offsets": [
+     0,
+     29
+    ],
+    "dip_subfaults": 7
+   },
+   "geometry_echo": "pass",
+   "comparison": {
+    "objective": {
+     "old": 0.19545877,
+     "new": 0.194070294,
+     "diff": -0.0013884759999999996,
+     "rel_change": -0.007103677159126702
+    },
+    "avg_misfit": {
+     "old": 0.18267976930197866,
+     "new": 0.1851821515085654,
+     "diff": 0.002502382206586745
+    },
+    "P_cc": {
+     "old": 0.7124752749411447,
+     "new": 0.7292916372998195,
+     "diff": 0.016816362358674786
+    },
+    "SH_cc": {
+     "old": 0.8381519009885043,
+     "new": 0.7930977898416375,
+     "diff": -0.04505411114686686
+    },
+    "Mw": {
+     "old": 7.75315331841065,
+     "new": 7.753920323047134,
+     "diff": 0.0007670046364838257
+    },
+    "peak_slip_m": {
+     "old": 11.09891235,
+     "new": 10.56937256,
+     "diff": -0.5295397900000012
+    },
+    "centroid_lat": {
+     "old": 19.329287623702093,
+     "new": 19.33671198978732,
+     "diff": 0.007424366085228229
+    },
+    "centroid_lon": {
+     "old": -79.17229206640579,
+     "new": -79.14326841038584,
+     "diff": 0.02902365601994461
+    },
+    "centroid_depth_km": {
+     "old": 15.272113695957293,
+     "new": 15.819953769414548,
+     "diff": 0.5478400734572553
+    },
+    "centroid_along_strike_km_from_hyp": {
+     "old": 46.50451638671919,
+     "new": 43.362710837702984,
+     "diff": -3.1418055490162047
+    },
+    "t95_s": {
+     "old": 75.18380211942086,
+     "new": 83.15202783985268,
+     "diff": 7.968225720431818
+    },
+    "main_pulse_end_s": {
+     "old": 51.77,
+     "new": 61.230000000000004,
+     "diff": 9.46
+    },
+    "syn_SH_over_P": {
+     "old": 17.29972537464384,
+     "new": 20.252269159572403,
+     "diff": 2.9525437849285616
+    },
+    "obs_SH_over_P": {
+     "old": 13.377256980018753,
+     "new": 13.377256980018753,
+     "diff": 0.0
+    },
+    "P_syn_over_obs": {
+     "old": 0.3762907797152452,
+     "new": 0.3708659328425825,
+     "diff": -0.005424846872662703
+    },
+    "SH_syn_over_obs": {
+     "old": 0.4655563255337051,
+     "new": 0.48144372893004306,
+     "diff": 0.015887403396337985
+    },
+    "centroid_shift_km": 3.1551412531574905,
+    "L50_km": {
+     "old": 20.951231876494397,
+     "new": 20.951231876494397
+    },
+    "L20_km": {
+     "old": 36.66465578386519,
+     "new": 31.426847814741595
+    },
+    "L90_km": {
+     "old": 183.323278919326,
+     "new": 219.98793470319117
+    },
+    "edge_first_col": {
+     "old": 0.0011233287603088467,
+     "new": 0.003136471733841124
+    },
+    "edge_last_col": {
+     "old": 0.010322837034631535,
+     "new": 0.019825754201395204
+    },
+    "edge_bottom_row": {
+     "old": 0.08153144112226432,
+     "new": 0.08988610047367238
+    }
+   },
+   "old_solution_sha256": "59fb57455ea80089d55856ebbc3a4f5b649219ee11c2cce521f6c6b9cd6fb80b",
+   "new_solution_sha256": "ed9f6b90053bc8f8db4c7fed4dec18df2c092493637c790728b604017aaffc3f",
+   "solution_byte_identical": false,
+   "gain_vs_patched_baseline": {
+    "old": -0.04337947995156022,
+    "new": -0.05017500328978023
+   }
+  },
+  "ID_P_NP1_B": {
+   "purpose": "identity control: 33x7 patched baseline through the guarded runner (guard must leave it untouched; Solucion expected byte-identical)",
+   "ref": "<project>/handoff/codex_event_campaign_20261205/runs/us60007idc_claude/cand_20261206/zr_patched/us60007idc/ff/runs_consumer_v2/NP1/B_seed-7",
+   "new_dir": "<project>/handoff/codex_event_campaign_20261205/runs/us60007idc_claude/nnxs_fix_20261206/runs/ID_P_NP1_B",
+   "nnxs_plan": null,
+   "geometry_echo": "pass",
+   "comparison": {
+    "objective": {
+     "old": 0.204322159,
+     "new": 0.204322159,
+     "diff": 0.0,
+     "rel_change": 0.0
+    },
+    "avg_misfit": {
+     "old": 0.19064423636304398,
+     "new": 0.19064423636304398,
+     "diff": 0.0
+    },
+    "P_cc": {
+     "old": 0.7221074938161482,
+     "new": 0.7221074938161482,
+     "diff": 0.0
+    },
+    "SH_cc": {
+     "old": 0.7675594483910642,
+     "new": 0.7675594483910642,
+     "diff": 0.0
+    },
+    "Mw": {
+     "old": 7.747322293696559,
+     "new": 7.747322293696559,
+     "diff": 0.0
+    },
+    "peak_slip_m": {
+     "old": 8.75744263,
+     "new": 8.75744263,
+     "diff": 0.0
+    },
+    "centroid_lat": {
+     "old": 19.36551148205445,
+     "new": 19.36551148205445,
+     "diff": 0.0
+    },
+    "centroid_lon": {
+     "old": -79.02315788457307,
+     "new": -79.02315788457307,
+     "diff": 0.0
+    },
+    "centroid_depth_km": {
+     "old": 17.093222737978614,
+     "new": 17.093222737978614,
+     "diff": 0.0
+    },
+    "centroid_along_strike_km_from_hyp": {
+     "old": 30.370381006976174,
+     "new": 30.370381006976174,
+     "diff": 0.0
+    },
+    "t95_s": {
+     "old": 57.201724058512134,
+     "new": 57.201724058512134,
+     "diff": 0.0
+    },
+    "main_pulse_end_s": {
+     "old": 61.2,
+     "new": 61.2,
+     "diff": 0.0
+    },
+    "syn_SH_over_P": {
+     "old": 20.889366511388538,
+     "new": 20.889366511388538,
+     "diff": 0.0
+    },
+    "obs_SH_over_P": {
+     "old": 13.377256980018753,
+     "new": 13.377256980018753,
+     "diff": 0.0
+    },
+    "P_syn_over_obs": {
+     "old": 0.3489182172804151,
+     "new": 0.3489182172804151,
+     "diff": 0.0
+    },
+    "SH_syn_over_obs": {
+     "old": 0.47951321840057326,
+     "new": 0.47951321840057326,
+     "diff": 0.0
+    },
+    "centroid_shift_km": 0.0,
+    "L50_km": {
+     "old": 26.189039845617998,
+     "new": 26.189039845617998
+    },
+    "L20_km": {
+     "old": 41.902463752988794,
+     "new": 41.902463752988794
+    },
+    "L90_km": {
+     "old": 146.65862313546077,
+     "new": 146.65862313546077
+    },
+    "edge_first_col": {
+     "old": 0.007759364064384561,
+     "new": 0.007759364064384561
+    },
+    "edge_last_col": {
+     "old": 0.004963958649426834,
+     "new": 0.004963958649426834
+    },
+    "edge_bottom_row": {
+     "old": 0.07562195777111494,
+     "new": 0.07562195777111494
+    }
+   },
+   "old_solution_sha256": "383bd19492045a688aec7ddfca06ed08db694c75939a0637fc8c81fb2c8fb68d",
+   "new_solution_sha256": "383bd19492045a688aec7ddfca06ed08db694c75939a0637fc8c81fb2c8fb68d",
+   "solution_byte_identical": true,
+   "gain_vs_patched_baseline": {
+    "old": 0.0,
+    "new": 0.0
+   }
+  },
+  "ID_P_NP2_B": {
+   "purpose": "identity control NP2 33x7",
+   "ref": "<project>/handoff/codex_event_campaign_20261205/runs/us60007idc_claude/cand_20261206/zr_patched/us60007idc/ff/runs_consumer_v2/NP2/B_seed-7",
+   "new_dir": "<project>/handoff/codex_event_campaign_20261205/runs/us60007idc_claude/nnxs_fix_20261206/runs/ID_P_NP2_B",
+   "nnxs_plan": null,
+   "geometry_echo": "pass",
+   "comparison": {
+    "objective": {
+     "old": 0.213676035,
+     "new": 0.213676035,
+     "diff": 0.0,
+     "rel_change": 0.0
+    },
+    "avg_misfit": {
+     "old": 0.2040522297244154,
+     "new": 0.2040522297244154,
+     "diff": 0.0
+    },
+    "P_cc": {
+     "old": 0.5203801855211669,
+     "new": 0.5203801855211669,
+     "diff": 0.0
+    },
+    "SH_cc": {
+     "old": 0.6408670464143713,
+     "new": 0.6408670464143713,
+     "diff": 0.0
+    },
+    "Mw": {
+     "old": 7.747561921268112,
+     "new": 7.747561921268112,
+     "diff": 0.0
+    },
+    "peak_slip_m": {
+     "old": 4.17491974,
+     "new": 4.17491974,
+     "diff": 0.0
+    },
+    "centroid_lat": {
+     "old": 19.358141453802922,
+     "new": 19.358141453802922,
+     "diff": 0.0
+    },
+    "centroid_lon": {
+     "old": -78.73652536971069,
+     "new": -78.73652536971069,
+     "diff": 0.0
+    },
+    "centroid_depth_km": {
+     "old": 19.128236822733076,
+     "new": 19.128236822733076,
+     "diff": 0.0
+    },
+    "centroid_along_strike_km_from_hyp": {
+     "old": -5.3136510839352455,
+     "new": -5.3136510839352455,
+     "diff": 0.0
+    },
+    "t95_s": {
+     "old": 55.002560470289886,
+     "new": 55.002560470289886,
+     "diff": 0.0
+    },
+    "main_pulse_end_s": {
+     "old": 59.27,
+     "new": 59.27,
+     "diff": 0.0
+    },
+    "syn_SH_over_P": {
+     "old": 13.433048724554816,
+     "new": 13.433048724554816,
+     "diff": 0.0
+    },
+    "obs_SH_over_P": {
+     "old": 13.377256980018753,
+     "new": 13.377256980018753,
+     "diff": 0.0
+    },
+    "P_syn_over_obs": {
+     "old": 0.33241330459297763,
+     "new": 0.33241330459297763,
+     "diff": 0.0
+    },
+    "SH_syn_over_obs": {
+     "old": 0.35680222761871555,
+     "new": 0.35680222761871555,
+     "diff": 0.0
+    },
+    "centroid_shift_km": 0.0,
+    "L50_km": {
+     "old": 47.140271722112395,
+     "new": 47.140271722112395
+    },
+    "L20_km": {
+     "old": 89.04273547510118,
+     "new": 89.04273547510118
+    },
+    "L90_km": {
+     "old": 151.89643110458437,
+     "new": 151.89643110458437
+    },
+    "edge_first_col": {
+     "old": 0.012438820084951306,
+     "new": 0.012438820084951306
+    },
+    "edge_last_col": {
+     "old": 0.019816748522407793,
+     "new": 0.019816748522407793
+    },
+    "edge_bottom_row": {
+     "old": 0.1155121581100779,
+     "new": 0.1155121581100779
+    }
+   },
+   "old_solution_sha256": "46b4cfcac5732344067a1717865201ccd05404718cadd0017093e10c91e9c020",
+   "new_solution_sha256": "46b4cfcac5732344067a1717865201ccd05404718cadd0017093e10c91e9c020",
+   "solution_byte_identical": true,
+   "gain_vs_patched_baseline": {
+    "old": 0.04578003700518837,
+    "new": 0.04578003700518837
+   }
+  }
+ },
+ "patched_baseline_P_NP1_33col": {
+  "objective": 0.204322159,
+  "avg_misfit": 0.19064423636304398,
+  "P_cc": 0.7221074938161482,
+  "SH_cc": 0.7675594483910642,
+  "Mw": 7.747322293696559,
+  "peak_slip_m": 8.75744263,
+  "centroid_lat": 19.36551148205445,
+  "centroid_lon": -79.02315788457307,
+  "centroid_depth_km": 17.093222737978614,
+  "centroid_along_strike_km_from_hyp": 30.370381006976174,
+  "t95_s": 57.201724058512134,
+  "main_pulse_end_s": 61.2,
+  "syn_SH_over_P": 20.889366511388538,
+  "obs_SH_over_P": 13.377256980018753,
+  "P_syn_over_obs": 0.3489182172804151,
+  "SH_syn_over_obs": 0.47951321840057326,
+  "L50_km": 26.189039845617998,
+  "L20_km": 41.902463752988794,
+  "L90_km": 146.65862313546077
+ },
+ "R1": {
+  "note": "event 10 R1 is defined on the 33x7 paired patched baseline (<= 50 columns, not affected); no NP2 long-grid partner exists",
+  "P_33col": {
+   "margin_pct": 4.578003700518837,
+   "lower_plane": "NP1"
+  },
+  "published_pct": 4.58
+ },
+ "synthetic_recovery_rerun": {
+  "lg_compact_sw005": {
+   "truth": {
+    "truth": "compact",
+    "M0_dyne_cm": 5.322123548262304e+27,
+    "peak_slip_m": 8.860918385985023,
+    "args": {
+     "R": "<project>/handoff/codex_event_campaign_20261205/runs/us60007idc_claude/nnxs_fix_20261206/runs/LG1_NP1_B_sw0.05",
+     "S": "<project>/handoff/codex_event_campaign_20261205/runs/us60007idc_claude/nnxs_fix_20261206/synth/lg_compact_sw005",
+     "truth": "compact",
+     "baseline_sol": "<project>/handoff/codex_event_campaign_20261205/runs/us60007idc_claude/cand_20261206/zr_patched/us60007idc/ff/runs_consumer_v2/NP1/B_seed-7/Solucion.txt",
+     "col_offset": 12,
+     "length_km": null,
+     "width_km": null,
+     "vr": 2.5,
+     "center_km": 0.0,
+     "noise_scale": 1.0
+    },
+    "R": "<project>/handoff/codex_event_campaign_20261205/runs/us60007idc_claude/nnxs_fix_20261206/runs/LG1_NP1_B_sw0.05"
+   },
+   "truth_extent": {
+    "L20_km": 41.902463752988794,
+    "L50_km": 26.189039845617998,
+    "L20_from_km": 39.283559768427,
+    "L20_to_km": 81.18602352141579,
+    "L90_km": 146.65862313546077,
+    "peak_column_km": 62.85369562948319,
+    "centroid_along_strike_km": 30.370381068851145
+   },
+   "recovered_extent": {
+    "L20_km": 41.902463752988794,
+    "L50_km": 20.951231876494397,
+    "L20_from_km": 44.5213677375506,
+    "L20_to_km": 86.42383149053938,
+    "L90_km": 172.84766298107877,
+    "peak_column_km": 73.32931156773039,
+    "centroid_along_strike_km": 32.623644432898566
+   },
+   "truth_peak_slip_m": 8.860918385985023,
+   "recovered_peak_slip_m": 12.121164550000001,
+   "slip_correlation": 0.5379864472957063,
+   "average_misfit": 0.17901259692645705,
+   "objective": 0.189393476,
+   "slip_smoothness": 52.566185,
+   "moment_inv_dyne_cm": 5.38756198e+27,
+   "old_dir": "<project>/handoff/codex_event_campaign_20261205/runs/us60007idc_claude/cand_20261206/synth/lg_compact_sw005"
+  },
+  "lg_compact_sw015": {
+   "truth": {
+    "truth": "compact",
+    "M0_dyne_cm": 5.322123548262304e+27,
+    "peak_slip_m": 8.860918385985023,
+    "args": {
+     "R": "<project>/handoff/codex_event_campaign_20261205/runs/us60007idc_claude/nnxs_fix_20261206/runs/LG1_NP1_B",
+     "S": "<project>/handoff/codex_event_campaign_20261205/runs/us60007idc_claude/nnxs_fix_20261206/synth/lg_compact_sw015",
+     "truth": "compact",
+     "baseline_sol": "<project>/handoff/codex_event_campaign_20261205/runs/us60007idc_claude/cand_20261206/zr_patched/us60007idc/ff/runs_consumer_v2/NP1/B_seed-7/Solucion.txt",
+     "col_offset": 12,
+     "length_km": null,
+     "width_km": null,
+     "vr": 2.5,
+     "center_km": 0.0,
+     "noise_scale": 1.0
+    },
+    "R": "<project>/handoff/codex_event_campaign_20261205/runs/us60007idc_claude/nnxs_fix_20261206/runs/LG1_NP1_B"
+   },
+   "truth_extent": {
+    "L20_km": 41.902463752988794,
+    "L50_km": 26.189039845617998,
+    "L20_from_km": 39.283559768427,
+    "L20_to_km": 81.18602352141579,
+    "L90_km": 146.65862313546077,
+    "peak_column_km": 62.85369562948319,
+    "centroid_along_strike_km": 30.370381068851145
+   },
+   "recovered_extent": {
+    "L20_km": 36.66465578386519,
+    "L50_km": 26.189039845617998,
+    "L20_from_km": 49.7591757066742,
+    "L20_to_km": 86.42383149053938,
+    "L90_km": 172.84766298107877,
+    "peak_column_km": 68.09150359860679,
+    "centroid_along_strike_km": 35.48058156205905
+   },
+   "truth_peak_slip_m": 8.860918385985023,
+   "recovered_peak_slip_m": 7.72264893,
+   "slip_correlation": 0.816913399148049,
+   "average_misfit": 0.17920318895050563,
+   "objective": 0.188536495,
+   "slip_smoothness": 25.1613483,
+   "moment_inv_dyne_cm": 5.36347378e+27,
+   "old_dir": "<project>/handoff/codex_event_campaign_20261205/runs/us60007idc_claude/cand_20261206/synth/lg_compact_sw015"
+  },
+  "lg_elong_sw005": {
+   "truth": {
+    "truth": "elongated",
+    "M0_dyne_cm": 5.322123548262304e+27,
+    "peak_slip_m": 1.4975991508158881,
+    "args": {
+     "R": "<project>/handoff/codex_event_campaign_20261205/runs/us60007idc_claude/nnxs_fix_20261206/runs/LG1_NP1_B_sw0.05",
+     "S": "<project>/handoff/codex_event_campaign_20261205/runs/us60007idc_claude/nnxs_fix_20261206/synth/lg_elong_sw005",
+     "truth": "elongated",
+     "baseline_sol": null,
+     "col_offset": 0,
+     "length_km": 250.0,
+     "width_km": 30.0,
+     "vr": 2.5,
+     "center_km": 0.0,
+     "noise_scale": 1.0
+    },
+    "R": "<project>/handoff/codex_event_campaign_20261205/runs/us60007idc_claude/nnxs_fix_20261206/runs/LG1_NP1_B_sw0.05"
+   },
+   "truth_extent": {
+    "L20_km": 235.70135861056195,
+    "L50_km": 214.75012673406758,
+    "L20_from_km": -117.85067930528098,
+    "L20_to_km": 117.85067930528098,
+    "L90_km": 204.27451079582036,
+    "peak_column_km": -89.04273547510118,
+    "centroid_along_strike_km": 6.775126274401329e-16
+   },
+   "recovered_extent": {
+    "L20_km": 99.51835141334838,
+    "L50_km": 57.61588766035959,
+    "L20_from_km": -18.332327891932596,
+    "L20_to_km": 81.18602352141579,
+    "L90_km": 172.84766298107877,
+    "peak_column_km": 62.85369562948319,
+    "centroid_along_strike_km": 18.155102282423123
+   },
+   "truth_peak_slip_m": 1.4975991508158881,
+   "recovered_peak_slip_m": 4.99072968,
+   "slip_correlation": 0.517441122587921,
+   "average_misfit": 0.1771989782838007,
+   "objective": 0.185063109,
+   "slip_smoothness": 42.5511703,
+   "moment_inv_dyne_cm": 5.38420378e+27,
+   "old_dir": "<project>/handoff/codex_event_campaign_20261205/runs/us60007idc_claude/cand_20261206/synth/lg_elong_sw005"
+  },
+  "lg_elong_sw015": {
+   "truth": {
+    "truth": "elongated",
+    "M0_dyne_cm": 5.322123548262304e+27,
+    "peak_slip_m": 1.4975991508158881,
+    "args": {
+     "R": "<project>/handoff/codex_event_campaign_20261205/runs/us60007idc_claude/nnxs_fix_20261206/runs/LG1_NP1_B",
+     "S": "<project>/handoff/codex_event_campaign_20261205/runs/us60007idc_claude/nnxs_fix_20261206/synth/lg_elong_sw015",
+     "truth": "elongated",
+     "baseline_sol": null,
+     "col_offset": 0,
+     "length_km": 250.0,
+     "width_km": 30.0,
+     "vr": 2.5,
+     "center_km": 0.0,
+     "noise_scale": 1.0
+    },
+    "R": "<project>/handoff/codex_event_campaign_20261205/runs/us60007idc_claude/nnxs_fix_20261206/runs/LG1_NP1_B"
+   },
+   "truth_extent": {
+    "L20_km": 235.70135861056195,
+    "L50_km": 214.75012673406758,
+    "L20_from_km": -117.85067930528098,
+    "L20_to_km": 117.85067930528098,
+    "L90_km": 204.27451079582036,
+    "peak_column_km": -89.04273547510118,
+    "centroid_along_strike_km": 6.775126274401329e-16
+   },
+   "recovered_extent": {
+    "L20_km": 99.51835141334838,
+    "L50_km": 26.189039845617998,
+    "L20_from_km": -23.570135861056198,
+    "L20_to_km": 75.94821555229218,
+    "L90_km": 162.37204704283158,
+    "peak_column_km": 62.85369562948319,
+    "centroid_along_strike_km": 15.495412650962198
+   },
+   "truth_peak_slip_m": 1.4975991508158881,
+   "recovered_peak_slip_m": 4.5423172,
+   "slip_correlation": 0.5432517090253439,
+   "average_misfit": 0.1797842475390516,
+   "objective": 0.189041451,
+   "slip_smoothness": 20.4027081,
+   "moment_inv_dyne_cm": 5.38044183e+27,
+   "old_dir": "<project>/handoff/codex_event_campaign_20261205/runs/us60007idc_claude/cand_20261206/synth/lg_elong_sw015"
+  },
+  "lg_elong_sw015_noisefree": {
+   "truth": {
+    "truth": "elongated",
+    "M0_dyne_cm": 5.322123548262304e+27,
+    "peak_slip_m": 1.4975991508158881,
+    "args": {
+     "R": "<project>/handoff/codex_event_campaign_20261205/runs/us60007idc_claude/nnxs_fix_20261206/runs/LG1_NP1_B",
+     "S": "<project>/handoff/codex_event_campaign_20261205/runs/us60007idc_claude/nnxs_fix_20261206/synth/lg_elong_sw015_noisefree",
+     "truth": "elongated",
+     "baseline_sol": null,
+     "col_offset": 0,
+     "length_km": 250.0,
+     "width_km": 30.0,
+     "vr": 2.5,
+     "center_km": 0.0,
+     "noise_scale": 0.0
+    },
+    "R": "<project>/handoff/codex_event_campaign_20261205/runs/us60007idc_claude/nnxs_fix_20261206/runs/LG1_NP1_B"
+   },
+   "truth_extent": {
+    "L20_km": 235.70135861056195,
+    "L50_km": 214.75012673406758,
+    "L20_from_km": -117.85067930528098,
+    "L20_to_km": 117.85067930528098,
+    "L90_km": 204.27451079582036,
+    "peak_column_km": -89.04273547510118,
+    "centroid_along_strike_km": 6.775126274401329e-16
+   },
+   "recovered_extent": {
+    "L20_km": 193.79889485757317,
+    "L50_km": 52.378079691235996,
+    "L20_from_km": -102.13725539791018,
+    "L20_to_km": 91.66163945966298,
+    "L90_km": 183.323278919326,
+    "peak_column_km": 5.237807969123599,
+    "centroid_along_strike_km": -2.068619614505251
+   },
+   "truth_peak_slip_m": 1.4975991508158881,
+   "recovered_peak_slip_m": 3.97386475,
+   "slip_correlation": 0.7043568763525921,
+   "average_misfit": 0.02236694553056963,
+   "objective": 0.0393612571,
+   "slip_smoothness": 15.6751022,
+   "moment_inv_dyne_cm": 5.29149547e+27,
+   "old_dir": "<project>/handoff/codex_event_campaign_20261205/runs/us60007idc_claude/cand_20261206/synth/lg_elong_sw015_noisefree"
+  }
+ }
+}

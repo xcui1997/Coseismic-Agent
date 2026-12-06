@@ -197,8 +197,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "2022 年界面破裂的倾角与矩是多少？为何 W-phase 矩比 GCMT 低 38%？"
       },
       "finding": {
-        "en": "Under the ZR geometry our far-field objective prefers the shallow NNE plane by 5.5% (SH-fixed GF; old GF 5.6%), but under the GCMT geometry (old GF) the steep plane is better by 2.8% (W62 → far-field unresolved); the GNSS control test favours the shallow plane under ZR (NP2 4.0 vs NP1 11.3 cm), a conditional preference pending W54. The ZR plane dips 22° (GCMT 12°, USGS 18°, Liu et al. 11–37° segments), and its moment is 62% of GCMT; all our FF moments follow the prior (Mw 7.52).",
-        "zh": "ZR 几何下本项目远场目标函数以 5.5%（SH 修正 GF；旧 GF 5.6%）偏好北北东浅倾节面，但 GCMT 几何下（旧 GF）陡倾节面好 2.8%（W62 → 远场未分辨）；ZR 下 GNSS 控制检验偏好浅倾节面（NP2 4.0 对 NP1 11.3 cm），为待 W54 检验的条件性偏好。ZR 节面倾角 22°（GCMT 12°、USGS 18°、Liu 等分段 11–37°），矩为 GCMT 的 62%；所有 FF 矩都跟随先验（Mw 7.52）。"
+        "en": "Under the ZR geometry our far-field objective prefers the shallow NNE plane by 5.5% (SH-fixed GF; old GF 5.6%), but under the GCMT geometry (same SH-fixed GF) the steep plane is better by 3.7% (old GF 2.8%; W62 → far-field unresolved); the GNSS control test favours the shallow plane under ZR (NP2 4.0 vs NP1 11.3 cm), a conditional preference pending W54. The ZR plane dips 22° (GCMT 12°, USGS 18°, Liu et al. 11–37° segments), and its moment is 62% of GCMT; all our FF moments follow the prior (Mw 7.52).",
+        "zh": "ZR 几何下本项目远场目标函数以 5.5%（SH 修正 GF；旧 GF 5.6%）偏好北北东浅倾节面，但 GCMT 几何下（同一修正 GF）陡倾节面好 3.7%（旧 GF 2.8%；W62 → 远场未分辨）；ZR 下 GNSS 控制检验偏好浅倾节面（NP2 4.0 对 NP1 11.3 cm），为待 W54 检验的条件性偏好。ZR 节面倾角 22°（GCMT 12°、USGS 18°、Liu 等分段 11–37°），矩为 GCMT 的 62%；所有 FF 矩都跟随先验（Mw 7.52）。"
       },
       "approach": {
         "en": "Re-run the FF on a Slab2-following multi-segment fault with the moment free, compare the teleseismic objective, GNSS fit and SH/P with the 22° and 12° planes, and repeat the W-phase with a depth/dip grid.",

@@ -1,0 +1,538 @@
+{
+ "schema": "refgeom_newbin_20261206.v1",
+ "event": "us6000pi9w",
+ "folder": "<project>/handoff/codex_event_campaign_20261205/runs/us6000pi9w_claude/refgeom_newbin_20261206",
+ "method": "native replay of the published reference-geometry / variant run inputs (waveforms, weights, windows, plane files, tensor/M0 prior, max_vel, seed -7, 250 iterations byte-identical to the published old-binary runs); installed SH-fixed green_tele (sha256 2143b240...) via the shared GF cache; old-binary control replay for one run; native admission not re-run",
+ "R1_definition": "(worse - better)/better of the inversion objective (modelling_summary); new-binary runs compared only with each other",
+ "jobs": {
+  "CTRL_USGS_NP1": {
+   "status": "completed",
+   "purpose": "control: pre-fix green_tele; Solucion must be byte-identical to the published 2026-12-05 USGS-tensor W-dip 187/49 run",
+   "source_run": "<project>/handoff/codex_event_campaign_20261205/runs/us6000pi9w_claude/ff_usgsref/us6000pi9w/ff/runs_consumer_v2/NP1/B_seed-7",
+   "green_tele": "<coseismic-agent-v6>/runtime/neic-finitefault/fortran_code/bin_inversion_gfortran_f95/green_tele.pre_shfix_20261205",
+   "cpu_affinity": [
+    90
+   ],
+   "gf_seconds": 10.71814513206482,
+   "run_modelling_seconds": 421.34650683403015,
+   "data_identical_to_src": true,
+   "n_data_files_compared": 15,
+   "old_binary_objective": 0.155695543,
+   "old_binary_avg_misfit": 0.13972764152448172,
+   "metrics": {
+    "strike": 186.65,
+    "dip": 49.0,
+    "max_vel": 3.125,
+    "grid": "21x11 cells 3.68x2.70 km",
+    "stk_subfaults": 21,
+    "dip_subfaults": 11,
+    "hyp_stk": 11,
+    "hyp_dip": 5,
+    "Mw": 7.04706747372174,
+    "M0_Nm": 4.683830934519996e+19,
+    "t05_s": 3.7528808341961857,
+    "t50_s": 12.08770040173281,
+    "t95_s": 33.376244863397694,
+    "main_pulse_end_s": 37.08,
+    "peak_slip_m": 2.65818054,
+    "peak_cell_row_col": [
+     2,
+     6
+    ],
+    "centroid_depth_km": 8.245222600814195,
+    "objective": 0.155695543,
+    "avg_misfit": 0.13972764152448172,
+    "slip_smoothness_coef": 0.00060407538,
+    "P_cc": 0.8949731750547888,
+    "SH_cc": 0.6757987515611071,
+    "P_syn_over_obs": 0.8405458401127777,
+    "SH_syn_over_obs": 0.42658356145032184,
+    "SH_gain_needed": 1.2984697113402428,
+    "syn_SH_over_P": 1.3345293086794352,
+    "obs_SH_over_P": 2.2300317418885265,
+    "n_P": 47,
+    "n_SH": 27,
+    "edge_fractions": {
+     "strike_start_col": 0.020102850277120294,
+     "strike_end_col": 0.018005950936109707,
+     "down_dip_row": 0.03753481393282116,
+     "up_dip_row": 0.09704528672245546
+    },
+    "up_dip_row_counted": false,
+    "top_edge_depth_km": 0.8302786002933225,
+    "W26_triggered_edges": [],
+    "along_strike_L90_km": 63.171041764678485,
+    "along_strike_L_slip30_km": 47.817895146691555,
+    "down_dip_W90_km": 26.31468360244696,
+    "solution_sha256": "125cb32df81be8d2a796884603d846d6d81ffa660545af82348f33db3554a5b2"
+   },
+   "error": null,
+   "control_solucion_identical_to_published": true,
+   "control_objective_identical": true
+  },
+  "GCMT_NP1": {
+   "status": "completed",
+   "purpose": "GCMT tensor/M0, W-dipping 171/47, 3.125 km/s, seed -7, new binary",
+   "source_run": "<project>/handoff/codex_event_campaign_20261205/runs/us6000pi9w_claude/ff_gcmtref/us6000pi9w/ff/runs_consumer_v2/NP1/B_seed-7",
+   "green_tele": "patched_installed_via_shared_cache",
+   "cpu_affinity": [
+    95
+   ],
+   "gf_seconds": 11.002445936203003,
+   "run_modelling_seconds": 460.62493896484375,
+   "data_identical_to_src": true,
+   "n_data_files_compared": 15,
+   "old_binary_objective": 0.16193001,
+   "old_binary_avg_misfit": 0.14339352821826784,
+   "metrics": {
+    "strike": 170.6073342698386,
+    "dip": 46.7813580765879,
+    "max_vel": 3.125,
+    "grid": "23x11 cells 3.48x2.70 km",
+    "stk_subfaults": 23,
+    "dip_subfaults": 11,
+    "hyp_stk": 12,
+    "hyp_dip": 5,
+    "Mw": 7.079059826886479,
+    "M0_Nm": 5.2310604689999946e+19,
+    "t05_s": 3.5455979492606557,
+    "t50_s": 12.884625265835195,
+    "t95_s": 39.35706635880877,
+    "main_pulse_end_s": 43.21,
+    "peak_slip_m": 2.5135133400000003,
+    "peak_cell_row_col": [
+     3,
+     7
+    ],
+    "centroid_depth_km": 10.364419095415801,
+    "objective": 0.157581434,
+    "avg_misfit": 0.1408569079757258,
+    "slip_smoothness_coef": 0.000656513497,
+    "P_cc": 0.9028733253473312,
+    "SH_cc": 0.7060785313844964,
+    "P_syn_over_obs": 0.8420186326583957,
+    "SH_syn_over_obs": 0.5427806759558195,
+    "SH_gain_needed": 1.09852605976753,
+    "syn_SH_over_P": 1.637399557789968,
+    "obs_SH_over_P": 2.2300317418885265,
+    "n_P": 47,
+    "n_SH": 27,
+    "edge_fractions": {
+     "strike_start_col": 0.012049034296873467,
+     "strike_end_col": 0.03152050678387981,
+     "down_dip_row": 0.06287660636866556,
+     "up_dip_row": 0.0675303986817668
+    },
+    "up_dip_row_counted": false,
+    "top_edge_depth_km": 1.1457377696527131,
+    "W26_triggered_edges": [],
+    "along_strike_L90_km": 68.60141782537603,
+    "along_strike_L_slip30_km": 69.64473527089218,
+    "down_dip_W90_km": 27.55293755823188,
+    "solution_sha256": "a94f7e8a19b0736f371d56fff48cb85a740d465b42ad66374babe38cc00f1bfa"
+   },
+   "error": null
+  },
+  "GCMT_NP2": {
+   "status": "completed",
+   "purpose": "GCMT tensor/M0, E-dipping 358/43, 3.125 km/s, seed -7, new binary",
+   "source_run": "<project>/handoff/codex_event_campaign_20261205/runs/us6000pi9w_claude/ff_gcmtref/us6000pi9w/ff/runs_consumer_v2/NP2/B_seed-7",
+   "green_tele": "patched_installed_via_shared_cache",
+   "cpu_affinity": [
+    83
+   ],
+   "gf_seconds": 11.664769411087036,
+   "run_modelling_seconds": 412.1146957874298,
+   "data_identical_to_src": true,
+   "n_data_files_compared": 15,
+   "old_binary_objective": 0.161892116,
+   "old_binary_avg_misfit": 0.14142073141472153,
+   "metrics": {
+    "strike": 358.0631505022776,
+    "dip": 43.46147425392746,
+    "max_vel": 3.125,
+    "grid": "23x11 cells 3.48x2.70 km",
+    "stk_subfaults": 23,
+    "dip_subfaults": 11,
+    "hyp_stk": 12,
+    "hyp_dip": 5,
+    "Mw": 7.078674514334855,
+    "M0_Nm": 5.2241034867999965e+19,
+    "t05_s": 3.6926134204776133,
+    "t50_s": 12.848442127310136,
+    "t95_s": 38.5512531145303,
+    "main_pulse_end_s": 41.12,
+    "peak_slip_m": 2.35300919,
+    "peak_cell_row_col": [
+     2,
+     17
+    ],
+    "centroid_depth_km": 10.79489471861088,
+    "objective": 0.158019841,
+    "avg_misfit": 0.13957541374724644,
+    "slip_smoothness_coef": 0.000662260631,
+    "P_cc": 0.9032428989664183,
+    "SH_cc": 0.7476068583060239,
+    "P_syn_over_obs": 0.8519438889292801,
+    "SH_syn_over_obs": 0.5007349526411236,
+    "SH_gain_needed": 1.330934452627282,
+    "syn_SH_over_P": 1.4447204412866537,
+    "obs_SH_over_P": 2.2300317418885265,
+    "n_P": 47,
+    "n_SH": 27,
+    "edge_fractions": {
+     "strike_start_col": 0.03994572724818405,
+     "strike_end_col": 0.015516416396577271,
+     "down_dip_row": 0.07011042582243204,
+     "up_dip_row": 0.06793985147821174
+    },
+    "up_dip_row_counted": false,
+    "top_edge_depth_km": 1.642419867359891,
+    "W26_triggered_edges": [],
+    "along_strike_L90_km": 71.02614588275677,
+    "along_strike_L_slip30_km": 76.60920879798141,
+    "down_dip_W90_km": 27.774466123741515,
+    "solution_sha256": "006d273e82059c8ee047e92a8ae675d1a2e5eade9b132aed8ddfc1648ec79ebb"
+   },
+   "error": null
+  },
+  "USGS6_NP1": {
+   "status": "completed",
+   "purpose": "USGS Mww tensor/M0, W-dipping 187/49, 6.0 km/s, seed -7, new binary",
+   "source_run": "<project>/handoff/codex_event_campaign_20261205/runs/us6000pi9w_claude/ff_usgsref/us6000pi9w/ff/runs_consumer_v2/NP1/B_v6_seed-7",
+   "green_tele": "patched_installed_via_shared_cache",
+   "cpu_affinity": [
+    93
+   ],
+   "gf_seconds": 20.1080219745636,
+   "run_modelling_seconds": 423.52695322036743,
+   "data_identical_to_src": true,
+   "n_data_files_compared": 15,
+   "old_binary_objective": 0.157778174,
+   "old_binary_avg_misfit": 0.14069812000148227,
+   "metrics": {
+    "strike": 186.65,
+    "dip": 49.0,
+    "max_vel": 6.0,
+    "grid": "21x11 cells 3.68x2.70 km",
+    "stk_subfaults": 21,
+    "dip_subfaults": 11,
+    "hyp_stk": 11,
+    "hyp_dip": 5,
+    "Mw": 7.047911409512737,
+    "M0_Nm": 4.697503520699994e+19,
+    "t05_s": 3.4442543974238498,
+    "t50_s": 12.006857593258829,
+    "t95_s": 31.052615632344995,
+    "main_pulse_end_s": 36.39,
+    "peak_slip_m": 2.78771729,
+    "peak_cell_row_col": [
+     2,
+     5
+    ],
+    "centroid_depth_km": 8.440948727131872,
+    "objective": 0.155297175,
+    "avg_misfit": 0.13970821145716325,
+    "slip_smoothness_coef": 0.00059642538,
+    "P_cc": 0.9010799392183388,
+    "SH_cc": 0.7382237370095391,
+    "P_syn_over_obs": 0.8318900276534034,
+    "SH_syn_over_obs": 0.6253798014448841,
+    "SH_gain_needed": 0.9583218128430261,
+    "syn_SH_over_P": 1.8298048163098,
+    "obs_SH_over_P": 2.2300317418885265,
+    "n_P": 47,
+    "n_SH": 27,
+    "edge_fractions": {
+     "strike_start_col": 0.014321688808436447,
+     "strike_end_col": 0.022803910529914255,
+     "down_dip_row": 0.03686073788704632,
+     "up_dip_row": 0.08212455303120512
+    },
+    "up_dip_row_counted": false,
+    "top_edge_depth_km": 0.8302786002933225,
+    "W26_triggered_edges": [],
+    "along_strike_L90_km": 65.59333028316317,
+    "along_strike_L_slip30_km": 40.46129589335439,
+    "down_dip_W90_km": 26.196210932262385,
+    "solution_sha256": "61b609450d4fd4cb327ac7733aa3e5eceb77e054d673b98c1c0a457651cb917c"
+   },
+   "error": null
+  },
+  "USGS6_NP2": {
+   "status": "completed",
+   "purpose": "USGS Mww tensor/M0, E-dipping 349/42, 6.0 km/s, seed -7, new binary",
+   "source_run": "<project>/handoff/codex_event_campaign_20261205/runs/us6000pi9w_claude/ff_usgsref/us6000pi9w/ff/runs_consumer_v2/NP2/B_v6_seed-7",
+   "green_tele": "patched_installed_via_shared_cache",
+   "cpu_affinity": [
+    94
+   ],
+   "gf_seconds": 10.696597576141357,
+   "run_modelling_seconds": 423.2626314163208,
+   "data_identical_to_src": true,
+   "n_data_files_compared": 15,
+   "old_binary_objective": 0.158060938,
+   "old_binary_avg_misfit": 0.14356988637675167,
+   "metrics": {
+    "strike": 348.96,
+    "dip": 42.37,
+    "max_vel": 6.0,
+    "grid": "21x11 cells 3.68x2.70 km",
+    "stk_subfaults": 21,
+    "dip_subfaults": 11,
+    "hyp_stk": 11,
+    "hyp_dip": 5,
+    "Mw": 7.0467463653943465,
+    "M0_Nm": 4.678639122999992e+19,
+    "t05_s": 3.5256763934833204,
+    "t50_s": 11.950355776656762,
+    "t95_s": 32.498033869000224,
+    "main_pulse_end_s": 36.24,
+    "peak_slip_m": 2.37849258,
+    "peak_cell_row_col": [
+     3,
+     10
+    ],
+    "centroid_depth_km": 9.238673608233288,
+    "objective": 0.156595543,
+    "avg_misfit": 0.1421749136570928,
+    "slip_smoothness_coef": 0.000596637256,
+    "P_cc": 0.8974079606240546,
+    "SH_cc": 0.7576077643871848,
+    "P_syn_over_obs": 0.8225124708012204,
+    "SH_syn_over_obs": 0.5531084269137847,
+    "SH_gain_needed": 0.9997619858359009,
+    "syn_SH_over_P": 1.643870383750988,
+    "obs_SH_over_P": 2.2300317418885265,
+    "n_P": 47,
+    "n_SH": 27,
+    "edge_fractions": {
+     "strike_start_col": 0.014742794258466259,
+     "strike_end_col": 0.0317436066547422,
+     "down_dip_row": 0.057803800184227205,
+     "up_dip_row": 0.09374230913513439
+    },
+    "up_dip_row_counted": false,
+    "top_edge_depth_km": 1.8119249635838925,
+    "W26_triggered_edges": [],
+    "along_strike_L90_km": 63.6103687122426,
+    "along_strike_L_slip30_km": 51.49619477336013,
+    "down_dip_W90_km": 27.36451341313651,
+    "solution_sha256": "eaf30adc33cb345b69d10d818805eebc2960cd26d40d237325ba9b21f368be70"
+   },
+   "error": null
+  },
+  "USGS_NP1": {
+   "status": "completed",
+   "purpose": "USGS Mww tensor/M0, W-dipping 187/49, 3.125 km/s, seed -7, new binary (identical inputs of the published USGS-reference workspace)",
+   "source_run": "<project>/handoff/codex_event_campaign_20261205/runs/us6000pi9w_claude/ff_usgsref/us6000pi9w/ff/runs_consumer_v2/NP1/B_seed-7",
+   "green_tele": "patched_installed_via_shared_cache",
+   "cpu_affinity": [
+    91
+   ],
+   "gf_seconds": 10.803747415542603,
+   "run_modelling_seconds": 418.98783779144287,
+   "data_identical_to_src": true,
+   "n_data_files_compared": 15,
+   "old_binary_objective": 0.155695543,
+   "old_binary_avg_misfit": 0.13972764152448172,
+   "metrics": {
+    "strike": 186.65,
+    "dip": 49.0,
+    "max_vel": 3.125,
+    "grid": "21x11 cells 3.68x2.70 km",
+    "stk_subfaults": 21,
+    "dip_subfaults": 11,
+    "hyp_stk": 11,
+    "hyp_dip": 5,
+    "Mw": 7.047921778665924,
+    "M0_Nm": 4.697671759099994e+19,
+    "t05_s": 3.4723214995423466,
+    "t50_s": 12.129957762174875,
+    "t95_s": 32.8296823038756,
+    "main_pulse_end_s": 36.74,
+    "peak_slip_m": 2.82208649,
+    "peak_cell_row_col": [
+     3,
+     5
+    ],
+    "centroid_depth_km": 8.503760256911187,
+    "objective": 0.15470691,
+    "avg_misfit": 0.1392293018326968,
+    "slip_smoothness_coef": 0.000579832937,
+    "P_cc": 0.9009247127165622,
+    "SH_cc": 0.7220366808062032,
+    "P_syn_over_obs": 0.8327418320518661,
+    "SH_syn_over_obs": 0.621502426503149,
+    "SH_gain_needed": 0.9506923205885143,
+    "syn_SH_over_P": 1.8462087226916089,
+    "obs_SH_over_P": 2.2300317418885265,
+    "n_P": 47,
+    "n_SH": 27,
+    "edge_fractions": {
+     "strike_start_col": 0.016972094707458845,
+     "strike_end_col": 0.020668853844867604,
+     "down_dip_row": 0.032647745067097445,
+     "up_dip_row": 0.08377562123995613
+    },
+    "up_dip_row_counted": false,
+    "top_edge_depth_km": 0.8302786002933225,
+    "W26_triggered_edges": [],
+    "along_strike_L90_km": 65.4501155184984,
+    "along_strike_L_slip30_km": 40.46129589335439,
+    "down_dip_W90_km": 25.79588547384323,
+    "solution_sha256": "92510d6effdf286d2e5326e2343798baab5e3dc75c82cba911a07e60c9a8c5c0"
+   },
+   "error": null
+  },
+  "USGS_NP2": {
+   "status": "completed",
+   "purpose": "USGS Mww tensor/M0, E-dipping 349/42, 3.125 km/s, seed -7, new binary",
+   "source_run": "<project>/handoff/codex_event_campaign_20261205/runs/us6000pi9w_claude/ff_usgsref/us6000pi9w/ff/runs_consumer_v2/NP2/B_seed-7",
+   "green_tele": "patched_installed_via_shared_cache",
+   "cpu_affinity": [
+    92
+   ],
+   "gf_seconds": 20.10385751724243,
+   "run_modelling_seconds": 417.11736702919006,
+   "data_identical_to_src": true,
+   "n_data_files_compared": 15,
+   "old_binary_objective": 0.162712589,
+   "old_binary_avg_misfit": 0.1443638434871792,
+   "metrics": {
+    "strike": 348.96,
+    "dip": 42.37,
+    "max_vel": 3.125,
+    "grid": "21x11 cells 3.68x2.70 km",
+    "stk_subfaults": 21,
+    "dip_subfaults": 11,
+    "hyp_stk": 11,
+    "hyp_dip": 5,
+    "Mw": 7.047470895371159,
+    "M0_Nm": 4.690361788299996e+19,
+    "t05_s": 3.523877380109315,
+    "t50_s": 11.974243895634636,
+    "t95_s": 32.51382723013752,
+    "main_pulse_end_s": 36.52,
+    "peak_slip_m": 2.150448,
+    "peak_cell_row_col": [
+     2,
+     11
+    ],
+    "centroid_depth_km": 9.471816840780813,
+    "objective": 0.157013431,
+    "avg_misfit": 0.1424706416183278,
+    "slip_smoothness_coef": 0.000578358129,
+    "P_cc": 0.8988653432619101,
+    "SH_cc": 0.7451193824646258,
+    "P_syn_over_obs": 0.8237585816079304,
+    "SH_syn_over_obs": 0.5360347537368503,
+    "SH_gain_needed": 1.0063604973470905,
+    "syn_SH_over_P": 1.6457632887248428,
+    "obs_SH_over_P": 2.2300317418885265,
+    "n_P": 47,
+    "n_SH": 27,
+    "edge_fractions": {
+     "strike_start_col": 0.012900568811330643,
+     "strike_end_col": 0.028446833319516616,
+     "down_dip_row": 0.055229316221657575,
+     "up_dip_row": 0.09088705269247638
+    },
+    "up_dip_row_counted": false,
+    "top_edge_depth_km": 1.8119249635838925,
+    "W26_triggered_edges": [],
+    "along_strike_L90_km": 57.00853342718727,
+    "along_strike_L_slip30_km": 55.17449440002871,
+    "down_dip_W90_km": 27.255646000428644,
+    "solution_sha256": "e5e5a004127004403b1089f94d35a8e8ceaaae452f1ea12100c364ee1750d585"
+   },
+   "error": null
+  }
+ },
+ "pairs": {
+  "USGS_3125": {
+   "jobs": [
+    "USGS_NP1",
+    "USGS_NP2"
+   ],
+   "labels": [
+    "W-dip",
+    "E-dip"
+   ],
+   "new_objectives": [
+    0.15470691,
+    0.157013431
+   ],
+   "new_avg_misfit": [
+    0.1392293018326968,
+    0.1424706416183278
+   ],
+   "R1_objective_pct": 1.4908972068539186,
+   "R1_avg_misfit_pct": 2.328058636339284,
+   "better": "NP1 W-dip",
+   "old_binary_objectives": [
+    0.155695543,
+    0.162712589
+   ],
+   "old_binary_R1_pct": 4.506902294563435,
+   "old_binary_better": "NP1 W-dip",
+   "sign_changed_vs_old": false
+  },
+  "USGS_6000": {
+   "jobs": [
+    "USGS6_NP1",
+    "USGS6_NP2"
+   ],
+   "labels": [
+    "W-dip",
+    "E-dip"
+   ],
+   "new_objectives": [
+    0.155297175,
+    0.156595543
+   ],
+   "new_avg_misfit": [
+    0.13970821145716325,
+    0.1421749136570928
+   ],
+   "R1_objective_pct": 0.8360538432202609,
+   "R1_avg_misfit_pct": 1.7656100340858563,
+   "better": "NP1 W-dip",
+   "old_binary_objectives": [
+    0.157778174,
+    0.158060938
+   ],
+   "old_binary_R1_pct": 0.17921616965856044,
+   "old_binary_better": "NP1 W-dip",
+   "sign_changed_vs_old": false
+  },
+  "GCMT_3125": {
+   "jobs": [
+    "GCMT_NP1",
+    "GCMT_NP2"
+   ],
+   "labels": [
+    "W-dip",
+    "E-dip"
+   ],
+   "new_objectives": [
+    0.157581434,
+    0.158019841
+   ],
+   "new_avg_misfit": [
+    0.1408569079757258,
+    0.13957541374724644
+   ],
+   "R1_objective_pct": 0.27820980484287366,
+   "R1_avg_misfit_pct": 0.9181375100918516,
+   "better": "NP1 W-dip",
+   "old_binary_objectives": [
+    0.16193001,
+    0.161892116
+   ],
+   "old_binary_R1_pct": 0.02340694589476521,
+   "old_binary_better": "NP2 E-dip",
+   "sign_changed_vs_old": true
+  }
+ }
+}

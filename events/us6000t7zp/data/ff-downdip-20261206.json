@@ -1,0 +1,812 @@
+{
+ "schema": "t7zp_downdip_20261206.v1",
+ "folder": "<project>/handoff/codex_event_campaign_20261205/runs/us6000t7zp_claude/downdip_20261206",
+ "green_tele_sha256": "2143b2408d4cf4b9ec8bac8874fdc3672aa9aec8967b4cef853cba555b0990e2",
+ "method": "native replay of the admitted 2026-12-05 expanded-grid (58x7, 280 km) inputs, hash-identical to the recheck_20261206 replays; nested +3 down-dip rows (7 -> 10, same 4.83 x 4.24 km cells, top edge, columns, hypocentre cell), plane files regenerated with the installed writers and ff_runner_zr policy; patched green_tele via the shared GF cache; t7zc origin, ZR prior, seed -7, 250 iterations; native admission not re-run (diagnostic mode as published)",
+ "R1_definition": "(worse - better) / better of the inversion objective",
+ "jobs": {
+  "DD_NP1": {
+   "status": "completed",
+   "purpose": "W26/W39 nested down-dip expansion of the expanded 58x7 grid, NP1 E-W (patched XG_NP1 bottom row 10.8 %, fit P CC 0.77, misfit 0.15 -> W63 gate met): 7 -> 10 rows of 4.24 km (width 29.7 -> 42.4 km, x1.43 < 2; length unchanged 280 km), same cells/spacing/top edge/hypocentre, patched GF, 3.125 km/s, t7zc origin, ZR prior, seed -7",
+   "source_run": "<project>/handoff/codex_event_campaign_20261205/runs/us6000t7zp_claude/zr_t7zc_20261205_xgrid/us6000t7zp/ff/runs_consumer_v2/NP1/B_seed-7",
+   "cpu_affinity": [
+    96
+   ],
+   "green_tele": "patched_installed_via_shared_cache",
+   "gf_seconds": 20.14418315887451,
+   "run_modelling_seconds": 941.802099943161,
+   "data_identical_to_src": true,
+   "n_data_files": 15,
+   "metrics": {
+    "strike": 83.51749680231377,
+    "dip": 66.79752922062342,
+    "max_vel": 3.125,
+    "grid": "58x10 cells 4.83x4.24 km",
+    "stk_subfaults": 58,
+    "dip_subfaults": 10,
+    "Mw": 7.570348135195823,
+    "M0_Nm": 2.8544484403699984e+20,
+    "t95_s": 153.14990727907613,
+    "main_pulse_end_s": 87.73,
+    "peak_slip_m": 3.23498199,
+    "peak_cell_row_col": [
+     1,
+     28
+    ],
+    "centroid_depth_km": 16.78288115166299,
+    "objective": 0.180623487,
+    "avg_misfit": 0.15552843944377343,
+    "P_cc": 0.8249149291786539,
+    "SH_cc": 0.7665605205654233,
+    "syn_SH_over_P": 10.038557589264261,
+    "obs_SH_over_P": 10.886043131178761,
+    "edge_fractions": {
+     "strike_start_col": 0.011783190589226484,
+     "strike_end_col": 0.01590114656060019,
+     "down_dip_row": 0.032729586241147884,
+     "up_dip_row": 0.14169391857979163
+    },
+    "up_dip_row_counted": true,
+    "top_edge_depth_km": 4.150468213123311,
+    "W26_triggered_edges": [
+     "up_dip_row"
+    ],
+    "along_strike_L90_km": 237.99752362728597,
+    "down_dip_W90_km": 36.42951330715008,
+    "solution_sha256": "e8771a0ef7a00dc6d500f49c7a520617f41337f8157020d393fe442834676302"
+   },
+   "row_moment_fractions_top_to_bottom": [
+    0.14169391857979163,
+    0.18883129079400446,
+    0.18333911658329502,
+    0.12459194040789927,
+    0.08958817096967861,
+    0.08002265904315709,
+    0.06579204106263589,
+    0.05168718023187546,
+    0.04172409608651474,
+    0.032729586241147884
+   ],
+   "moment_fraction_new_rows_8_10": 0.1261408625595381,
+   "moment_fraction_old_bottom_row_7": 0.06579204106263589
+  },
+  "DD_NP2": {
+   "status": "completed",
+   "purpose": "paired R1 partner: same +3 down-dip rows on the expanded NP2 N-S grid (bottom row 7.4 %, not triggering), patched GF, 3.125 km/s",
+   "source_run": "<project>/handoff/codex_event_campaign_20261205/runs/us6000t7zp_claude/zr_t7zc_20261205_xgrid/us6000t7zp/ff/runs_consumer_v2/NP2/B_seed-7",
+   "cpu_affinity": [
+    97
+   ],
+   "green_tele": "patched_installed_via_shared_cache",
+   "gf_seconds": 20.10887050628662,
+   "run_modelling_seconds": 899.9215354919434,
+   "data_identical_to_src": true,
+   "n_data_files": 15,
+   "metrics": {
+    "strike": 176.17096706562984,
+    "dip": 83.8358329247071,
+    "max_vel": 3.125,
+    "grid": "58x10 cells 4.83x4.24 km",
+    "stk_subfaults": 58,
+    "dip_subfaults": 10,
+    "Mw": 7.571908255423692,
+    "M0_Nm": 2.8698710488579962e+20,
+    "t95_s": 166.5878580739757,
+    "main_pulse_end_s": 78.26,
+    "peak_slip_m": 4.36214966,
+    "peak_cell_row_col": [
+     1,
+     4
+    ],
+    "centroid_depth_km": 19.60216799959206,
+    "objective": 0.201359972,
+    "avg_misfit": 0.17774466707177788,
+    "P_cc": 0.5908988104757367,
+    "SH_cc": 0.6821482939715403,
+    "syn_SH_over_P": 14.298118830046802,
+    "obs_SH_over_P": 10.886043131178761,
+    "edge_fractions": {
+     "strike_start_col": 0.030828169103697445,
+     "strike_end_col": 0.04787957286606256,
+     "down_dip_row": 0.036997508550863686,
+     "up_dip_row": 0.10741379346387936
+    },
+    "up_dip_row_counted": false,
+    "top_edge_depth_km": 3.6725105961336024,
+    "W26_triggered_edges": [],
+    "along_strike_L90_km": 273.19956788708316,
+    "down_dip_W90_km": 37.24775154072574,
+    "solution_sha256": "2f6b340e91fe9cd4ae465236328948f8008d807351fab561097170a11ec15cd8"
+   },
+   "row_moment_fractions_top_to_bottom": [
+    0.10741379346387936,
+    0.14465408780829891,
+    0.15868838350114098,
+    0.126254113770785,
+    0.10259098975724323,
+    0.10393873495420569,
+    0.08925025195885501,
+    0.07139560645818348,
+    0.05881652977654466,
+    0.036997508550863686
+   ],
+   "moment_fraction_new_rows_8_10": 0.1672096447855918,
+   "moment_fraction_old_bottom_row_7": 0.08925025195885501
+  },
+  "DD6_NP1": {
+   "status": "completed",
+   "purpose": "6.0 km/s speed variant of DD_NP1 (keeps the published 6.0 km/s plane comparison; patched XG6_NP1 bottom row 9.4 %)",
+   "source_run": "<project>/handoff/codex_event_campaign_20261205/runs/us6000t7zp_claude/zr_t7zc_20261205_xgrid/us6000t7zp/ff/runs_consumer_v2/NP1/B_v6_seed-7",
+   "cpu_affinity": [
+    98
+   ],
+   "green_tele": "patched_installed_via_shared_cache",
+   "gf_seconds": 14.955076694488525,
+   "run_modelling_seconds": 961.7701573371887,
+   "data_identical_to_src": true,
+   "n_data_files": 15,
+   "metrics": {
+    "strike": 83.51749680231377,
+    "dip": 66.79752922062342,
+    "max_vel": 6.0,
+    "grid": "58x10 cells 4.83x4.24 km",
+    "stk_subfaults": 58,
+    "dip_subfaults": 10,
+    "Mw": 7.5711430959407515,
+    "M0_Nm": 2.8622966607799953e+20,
+    "t95_s": 153.92813941074675,
+    "main_pulse_end_s": 88.83,
+    "peak_slip_m": 2.8739642300000003,
+    "peak_cell_row_col": [
+     1,
+     33
+    ],
+    "centroid_depth_km": 16.489400460846262,
+    "objective": 0.182309881,
+    "avg_misfit": 0.1543836476542664,
+    "P_cc": 0.8334573392261915,
+    "SH_cc": 0.7971028048997136,
+    "syn_SH_over_P": 10.853172101250962,
+    "obs_SH_over_P": 10.886043131178761,
+    "edge_fractions": {
+     "strike_start_col": 0.01012908598792807,
+     "strike_end_col": 0.0020198028664242494,
+     "down_dip_row": 0.031624979492982576,
+     "up_dip_row": 0.13905995446032252
+    },
+    "up_dip_row_counted": true,
+    "top_edge_depth_km": 4.150468213123311,
+    "W26_triggered_edges": [
+     "up_dip_row"
+    ],
+    "along_strike_L90_km": 233.34178678507303,
+    "down_dip_W90_km": 36.41538722851811,
+    "solution_sha256": "016bba04d9b374a170304c7a161100884057ea3e096265bf0661a4d0fafc5c86"
+   },
+   "row_moment_fractions_top_to_bottom": [
+    0.13905995446032252,
+    0.18871429936015194,
+    0.19708738116833494,
+    0.1386930392784022,
+    0.08786079341317074,
+    0.07364227631546727,
+    0.053091607198601336,
+    0.046187147339218866,
+    0.04403852197334779,
+    0.031624979492982576
+   ],
+   "moment_fraction_new_rows_8_10": 0.12185064880554922,
+   "moment_fraction_old_bottom_row_7": 0.053091607198601336
+  },
+  "DD6_NP2": {
+   "status": "completed",
+   "purpose": "6.0 km/s speed variant of DD_NP2",
+   "source_run": "<project>/handoff/codex_event_campaign_20261205/runs/us6000t7zp_claude/zr_t7zc_20261205_xgrid/us6000t7zp/ff/runs_consumer_v2/NP2/B_v6_seed-7",
+   "cpu_affinity": [
+    99
+   ],
+   "green_tele": "patched_installed_via_shared_cache",
+   "gf_seconds": 14.858524560928345,
+   "run_modelling_seconds": 922.515721321106,
+   "data_identical_to_src": true,
+   "n_data_files": 15,
+   "metrics": {
+    "strike": 176.17096706562984,
+    "dip": 83.8358329247071,
+    "max_vel": 6.0,
+    "grid": "58x10 cells 4.83x4.24 km",
+    "stk_subfaults": 58,
+    "dip_subfaults": 10,
+    "Mw": 7.571149878475897,
+    "M0_Nm": 2.862363713859996e+20,
+    "t95_s": 163.9821021440308,
+    "main_pulse_end_s": 61.690000000000005,
+    "peak_slip_m": 3.51761261,
+    "peak_cell_row_col": [
+     1,
+     3
+    ],
+    "centroid_depth_km": 19.668921849868916,
+    "objective": 0.197827935,
+    "avg_misfit": 0.17784175097188834,
+    "P_cc": 0.6358500440745289,
+    "SH_cc": 0.723781755656863,
+    "syn_SH_over_P": 14.118128754118029,
+    "obs_SH_over_P": 10.886043131178761,
+    "edge_fractions": {
+     "strike_start_col": 0.02433735086239541,
+     "strike_end_col": 0.026378607524401073,
+     "down_dip_row": 0.053447578048595484,
+     "up_dip_row": 0.10547969554604518
+    },
+    "up_dip_row_counted": false,
+    "top_edge_depth_km": 3.6725105961336024,
+    "W26_triggered_edges": [],
+    "along_strike_L90_km": 269.0630749029285,
+    "down_dip_W90_km": 38.45939518357913,
+    "solution_sha256": "7b2f13b09a4e20e2755f5fbc5ff594fd144e14e6be0f658b9156a1691afb7b24"
+   },
+   "row_moment_fractions_top_to_bottom": [
+    0.10547969554604518,
+    0.14753962483352512,
+    0.16901080266547197,
+    0.14307085655014348,
+    0.10152639023225604,
+    0.07238899336820424,
+    0.06434639920432156,
+    0.06999206939701964,
+    0.07319759015441728,
+    0.053447578048595484
+   ],
+   "moment_fraction_new_rows_8_10": 0.1966372376000324,
+   "moment_fraction_old_bottom_row_7": 0.06434639920432156
+  }
+ },
+ "baselines": {
+  "XG_NP1": {
+   "status": "completed",
+   "purpose": "patched expanded 58x7 (280 km) grid NP1, 3.125 km/s (carries the published 7.3 %)",
+   "source_run": "<project>/handoff/codex_event_campaign_20261205/runs/us6000t7zp_claude/zr_t7zc_20261205_xgrid/us6000t7zp/ff/runs_consumer_v2/NP1/B_seed-7",
+   "cpu_affinity": [
+    92
+   ],
+   "green_tele": "patched_installed_via_shared_cache",
+   "gf_seconds": 9.513412475585938,
+   "run_modelling_seconds": 630.6535120010376,
+   "data_identical_to_src": true,
+   "n_data_files": 15,
+   "metrics": {
+    "strike": 83.51749680231377,
+    "dip": 66.79752922062342,
+    "max_vel": 3.125,
+    "grid": "58x7 cells 4.83x4.24 km",
+    "stk_subfaults": 58,
+    "dip_subfaults": 7,
+    "Mw": 7.571594027061165,
+    "M0_Nm": 2.866758049269997e+20,
+    "t95_s": 162.8549296224355,
+    "main_pulse_end_s": 86.4,
+    "peak_slip_m": 3.43276886,
+    "peak_cell_row_col": [
+     1,
+     32
+    ],
+    "centroid_depth_km": 15.521683078462965,
+    "objective": 0.175391957,
+    "avg_misfit": 0.15302734039446494,
+    "P_cc": 0.7712069034935878,
+    "SH_cc": 0.7937563179431241,
+    "syn_SH_over_P": 10.394060838922552,
+    "obs_SH_over_P": 10.886043131178761,
+    "edge_fractions": {
+     "strike_start_col": 0.007400341652621243,
+     "strike_end_col": 0.003722305760235777,
+     "down_dip_row": 0.1080291997711008,
+     "up_dip_row": 0.1406325052449619
+    },
+    "up_dip_row_counted": true,
+    "top_edge_depth_km": 4.150468213123311,
+    "W26_triggered_edges": [
+     "down_dip_row",
+     "up_dip_row"
+    ],
+    "along_strike_L90_km": 222.69281249471618,
+    "down_dip_W90_km": 27.736245222658695,
+    "solution_sha256": "4fc3784a47496decab4778921b2ca253b476c1646ab37fa7e75ec1e59baaebcf"
+   },
+   "row_moment_fractions_top_to_bottom": [
+    0.1406325052449619,
+    0.17687878302081392,
+    0.18731120442366495,
+    0.1373743557117711,
+    0.11140636440571837,
+    0.138367587421969,
+    0.1080291997711008
+   ]
+  },
+  "XG_NP2": {
+   "status": "completed",
+   "purpose": "patched expanded 58x7 (280 km) grid NP2, 3.125 km/s",
+   "source_run": "<project>/handoff/codex_event_campaign_20261205/runs/us6000t7zp_claude/zr_t7zc_20261205_xgrid/us6000t7zp/ff/runs_consumer_v2/NP2/B_seed-7",
+   "cpu_affinity": [
+    93
+   ],
+   "green_tele": "patched_installed_via_shared_cache",
+   "gf_seconds": 9.542798519134521,
+   "run_modelling_seconds": 604.7615787982941,
+   "data_identical_to_src": true,
+   "n_data_files": 15,
+   "metrics": {
+    "strike": 176.17096706562984,
+    "dip": 83.8358329247071,
+    "max_vel": 3.125,
+    "grid": "58x7 cells 4.83x4.24 km",
+    "stk_subfaults": 58,
+    "dip_subfaults": 7,
+    "Mw": 7.571496942168197,
+    "M0_Nm": 2.8657969309999992e+20,
+    "t95_s": 162.4140767646978,
+    "main_pulse_end_s": 80.4,
+    "peak_slip_m": 4.32264679,
+    "peak_cell_row_col": [
+     2,
+     3
+    ],
+    "centroid_depth_km": 16.251539746857055,
+    "objective": 0.195613459,
+    "avg_misfit": 0.1770203444989267,
+    "P_cc": 0.5794579616717892,
+    "SH_cc": 0.6807415448267444,
+    "syn_SH_over_P": 15.365317014507774,
+    "obs_SH_over_P": 10.886043131178761,
+    "edge_fractions": {
+     "strike_start_col": 0.025269836538882106,
+     "strike_end_col": 0.006976485941389963,
+     "down_dip_row": 0.07391351686809382,
+     "up_dip_row": 0.10758874676874304
+    },
+    "up_dip_row_counted": false,
+    "top_edge_depth_km": 3.6725105961336024,
+    "W26_triggered_edges": [],
+    "along_strike_L90_km": 260.6708200960375,
+    "down_dip_W90_km": 26.82985031518054,
+    "solution_sha256": "d9b84465b82514d1e8eaa77c4df46d2112a7a97aba872e2a950f3616303b549e"
+   },
+   "row_moment_fractions_top_to_bottom": [
+    0.10758874676874304,
+    0.15471030682738907,
+    0.19455412837135178,
+    0.182422084253394,
+    0.15329339641895234,
+    0.1335178204920759,
+    0.07391351686809382
+   ]
+  },
+  "XG6_NP1": {
+   "status": "completed",
+   "purpose": "patched expanded grid NP1, 6.0 km/s speed variant (W41 sign stability)",
+   "source_run": "<project>/handoff/codex_event_campaign_20261205/runs/us6000t7zp_claude/zr_t7zc_20261205_xgrid/us6000t7zp/ff/runs_consumer_v2/NP1/B_v6_seed-7",
+   "cpu_affinity": [
+    94
+   ],
+   "green_tele": "patched_installed_via_shared_cache",
+   "gf_seconds": 0.009181499481201172,
+   "run_modelling_seconds": 646.9202544689178,
+   "data_identical_to_src": true,
+   "n_data_files": 15,
+   "metrics": {
+    "strike": 83.51749680231377,
+    "dip": 66.79752922062342,
+    "max_vel": 6.0,
+    "grid": "58x7 cells 4.83x4.24 km",
+    "stk_subfaults": 58,
+    "dip_subfaults": 7,
+    "Mw": 7.568800326482997,
+    "M0_Nm": 2.8392294410299992e+20,
+    "t95_s": 89.02092980793756,
+    "main_pulse_end_s": 86.97,
+    "peak_slip_m": 2.77651093,
+    "peak_cell_row_col": [
+     1,
+     32
+    ],
+    "centroid_depth_km": 14.858551268718669,
+    "objective": 0.178613946,
+    "avg_misfit": 0.15329676646890905,
+    "P_cc": 0.8331753963518025,
+    "SH_cc": 0.7568111944267089,
+    "syn_SH_over_P": 10.396524884480026,
+    "obs_SH_over_P": 10.886043131178761,
+    "edge_fractions": {
+     "strike_start_col": 0.00812035711761147,
+     "strike_end_col": 0.0015531890576621432,
+     "down_dip_row": 0.09358605882996422,
+     "up_dip_row": 0.16024490255178103
+    },
+    "up_dip_row_counted": true,
+    "top_edge_depth_km": 4.150468213123311,
+    "W26_triggered_edges": [
+     "up_dip_row"
+    ],
+    "along_strike_L90_km": 214.41908385364673,
+    "down_dip_W90_km": 27.433178853825893,
+    "solution_sha256": "f8530e336797242fa7128096e9ac2fd99ba1ffef779a888eef0ecd6505ad66c9"
+   },
+   "row_moment_fractions_top_to_bottom": [
+    0.16024490255178103,
+    0.19708121327348818,
+    0.18500241608140253,
+    0.13291487138957594,
+    0.10398425476417159,
+    0.12718628310961655,
+    0.09358605882996422
+   ]
+  },
+  "XG6_NP2": {
+   "status": "completed",
+   "purpose": "patched expanded grid NP2, 6.0 km/s speed variant (W41 sign stability)",
+   "source_run": "<project>/handoff/codex_event_campaign_20261205/runs/us6000t7zp_claude/zr_t7zc_20261205_xgrid/us6000t7zp/ff/runs_consumer_v2/NP2/B_v6_seed-7",
+   "cpu_affinity": [
+    95
+   ],
+   "green_tele": "patched_installed_via_shared_cache",
+   "gf_seconds": 0.009049654006958008,
+   "run_modelling_seconds": 615.218184709549,
+   "data_identical_to_src": true,
+   "n_data_files": 15,
+   "metrics": {
+    "strike": 176.17096706562984,
+    "dip": 83.8358329247071,
+    "max_vel": 6.0,
+    "grid": "58x7 cells 4.83x4.24 km",
+    "stk_subfaults": 58,
+    "dip_subfaults": 7,
+    "Mw": 7.571309959016734,
+    "M0_Nm": 2.8639467483399992e+20,
+    "t95_s": 168.3412836216571,
+    "main_pulse_end_s": 85.21000000000001,
+    "peak_slip_m": 3.81932678,
+    "peak_cell_row_col": [
+     1,
+     4
+    ],
+    "centroid_depth_km": 14.62793634790106,
+    "objective": 0.196577519,
+    "avg_misfit": 0.17577776351159743,
+    "P_cc": 0.5473200969886185,
+    "SH_cc": 0.7150440400607008,
+    "syn_SH_over_P": 14.39742222703235,
+    "obs_SH_over_P": 10.886043131178761,
+    "edge_fractions": {
+     "strike_start_col": 0.027758899513784525,
+     "strike_end_col": 0.013962367150568538,
+     "down_dip_row": 0.049586906398421775,
+     "up_dip_row": 0.1339798484459973
+    },
+    "up_dip_row_counted": false,
+    "top_edge_depth_km": 3.6725105961336024,
+    "W26_triggered_edges": [],
+    "along_strike_L90_km": 266.2269801595295,
+    "down_dip_W90_km": 25.438815683962027,
+    "solution_sha256": "8410e71371c9816516618a40144e6ae3299ed2a22481ad1486b932a6bd495515"
+   },
+   "row_moment_fractions_top_to_bottom": [
+    0.1339798484459973,
+    0.19800248856885488,
+    0.2287079590706968,
+    0.17702902237755228,
+    0.11705997930803691,
+    0.09563379583043997,
+    0.049586906398421775
+   ]
+  }
+ },
+ "pairs": {
+  "DD_3125": {
+   "jobs": [
+    "DD_NP1",
+    "DD_NP2"
+   ],
+   "objectives": [
+    0.180623487,
+    0.201359972
+   ],
+   "R1_objective_pct": 11.480503086511668,
+   "better": "NP1",
+   "R1_misfit_pct": 14.284350635457935
+  },
+  "DD_60": {
+   "jobs": [
+    "DD6_NP1",
+    "DD6_NP2"
+   ],
+   "objectives": [
+    0.182309881,
+    0.197827935
+   ],
+   "R1_objective_pct": 8.511910552999595,
+   "better": "NP1",
+   "R1_misfit_pct": 15.194681350032004
+  },
+  "XG_3125": {
+   "jobs": [
+    "XG_NP1",
+    "XG_NP2"
+   ],
+   "objectives": [
+    0.175391957,
+    0.195613459
+   ],
+   "R1_objective_pct": 11.529321153534998,
+   "better": "NP1",
+   "R1_misfit_pct": 15.678900281880345
+  },
+  "XG_60": {
+   "jobs": [
+    "XG6_NP1",
+    "XG6_NP2"
+   ],
+   "objectives": [
+    0.178613946,
+    0.196577519
+   ],
+   "R1_objective_pct": 10.057206283321243,
+   "better": "NP1",
+   "R1_misfit_pct": 14.665017117140481
+  },
+  "DDNP1_vs_XGNP2_3125": {
+   "jobs": [
+    "DD_NP1",
+    "XG_NP2"
+   ],
+   "objectives": [
+    0.180623487,
+    0.195613459
+   ],
+   "R1_objective_pct": 8.29901595244919,
+   "better": "NP1",
+   "R1_misfit_pct": 13.818633512955051
+  },
+  "DDNP1_vs_XGNP2_60": {
+   "jobs": [
+    "DD6_NP1",
+    "XG6_NP2"
+   ],
+   "objectives": [
+    0.182309881,
+    0.196577519
+   ],
+   "R1_objective_pct": 7.826036593156461,
+   "better": "NP1",
+   "R1_misfit_pct": 13.857760314901979
+  }
+ },
+ "comparisons": {
+  "DD_NP1": {
+   "vs": "XG_NP1",
+   "objective_change_pct": 2.9827650534739236,
+   "misfit_change_pct": 1.6344131988841326,
+   "down_dip_row_before": 0.1080291997711008,
+   "down_dip_row_after": 0.032729586241147884,
+   "counted_edges_after": {
+    "strike_start_col": 0.011783190589226484,
+    "strike_end_col": 0.01590114656060019,
+    "down_dip_row": 0.032729586241147884
+   },
+   "max_counted_edge_after": 0.032729586241147884,
+   "W26_cleared": true,
+   "t95": [
+    162.8549296224355,
+    153.14990727907613
+   ],
+   "main_pulse_end": [
+    86.4,
+    87.73
+   ],
+   "peak_slip": [
+    3.43276886,
+    3.23498199
+   ],
+   "Mw": [
+    7.571594027061165,
+    7.570348135195823
+   ],
+   "centroid_depth_km": [
+    15.521683078462965,
+    16.78288115166299
+   ],
+   "W90_km": [
+    27.736245222658695,
+    36.42951330715008
+   ],
+   "P_cc": [
+    0.7712069034935878,
+    0.8249149291786539
+   ],
+   "SH_cc": [
+    0.7937563179431241,
+    0.7665605205654233
+   ],
+   "W39": {
+    "width_km": [
+     29.7,
+     42.42857142857143
+    ],
+    "growth": 1.4285714285714286,
+    "length_km_unchanged": true,
+    "bottom_depth_km": 43.14734679230122
+   }
+  },
+  "DD_NP2": {
+   "vs": "XG_NP2",
+   "objective_change_pct": 2.937687943036682,
+   "misfit_change_pct": 0.4091747617492425,
+   "down_dip_row_before": 0.07391351686809382,
+   "down_dip_row_after": 0.036997508550863686,
+   "counted_edges_after": {
+    "strike_start_col": 0.030828169103697445,
+    "strike_end_col": 0.04787957286606256,
+    "down_dip_row": 0.036997508550863686
+   },
+   "max_counted_edge_after": 0.04787957286606256,
+   "W26_cleared": true,
+   "t95": [
+    162.4140767646978,
+    166.5878580739757
+   ],
+   "main_pulse_end": [
+    80.4,
+    78.26
+   ],
+   "peak_slip": [
+    4.32264679,
+    4.36214966
+   ],
+   "Mw": [
+    7.571496942168197,
+    7.571908255423692
+   ],
+   "centroid_depth_km": [
+    16.251539746857055,
+    19.60216799959206
+   ],
+   "W90_km": [
+    26.82985031518054,
+    37.24775154072574
+   ],
+   "P_cc": [
+    0.5794579616717892,
+    0.5908988104757367
+   ],
+   "SH_cc": [
+    0.6807415448267444,
+    0.6821482939715403
+   ],
+   "W39": {
+    "width_km": [
+     29.7,
+     42.42857142857143
+    ],
+    "growth": 1.4285714285714286,
+    "length_km_unchanged": true,
+    "bottom_depth_km": 45.85577328857626
+   }
+  },
+  "DD6_NP1": {
+   "vs": "XG6_NP1",
+   "objective_change_pct": 2.069230921083842,
+   "misfit_change_pct": 0.7090046387754567,
+   "down_dip_row_before": 0.09358605882996422,
+   "down_dip_row_after": 0.031624979492982576,
+   "counted_edges_after": {
+    "strike_start_col": 0.01012908598792807,
+    "strike_end_col": 0.0020198028664242494,
+    "down_dip_row": 0.031624979492982576
+   },
+   "max_counted_edge_after": 0.031624979492982576,
+   "W26_cleared": true,
+   "t95": [
+    89.02092980793756,
+    153.92813941074675
+   ],
+   "main_pulse_end": [
+    86.97,
+    88.83
+   ],
+   "peak_slip": [
+    2.77651093,
+    2.8739642300000003
+   ],
+   "Mw": [
+    7.568800326482997,
+    7.5711430959407515
+   ],
+   "centroid_depth_km": [
+    14.858551268718669,
+    16.489400460846262
+   ],
+   "W90_km": [
+    27.433178853825893,
+    36.41538722851811
+   ],
+   "P_cc": [
+    0.8331753963518025,
+    0.8334573392261915
+   ],
+   "SH_cc": [
+    0.7568111944267089,
+    0.7971028048997136
+   ],
+   "W39": {
+    "width_km": [
+     29.7,
+     42.42857142857143
+    ],
+    "growth": 1.4285714285714286,
+    "length_km_unchanged": true,
+    "bottom_depth_km": 43.14734679230122
+   }
+  },
+  "DD6_NP2": {
+   "vs": "XG6_NP2",
+   "objective_change_pct": 0.6360930824444999,
+   "misfit_change_pct": 1.174202822392112,
+   "down_dip_row_before": 0.049586906398421775,
+   "down_dip_row_after": 0.053447578048595484,
+   "counted_edges_after": {
+    "strike_start_col": 0.02433735086239541,
+    "strike_end_col": 0.026378607524401073,
+    "down_dip_row": 0.053447578048595484
+   },
+   "max_counted_edge_after": 0.053447578048595484,
+   "W26_cleared": true,
+   "t95": [
+    168.3412836216571,
+    163.9821021440308
+   ],
+   "main_pulse_end": [
+    85.21000000000001,
+    61.690000000000005
+   ],
+   "peak_slip": [
+    3.81932678,
+    3.51761261
+   ],
+   "Mw": [
+    7.571309959016734,
+    7.571149878475897
+   ],
+   "centroid_depth_km": [
+    14.62793634790106,
+    19.668921849868916
+   ],
+   "W90_km": [
+    25.438815683962027,
+    38.45939518357913
+   ],
+   "P_cc": [
+    0.5473200969886185,
+    0.6358500440745289
+   ],
+   "SH_cc": [
+    0.7150440400607008,
+    0.723781755656863
+   ],
+   "W39": {
+    "width_km": [
+     29.7,
+     42.42857142857143
+    ],
+    "growth": 1.4285714285714286,
+    "length_km_unchanged": true,
+    "bottom_depth_km": 45.85577328857626
+   }
+  }
+ },
+ "verdict": {
+  "trigger_cleared_NP1_3125": true,
+  "objective_change_NP1_3125_pct": 2.9827650534739236,
+  "adopted": false,
+  "rule": "adopt only if objective gain >= ~3 % (not when slip just spreads into the new rows)"
+ }
+}

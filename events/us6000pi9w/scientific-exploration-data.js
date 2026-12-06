@@ -392,8 +392,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "哪个节面破裂？主断层是 45–60° 的平面，还是根部低角度的铲形断层？"
       },
       "finding": {
-        "en": "The far field cannot decide: its lean follows the prior (ZR E-dipping 4.5%, USGS W-dipping 4.5%, GCMT tie). LiCSAR InSAR, after a separability test, rejects every E-dipping geometry (null-level residuals) and fits the W-dipping USGS geometry to 6.1 cm training / 6.6 cm held-out; the ZR dip 59° geometry fits neither plane.",
-        "zh": "远场无法判断：其倾向随先验变化（ZR 东倾 4.5%，USGS 西倾 4.5%，GCMT 持平）。LiCSAR InSAR 经可分性检验后否定所有东倾几何（残差在零模型水平），对西倾 USGS 几何的拟合为训练 6.1 cm / 留出 6.6 cm；ZR 倾角 59° 的几何两节面都拟合不了。"
+        "en": "The far field cannot decide: its lean follows the prior (patched green_tele: ZR E-dipping 3.1%, USGS W-dipping 1.5%, GCMT tie). LiCSAR InSAR, after a separability test, rejects every E-dipping geometry (null-level residuals) and fits the W-dipping USGS geometry to 6.1 cm training / 6.6 cm held-out; the ZR dip 59° geometry fits neither plane.",
+        "zh": "远场无法判断：其倾向随先验变化（修正版 green_tele：ZR 东倾 3.1%，USGS 西倾 1.5%，GCMT 持平）。LiCSAR InSAR 经可分性检验后否定所有东倾几何（残差在零模型水平），对西倾 USGS 几何的拟合为训练 6.1 cm / 留出 6.6 cm；ZR 倾角 59° 的几何两节面都拟合不了。"
       },
       "approach": {
         "en": "Grid-search dip (35–65°) and a two-segment listric geometry in the static InSAR test, then rerun the teleseismic FF on the best geometry and compare objectives, SH/P and held-out tracks.",

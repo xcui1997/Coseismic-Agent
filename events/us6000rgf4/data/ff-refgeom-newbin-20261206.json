@@ -1,0 +1,643 @@
+{
+ "schema": "refgeom_newbin_20261206.v1",
+ "event": "us6000rgf4",
+ "folder": "<project>/handoff/codex_event_campaign_20261205/runs/us6000rgf4_claude/refgeom_newbin_20261206",
+ "method": "native replay of the published reference-geometry / variant run inputs (waveforms, weights, windows, plane files, tensor/M0 prior, max_vel, seed -7, 250 iterations byte-identical to the published old-binary runs); installed SH-fixed green_tele (sha256 2143b240...) via the shared GF cache; old-binary control replay for one run; native admission not re-run",
+ "R1_definition": "(worse - better)/better of the inversion objective (modelling_summary); new-binary runs compared only with each other",
+ "jobs": {
+  "CTRL_REF_NP1": {
+   "status": "completed",
+   "purpose": "control: pre-fix green_tele; Solucion must be byte-identical to the published 2026-12-05 GCMT-geometry NP1 (WNW 106/66) run",
+   "source_run": "<project>/handoff/codex_event_campaign_20261205/runs/us6000rgf4_claude/zr_20261205_refgeom/us6000rgf4/ff/runs_consumer_v2/NP1/B_seed-7",
+   "green_tele": "<coseismic-agent-v6>/runtime/neic-finitefault/fortran_code/bin_inversion_gfortran_f95/green_tele.pre_shfix_20261205",
+   "cpu_affinity": [
+    80
+   ],
+   "gf_seconds": 6.398414611816406,
+   "run_modelling_seconds": 377.26296520233154,
+   "data_identical_to_src": true,
+   "n_data_files_compared": 15,
+   "old_binary_objective": 0.184219271,
+   "old_binary_avg_misfit": 0.17222948727970078,
+   "metrics": {
+    "strike": 106.18270530788678,
+    "dip": 66.48269836097596,
+    "max_vel": 3.125,
+    "grid": "31x7 cells 4.72x4.24 km",
+    "stk_subfaults": 31,
+    "dip_subfaults": 7,
+    "hyp_stk": 16,
+    "hyp_dip": 1,
+    "Mw": 7.6103390592873374,
+    "M0_Nm": 3.2772425805999984e+20,
+    "t05_s": 7.783769086681813,
+    "t50_s": 18.8364996180565,
+    "t95_s": 37.56722654041073,
+    "main_pulse_end_s": 38.86,
+    "peak_slip_m": 4.39412262,
+    "peak_cell_row_col": [
+     1,
+     7
+    ],
+    "centroid_depth_km": 13.093814843834497,
+    "objective": 0.184219271,
+    "avg_misfit": 0.17222948727970078,
+    "slip_smoothness_coef": 0.000183092459,
+    "P_cc": 0.7910577967878824,
+    "SH_cc": 0.7911210462045047,
+    "P_syn_over_obs": 0.5835567403831241,
+    "SH_syn_over_obs": 0.35736991921452,
+    "SH_gain_needed": 1.992841083930352,
+    "syn_SH_over_P": 8.959029923346176,
+    "obs_SH_over_P": 15.777756952496857,
+    "n_P": 30,
+    "n_SH": 30,
+    "edge_fractions": {
+     "strike_start_col": 0.0012827049254408188,
+     "strike_end_col": 0.0016307741244535935,
+     "down_dip_row": 0.04011118986984885,
+     "up_dip_row": 0.16110771907013835
+    },
+    "up_dip_row_counted": false,
+    "top_edge_depth_km": 3.693778087417176,
+    "W26_triggered_edges": [],
+    "along_strike_L90_km": 97.19313015299156,
+    "along_strike_L_slip30_km": 103.73723975013881,
+    "down_dip_W90_km": 24.921643210025398,
+    "solution_sha256": "54efbf3294af201d52762425a1850851e3b893d151b38f22785d223337c5659c"
+   },
+   "error": null,
+   "data_identical_to_1206_recheck_baseline": {
+    "waveforms_body.txt": true,
+    "waveforms_surf.txt": true,
+    "wavelets_body.txt": true,
+    "wavelets_surf.txt": true,
+    "Wavelets_tele_body.txt": true,
+    "Wavelets_surf_tele.txt": true,
+    "channels_body.txt": true,
+    "channels_surf.txt": true,
+    "filtro_tele.txt": true,
+    "surf_filter.txt": true,
+    "instrumental_response.txt": true,
+    "body_wave_weight.txt": true,
+    "vel_model.txt": true
+   },
+   "control_solucion_identical_to_published": true,
+   "control_objective_identical": true
+  },
+  "REF_NP1": {
+   "status": "completed",
+   "purpose": "GCMT reference geometry WNW 106/66/11, ZR tensor/M0, 3.125 km/s, seed -7, new binary (identical inputs)",
+   "source_run": "<project>/handoff/codex_event_campaign_20261205/runs/us6000rgf4_claude/zr_20261205_refgeom/us6000rgf4/ff/runs_consumer_v2/NP1/B_seed-7",
+   "green_tele": "patched_installed_via_shared_cache",
+   "cpu_affinity": [
+    81
+   ],
+   "gf_seconds": 6.38789701461792,
+   "run_modelling_seconds": 363.05348014831543,
+   "data_identical_to_src": true,
+   "n_data_files_compared": 15,
+   "old_binary_objective": 0.184219271,
+   "old_binary_avg_misfit": 0.17222948727970078,
+   "metrics": {
+    "strike": 106.18270530788678,
+    "dip": 66.48269836097596,
+    "max_vel": 3.125,
+    "grid": "31x7 cells 4.72x4.24 km",
+    "stk_subfaults": 31,
+    "dip_subfaults": 7,
+    "hyp_stk": 16,
+    "hyp_dip": 1,
+    "Mw": 7.6099182450376555,
+    "M0_Nm": 3.272482762000001e+20,
+    "t05_s": 8.523931754437285,
+    "t50_s": 19.309121459839027,
+    "t95_s": 35.311638673048925,
+    "main_pulse_end_s": 34.81,
+    "peak_slip_m": 5.0430917399999995,
+    "peak_cell_row_col": [
+     1,
+     22
+    ],
+    "centroid_depth_km": 12.93945406608559,
+    "objective": 0.186898485,
+    "avg_misfit": 0.17689374877130318,
+    "slip_smoothness_coef": 0.000168756349,
+    "P_cc": 0.7527514581597912,
+    "SH_cc": 0.8269050261320303,
+    "P_syn_over_obs": 0.4703133948103333,
+    "SH_syn_over_obs": 0.4652057952651517,
+    "SH_gain_needed": 1.5762910162713184,
+    "syn_SH_over_P": 15.076137984914155,
+    "obs_SH_over_P": 15.777756952496857,
+    "n_P": 30,
+    "n_SH": 30,
+    "edge_fractions": {
+     "strike_start_col": 0.003999665376999776,
+     "strike_end_col": 0.002338121315366,
+     "down_dip_row": 0.03557141160580391,
+     "up_dip_row": 0.1697386175566965
+    },
+    "up_dip_row_counted": false,
+    "top_edge_depth_km": 3.693778087417176,
+    "W26_triggered_edges": [],
+    "along_strike_L90_km": 96.04292763925599,
+    "along_strike_L_slip30_km": 99.02191067058705,
+    "down_dip_W90_km": 24.649607391554248,
+    "solution_sha256": "53d4de6d86b2d5a8768a4ac628184d824950b708ae43b6274f5d6a72126c0fb9"
+   },
+   "error": null,
+   "data_identical_to_1206_recheck_baseline": {
+    "waveforms_body.txt": true,
+    "waveforms_surf.txt": true,
+    "wavelets_body.txt": true,
+    "wavelets_surf.txt": true,
+    "Wavelets_tele_body.txt": true,
+    "Wavelets_surf_tele.txt": true,
+    "channels_body.txt": true,
+    "channels_surf.txt": true,
+    "filtro_tele.txt": true,
+    "surf_filter.txt": true,
+    "instrumental_response.txt": true,
+    "body_wave_weight.txt": true,
+    "vel_model.txt": true
+   }
+  },
+  "REF_NP2": {
+   "status": "completed",
+   "purpose": "GCMT reference geometry NNE 12/80/156, ZR tensor/M0, 3.125 km/s, seed -7, new binary",
+   "source_run": "<project>/handoff/codex_event_campaign_20261205/runs/us6000rgf4_claude/zr_20261205_refgeom/us6000rgf4/ff/runs_consumer_v2/NP2/B_seed-7",
+   "green_tele": "patched_installed_via_shared_cache",
+   "cpu_affinity": [
+    82
+   ],
+   "gf_seconds": 6.402495861053467,
+   "run_modelling_seconds": 356.0585672855377,
+   "data_identical_to_src": true,
+   "n_data_files_compared": 15,
+   "old_binary_objective": 0.187920928,
+   "old_binary_avg_misfit": 0.1760379020935685,
+   "metrics": {
+    "strike": 11.689140210482096,
+    "dip": 79.79395211861106,
+    "max_vel": 3.125,
+    "grid": "31x7 cells 4.72x4.24 km",
+    "stk_subfaults": 31,
+    "dip_subfaults": 7,
+    "hyp_stk": 16,
+    "hyp_dip": 1,
+    "Mw": 7.609581791126592,
+    "M0_Nm": 3.268682114599995e+20,
+    "t05_s": 9.171281708219345,
+    "t50_s": 20.19302879111499,
+    "t95_s": 45.107029093880115,
+    "main_pulse_end_s": 40.550000000000004,
+    "peak_slip_m": 6.20450378,
+    "peak_cell_row_col": [
+     1,
+     20
+    ],
+    "centroid_depth_km": 13.834649446368015,
+    "objective": 0.190128192,
+    "avg_misfit": 0.17904785819156388,
+    "slip_smoothness_coef": 0.000166395868,
+    "P_cc": 0.684752859017719,
+    "SH_cc": 0.8388743597926869,
+    "P_syn_over_obs": 0.4935851089408851,
+    "SH_syn_over_obs": 0.4489282334618684,
+    "SH_gain_needed": 1.7441853195177646,
+    "syn_SH_over_P": 15.292038104358376,
+    "obs_SH_over_P": 15.777756952496857,
+    "n_P": 30,
+    "n_SH": 30,
+    "edge_fractions": {
+     "strike_start_col": 0.0010192294579883588,
+     "strike_end_col": 0.016382939093651565,
+     "down_dip_row": 0.050131613921120824,
+     "up_dip_row": 0.1532354623175996
+    },
+    "up_dip_row_counted": false,
+    "top_edge_depth_km": 3.551138983301747,
+    "W26_triggered_edges": [],
+    "along_strike_L90_km": 97.97787366465383,
+    "along_strike_L_slip30_km": 84.87592343193175,
+    "down_dip_W90_km": 25.46828191734158,
+    "solution_sha256": "e1c67b8ab6e333e732b8af590a472b1452bbeccb0217bd2ec03941cf6b0e2244"
+   },
+   "error": null,
+   "data_identical_to_1206_recheck_baseline": {
+    "waveforms_body.txt": true,
+    "waveforms_surf.txt": true,
+    "wavelets_body.txt": true,
+    "wavelets_surf.txt": true,
+    "Wavelets_tele_body.txt": true,
+    "Wavelets_surf_tele.txt": true,
+    "channels_body.txt": true,
+    "channels_surf.txt": true,
+    "filtro_tele.txt": true,
+    "surf_filter.txt": true,
+    "instrumental_response.txt": true,
+    "body_wave_weight.txt": true,
+    "vel_model.txt": true
+   }
+  },
+  "V6_NP1": {
+   "status": "completed",
+   "purpose": "ZR NP1 WNW 284/81, 6.0 km/s, seed -7, new binary",
+   "source_run": "<project>/handoff/codex_event_campaign_20261205/runs/us6000rgf4_claude/zr_20261205/us6000rgf4/ff/runs_consumer_v2/NP1/B_v6_seed-7",
+   "green_tele": "patched_installed_via_shared_cache",
+   "cpu_affinity": [
+    83
+   ],
+   "gf_seconds": 0.007834196090698242,
+   "run_modelling_seconds": 353.45715618133545,
+   "data_identical_to_src": true,
+   "n_data_files_compared": 15,
+   "old_binary_objective": 0.185190856,
+   "old_binary_avg_misfit": 0.17605470931146916,
+   "metrics": {
+    "strike": 284.1011650086752,
+    "dip": 80.993665913718,
+    "max_vel": 6.0,
+    "grid": "31x7 cells 4.72x4.24 km",
+    "stk_subfaults": 31,
+    "dip_subfaults": 7,
+    "hyp_stk": 16,
+    "hyp_dip": 1,
+    "Mw": 7.60881886389998,
+    "M0_Nm": 3.2600802880999975e+20,
+    "t05_s": 12.29155032866063,
+    "t50_s": 22.021963575679155,
+    "t95_s": 38.12240706399495,
+    "main_pulse_end_s": 40.84,
+    "peak_slip_m": 4.89474915,
+    "peak_cell_row_col": [
+     1,
+     8
+    ],
+    "centroid_depth_km": 14.180897775436515,
+    "objective": 0.190270349,
+    "avg_misfit": 0.18068807323321792,
+    "slip_smoothness_coef": 0.000166345213,
+    "P_cc": 0.6359089864866238,
+    "SH_cc": 0.8491429674989135,
+    "P_syn_over_obs": 0.4161490574369567,
+    "SH_syn_over_obs": 0.4685087442962673,
+    "SH_gain_needed": 1.5750489725775094,
+    "syn_SH_over_P": 15.604715076609896,
+    "obs_SH_over_P": 15.777756952496857,
+    "n_P": 30,
+    "n_SH": 30,
+    "edge_fractions": {
+     "strike_start_col": 0.016826803376664975,
+     "strike_end_col": 0.0018943050950438953,
+     "down_dip_row": 0.09095835138858524,
+     "up_dip_row": 0.18550898277185288
+    },
+    "up_dip_row_counted": false,
+    "top_edge_depth_km": 3.543726435242966,
+    "W26_triggered_edges": [],
+    "along_strike_L90_km": 114.50362920330176,
+    "along_strike_L_slip30_km": 103.73723975013881,
+    "down_dip_W90_km": 27.367692367943686,
+    "solution_sha256": "23307961feb199f5cb9a72efdf091d096c67dd098956b422c4f20f9c0c465ded"
+   },
+   "error": null,
+   "data_identical_to_1206_recheck_baseline": {
+    "waveforms_body.txt": true,
+    "waveforms_surf.txt": true,
+    "wavelets_body.txt": true,
+    "wavelets_surf.txt": true,
+    "Wavelets_tele_body.txt": true,
+    "Wavelets_surf_tele.txt": true,
+    "channels_body.txt": true,
+    "channels_surf.txt": true,
+    "filtro_tele.txt": true,
+    "surf_filter.txt": true,
+    "instrumental_response.txt": true,
+    "body_wave_weight.txt": true,
+    "vel_model.txt": true
+   }
+  },
+  "V6_NP2": {
+   "status": "completed",
+   "purpose": "ZR NP2 NNE 15/81, 6.0 km/s, seed -7, new binary",
+   "source_run": "<project>/handoff/codex_event_campaign_20261205/runs/us6000rgf4_claude/zr_20261205/us6000rgf4/ff/runs_consumer_v2/NP2/B_v6_seed-7",
+   "green_tele": "patched_installed_via_shared_cache",
+   "cpu_affinity": [
+    84
+   ],
+   "gf_seconds": 0.008042097091674805,
+   "run_modelling_seconds": 356.31992292404175,
+   "data_identical_to_src": true,
+   "n_data_files_compared": 15,
+   "old_binary_objective": 0.17795673,
+   "old_binary_avg_misfit": 0.1681332772995526,
+   "metrics": {
+    "strike": 15.49729591888888,
+    "dip": 81.26075994559052,
+    "max_vel": 6.0,
+    "grid": "31x7 cells 4.72x4.24 km",
+    "stk_subfaults": 31,
+    "dip_subfaults": 7,
+    "hyp_stk": 16,
+    "hyp_dip": 1,
+    "Mw": 7.610362089444072,
+    "M0_Nm": 3.2775032737999985e+20,
+    "t05_s": 11.280077569200394,
+    "t50_s": 21.036841445291863,
+    "t95_s": 39.37634276205613,
+    "main_pulse_end_s": 41.77,
+    "peak_slip_m": 5.54450867,
+    "peak_cell_row_col": [
+     1,
+     20
+    ],
+    "centroid_depth_km": 15.056910532899693,
+    "objective": 0.181663543,
+    "avg_misfit": 0.17311855379823587,
+    "slip_smoothness_coef": 0.00015938103,
+    "P_cc": 0.7134644735715658,
+    "SH_cc": 0.8893380254365706,
+    "P_syn_over_obs": 0.45572698912603304,
+    "SH_syn_over_obs": 0.4443139088819281,
+    "SH_gain_needed": 1.793520963855458,
+    "syn_SH_over_P": 15.464178575871449,
+    "obs_SH_over_P": 15.777756952496857,
+    "n_P": 30,
+    "n_SH": 30,
+    "edge_fractions": {
+     "strike_start_col": 0.007641411436627685,
+     "strike_end_col": 0.014216211581683149,
+     "down_dip_row": 0.09883994307179081,
+     "up_dip_row": 0.15830060312905733
+    },
+    "up_dip_row_counted": false,
+    "top_edge_depth_km": 3.542201084294763,
+    "W26_triggered_edges": [],
+    "along_strike_L90_km": 116.40577206527212,
+    "along_strike_L_slip30_km": 108.45256882969058,
+    "down_dip_W90_km": 27.553672811317075,
+    "solution_sha256": "bb03c7df70516461723e9030f8b9f17b9ff9cbde331cf76b680eca3a10a0b8e7"
+   },
+   "error": null,
+   "data_identical_to_1206_recheck_baseline": {
+    "waveforms_body.txt": true,
+    "waveforms_surf.txt": true,
+    "wavelets_body.txt": true,
+    "wavelets_surf.txt": true,
+    "Wavelets_tele_body.txt": true,
+    "Wavelets_surf_tele.txt": true,
+    "channels_body.txt": true,
+    "channels_surf.txt": true,
+    "filtro_tele.txt": true,
+    "surf_filter.txt": true,
+    "instrumental_response.txt": true,
+    "body_wave_weight.txt": true,
+    "vel_model.txt": true
+   }
+  },
+  "XG_NP1": {
+   "status": "completed",
+   "purpose": "nested down-dip expanded grid 31x10 on ZR NP1, 3.125 km/s, seed -7, new binary",
+   "source_run": "<project>/handoff/codex_event_campaign_20261205/runs/us6000rgf4_claude/zr_20261205_xgrid/us6000rgf4/ff/runs_consumer_v2/NP1/B_seed-7",
+   "green_tele": "patched_installed_via_shared_cache",
+   "cpu_affinity": [
+    85
+   ],
+   "gf_seconds": 9.168941020965576,
+   "run_modelling_seconds": 488.9285976886749,
+   "data_identical_to_src": true,
+   "n_data_files_compared": 15,
+   "old_binary_objective": 0.186149552,
+   "old_binary_avg_misfit": 0.17450935329519984,
+   "metrics": {
+    "strike": 284.1011650086752,
+    "dip": 80.993665913718,
+    "max_vel": 3.125,
+    "grid": "31x10 cells 4.72x4.24 km",
+    "stk_subfaults": 31,
+    "dip_subfaults": 10,
+    "hyp_stk": 16,
+    "hyp_dip": 1,
+    "Mw": 7.609593410918387,
+    "M0_Nm": 3.268813300359999e+20,
+    "t05_s": 12.549790993138659,
+    "t50_s": 22.488265607097624,
+    "t95_s": 39.28215875448864,
+    "main_pulse_end_s": 40.27,
+    "peak_slip_m": 5.258063959999999,
+    "peak_cell_row_col": [
+     1,
+     9
+    ],
+    "centroid_depth_km": 18.888824117782757,
+    "objective": 0.191048473,
+    "avg_misfit": 0.18010603509506695,
+    "slip_smoothness_coef": 0.000217522917,
+    "P_cc": 0.6417137681636245,
+    "SH_cc": 0.8458394900060646,
+    "P_syn_over_obs": 0.40234415478230445,
+    "SH_syn_over_obs": 0.45461224484958346,
+    "SH_gain_needed": 1.795039222328428,
+    "syn_SH_over_P": 15.03882014161222,
+    "obs_SH_over_P": 15.777756952496857,
+    "n_P": 30,
+    "n_SH": 30,
+    "edge_fractions": {
+     "strike_start_col": 0.0023334859776665572,
+     "strike_end_col": 0.0034116261698922397,
+     "down_dip_row": 0.08024823870213409,
+     "up_dip_row": 0.1518897867141325
+    },
+    "up_dip_row_counted": false,
+    "top_edge_depth_km": 3.543726435242966,
+    "W26_triggered_edges": [],
+    "along_strike_L90_km": 98.41780893851163,
+    "along_strike_L_slip30_km": 99.02191067058705,
+    "down_dip_W90_km": 39.78498870857815,
+    "solution_sha256": "93be85622f9d55d051f9dad132f9b7c7662b059e1b24e1085e1e5f01c9ecbb20"
+   },
+   "error": null,
+   "data_identical_to_1206_recheck_baseline": {
+    "waveforms_body.txt": true,
+    "waveforms_surf.txt": true,
+    "wavelets_body.txt": true,
+    "wavelets_surf.txt": true,
+    "Wavelets_tele_body.txt": true,
+    "Wavelets_surf_tele.txt": true,
+    "channels_body.txt": true,
+    "channels_surf.txt": true,
+    "filtro_tele.txt": true,
+    "surf_filter.txt": true,
+    "instrumental_response.txt": true,
+    "body_wave_weight.txt": true,
+    "vel_model.txt": true
+   }
+  },
+  "XG_NP2": {
+   "status": "completed",
+   "purpose": "nested down-dip expanded grid 31x10 on ZR NP2, 3.125 km/s, seed -7, new binary",
+   "source_run": "<project>/handoff/codex_event_campaign_20261205/runs/us6000rgf4_claude/zr_20261205_xgrid/us6000rgf4/ff/runs_consumer_v2/NP2/B_seed-7",
+   "green_tele": "patched_installed_via_shared_cache",
+   "cpu_affinity": [
+    86
+   ],
+   "gf_seconds": 9.231354236602783,
+   "run_modelling_seconds": 495.93303298950195,
+   "data_identical_to_src": true,
+   "n_data_files_compared": 15,
+   "old_binary_objective": 0.179386139,
+   "old_binary_avg_misfit": 0.16782383738207834,
+   "metrics": {
+    "strike": 15.49729591888888,
+    "dip": 81.26075994559052,
+    "max_vel": 3.125,
+    "grid": "31x10 cells 4.72x4.24 km",
+    "stk_subfaults": 31,
+    "dip_subfaults": 10,
+    "hyp_stk": 16,
+    "hyp_dip": 1,
+    "Mw": 7.6104248908017915,
+    "M0_Nm": 3.27821426826e+20,
+    "t05_s": 11.739170057388705,
+    "t50_s": 21.252300684662046,
+    "t95_s": 39.37278842218234,
+    "main_pulse_end_s": 42.0,
+    "peak_slip_m": 5.9404736300000005,
+    "peak_cell_row_col": [
+     1,
+     20
+    ],
+    "centroid_depth_km": 16.330916784192162,
+    "objective": 0.183488399,
+    "avg_misfit": 0.1733296795908129,
+    "slip_smoothness_coef": 0.000208238052,
+    "P_cc": 0.7039554336172189,
+    "SH_cc": 0.8755553080177909,
+    "P_syn_over_obs": 0.4160442131996069,
+    "SH_syn_over_obs": 0.440066657555491,
+    "SH_gain_needed": 1.8712329624004171,
+    "syn_SH_over_P": 16.31401293662775,
+    "obs_SH_over_P": 15.777756952496857,
+    "n_P": 30,
+    "n_SH": 30,
+    "edge_fractions": {
+     "strike_start_col": 0.002128085609761826,
+     "strike_end_col": 0.005208455763650469,
+     "down_dip_row": 0.04935443743458438,
+     "up_dip_row": 0.14924760767992473
+    },
+    "up_dip_row_counted": false,
+    "top_edge_depth_km": 3.542201084294763,
+    "W26_triggered_edges": [],
+    "along_strike_L90_km": 104.12293682745212,
+    "along_strike_L_slip30_km": 99.02191067058705,
+    "down_dip_W90_km": 38.13565258350882,
+    "solution_sha256": "ddb667d64fe39cb1a1c698b84df01640f4219e8ca00a5cefb46de2835a62cb65"
+   },
+   "error": null,
+   "data_identical_to_1206_recheck_baseline": {
+    "waveforms_body.txt": true,
+    "waveforms_surf.txt": true,
+    "wavelets_body.txt": true,
+    "wavelets_surf.txt": true,
+    "Wavelets_tele_body.txt": true,
+    "Wavelets_surf_tele.txt": true,
+    "channels_body.txt": true,
+    "channels_surf.txt": true,
+    "filtro_tele.txt": true,
+    "surf_filter.txt": true,
+    "instrumental_response.txt": true,
+    "body_wave_weight.txt": true,
+    "vel_model.txt": true
+   }
+  }
+ },
+ "pairs": {
+  "GCMT_3125": {
+   "jobs": [
+    "REF_NP1",
+    "REF_NP2"
+   ],
+   "labels": [
+    "WNW",
+    "NNE"
+   ],
+   "new_objectives": [
+    0.186898485,
+    0.190128192
+   ],
+   "new_avg_misfit": [
+    0.17689374877130318,
+    0.17904785819156388
+   ],
+   "R1_objective_pct": 1.7280541359123367,
+   "R1_avg_misfit_pct": 1.217741969528635,
+   "better": "NP1 WNW",
+   "old_binary_objectives": [
+    0.184219271,
+    0.187920928
+   ],
+   "old_binary_R1_pct": 2.0093755555030923,
+   "old_binary_better": "NP1 WNW",
+   "sign_changed_vs_old": false
+  },
+  "ZR_6000": {
+   "jobs": [
+    "V6_NP1",
+    "V6_NP2"
+   ],
+   "labels": [
+    "WNW",
+    "NNE"
+   ],
+   "new_objectives": [
+    0.190270349,
+    0.181663543
+   ],
+   "new_avg_misfit": [
+    0.18068807323321792,
+    0.17311855379823587
+   ],
+   "R1_objective_pct": 4.737772839760146,
+   "R1_avg_misfit_pct": 4.372448399611794,
+   "better": "NP2 NNE",
+   "old_binary_objectives": [
+    0.185190856,
+    0.17795673
+   ],
+   "old_binary_R1_pct": 4.065103915991252,
+   "old_binary_better": "NP2 NNE",
+   "sign_changed_vs_old": false
+  },
+  "XGRID_3125": {
+   "jobs": [
+    "XG_NP1",
+    "XG_NP2"
+   ],
+   "labels": [
+    "WNW",
+    "NNE"
+   ],
+   "new_objectives": [
+    0.191048473,
+    0.183488399
+   ],
+   "new_avg_misfit": [
+    0.18010603509506695,
+    0.1733296795908129
+   ],
+   "R1_objective_pct": 4.120191816595446,
+   "R1_avg_misfit_pct": 3.9095182776840547,
+   "better": "NP2 NNE",
+   "old_binary_objectives": [
+    0.186149552,
+    0.179386139
+   ],
+   "old_binary_R1_pct": 3.7703097004613024,
+   "old_binary_better": "NP2 NNE",
+   "sign_changed_vs_old": false
+  }
+ }
+}
