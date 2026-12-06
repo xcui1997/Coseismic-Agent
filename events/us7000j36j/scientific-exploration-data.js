@@ -274,8 +274,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "地震矩在什么深度释放？为什么质心深度从 72 km 到 123 km 不等？"
       },
       "finding": {
-        "en": "Our FF releases moment in a compact patch (~60 km across, peak slip ~2.3–2.6 m) centred on the hypocentre at 104–105 km, peaking at ~13 s and essentially over by ~24 s on both planes. The W-phase ZR centroid is shallower (72.5 km; G4 74.95 km). The NA BP stays within 11 km of the epicentre during the main pulse; later BP peaks coincide with pP/sP.",
-        "zh": "本项目 FF 在以震源为中心、104–105 km 深的紧凑区域（直径约 60 km，峰值滑动约 2.3–2.6 m）释放地震矩，两节面均约 13 s 达峰、约 24 s 基本结束。W-phase ZR 质心更浅（72.5 km；G4 为 74.95 km）。主脉冲期间 NA BP 停在震中 11 km 内；之后的 BP 峰与 pP/sP 同时。"
+        "en": "Our FF releases moment in a compact patch (~60 km across, peak slip ~2.3–2.6 m) centred on the hypocentre at 104–105 km, peaking at ~13 s and essentially over by ~24 s on both planes. The W-phase ZR centroid is shallower (72.5 km; G4 74.95 km). The NA BP stays within 11 km of the epicentre up to its 22 s depth-phase cutoff; later BP peaks coincide with pP/sP.",
+        "zh": "本项目 FF 在以震源为中心、104–105 km 深的紧凑区域（直径约 60 km，峰值滑动约 2.3–2.6 m）释放地震矩，两节面均约 13 s 达峰、约 24 s 基本结束。W-phase ZR 质心更浅（72.5 km；G4 为 74.95 km）。至 22 s 深度震相截止 NA BP 停在震中 11 km 内；之后的 BP 峰与 pP/sP 同时。"
       },
       "approach": {
         "en": "Scan the W-phase centroid depth with the deep profile on a finer grid; test FF with the hypocentre moved ±15 km in depth; add depth-phase-aware BP (pP/sP stacking) on a second array (AU or EU) to locate the late radiation.",

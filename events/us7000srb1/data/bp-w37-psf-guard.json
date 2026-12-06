@@ -1,0 +1,200 @@
+{
+ "schema": "w37_psf_guard.page_summary.v1",
+ "event": "us7000srb1",
+ "created": "2026-12-06",
+ "epicentre": [
+  5.5994,
+  125.056
+ ],
+ "depth_km": 56.991,
+ "source_run": "three_layer_rupture_campaign_20261202/remaining_actual_20261202/bp_stage/us7000srb1/bp_noise/prepared/us7000srb1/{EU,NA,AU}/imaging/full (2026-12-02 balanced BMFM + same-operator pre-P noise; station sets = page 43/119/51)",
+ "method": {
+  "W37": "linearised plane-wave response at the epicentre, iasp91 P slowness, 31 frequencies in band, 101x101 grid +-5 deg; unresolved: area>2200 km2 or sidelobe(>60 km)>0.55; borderline: area>1800 or sidelobe>0.45 (W52)",
+  "W40": "frame statistic / max retained same-operator pre-P noise statistic >= 2",
+  "depth_phase": "interpretable window centre <= min(pP-P) - half window (W57)",
+  "code": "runs/w37_psf_guard_20261206/implementation/w37_psf_guard.py (PSF block copied from runs/us6000pi9w_claude/implementation/bp_guards.py)"
+ },
+ "arrays": {
+  "EU": {
+   "stations": 43,
+   "band_hz": [
+    0.5,
+    2.0
+   ],
+   "station_distance_deg": [
+    68.49,
+    89.93
+   ],
+   "station_azimuth_deg": [
+    292.8,
+    347.7
+   ],
+   "outside_40_90": 0,
+   "W37": {
+    "half_power_area_km2": 1107,
+    "sidelobe_beyond_60km": 0.233,
+    "half_power_major_axis_az_deg": 148.0,
+    "half_power_axes_km": [
+     62.2,
+     23.7
+    ],
+    "status": "pass"
+   },
+   "pP_minus_P_s": [
+    15.7,
+    16.3
+   ],
+   "depth_phase_cutoff_s": 10.7,
+   "W40": {
+    "noise_max_statistic": 2.6078,
+    "interp_window_s": [
+     0,
+     81.1
+    ],
+    "frames_in_window": 79,
+    "frames_pass": 73,
+    "frames_pass_two_peaks": 31,
+    "frames_edge": 0,
+    "frames_before_depth_cutoff": 6,
+    "frames_before_depth_cutoff_pass": 6
+   },
+   "role": "PSF pass: only array allowed to carry a direction",
+   "frames_before_depth_cutoff_location": "all 6 W40-pass frames (window centres 5-10 s) peak at the epicentre grid node (0 km); second peak ratio 0.53-0.63"
+  },
+  "NA": {
+   "stations": 119,
+   "band_hz": [
+    0.5,
+    2.0
+   ],
+   "station_distance_deg": [
+    71.95,
+    89.09
+   ],
+   "station_azimuth_deg": [
+    18.6,
+    68.8
+   ],
+   "outside_40_90": 0,
+   "W37": {
+    "half_power_area_km2": 4553,
+    "sidelobe_beyond_60km": 0.387,
+    "half_power_major_axis_az_deg": 0.0,
+    "half_power_axes_km": [
+     104.8,
+     56.2
+    ],
+    "status": "unresolved"
+   },
+   "pP_minus_P_s": [
+    15.8,
+    16.3
+   ],
+   "depth_phase_cutoff_s": 10.8,
+   "W40": {
+    "noise_max_statistic": 2.2016,
+    "interp_window_s": [
+     0,
+     81.1
+    ],
+    "frames_in_window": 73,
+    "frames_pass": 73,
+    "frames_pass_two_peaks": 71,
+    "frames_edge": 0,
+    "frames_before_depth_cutoff": 7,
+    "frames_before_depth_cutoff_pass": 7
+   },
+   "role": "diagnostic only (W37 unresolved)"
+  },
+  "AU": {
+   "stations": 51,
+   "band_hz": [
+    0.5,
+    2.0
+   ],
+   "station_distance_deg": [
+    40.09,
+    52.58
+   ],
+   "station_azimuth_deg": [
+    141.4,
+    166.5
+   ],
+   "outside_40_90": 0,
+   "W37": {
+    "half_power_area_km2": 2338,
+    "sidelobe_beyond_60km": 0.451,
+    "half_power_major_axis_az_deg": 152.0,
+    "half_power_axes_km": [
+     115.5,
+     26.2
+    ],
+    "status": "unresolved"
+   },
+   "pP_minus_P_s": [
+    14.6,
+    15.1
+   ],
+   "depth_phase_cutoff_s": 9.6,
+   "W40": {
+    "noise_max_statistic": 2.7822,
+    "interp_window_s": [
+     0,
+     81.1
+    ],
+    "frames_in_window": 68,
+    "frames_pass": 51,
+    "frames_pass_two_peaks": 50,
+    "frames_edge": 0,
+    "frames_before_depth_cutoff": 5,
+    "frames_before_depth_cutoff_pass": 5
+   },
+   "role": "diagnostic only (W37 unresolved)"
+  }
+ },
+ "ff_t95_used_s": 71.1,
+ "verdict_before": "No direction: EU NNW vs AU SSE disagree (W54); frames after ~10-11 s contain pP (W57); no PSF test.",
+ "verdict_after": "Refined pP rule (W79): delta 14.6 s > 5 s -> branch c. Duration not available (pP at 14.6 s). Direction not available (pP at 14.6 s): EU, the only PSF-pass array, has its pre-cutoff frames at the epicentre and its >= 100 km post-pP groups (NNW ~134 km at 60 s, E ~100 km at 64-72 s) develop in < 21 s (< 3*delta 44 s); NA/AU PSF-unresolved. Strict -> refined: unchanged.",
+ "meaning_changed": false,
+ "code": "handoff/codex_event_campaign_20261205/runs/w37_psf_guard_20261206/implementation/w37_psf_guard.py; per-frame tables in runs/w37_psf_guard_20261206/events/us7000srb1/",
+ "verdict_after_strict_pP_20261206": "No direction, no migration length and no duration from BP. EU is the only PSF-pass array; its 6 W40-pass frames before its pP cutoff (10.7 s) all sit at the epicentre; later EU NNW motion is after pP. NA and AU are PSF-unresolved, so the AU SSE track is diagnostic only; W54 no longer needed as the reason.",
+ "refined_pP_rule_W79": {
+  "rule": "BRIEF depth-phase bullet (W44/W53, user-approved refinement 2026-12-06, W79): delta = earliest predicted pP-P over the arrays, h = 5 s BP half-window. (a) duration: only frames before delta-h at any depth, else 'duration not available (pP at delta s)'. (b) shallow (delta <= h): no cutoff for direction; W37/W40/W54 as usual; caveat 'frames after pP include depth-phase energy'. (c) intermediate (delta > h): post-cutoff frames give no direction unless a large migration: peak migration >= 100 km, lasting >= 3*delta, supported by >= 2 agreeing PSF-pass arrays (or 1 PSF-pass array + FF moment distribution in the same direction); kept with a 'post-pP' caveat, else 'direction not available (pP at delta s)'. W37/W40/W54 apply in every case.",
+  "operational_test": "computed from the saved W40 frame tables (no re-imaging): frames passing W40, non-edge, inside the interpretation window, after delta-h; 'single-peak' = second-peak ratio < 0.8. Peak migration = >= 2 single-peak frames >= 100 km from the epicentre within a 45-deg sector. Migration duration T = time of the first such frame minus the last earlier gated frame within 30 km of the epicentre; requires T >= 3*delta. Agreement: sector azimuths within 45 deg and no opposite-direction peaks from another PSF-pass array in the same interval (W54). FF support: A-baseline FF moment centroid on the BP side on both nodal planes (plane unresolved).",
+  "code": "codex_event_campaign_20261205/runs/w37_psf_guard_20261206/w79_refined_pP/{w79_check.py, ff_dir.py}; outputs w79_check.json, ff_dir.json",
+  "date": "2026-12-06",
+  "delta_s": 14.6,
+  "delta_basis": "earliest pP-P over arrays (AU 14.6 s; EU 15.7 s)",
+  "h_s": 5.0,
+  "branch": "c (intermediate)",
+  "cutoff_s": 9.6,
+  "duration": "not available (pP at 14.6 s): the EU pre-cutoff frames (5-9 s) sit at the epicentre while the FF main pulse lasts 18-20 s",
+  "per_array": [
+   {
+    "array": "EU",
+    "n_frames_gated": 73,
+    "n_single_post_cut": 37,
+    "n_single_ge100": 10,
+    "max_single_km": 133.9,
+    "sector_az": 78,
+    "sector_frames": 8,
+    "sector_km": [
+     100,
+     109
+    ],
+    "sector_t": [
+     64.35,
+     72.43
+    ],
+    "t_last_within_30km": 43.67,
+    "migration_T_s": 20.7,
+    "need_T_s": 43.8,
+    "qualifies": false,
+    "reason": "migration T 20.679999999999993 s < 3*delta 43.8 s"
+   }
+  ],
+  "per_array_note": "EU >= 100 km single-peak groups: NNW ~134 km at 59.7-60.7 s (last <=30 km frame 43.7 s, T ~16 s) and E 100-109 km at 64.3-72.4 s (T 20.7 s); both < 3*delta 43.8 s and in different directions. NA/AU PSF-unresolved: cannot support.",
+  "large_migration_exception": false,
+  "exception_basis": "only one PSF-pass array (EU) and its large moves are too short (< 3*delta) -> FF support not needed"
+ }
+}

@@ -219,8 +219,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "2026 年破裂是否向西、远离 1992 年破裂区传播？它在哪里停止？"
       },
       "finding": {
-        "en": "NZ BP above-threshold peaks shift ≈55 km west in 0–60 s (single array, no PSF: diagnostic); both FF planes put the main slip 55–85 km west of the hypocentre, with a smaller deeper patch ~70–85 km ESE on NP1; FF t95 73–79 s. Single array; clock unvalidated.",
-        "zh": "NZ BP 超阈峰值在 0–60 秒西移约 55 km（单阵列、无 PSF：诊断）；两个 FF 节面都把主滑动放在震源以西 55–85 km，NP1 在东南偏东约 70–85 km 另有较小的深部滑动区；FF t95 为 73–79 秒。单阵列，时钟未验证。"
+        "en": "Our NZ BP gives no direction (only array PSF-unresolved, W37; its westward peak positions in 0–60 s are diagnostic; duration not available, pP at 3.2 s); both FF planes put the main slip 55–85 km west of the hypocentre, with a smaller deeper patch ~70–85 km ESE on NP1; FF t95 73–79 s. Single array; clock unvalidated.",
+        "zh": "本项目 NZ BP 不给方向（唯一阵列 PSF 未分辨，W37；0–60 秒偏西峰位仅为诊断；时长不可得，pP 在 3.2 秒）；两个 FF 节面都把主滑动放在震源以西 55–85 km，NP1 在东南偏东约 70–85 km 另有较小的深部滑动区；FF t95 为 73–79 秒。单阵列，时钟未验证。"
       },
       "approach": {
         "en": "Add an independent array (Australia, as in Liu et al.) to the same BP settings and compare the time–distance track with the FF moment-rate along a common azimuth; map the western slip end against the 1992 source area.",

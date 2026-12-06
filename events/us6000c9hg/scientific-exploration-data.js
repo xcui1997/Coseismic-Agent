@@ -313,20 +313,20 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "Sand Point 破裂为何起始缓慢，并在震源以南约 20 km 释放主要矩？"
       },
       "finding": {
-        "en": "Little moment in the first ~15 s; NP2 moment rate peaks at ~23 s with slip 20–50 km SSE; EU BMFM peaks sit ~23 km south at 22–29 s, but after the depth-phase cutoff (~4–10 s), so BP gives no direction or duration. The 3.125 km/s cap and 6.0 km/s variant give the same timing.",
-        "zh": "前约 15 s 矩很少；NP2 矩率约 23 s 达峰，滑动在东南偏南 20–50 km；EU BMFM 峰在 22–29 s 位于以南约 23 km，但在深度震相截止（约 4–10 s）之后，BP 不给出方向或时长。3.125 km/s 上限与 6.0 km/s 变体时间相同。"
+        "en": "Little moment in the first ~15 s; NP2 moment rate peaks at ~23 s with slip 20–50 km SSE; EU BMFM peaks sit ~23 km south at 22–29 s, but after the pP cutoff (3.5 s; pP at 8.5 s); both arrays pass the PSF test yet move < 100 km and disagree after ~33 s (W54), so under the refined pP rule (W79) BP gives no direction or duration. The 3.125 km/s cap and 6.0 km/s variant give the same timing.",
+        "zh": "前约 15 s 矩很少；NP2 矩率约 23 s 达峰，滑动在东南偏南 20–50 km；EU BMFM 峰在 22–29 s 位于以南约 23 km，但在 pP 截止（3.5 s；pP 在 8.5 s）之后；两阵列 PSF 均通过，但移动不足 100 km 且约 33 s 后不一致（W54），按细化 pP 规则（W79）BP 不给出方向或时长。3.125 km/s 上限与 6.0 km/s 变体时间相同。"
       },
       "approach": {
-        "en": "Compute a same-operator BP noise gate for the balanced EU/NA cohorts and add an AK array; fit FF with a variable rupture-speed prior (slow nucleation) and compare onset misfit.",
-        "zh": "为平衡 EU/NA 队列计算同算子 BP 噪声门并加入 AK 阵列；用可变破裂速度先验（慢速成核）拟合 FF，比较起始段误差。"
+        "en": "The same-operator BP noise gate is done (2026-12-06, noise-gated sibling runs); P-wave BP cannot test the early timing here (pP at 8.5 s, and post-pP direction needs a ≥ 100 km migration, W79). Fit FF with a variable rupture-speed prior (slow nucleation) and compare onset misfit.",
+        "zh": "同算子 BP 噪声门已完成（2026-12-06，噪声门控同阵列运行）；此处 P 波 BP 无法检验早期时序（pP 在 8.5 s，pP 后方向需 ≥ 100 km 迁移，W79）。用可变破裂速度先验（慢速成核）拟合 FF，比较起始段误差。"
       },
       "hypotheses": {
         "en": "H1: slow nucleation (1–1.5 km/s) then acceleration (Grapenthin). H2: the hypocentre is mislocated north; relocated hypocentre lies ~5 km SW at 34 km. H3: the first ~15 s involve a separate small fault (Bai F2).",
         "zh": "H1：慢速成核（1–1.5 km/s）后加速（Grapenthin）。H2：震源位置偏北；精定位震源在西南约 5 km、34 km 深。H3：前约 15 s 涉及另一条小断层（Bai F2）。"
       },
       "test": {
-        "en": "BP noise gate and variable-speed FF; not yet run.",
-        "zh": "BP 噪声门与可变速度 FF；尚未运行。"
+        "en": "BP noise gate done 2026-12-06 (no direction: pP at 8.5 s; W54); variable-speed FF not yet run.",
+        "zh": "BP 噪声门已于 2026-12-06 完成（无方向：pP 在 8.5 s；W54）；可变速度 FF 尚未运行。"
       },
       "preSources": [
         "crowellmelgar2020"

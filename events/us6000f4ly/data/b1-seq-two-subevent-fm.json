@@ -1,0 +1,574 @@
+{
+ "schema": "method_repair.fm_two_subevent.v1",
+ "event_id": "us6000f4ly",
+ "grid": {
+  "times": [
+   -60.0,
+   -30.0,
+   0.0,
+   30.0,
+   60.0,
+   90.0,
+   120.0,
+   150.0,
+   180.0,
+   210.0,
+   240.0,
+   270.0,
+   300.0,
+   330.0,
+   360.0
+  ],
+  "horiz_m": [
+   -300000.0,
+   -200000.0,
+   -100000.0,
+   0.0,
+   100000.0,
+   200000.0,
+   300000.0
+  ],
+  "depths_m": [
+   17230.0,
+   32230.0,
+   47230.0
+  ],
+  "durations": [
+   40.0,
+   80.0,
+   150.0
+  ],
+  "sub1_max_t": 90.0,
+  "min_separation_s": 60.0
+ },
+ "reference_inputs_used": "none",
+ "single_production_time_domain": {
+  "params": {
+   "time_shift": -60.0,
+   "north_shift": 100000.0,
+   "east_shift": 0.0,
+   "depth": 32230.0,
+   "duration": 40.0
+  },
+  "Mw": 7.571,
+  "planes": [
+   {
+    "strike": 330.4717812526806,
+    "dip": 35.249260626035316,
+    "rake": -110.12648983758396
+   },
+   {
+    "strike": 174.64000579210258,
+    "dip": 57.1874661184149,
+    "rake": -76.33239424541621
+   }
+  ],
+  "fit_metric": 0.9610113178537735,
+  "l2_resid_frac": 0.9847587028236645,
+  "condition": 7.175151677771976,
+  "mechanism": {
+   "source": "wphase",
+   "planes": [
+    {
+     "strike": 330.4717812526806,
+     "dip": 35.249260626035316,
+     "rake": -110.12648983758396
+    },
+    {
+     "strike": 174.64000579210258,
+     "dip": 57.1874661184149,
+     "rake": -76.33239424541621
+    }
+   ],
+   "preferred_plane": 1,
+   "moment_tensor": {
+    "mrr": -2.4171582277555284e+20,
+    "mtt": -9.006223453324665e+18,
+    "mpp": 2.5072204622887754e+20,
+    "mrt": 1.8583917577695638e+19,
+    "mrp": 1.1580682747548117e+20,
+    "mtp": -8.705737100660677e+19
+   },
+   "centroid_time": "2021-08-12T18:31:52.464Z",
+   "scalar_moment": 2.863916320043708e+20,
+   "moment_unit": "N_m",
+   "magnitude_type": "Mw",
+   "notes": "two-subevent W-phase (method repair sandbox)"
+  }
+ },
+ "single_widened_grid": {
+  "params": {
+   "time_shift": 210.0,
+   "north_shift": -200000.0,
+   "east_shift": 0.0,
+   "depth": 32230.0,
+   "duration": 40.0
+  },
+  "Mw": 7.859,
+  "planes": [
+   {
+    "strike": 226.0864369123419,
+    "dip": 49.629255751174085,
+    "rake": 126.72096663580373
+   },
+   {
+    "strike": 357.0553437780381,
+    "dip": 52.361206167895595,
+    "rake": 54.88208044794782
+   }
+  ],
+  "fit_metric": 0.8169961935646796,
+  "l2_resid_frac": 0.8839744568668739,
+  "condition": 6.610803820461149,
+  "mechanism": {
+   "source": "wphase",
+   "planes": [
+    {
+     "strike": 226.0864369123419,
+     "dip": 49.629255751174085,
+     "rake": 126.72096663580373
+    },
+    {
+     "strike": 357.0553437780381,
+     "dip": 52.361206167895595,
+     "rake": 54.88208044794782
+    }
+   ],
+   "preferred_plane": 1,
+   "moment_tensor": {
+    "mrr": 6.097612172540772e+20,
+    "mtt": 3.987099849758182e+19,
+    "mpp": -6.496322157516591e+20,
+    "mrt": -2.7389566546853383e+20,
+    "mrp": 1.444761342785145e+20,
+    "mtp": -3.2272998143816565e+20
+   },
+   "centroid_time": "2021-08-12T18:36:22.464Z",
+   "scalar_moment": 7.731475001724978e+20,
+   "moment_unit": "N_m",
+   "magnitude_type": "Mw",
+   "notes": "two-subevent W-phase (method repair sandbox)"
+  }
+ },
+ "two_subevent": {
+  "sub1": {
+   "params": {
+    "time_shift": 90.0,
+    "north_shift": 100000.0,
+    "east_shift": 100000.0,
+    "depth": 32230.0,
+    "duration": 150.0
+   },
+   "Mw": 7.711,
+   "M0": 4.644234077617726e+20,
+   "planes": [
+    {
+     "strike": 326.7201911198034,
+     "dip": 54.772620458029245,
+     "rake": 85.02627095029307
+    },
+    {
+     "strike": 155.29983807336896,
+     "dip": 35.53176265222205,
+     "rake": 96.99968687096894
+    }
+   ],
+   "mechanism": {
+    "source": "wphase",
+    "planes": [
+     {
+      "strike": 326.7201911198034,
+      "dip": 54.772620458029245,
+      "rake": 85.02627095029307
+     },
+     {
+      "strike": 155.29983807336896,
+      "dip": 35.53176265222205,
+      "rake": 96.99968687096894
+     }
+    ],
+    "preferred_plane": 1,
+    "moment_tensor": {
+     "mrr": 5.0219011965550336e+20,
+     "mtt": -2.1313694787967123e+20,
+     "mpp": -2.890531717758322e+20,
+     "mrt": -1.1503050793058225e+20,
+     "mrp": 9.822263816984755e+19,
+     "mtp": 4.714225069802606e+19
+    },
+    "centroid_time": "2021-08-12T18:34:22.464Z",
+    "scalar_moment": 4.644234077617726e+20,
+    "moment_unit": "N_m",
+    "magnitude_type": "Mw",
+    "notes": "two-subevent W-phase (method repair sandbox)"
+   }
+  },
+  "sub2": {
+   "params": {
+    "time_shift": 210.0,
+    "north_shift": -200000.0,
+    "east_shift": 0.0,
+    "depth": 32230.0,
+    "duration": 40.0
+   },
+   "Mw": 7.889,
+   "M0": 8.579123034325326e+20,
+   "planes": [
+    {
+     "strike": 42.60529516752734,
+     "dip": 53.534388857699696,
+     "rake": 118.06781236640472
+    },
+    {
+     "strike": 180.70756093431743,
+     "dip": 44.795081514470674,
+     "rake": 57.51651829690972
+    }
+   ],
+   "mechanism": {
+    "source": "wphase",
+    "planes": [
+     {
+      "strike": 42.60529516752734,
+      "dip": 53.534388857699696,
+      "rake": 118.06781236640472
+     },
+     {
+      "strike": 180.70756093431743,
+      "dip": 44.795081514470674,
+      "rake": 57.51651829690972
+     }
+    ],
+    "preferred_plane": 1,
+    "moment_tensor": {
+     "mrr": 6.793294275560457e+20,
+     "mtt": 6.559189643131484e+19,
+     "mpp": -7.449213239873604e+20,
+     "mrt": 2.6091789982086827e+20,
+     "mrp": 3.0598112048574063e+19,
+     "mtp": -3.957901615717126e+20
+    },
+    "centroid_time": "2021-08-12T18:36:22.464Z",
+    "scalar_moment": 8.579123034325326e+20,
+    "moment_unit": "N_m",
+    "magnitude_type": "Mw",
+    "notes": "two-subevent W-phase (method repair sandbox)"
+   }
+  },
+  "delay_s": 120.0,
+  "moment_fraction_sub2": 0.6487855513315032,
+  "total_tensor_Mw": 7.982,
+  "total_planes": [
+   [
+    23.56557537369752,
+    49.299917035807155,
+    95.81969426207853
+   ],
+   [
+    194.68208267042172,
+    41.04222284761522,
+    83.27665963238609
+   ]
+  ],
+  "fit_metric": 0.7390334580541844,
+  "l2_resid_frac": 0.8638319990415342,
+  "n_obs": 100,
+  "stations": 53,
+  "condition": 9.396483341891571
+ },
+ "two_subevent_multistart": [
+  {
+   "fit": 0.73903,
+   "sub1": {
+    "time_shift": 90.0,
+    "north_shift": 100000.0,
+    "east_shift": 100000.0,
+    "depth": 32230.0,
+    "duration": 150.0
+   },
+   "sub2": {
+    "time_shift": 210.0,
+    "north_shift": -200000.0,
+    "east_shift": 0.0,
+    "depth": 32230.0,
+    "duration": 40.0
+   }
+  },
+  {
+   "fit": 0.73903,
+   "sub1": {
+    "time_shift": 90.0,
+    "north_shift": 100000.0,
+    "east_shift": 100000.0,
+    "depth": 32230.0,
+    "duration": 150.0
+   },
+   "sub2": {
+    "time_shift": 210.0,
+    "north_shift": -200000.0,
+    "east_shift": 0.0,
+    "depth": 32230.0,
+    "duration": 40.0
+   }
+  },
+  {
+   "fit": 0.73903,
+   "sub1": {
+    "time_shift": 90.0,
+    "north_shift": 100000.0,
+    "east_shift": 100000.0,
+    "depth": 32230.0,
+    "duration": 150.0
+   },
+   "sub2": {
+    "time_shift": 210.0,
+    "north_shift": -200000.0,
+    "east_shift": 0.0,
+    "depth": 32230.0,
+    "duration": 40.0
+   }
+  },
+  {
+   "fit": 0.73903,
+   "sub1": {
+    "time_shift": 90.0,
+    "north_shift": 100000.0,
+    "east_shift": 100000.0,
+    "depth": 32230.0,
+    "duration": 150.0
+   },
+   "sub2": {
+    "time_shift": 210.0,
+    "north_shift": -200000.0,
+    "east_shift": 0.0,
+    "depth": 32230.0,
+    "duration": 40.0
+   }
+  },
+  {
+   "fit": 0.73903,
+   "sub1": {
+    "time_shift": 90.0,
+    "north_shift": 100000.0,
+    "east_shift": 100000.0,
+    "depth": 32230.0,
+    "duration": 150.0
+   },
+   "sub2": {
+    "time_shift": 210.0,
+    "north_shift": -200000.0,
+    "east_shift": 0.0,
+    "depth": 32230.0,
+    "duration": 40.0
+   }
+  },
+  {
+   "fit": 0.73903,
+   "sub1": {
+    "time_shift": 90.0,
+    "north_shift": 100000.0,
+    "east_shift": 100000.0,
+    "depth": 32230.0,
+    "duration": 150.0
+   },
+   "sub2": {
+    "time_shift": 210.0,
+    "north_shift": -200000.0,
+    "east_shift": 0.0,
+    "depth": 32230.0,
+    "duration": 40.0
+   }
+  }
+ ],
+ "delay_profile": [
+  {
+   "t2": 0.0,
+   "t1": -60.0,
+   "fit_metric": 0.94929
+  },
+  {
+   "t2": 30.0,
+   "t1": -60.0,
+   "fit_metric": 0.93429
+  },
+  {
+   "t2": 60.0,
+   "t1": -60.0,
+   "fit_metric": 0.90752
+  },
+  {
+   "t2": 90.0,
+   "t1": -60.0,
+   "fit_metric": 0.90509
+  },
+  {
+   "t2": 120.0,
+   "t1": 60.0,
+   "fit_metric": 0.85934
+  },
+  {
+   "t2": 150.0,
+   "t1": 90.0,
+   "fit_metric": 0.84111
+  },
+  {
+   "t2": 180.0,
+   "t1": 60.0,
+   "fit_metric": 0.77379
+  },
+  {
+   "t2": 210.0,
+   "t1": 90.0,
+   "fit_metric": 0.73903
+  },
+  {
+   "t2": 240.0,
+   "t1": 90.0,
+   "fit_metric": 0.84917
+  },
+  {
+   "t2": 270.0,
+   "t1": -60.0,
+   "fit_metric": 0.89666
+  },
+  {
+   "t2": 300.0,
+   "t1": 90.0,
+   "fit_metric": 0.84522
+  },
+  {
+   "t2": 330.0,
+   "t1": 90.0,
+   "fit_metric": 0.83519
+  },
+  {
+   "t2": 360.0,
+   "t1": 90.0,
+   "fit_metric": 0.87103
+  }
+ ],
+ "two_subevent_quadrant_jackknife": [
+  {
+   "left_out_quadrant": 0,
+   "retained_obs": 91,
+   "sub1": {
+    "time_shift": 90.0,
+    "north_shift": -100000.0,
+    "east_shift": -100000.0,
+    "depth": 32230.0,
+    "duration": 40.0
+   },
+   "sub2": {
+    "time_shift": 210.0,
+    "north_shift": -300000.0,
+    "east_shift": -100000.0,
+    "depth": 32230.0,
+    "duration": 40.0
+   },
+   "delay_s": 120.0,
+   "Mw1": 7.823,
+   "Mw2": 7.888,
+   "kagan_sub1_to_full": 33.39,
+   "kagan_sub2_to_full": 12.97,
+   "fit_metric": 0.7294
+  },
+  {
+   "left_out_quadrant": 1,
+   "retained_obs": 84,
+   "sub1": {
+    "time_shift": 90.0,
+    "north_shift": -100000.0,
+    "east_shift": 100000.0,
+    "depth": 32230.0,
+    "duration": 150.0
+   },
+   "sub2": {
+    "time_shift": 210.0,
+    "north_shift": -200000.0,
+    "east_shift": 0.0,
+    "depth": 17230.0,
+    "duration": 40.0
+   },
+   "delay_s": 120.0,
+   "Mw1": 7.744,
+   "Mw2": 7.869,
+   "kagan_sub1_to_full": 24.55,
+   "kagan_sub2_to_full": 14.17,
+   "fit_metric": 0.7308
+  },
+  {
+   "left_out_quadrant": 2,
+   "retained_obs": 70,
+   "sub1": {
+    "time_shift": 90.0,
+    "north_shift": 100000.0,
+    "east_shift": 100000.0,
+    "depth": 32230.0,
+    "duration": 150.0
+   },
+   "sub2": {
+    "time_shift": 210.0,
+    "north_shift": -200000.0,
+    "east_shift": 0.0,
+    "depth": 32230.0,
+    "duration": 40.0
+   },
+   "delay_s": 120.0,
+   "Mw1": 7.706,
+   "Mw2": 7.885,
+   "kagan_sub1_to_full": 11.74,
+   "kagan_sub2_to_full": 15.83,
+   "fit_metric": 0.7155
+  },
+  {
+   "left_out_quadrant": 3,
+   "retained_obs": 55,
+   "sub1": {
+    "time_shift": 60.0,
+    "north_shift": 100000.0,
+    "east_shift": 0.0,
+    "depth": 32230.0,
+    "duration": 150.0
+   },
+   "sub2": {
+    "time_shift": 180.0,
+    "north_shift": -100000.0,
+    "east_shift": 0.0,
+    "depth": 32230.0,
+    "duration": 40.0
+   },
+   "delay_s": 120.0,
+   "Mw1": 7.796,
+   "Mw2": 7.855,
+   "kagan_sub1_to_full": 12.53,
+   "kagan_sub2_to_full": 17.8,
+   "fit_metric": 0.7304
+  }
+ ],
+ "installed_gate_applied": {
+  "sub1_earliest_origin": {
+   "status": "passed",
+   "tier": "medium",
+   "blocking_reasons": [],
+   "warnings": [
+    "local_wphase_reference_borderline"
+   ],
+   "reference_consistency": {
+    "status": "borderline",
+    "local_vs_usgs_kagan_deg": 26.266,
+    "local_vs_public_cmt_kagan_deg": null,
+    "usgs_vs_public_cmt_kagan_deg": null,
+    "consistent_limit_deg": 25.0,
+    "borderline_limit_deg": 35.0
+   },
+   "station_count": 53,
+   "observation_count": 100,
+   "azimuth_gap_deg": 45.708
+  }
+ },
+ "qc": {
+  "qc_status": "passed",
+  "qc_flags": []
+ },
+ "seconds": 743.7
+}

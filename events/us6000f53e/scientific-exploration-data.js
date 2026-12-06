@@ -100,8 +100,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "远场产品能否分离 2021-08-12 序列的各阶段？各自动产品看到的是哪个阶段？"
       },
       "finding": {
-        "en": "Production W-phase on the later origin: M<sub>w</sub> 7.80, 32% of USGS M0, centroid 150 km S, +60 s; historical long-window ZR: M<sub>w</sub> 8.31 with a different geometry; SA BP (diagnostic, no PSF) shows radiation from ~120 s before the later origin to ~110 s after, with peaks moving ~300 km south (direction unresolved, W37). The FF moment follows its FM prior (7.8 vs 8.3).",
-        "zh": "较晚起点的生产 W-phase：M<sub>w</sub> 7.80，为 USGS 标量矩的 32%，质心南移 150 km、+60 秒；历史长窗 ZR：M<sub>w</sub> 8.31，几何不同；SA BP（诊断，无 PSF）显示从较晚起点前约 120 秒到其后约 110 秒的辐射，峰值向南移动约 300 km（方向未分辨，W37）。FF 标量矩随 FM 先验而变（7.8 对 8.3）。"
+        "en": "Production W-phase on the later origin: M<sub>w</sub> 7.80, 32% of USGS M0, centroid 150 km S, +60 s; historical long-window ZR: M<sub>w</sub> 8.31 with a different geometry; SA BP (PSF pass, frames post-pP → diagnostic) shows radiation from ~120 s before the later origin to ~110 s after, with peaks moving ~300 km south (direction not available: post-pP, W44/W57; refined rule W79: single array without two-plane FF support). The FF moment follows its FM prior (7.8 vs 8.3).",
+        "zh": "较晚起点的生产 W-phase：M<sub>w</sub> 7.80，为 USGS 标量矩的 32%，质心南移 150 km、+60 秒；历史长窗 ZR：M<sub>w</sub> 8.31，几何不同；SA BP（PSF 通过，帧在 pP 之后→仅诊断）显示从较晚起点前约 120 秒到其后约 110 秒的辐射，峰值向南移动约 300 km（方向不可得：pP 之后，W44/W57；细化规则 W79：单阵列且 FF 未在两节面支持）。FF 标量矩随 FM 先验而变（7.8 对 8.3）。"
       },
       "approach": {
         "en": "Run a combined-sequence Mode A (origin at us6000f4ly, window ≥ sequence length; playbook S8) and a multi-point-source W-phase, then compare with the single-origin results on identical data.",
@@ -175,8 +175,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "短周期 BP 是否追踪深部快速爆发而遗漏承载大部分标量矩的浅部慢滑动？"
       },
       "finding": {
-        "en": "Our SA BMFM peaks (diagnostic, no PSF; direction unresolved) move south at an apparent ≈2 km/s (uncalibrated), faster than the 1.2 km/s slow rupture reported later; the strongest frame lies near the southern M 6.7 / deep burst region.",
-        "zh": "我们的 SA BMFM 峰值（诊断，无 PSF，方向未分辨）以约 2 km/s（未校准）的表观速度向南移动，快于后续研究的 1.2 km/s 慢破裂；最强帧位于南部 M 6.7 / 深部爆发区域附近。"
+        "en": "Our SA BMFM peaks (PSF pass but post-pP, diagnostic; direction not available under the refined pP rule W79) move south at an apparent ≈2 km/s (uncalibrated), faster than the 1.2 km/s slow rupture reported later; the strongest frame lies near the southern M 6.7 / deep burst region.",
+        "zh": "我们的 SA BMFM 峰值（PSF 通过但在 pP 之后，仅诊断；按细化 pP 规则 W79 方向不可得）以约 2 km/s（未校准）的表观速度向南移动，快于后续研究的 1.2 km/s 慢破裂；最强帧位于南部 M 6.7 / 深部爆发区域附近。"
       },
       "approach": {
         "en": "Compare BP in two bands (0.5–2 Hz and 0.1–0.5 Hz) with FF moment-rate per depth range, and with synthetic BP of a slow shallow source.",

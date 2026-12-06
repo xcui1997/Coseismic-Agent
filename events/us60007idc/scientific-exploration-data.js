@@ -184,8 +184,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "2020 年破裂在何处、何时、为何转为超剪切？远场流程能否识别？"
       },
       "finding": {
-        "en": "Our 3.125 km/s baseline forbids supershear; the 6.0 km/s candidate changes the NP1 misfit by only -0.6% on a 173 km grid. BP energy reaches 60–70 km WSW by 40–50 s and 200–300 km in later frames (uncalibrated times).",
-        "zh": "本项目 3.125 km/s 基线禁止超剪切；在 173 km 网格上，6.0 km/s 候选只使 NP1 误差变化 -0.6%。BP 能量 40–50 s 到达西南西 60–70 km，较晚帧到达 200–300 km（时间未校准）。"
+        "en": "Our 3.125 km/s baseline forbids supershear; the 6.0 km/s candidate changes the NP1 misfit by only -0.6% on a 173 km grid. Our BP gives no speed or direction: no array passes both W37 and W40 (2026-12-06); its WSW peak positions (60–70 km by 40–50 s, 200–300 km later, uncalibrated times) are diagnostic only.",
+        "zh": "本项目 3.125 km/s 基线禁止超剪切；在 173 km 网格上，6.0 km/s 候选只使 NP1 误差变化 -0.6%。本项目 BP 不给速度或方向：没有阵列同时通过 W37 与 W40（2026-12-06）；其西南西峰位（40–50 s 约 60–70 km，较晚 200–300 km，时间未校准）仅为诊断。"
       },
       "approach": {
         "en": "Re-run FF on a grid that covers 300 km with a duration constraint, at 3.125 and 6.0 km/s, scored on held-out stations; compare with BP speed fitted to calibrated (aftershock-referenced) peak times.",
@@ -366,8 +366,8 @@ window.SCIENTIFIC_EXPLORATION = {
             "zh": "破裂长度约 250 km、持续约 98 s；5–15、21–30、66–79 s 三个高频能量峰，均对应低破裂速度时段。"
           },
           "learning": {
-            "en": "Learn: our BP and FF stop well before 98 s on this grid. Test: check whether our noise-exceeding BP frames near 66–79 s locate 200+ km west; not done.",
-            "zh": "学习：本项目 BP 与 FF 在此网格下远早于 98 s 结束。检验：查看 66–79 s 附近的超噪声 BP 帧是否位于以西 200 km 以上；尚未进行。"
+            "en": "Learn: our BP and FF stop well before 98 s on this grid. Test: our current BP cannot test this (no array passes both W37 and W40; BP duration not available, pP at 4.6 s), so the WSW frames near 66–79 s are diagnostic positions only; a noise-gated, PSF-pass balanced run is needed to check whether late energy lies 200+ km west; not done.",
+            "zh": "学习：本项目 BP 与 FF 在此网格下远早于 98 s 结束。检验：现有 BP 无法检验（没有阵列同时通过 W37 与 W40；BP 时长不可得，pP 4.6 s），66–79 s 附近的西南西帧仅为诊断峰位；需要带噪声门且 PSF 通过的平衡选台运行，才能检查晚期能量是否在以西 200 km 以上；尚未进行。"
           }
         },
         {

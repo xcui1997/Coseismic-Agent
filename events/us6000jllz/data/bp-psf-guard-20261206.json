@@ -1,0 +1,181 @@
+{
+ "schema": "w37_psf_guard.v1",
+ "event": "us6000jllz",
+ "epicentre": [
+  37.2256,
+  37.0143
+ ],
+ "depth_km": 10.0,
+ "method": {
+  "W37": "linearised plane-wave response at the epicentre, iasp91 P slowness, 31 frequencies in band, 101x101 grid +-5 deg; unresolved: area>2200 km2 or sidelobe(>60 km)>0.55; borderline: area>1800 or sidelobe>0.45 (W52)",
+  "W40": "frame statistic / max retained same-operator pre-P noise statistic >= 2",
+  "depth_phase": "interpretable window centre <= min(pP-P) - half window (W57)",
+  "code": "runs/w37_psf_guard_20261206/implementation/w37_psf_guard.py (PSF block copied from runs/us6000pi9w_claude/implementation/bp_guards.py)"
+ },
+ "arrays": {
+  "NA": {
+   "stations": 152,
+   "band_hz": [
+    0.5,
+    2.0
+   ],
+   "station_distance_deg": [
+    67.37,
+    89.93
+   ],
+   "station_azimuth_deg": [
+    311.7,
+    354.1
+   ],
+   "outside_40_90": 0,
+   "W37": {
+    "half_power_area_km2": 2461,
+    "sidelobe_beyond_60km": 0.214,
+    "half_power_major_axis_az_deg": 163.0,
+    "half_power_axes_km": [
+     72.3,
+     44.9
+    ],
+    "status": "unresolved"
+   },
+   "pP_minus_P_s": [
+    3.3,
+    3.3
+   ],
+   "sP_minus_P_s": [
+    4.5,
+    4.6
+   ],
+   "coords_source": "<project>/handoff/three_layer_rupture_campaign_20261202/bp_noise/prepared/us6000jllz/NA/imaging/full/processed/ret_aligned.npz",
+   "note": "",
+   "depth_phase_cutoff_s": -1.7,
+   "W40": {
+    "noise_max_statistic": 3.2848,
+    "imaging_dir": "<project>/handoff/three_layer_rupture_campaign_20261202/bp_noise/prepared/us6000jllz/NA/imaging/full",
+    "frames_total": 481,
+    "interp_window_s": [
+     0,
+     88.4
+    ],
+    "frames_in_window": 84,
+    "frames_in_window_pass": 84,
+    "frames_two_peaks": 34,
+    "frames_edge": 0,
+    "frames_before_depth_cutoff": 84,
+    "frames_before_depth_cutoff_pass": 84
+   }
+  },
+  "AK": {
+   "stations": 108,
+   "band_hz": [
+    0.5,
+    2.0
+   ],
+   "station_distance_deg": [
+    72.44,
+    86.94
+   ],
+   "station_azimuth_deg": [
+    0.0,
+    359.9
+   ],
+   "outside_40_90": 0,
+   "W37": {
+    "half_power_area_km2": 6596,
+    "sidelobe_beyond_60km": 0.478,
+    "half_power_major_axis_az_deg": 157.0,
+    "half_power_axes_km": [
+     117.2,
+     72.7
+    ],
+    "status": "unresolved"
+   },
+   "pP_minus_P_s": [
+    3.3,
+    3.3
+   ],
+   "sP_minus_P_s": [
+    4.6,
+    4.6
+   ],
+   "coords_source": "<project>/handoff/three_layer_rupture_campaign_20261202/bp_direction_restore_v1/prepared/us6000jllz/AK/imaging/full/processed/ret_aligned.npz",
+   "note": "",
+   "depth_phase_cutoff_s": -1.7,
+   "W40": {
+    "noise_max_statistic": 3.3856,
+    "imaging_dir": "<project>/handoff/three_layer_rupture_campaign_20261202/bp_direction_restore_v1/prepared/us6000jllz/AK/imaging/full",
+    "frames_total": 481,
+    "interp_window_s": [
+     0,
+     88.4
+    ],
+    "frames_in_window": 86,
+    "frames_in_window_pass": 86,
+    "frames_two_peaks": 79,
+    "frames_edge": 0,
+    "frames_before_depth_cutoff": 86,
+    "frames_before_depth_cutoff_pass": 86
+   }
+  }
+ },
+ "verdict_strict_20261206": "Shallow precedent: cutoff recorded (-1.7 s) not applied; no array passes W37, so no direction.",
+ "verdict_refined_W79_20261206": {
+  "rule": "BRIEF.md depth-phase bullet (W44/W53; user-approved refinement 2026-12-06, W79). Delta = earliest predicted pP-P over the arrays, h = 5 s BP half window. (a) duration: only frames before Delta-h; (b) Delta<=h: no cutoff for direction, W37/W40/W54 as usual, frames after pP include depth-phase energy; (c) Delta>h: post-cutoff frames give no direction unless a large migration (peak >= 100 km, lasting >= 3*Delta, >= 2 agreeing PSF-pass arrays or 1 PSF-pass array + same-direction FF moment).",
+  "method": "Recomputed from the saved w40_frames_<array>.csv (no re-imaging): frames passing W40, not edge, window centre <= interp_tmax; along-strike projection of north/east km; 10 s bin medians; peak = largest |bin median|; persistence = share of bins after the first >= 50 km bin with the peak sign. Script and table: codex_event_campaign_20261205/runs/w79_refined_pP_20261206/ (w79_refine.py, w79_out.json).",
+  "Delta_s": 3.3,
+  "half_window_s": 5.0,
+  "cutoff_s": -1.7,
+  "branch": "b",
+  "interp_tmax_s": 88.4,
+  "strike_deg": 54.2,
+  "arrays": {
+   "NA": {
+    "W37": "unresolved",
+    "frames_used": 84,
+    "peak_km": -104.3,
+    "t_peak_s": 85.0,
+    "peak_compass": "WSW",
+    "migration_onset_bin_s": 60,
+    "persistence_after_onset": 1.0,
+    "bins": {
+     "0": 0.0,
+     "10": 17.3,
+     "20": 48.2,
+     "30": 48.2,
+     "40": 46.9,
+     "50": 28.7,
+     "60": -63.3,
+     "70": -81.4,
+     "80": -104.3
+    }
+   },
+   "AK": {
+    "W37": "unresolved",
+    "frames_used": 86,
+    "peak_km": 130.3,
+    "t_peak_s": 65.0,
+    "peak_compass": "NE",
+    "migration_onset_bin_s": 30,
+    "persistence_after_onset": 0.67,
+    "bins": {
+     "0": 0.0,
+     "10": 13.0,
+     "20": 33.2,
+     "30": 82.8,
+     "40": 110.8,
+     "50": 116.7,
+     "60": 130.3,
+     "70": -76.3,
+     "80": -112.9
+    }
+   }
+  },
+  "duration": "not available (pP at 3.3 s)",
+  "direction": "not available: no PSF-passing array (NA, AK unresolved) - unchanged",
+  "exception_applied": false,
+  "exception_evidence": "branch b: exception not applicable",
+  "caveats": [
+   "frames after pP include depth-phase energy"
+  ]
+ }
+}

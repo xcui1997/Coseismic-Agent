@@ -1,0 +1,856 @@
+{
+ "status": "agent-guided candidate (sandbox method, not yet adopted)",
+ "installed": false,
+ "adopted": false,
+ "install_approved": false,
+ "written": "2026-12-06",
+ "note": "Copied/summarised from sandbox result files; numbers unchanged. Not an A product. USGS/GCMT never used as inputs (D-04); reference Kagan angles are the installed gate check / descriptive only.",
+ "event_id": "us6000u43g",
+ "sources": [
+  "handoff/method_repair_20261206/fm_shallow_depth/REPORT.md",
+  "handoff/method_repair_20261206/fm_shallow_depth/results/FINAL_TABLE.json",
+  "handoff/method_repair_20261206/fm_shallow_depth/results/cv/repaired2/us6000u43g/SHALLOW_CV_PRODUCT.json",
+  "handoff/method_repair_20261206/fm_shallow_depth/results/cv/repaired2/us6000u43g/gate_installed.json",
+  "handoff/method_repair_20261206/fm_shallow_depth/results/synth/T_nf12_rr/",
+  "handoff/method_repair_20261206/fm_shallow_depth/results/synth/T_off_rr/"
+ ],
+ "adopted_variant": "repaired2 (2 km GF store, multilinear interpolation, shallow grid, condition>50 nodes not ranked, CV-gated Mrt/Mrp damping)",
+ "final_table_rows": [
+  {
+   "key": "us6000u43g",
+   "variant": "installed",
+   "depth_km": 11.0,
+   "duration": 40.0,
+   "t": 0.0,
+   "n_km": -50.0,
+   "e_km": 100.0,
+   "fit": 0.929036,
+   "cond": 12.331176,
+   "quad_max": 17.049,
+   "M0": 1.0210704159321697e+20,
+   "Mw": 7.273,
+   "M0_pct_usgs": 298.6,
+   "M0_pct_gcmt": 281.3,
+   "planes": [
+    [
+     35,
+     79,
+     -81
+    ],
+    [
+     177,
+     14,
+     -127
+    ]
+   ],
+   "min_dip": 14,
+   "mrtp_over_m0": 0.915,
+   "kagan_usgs": 43.6,
+   "kagan_gcmt": 36.3,
+   "change_vs_installed_deg": null,
+   "gate": "failed",
+   "tier": "low",
+   "blocking": [
+    "local_wphase_reference_disagreement"
+   ],
+   "strict": "failed"
+  },
+  {
+   "key": "us6000u43g",
+   "variant": "installed+0",
+   "depth_km": 11.0,
+   "duration": 40.0,
+   "t": 0.0,
+   "n_km": -50.0,
+   "e_km": 100.0,
+   "fit": 0.929036,
+   "cond": 12.331176,
+   "quad_max": 17.049,
+   "M0": 1.0210704159321697e+20,
+   "Mw": 7.273,
+   "M0_pct_usgs": 298.6,
+   "M0_pct_gcmt": 281.3,
+   "planes": [
+    [
+     35,
+     79,
+     -81
+    ],
+    [
+     177,
+     14,
+     -127
+    ]
+   ],
+   "min_dip": 14,
+   "mrtp_over_m0": 0.915,
+   "kagan_usgs": 43.6,
+   "kagan_gcmt": 36.3,
+   "change_vs_installed_deg": 0.0,
+   "gate": "failed",
+   "tier": "low",
+   "blocking": [
+    "local_wphase_reference_disagreement"
+   ],
+   "strict": "failed",
+   "note": "undamped pass"
+  },
+  {
+   "key": "us6000u43g",
+   "variant": "installed+cvmin(0.025)",
+   "depth_km": 11.0,
+   "duration": 40.0,
+   "t": 0.0,
+   "n_km": -50.0,
+   "e_km": 100.0,
+   "fit": 0.929171,
+   "cond": 12.331176,
+   "quad_max": 15.257,
+   "M0": 9.269471886213864e+19,
+   "Mw": 7.245,
+   "M0_pct_usgs": 271.0,
+   "M0_pct_gcmt": 255.4,
+   "planes": [
+    [
+     34,
+     78,
+     -81
+    ],
+    [
+     178,
+     15,
+     -125
+    ]
+   ],
+   "min_dip": 15,
+   "mrtp_over_m0": 0.896,
+   "kagan_usgs": 42.1,
+   "kagan_gcmt": 34.8,
+   "change_vs_installed_deg": 1.7,
+   "gate": "failed",
+   "tier": "low",
+   "blocking": [
+    "local_wphase_reference_disagreement"
+   ],
+   "strict": "failed",
+   "note": "damped pass (CV minimum)"
+  },
+  {
+   "key": "us6000u43g",
+   "variant": "installed+rule",
+   "depth_km": 11.0,
+   "duration": 40.0,
+   "t": 0.0,
+   "n_km": -50.0,
+   "e_km": 100.0,
+   "fit": 0.929036,
+   "cond": 12.331176,
+   "quad_max": 17.049,
+   "M0": 1.0210704159321697e+20,
+   "Mw": 7.273,
+   "M0_pct_usgs": 298.6,
+   "M0_pct_gcmt": 281.3,
+   "planes": [
+    [
+     35,
+     79,
+     -81
+    ],
+    [
+     177,
+     14,
+     -127
+    ]
+   ],
+   "min_dip": 14,
+   "mrtp_over_m0": 0.915,
+   "kagan_usgs": 43.6,
+   "kagan_gcmt": 36.3,
+   "change_vs_installed_deg": 0.0,
+   "gate": "failed",
+   "tier": "low",
+   "blocking": [
+    "local_wphase_reference_disagreement"
+   ],
+   "strict": "failed",
+   "decision": {
+    "rule": "CV-minimum damping if CV(0)-CV(min) > 1 paired SE or the undamped solve is QC-unstable; else 0",
+    "cv_gain": 4e-05,
+    "paired_se": 0.000317,
+    "min_cv_damping": 0.025,
+    "undamped_unstable_flags": [],
+    "trigger": null,
+    "selected": 0.0
+   },
+   "shallow_indeterminacy": {
+    "status": "determinate",
+    "rule": "CV-admissible damping family (paired one-SE) spans > 20 deg Kagan",
+    "admissible_dampings": [
+     0.0,
+     0.025,
+     0.05
+    ],
+    "family_kagan_spread_deg": 6.4,
+    "family_min_dip_range_deg": [
+     14,
+     19
+    ],
+    "family_m0_range_nm": [
+     7.398654291900083e+19,
+     1.0210704159321697e+20
+    ]
+   },
+   "applies": true
+  },
+  {
+   "key": "us6000u43g",
+   "variant": "repaired2+0",
+   "depth_km": 6.0,
+   "duration": 20.0,
+   "t": 15.0,
+   "n_km": 12.5,
+   "e_km": 0.0,
+   "fit": 0.909317,
+   "cond": 37.498517,
+   "quad_max": 51.982,
+   "M0": 5.878221282863283e+19,
+   "Mw": 7.113,
+   "M0_pct_usgs": 171.9,
+   "M0_pct_gcmt": 161.9,
+   "planes": [
+    [
+     218,
+     27,
+     -46
+    ],
+    [
+     350,
+     71,
+     -110
+    ]
+   ],
+   "min_dip": 27,
+   "mrtp_over_m0": 0.754,
+   "kagan_usgs": 55.3,
+   "kagan_gcmt": 40.4,
+   "change_vs_installed_deg": 46.4,
+   "gate": "failed",
+   "tier": "low",
+   "blocking": [
+    "local_wphase_reference_disagreement",
+    "source_solver_qc_failed",
+    "unstable_quadrant"
+   ],
+   "strict": "failed",
+   "note": "undamped pass"
+  },
+  {
+   "key": "us6000u43g",
+   "variant": "repaired2+cvmin(0.05)",
+   "depth_km": 6.0,
+   "duration": 20.0,
+   "t": 15.0,
+   "n_km": 12.5,
+   "e_km": 0.0,
+   "fit": 0.90919,
+   "cond": 37.498517,
+   "quad_max": 18.745,
+   "M0": 3.971507583269237e+19,
+   "Mw": 6.999,
+   "M0_pct_usgs": 116.1,
+   "M0_pct_gcmt": 109.4,
+   "planes": [
+    [
+     206,
+     40,
+     -75
+    ],
+    [
+     7,
+     51,
+     -103
+    ]
+   ],
+   "min_dip": 40,
+   "mrtp_over_m0": 0.237,
+   "kagan_usgs": 36.0,
+   "kagan_gcmt": 18.3,
+   "change_vs_installed_deg": 38.1,
+   "gate": "failed",
+   "tier": "low",
+   "blocking": [
+    "local_wphase_reference_disagreement"
+   ],
+   "strict": "failed",
+   "note": "damped pass (CV minimum)"
+  },
+  {
+   "key": "us6000u43g",
+   "variant": "repaired2+rule",
+   "depth_km": 6.0,
+   "duration": 20.0,
+   "t": 15.0,
+   "n_km": 12.5,
+   "e_km": 0.0,
+   "fit": 0.90919,
+   "cond": 37.498517,
+   "quad_max": 18.745,
+   "M0": 3.971507583269237e+19,
+   "Mw": 6.999,
+   "M0_pct_usgs": 116.1,
+   "M0_pct_gcmt": 109.4,
+   "planes": [
+    [
+     206,
+     40,
+     -75
+    ],
+    [
+     7,
+     51,
+     -103
+    ]
+   ],
+   "min_dip": 40,
+   "mrtp_over_m0": 0.237,
+   "kagan_usgs": 36.0,
+   "kagan_gcmt": 18.3,
+   "change_vs_installed_deg": 38.1,
+   "gate": "failed",
+   "tier": "low",
+   "blocking": [
+    "local_wphase_reference_disagreement"
+   ],
+   "strict": "failed",
+   "decision": {
+    "rule": "CV-minimum damping if CV(0)-CV(min) > 1 paired SE or the undamped solve is QC-unstable; else 0",
+    "cv_gain": 0.000329,
+    "paired_se": 0.000579,
+    "min_cv_damping": 0.05,
+    "undamped_unstable_flags": [
+     "unstable_quadrant"
+    ],
+    "trigger": "undamped_solver_unstable:unstable_quadrant",
+    "selected": 0.05
+   },
+   "shallow_indeterminacy": {
+    "status": "indeterminate",
+    "rule": "CV-admissible damping family (paired one-SE) spans > 20 deg Kagan",
+    "admissible_dampings": [
+     0.0,
+     0.025,
+     0.05,
+     0.1,
+     0.2,
+     0.4
+    ],
+    "family_kagan_spread_deg": 33.9,
+    "family_min_dip_range_deg": [
+     27,
+     45
+    ],
+    "family_m0_range_nm": [
+     3.858267297483717e+19,
+     5.878221282863283e+19
+    ]
+   },
+   "applies": true
+  }
+ ],
+ "shallow_cv_product": {
+  "schema": "wphase_shallow_cv_damping.v1",
+  "selected_damping": 0.05,
+  "pass0_cv": {
+   "method": "station_kfold_azimuth_interleaved_one_se_rule",
+   "k": 5,
+   "rows": [
+    {
+     "damping": 0.0,
+     "cv_misfit": 0.910841,
+     "cv_se": 0.012406,
+     "fold_scores": [
+      0.924347,
+      0.862983,
+      0.932291,
+      0.911728,
+      0.922859
+     ]
+    },
+    {
+     "damping": 0.025,
+     "cv_misfit": 0.910538,
+     "cv_se": 0.012225,
+     "fold_scores": [
+      0.922664,
+      0.863395,
+      0.932144,
+      0.911653,
+      0.922836
+     ]
+    },
+    {
+     "damping": 0.05,
+     "cv_misfit": 0.910513,
+     "cv_se": 0.01208,
+     "fold_scores": [
+      0.921841,
+      0.863902,
+      0.932057,
+      0.911955,
+      0.92281
+     ]
+    },
+    {
+     "damping": 0.1,
+     "cv_misfit": 0.910549,
+     "cv_se": 0.011997,
+     "fold_scores": [
+      0.92152,
+      0.864241,
+      0.932019,
+      0.912166,
+      0.922801
+     ]
+    },
+    {
+     "damping": 0.2,
+     "cv_misfit": 0.910567,
+     "cv_se": 0.011969,
+     "fold_scores": [
+      0.921419,
+      0.86436,
+      0.932008,
+      0.91225,
+      0.922798
+     ]
+    },
+    {
+     "damping": 0.4,
+     "cv_misfit": 0.910572,
+     "cv_se": 0.011961,
+     "fold_scores": [
+      0.921392,
+      0.864394,
+      0.932006,
+      0.912273,
+      0.922798
+     ]
+    }
+   ],
+   "min_cv_damping": 0.05,
+   "selected_damping": 0.4
+  },
+  "final_cv": {
+   "method": "station_kfold_azimuth_interleaved_one_se_rule",
+   "k": 5,
+   "rows": [
+    {
+     "damping": 0.0,
+     "cv_misfit": 0.910841,
+     "cv_se": 0.012406,
+     "fold_scores": [
+      0.924347,
+      0.862983,
+      0.932291,
+      0.911728,
+      0.922859
+     ]
+    },
+    {
+     "damping": 0.025,
+     "cv_misfit": 0.910538,
+     "cv_se": 0.012225,
+     "fold_scores": [
+      0.922664,
+      0.863395,
+      0.932144,
+      0.911653,
+      0.922836
+     ]
+    },
+    {
+     "damping": 0.05,
+     "cv_misfit": 0.910513,
+     "cv_se": 0.01208,
+     "fold_scores": [
+      0.921841,
+      0.863902,
+      0.932057,
+      0.911955,
+      0.92281
+     ]
+    },
+    {
+     "damping": 0.1,
+     "cv_misfit": 0.910549,
+     "cv_se": 0.011997,
+     "fold_scores": [
+      0.92152,
+      0.864241,
+      0.932019,
+      0.912166,
+      0.922801
+     ]
+    },
+    {
+     "damping": 0.2,
+     "cv_misfit": 0.910567,
+     "cv_se": 0.011969,
+     "fold_scores": [
+      0.921419,
+      0.86436,
+      0.932008,
+      0.91225,
+      0.922798
+     ]
+    },
+    {
+     "damping": 0.4,
+     "cv_misfit": 0.910572,
+     "cv_se": 0.011961,
+     "fold_scores": [
+      0.921392,
+      0.864394,
+      0.932006,
+      0.912273,
+      0.922798
+     ]
+    }
+   ],
+   "min_cv_damping": 0.05,
+   "selected_damping": 0.4
+  },
+  "tradeoff_curve": [
+   {
+    "damping": 0.0,
+    "fit_metric": 0.909317,
+    "M0": 5.878221282863283e+19,
+    "Mw": 7.113,
+    "planes": [
+     [
+      218,
+      27,
+      -46
+     ],
+     [
+      350,
+      71,
+      -110
+     ]
+    ],
+    "mrtp_share": 0.754
+   },
+   {
+    "damping": 0.025,
+    "fit_metric": 0.909153,
+    "M0": 4.461657974034463e+19,
+    "Mw": 7.033,
+    "planes": [
+     [
+      214,
+      35,
+      -59
+     ],
+     [
+      358,
+      60,
+      -110
+     ]
+    ],
+    "mrtp_share": 0.502
+   },
+   {
+    "damping": 0.05,
+    "fit_metric": 0.90919,
+    "M0": 3.971507583269237e+19,
+    "Mw": 6.999,
+    "planes": [
+     [
+      206,
+      40,
+      -75
+     ],
+     [
+      7,
+      51,
+      -103
+     ]
+    ],
+    "mrtp_share": 0.237
+   },
+   {
+    "damping": 0.1,
+    "fit_metric": 0.909253,
+    "M0": 3.868825890297779e+19,
+    "Mw": 6.992,
+    "planes": [
+     [
+      200,
+      43,
+      -85
+     ],
+     [
+      13,
+      47,
+      -94
+     ]
+    ],
+    "mrtp_share": 0.074
+   },
+   {
+    "damping": 0.2,
+    "fit_metric": 0.90928,
+    "M0": 3.858980201891665e+19,
+    "Mw": 6.991,
+    "planes": [
+     [
+      197,
+      45,
+      -89
+     ],
+     [
+      16,
+      45,
+      -91
+     ]
+    ],
+    "mrtp_share": 0.019
+   },
+   {
+    "damping": 0.4,
+    "fit_metric": 0.909287,
+    "M0": 3.858267297483717e+19,
+    "Mw": 6.991,
+    "planes": [
+     [
+      197,
+      45,
+      -90
+     ],
+     [
+      16,
+      45,
+      -90
+     ]
+    ],
+    "mrtp_share": 0.005
+   }
+  ],
+  "shallow_indeterminacy": {
+   "status": "indeterminate",
+   "rule": "CV-admissible damping family (paired one-SE) spans > 20 deg Kagan",
+   "admissible_dampings": [
+    0.0,
+    0.025,
+    0.05,
+    0.1,
+    0.2,
+    0.4
+   ],
+   "family_kagan_spread_deg": 33.9,
+   "family_min_dip_range_deg": [
+    27,
+    45
+   ],
+   "family_m0_range_nm": [
+    3.858267297483717e+19,
+    5.878221282863283e+19
+   ]
+  }
+ },
+ "gate_installed_on_candidate": {
+  "schema": "coseismic_agent.fm.wphase_quality_gate.v1",
+  "status": "failed",
+  "tier": "low",
+  "local_wphase_preferred_allowed": false,
+  "preferred_fm_source": "USGS",
+  "station_count": 50,
+  "observation_count": 99,
+  "azimuth_gap_deg": 38.92,
+  "occupied_quadrants": 4,
+  "quadrant_station_counts": [
+   14,
+   13,
+   10,
+   13
+  ],
+  "max_quadrant_fraction": 0.28,
+  "existing_solver_qc_status": "passed",
+  "existing_solver_qc_flags": [],
+  "reference_consistency": {
+   "status": "disagree",
+   "local_vs_usgs_kagan_deg": 35.993,
+   "local_vs_public_cmt_kagan_deg": null,
+   "usgs_vs_public_cmt_kagan_deg": null,
+   "consistent_limit_deg": 25.0,
+   "borderline_limit_deg": 35.0
+  },
+  "blocking_reasons": [
+   "local_wphase_reference_disagreement"
+  ],
+  "warnings": [
+   "local_wphase_not_reliable_enough_for_preferred_fm_use"
+  ],
+  "recommendations": [
+   "attempt_more_wphase_station_data_or_relaxed_station_pool_before_using_local_fm",
+   "prefer_public_reference_mechanism_for_fm_context_until_local_wphase_qc_passes"
+  ],
+  "thresholds": {
+   "medium_min_stations": 12,
+   "medium_min_observations": 24,
+   "target_max_azimuth_gap_deg": 60.0,
+   "medium_max_azimuth_gap_deg": 90.0,
+   "medium_min_occupied_quadrants": 3,
+   "medium_max_quadrant_fraction": 0.6,
+   "high_min_stations": 20,
+   "high_min_observations": 40,
+   "high_max_azimuth_gap_deg": 60.0
+  }
+ },
+ "synthetics_real_noise": {
+  "T_nf12_rr": {
+   "truth": {
+    "sdr": [
+     192.0,
+     47.0,
+     -99.0
+    ],
+    "m0": 3.6e+19,
+    "depth_km": 12.0,
+    "duration": 16.0,
+    "noise": 1.0,
+    "noise_mode": "real_residual"
+   },
+   "installed": {
+    "planes": [
+     [
+      36,
+      59,
+      -71
+     ],
+     [
+      181,
+      36,
+      -119
+     ]
+    ],
+    "m0_ratio": 1.348,
+    "kagan_to_truth": 18.0,
+    "qc_status": "passed",
+    "qc_flags": [],
+    "selected_damping": null,
+    "shallow_indeterminacy": null
+   },
+   "cv-repaired2": {
+    "planes": [
+     [
+      198,
+      45,
+      -90
+     ],
+     [
+      18,
+      45,
+      -90
+     ]
+    ],
+    "m0_ratio": 1.015,
+    "kagan_to_truth": 7.0,
+    "qc_status": "passed",
+    "qc_flags": [],
+    "selected_damping": 0.4,
+    "shallow_indeterminacy": {
+     "status": "determinate",
+     "rule": "CV-admissible damping family (paired one-SE) spans > 20 deg Kagan",
+     "admissible_dampings": [
+      0.4
+     ],
+     "family_kagan_spread_deg": 0.0,
+     "family_min_dip_range_deg": [
+      45,
+      45
+     ],
+     "family_m0_range_nm": [
+      3.652260192126605e+19,
+      3.652260192126605e+19
+     ]
+    }
+   }
+  },
+  "T_off_rr": {
+   "truth": {
+    "sdr": [
+     192.0,
+     47.0,
+     -99.0
+    ],
+    "m0": 3.6e+19,
+    "depth_km": 10.0,
+    "duration": 16.0,
+    "t0": 8.0,
+    "n0_km": -6.0,
+    "e0_km": 10.0,
+    "noise": 1.0,
+    "noise_mode": "real_residual"
+   },
+   "installed": {
+    "planes": [
+     [
+      44,
+      59,
+      -62
+     ],
+     [
+      179,
+      41,
+      -128
+     ]
+    ],
+    "m0_ratio": 1.426,
+    "kagan_to_truth": 22.0,
+    "qc_status": "failed",
+    "qc_flags": [
+     "unstable_quadrant"
+    ],
+    "selected_damping": null,
+    "shallow_indeterminacy": null
+   },
+   "cv-repaired2": {
+    "planes": [
+     [
+      200,
+      45,
+      -90
+     ],
+     [
+      19,
+      45,
+      -90
+     ]
+    ],
+    "m0_ratio": 1.028,
+    "kagan_to_truth": 7.0,
+    "qc_status": "passed",
+    "qc_flags": [],
+    "selected_damping": 0.4,
+    "shallow_indeterminacy": {
+     "status": "determinate",
+     "rule": "CV-admissible damping family (paired one-SE) spans > 20 deg Kagan",
+     "admissible_dampings": [
+      0.4
+     ],
+     "family_kagan_spread_deg": 0.0,
+     "family_min_dip_range_deg": [
+      45,
+      45
+     ],
+     "family_m0_range_nm": [
+      3.701221927342567e+19,
+      3.701221927342567e+19
+     ]
+    }
+   }
+  }
+ },
+ "root_cause": "Installed GF store has 20 km depth spacing with nearest-node lookup: every centroid 10-30 km uses the 20 km GF, so the 11 km floor is a tie-break, not a resolved depth."
+}

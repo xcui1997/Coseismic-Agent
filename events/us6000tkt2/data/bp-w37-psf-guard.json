@@ -1,0 +1,88 @@
+{
+ "schema": "w37_psf_guard.page_summary.v1",
+ "event": "us6000tkt2",
+ "date": "2026-12-06",
+ "epicentre": [
+  -8.3358,
+  121.3446
+ ],
+ "depth_km": 10,
+ "method": {
+  "W37": "linearised plane-wave response at the epicentre, iasp91 P slowness, 31 frequencies in band, 101x101 grid +-5 deg; unresolved: area>2200 km2 or sidelobe(>60 km)>0.55; borderline: area>1800 or sidelobe>0.45 (W52)",
+  "W40": "frame statistic / max retained same-operator pre-P noise statistic >= 2",
+  "depth_phase": "interpretable window centre <= min(pP-P) - half window (W57)",
+  "code": "runs/w37_psf_guard_20261206/implementation/w37_psf_guard.py (PSF block copied from runs/us6000pi9w_claude/implementation/bp_guards.py)"
+ },
+ "arrays": {
+  "NZ": {
+   "source_run": "three_layer_rupture_campaign_20261202/remaining_actual_20261202/indonesia_bp_recovery_20261202/NZ_noise_v1 (imaging/full)",
+   "stations": 52,
+   "band_hz": [
+    0.5,
+    2.0
+   ],
+   "station_distance_deg": [
+    54.05,
+    58.94
+   ],
+   "station_azimuth_deg": [
+    127.4,
+    142.6
+   ],
+   "outside_40_90": 0,
+   "W37": {
+    "half_power_area_km2": 10888,
+    "sidelobe_beyond_60km": 0.863,
+    "half_power_major_axis_az_deg": 129.0,
+    "half_power_axes_km": [
+     344.4,
+     40.6
+    ],
+    "status": "unresolved"
+   },
+   "W40": {
+    "noise_max_retained_statistic": 3.2371,
+    "interp_window_s": [
+     0,
+     89.0
+    ],
+    "frames_in_window": 78,
+    "frames_pass": 68,
+    "frames_pass_two_peaks_ge_0_8": 68,
+    "frames_edge": 0,
+    "passing_frame_median_east_km": {
+     "0-20 s": 11.0,
+     "20-40 s": -11.0,
+     "40-60 s": -44.0,
+     "60-89 s": 11.0
+    },
+    "note": "east_km relative to epicentre, positive east; diagnostic only because W37 unresolved"
+   },
+   "pP_minus_P_s": [
+    3.2,
+    3.2
+   ],
+   "W57_cutoff_s": -1.8,
+   "W57_applied": true,
+   "frames_before_W57_cutoff": 0,
+   "W57_note": "Depth-phase rule applies at any depth (BRIEF W44/W53/W57): cutoff = min(pP-P) - 5 s = -1.8 s -> no interpretable frame; direction/duration not available"
+  }
+ },
+ "verdict_before": "single NZ array, no PSF: conditional single-array diagnostic; westward ~55 km shift in 0-60 s stated (direction not resolved in A BP summary; stated as a shift in A synthesis and D)",
+ "verdict_after": "Refined pP rule (W79): delta 3.2 s <= 5 s -> branch b (shallow). Direction decided by W37/W40/W54 only: the only array (NZ) is PSF-unresolved (10888 km2, sidelobe 0.86) -> no direction. Duration not available (pP at 3.2 s). Frames after pP include depth-phase energy. Strict -> refined: direction still not available, reason now W37 only.",
+ "code": "codex_event_campaign_20261205/runs/w37_psf_guard_20261206/implementation/w37_psf_guard.py; outputs runs/w37_psf_guard_20261206/events/us6000tkt2/",
+ "verdict_after_strict_pP_20261206": "NZ PSF unresolved (10888 km2, sidelobe 0.863 > 0.55) and pP at 3.2 s (W57 cutoff -1.8 s, no interpretable frame): diagnostic only; BP direction and duration not available",
+ "refined_pP_rule_W79": {
+  "rule": "BRIEF depth-phase bullet (W44/W53, user-approved refinement 2026-12-06, W79): delta = earliest predicted pP-P over the arrays, h = 5 s BP half-window. (a) duration: only frames before delta-h at any depth, else 'duration not available (pP at delta s)'. (b) shallow (delta <= h): no cutoff for direction; W37/W40/W54 as usual; caveat 'frames after pP include depth-phase energy'. (c) intermediate (delta > h): post-cutoff frames give no direction unless a large migration: peak migration >= 100 km, lasting >= 3*delta, supported by >= 2 agreeing PSF-pass arrays (or 1 PSF-pass array + FF moment distribution in the same direction); kept with a 'post-pP' caveat, else 'direction not available (pP at delta s)'. W37/W40/W54 apply in every case.",
+  "code": "codex_event_campaign_20261205/runs/w37_psf_guard_20261206/w79_refined_pP/{w79_check.py, ff_dir.py}; outputs w79_check.json, ff_dir.json",
+  "date": "2026-12-06",
+  "delta_s": 3.2,
+  "h_s": 5.0,
+  "branch": "b (shallow): delta <= h, no pP cutoff for direction",
+  "duration": "not available (pP at 3.2 s; no frame before delta - h < 0)",
+  "caveat": "frames after pP include depth-phase energy",
+  "large_migration_exception": "not applicable (shallow)",
+  "direction_W37_W40_W54": "NZ unresolved; all 68 W40-passing frames two-peak -> no direction",
+  "pages_changed": "A BP summary/status/guard; A integrated summary; B1 self-check; B2 item (2); D westward-1992 finding"
+ }
+}

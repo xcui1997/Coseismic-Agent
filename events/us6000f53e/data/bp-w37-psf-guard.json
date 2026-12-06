@@ -1,0 +1,179 @@
+{
+ "schema": "w37_psf_guard.page.v1",
+ "event": "us6000f53e",
+ "date": "2026-12-06",
+ "bp_run": "three_layer_rupture_campaign_20261202/remaining_actual_20261202/sandwich_bp_fullsequence_20261202/SA_v1 (BMFM, origin = earliest event us6000f4ly, W35)",
+ "arrays": {
+  "SA": {
+   "stations": 39,
+   "band_hz": [
+    0.5,
+    2.0
+   ],
+   "station_distance_deg": [
+    40.13,
+    84.61
+   ],
+   "station_azimuth_deg": [
+    290.5,
+    324.3
+   ],
+   "outside_40_90": 0,
+   "W37": {
+    "evaluated_at": "BP-run origin us6000f4ly -57.5674, -25.0316, 47.2 km",
+    "half_power_area_km2": 862,
+    "sidelobe_beyond_60km": 0.288,
+    "half_power_major_axis_az_deg": 6.0,
+    "half_power_axes_km": [
+     60.5,
+     18.5
+    ],
+    "status": "pass"
+   },
+   "W37_at_M81_epicentre": {
+    "evaluated_at": "us6000f53e -58.3753, -25.2637, 22.8 km (supplementary)",
+    "half_power_area_km2": 843,
+    "sidelobe_beyond_60km": 0.291,
+    "half_power_major_axis_az_deg": 6.0,
+    "half_power_axes_km": [
+     60.5,
+     18.1
+    ],
+    "status": "pass"
+   },
+   "W40": {
+    "source": "same-operator pre-P noise frames computed for the identical SA_v1 array in runs/us6000f4ly_claude/bp_guards (event 25; installed run_bmfm_bp, operator closure 5e-16); reused, not re-imaged",
+    "noise_frames": 99,
+    "noise_max": 1.564,
+    "frames_total": 379,
+    "frames_pass_total": 379,
+    "note": "gate vacuous: every frame >= 2 (ratio 13-2813)",
+    "interp_window": "window centre 0..t95+10 = 0..89.2 s after the M8.1 origin on the approximate clock (window start + 5 s - 144.8 s); FF t95 NP1 3.125 = 79.2 s",
+    "frames_in_window": 89,
+    "frames_in_window_pass": 89,
+    "frames_two_peaks": 66,
+    "frames_edge": 0,
+    "frames_single_peak": 23
+   },
+   "depth_phase": {
+    "rule": "W44/W53/W57, any depth: interpretable window centre <= min(pP-P) - 5 s",
+    "run_origin": {
+     "depth_km": 47.23,
+     "pP_minus_P_s": [
+      12.7,
+      13.9
+     ],
+     "cutoff_s_after_aligned_P": 7.7,
+     "note": "all M8.1-window frames are post-pP of the M7.5"
+    },
+    "M81_subevent": {
+     "depth_km": 22.79,
+     "pP_minus_P_s": [
+      7.0,
+      7.5
+     ],
+     "sP_minus_P_s": [
+      10.0,
+      10.4
+     ],
+     "cutoff_s_after_M81_P": 2.0,
+     "frames_before_cutoff": 2,
+     "frames_before_cutoff_detail": "centres 0.2 s and 1.2 s: both two-peak (0.97/0.90), rel power 0.02, 82 km N / 40 km S of M8.1 epicentre"
+    },
+    "cutoff_applied": true
+   }
+  }
+ },
+ "direction": {
+  "before": "diagnostic/unresolved: no PSF (W37), no noise gate (W40); 60-100 s north up to ~160 km, 150-300 s south ~300 km (early-P clock)",
+  "caveats": [
+   "pP cutoff applied 2026-12-06 follow-up (W44/W53/W57)",
+   "single array (W54 cannot be tested)",
+   "alignment on the M7.5 P; hypothetical M8.1-P alignment is on coda (W36)",
+   "source-position travel-time differences not corrected; clock approximate",
+   "PSF half-power lobe elongated N-S (~60 x 18 km), along the migration axis",
+   "sequence contamination (G8)"
+  ],
+  "after_W37_W40_only": "single-array conditional (SA is the only array; PSF pass): within 0-89 s of the M8.1 origin the W40-passing single-peak frames lie south(-east) of the M8.1 epicentre, moving from [-52.0, -17.6] km N / [92.8, 101.9] km E at [23.2, 37.2] s to [-162.4, -111.9] km N / [42.4, 82.5] km E at [71.2, 87.2] s; 74% of in-window frames have a second peak >= 0.8 (peak != rupture front). 60-100 s north offset and 230-260 s M6.7-area burst are outside the interpretation window: not interpreted.",
+  "after": "Refined pP rule (W79): delta 7.0 s (M8.1, 22.8 km) > 5 s -> branch c. Duration not available (pP at 7.0 s). Direction not available (pP at 7.0 s): the ~120 km southward drift of SA single-peak frames over ~62 s meets size/duration but SA is the only array and the A FF moment does not lie in the same direction on both planes (NP1 centroid 2 km SSE, NP2 37 km SSE; plane unresolved). Positions diagnostic; frames after pP include depth-phase energy.",
+  "after_strict_pP_20261206": "direction/duration not available (M8.1 pP at ~7 s, cutoff 2.0 s after its P; run-origin pP 12.7 s, cutoff 7.7 s). The 23-87 s southward drift of single-peak positions is post-pP: diagnostic only."
+ },
+ "code": "codex_event_campaign_20261205/runs/w37_psf_guard_20261206/implementation/w37_psf_guard.py; frame table w40_frames_SA.csv in runs/w37_psf_guard_20261206/events/us6000f53e/",
+ "refined_pP_rule_W79": {
+  "rule": "BRIEF depth-phase bullet (W44/W53, user-approved refinement 2026-12-06, W79): delta = earliest predicted pP-P over the arrays, h = 5 s BP half-window. (a) duration: only frames before delta-h at any depth, else 'duration not available (pP at delta s)'. (b) shallow (delta <= h): no cutoff for direction; W37/W40/W54 as usual; caveat 'frames after pP include depth-phase energy'. (c) intermediate (delta > h): post-cutoff frames give no direction unless a large migration: peak migration >= 100 km, lasting >= 3*delta, supported by >= 2 agreeing PSF-pass arrays (or 1 PSF-pass array + FF moment distribution in the same direction); kept with a 'post-pP' caveat, else 'direction not available (pP at delta s)'. W37/W40/W54 apply in every case.",
+  "operational_test": "computed from the saved W40 frame tables (no re-imaging): frames passing W40, non-edge, inside the interpretation window, after delta-h; 'single-peak' = second-peak ratio < 0.8. Peak migration = >= 2 single-peak frames >= 100 km from the epicentre within a 45-deg sector. Migration duration T = time of the first such frame minus the last earlier gated frame within 30 km of the epicentre; requires T >= 3*delta. Agreement: sector azimuths within 45 deg and no opposite-direction peaks from another PSF-pass array in the same interval (W54). FF support: A-baseline FF moment centroid on the BP side on both nodal planes (plane unresolved).",
+  "code": "codex_event_campaign_20261205/runs/w37_psf_guard_20261206/w79_refined_pP/{w79_check.py, ff_dir.py}; outputs w79_check.json, ff_dir.json",
+  "date": "2026-12-06",
+  "delta_s": 7.0,
+  "delta_basis": "M8.1 subevent 22.8 km (pP-P 7.0-7.5 s); run-origin M7.5 pP 12.7 s",
+  "h_s": 5.0,
+  "branch": "c (intermediate)",
+  "cutoff_s": 2.0,
+  "duration": "not available (pP at 7.0 s; only 2 two-peak frames before the 2.0 s cutoff)",
+  "per_array": [
+   {
+    "array": "SA",
+    "n_frames_gated": 90,
+    "n_single_post_cut": 24,
+    "n_single_ge100": 24,
+    "max_single_km": 189.2,
+    "sector_az": 142,
+    "sector_frames": 24,
+    "sector_km": [
+     103,
+     189
+    ],
+    "sector_t": [
+     23.2,
+     89.2
+    ],
+    "t_last_within_30km": null,
+    "migration_T_s": null,
+    "need_T_s": 21.0,
+    "qualifies": false,
+    "reason": "no near-epicentre start"
+   }
+  ],
+  "per_array_note": "The automated near-epicentre start test does not apply (the whole SA track sits ~95-100 km E of the M8.1 epicentre: alignment on the M7.5 P, uncorrected source-position travel times). Track displacement measured instead: single-peak frames move from (-45 N, 94 E) km at 24.2 s to (-159 N, 49 E) km at 86.2 s = ~123 km over ~62 s >= 3*delta 21 s: size and duration met by the single array.",
+  "ff_moment": [
+   {
+    "file": "a-ff-np1_3p125-solution.txt",
+    "bp_az": 165,
+    "centroid_N_E_km": [
+     -6,
+     -16
+    ],
+    "centroid_along_km": 1.9,
+    "frac_moment_along_ge50": 0.007,
+    "frac_moment_along_ge100": 0.0,
+    "frac_moment_opposite_ge50": 0.08,
+    "late_t30_centroid_along_km": 3.4,
+    "late_moment_frac": 0.67,
+    "grid_along_extent_km": [
+     -65,
+     57
+    ]
+   },
+   {
+    "file": "a-ff-np2_3p125-solution.txt",
+    "bp_az": 165,
+    "centroid_N_E_km": [
+     -39,
+     -4
+    ],
+    "centroid_along_km": 36.8,
+    "frac_moment_along_ge50": 0.543,
+    "frac_moment_along_ge100": 0.0,
+    "frac_moment_opposite_ge50": 0.117,
+    "late_t30_centroid_along_km": 46.1,
+    "late_moment_frac": 0.701,
+    "grid_along_extent_km": [
+     -81,
+     89
+    ]
+   }
+  ],
+  "large_migration_exception": false,
+  "exception_basis": "single PSF-pass array (W54 untestable); FF support required: NP2 centroid 37 km SSE (54% of moment >= 50 km SSE) but NP1 centroid only 1.9 km along 165 deg (0.7% >= 50 km); page plane unresolved -> FF does not support the direction on both planes -> exception not met"
+ }
+}

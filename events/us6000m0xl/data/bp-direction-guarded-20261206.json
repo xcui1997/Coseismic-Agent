@@ -1,0 +1,108 @@
+{
+ "schema": "bp_direction_table.v1",
+ "strike_deg": 54.5,
+ "positive": "along 54.5 deg",
+ "interp_tmax_s": 83.4,
+ "arrays": {
+  "NA": {
+   "W37": "unresolved",
+   "half_power_area_km2": 3630,
+   "sidelobe": 0.384,
+   "depth_phase_cutoff_s": -1.8,
+   "frames_in_window": 76,
+   "frames_pass_W40_not_edge": 76,
+   "frames_two_peaks": 51,
+   "frames_pass_before_cutoff": 0,
+   "median_along_strike_km_by_10s_bin": {
+    "0": -3.6,
+    "10": 0.0,
+    "20": 0.0,
+    "30": -41.6,
+    "40": -83.3,
+    "50": -13.6,
+    "60": 50.3,
+    "70": 18.6,
+    "80": 72.6
+   },
+   "linear_slope_km_per_s": 0.76
+  },
+  "EU": {
+   "W37": "unresolved",
+   "half_power_area_km2": 2453,
+   "sidelobe": 0.247,
+   "depth_phase_cutoff_s": -1.7,
+   "frames_in_window": 80,
+   "frames_pass_W40_not_edge": 80,
+   "frames_two_peaks": 32,
+   "frames_pass_before_cutoff": 0,
+   "median_along_strike_km_by_10s_bin": {
+    "0": 0.0,
+    "10": -6.4,
+    "20": -6.4,
+    "30": 7.2,
+    "40": 0.0,
+    "50": 61.0,
+    "60": -23.7,
+    "70": 23.6,
+    "80": 126.4
+   },
+   "linear_slope_km_per_s": 0.86
+  },
+  "AU": {
+   "W37": "pass",
+   "half_power_area_km2": 294,
+   "sidelobe": 0.079,
+   "depth_phase_cutoff_s": -1.9,
+   "frames_in_window": 79,
+   "frames_pass_W40_not_edge": 79,
+   "frames_two_peaks": 31,
+   "frames_pass_before_cutoff": 0,
+   "median_along_strike_km_by_10s_bin": {
+    "0": 0.0,
+    "10": 0.0,
+    "20": -28.0,
+    "30": -6.4,
+    "40": 58.5,
+    "50": 58.9,
+    "60": -132.8,
+    "70": 53.1
+   },
+   "linear_slope_km_per_s": 0.02
+  },
+  "AK": {
+   "W37": "unresolved",
+   "half_power_area_km2": 3826,
+   "sidelobe": 0.387,
+   "depth_phase_cutoff_s": -1.9,
+   "frames_in_window": 74,
+   "frames_pass_W40_not_edge": 73,
+   "frames_two_peaks": 44,
+   "frames_pass_before_cutoff": 0,
+   "median_along_strike_km_by_10s_bin": {
+    "0": 0.0,
+    "10": 0.0,
+    "20": -0.7,
+    "30": 20.8,
+    "40": 61.0,
+    "50": 91.9,
+    "60": 50.6,
+    "70": 112.8,
+    "80": 82.5
+   },
+   "linear_slope_km_per_s": 1.59
+  }
+ },
+ "verdict_strict_20261206": "No direction: only AU passes W37 and its medians switch sign (W54); AK direction rests on a PSF-unresolved array.",
+ "verdict_refined_W79_20261206": {
+  "Delta_s": 3.1,
+  "cutoff_s": -1.9,
+  "branch": "b",
+  "duration": "not available (pP at 3.1 s)",
+  "direction": "not available: single PSF-pass array AU sign-switching (-28, +59, -133, +53 km) - unchanged",
+  "exception_applied": false,
+  "exception_evidence": "branch b: exception not applicable",
+  "caveats": [
+   "frames after pP include depth-phase energy"
+  ]
+ }
+}

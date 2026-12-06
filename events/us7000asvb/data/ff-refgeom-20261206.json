@@ -1,0 +1,1020 @@
+{
+ "schema": "asvb_refgeom_newbin_20261206.v1",
+ "event": "us7000asvb (05, 2020 Simeonof/Perryville, Mw 7.8)",
+ "folder": "<project>/handoff/codex_event_campaign_20261205/runs/us7000asvb_claude/refgeom_newbin_20261206",
+ "green_tele_sha256": "2143b2408d4cf4b9ec8bac8874fdc3672aa9aec8967b4cef853cba555b0990e2",
+ "reference_choice": {
+  "chosen": "Global CMT (official final monthly NDK jul20.ndk, C202007220612A); USGS W-phase Mww as a labelled second variant (3.125 km/s only)",
+  "why": "W47 (BRIEF) names the GCMT planes. The W47 trigger itself was evaluated against USGS Mww (production ZR M0 4.63e20 N m = 67 % of USGS 6.92e20; shallow-plane dip 33.6 vs 20.0 deg) and the page announced a USGS-geometry candidate, so both references were run; GCMT and USGS agree (shallow plane 243/17 vs 232/20, steep 62/73 vs 70/71; GCMT M0 7.38e20 -> ZR is 63 %), so audit section 6 item 3 does not arise. Against GCMT, W47 is also triggered (dip 33.6 vs 17.0 deg, M0 diff 37 %).",
+  "gcmt_planes": [
+   "61.6/73.0/89.5 (paired with ZR NP1 64.1/56.7/94.5)",
+   "243.4/17.0/91.7 (paired with ZR NP2 236.0/33.6/83.2)"
+  ],
+  "usgs_planes": [
+   "69.6/70.9/96.0 (paired with ZR NP1)",
+   "231.8/20.0/73.2 (paired with ZR NP2)"
+  ],
+  "gcmt_M0_Nm": 7.382e+20,
+  "usgs_M0_Nm": 6.92e+20,
+  "zr_prior_M0_Nm": 4.6295839647576346e+20,
+  "references_file": "<project>/handoff/three_layer_rupture_campaign_20261202/references/us7000asvb.json"
+ },
+ "method": "native replays of the 2026-12-05 admitted ZR run inputs (byte-identical data; hash-checked against native_admission.json, no W69 rebuild needed); paired patched ZR baselines replayed here (W70); plane jobs regenerate the grid with the installed fault_plane writer (ZR moment tensor, M0 prior and hypocentre unchanged; surface-safety check), ff_runner_zr policy, seed -7, 250 iterations; diagnostic, own workspace (W72); native admission not re-run",
+ "jobs": {
+  "CTRL_NP1": {
+   "status": "completed",
+   "purpose": "replay control: pre-fix green_tele backup (read-only, by path); Solucion must be byte-identical to the 2026-12-05 managed ZR NP1 3.125 run (replay fidelity only; never compared with patched runs)",
+   "plane": null,
+   "cpu_affinity": [
+    50
+   ],
+   "gf_seconds": 14.608800649642944,
+   "run_modelling_seconds": 538.3177523612976,
+   "data_identical_to_src": true,
+   "n_data_files": 15,
+   "metrics": {
+    "strike": 64.0621235395903,
+    "dip": 56.69597995290329,
+    "max_vel": 3.125,
+    "grid": "21x11 cells 7.86x6.03 km",
+    "Mw": 7.712902252487279,
+    "M0_Nm": 4.670392483900001e+20,
+    "t95_s": 61.955032497939335,
+    "main_pulse_end_s": 66.2,
+    "peak_slip_m": 2.89227692,
+    "centroid_depth_km": 34.00169946720704,
+    "objective": 0.172358871,
+    "avg_misfit": 0.1547979294096801,
+    "P_cc": 0.8808705551898005,
+    "SH_cc": 0.6747061001165534,
+    "P_syn_over_obs": 0.7293347905253759,
+    "SH_syn_over_obs": 0.26523130423749897,
+    "syn_SH_over_P": 1.4078390894327546,
+    "obs_SH_over_P": 3.7817418171222372,
+    "n_P": 57,
+    "n_SH": 30,
+    "edge_fractions": {
+     "strike_start_col": 0.03735030205734098,
+     "strike_end_col": 0.004205018543452355,
+     "down_dip_row": 0.08702094222295816,
+     "up_dip_row": 0.03174644240524061
+    },
+    "W26_triggered_edges": [],
+    "along_strike_L_slip30_km": 117.85675535681203,
+    "solution_sha256": "ec258d1427053ce6c7b03a9318dbacca66e0e12f2b7ade1a2868769ad315929d"
+   },
+   "grid_geometry": {
+    "strike": 64.0621235395903,
+    "dip": 56.69597995290329,
+    "rake": 94.46295409529192,
+    "max_vel": 3.125,
+    "stk_subfaults": 21,
+    "dip_subfaults": 11,
+    "delta_strike": 7.857117023787469,
+    "delta_dip": 6.0303755891491315,
+    "hyp_stk": 11,
+    "hyp_dip": 5
+   }
+  },
+  "PB6_NP1": {
+   "status": "completed",
+   "purpose": "W70 paired patched ZR baseline: ZR NP1, 6.0 km/s labelled speed",
+   "plane": null,
+   "cpu_affinity": [
+    54
+   ],
+   "gf_seconds": 14.591238260269165,
+   "run_modelling_seconds": 528.4457244873047,
+   "data_identical_to_src": true,
+   "n_data_files": 15,
+   "metrics": {
+    "strike": 64.0621235395903,
+    "dip": 56.69597995290329,
+    "max_vel": 6.0,
+    "grid": "21x11 cells 7.86x6.03 km",
+    "Mw": 7.708636472734948,
+    "M0_Nm": 4.602085776999996e+20,
+    "t95_s": 46.02309148233708,
+    "main_pulse_end_s": 46.26,
+    "peak_slip_m": 2.9207009900000003,
+    "centroid_depth_km": 33.264437927725716,
+    "objective": 0.172616228,
+    "avg_misfit": 0.1588973160493354,
+    "P_cc": 0.8737970081697005,
+    "SH_cc": 0.7120591393111588,
+    "P_syn_over_obs": 0.7411334811285151,
+    "SH_syn_over_obs": 0.43642711767036246,
+    "syn_SH_over_P": 2.3890569011852927,
+    "obs_SH_over_P": 3.7817418171222372,
+    "n_P": 57,
+    "n_SH": 30,
+    "edge_fractions": {
+     "strike_start_col": 0.035930273361352,
+     "strike_end_col": 0.013990541141536833,
+     "down_dip_row": 0.07375196453232034,
+     "up_dip_row": 0.033498268930679254
+    },
+    "W26_triggered_edges": [],
+    "along_strike_L_slip30_km": 133.57098940438698,
+    "solution_sha256": "5dfb1c6a0bb87fcf2c43ddf2a5100cb282bb108a60a927266fc62c5588d96283"
+   },
+   "grid_geometry": {
+    "strike": 64.0621235395903,
+    "dip": 56.69597995290329,
+    "rake": 94.46295409529192,
+    "max_vel": 6.0,
+    "stk_subfaults": 21,
+    "dip_subfaults": 11,
+    "delta_strike": 7.857117023787469,
+    "delta_dip": 6.0303755891491315,
+    "hyp_stk": 11,
+    "hyp_dip": 5
+   }
+  },
+  "PB6_NP2": {
+   "status": "completed",
+   "purpose": "W70 paired patched ZR baseline: ZR NP2, 6.0 km/s labelled speed",
+   "plane": null,
+   "cpu_affinity": [
+    55
+   ],
+   "gf_seconds": 20.112241506576538,
+   "run_modelling_seconds": 568.3203523159027,
+   "data_identical_to_src": true,
+   "n_data_files": 15,
+   "metrics": {
+    "strike": 235.97180958475315,
+    "dip": 33.567535471436585,
+    "max_vel": 6.0,
+    "grid": "17x13 cells 9.71x7.71 km",
+    "Mw": 7.709832349412455,
+    "M0_Nm": 4.621133596600002e+20,
+    "t95_s": 56.93614114610069,
+    "main_pulse_end_s": 47.77,
+    "peak_slip_m": 2.12457108,
+    "centroid_depth_km": 30.873680079962966,
+    "objective": 0.173880935,
+    "avg_misfit": 0.15838578196985637,
+    "P_cc": 0.8664762748832581,
+    "SH_cc": 0.7064942865712088,
+    "P_syn_over_obs": 0.7184449709679911,
+    "SH_syn_over_obs": 0.46077072527650187,
+    "syn_SH_over_P": 2.423490229573674,
+    "obs_SH_over_P": 3.7817418171222372,
+    "n_P": 57,
+    "n_SH": 30,
+    "edge_fractions": {
+     "strike_start_col": 0.025198582245203896,
+     "strike_end_col": 0.05823592293414804,
+     "down_dip_row": 0.06538528992589826,
+     "up_dip_row": 0.04602309272263379
+    },
+    "W26_triggered_edges": [],
+    "along_strike_L_slip30_km": 135.88190617608916,
+    "solution_sha256": "70056e40c1c3cbdde04e3f15bbfcbeba11ddfa20a96506fecf4af12432859932"
+   },
+   "grid_geometry": {
+    "strike": 235.97180958475315,
+    "dip": 33.567535471436585,
+    "rake": 83.245177781941,
+    "max_vel": 6.0,
+    "stk_subfaults": 17,
+    "dip_subfaults": 13,
+    "delta_strike": 9.705850441149225,
+    "delta_dip": 7.712904423371526,
+    "hyp_stk": 9,
+    "hyp_dip": 6
+   }
+  },
+  "PB_NP1": {
+   "status": "completed",
+   "purpose": "W70 paired patched ZR baseline: native replay of the 2026-12-05 ZR NP1 64/57/94 3.125 km/s inputs with the installed SH-fixed green_tele via the shared GF cache",
+   "plane": null,
+   "cpu_affinity": [
+    51
+   ],
+   "gf_seconds": 20.094717502593994,
+   "run_modelling_seconds": 527.5362677574158,
+   "data_identical_to_src": true,
+   "n_data_files": 15,
+   "metrics": {
+    "strike": 64.0621235395903,
+    "dip": 56.69597995290329,
+    "max_vel": 3.125,
+    "grid": "21x11 cells 7.86x6.03 km",
+    "Mw": 7.710864438461635,
+    "M0_Nm": 4.6376359900999975e+20,
+    "t95_s": 59.489081653804845,
+    "main_pulse_end_s": 45.71,
+    "peak_slip_m": 3.8897406,
+    "centroid_depth_km": 34.42862405592894,
+    "objective": 0.174671277,
+    "avg_misfit": 0.15911006618676934,
+    "P_cc": 0.8573776786271408,
+    "SH_cc": 0.7146899401159089,
+    "P_syn_over_obs": 0.7035734606285855,
+    "SH_syn_over_obs": 0.4229994235623613,
+    "syn_SH_over_P": 2.2752250135639827,
+    "obs_SH_over_P": 3.7817418171222372,
+    "n_P": 57,
+    "n_SH": 30,
+    "edge_fractions": {
+     "strike_start_col": 0.055668909019837294,
+     "strike_end_col": 0.013403895892799382,
+     "down_dip_row": 0.11393560665993677,
+     "up_dip_row": 0.03156527168421502
+    },
+    "W26_triggered_edges": [
+     "down_dip_row"
+    ],
+    "along_strike_L_slip30_km": 86.42828726166215,
+    "solution_sha256": "43afc767aa6c9bb0f23669df0840be95db578c3257a79d02e03d0c3d03c96403"
+   },
+   "grid_geometry": {
+    "strike": 64.0621235395903,
+    "dip": 56.69597995290329,
+    "rake": 94.46295409529192,
+    "max_vel": 3.125,
+    "stk_subfaults": 21,
+    "dip_subfaults": 11,
+    "delta_strike": 7.857117023787469,
+    "delta_dip": 6.0303755891491315,
+    "hyp_stk": 11,
+    "hyp_dip": 5
+   }
+  },
+  "PB_NP2": {
+   "status": "completed",
+   "purpose": "W70 paired patched ZR baseline: ZR NP2 236/34/83, 3.125 km/s",
+   "plane": null,
+   "cpu_affinity": [
+    52
+   ],
+   "gf_seconds": 16.366691827774048,
+   "run_modelling_seconds": 557.3043744564056,
+   "data_identical_to_src": true,
+   "n_data_files": 15,
+   "metrics": {
+    "strike": 235.97180958475315,
+    "dip": 33.567535471436585,
+    "max_vel": 3.125,
+    "grid": "17x13 cells 9.71x7.71 km",
+    "Mw": 7.711744538416277,
+    "M0_Nm": 4.651754727029997e+20,
+    "t95_s": 63.01311444843048,
+    "main_pulse_end_s": 64.88,
+    "peak_slip_m": 2.73171967,
+    "centroid_depth_km": 31.810436288389916,
+    "objective": 0.181027487,
+    "avg_misfit": 0.15975637287545486,
+    "P_cc": 0.8548568045852899,
+    "SH_cc": 0.7069261667354645,
+    "P_syn_over_obs": 0.6699770047177813,
+    "SH_syn_over_obs": 0.4038360039783156,
+    "syn_SH_over_P": 2.2611772289742715,
+    "obs_SH_over_P": 3.7817418171222372,
+    "n_P": 57,
+    "n_SH": 30,
+    "edge_fractions": {
+     "strike_start_col": 0.026893913230862647,
+     "strike_end_col": 0.028343713875082322,
+     "down_dip_row": 0.056661531930830046,
+     "up_dip_row": 0.02389342743162288
+    },
+    "W26_triggered_edges": [],
+    "along_strike_L_slip30_km": 58.235102646895356,
+    "solution_sha256": "41e0403ddf3a20ea3b49561f050d33830068a315f62e57a5c190b3f88b7672e5"
+   },
+   "grid_geometry": {
+    "strike": 235.97180958475315,
+    "dip": 33.567535471436585,
+    "rake": 83.245177781941,
+    "max_vel": 3.125,
+    "stk_subfaults": 17,
+    "dip_subfaults": 13,
+    "delta_strike": 9.705850441149225,
+    "delta_dip": 7.712904423371526,
+    "hyp_stk": 9,
+    "hyp_dip": 6
+   }
+  },
+  "REF6_NP1": {
+   "status": "completed",
+   "purpose": "REF_NP1 at the 6.0 km/s labelled speed (W47 speed-flip check)",
+   "plane": {
+    "strike": 61.61404079944049,
+    "dip": 73.04264068853635,
+    "rake": 89.48822737092313
+   },
+   "cpu_affinity": [
+    60
+   ],
+   "gf_seconds": 20.109262704849243,
+   "run_modelling_seconds": 451.90294671058655,
+   "data_identical_to_src": true,
+   "n_data_files": 15,
+   "metrics": {
+    "strike": 61.61404079944049,
+    "dip": 73.04264068853635,
+    "max_vel": 6.0,
+    "grid": "23x9 cells 7.17x6.44 km",
+    "Mw": 7.71606865219491,
+    "M0_Nm": 4.7217498836799986e+20,
+    "t95_s": 44.14249281354083,
+    "main_pulse_end_s": 46.96,
+    "peak_slip_m": 4.39544403,
+    "centroid_depth_km": 27.869476279000637,
+    "objective": 0.184464186,
+    "avg_misfit": 0.17291310348123723,
+    "P_cc": 0.871121300542512,
+    "SH_cc": 0.7229791546598188,
+    "P_syn_over_obs": 0.6164167094143483,
+    "SH_syn_over_obs": 0.6642587142844211,
+    "syn_SH_over_P": 4.0620668785484595,
+    "obs_SH_over_P": 3.7817418171222372,
+    "n_P": 57,
+    "n_SH": 30,
+    "edge_fractions": {
+     "strike_start_col": 0.02464581370610495,
+     "strike_end_col": 0.004887441217452673,
+     "down_dip_row": 0.04469011895978284,
+     "up_dip_row": 0.0855224814841902
+    },
+    "W26_triggered_edges": [],
+    "along_strike_L_slip30_km": 129.13001021702883,
+    "solution_sha256": "78618130f3ff4c92d3cd03da5070f125a9fba5e2ce99e90597ef72d7c82b42cd"
+   },
+   "grid_geometry": {
+    "strike": 61.61404079944049,
+    "dip": 73.04264068853635,
+    "rake": 89.48822737092313,
+    "max_vel": 6.0,
+    "stk_subfaults": 23,
+    "dip_subfaults": 9,
+    "delta_strike": 7.173889456501602,
+    "delta_dip": 6.439997704334913,
+    "hyp_stk": 12,
+    "hyp_dip": 4
+   }
+  },
+  "REF6_NP2": {
+   "status": "completed",
+   "purpose": "REF_NP2 at the 6.0 km/s labelled speed (W47 speed-flip check)",
+   "plane": {
+    "strike": 243.36822874599486,
+    "dip": 16.964853484241416,
+    "rake": 91.67789719722212
+   },
+   "cpu_affinity": [
+    62
+   ],
+   "gf_seconds": 20.089878797531128,
+   "run_modelling_seconds": 634.7805781364441,
+   "data_identical_to_src": true,
+   "n_data_files": 15,
+   "metrics": {
+    "strike": 243.36822874599486,
+    "dip": 16.964853484241416,
+    "max_vel": 6.0,
+    "grid": "15x15 cells 11.00x9.07 km",
+    "Mw": 7.71466257718488,
+    "M0_Nm": 4.6988747159999984e+20,
+    "t95_s": 46.20629513918805,
+    "main_pulse_end_s": 50.4,
+    "peak_slip_m": 1.90433701,
+    "centroid_depth_km": 31.537797161958345,
+    "objective": 0.177272618,
+    "avg_misfit": 0.16567967797392455,
+    "P_cc": 0.8964699904644918,
+    "SH_cc": 0.7562005099667777,
+    "P_syn_over_obs": 0.6416157390853225,
+    "SH_syn_over_obs": 0.6145204465164998,
+    "syn_SH_over_P": 3.8032804528704705,
+    "obs_SH_over_P": 3.7817418171222372,
+    "n_P": 57,
+    "n_SH": 30,
+    "edge_fractions": {
+     "strike_start_col": 0.004759764678092769,
+     "strike_end_col": 0.05371308137682213,
+     "down_dip_row": 0.061810327057887866,
+     "up_dip_row": 0.024993403122689252
+    },
+    "W26_triggered_edges": [],
+    "along_strike_L_slip30_km": 142.99952983293193,
+    "solution_sha256": "82f068c47a34c24bdd1b327e95685af29aa96693d33a8ebeb5743947cfe77489"
+   },
+   "grid_geometry": {
+    "strike": 243.36822874599486,
+    "dip": 16.964853484241416,
+    "rake": 91.67789719722212,
+    "max_vel": 6.0,
+    "stk_subfaults": 15,
+    "dip_subfaults": 15,
+    "delta_strike": 10.999963833302456,
+    "delta_dip": 9.074970162474527,
+    "hyp_stk": 8,
+    "hyp_dip": 8
+   }
+  },
+  "REF_NP1": {
+   "status": "completed",
+   "purpose": "W47 reference geometry: Global CMT (official final monthly NDK jul20.ndk, C202007220612A) plane 61.6/73.0/89.5 paired by geometry with ZR NP1 64/57/94; 3.125 km/s; diagnostic native replay in own frozen-prior workspace (W72), ZR moment tensor, M0 prior 4.63e20 N m, hypocentre, data, weights, seed -7 and policy unchanged (geometry-only; D-04: labelled B-layer candidate, not an A input)",
+   "plane": {
+    "strike": 61.61404079944049,
+    "dip": 73.04264068853635,
+    "rake": 89.48822737092313
+   },
+   "cpu_affinity": [
+    57
+   ],
+   "gf_seconds": 12.346175193786621,
+   "run_modelling_seconds": 433.7553586959839,
+   "data_identical_to_src": true,
+   "n_data_files": 15,
+   "metrics": {
+    "strike": 61.61404079944049,
+    "dip": 73.04264068853635,
+    "max_vel": 3.125,
+    "grid": "23x9 cells 7.17x6.44 km",
+    "Mw": 7.715626167658,
+    "M0_Nm": 4.7145392039999996e+20,
+    "t95_s": 44.76518640255078,
+    "main_pulse_end_s": 47.61,
+    "peak_slip_m": 4.4839443999999995,
+    "centroid_depth_km": 27.617106226276164,
+    "objective": 0.185741588,
+    "avg_misfit": 0.17318620839969634,
+    "P_cc": 0.871889535392609,
+    "SH_cc": 0.7146692507621777,
+    "P_syn_over_obs": 0.595743087838577,
+    "SH_syn_over_obs": 0.6582655625473118,
+    "syn_SH_over_P": 4.172559276172405,
+    "obs_SH_over_P": 3.7817418171222372,
+    "n_P": 57,
+    "n_SH": 30,
+    "edge_fractions": {
+     "strike_start_col": 0.02554289078725412,
+     "strike_end_col": 0.006746859454050686,
+     "down_dip_row": 0.04733398118964926,
+     "up_dip_row": 0.09092059360463425
+    },
+    "W26_triggered_edges": [],
+    "along_strike_L_slip30_km": 143.47778913003202,
+    "solution_sha256": "d829f4926a7994570a3291dd5b60423b0f629b9645d6ee48cf1c92fc9615af94"
+   },
+   "grid_geometry": {
+    "strike": 61.61404079944049,
+    "dip": 73.04264068853635,
+    "rake": 89.48822737092313,
+    "max_vel": 3.125,
+    "stk_subfaults": 23,
+    "dip_subfaults": 9,
+    "delta_strike": 7.173889456501602,
+    "delta_dip": 6.439997704334913,
+    "hyp_stk": 12,
+    "hyp_dip": 4
+   }
+  },
+  "REF_NP2": {
+   "status": "completed",
+   "purpose": "W47 reference geometry: Global CMT plane 243.4/17.0/91.7 paired by geometry with ZR NP2 236/34/83; 3.125 km/s; diagnostic native replay in own frozen-prior workspace (W72), ZR moment tensor, M0 prior 4.63e20 N m, hypocentre, data, weights, seed -7 and policy unchanged (geometry-only; D-04: labelled B-layer candidate, not an A input)",
+   "plane": {
+    "strike": 243.36822874599486,
+    "dip": 16.964853484241416,
+    "rake": 91.67789719722212
+   },
+   "cpu_affinity": [
+    59
+   ],
+   "gf_seconds": 18.491524696350098,
+   "run_modelling_seconds": 607.8250753879547,
+   "data_identical_to_src": true,
+   "n_data_files": 15,
+   "metrics": {
+    "strike": 243.36822874599486,
+    "dip": 16.964853484241416,
+    "max_vel": 3.125,
+    "grid": "15x15 cells 11.00x9.07 km",
+    "Mw": 7.714708297804879,
+    "M0_Nm": 4.69961679e+20,
+    "t95_s": 48.72688167687008,
+    "main_pulse_end_s": 51.35,
+    "peak_slip_m": 2.02299591,
+    "centroid_depth_km": 31.124089666260808,
+    "objective": 0.185386971,
+    "avg_misfit": 0.16702876749938095,
+    "P_cc": 0.8930338913547693,
+    "SH_cc": 0.7351227872852648,
+    "P_syn_over_obs": 0.6216785087163612,
+    "SH_syn_over_obs": 0.621502281606204,
+    "syn_SH_over_P": 3.776182867387614,
+    "obs_SH_over_P": 3.7817418171222372,
+    "n_P": 57,
+    "n_SH": 30,
+    "edge_fractions": {
+     "strike_start_col": 0.005230650305851852,
+     "strike_end_col": 0.03561328869539595,
+     "down_dip_row": 0.03443572842882792,
+     "up_dip_row": 0.026129130413631026
+    },
+    "W26_triggered_edges": [],
+    "along_strike_L_slip30_km": 120.99960216632701,
+    "solution_sha256": "955014cfcc5e7eef0b7e1dc700e3cb8fa49080da22a6fe6c60d106b0b3664bcb"
+   },
+   "grid_geometry": {
+    "strike": 243.36822874599486,
+    "dip": 16.964853484241416,
+    "rake": 91.67789719722212,
+    "max_vel": 3.125,
+    "stk_subfaults": 15,
+    "dip_subfaults": 15,
+    "delta_strike": 10.999963833302456,
+    "delta_dip": 9.074970162474527,
+    "hyp_stk": 8,
+    "hyp_dip": 8
+   }
+  },
+  "USGS_NP1": {
+   "status": "completed",
+   "purpose": "W47 second reference variant (the W47 trigger was evaluated against USGS W-phase Mww; the page announced USGS geometry): USGS Mww best-DC plane 69.6/70.9/96.0 paired by geometry with ZR NP1 64/57/94; 3.125 km/s; diagnostic native replay in own frozen-prior workspace (W72), ZR moment tensor, M0 prior 4.63e20 N m, hypocentre, data, weights, seed -7 and policy unchanged (geometry-only; D-04: labelled B-layer candidate, not an A input)",
+   "plane": {
+    "strike": 69.59196804574482,
+    "dip": 70.8541317155865,
+    "rake": 96.0068822176584
+   },
+   "cpu_affinity": [
+    48
+   ],
+   "gf_seconds": 12.7373788356781,
+   "run_modelling_seconds": 446.48246693611145,
+   "data_identical_to_src": true,
+   "n_data_files": 15,
+   "metrics": {
+    "strike": 69.59196804574482,
+    "dip": 70.8541317155865,
+    "max_vel": 3.125,
+    "grid": "23x9 cells 7.17x6.52 km",
+    "Mw": 7.715703058082554,
+    "M0_Nm": 4.715791410999997e+20,
+    "t95_s": 45.287514672574666,
+    "main_pulse_end_s": 47.43,
+    "peak_slip_m": 4.51045563,
+    "centroid_depth_km": 27.476430548197342,
+    "objective": 0.17565456,
+    "avg_misfit": 0.163020254991533,
+    "P_cc": 0.8934562541973609,
+    "SH_cc": 0.6856716059433368,
+    "P_syn_over_obs": 0.6881908051095214,
+    "SH_syn_over_obs": 0.6263293076906449,
+    "syn_SH_over_P": 3.470869220316677,
+    "obs_SH_over_P": 3.7817418171222372,
+    "n_P": 57,
+    "n_SH": 30,
+    "edge_fractions": {
+     "strike_start_col": 0.03469421328058821,
+     "strike_end_col": 0.015210274108538174,
+     "down_dip_row": 0.05758267199151146,
+     "up_dip_row": 0.08619903799218316
+    },
+    "W26_triggered_edges": [],
+    "along_strike_L_slip30_km": 136.30389967353042,
+    "solution_sha256": "2e4994392be9762dae31d905acb261b04fd441de4cc9b056f2ab8b25ed1ec329"
+   },
+   "grid_geometry": {
+    "strike": 69.59196804574482,
+    "dip": 70.8541317155865,
+    "rake": 96.0068822176584,
+    "max_vel": 3.125,
+    "stk_subfaults": 23,
+    "dip_subfaults": 9,
+    "delta_strike": 7.173889456501602,
+    "delta_dip": 6.520680664105326,
+    "hyp_stk": 12,
+    "hyp_dip": 4
+   }
+  },
+  "USGS_NP2": {
+   "status": "completed",
+   "purpose": "W47 second reference variant: USGS Mww plane 231.8/20.0/73.2 paired by geometry with ZR NP2 236/34/83; 3.125 km/s; diagnostic native replay in own frozen-prior workspace (W72), ZR moment tensor, M0 prior 4.63e20 N m, hypocentre, data, weights, seed -7 and policy unchanged (geometry-only; D-04: labelled B-layer candidate, not an A input)",
+   "plane": {
+    "strike": 231.8039003014548,
+    "dip": 20.032294418616047,
+    "rake": 73.22590428759966
+   },
+   "cpu_affinity": [
+    53
+   ],
+   "gf_seconds": 19.017200708389282,
+   "run_modelling_seconds": 613.4324607849121,
+   "data_identical_to_src": true,
+   "n_data_files": 15,
+   "metrics": {
+    "strike": 231.8039003014548,
+    "dip": 20.032294418616047,
+    "max_vel": 3.125,
+    "grid": "15x15 cells 11.00x9.07 km",
+    "Mw": 7.714790333969575,
+    "M0_Nm": 4.7009485816e+20,
+    "t95_s": 51.373342693633575,
+    "main_pulse_end_s": 51.93,
+    "peak_slip_m": 2.13247055,
+    "centroid_depth_km": 31.74214209043155,
+    "objective": 0.186774179,
+    "avg_misfit": 0.16325413801354255,
+    "P_cc": 0.8809253305666357,
+    "SH_cc": 0.7317579336414504,
+    "P_syn_over_obs": 0.6607714212866156,
+    "SH_syn_over_obs": 0.5599852244985342,
+    "syn_SH_over_P": 3.3374348412913513,
+    "obs_SH_over_P": 3.7817418171222372,
+    "n_P": 57,
+    "n_SH": 30,
+    "edge_fractions": {
+     "strike_start_col": 0.0060009982050044895,
+     "strike_end_col": 0.012700993632157194,
+     "down_dip_row": 0.07042755228080287,
+     "up_dip_row": 0.03789733303982752
+    },
+    "W26_triggered_edges": [],
+    "along_strike_L_slip30_km": 98.9996744997221,
+    "solution_sha256": "968048db5aa1364776e8c577e6a049f289c9bd086f78ddf062c385aa81f11970"
+   },
+   "grid_geometry": {
+    "strike": 231.8039003014548,
+    "dip": 20.032294418616047,
+    "rake": 73.22590428759966,
+    "max_vel": 3.125,
+    "stk_subfaults": 15,
+    "dip_subfaults": 15,
+    "delta_strike": 10.999963833302456,
+    "delta_dip": 9.074970162474527,
+    "hyp_stk": 8,
+    "hyp_dip": 8
+   }
+  }
+ },
+ "pairs": {
+  "ZR_3125": {
+   "jobs": [
+    "PB_NP1",
+    "PB_NP2"
+   ],
+   "objectives": [
+    0.174671277,
+    0.181027487
+   ],
+   "R1_objective_pct": 3.638955476348852,
+   "lower": "NP1",
+   "R1_misfit_pct": 0.40620100548940236
+  },
+  "ZR_60": {
+   "jobs": [
+    "PB6_NP1",
+    "PB6_NP2"
+   ],
+   "objectives": [
+    0.172616228,
+    0.173880935
+   ],
+   "R1_objective_pct": 0.7326698159572668,
+   "lower": "NP1",
+   "R1_misfit_pct": 0.3229671711166577
+  },
+  "GCMT_3125": {
+   "jobs": [
+    "REF_NP1",
+    "REF_NP2"
+   ],
+   "objectives": [
+    0.185741588,
+    0.185386971
+   ],
+   "R1_objective_pct": 0.19128474783699956,
+   "lower": "NP2",
+   "R1_misfit_pct": 3.686455328923033
+  },
+  "GCMT_60": {
+   "jobs": [
+    "REF6_NP1",
+    "REF6_NP2"
+   ],
+   "objectives": [
+    0.184464186,
+    0.177272618
+   ],
+   "R1_objective_pct": 4.056784449361497,
+   "lower": "NP2",
+   "R1_misfit_pct": 4.365909926775154
+  },
+  "USGS_3125": {
+   "jobs": [
+    "USGS_NP1",
+    "USGS_NP2"
+   ],
+   "objectives": [
+    0.17565456,
+    0.186774179
+   ],
+   "R1_objective_pct": 6.330390170343443,
+   "lower": "NP1",
+   "R1_misfit_pct": 0.14346868861277307
+  }
+ },
+ "vs_zr": {
+  "REF_NP1": {
+   "vs": "PB_NP1",
+   "objective_change_pct": 6.337797026582681,
+   "misfit_change_pct": 8.846795523549012,
+   "SH_cc": [
+    0.7146899401159089,
+    0.7146692507621777
+   ],
+   "P_cc": [
+    0.8573776786271408,
+    0.871889535392609
+   ],
+   "syn_SH_over_P": [
+    2.2752250135639827,
+    4.172559276172405
+   ],
+   "obs_SH_over_P": 3.7817418171222372,
+   "Mw": [
+    7.710864438461635,
+    7.715626167658
+   ],
+   "t95": [
+    59.489081653804845,
+    44.76518640255078
+   ],
+   "main_pulse_end": [
+    45.71,
+    47.61
+   ],
+   "peak": [
+    3.8897406,
+    4.4839443999999995
+   ]
+  },
+  "REF_NP2": {
+   "vs": "PB_NP2",
+   "objective_change_pct": 2.4081889840298354,
+   "misfit_change_pct": 4.5521781028388775,
+   "SH_cc": [
+    0.7069261667354645,
+    0.7351227872852648
+   ],
+   "P_cc": [
+    0.8548568045852899,
+    0.8930338913547693
+   ],
+   "syn_SH_over_P": [
+    2.2611772289742715,
+    3.776182867387614
+   ],
+   "obs_SH_over_P": 3.7817418171222372,
+   "Mw": [
+    7.711744538416277,
+    7.714708297804879
+   ],
+   "t95": [
+    63.01311444843048,
+    48.72688167687008
+   ],
+   "main_pulse_end": [
+    64.88,
+    51.35
+   ],
+   "peak": [
+    2.73171967,
+    2.02299591
+   ]
+  },
+  "REF6_NP1": {
+   "vs": "PB6_NP1",
+   "objective_change_pct": 6.863756749452321,
+   "misfit_change_pct": 8.820657126486719,
+   "SH_cc": [
+    0.7120591393111588,
+    0.7229791546598188
+   ],
+   "P_cc": [
+    0.8737970081697005,
+    0.871121300542512
+   ],
+   "syn_SH_over_P": [
+    2.3890569011852927,
+    4.0620668785484595
+   ],
+   "obs_SH_over_P": 3.7817418171222372,
+   "Mw": [
+    7.708636472734948,
+    7.71606865219491
+   ],
+   "t95": [
+    46.02309148233708,
+    44.14249281354083
+   ],
+   "main_pulse_end": [
+    46.26,
+    46.96
+   ],
+   "peak": [
+    2.9207009900000003,
+    4.39544403
+   ]
+  },
+  "REF6_NP2": {
+   "vs": "PB6_NP2",
+   "objective_change_pct": 1.9505778479969704,
+   "misfit_change_pct": 4.605145685018841,
+   "SH_cc": [
+    0.7064942865712088,
+    0.7562005099667777
+   ],
+   "P_cc": [
+    0.8664762748832581,
+    0.8964699904644918
+   ],
+   "syn_SH_over_P": [
+    2.423490229573674,
+    3.8032804528704705
+   ],
+   "obs_SH_over_P": 3.7817418171222372,
+   "Mw": [
+    7.709832349412455,
+    7.71466257718488
+   ],
+   "t95": [
+    56.93614114610069,
+    46.20629513918805
+   ],
+   "main_pulse_end": [
+    47.77,
+    50.4
+   ],
+   "peak": [
+    2.12457108,
+    1.90433701
+   ]
+  },
+  "USGS_NP1": {
+   "vs": "PB_NP1",
+   "objective_change_pct": 0.5629334237935213,
+   "misfit_change_pct": 2.457537036138069,
+   "SH_cc": [
+    0.7146899401159089,
+    0.6856716059433368
+   ],
+   "P_cc": [
+    0.8573776786271408,
+    0.8934562541973609
+   ],
+   "syn_SH_over_P": [
+    2.2752250135639827,
+    3.470869220316677
+   ],
+   "obs_SH_over_P": 3.7817418171222372,
+   "Mw": [
+    7.710864438461635,
+    7.715703058082554
+   ],
+   "t95": [
+    59.489081653804845,
+    45.287514672574666
+   ],
+   "main_pulse_end": [
+    45.71,
+    47.43
+   ],
+   "peak": [
+    3.8897406,
+    4.51045563
+   ]
+  },
+  "USGS_NP2": {
+   "vs": "PB_NP2",
+   "objective_change_pct": 3.1744858724134017,
+   "misfit_change_pct": 2.1894370003095576,
+   "SH_cc": [
+    0.7069261667354645,
+    0.7317579336414504
+   ],
+   "P_cc": [
+    0.8548568045852899,
+    0.8809253305666357
+   ],
+   "syn_SH_over_P": [
+    2.2611772289742715,
+    3.3374348412913513
+   ],
+   "obs_SH_over_P": 3.7817418171222372,
+   "Mw": [
+    7.711744538416277,
+    7.714790333969575
+   ],
+   "t95": [
+    63.01311444843048,
+    51.373342693633575
+   ],
+   "main_pulse_end": [
+    64.88,
+    51.93
+   ],
+   "peak": [
+    2.73171967,
+    2.13247055
+   ]
+  }
+ },
+ "replay_control_old_binary_identical_to_20261205_NP1": true,
+ "W62_sign": {
+  "ZR_3125": "NP1",
+  "GCMT_3125": "NP2",
+  "same_sign_3125": false,
+  "ZR_60": "NP1",
+  "GCMT_60": "NP2",
+  "same_sign_60": false,
+  "USGS_3125": "NP1",
+  "any_margin_ge_5": true
+ },
+ "moment_deficit": {
+  "CTRL_NP1": {
+   "M0_Nm": 4.670392483900001e+20,
+   "Mw": 7.712902252487279,
+   "frac_of_USGS": 0.6749122086560695,
+   "frac_of_GCMT": 0.6326730539013818,
+   "frac_of_prior": 1.008814727079802
+  },
+  "PB6_NP1": {
+   "M0_Nm": 4.602085776999996e+20,
+   "Mw": 7.708636472734948,
+   "frac_of_USGS": 0.6650412972543347,
+   "frac_of_GCMT": 0.6234199101869407,
+   "frac_of_prior": 0.9940603328577758
+  },
+  "PB6_NP2": {
+   "M0_Nm": 4.621133596600002e+20,
+   "Mw": 7.709832349412455,
+   "frac_of_USGS": 0.6677938723410408,
+   "frac_of_GCMT": 0.6260002162828505,
+   "frac_of_prior": 0.9981747024739241
+  },
+  "PB_NP1": {
+   "M0_Nm": 4.6376359900999975e+20,
+   "Mw": 7.710864438461635,
+   "frac_of_USGS": 0.6701786112861268,
+   "frac_of_GCMT": 0.6282357071389864,
+   "frac_of_prior": 1.0017392546292838
+  },
+  "PB_NP2": {
+   "M0_Nm": 4.651754727029997e+20,
+   "Mw": 7.711744538416277,
+   "frac_of_USGS": 0.6722188911893059,
+   "frac_of_GCMT": 0.6301482968070979,
+   "frac_of_prior": 1.004788931886998
+  },
+  "REF6_NP1": {
+   "M0_Nm": 4.7217498836799986e+20,
+   "Mw": 7.71606865219491,
+   "frac_of_USGS": 0.682333798219653,
+   "frac_of_GCMT": 0.639630165765375,
+   "frac_of_prior": 1.019908034852369
+  },
+  "REF6_NP2": {
+   "M0_Nm": 4.6988747159999984e+20,
+   "Mw": 7.71466257718488,
+   "frac_of_USGS": 0.6790281381502888,
+   "frac_of_GCMT": 0.6365313893253859,
+   "frac_of_prior": 1.0149669498965423
+  },
+  "REF_NP1": {
+   "M0_Nm": 4.7145392039999996e+20,
+   "Mw": 7.715626167658,
+   "frac_of_USGS": 0.681291792485549,
+   "frac_of_GCMT": 0.6386533736114873,
+   "frac_of_prior": 1.0183505126786943
+  },
+  "REF_NP2": {
+   "M0_Nm": 4.69961679e+20,
+   "Mw": 7.714708297804879,
+   "frac_of_USGS": 0.6791353742774566,
+   "frac_of_GCMT": 0.6366319141154159,
+   "frac_of_prior": 1.015127239461577
+  },
+  "USGS_NP1": {
+   "M0_Nm": 4.715791410999997e+20,
+   "Mw": 7.715703058082554,
+   "frac_of_USGS": 0.6814727472543348,
+   "frac_of_GCMT": 0.6388230033866157,
+   "frac_of_prior": 1.0186209920585976
+  },
+  "USGS_NP2": {
+   "M0_Nm": 4.7009485816e+20,
+   "Mw": 7.714790333969575,
+   "frac_of_USGS": 0.6793278297109827,
+   "frac_of_GCMT": 0.6368123247900298,
+   "frac_of_prior": 1.0154149092846405
+  }
+ },
+ "old_binary_published_metrics_file": "<project>/handoff/codex_event_campaign_20261205/runs/us7000asvb/FF_ZR_METRICS.json"
+}

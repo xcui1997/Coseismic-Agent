@@ -1,0 +1,204 @@
+{
+ "schema": "w37_psf_guard.page.v1",
+ "event": "us6000dg77",
+ "date": "2026-12-06",
+ "epicentre": [
+  -23.0511,
+  171.6566
+ ],
+ "depth_km": 10.0,
+ "method": {
+  "W37": "linearised plane-wave response at the epicentre, iasp91 P slowness, 31 frequencies in band, 101x101 grid +-5 deg; unresolved: area>2200 km2 or sidelobe(>60 km)>0.55; borderline: area>1800 or sidelobe>0.45 (W52)",
+  "W40": "frame statistic / max retained same-operator pre-P noise statistic >= 2",
+  "depth_phase": "interpretable window centre <= min(pP-P) - half window (W57)",
+  "code": "runs/w37_psf_guard_20261206/implementation/w37_psf_guard.py (PSF block copied from runs/us6000pi9w_claude/implementation/bp_guards.py)"
+ },
+ "arrays": {
+  "NA_balanced": {
+   "role": "page BP run (bp_campaign32 2026-12-01 balanced cohort)",
+   "stations": 86,
+   "band_hz": [
+    0.5,
+    2.0
+   ],
+   "station_distance_deg": [
+    86.18,
+    89.99
+   ],
+   "station_azimuth_deg": [
+    40.4,
+    54.7
+   ],
+   "outside_40_90": 0,
+   "W37": {
+    "half_power_area_km2": 15587,
+    "sidelobe_beyond_60km": 0.855,
+    "half_power_major_axis_az_deg": 48.0,
+    "half_power_axes_km": [
+     279.1,
+     71.7
+    ],
+    "status": "unresolved"
+   },
+   "pP_minus_P_s": [
+    3.3,
+    3.3
+   ],
+   "W57_cutoff_s": -1.7,
+   "W57_applied": true,
+   "W40": "not available: no same-operator pre-P noise run for this cohort",
+   "frames_before_cutoff": 0
+  },
+  "AK_balanced": {
+   "role": "page BP run (bp_campaign32 2026-12-01 balanced cohort)",
+   "stations": 45,
+   "band_hz": [
+    0.5,
+    2.0
+   ],
+   "station_distance_deg": [
+    77.55,
+    89.99
+   ],
+   "station_azimuth_deg": [
+    9.7,
+    18.3
+   ],
+   "outside_40_90": 0,
+   "W37": {
+    "half_power_area_km2": 9215,
+    "sidelobe_beyond_60km": 0.504,
+    "half_power_major_axis_az_deg": 76.0,
+    "half_power_axes_km": [
+     126.4,
+     94.3
+    ],
+    "status": "unresolved"
+   },
+   "pP_minus_P_s": [
+    3.3,
+    3.3
+   ],
+   "W57_cutoff_s": -1.7,
+   "W57_applied": true,
+   "W40": "not available: no same-operator pre-P noise run for this cohort",
+   "frames_before_cutoff": 0
+  },
+  "NA_legacy_1202": {
+   "role": "2026-12-02 noise-gated sibling run (legacy pre-balanced cohort), same array family",
+   "stations": 85,
+   "band_hz": [
+    0.5,
+    2.0
+   ],
+   "station_distance_deg": [
+    86.18,
+    89.99
+   ],
+   "station_azimuth_deg": [
+    40.4,
+    54.7
+   ],
+   "outside_40_90": 0,
+   "W37": {
+    "half_power_area_km2": 15587,
+    "sidelobe_beyond_60km": 0.857,
+    "half_power_major_axis_az_deg": 48.0,
+    "half_power_axes_km": [
+     281.8,
+     71.1
+    ],
+    "status": "unresolved"
+   },
+   "pP_minus_P_s": [
+    3.3,
+    3.3
+   ],
+   "W57_cutoff_s": -1.7,
+   "W57_applied": true,
+   "W40": {
+    "noise_max_statistic": 1.8245,
+    "interp_window_s": [
+     0,
+     82.0
+    ],
+    "frames_in_window": 78,
+    "frames_pass": 78,
+    "frames_two_peaks": 78,
+    "frames_edge": 0,
+    "note": "frames pass the ratio gate but the array PSF is unresolved, so they cannot enter direction/migration/duration"
+   },
+   "frames_before_cutoff": 0
+  },
+  "AK_legacy_1202": {
+   "role": "2026-12-02 noise-gated sibling run (legacy pre-balanced cohort), same array family",
+   "stations": 43,
+   "band_hz": [
+    0.5,
+    2.0
+   ],
+   "station_distance_deg": [
+    77.55,
+    89.99
+   ],
+   "station_azimuth_deg": [
+    9.7,
+    18.3
+   ],
+   "outside_40_90": 0,
+   "W37": {
+    "half_power_area_km2": 9215,
+    "sidelobe_beyond_60km": 0.512,
+    "half_power_major_axis_az_deg": 76.0,
+    "half_power_axes_km": [
+     126.4,
+     94.3
+    ],
+    "status": "unresolved"
+   },
+   "pP_minus_P_s": [
+    3.3,
+    3.3
+   ],
+   "W57_cutoff_s": -1.7,
+   "W57_applied": true,
+   "W40": {
+    "noise_max_statistic": 2.7737,
+    "interp_window_s": [
+     0,
+     82.0
+    ],
+    "frames_in_window": 77,
+    "frames_pass": 77,
+    "frames_two_peaks": 77,
+    "frames_edge": 0,
+    "note": "frames pass the ratio gate but the array PSF is unresolved, so they cannot enter direction/migration/duration"
+   },
+   "frames_before_cutoff": 0
+  }
+ },
+ "verdict_before": "diagnostic; no direction stated (no BMFM QC frames); AK MUSIC QC frames described as within ~22 km of the epicentre in 6-23 s",
+ "verdict_after": "Refined pP rule (W79): delta 3.3 s <= 5 s -> branch b (shallow). Direction decided by W37/W40/W54 only: all four array runs PSF-unresolved (NA 15587 km2, AK 9215 km2) -> no direction, migration or extent. Duration not available (pP at 3.3 s). AK MUSIC near-epicentre cluster diagnostic; frames after pP include depth-phase energy. Strict -> refined: unchanged (no direction), reason now W37 only.",
+ "page_meaning_changed": false,
+ "full_output": "codex_event_campaign_20261205/runs/w37_psf_guard_20261206/events/us6000dg77/out.json",
+ "depth_phase": {
+  "rule": "W44/W53/W57 at any depth: interpretable window centre <= min(pP-P) - 5 s",
+  "pP_minus_P_s": 3.3,
+  "cutoff_s": -1.7,
+  "interpretable_frames": 0,
+  "applied": "2026-12-06 follow-up"
+ },
+ "verdict_after_strict_pP_20261206": "all four array runs PSF-unresolved (NA 15587 km2 / sidelobe 0.86; AK 9215 km2 / 0.50-0.51): no PSF-pass array, so no direction, migration length or duration from BP (W37/W54); the AK MUSIC near-epicentre cluster is a diagnostic observation only, not a resolved source extent; depth phase: pP at 3.3 s, cutoff -1.7 s -> no interpretable frame, direction/duration/extent not available (pP at 3.3 s)",
+ "refined_pP_rule_W79": {
+  "rule": "BRIEF depth-phase bullet (W44/W53, user-approved refinement 2026-12-06, W79): delta = earliest predicted pP-P over the arrays, h = 5 s BP half-window. (a) duration: only frames before delta-h at any depth, else 'duration not available (pP at delta s)'. (b) shallow (delta <= h): no cutoff for direction; W37/W40/W54 as usual; caveat 'frames after pP include depth-phase energy'. (c) intermediate (delta > h): post-cutoff frames give no direction unless a large migration: peak migration >= 100 km, lasting >= 3*delta, supported by >= 2 agreeing PSF-pass arrays (or 1 PSF-pass array + FF moment distribution in the same direction); kept with a 'post-pP' caveat, else 'direction not available (pP at delta s)'. W37/W40/W54 apply in every case.",
+  "code": "codex_event_campaign_20261205/runs/w37_psf_guard_20261206/w79_refined_pP/{w79_check.py, ff_dir.py}; outputs w79_check.json, ff_dir.json",
+  "date": "2026-12-06",
+  "delta_s": 3.3,
+  "h_s": 5.0,
+  "branch": "b (shallow): delta <= h, no pP cutoff for direction",
+  "duration": "not available (pP at 3.3 s; no frame before delta - h < 0)",
+  "caveat": "frames after pP include depth-phase energy",
+  "large_migration_exception": "not applicable (shallow)",
+  "direction_W37_W40_W54": "no PSF-pass array -> no direction"
+ }
+}

@@ -1,0 +1,187 @@
+{
+ "schema": "w37_psf_guard.v1",
+ "event": "ak0219neiszm",
+ "epicentre": [
+  55.3635,
+  -157.8876
+ ],
+ "depth_km": 35.0,
+ "method": {
+  "W37": "linearised plane-wave response at the epicentre, iasp91 P slowness, 31 frequencies in band, 101x101 grid +-5 deg; unresolved: area>2200 km2 or sidelobe(>60 km)>0.55; borderline: area>1800 or sidelobe>0.45 (W52)",
+  "W40": "frame statistic / max retained same-operator pre-P noise statistic >= 2",
+  "depth_phase": "interpretable window centre <= min(pP-P) - half window (W57)",
+  "code": "runs/w37_psf_guard_20261206/implementation/w37_psf_guard.py (PSF block copied from runs/us6000pi9w_claude/implementation/bp_guards.py)"
+ },
+ "arrays": {
+  "NA": {
+   "stations": 296,
+   "band_hz": [
+    0.5,
+    2.0
+   ],
+   "station_distance_deg": [
+    40.24,
+    76.15
+   ],
+   "station_azimuth_deg": [
+    59.2,
+    111.4
+   ],
+   "outside_40_90": 0,
+   "W37": {
+    "half_power_area_km2": 492,
+    "sidelobe_beyond_60km": 0.185,
+    "half_power_major_axis_az_deg": 90.0,
+    "half_power_axes_km": [
+     54.6,
+     0.0
+    ],
+    "status": "pass"
+   },
+   "pP_minus_P_s": [
+    10.2,
+    10.9
+   ],
+   "sP_minus_P_s": [
+    14.7,
+    15.3
+   ],
+   "coords_source": "<project>/handoff/three_layer_rupture_campaign_20261202/bp_noise/prepared/ak0219neiszm/NA/imaging/full/processed/ret_aligned.npz",
+   "note": "",
+   "depth_phase_cutoff_s": 5.2,
+   "W40": {
+    "noise_max_statistic": 2.9626,
+    "imaging_dir": "<project>/handoff/three_layer_rupture_campaign_20261202/bp_noise/prepared/ak0219neiszm/NA/imaging/full",
+    "frames_total": 481,
+    "interp_window_s": [
+     0,
+     116.9
+    ],
+    "frames_in_window": 105,
+    "frames_in_window_pass": 105,
+    "frames_two_peaks": 17,
+    "frames_edge": 0,
+    "frames_before_depth_cutoff": 1,
+    "frames_before_depth_cutoff_pass": 1
+   }
+  },
+  "EU": {
+   "stations": 362,
+   "band_hz": [
+    0.5,
+    2.0
+   ],
+   "station_distance_deg": [
+    64.24,
+    88.28
+   ],
+   "station_azimuth_deg": [
+    0.1,
+    359.8
+   ],
+   "outside_40_90": 0,
+   "W37": {
+    "half_power_area_km2": 1757,
+    "sidelobe_beyond_60km": 0.155,
+    "half_power_major_axis_az_deg": 0.0,
+    "half_power_axes_km": [
+     64.2,
+     36.5
+    ],
+    "status": "pass"
+   },
+   "pP_minus_P_s": [
+    10.7,
+    11.1
+   ],
+   "sP_minus_P_s": [
+    15.1,
+    15.4
+   ],
+   "coords_source": "<project>/handoff/three_layer_rupture_campaign_20261202/bp_noise/prepared/ak0219neiszm/EU/imaging/full/processed/ret_aligned.npz",
+   "note": "",
+   "depth_phase_cutoff_s": 5.7,
+   "W40": {
+    "noise_max_statistic": 2.6461,
+    "imaging_dir": "<project>/handoff/three_layer_rupture_campaign_20261202/bp_noise/prepared/ak0219neiszm/EU/imaging/full",
+    "frames_total": 481,
+    "interp_window_s": [
+     0,
+     116.9
+    ],
+    "frames_in_window": 106,
+    "frames_in_window_pass": 106,
+    "frames_two_peaks": 25,
+    "frames_edge": 0,
+    "frames_before_depth_cutoff": 1,
+    "frames_before_depth_cutoff_pass": 1
+   }
+  }
+ },
+ "verdict_strict_20261206": "Strict W57/W62 (earlier 2026-12-06 agent): direction and duration not attainable; NE positions descriptive only (W54 agreement noted).",
+ "verdict_refined_W79_20261206": {
+  "rule": "BRIEF.md depth-phase bullet (W44/W53; user-approved refinement 2026-12-06, W79). Delta = earliest predicted pP-P over the arrays, h = 5 s BP half window. (a) duration: only frames before Delta-h; (b) Delta<=h: no cutoff for direction, W37/W40/W54 as usual, frames after pP include depth-phase energy; (c) Delta>h: post-cutoff frames give no direction unless a large migration (peak >= 100 km, lasting >= 3*Delta, >= 2 agreeing PSF-pass arrays or 1 PSF-pass array + same-direction FF moment).",
+  "method": "Recomputed from the saved w40_frames_<array>.csv (no re-imaging): frames passing W40, not edge, window centre <= interp_tmax; along-strike projection of north/east km; 10 s bin medians; peak = largest |bin median|; persistence = share of bins after the first >= 50 km bin with the peak sign. Script and table: codex_event_campaign_20261205/runs/w79_refined_pP_20261206/ (w79_refine.py, w79_out.json).",
+  "Delta_s": 10.2,
+  "half_window_s": 5.0,
+  "cutoff_s": 5.2,
+  "branch": "c",
+  "interp_tmax_s": 116.9,
+  "strike_deg": 244.6,
+  "arrays": {
+   "NA": {
+    "W37": "pass",
+    "frames_used": 105,
+    "peak_km": -168.0,
+    "t_peak_s": 85.0,
+    "peak_compass": "ENE",
+    "migration_onset_bin_s": 40,
+    "persistence_after_onset": 1.0,
+    "bins": {
+     "0": 5.7,
+     "10": -8.1,
+     "20": -38.1,
+     "30": -40.9,
+     "40": -97.1,
+     "50": -102.8,
+     "60": -117.1,
+     "70": -140.9,
+     "80": -168.0,
+     "90": -142.7,
+     "100": -114.3,
+     "110": -135.3
+    }
+   },
+   "EU": {
+    "W37": "pass",
+    "frames_used": 106,
+    "peak_km": -157.1,
+    "t_peak_s": 75.0,
+    "peak_compass": "ENE",
+    "migration_onset_bin_s": 40,
+    "persistence_after_onset": 1.0,
+    "bins": {
+     "0": 2.8,
+     "10": 0.0,
+     "20": -32.4,
+     "30": -38.1,
+     "40": -65.7,
+     "50": -104.7,
+     "60": -104.7,
+     "70": -157.1,
+     "80": -122.9,
+     "90": -132.4,
+     "100": -120.0,
+     "110": -56.2
+    }
+   }
+  },
+  "duration": "not available (pP at 10.2 s): only the 5 s frame precedes the 5.2 s cutoff",
+  "direction": "northeast (toward ~65 deg, negative along NP2 strike 244.6 deg), kept as post-pP",
+  "exception_applied": true,
+  "exception_evidence": "NA (pass) peak -168.0 km at 80-90 s, EU (pass, 1757 km2, near borderline) -157.1 km at 70-80 s; both beyond 100 km from 50 s to >=110 s, persistence 1.0, >= 3*Delta = 30.6 s; same sign (W54 agreement).",
+  "caveats": [
+   "post-pP: frames after pP include depth-phase energy"
+  ]
+ }
+}

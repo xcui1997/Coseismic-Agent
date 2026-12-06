@@ -1,0 +1,292 @@
+{
+ "schema": "w37_psf_guard.page.v1",
+ "event": "us7000asvb",
+ "date": "2026-12-06",
+ "epicentre": [
+  55.0715,
+  -158.596
+ ],
+ "depth_km": 28.0,
+ "rules": {
+  "W37": "linearised plane-wave response at the epicentre, iasp91 P slowness, 31 frequencies in band, 101x101 grid +-5 deg; unresolved: area>2200 km2 or sidelobe(>60 km)>0.55; borderline: area>1800 or sidelobe>0.45 (W52)",
+  "W40": "frame statistic / max retained same-operator pre-P noise statistic >= 2",
+  "depth_phase": "interpretable window centre <= min(pP-P) - half window (W57)",
+  "code": "runs/w37_psf_guard_20261206/implementation/w37_psf_guard.py (PSF block copied from runs/us6000pi9w_claude/implementation/bp_guards.py)"
+ },
+ "arrays": {
+  "NA_balanced_campaign32": {
+   "role": "page A scan",
+   "stations": 257,
+   "band_hz": [
+    0.5,
+    2.0
+   ],
+   "distance_deg": [
+    40.15,
+    76.61
+   ],
+   "outside_40_90": 0,
+   "W37": {
+    "half_power_area_km2": 1062,
+    "sidelobe_beyond_60km": 0.231,
+    "status": "pass"
+   },
+   "pP_minus_P_s": [
+    8.4,
+    8.9
+   ],
+   "W57_cutoff_s": 3.4,
+   "W57_applied": true,
+   "source": "<project>/handoff/campaign_review_20261129/bp_campaign32_20261201/events/us7000asvb/arrays/NA/level_00/native/velocity/processed/ret_aligned.npz",
+   "W40": "not available: this run has no same-operator pre-P noise run",
+   "frames_before_cutoff": 0
+  },
+  "EU_balanced_campaign32": {
+   "role": "page A scan",
+   "stations": 420,
+   "band_hz": [
+    0.5,
+    2.0
+   ],
+   "distance_deg": [
+    64.77,
+    89.72
+   ],
+   "outside_40_90": 0,
+   "W37": {
+    "half_power_area_km2": 1628,
+    "sidelobe_beyond_60km": 0.148,
+    "status": "pass"
+   },
+   "pP_minus_P_s": [
+    8.8,
+    9.1
+   ],
+   "W57_cutoff_s": 3.8,
+   "W57_applied": true,
+   "source": "<project>/handoff/campaign_review_20261129/bp_campaign32_20261201/events/us7000asvb/arrays/EU/level_00/native/velocity/processed/ret_aligned.npz",
+   "W40": "not available: this run has no same-operator pre-P noise run",
+   "frames_before_cutoff": 0
+  },
+  "NA_1202_noise_sibling": {
+   "role": "noise-gated sibling run used for W40",
+   "stations": 255,
+   "band_hz": [
+    0.5,
+    2.0
+   ],
+   "distance_deg": [
+    40.15,
+    76.61
+   ],
+   "outside_40_90": 0,
+   "W37": {
+    "half_power_area_km2": 1062,
+    "sidelobe_beyond_60km": 0.228,
+    "status": "pass"
+   },
+   "pP_minus_P_s": [
+    8.4,
+    8.9
+   ],
+   "W57_cutoff_s": 3.4,
+   "W57_applied": true,
+   "source": "<project>/handoff/three_layer_rupture_campaign_20261202/bp_noise/prepared/us7000asvb/NA/imaging/full/processed/ret_aligned.npz",
+   "W40": {
+    "noise_max_statistic": 3.6152,
+    "interp_window_s": [
+     0,
+     72.0
+    ],
+    "frames_in_window": 74,
+    "frames_pass": 74,
+    "frames_two_peaks_ge0p8": 18,
+    "frames_edge": 0,
+    "imaging_dir": "<project>/handoff/three_layer_rupture_campaign_20261202/bp_noise/prepared/us7000asvb/NA/imaging/full"
+   },
+   "frames_before_cutoff": 0
+  },
+  "EU_1202_noise_sibling": {
+   "role": "noise-gated sibling run used for W40",
+   "stations": 379,
+   "band_hz": [
+    0.5,
+    2.0
+   ],
+   "distance_deg": [
+    64.77,
+    89.72
+   ],
+   "outside_40_90": 0,
+   "W37": {
+    "half_power_area_km2": 1628,
+    "sidelobe_beyond_60km": 0.153,
+    "status": "pass"
+   },
+   "pP_minus_P_s": [
+    8.8,
+    9.1
+   ],
+   "W57_cutoff_s": 3.8,
+   "W57_applied": true,
+   "source": "<project>/handoff/three_layer_rupture_campaign_20261202/bp_noise/prepared/us7000asvb/EU/imaging/full/processed/ret_aligned.npz",
+   "W40": {
+    "noise_max_statistic": 2.4553,
+    "interp_window_s": [
+     0,
+     72.0
+    ],
+    "frames_in_window": 71,
+    "frames_pass": 71,
+    "frames_two_peaks_ge0p8": 11,
+    "frames_edge": 0,
+    "imaging_dir": "<project>/handoff/three_layer_rupture_campaign_20261202/bp_noise/prepared/us7000asvb/EU/imaging/full"
+   },
+   "frames_before_cutoff": 0
+  }
+ },
+ "gated_frames_along_234deg_SW_positive_km": {
+  "NA": {
+   "0-20s": [
+    -12,
+    5
+   ],
+   "20-40s": [
+    -12,
+    4
+   ],
+   "40-60s": [
+    -40,
+    85
+   ],
+   "60-72s": [
+    78,
+    144
+   ]
+  },
+  "EU": {
+   "0-20s": [
+    0,
+    14
+   ],
+   "20-40s": [
+    8,
+    50
+   ],
+   "40-60s": [
+    -29,
+    137
+   ],
+   "60-72s": [
+    131,
+    160
+   ]
+  },
+  "note": "W40-passing, non-edge frames of the 12-02 sibling runs, 0..FF t95 (62 s)+10 s; generated from w40_frames_*.csv. NA 60-72 s: 11/14 frames have a second peak >= 0.8 (peak != rupture front)."
+ },
+ "verdict_before": "no PSF (W37) and no noise gate (W40): direction diagnostic/unresolved",
+ "verdict_after": "Refined pP rule (W79): duration not available (pP at 8.4 s). Direction WSW, post-pP, kept by the large-migration exception: EU (PSF pass, W40 pass) leaves the epicentral 30 km at ~20 s and sits 148-156 km WSW at 57-71 s (T ~37 s >= 3*delta 25 s); the A FF moment centroid is 26-32 km WSW on both planes; NA agrees in direction but does not qualify alone. Not plane evidence (both planes strike ENE-WSW). Caveats: frames after pP include depth-phase energy; peak != rupture front; BP/FF clocks uncalibrated. D-2026-12-04-01 expanded-grid FF candidate reinstated as pending.",
+ "consequence": "Refined pP rule (W79): BP qualifies again as a D-2026-12-04-01 trigger (WSW peaks 148-156 km beyond the 82-85 km FF grid edge); the nested expanded-grid FF candidate is reinstated as pending (not run).",
+ "code": "codex_event_campaign_20261205/runs/w37_psf_guard_20261206/implementation/w37_psf_guard.py",
+ "verdict_after_superseded_20261206": "two-array conditional SW/WSW direction (before the pP cutoff was applied)",
+ "verdict_after_strict_pP_20261206": "both arrays PSF pass and W40 pass, but the depth-phase rule (W44/W53/W57, any depth) applies: pP-P 8.4-9.1 s, cutoff ~3.4 s, first frame centre 5 s -> 0 interpretable frames. Direction/migration/duration not available (W62). Peak positions (late peaks SW 78-160 km at 60-72 s) are diagnostic observations only; not plane evidence.",
+ "refined_pP_rule_W79": {
+  "rule": "BRIEF depth-phase bullet (W44/W53, user-approved refinement 2026-12-06, W79): delta = earliest predicted pP-P over the arrays, h = 5 s BP half-window. (a) duration: only frames before delta-h at any depth, else 'duration not available (pP at delta s)'. (b) shallow (delta <= h): no cutoff for direction; W37/W40/W54 as usual; caveat 'frames after pP include depth-phase energy'. (c) intermediate (delta > h): post-cutoff frames give no direction unless a large migration: peak migration >= 100 km, lasting >= 3*delta, supported by >= 2 agreeing PSF-pass arrays (or 1 PSF-pass array + FF moment distribution in the same direction); kept with a 'post-pP' caveat, else 'direction not available (pP at delta s)'. W37/W40/W54 apply in every case.",
+  "operational_test": "computed from the saved W40 frame tables (no re-imaging): frames passing W40, non-edge, inside the interpretation window, after delta-h; 'single-peak' = second-peak ratio < 0.8. Peak migration = >= 2 single-peak frames >= 100 km from the epicentre within a 45-deg sector. Migration duration T = time of the first such frame minus the last earlier gated frame within 30 km of the epicentre; requires T >= 3*delta. Agreement: sector azimuths within 45 deg and no opposite-direction peaks from another PSF-pass array in the same interval (W54). FF support: A-baseline FF moment centroid on the BP side on both nodal planes (plane unresolved).",
+  "code": "codex_event_campaign_20261205/runs/w37_psf_guard_20261206/w79_refined_pP/{w79_check.py, ff_dir.py}; outputs w79_check.json, ff_dir.json",
+  "date": "2026-12-06",
+  "delta_s": 8.4,
+  "h_s": 5.0,
+  "branch": "c (intermediate)",
+  "cutoff_s": 3.4,
+  "duration": "not available (pP at 8.4 s; no frame before the 3.4 s cutoff, first centre 5 s)",
+  "per_array": [
+   {
+    "array": "NA_1202_noise_sibling",
+    "n_frames_gated": 74,
+    "n_single_post_cut": 56,
+    "n_single_ge100": 2,
+    "max_single_km": 121.8,
+    "sector_az": 237,
+    "sector_frames": 2,
+    "sector_km": [
+     105,
+     122
+    ],
+    "sector_t": [
+     69.39,
+     71.39
+    ],
+    "t_last_within_30km": 56.56,
+    "migration_T_s": 12.8,
+    "need_T_s": 25.2,
+    "qualifies": false,
+    "reason": "migration T 12.829999999999998 s < 3*delta 25.2 s"
+   },
+   {
+    "array": "EU_1202_noise_sibling",
+    "n_frames_gated": 71,
+    "n_single_post_cut": 60,
+    "n_single_ge100": 20,
+    "max_single_km": 156.4,
+    "sector_az": 270,
+    "sector_frames": 20,
+    "sector_km": [
+     106,
+     156
+    ],
+    "sector_t": [
+     46.76,
+     70.9
+    ],
+    "t_last_within_30km": 20.37,
+    "migration_T_s": 26.4,
+    "need_T_s": 25.2,
+    "qualifies": true
+   }
+  ],
+  "per_array_note": "EU: the >=100 km sector mixes the WNW track (az ~307, 47-53 s, 106-111 km) and the WSW track (az ~258, 57-71 s, 148-156 km); taking the WSW frames alone, T = 56.9 - 20.4 = 36.5 s >= 25.2 s, still qualifies. NA: SW 105-122 km single-peak at 69-71 s but T = 12.8 s (16.3 s using single-peak near frames) < 25.2 s.",
+  "ff_moment": [
+   {
+    "file": "ff-zr-np1-v3125.txt",
+    "bp_az": 258,
+    "centroid_N_E_km": [
+     -18,
+     -28
+    ],
+    "centroid_along_km": 31.6,
+    "frac_moment_along_ge50": 0.309,
+    "frac_moment_along_ge100": 0.0,
+    "frac_moment_opposite_ge50": 0.02,
+    "late_t30_centroid_along_km": 41.3,
+    "late_moment_frac": 0.342,
+    "grid_along_extent_km": [
+     -78,
+     82
+    ]
+   },
+   {
+    "file": "ff-zr-np2-v3125.txt",
+    "bp_az": 258,
+    "centroid_N_E_km": [
+     -9,
+     -24
+    ],
+    "centroid_along_km": 25.5,
+    "frac_moment_along_ge50": 0.22,
+    "frac_moment_along_ge100": 0.0,
+    "frac_moment_opposite_ge50": 0.06,
+    "late_t30_centroid_along_km": 30.3,
+    "late_moment_frac": 0.348,
+    "grid_along_extent_km": [
+     -88,
+     85
+    ]
+   }
+  ],
+  "large_migration_exception": true,
+  "exception_basis": "1 qualifying PSF-pass array (EU) + A FF moment distribution WSW on both planes (centroid 26-32 km along 258 deg); NA agrees in direction (no W54 conflict in 57-72 s) but does not qualify alone",
+  "D_2026_12_04_01": "WSW BP peaks (148-156 km) lie beyond the WSW FF grid edge (82 km NP1, 85 km NP2 along 258 deg): trigger reinstated; nested expanded-grid FF candidate pending (not run in this update)"
+ },
+ "consequence_strict_pP_20261206": "BP does not qualify as a D-2026-12-04-01 trigger; the nested expanded-grid FF candidate marked pending earlier on 2026-12-06 is withdrawn."
+}

@@ -223,8 +223,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "为何矩释放起始缓慢（约 7 s），约 21 s 才达峰？破裂持续多久？"
       },
       "finding": {
-        "en": "FF moment rate onset ~7 s, peak ~21 s, main-pulse end 41–45 s, t95 39–41 s (no R2 flag); SA BP power 10–22 s; GCMT centroid +23.2 s, half duration 16.7 s; USGS Mww STF 51 s.",
-        "zh": "FF 矩率约 7 s 起始、约 21 s 达峰，主脉冲结束 41–45 s，t95 39–41 s（无 R2 标记）；SA BP 功率 10–22 s；GCMT 质心 +23.2 s、半持续时间 16.7 s；USGS Mww 震源时间函数 51 s。"
+        "en": "FF moment rate onset ~7 s, peak ~21 s, main-pulse end 41–45 s, t95 39–41 s (no R2 flag); SA BP power 10–22 s (timing of the strongest power only; BP duration not available, pP at ~2–3 s, W79); GCMT centroid +23.2 s, half duration 16.7 s; USGS Mww STF 51 s.",
+        "zh": "FF 矩率约 7 s 起始、约 21 s 达峰，主脉冲结束 41–45 s，t95 39–41 s（无 R2 标记）；SA BP 功率 10–22 s（仅为最强功率时段；BP 持续时间不可得，pP 在约 2–3 s，W79）；GCMT 质心 +23.2 s、半持续时间 16.7 s；USGS Mww 震源时间函数 51 s。"
       },
       "approach": {
         "en": "Compare the initial ~7 s with the expected P amplitude of a small nucleation event; measure the onset on high-SNR P records; check whether the 22 Aug event left a stress shadow near the hypocentre.",

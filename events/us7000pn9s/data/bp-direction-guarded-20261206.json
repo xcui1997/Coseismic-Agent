@@ -1,0 +1,91 @@
+{
+ "schema": "bp_direction_table.v1",
+ "strike_deg": 357.915,
+ "positive": "along 357.9 deg",
+ "interp_tmax_s": 100.6,
+ "arrays": {
+  "NA": {
+   "W37": "unresolved",
+   "half_power_area_km2": 4929,
+   "sidelobe": 0.273,
+   "depth_phase_cutoff_s": -1.7,
+   "frames_in_window": 109,
+   "frames_pass_W40_not_edge": 109,
+   "frames_two_peaks": 81,
+   "frames_pass_before_cutoff": 0,
+   "median_along_strike_km_by_10s_bin": {
+    "0": 0.0,
+    "10": -5.7,
+    "20": 10.3,
+    "30": -84.5,
+    "40": 89.7,
+    "50": -234.1,
+    "60": -290.2,
+    "70": -215.0,
+    "80": -247.8,
+    "90": -292.8
+   },
+   "linear_slope_km_per_s": -3.88
+  },
+  "EU": {
+   "W37": "borderline",
+   "half_power_area_km2": 2178,
+   "sidelobe": 0.135,
+   "depth_phase_cutoff_s": -1.8,
+   "frames_in_window": 110,
+   "frames_pass_W40_not_edge": 110,
+   "frames_two_peaks": 23,
+   "frames_pass_before_cutoff": 0,
+   "median_along_strike_km_by_10s_bin": {
+    "0": -11.3,
+    "10": -11.1,
+    "20": 22.2,
+    "30": 50.6,
+    "40": 84.5,
+    "50": -172.2,
+    "60": -233.7,
+    "70": -290.0,
+    "80": -300.4,
+    "90": -389.7
+   },
+   "linear_slope_km_per_s": -5.29
+  },
+  "AU": {
+   "W37": "pass",
+   "half_power_area_km2": 802,
+   "sidelobe": 0.078,
+   "depth_phase_cutoff_s": -1.9,
+   "frames_in_window": 83,
+   "frames_pass_W40_not_edge": 75,
+   "frames_two_peaks": 26,
+   "frames_pass_before_cutoff": 0,
+   "median_along_strike_km_by_10s_bin": {
+    "0": 0.0,
+    "10": 11.1,
+    "20": 22.2,
+    "30": -166.7,
+    "40": -177.8,
+    "50": -250.2,
+    "60": -278.2,
+    "70": -311.1,
+    "80": -355.9,
+    "90": -184.7
+   },
+   "linear_slope_km_per_s": -4.19
+  }
+ },
+ "verdict_strict_20261206": "No direction: southward extent from AU (pass) + EU (borderline) judged not two-array qualified (W54).",
+ "verdict_refined_W79_20261206": {
+  "Delta_s": 3.1,
+  "cutoff_s": -1.9,
+  "branch": "b",
+  "duration": "not available (pP at 3.1 s)",
+  "direction": "southward (negative along 357.9 deg), from one PSF-passing array plus FF moment distribution",
+  "exception_applied": false,
+  "exception_evidence": "Branch b (shallow), so the branch-c exception is not needed; W54 does not fire (only one PSF-pass array). AU (pass) peak -355.9 km at 80-90 s (persistence 1.0 after 30 s); EU (borderline) -389.7 km at 90-100 s agrees (supporting only); A FF patched NP2 (PB_NP2 Solucion.txt): 76.7% of moment south of the hypocentre, moment centroid -40.3 km (grid +-99 km); published NP2 67.8%, -29.7 km. Direction stated with the stricter (c)-style support (1 pass array + FF).",
+  "caveats": [
+   "frames after pP include depth-phase energy",
+   "no rupture speed (150-200 km jumps between 10 s bins)"
+  ]
+ }
+}

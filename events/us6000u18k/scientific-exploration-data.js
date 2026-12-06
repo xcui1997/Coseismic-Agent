@@ -262,8 +262,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "破裂是否以约 35–43 s 的独立东段结束？"
       },
       "finding": {
-        "en": "BP QC peaks lie 35–80 km ESE at 28–43 s on two arrays (EU, AK; no PSF, direction unresolved); NP1 slip concentrates 20–60 km ESE; our t95 is 52 s (NP1).",
-        "zh": "两个阵列（EU、AK；无 PSF，方向未分辨）的 BP QC 峰在 28–43 s 位于东南东 35–80 km；NP1 滑动集中于东南东 20–60 km；NP1 t95 为 52 s。"
+        "en": "BP QC peaks lie 35–80 km ESE at 28–43 s on two arrays (EU, AK; diagnostic positions: no PSF-pass array, W37); NP1 slip concentrates 20–60 km ESE; our t95 is 52 s (NP1).",
+        "zh": "两个阵列（EU、AK；仅为诊断峰位：无 PSF 通过阵列，W37）的 BP QC 峰在 28–43 s 位于东南东 35–80 km；NP1 滑动集中于东南东 20–60 km；NP1 t95 为 52 s。"
       },
       "approach": {
         "en": "Calibrate BP time with the USGS moment-rate function and the aftershock extent; image with a same-operator noise gate; compare segment times.",
@@ -456,8 +456,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "高频辐射格局能否解释滑坡集中区？"
       },
       "finding": {
-        "en": "Not addressed before this round. Our BP QC peaks lie within ~25 km in the first 30 s and later at 35–80 km ESE (no PSF, direction unresolved); the reported landslide cluster is near 7.48°N 80.87°W, SW of the epicentre.",
-        "zh": "本轮之前未涉及。BP QC 峰前 30 s 在 25 km 内，之后位于东南东 35–80 km（无 PSF，方向未分辨）；报告的滑坡簇在 7.48°N 80.87°W 附近，位于震中西南。"
+        "en": "Not addressed before this round. Our BP QC peaks lie within ~25 km in the first 30 s and later at 35–80 km ESE (diagnostic positions: no PSF-pass array, W37; no BP direction); the reported landslide cluster is near 7.48°N 80.87°W, SW of the epicentre.",
+        "zh": "本轮之前未涉及。BP QC 峰前 30 s 在 25 km 内，之后位于东南东 35–80 km（仅为诊断峰位：无 PSF 通过阵列，W37，BP 无方向）；报告的滑坡簇在 7.48°N 80.87°W 附近，位于震中西南。"
       },
       "approach": {
         "en": "Compare BP energy maps, FF slip and the USGS ground-failure model with the mapped landslide inventory, controlling for slope and lithology.",

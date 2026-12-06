@@ -222,20 +222,20 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "滑动和高频辐射是否向震中以东迁移？目录震中是否偏西？"
       },
       "finding": {
-        "en": "QC-passed BMFM peaks lie within 15 km of the epicentre up to 21 s, at +29 to +44 km along 96° at 23–26 s, and at -85 to -4 km in the last frames (to 39 s) (single AU array, direction unresolved); both FF planes place a secondary patch 45–65 km ESE; the W-phase T candidate centroid is 75 km E and the GCMT centroid ~20 km E.",
-        "zh": "通过基本质控的 BMFM 峰在 21 s 前位于震中 15 km 内，23–26 s 位于沿 96° +29 至 +44 km，最后几帧（至 39 s）位于 -85 至 -4 km（单一 AU 阵列，方向未分辨）；两个 FF 节面都在东南东 45–65 km 处有次级块；W-phase T 候选质心在以东 75 km，GCMT 质心在以东约 20 km。"
+        "en": "QC-passed BMFM peaks lie within 15 km of the epicentre up to 21 s, at +29 to +44 km along 96° at 23–26 s, and at -85 to -4 km in the last frames (to 39 s) (direction/duration not available: AU PSF-borderline, no array passes W37, and all frames follow pP (≈5.6 s)); both FF planes place a secondary patch 45–65 km ESE; the W-phase T candidate centroid is 75 km E and the GCMT centroid ~20 km E.",
+        "zh": "通过基本质控的 BMFM 峰在 21 s 前位于震中 15 km 内，23–26 s 位于沿 96° +29 至 +44 km，最后几帧（至 39 s）位于 -85 至 -4 km（方向/持续时间不可得：AU PSF 为 borderline、无阵列通过 W37，且所有帧都在 pP（约 5.6 s）之后）；两个 FF 节面都在东南东 45–65 km 处有次级块；W-phase T 候选质心在以东 75 km，GCMT 质心在以东约 20 km。"
       },
       "approach": {
-        "en": "Compute a same-operator BP noise threshold and a station-drop test for the AU run; re-run FF with the hypocentre shifted 20 km east and compare misfit and slip location.",
-        "zh": "为 AU 运行计算同算子 BP 噪声阈值并做删站检验；将震源东移 20 km 重跑 FF，比较误差与滑动位置。"
+        "en": "P-wave BP cannot test this at 18 km depth (pP at ≈5.6 s, Δ > 5 s: under the refined pP rule W79 a post-pP direction needs a ≥ 100 km migration from PSF-pass arrays, and no array passes W37; checked 2026-12-06); re-run FF with the hypocentre shifted 20 km east and compare misfit and slip location.",
+        "zh": "在 18 km 深度 P 波 BP 无法检验此问题（pP 约 5.6 s，Δ > 5 s：按细化 pP 规则 W79，pP 后方向需由 PSF 通过阵列给出 ≥ 100 km 迁移，而无阵列通过 W37；2026-12-06 核查）；将震源东移 20 km 重跑 FF，比较误差与滑动位置。"
       },
       "hypotheses": {
         "en": "H1: real eastward rupture toward the trench (Robert et al.). H2: catalogue epicentre west-biased; the \"migration\" partly reflects that. H3: AU array smearing along its back-azimuth.",
         "zh": "H1：真实的向东、朝海沟破裂（Robert 等）。H2：目录震中偏西，\"迁移\"部分源于此。H3：AU 阵列沿反方位角的拖尾。"
       },
       "test": {
-        "en": "BP noise threshold plus shifted-hypocentre FF; not yet run.",
-        "zh": "BP 噪声阈值与震源平移 FF；尚未运行。"
+        "en": "BP PSF/noise/pP guards done 2026-12-06, refined pP rule W79 applied (no BP direction available); shifted-hypocentre FF not yet run.",
+        "zh": "BP PSF/噪声/pP 守卫已于 2026-12-06 完成，并按细化 pP 规则 W79 复核（BP 方向不可得）；震源平移 FF 尚未运行。"
       },
       "preSources": [
         "roger2023"
@@ -253,8 +253,8 @@ window.SCIENTIFIC_EXPLORATION = {
             "zh": "滑动集中在震中东北、靠近海沟；海啸到时要求震中东移约 20 km（23.206°S，170.922°E）。"
           },
           "learning": {
-            "en": "Learn: our eastward FF patch matches their direction (the AU BP direction is unresolved). Test: shift our FF hypocentre by 20 km east and check whether the ESE patch merges with the main patch; not done.",
-            "zh": "学习：本项目向东的 FF 滑动块与其方向一致（AU BP 方向未分辨）。检验：将 FF 震源东移 20 km，看东南东块是否与主块合并；尚未进行。"
+            "en": "Learn: our eastward FF patch matches their direction (the AU BP gives no direction: PSF-borderline, all frames after pP with no ≥ 100 km migration, W79). Test: shift our FF hypocentre by 20 km east and check whether the ESE patch merges with the main patch; not done.",
+            "zh": "学习：本项目向东的 FF 滑动块与其方向一致（AU BP 不给出方向：PSF borderline，所有帧在 pP 之后且无 ≥ 100 km 迁移，W79）。检验：将 FF 震源东移 20 km，看东南东块是否与主块合并；尚未进行。"
           }
         },
         {
@@ -264,8 +264,8 @@ window.SCIENTIFIC_EXPLORATION = {
             "zh": "新西兰阵列处理不用定标律圈定破裂范围；阵列震源与震后 FF 吻合，海啸相干度 > 70%。"
           },
           "learning": {
-            "en": "Learn: a second array from the south would break our AU smearing direction. Test: run a balanced NZ-array BP with the same operator and compare peak tracks; not done.",
-            "zh": "学习：来自南方的第二个阵列能打破 AU 的拖尾方向。检验：用相同算子运行平衡选台的新西兰阵列 BP 并比较峰值轨迹；尚未进行。"
+            "en": "Learn: a second array from the south would break our AU smearing direction. Test: run a balanced NZ-array BP with the same operator and compare peak tracks. The pP limit applies here (pP ≈ 5.6 s after P, above the 5 s half-window): even with a PSF-pass NZ array, a direction would need a ≥ 100 km migration lasting ≥ 17 s, agreeing with AU (if it passes) or with the FF moment distribution (W79); not done.",
+            "zh": "学习：来自南方的第二个阵列能打破 AU 的拖尾方向。检验：用相同算子运行平衡选台的新西兰阵列 BP 并比较峰值轨迹。此处 pP 限制适用（pP 在 P 后约 5.6 s，超过 5 s 半窗）：即使新西兰阵列通过 PSF，也需 ≥ 100 km、历时 ≥ 17 s 的迁移，并与 AU（若通过）或 FF 矩分布一致，才能给方向（W79）；尚未进行。"
           }
         },
         {

@@ -214,8 +214,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "2026 年破裂是紧凑的，还是向南延伸约 100 km 至 Sangihe 交汇区？"
       },
       "finding": {
-        "en": "Our FF main pulse is compact (ends at 18–20 s, slip within about 50 km), but a synthetic test shows a 130 km rupture would also be recovered as about 60 km, so the FF cannot answer this; the main-pulse duration only weakly favours compact; BP gives no direction: the EU NNW and noise-only AU SSE (100–200 km) tracks lie after the pP cutoff (≈10–11 s), without PSF, and disagree (W54/W57).",
-        "zh": "本项目 FF 主脉冲紧凑（18–20 秒结束，滑动约 50 km 内），但合成检验显示 130 km 破裂也会被恢复为约 60 km，FF 无法回答此问题；主脉冲持续时间只弱偏向紧凑；BP 不给方向：EU 的 NNW 与只过噪声门的 AU 的 SSE（100–200 km）轨迹都在 pP 截止（约 10–11 秒）之后，无 PSF，且互不一致（W54/W57）。"
+        "en": "Our FF main pulse is compact (ends at 18–20 s, slip within about 50 km), but a synthetic test shows a 130 km rupture would also be recovered as about 60 km, so the FF cannot answer this; the main-pulse duration only weakly favours compact; BP gives no direction: the EU NNW and AU SSE (100–200 km) tracks lie after the pP cutoff (≈10 s); EU is the only PSF-pass array and its pre-cutoff frames stay at the epicentre, while AU is PSF-unresolved (W37/W57); under the refined pP rule (W79) no post-pP large migration qualifies (the EU ≥ 100 km groups last < 3Δ = 44 s), so direction stays not available.",
+        "zh": "本项目 FF 主脉冲紧凑（18–20 秒结束，滑动约 50 km 内），但合成检验显示 130 km 破裂也会被恢复为约 60 km，FF 无法回答此问题；主脉冲持续时间只弱偏向紧凑；BP 不给方向：EU 的 NNW 与AU 的 SSE（100–200 km）轨迹都在 pP 截止（约 10 秒）之后；EU 是唯一通过 PSF 的阵列，其截止前的帧位于震中，AU 的 PSF 未分辨（W37/W57）；按细化 pP 规则（W79）pP 后无合格大迁移（EU ≥ 100 km 的帧组历时 < 3Δ = 44 秒），方向仍不可得。"
       },
       "approach": {
         "en": "Test the southern AU track against array response, depth phases and aftershock timing; teleseismic FF alone cannot resolve length (6 December synthetic test), so length needs near-field or aftershock evidence.",

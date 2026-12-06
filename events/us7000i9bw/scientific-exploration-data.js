@@ -327,8 +327,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "破裂是否向西北扩展并止于 2003 年 Tecomán 破裂边缘？"
       },
       "finding": {
-        "en": "NA BP (the only array not PSF-unresolved; borderline under W52, conditional) moves WNW to ~33 km by 28–42 s and 45–75 km at 47–58 s; NP2 slip lies 0–40 km WNW; the NP2 joint model puts 16.0% of moment in the WNW end column, suggesting slip beyond our grid; a nested grid extended by 35 km at each end lowers the teleseismic objective by 4.9% and improves the untouched GNSS prediction (0.96 vs 1.14 cm hold-out).",
-        "zh": "NA BP（唯一非 PSF 未分辨的阵列；W52 下为临界，有条件）在 28–42 s 向西北西移到约 33 km，47–58 s 为 45–75 km；NP2 滑动在西北西 0–40 km；NP2 联合模型将 16.0% 的矩放在西北西端列，提示滑动超出网格；两端各扩 35 km 的嵌套网格使远场目标函数降低 4.9%，并改善未用 GNSS 的预测（留出 0.96 对 1.14 cm）。"
+        "en": "NA BP (the only array not PSF-unresolved; borderline under W52) peaks lie ~33 km WNW at 28–42 s and 45–75 km at 47–58 s, all after pP (~8 s), so BP direction is not available (W79); NP2 slip lies 0–40 km WNW; the NP2 joint model puts 16.0% of moment in the WNW end column, suggesting slip beyond our grid; a nested grid extended by 35 km at each end lowers the teleseismic objective by 4.9% and improves the untouched GNSS prediction (0.96 vs 1.14 cm hold-out).",
+        "zh": "NA BP（唯一非 PSF 未分辨的阵列；W52 下为临界）峰在 28–42 s 位于西北西约 33 km，47–58 s 为 45–75 km，均在 pP（约 8 s）之后，BP 方向不可得（W79）；NP2 滑动在西北西 0–40 km；NP2 联合模型将 16.0% 的矩放在西北西端列，提示滑动超出网格；两端各扩 35 km 的嵌套网格使远场目标函数降低 4.9%，并改善未用 GNSS 的预测（留出 0.96 对 1.14 cm）。"
       },
       "approach": {
         "en": "Locate the 2003 rupture edge on the same map; run a NW-extended grid with the SSN hypocentre; calibrate BP time with an aftershock; test whether the latest BP peaks are coda.",

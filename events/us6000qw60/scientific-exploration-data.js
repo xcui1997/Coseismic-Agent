@@ -173,8 +173,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "什么控制了破裂向西南的延伸范围？"
       },
       "finding": {
-        "en": "BP extends southwest; finite-fault slip remains sensitive to the model boundary.",
-        "zh": "BP 向西南延伸，有限断层滑动对模型边界仍有敏感性。"
+        "en": "BP extends southwest: the two PSF-passing arrays (EU, AU) agree on a migration of about 430–490 km, kept as a post-pP direction under the refined depth-phase rule (W79); finite-fault slip remains sensitive to the model boundary.",
+        "zh": "BP 向西南延伸：两个通过 PSF 的阵列（EU、AU）一致显示约 430–490 km 的迁移，按细化深度震相规则（W79）作为 pP 之后的方向保留；有限断层滑动对模型边界仍有敏感性。"
       },
       "approach": {
         "en": "Separate a physical rupture limit from imaging and fault-grid effects.",

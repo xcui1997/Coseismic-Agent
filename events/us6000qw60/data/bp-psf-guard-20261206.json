@@ -1,0 +1,290 @@
+{
+ "schema": "w37_psf_guard.v1",
+ "event": "us6000qw60",
+ "epicentre": [
+  52.4948,
+  160.2395
+ ],
+ "depth_km": 35.0,
+ "method": {
+  "W37": "linearised plane-wave response at the epicentre, iasp91 P slowness, 31 frequencies in band, 101x101 grid +-5 deg; unresolved: area>2200 km2 or sidelobe(>60 km)>0.55; borderline: area>1800 or sidelobe>0.45 (W52)",
+  "W40": "frame statistic / max retained same-operator pre-P noise statistic >= 2",
+  "depth_phase": "interpretable window centre <= min(pP-P) - half window (W57)",
+  "code": "runs/w37_psf_guard_20261206/implementation/w37_psf_guard.py (PSF block copied from runs/us6000pi9w_claude/implementation/bp_guards.py)"
+ },
+ "arrays": {
+  "NA": {
+   "stations": 201,
+   "band_hz": [
+    0.5,
+    2.0
+   ],
+   "station_distance_deg": [
+    42.16,
+    63.43
+   ],
+   "station_azimuth_deg": [
+    56.8,
+    74.9
+   ],
+   "outside_40_90": 0,
+   "W37": {
+    "half_power_area_km2": 2635,
+    "sidelobe_beyond_60km": 0.317,
+    "half_power_major_axis_az_deg": 90.0,
+    "half_power_axes_km": [
+     93.1,
+     35.8
+    ],
+    "status": "unresolved"
+   },
+   "pP_minus_P_s": [
+    10.3,
+    10.7
+   ],
+   "sP_minus_P_s": [
+    14.8,
+    15.1
+   ],
+   "coords_source": "<project>/handoff/three_layer_rupture_campaign_20261202/remaining_actual_20261202/bp_stage/us6000qw60/bp_noise/prepared/us6000qw60/NA/imaging/full/processed/ret_aligned.npz",
+   "note": "",
+   "depth_phase_cutoff_s": 5.3,
+   "W40": {
+    "noise_max_statistic": 2.3222,
+    "imaging_dir": "<project>/handoff/three_layer_rupture_campaign_20261202/remaining_actual_20261202/bp_stage/us6000qw60/bp_noise/prepared/us6000qw60/NA/imaging/full",
+    "frames_total": 481,
+    "interp_window_s": [
+     0,
+     207.9
+    ],
+    "frames_in_window": 230,
+    "frames_in_window_pass": 230,
+    "frames_two_peaks": 202,
+    "frames_edge": 2,
+    "frames_before_depth_cutoff": 1,
+    "frames_before_depth_cutoff_pass": 1
+   }
+  },
+  "EU": {
+   "stations": 417,
+   "band_hz": [
+    0.5,
+    2.0
+   ],
+   "station_distance_deg": [
+    61.73,
+    88.57
+   ],
+   "station_azimuth_deg": [
+    321.8,
+    354.0
+   ],
+   "outside_40_90": 0,
+   "W37": {
+    "half_power_area_km2": 1430,
+    "sidelobe_beyond_60km": 0.209,
+    "half_power_major_axis_az_deg": 158.0,
+    "half_power_axes_km": [
+     62.8,
+     29.5
+    ],
+    "status": "pass"
+   },
+   "pP_minus_P_s": [
+    10.7,
+    11.1
+   ],
+   "sP_minus_P_s": [
+    15.1,
+    15.4
+   ],
+   "coords_source": "<project>/handoff/three_layer_rupture_campaign_20261202/remaining_actual_20261202/bp_stage/us6000qw60/bp_noise/prepared/us6000qw60/EU/imaging/full/processed/ret_aligned.npz",
+   "note": "",
+   "depth_phase_cutoff_s": 5.7,
+   "W40": {
+    "noise_max_statistic": 2.7465,
+    "imaging_dir": "<project>/handoff/three_layer_rupture_campaign_20261202/remaining_actual_20261202/bp_stage/us6000qw60/bp_noise/prepared/us6000qw60/EU/imaging/full",
+    "frames_total": 481,
+    "interp_window_s": [
+     0,
+     207.9
+    ],
+    "frames_in_window": 212,
+    "frames_in_window_pass": 212,
+    "frames_two_peaks": 80,
+    "frames_edge": 0,
+    "frames_before_depth_cutoff": 1,
+    "frames_before_depth_cutoff_pass": 1
+   }
+  },
+  "AU": {
+   "stations": 93,
+   "band_hz": [
+    0.5,
+    2.0
+   ],
+   "station_distance_deg": [
+    49.82,
+    89.98
+   ],
+   "station_azimuth_deg": [
+    186.1,
+    217.9
+   ],
+   "outside_40_90": 0,
+   "W37": {
+    "half_power_area_km2": 678,
+    "sidelobe_beyond_60km": 0.109,
+    "half_power_major_axis_az_deg": 0.0,
+    "half_power_axes_km": [
+     38.5,
+     23.5
+    ],
+    "status": "pass"
+   },
+   "pP_minus_P_s": [
+    10.5,
+    11.1
+   ],
+   "sP_minus_P_s": [
+    14.9,
+    15.4
+   ],
+   "coords_source": "<project>/handoff/three_layer_rupture_campaign_20261202/remaining_actual_20261202/bp_stage/us6000qw60/bp_noise/prepared/us6000qw60/AU/imaging/full/processed/ret_aligned.npz",
+   "note": "",
+   "depth_phase_cutoff_s": 5.5,
+   "W40": {
+    "noise_max_statistic": 2.7922,
+    "imaging_dir": "<project>/handoff/three_layer_rupture_campaign_20261202/remaining_actual_20261202/bp_stage/us6000qw60/bp_noise/prepared/us6000qw60/AU/imaging/full",
+    "frames_total": 481,
+    "interp_window_s": [
+     0,
+     207.9
+    ],
+    "frames_in_window": 184,
+    "frames_in_window_pass": 184,
+    "frames_two_peaks": 32,
+    "frames_edge": 0,
+    "frames_before_depth_cutoff": 1,
+    "frames_before_depth_cutoff_pass": 1
+   }
+  }
+ },
+ "verdict_strict_20261206": "Strict W57/W62 (earlier 2026-12-06 agent): direction and duration not attainable; SW peak positions descriptive only.",
+ "verdict_refined_W79_20261206": {
+  "rule": "BRIEF.md depth-phase bullet (W44/W53; user-approved refinement 2026-12-06, W79). Delta = earliest predicted pP-P over the arrays, h = 5 s BP half window. (a) duration: only frames before Delta-h; (b) Delta<=h: no cutoff for direction, W37/W40/W54 as usual, frames after pP include depth-phase energy; (c) Delta>h: post-cutoff frames give no direction unless a large migration (peak >= 100 km, lasting >= 3*Delta, >= 2 agreeing PSF-pass arrays or 1 PSF-pass array + same-direction FF moment).",
+  "method": "Recomputed from the saved w40_frames_<array>.csv (no re-imaging): frames passing W40, not edge, window centre <= interp_tmax; along-strike projection of north/east km; 10 s bin medians; peak = largest |bin median|; persistence = share of bins after the first >= 50 km bin with the peak sign. Script and table: codex_event_campaign_20261205/runs/w79_refined_pP_20261206/ (w79_refine.py, w79_out.json).",
+  "Delta_s": 10.3,
+  "half_window_s": 5.0,
+  "cutoff_s": 5.3,
+  "branch": "c",
+  "interp_tmax_s": 207.9,
+  "strike_deg": 39.255,
+  "arrays": {
+   "NA": {
+    "W37": "unresolved",
+    "frames_used": 228,
+    "peak_km": -468.4,
+    "t_peak_s": 205.0,
+    "peak_compass": "SW",
+    "migration_onset_bin_s": 60,
+    "persistence_after_onset": 1.0,
+    "bins": {
+     "0": 0.0,
+     "10": -12.8,
+     "20": -8.5,
+     "30": 17.3,
+     "40": -2.1,
+     "50": -4.2,
+     "60": -77.3,
+     "70": -105.2,
+     "80": -60.2,
+     "90": -94.4,
+     "100": -171.8,
+     "110": -176.2,
+     "120": -184.7,
+     "130": -236.3,
+     "140": -272.9,
+     "150": -348.1,
+     "160": -376.1,
+     "170": -442.6,
+     "180": -279.3,
+     "190": -459.9,
+     "200": -468.4
+    }
+   },
+   "EU": {
+    "W37": "pass",
+    "frames_used": 212,
+    "peak_km": -429.5,
+    "t_peak_s": 195.0,
+    "peak_compass": "SW",
+    "migration_onset_bin_s": 50,
+    "persistence_after_onset": 1.0,
+    "bins": {
+     "0": -2.2,
+     "10": -21.4,
+     "20": -12.8,
+     "30": -25.7,
+     "40": -8.6,
+     "50": -90.1,
+     "60": -90.2,
+     "70": -128.8,
+     "80": -145.9,
+     "90": -173.9,
+     "100": -184.8,
+     "110": -219.1,
+     "120": -249.1,
+     "130": -275.0,
+     "140": -339.3,
+     "150": -345.8,
+     "160": -369.5,
+     "170": -382.3,
+     "180": -391.0,
+     "190": -429.5,
+     "200": -399.7
+    }
+   },
+   "AU": {
+    "W37": "pass",
+    "frames_used": 184,
+    "peak_km": -485.6,
+    "t_peak_s": 195.0,
+    "peak_compass": "SW",
+    "migration_onset_bin_s": 50,
+    "persistence_after_onset": 1.0,
+    "bins": {
+     "0": 4.3,
+     "10": -8.6,
+     "20": -25.7,
+     "30": -21.4,
+     "40": -30.0,
+     "50": -103.1,
+     "60": -107.3,
+     "70": -85.9,
+     "80": -167.7,
+     "90": -206.2,
+     "100": -195.6,
+     "110": -277.2,
+     "120": -313.6,
+     "130": -305.1,
+     "140": -360.9,
+     "150": -408.2,
+     "160": -408.3,
+     "170": -434.0,
+     "180": -468.3,
+     "190": -485.6,
+     "200": -464.2
+    }
+   }
+  },
+  "duration": "not available (pP at 10.3 s): only the 5 s frame precedes the 5.3 s cutoff",
+  "direction": "southwest (toward ~219 deg, negative along NP1 strike 39.3 deg), kept as post-pP",
+  "exception_applied": true,
+  "exception_evidence": "EU (pass) peak -429.5 km at 190-200 s, AU (pass) -485.6 km at 190-200 s; both >=100 km from 50 s, persistence 1.0, sustained ~150 s >= 3*Delta = 30.9 s; same sign (W54 agreement). NA unresolved, same sign, not counted.",
+  "caveats": [
+   "post-pP: frames after pP include depth-phase energy",
+   "no rupture speed read"
+  ]
+ }
+}

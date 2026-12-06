@@ -249,8 +249,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "破裂持续多久、延伸多远？远场 BP 为何未能成像？"
       },
       "finding": {
-        "en": "FF NP2 t95 72.1 s (main-pulse end 78.0 s); BP: no BMFM QC frames on NA or AK (both at 80–90° and similar azimuth); AK MUSIC frames stay near the epicentre for 23 s.",
-        "zh": "FF NP2 t95 72.1 s（主脉冲结束 78.0 s）；BP：NA、AK 均无 BMFM QC 帧（两阵列均在 80–90° 且方位相近）；AK MUSIC 帧在 23 s 内停留在震中附近。"
+        "en": "FF NP2 t95 72.1 s (main-pulse end 78.0 s); BP: no BMFM QC frames on NA or AK (both at 80–90° and similar azimuth); AK MUSIC QC frames near the epicentre (6–23 s) are a diagnostic observation from a PSF-unresolved array after pP (3.3 s), not a source extent or duration.",
+        "zh": "FF NP2 t95 72.1 s（主脉冲结束 78.0 s）；BP：NA、AK 均无 BMFM QC 帧（两阵列均在 80–90° 且方位相近）；AK MUSIC 震中附近 QC 帧（6–23 s）来自 PSF 未分辨阵列且晚于 pP（3.3 s），只是诊断观察，不代表震源范围或持续时间。"
       },
       "approach": {
         "en": "Add arrays with along-strike aperture (Japan/China at 60–75°, South America), and compare with GFZ BP and the bilateral moment-rate peaks reported by Ye et al.",

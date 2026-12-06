@@ -1,0 +1,78 @@
+{
+ "schema": "bp_direction_table.v1",
+ "strike_deg": 55.2,
+ "positive": "along 55.2 deg",
+ "interp_tmax_s": 57.3,
+ "arrays": {
+  "NA": {
+   "W37": "unresolved",
+   "half_power_area_km2": 3443,
+   "sidelobe": 0.405,
+   "depth_phase_cutoff_s": -1.9,
+   "frames_in_window": 45,
+   "frames_pass_W40_not_edge": 45,
+   "frames_two_peaks": 34,
+   "frames_pass_before_cutoff": 0,
+   "median_along_strike_km_by_10s_bin": {
+    "0": 0.0,
+    "10": 8.5,
+    "20": 17.3,
+    "30": 61.5,
+    "40": 55.8,
+    "50": 84.1
+   },
+   "linear_slope_km_per_s": 1.74
+  },
+  "EU": {
+   "W37": "pass",
+   "half_power_area_km2": 1760,
+   "sidelobe": 0.162,
+   "depth_phase_cutoff_s": -1.8,
+   "frames_in_window": 54,
+   "frames_pass_W40_not_edge": 54,
+   "frames_two_peaks": 12,
+   "frames_pass_before_cutoff": 0,
+   "median_along_strike_km_by_10s_bin": {
+    "0": 2.8,
+    "10": -5.0,
+    "20": 6.3,
+    "30": 60.0,
+    "40": 63.5,
+    "50": -40.2
+   },
+   "linear_slope_km_per_s": 0.05
+  },
+  "AU": {
+   "W37": "pass",
+   "half_power_area_km2": 689,
+   "sidelobe": 0.118,
+   "depth_phase_cutoff_s": -1.8,
+   "frames_in_window": 53,
+   "frames_pass_W40_not_edge": 53,
+   "frames_two_peaks": 21,
+   "frames_pass_before_cutoff": 0,
+   "median_along_strike_km_by_10s_bin": {
+    "0": 0.0,
+    "10": 12.0,
+    "20": 29.6,
+    "30": 29.6,
+    "40": 19.1,
+    "50": -70.6
+   },
+   "linear_slope_km_per_s": -0.92
+  }
+ },
+ "verdict_strict_20261206": "No direction: EU/AU (both pass) disagree after 40 s (W54).",
+ "verdict_refined_W79_20261206": {
+  "Delta_s": 3.1,
+  "cutoff_s": -1.9,
+  "branch": "b",
+  "duration": "not available (pP at 3.1 s); BP99 40.6 s is a display-window choice only",
+  "direction": "not available: EU (+63.5 km at 40-50 s) and AU (-70.6 km at 50-57 s) disagree (W54); both < 100 km - unchanged",
+  "exception_applied": false,
+  "exception_evidence": "branch b: exception not applicable",
+  "caveats": [
+   "frames after pP include depth-phase energy"
+  ]
+ }
+}

@@ -1,0 +1,2770 @@
+{
+ "event": "us7000pn9s_early_recheck_20261206",
+ "created": "2026-12-06 Claude subagent (early-page green_tele recheck)",
+ "green_tele_patched_sha256": "2143b2408d4cf4b9ec8bac8874fdc3672aa9aec8967b4cef853cba555b0990e2",
+ "green_tele_old_sha256": "77441a6243d4eea5f7112614234710e3d706b9f9cd1507197be08d727f077a1d",
+ "rule_notes": "old and patched numbers are never compared as a margin; old values describe the published state only",
+ "jobs": {
+  "CTRL_NP1": {
+   "status": "completed",
+   "error": null,
+   "purpose": "control: pre-fix green_tele backup; Solucion must equal the published run (replay fidelity only)",
+   "src": "<project>/handoff/three_layer_rupture_campaign_20261202/ff_work/round01_managed_v2/events/us7000pn9s/ff/runs_consumer_v2/NP1/B_seed-7",
+   "gt": "old",
+   "mode": "replay",
+   "green_tele": "<coseismic-agent-v6>/runtime/neic-finitefault/fortran_code/bin_inversion_gfortran_f95/green_tele.pre_shfix_20261205",
+   "run_modelling_s": 448.5372476577759,
+   "recorded_input_check": {
+    "admission_inputs_compared": {
+     "Wavelets_surf_tele.txt": true,
+     "Wavelets_tele_body.txt": true,
+     "annealing.txt": true,
+     "annealing_prop.json": true,
+     "body_gf_completeness_gate.json": true,
+     "body_temporal_gate.json": true,
+     "body_temporal_gate.json.sha256": true,
+     "body_wave_weight.txt": true,
+     "body_wave_window_warnings.jsonl": true,
+     "channels_body.txt": true,
+     "channels_surf.txt": true,
+     "fault&rise_time.txt": true,
+     "ff_surface_geometry_qc.json": true,
+     "filter_tele.txt": true,
+     "filtro_tele.txt": true,
+     "instrumental_response.txt": true,
+     "model_space.json": true,
+     "model_space.txt": true,
+     "point_sources.txt": true,
+     "regularization_borders.txt": true,
+     "sampling_filter.json": true,
+     "segments_data.json": true,
+     "shear_model.txt": true,
+     "special_model_space.txt": true,
+     "special_regularization_borders.txt": true,
+     "surf_filter.txt": true,
+     "surf_temporal_gate.json": true,
+     "surf_temporal_gate.json.sha256": true,
+     "surf_waves.json": true,
+     "tele_waves.json": true,
+     "temporal_source_ledger.json": true,
+     "temporal_source_ledger.json.sha256": true,
+     "tensor_info.json": true,
+     "vel_model.txt": true,
+     "velmodel_data.json": true,
+     "waveforms_body.txt": true,
+     "waveforms_surf.txt": true,
+     "wavelets_body.txt": true,
+     "wavelets_surf.txt": true
+    },
+    "all_admission_inputs_identical": true,
+    "geometry_sha256_matches_RUN_STATUS": true,
+    "annealing_sha256_matches_RUN_STATUS": true
+   },
+   "solucion_identical_to_src": true,
+   "src_objective_avg_misfit": [
+    0.19161503,
+    0.17689738135686012
+   ],
+   "nnxs_plan": null,
+   "split_point_source_check": null,
+   "velocity_header": null,
+   "metrics": {
+    "Mw": 7.890970728061372,
+    "peak_slip_m": 8.69031494,
+    "t95_s": 85.29436770343203,
+    "main_pulse_end_s": 90.9,
+    "objective": 0.19161503,
+    "avg_misfit": 0.17689738135686012,
+    "P_cc": 0.645002537452964,
+    "SH_cc": 0.7889476031145088,
+    "P_syn_over_obs": 0.9838806412009102,
+    "SH_syn_over_obs": 0.557444181322122,
+    "syn_SH_over_P": 3.649380996714619,
+    "obs_SH_over_P": 8.404526204100014,
+    "edge_fractions": {
+     "strike_start_col": 0.019269371398830445,
+     "strike_end_col": 0.02038367787235314,
+     "down_dip_row": 0.09236839951102956,
+     "up_dip_row": 0.09197742631847214
+    },
+    "up_dip_row_counted": false,
+    "W26_triggered_edges": [],
+    "grid": "35x7 cells 5.82x4.24 km",
+    "strike": 267.3489409620558,
+    "dip": 89.46595956597234,
+    "max_vel": 3.125,
+    "centroid_depth_km": 16.790216284180953,
+    "solution_sha256": "3b1c6df49628da0cde5169ecf88b56beb9adc99f3d7d3bae825d233c2fb0628c",
+    "n_P": 38,
+    "n_SH": 29,
+    "L_central80_km": 173.5,
+    "L_col20pct_km": 203.9,
+    "grid_length_km": 203.9
+   },
+   "fit_quality_gate_W63": true,
+   "W26_fires": false,
+   "W58_compact_extent": false
+  },
+  "CTRL_NP2": {
+   "status": "completed",
+   "error": null,
+   "purpose": "control: pre-fix green_tele backup; Solucion must equal the published run (replay fidelity only)",
+   "src": "<project>/handoff/three_layer_rupture_campaign_20261202/ff_work/round01_managed_v2/events/us7000pn9s/ff/runs_consumer_v2/NP2/B_seed-7",
+   "gt": "old",
+   "mode": "replay",
+   "green_tele": "<coseismic-agent-v6>/runtime/neic-finitefault/fortran_code/bin_inversion_gfortran_f95/green_tele.pre_shfix_20261205",
+   "run_modelling_s": 458.8377981185913,
+   "recorded_input_check": {
+    "admission_inputs_compared": {
+     "Wavelets_surf_tele.txt": true,
+     "Wavelets_tele_body.txt": true,
+     "annealing.txt": true,
+     "annealing_prop.json": true,
+     "body_gf_completeness_gate.json": true,
+     "body_temporal_gate.json": true,
+     "body_temporal_gate.json.sha256": true,
+     "body_wave_weight.txt": true,
+     "body_wave_window_warnings.jsonl": true,
+     "channels_body.txt": true,
+     "channels_surf.txt": true,
+     "fault&rise_time.txt": true,
+     "ff_surface_geometry_qc.json": true,
+     "filter_tele.txt": true,
+     "filtro_tele.txt": true,
+     "instrumental_response.txt": true,
+     "model_space.json": true,
+     "model_space.txt": true,
+     "point_sources.txt": true,
+     "regularization_borders.txt": true,
+     "sampling_filter.json": true,
+     "segments_data.json": true,
+     "shear_model.txt": true,
+     "special_model_space.txt": true,
+     "special_regularization_borders.txt": true,
+     "surf_filter.txt": true,
+     "surf_temporal_gate.json": true,
+     "surf_temporal_gate.json.sha256": true,
+     "surf_waves.json": true,
+     "tele_waves.json": true,
+     "temporal_source_ledger.json": true,
+     "temporal_source_ledger.json.sha256": true,
+     "tensor_info.json": true,
+     "vel_model.txt": true,
+     "velmodel_data.json": true,
+     "waveforms_body.txt": true,
+     "waveforms_surf.txt": true,
+     "wavelets_body.txt": true,
+     "wavelets_surf.txt": true
+    },
+    "all_admission_inputs_identical": true,
+    "geometry_sha256_matches_RUN_STATUS": true,
+    "annealing_sha256_matches_RUN_STATUS": true
+   },
+   "solucion_identical_to_src": true,
+   "src_objective_avg_misfit": [
+    0.184654087,
+    0.1656690903115299
+   ],
+   "nnxs_plan": null,
+   "split_point_source_check": null,
+   "velocity_header": null,
+   "metrics": {
+    "Mw": 7.889102726391419,
+    "peak_slip_m": 14.474991460000002,
+    "t95_s": 89.15961653013696,
+    "main_pulse_end_s": 95.60000000000001,
+    "objective": 0.184654087,
+    "avg_misfit": 0.1656690903115299,
+    "P_cc": 0.8109318115213957,
+    "SH_cc": 0.791428552707396,
+    "P_syn_over_obs": 0.8016603359723848,
+    "SH_syn_over_obs": 0.4763934954060799,
+    "syn_SH_over_P": 4.789610069328637,
+    "obs_SH_over_P": 8.404526204100014,
+    "edge_fractions": {
+     "strike_start_col": 0.04360664016280607,
+     "strike_end_col": 0.001308001169071322,
+     "down_dip_row": 0.07297053055593611,
+     "up_dip_row": 0.06994488249419517
+    },
+    "up_dip_row_counted": false,
+    "W26_triggered_edges": [],
+    "grid": "35x7 cells 5.82x4.24 km",
+    "strike": 357.9153409190945,
+    "dip": 43.31694108998629,
+    "max_vel": 3.125,
+    "centroid_depth_km": 10.961047767262519,
+    "solution_sha256": "7b1ec6e61e1b94336face4854f07901c40d0d7025b569ece88c2ec8df44f37b9",
+    "n_P": 38,
+    "n_SH": 29,
+    "L_central80_km": 144.3,
+    "L_col20pct_km": 186.4,
+    "grid_length_km": 203.9
+   },
+   "fit_quality_gate_W63": true,
+   "W26_fires": false,
+   "W58_compact_extent": false
+  },
+  "EXP110_CTRL": {
+   "status": "completed",
+   "error": null,
+   "purpose": "control EXP110 90x7 (B1 expanded grid): old binary, unsplit",
+   "src": "<project>/handoff/three_layer_rupture_campaign_20261202/mandalay_bpff_expanded_110s_20261204/events/us7000pn9s/ff/runs_consumer_v2/NP2/B_seed-7",
+   "gt": "old",
+   "mode": "replay",
+   "green_tele": "<coseismic-agent-v6>/runtime/neic-finitefault/fortran_code/bin_inversion_gfortran_f95/green_tele.pre_shfix_20261205",
+   "run_modelling_s": 960.9570412635803,
+   "recorded_input_check": {
+    "admission_inputs_compared": {
+     "Wavelets_surf_tele.txt": true,
+     "Wavelets_tele_body.txt": true,
+     "annealing.txt": true,
+     "annealing_prop.json": true,
+     "body_gf_completeness_gate.json": true,
+     "body_temporal_gate.json": true,
+     "body_temporal_gate.json.sha256": true,
+     "body_wave_weight.txt": true,
+     "body_wave_window_warnings.jsonl": true,
+     "channels_body.txt": true,
+     "channels_surf.txt": true,
+     "fault&rise_time.txt": true,
+     "ff_surface_geometry_qc.json": true,
+     "filter_tele.txt": true,
+     "filtro_tele.txt": true,
+     "instrumental_response.txt": true,
+     "model_space.json": true,
+     "model_space.txt": true,
+     "point_sources.txt": true,
+     "regularization_borders.txt": true,
+     "sampling_filter.json": true,
+     "segments_data.json": true,
+     "shear_model.txt": true,
+     "special_model_space.txt": true,
+     "special_regularization_borders.txt": true,
+     "surf_filter.txt": true,
+     "surf_temporal_gate.json": true,
+     "surf_temporal_gate.json.sha256": true,
+     "surf_waves.json": true,
+     "tele_waves.json": true,
+     "temporal_source_ledger.json": true,
+     "temporal_source_ledger.json.sha256": true,
+     "tensor_info.json": true,
+     "vel_model.txt": true,
+     "velmodel_data.json": true,
+     "waveforms_body.txt": true,
+     "waveforms_surf.txt": true,
+     "wavelets_body.txt": true,
+     "wavelets_surf.txt": true
+    },
+    "all_admission_inputs_identical": true,
+    "geometry_sha256_matches_RUN_STATUS": true,
+    "annealing_sha256_matches_RUN_STATUS": true
+   },
+   "solucion_identical_to_src": true,
+   "src_objective_avg_misfit": [
+    0.204758525,
+    0.18312307516185586
+   ],
+   "nnxs_plan": null,
+   "split_point_source_check": null,
+   "velocity_header": null,
+   "metrics": {
+    "Mw": 7.893085672166624,
+    "peak_slip_m": 9.27336792,
+    "t95_s": 101.67086896761775,
+    "main_pulse_end_s": 119.24000000000001,
+    "objective": 0.204758525,
+    "avg_misfit": 0.18312307516185586,
+    "P_cc": 0.7285448339115886,
+    "SH_cc": 0.5776936126405035,
+    "P_syn_over_obs": 0.7476053270640115,
+    "SH_syn_over_obs": 0.3759232714900214,
+    "syn_SH_over_P": 2.762171853596979,
+    "obs_SH_over_P": 8.404526204100014,
+    "edge_fractions": {
+     "strike_start_col": 0.00916704826465009,
+     "strike_end_col": 0.006684369520868396,
+     "down_dip_row": 0.25921203754008443,
+     "up_dip_row": 0.04516285176219979
+    },
+    "up_dip_row_counted": false,
+    "W26_triggered_edges": [
+     "down_dip_row",
+     "down_dip_row"
+    ],
+    "grid": "90x7 cells 5.82x4.24 km",
+    "strike": 357.9153409190945,
+    "dip": 43.31694108998629,
+    "max_vel": 3.125,
+    "centroid_depth_km": 14.40949819091774,
+    "solution_sha256": "07d582dd24d780c63b1f6c0be5d7fadf6bcd65d835b53a2b087effed95c33525",
+    "n_P": 38,
+    "n_SH": 29,
+    "L_central80_km": 285.1,
+    "L_col20pct_km": 518.4,
+    "grid_length_km": 524.2
+   },
+   "fit_quality_gate_W63": true,
+   "W26_fires": true,
+   "W58_compact_extent": false
+  },
+  "EXP110_PS": {
+   "status": "completed",
+   "error": null,
+   "purpose": "EXP110 90x7 patched, NNXS split 45+45 (hyp column 61 in chunk 2)",
+   "src": "<project>/handoff/three_layer_rupture_campaign_20261202/mandalay_bpff_expanded_110s_20261204/events/us7000pn9s/ff/runs_consumer_v2/NP2/B_seed-7",
+   "gt": "patched",
+   "mode": "split",
+   "green_tele": "patched_installed_via_shared_cache",
+   "run_modelling_s": 904.6450781822205,
+   "recorded_input_check": {
+    "admission_inputs_compared": {
+     "Wavelets_surf_tele.txt": true,
+     "Wavelets_tele_body.txt": true,
+     "annealing.txt": true,
+     "annealing_prop.json": true,
+     "body_gf_completeness_gate.json": true,
+     "body_temporal_gate.json": true,
+     "body_temporal_gate.json.sha256": true,
+     "body_wave_weight.txt": true,
+     "body_wave_window_warnings.jsonl": true,
+     "channels_body.txt": true,
+     "channels_surf.txt": true,
+     "fault&rise_time.txt": true,
+     "ff_surface_geometry_qc.json": true,
+     "filter_tele.txt": true,
+     "filtro_tele.txt": true,
+     "instrumental_response.txt": true,
+     "model_space.json": true,
+     "model_space.txt": true,
+     "point_sources.txt": true,
+     "regularization_borders.txt": true,
+     "sampling_filter.json": true,
+     "segments_data.json": true,
+     "shear_model.txt": true,
+     "special_model_space.txt": true,
+     "special_regularization_borders.txt": true,
+     "surf_filter.txt": true,
+     "surf_temporal_gate.json": true,
+     "surf_temporal_gate.json.sha256": true,
+     "surf_waves.json": true,
+     "tele_waves.json": true,
+     "temporal_source_ledger.json": true,
+     "temporal_source_ledger.json.sha256": true,
+     "tensor_info.json": true,
+     "vel_model.txt": true,
+     "velmodel_data.json": true,
+     "waveforms_body.txt": true,
+     "waveforms_surf.txt": true,
+     "wavelets_body.txt": true,
+     "wavelets_surf.txt": true
+    },
+    "all_admission_inputs_identical": true,
+    "geometry_sha256_matches_RUN_STATUS": true,
+    "annealing_sha256_matches_RUN_STATUS": true
+   },
+   "solucion_identical_to_src": null,
+   "src_objective_avg_misfit": [
+    0.204758525,
+    0.18312307516185586
+   ],
+   "nnxs_plan": {
+    "schema": "coseismic.ff_nnxs_split.v1",
+    "reason": "green_tele NNXS=50",
+    "original_columns": 90,
+    "original_hyp_stk": 61,
+    "sizes": [
+     45,
+     45
+    ],
+    "offsets": [
+     0,
+     45
+    ],
+    "dip_subfaults": 7,
+    "hyp_in_first_chunk": false
+   },
+   "split_point_source_check": {
+    "max_position_diff_km": 0.12219439198364668,
+    "max_depth_diff_km": 3.552713678800501e-15,
+    "max_abs_diff_cols_4_to_7": [
+     1.1368683772161603e-13,
+     5.684341886080802e-14,
+     0.10384337900186047,
+     359.99061783096886
+    ],
+    "implied_max_timing_error_s": {
+     "P": 0.01,
+     "S": 0.018
+    }
+   },
+   "velocity_header": {
+    "vel_tokens_from_saved_file": [
+     "1.0",
+     "3.125"
+    ],
+    "differs_from_segments_data": false
+   },
+   "metrics": {
+    "Mw": 7.895551661811423,
+    "peak_slip_m": 9.016080930000001,
+    "t95_s": 96.63322355792124,
+    "main_pulse_end_s": 101.48,
+    "objective": 0.174363971,
+    "avg_misfit": 0.15698277328325172,
+    "P_cc": 0.736493400658716,
+    "SH_cc": 0.8542460992869529,
+    "P_syn_over_obs": 0.7442046224049497,
+    "SH_syn_over_obs": 0.7177133510146849,
+    "syn_SH_over_P": 7.007167088918302,
+    "obs_SH_over_P": 8.404526204100014,
+    "edge_fractions": {
+     "strike_start_col": 0.0028328579443146775,
+     "strike_end_col": 0.0030081897121336763,
+     "down_dip_row": 0.08743219362017304,
+     "up_dip_row": 0.08463825550429253
+    },
+    "up_dip_row_counted": false,
+    "W26_triggered_edges": [],
+    "grid": "90x7 cells 5.82x4.24 km",
+    "strike": 357.9153409190945,
+    "dip": 43.31694108998629,
+    "max_vel": 3.125,
+    "centroid_depth_km": 11.258381337026048,
+    "solution_sha256": "ec7cd71127324419b3d9b814d2ce8408fd016e052252885ce291c354399acb45",
+    "n_P": 38,
+    "n_SH": 29,
+    "L_central80_km": 242.3,
+    "L_col20pct_km": 361.1,
+    "grid_length_km": 524.2
+   },
+   "fit_quality_gate_W63": true,
+   "W26_fires": false,
+   "W58_compact_extent": false
+  },
+  "EXP110_PU": {
+   "status": "completed",
+   "error": null,
+   "purpose": "EXP110 90x7 patched, unsplit (still NNXS-overflowed; same-GF reference for the split)",
+   "src": "<project>/handoff/three_layer_rupture_campaign_20261202/mandalay_bpff_expanded_110s_20261204/events/us7000pn9s/ff/runs_consumer_v2/NP2/B_seed-7",
+   "gt": "patched",
+   "mode": "replay",
+   "green_tele": "patched_installed_via_shared_cache",
+   "run_modelling_s": 956.9570343494415,
+   "recorded_input_check": {
+    "admission_inputs_compared": {
+     "Wavelets_surf_tele.txt": true,
+     "Wavelets_tele_body.txt": true,
+     "annealing.txt": true,
+     "annealing_prop.json": true,
+     "body_gf_completeness_gate.json": true,
+     "body_temporal_gate.json": true,
+     "body_temporal_gate.json.sha256": true,
+     "body_wave_weight.txt": true,
+     "body_wave_window_warnings.jsonl": true,
+     "channels_body.txt": true,
+     "channels_surf.txt": true,
+     "fault&rise_time.txt": true,
+     "ff_surface_geometry_qc.json": true,
+     "filter_tele.txt": true,
+     "filtro_tele.txt": true,
+     "instrumental_response.txt": true,
+     "model_space.json": true,
+     "model_space.txt": true,
+     "point_sources.txt": true,
+     "regularization_borders.txt": true,
+     "sampling_filter.json": true,
+     "segments_data.json": true,
+     "shear_model.txt": true,
+     "special_model_space.txt": true,
+     "special_regularization_borders.txt": true,
+     "surf_filter.txt": true,
+     "surf_temporal_gate.json": true,
+     "surf_temporal_gate.json.sha256": true,
+     "surf_waves.json": true,
+     "tele_waves.json": true,
+     "temporal_source_ledger.json": true,
+     "temporal_source_ledger.json.sha256": true,
+     "tensor_info.json": true,
+     "vel_model.txt": true,
+     "velmodel_data.json": true,
+     "waveforms_body.txt": true,
+     "waveforms_surf.txt": true,
+     "wavelets_body.txt": true,
+     "wavelets_surf.txt": true
+    },
+    "all_admission_inputs_identical": true,
+    "geometry_sha256_matches_RUN_STATUS": true,
+    "annealing_sha256_matches_RUN_STATUS": true
+   },
+   "solucion_identical_to_src": null,
+   "src_objective_avg_misfit": [
+    0.204758525,
+    0.18312307516185586
+   ],
+   "nnxs_plan": null,
+   "split_point_source_check": null,
+   "velocity_header": null,
+   "metrics": {
+    "Mw": 7.892631046046571,
+    "peak_slip_m": 8.5981665,
+    "t95_s": 96.87680428559679,
+    "main_pulse_end_s": 101.07000000000001,
+    "objective": 0.205929294,
+    "avg_misfit": 0.18403308474708727,
+    "P_cc": 0.666475478671587,
+    "SH_cc": 0.5775573609709386,
+    "P_syn_over_obs": 0.6679590732923033,
+    "SH_syn_over_obs": 0.5673170829752541,
+    "syn_SH_over_P": 4.622315291497452,
+    "obs_SH_over_P": 8.404526204100014,
+    "edge_fractions": {
+     "strike_start_col": 0.0019132575812296287,
+     "strike_end_col": 0.0022587807220368523,
+     "down_dip_row": 0.2137453904965471,
+     "up_dip_row": 0.044634799119518474
+    },
+    "up_dip_row_counted": false,
+    "W26_triggered_edges": [
+     "down_dip_row",
+     "down_dip_row"
+    ],
+    "grid": "90x7 cells 5.82x4.24 km",
+    "strike": 357.9153409190945,
+    "dip": 43.31694108998629,
+    "max_vel": 3.125,
+    "centroid_depth_km": 13.849065355119928,
+    "solution_sha256": "0eee1fc99d2df00c59737cb4f3293d163956fb936fef211846b2a43e2359a732",
+    "n_P": 38,
+    "n_SH": 29,
+    "L_central80_km": 270.5,
+    "L_col20pct_km": 355.3,
+    "grid_length_km": 524.2
+   },
+   "fit_quality_gate_W63": true,
+   "W26_fires": true,
+   "W58_compact_extent": false
+  },
+  "EXP90_CTRL": {
+   "status": "completed",
+   "error": null,
+   "purpose": "control EXP90 90x7 (B1 expanded grid): old binary, unsplit",
+   "src": "<project>/handoff/three_layer_rupture_campaign_20261202/mandalay_bpff_expanded_20261204/events/us7000pn9s/ff/runs_consumer_v2/NP2/B_seed-7",
+   "gt": "old",
+   "mode": "replay",
+   "green_tele": "<coseismic-agent-v6>/runtime/neic-finitefault/fortran_code/bin_inversion_gfortran_f95/green_tele.pre_shfix_20261205",
+   "run_modelling_s": 979.1484832763672,
+   "recorded_input_check": {
+    "admission_inputs_compared": {
+     "Wavelets_surf_tele.txt": true,
+     "Wavelets_tele_body.txt": true,
+     "annealing.txt": true,
+     "annealing_prop.json": true,
+     "body_gf_completeness_gate.json": true,
+     "body_temporal_gate.json": true,
+     "body_temporal_gate.json.sha256": true,
+     "body_wave_weight.txt": true,
+     "body_wave_window_warnings.jsonl": true,
+     "channels_body.txt": true,
+     "channels_surf.txt": true,
+     "fault&rise_time.txt": true,
+     "ff_surface_geometry_qc.json": true,
+     "filter_tele.txt": true,
+     "filtro_tele.txt": true,
+     "instrumental_response.txt": true,
+     "model_space.json": true,
+     "model_space.txt": true,
+     "point_sources.txt": true,
+     "regularization_borders.txt": true,
+     "sampling_filter.json": true,
+     "segments_data.json": true,
+     "shear_model.txt": true,
+     "special_model_space.txt": true,
+     "special_regularization_borders.txt": true,
+     "surf_filter.txt": true,
+     "surf_temporal_gate.json": true,
+     "surf_temporal_gate.json.sha256": true,
+     "surf_waves.json": true,
+     "tele_waves.json": true,
+     "temporal_source_ledger.json": true,
+     "temporal_source_ledger.json.sha256": true,
+     "tensor_info.json": true,
+     "vel_model.txt": true,
+     "velmodel_data.json": true,
+     "waveforms_body.txt": true,
+     "waveforms_surf.txt": true,
+     "wavelets_body.txt": true,
+     "wavelets_surf.txt": true
+    },
+    "all_admission_inputs_identical": true,
+    "geometry_sha256_matches_RUN_STATUS": true,
+    "annealing_sha256_matches_RUN_STATUS": true
+   },
+   "solucion_identical_to_src": true,
+   "src_objective_avg_misfit": [
+    0.199016869,
+    0.16815315733338493
+   ],
+   "nnxs_plan": null,
+   "split_point_source_check": null,
+   "velocity_header": null,
+   "metrics": {
+    "Mw": 7.898320410433208,
+    "peak_slip_m": 15.99340332,
+    "t95_s": 163.95015690151814,
+    "main_pulse_end_s": null,
+    "objective": 0.199016869,
+    "avg_misfit": 0.16815315733338493,
+    "P_cc": 0.7361833493954633,
+    "SH_cc": 0.6434688918735325,
+    "P_syn_over_obs": 0.7891341139575188,
+    "SH_syn_over_obs": 0.3903972742845709,
+    "syn_SH_over_P": 2.5506007609321575,
+    "obs_SH_over_P": 8.404526204100014,
+    "edge_fractions": {
+     "strike_start_col": 0.0008690050563852392,
+     "strike_end_col": 0.06131418048310517,
+     "down_dip_row": 0.24350697128268478,
+     "up_dip_row": 0.0457121085215229
+    },
+    "up_dip_row_counted": false,
+    "W26_triggered_edges": [
+     "down_dip_row"
+    ],
+    "grid": "90x7 cells 5.82x4.24 km",
+    "strike": 357.9153409190945,
+    "dip": 43.31694108998629,
+    "max_vel": 3.125,
+    "centroid_depth_km": 14.27189305757352,
+    "solution_sha256": "c3ec0624640304b562582cb722d48f98a467886e8a5705b3cedcd5d058c6e135",
+    "n_P": 38,
+    "n_SH": 29,
+    "L_central80_km": 284.3,
+    "L_col20pct_km": 238.8,
+    "grid_length_km": 524.2
+   },
+   "fit_quality_gate_W63": true,
+   "W26_fires": true,
+   "W58_compact_extent": false
+  },
+  "EXP90_PS": {
+   "status": "completed",
+   "error": null,
+   "purpose": "EXP90 90x7 patched, NNXS split 45+45 (hyp column 61 in chunk 2)",
+   "src": "<project>/handoff/three_layer_rupture_campaign_20261202/mandalay_bpff_expanded_20261204/events/us7000pn9s/ff/runs_consumer_v2/NP2/B_seed-7",
+   "gt": "patched",
+   "mode": "split",
+   "green_tele": "patched_installed_via_shared_cache",
+   "run_modelling_s": 913.8277094364166,
+   "recorded_input_check": {
+    "admission_inputs_compared": {
+     "Wavelets_surf_tele.txt": true,
+     "Wavelets_tele_body.txt": true,
+     "annealing.txt": true,
+     "annealing_prop.json": true,
+     "body_gf_completeness_gate.json": true,
+     "body_temporal_gate.json": true,
+     "body_temporal_gate.json.sha256": true,
+     "body_wave_weight.txt": true,
+     "body_wave_window_warnings.jsonl": true,
+     "channels_body.txt": true,
+     "channels_surf.txt": true,
+     "fault&rise_time.txt": true,
+     "ff_surface_geometry_qc.json": true,
+     "filter_tele.txt": true,
+     "filtro_tele.txt": true,
+     "instrumental_response.txt": true,
+     "model_space.json": true,
+     "model_space.txt": true,
+     "point_sources.txt": true,
+     "regularization_borders.txt": true,
+     "sampling_filter.json": true,
+     "segments_data.json": true,
+     "shear_model.txt": true,
+     "special_model_space.txt": true,
+     "special_regularization_borders.txt": true,
+     "surf_filter.txt": true,
+     "surf_temporal_gate.json": true,
+     "surf_temporal_gate.json.sha256": true,
+     "surf_waves.json": true,
+     "tele_waves.json": true,
+     "temporal_source_ledger.json": true,
+     "temporal_source_ledger.json.sha256": true,
+     "tensor_info.json": true,
+     "vel_model.txt": true,
+     "velmodel_data.json": true,
+     "waveforms_body.txt": true,
+     "waveforms_surf.txt": true,
+     "wavelets_body.txt": true,
+     "wavelets_surf.txt": true
+    },
+    "all_admission_inputs_identical": true,
+    "geometry_sha256_matches_RUN_STATUS": true,
+    "annealing_sha256_matches_RUN_STATUS": true
+   },
+   "solucion_identical_to_src": null,
+   "src_objective_avg_misfit": [
+    0.199016869,
+    0.16815315733338493
+   ],
+   "nnxs_plan": {
+    "schema": "coseismic.ff_nnxs_split.v1",
+    "reason": "green_tele NNXS=50",
+    "original_columns": 90,
+    "original_hyp_stk": 61,
+    "sizes": [
+     45,
+     45
+    ],
+    "offsets": [
+     0,
+     45
+    ],
+    "dip_subfaults": 7,
+    "hyp_in_first_chunk": false
+   },
+   "split_point_source_check": {
+    "max_position_diff_km": 0.12219439198364668,
+    "max_depth_diff_km": 3.552713678800501e-15,
+    "max_abs_diff_cols_4_to_7": [
+     1.1368683772161603e-13,
+     5.684341886080802e-14,
+     0.10384337900186047,
+     359.99061783096886
+    ],
+    "implied_max_timing_error_s": {
+     "P": 0.01,
+     "S": 0.018
+    }
+   },
+   "velocity_header": {
+    "vel_tokens_from_saved_file": [
+     "1.0",
+     "3.125"
+    ],
+    "differs_from_segments_data": false
+   },
+   "metrics": {
+    "Mw": 7.8985491501730785,
+    "peak_slip_m": 16.44687134,
+    "t95_s": 158.3890510130616,
+    "main_pulse_end_s": 94.09,
+    "objective": 0.172393173,
+    "avg_misfit": 0.15115081732395458,
+    "P_cc": 0.7862475953453703,
+    "SH_cc": 0.8503905563065834,
+    "P_syn_over_obs": 0.7364779882131255,
+    "SH_syn_over_obs": 0.6829087205519665,
+    "syn_SH_over_P": 6.6979123780276915,
+    "obs_SH_over_P": 8.404526204100014,
+    "edge_fractions": {
+     "strike_start_col": 0.0011922998419118635,
+     "strike_end_col": 0.018622403133863288,
+     "down_dip_row": 0.07616725901881075,
+     "up_dip_row": 0.11284576899033301
+    },
+    "up_dip_row_counted": false,
+    "W26_triggered_edges": [],
+    "grid": "90x7 cells 5.82x4.24 km",
+    "strike": 357.9153409190945,
+    "dip": 43.31694108998629,
+    "max_vel": 3.125,
+    "centroid_depth_km": 10.205998029145492,
+    "solution_sha256": "3487d592a6dcf6ad3d05d1e22628eca088334824ab750d255e366cbf95e4af64",
+    "n_P": 38,
+    "n_SH": 29,
+    "L_central80_km": 301.2,
+    "L_col20pct_km": 372.8,
+    "grid_length_km": 524.2
+   },
+   "fit_quality_gate_W63": true,
+   "W26_fires": false,
+   "W58_compact_extent": false
+  },
+  "EXP90_PU": {
+   "status": "completed",
+   "error": null,
+   "purpose": "EXP90 90x7 patched, unsplit (still NNXS-overflowed; same-GF reference for the split)",
+   "src": "<project>/handoff/three_layer_rupture_campaign_20261202/mandalay_bpff_expanded_20261204/events/us7000pn9s/ff/runs_consumer_v2/NP2/B_seed-7",
+   "gt": "patched",
+   "mode": "replay",
+   "green_tele": "patched_installed_via_shared_cache",
+   "run_modelling_s": 968.068971157074,
+   "recorded_input_check": {
+    "admission_inputs_compared": {
+     "Wavelets_surf_tele.txt": true,
+     "Wavelets_tele_body.txt": true,
+     "annealing.txt": true,
+     "annealing_prop.json": true,
+     "body_gf_completeness_gate.json": true,
+     "body_temporal_gate.json": true,
+     "body_temporal_gate.json.sha256": true,
+     "body_wave_weight.txt": true,
+     "body_wave_window_warnings.jsonl": true,
+     "channels_body.txt": true,
+     "channels_surf.txt": true,
+     "fault&rise_time.txt": true,
+     "ff_surface_geometry_qc.json": true,
+     "filter_tele.txt": true,
+     "filtro_tele.txt": true,
+     "instrumental_response.txt": true,
+     "model_space.json": true,
+     "model_space.txt": true,
+     "point_sources.txt": true,
+     "regularization_borders.txt": true,
+     "sampling_filter.json": true,
+     "segments_data.json": true,
+     "shear_model.txt": true,
+     "special_model_space.txt": true,
+     "special_regularization_borders.txt": true,
+     "surf_filter.txt": true,
+     "surf_temporal_gate.json": true,
+     "surf_temporal_gate.json.sha256": true,
+     "surf_waves.json": true,
+     "tele_waves.json": true,
+     "temporal_source_ledger.json": true,
+     "temporal_source_ledger.json.sha256": true,
+     "tensor_info.json": true,
+     "vel_model.txt": true,
+     "velmodel_data.json": true,
+     "waveforms_body.txt": true,
+     "waveforms_surf.txt": true,
+     "wavelets_body.txt": true,
+     "wavelets_surf.txt": true
+    },
+    "all_admission_inputs_identical": true,
+    "geometry_sha256_matches_RUN_STATUS": true,
+    "annealing_sha256_matches_RUN_STATUS": true
+   },
+   "solucion_identical_to_src": null,
+   "src_objective_avg_misfit": [
+    0.199016869,
+    0.16815315733338493
+   ],
+   "nnxs_plan": null,
+   "split_point_source_check": null,
+   "velocity_header": null,
+   "metrics": {
+    "Mw": 7.898470666660639,
+    "peak_slip_m": 13.66659058,
+    "t95_s": 163.6077743344305,
+    "main_pulse_end_s": null,
+    "objective": 0.19637391,
+    "avg_misfit": 0.16962535459889966,
+    "P_cc": 0.7373703465673357,
+    "SH_cc": 0.6958625801593039,
+    "P_syn_over_obs": 0.6820814204742814,
+    "SH_syn_over_obs": 0.5606392874467626,
+    "syn_SH_over_P": 4.7642187814533425,
+    "obs_SH_over_P": 8.404526204100014,
+    "edge_fractions": {
+     "strike_start_col": 0.0009524282132878043,
+     "strike_end_col": 0.055170716260045195,
+     "down_dip_row": 0.2549259669631981,
+     "up_dip_row": 0.051466321466070775
+    },
+    "up_dip_row_counted": false,
+    "W26_triggered_edges": [
+     "down_dip_row"
+    ],
+    "grid": "90x7 cells 5.82x4.24 km",
+    "strike": 357.9153409190945,
+    "dip": 43.31694108998629,
+    "max_vel": 3.125,
+    "centroid_depth_km": 14.238639589062187,
+    "solution_sha256": "5dddb46752fc3b3dbc85423e7a70ae9f768ed68469856a76666caa36e284fdef",
+    "n_P": 38,
+    "n_SH": 29,
+    "L_central80_km": 277.3,
+    "L_col20pct_km": 262.1,
+    "grid_length_km": 524.2
+   },
+   "fit_quality_gate_W63": true,
+   "W26_fires": true,
+   "W58_compact_extent": false
+  },
+  "PB_NP1": {
+   "status": "completed",
+   "error": null,
+   "purpose": "green_tele recheck: published A pair 35x7, 3.125 km/s, seed -7, patched binary, identical inputs",
+   "src": "<project>/handoff/three_layer_rupture_campaign_20261202/ff_work/round01_managed_v2/events/us7000pn9s/ff/runs_consumer_v2/NP1/B_seed-7",
+   "gt": "patched",
+   "mode": "replay",
+   "green_tele": "patched_installed_via_shared_cache",
+   "run_modelling_s": 458.9141495227814,
+   "recorded_input_check": {
+    "admission_inputs_compared": {
+     "Wavelets_surf_tele.txt": true,
+     "Wavelets_tele_body.txt": true,
+     "annealing.txt": true,
+     "annealing_prop.json": true,
+     "body_gf_completeness_gate.json": true,
+     "body_temporal_gate.json": true,
+     "body_temporal_gate.json.sha256": true,
+     "body_wave_weight.txt": true,
+     "body_wave_window_warnings.jsonl": true,
+     "channels_body.txt": true,
+     "channels_surf.txt": true,
+     "fault&rise_time.txt": true,
+     "ff_surface_geometry_qc.json": true,
+     "filter_tele.txt": true,
+     "filtro_tele.txt": true,
+     "instrumental_response.txt": true,
+     "model_space.json": true,
+     "model_space.txt": true,
+     "point_sources.txt": true,
+     "regularization_borders.txt": true,
+     "sampling_filter.json": true,
+     "segments_data.json": true,
+     "shear_model.txt": true,
+     "special_model_space.txt": true,
+     "special_regularization_borders.txt": true,
+     "surf_filter.txt": true,
+     "surf_temporal_gate.json": true,
+     "surf_temporal_gate.json.sha256": true,
+     "surf_waves.json": true,
+     "tele_waves.json": true,
+     "temporal_source_ledger.json": true,
+     "temporal_source_ledger.json.sha256": true,
+     "tensor_info.json": true,
+     "vel_model.txt": true,
+     "velmodel_data.json": true,
+     "waveforms_body.txt": true,
+     "waveforms_surf.txt": true,
+     "wavelets_body.txt": true,
+     "wavelets_surf.txt": true
+    },
+    "all_admission_inputs_identical": true,
+    "geometry_sha256_matches_RUN_STATUS": true,
+    "annealing_sha256_matches_RUN_STATUS": true
+   },
+   "solucion_identical_to_src": null,
+   "src_objective_avg_misfit": [
+    0.19161503,
+    0.17689738135686012
+   ],
+   "nnxs_plan": null,
+   "split_point_source_check": null,
+   "velocity_header": null,
+   "metrics": {
+    "Mw": 7.8896994667893345,
+    "peak_slip_m": 11.06578125,
+    "t95_s": 85.08582152526226,
+    "main_pulse_end_s": 92.28,
+    "objective": 0.192080334,
+    "avg_misfit": 0.17812740259209653,
+    "P_cc": 0.7231268007590618,
+    "SH_cc": 0.8214378901906535,
+    "P_syn_over_obs": 0.7220795027981965,
+    "SH_syn_over_obs": 0.6591125263754196,
+    "syn_SH_over_P": 7.712971310980686,
+    "obs_SH_over_P": 8.404526204100014,
+    "edge_fractions": {
+     "strike_start_col": 0.038673341075993635,
+     "strike_end_col": 0.023174233706040836,
+     "down_dip_row": 0.07352123396352854,
+     "up_dip_row": 0.10914151775180442
+    },
+    "up_dip_row_counted": false,
+    "W26_triggered_edges": [],
+    "grid": "35x7 cells 5.82x4.24 km",
+    "strike": 267.3489409620558,
+    "dip": 89.46595956597234,
+    "max_vel": 3.125,
+    "centroid_depth_km": 15.834758846530397,
+    "solution_sha256": "c6c9bebd2c2daa17cf3cf0f05fb2691a18746917682b7812b5009759f39cb14e",
+    "n_P": 38,
+    "n_SH": 29,
+    "L_central80_km": 178.8,
+    "L_col20pct_km": 203.9,
+    "grid_length_km": 203.9
+   },
+   "fit_quality_gate_W63": true,
+   "W26_fires": false,
+   "W58_compact_extent": false
+  },
+  "PB_NP2": {
+   "status": "completed",
+   "error": null,
+   "purpose": "green_tele recheck: published A pair 35x7, 3.125 km/s, seed -7, patched binary, identical inputs",
+   "src": "<project>/handoff/three_layer_rupture_campaign_20261202/ff_work/round01_managed_v2/events/us7000pn9s/ff/runs_consumer_v2/NP2/B_seed-7",
+   "gt": "patched",
+   "mode": "replay",
+   "green_tele": "patched_installed_via_shared_cache",
+   "run_modelling_s": 451.9529116153717,
+   "recorded_input_check": {
+    "admission_inputs_compared": {
+     "Wavelets_surf_tele.txt": true,
+     "Wavelets_tele_body.txt": true,
+     "annealing.txt": true,
+     "annealing_prop.json": true,
+     "body_gf_completeness_gate.json": true,
+     "body_temporal_gate.json": true,
+     "body_temporal_gate.json.sha256": true,
+     "body_wave_weight.txt": true,
+     "body_wave_window_warnings.jsonl": true,
+     "channels_body.txt": true,
+     "channels_surf.txt": true,
+     "fault&rise_time.txt": true,
+     "ff_surface_geometry_qc.json": true,
+     "filter_tele.txt": true,
+     "filtro_tele.txt": true,
+     "instrumental_response.txt": true,
+     "model_space.json": true,
+     "model_space.txt": true,
+     "point_sources.txt": true,
+     "regularization_borders.txt": true,
+     "sampling_filter.json": true,
+     "segments_data.json": true,
+     "shear_model.txt": true,
+     "special_model_space.txt": true,
+     "special_regularization_borders.txt": true,
+     "surf_filter.txt": true,
+     "surf_temporal_gate.json": true,
+     "surf_temporal_gate.json.sha256": true,
+     "surf_waves.json": true,
+     "tele_waves.json": true,
+     "temporal_source_ledger.json": true,
+     "temporal_source_ledger.json.sha256": true,
+     "tensor_info.json": true,
+     "vel_model.txt": true,
+     "velmodel_data.json": true,
+     "waveforms_body.txt": true,
+     "waveforms_surf.txt": true,
+     "wavelets_body.txt": true,
+     "wavelets_surf.txt": true
+    },
+    "all_admission_inputs_identical": true,
+    "geometry_sha256_matches_RUN_STATUS": true,
+    "annealing_sha256_matches_RUN_STATUS": true
+   },
+   "solucion_identical_to_src": null,
+   "src_objective_avg_misfit": [
+    0.184654087,
+    0.1656690903115299
+   ],
+   "nnxs_plan": null,
+   "split_point_source_check": null,
+   "velocity_header": null,
+   "metrics": {
+    "Mw": 7.8894157804976155,
+    "peak_slip_m": 18.16272095,
+    "t95_s": 90.62408005861221,
+    "main_pulse_end_s": null,
+    "objective": 0.181587666,
+    "avg_misfit": 0.16422451097106983,
+    "P_cc": 0.8137671371158831,
+    "SH_cc": 0.8241507752138663,
+    "P_syn_over_obs": 0.7174421176733019,
+    "SH_syn_over_obs": 0.7134746360861601,
+    "syn_SH_over_P": 7.419540279456102,
+    "obs_SH_over_P": 8.404526204100014,
+    "edge_fractions": {
+     "strike_start_col": 0.040623238944765515,
+     "strike_end_col": 0.010386060092432745,
+     "down_dip_row": 0.06235147700855027,
+     "up_dip_row": 0.0714020955089343
+    },
+    "up_dip_row_counted": false,
+    "W26_triggered_edges": [],
+    "grid": "35x7 cells 5.82x4.24 km",
+    "strike": 357.9153409190945,
+    "dip": 43.31694108998629,
+    "max_vel": 3.125,
+    "centroid_depth_km": 10.747901613302586,
+    "solution_sha256": "3719f30e8f63d309c9949653a2f2aab0a95266e95f148b8fd588979f0000d98e",
+    "n_P": 38,
+    "n_SH": 29,
+    "L_central80_km": 135.2,
+    "L_col20pct_km": 151.4,
+    "grid_length_km": 203.9
+   },
+   "fit_quality_gate_W63": true,
+   "W26_fires": false,
+   "W58_compact_extent": false
+  },
+  "PC_CTRL_NP1": {
+   "status": "completed",
+   "error": null,
+   "purpose": "control 2026-10-15 plane correction NP1 51x5: old binary unsplit",
+   "src": "<coseismic-agent-v6>/runs/20261015T205637Z_us7000pn9s_ff_plane_correction/events/us7000pn9s/ff/artifacts/NP1",
+   "gt": "old",
+   "mode": "replay",
+   "green_tele": "<coseismic-agent-v6>/runtime/neic-finitefault/fortran_code/bin_inversion_gfortran_f95/green_tele.pre_shfix_20261205",
+   "run_modelling_s": 353.9169387817383,
+   "recorded_input_check": {
+    "admission_manifest": "absent (pre-campaign run); inputs compared with the saved run folder only"
+   },
+   "solucion_identical_to_src": true,
+   "src_objective_avg_misfit": [
+    0.174258277,
+    0.16794208213535203
+   ],
+   "nnxs_plan": null,
+   "split_point_source_check": null,
+   "velocity_header": null,
+   "metrics": {
+    "Mw": 7.675003635288264,
+    "peak_slip_m": 4.50375305,
+    "t95_s": 152.16144033966873,
+    "main_pulse_end_s": 96.14,
+    "objective": 0.174258277,
+    "avg_misfit": 0.16794208213535203,
+    "P_cc": 0.5141205510309361,
+    "SH_cc": 0.592248320747846,
+    "P_syn_over_obs": 0.35782511074745815,
+    "SH_syn_over_obs": 0.21453843528005676,
+    "syn_SH_over_P": 5.012054221697692,
+    "obs_SH_over_P": 6.874417403658452,
+    "edge_fractions": {
+     "strike_start_col": 0.031295177245957026,
+     "strike_end_col": 0.0046547683414824475,
+     "down_dip_row": 0.10465755949431949,
+     "up_dip_row": 0.19582397900820203
+    },
+    "up_dip_row_counted": true,
+    "W26_triggered_edges": [
+     "down_dip_row",
+     "up_dip_row"
+    ],
+    "grid": "51x5 cells 10.00x5.00 km",
+    "strike": 263.5505197950265,
+    "dip": 78.94693111349466,
+    "max_vel": 3.125,
+    "centroid_depth_km": 16.815191327112785,
+    "solution_sha256": "9a50f7cb6c28e6cfe712bee3d43476445e051b0ddf6e3ce1343571b380f05bd3",
+    "n_P": 38,
+    "n_SH": 29,
+    "L_central80_km": 338.6,
+    "L_col20pct_km": 460.0,
+    "grid_length_km": 510.0
+   },
+   "fit_quality_gate_W63": true,
+   "W26_fires": true,
+   "W58_compact_extent": false
+  },
+  "PC_PS_NP1": {
+   "status": "completed",
+   "error": null,
+   "purpose": "plane correction NP1 51x5 patched NNXS split",
+   "src": "<coseismic-agent-v6>/runs/20261015T205637Z_us7000pn9s_ff_plane_correction/events/us7000pn9s/ff/artifacts/NP1",
+   "gt": "patched",
+   "mode": "split",
+   "green_tele": "patched_installed_via_shared_cache",
+   "run_modelling_s": 318.5204863548279,
+   "recorded_input_check": {
+    "admission_manifest": "absent (pre-campaign run); inputs compared with the saved run folder only"
+   },
+   "solucion_identical_to_src": null,
+   "src_objective_avg_misfit": [
+    0.174258277,
+    0.16794208213535203
+   ],
+   "nnxs_plan": {
+    "schema": "coseismic.ff_nnxs_split.v1",
+    "reason": "green_tele NNXS=50",
+    "original_columns": 51,
+    "original_hyp_stk": 11,
+    "sizes": [
+     26,
+     25
+    ],
+    "offsets": [
+     0,
+     26
+    ],
+    "dip_subfaults": 5,
+    "hyp_in_first_chunk": true
+   },
+   "split_point_source_check": {
+    "max_position_diff_km": 0.28118709353964394,
+    "max_depth_diff_km": 0.0,
+    "max_abs_diff_cols_4_to_7": [
+     1.1368683772161603e-13,
+     5.684341886080802e-14,
+     0.2805159563610573,
+     0.005011237996086493
+    ],
+    "implied_max_timing_error_s": {
+     "P": 0.022,
+     "S": 0.042
+    }
+   },
+   "velocity_header": {
+    "vel_tokens_from_saved_file": [
+     "1.0",
+     "3.125"
+    ],
+    "differs_from_segments_data": false
+   },
+   "metrics": {
+    "Mw": 7.674883865930813,
+    "peak_slip_m": 4.76740814,
+    "t95_s": 150.0529714755419,
+    "main_pulse_end_s": 95.74000000000001,
+    "objective": 0.173317865,
+    "avg_misfit": 0.16669317308297654,
+    "P_cc": 0.4984992528339184,
+    "SH_cc": 0.6047239896180986,
+    "P_syn_over_obs": 0.33471030797963575,
+    "SH_syn_over_obs": 0.3574504499985255,
+    "syn_SH_over_P": 8.622244521017972,
+    "obs_SH_over_P": 6.874417403658452,
+    "edge_fractions": {
+     "strike_start_col": 0.0373108438352102,
+     "strike_end_col": 0.0022366768665209886,
+     "down_dip_row": 0.10100030376179922,
+     "up_dip_row": 0.1978457772973533
+    },
+    "up_dip_row_counted": true,
+    "W26_triggered_edges": [
+     "down_dip_row",
+     "up_dip_row"
+    ],
+    "grid": "51x5 cells 10.00x5.00 km",
+    "strike": 263.5505197950265,
+    "dip": 78.94693111349466,
+    "max_vel": 3.125,
+    "centroid_depth_km": 16.91462886515112,
+    "solution_sha256": "656d1d248b69882ad691dd7a626db7de5941984831a52472028e392f6cbc0d07",
+    "n_P": 38,
+    "n_SH": 29,
+    "L_central80_km": 318.3,
+    "L_col20pct_km": 470.0,
+    "grid_length_km": 510.0
+   },
+   "fit_quality_gate_W63": false,
+   "W26_fires": false,
+   "W58_compact_extent": false
+  },
+  "PC_PS_NP2": {
+   "status": "completed",
+   "error": null,
+   "purpose": "plane correction NP2 51x5 patched NNXS split",
+   "src": "<coseismic-agent-v6>/runs/20261015T205637Z_us7000pn9s_ff_plane_correction/events/us7000pn9s/ff/artifacts/NP2",
+   "gt": "patched",
+   "mode": "split",
+   "green_tele": "patched_installed_via_shared_cache",
+   "run_modelling_s": 321.7047951221466,
+   "recorded_input_check": {
+    "admission_manifest": "absent (pre-campaign run); inputs compared with the saved run folder only"
+   },
+   "solucion_identical_to_src": null,
+   "src_objective_avg_misfit": [
+    0.170257747,
+    0.16494508047530096
+   ],
+   "nnxs_plan": {
+    "schema": "coseismic.ff_nnxs_split.v1",
+    "reason": "green_tele NNXS=50",
+    "original_columns": 51,
+    "original_hyp_stk": 11,
+    "sizes": [
+     26,
+     25
+    ],
+    "offsets": [
+     0,
+     26
+    ],
+    "dip_subfaults": 5,
+    "hyp_in_first_chunk": true
+   },
+   "split_point_source_check": {
+    "max_position_diff_km": 0.27054427331434916,
+    "max_depth_diff_km": 3.552713678800501e-15,
+    "max_abs_diff_cols_4_to_7": [
+     1.1368683772161603e-13,
+     5.684341886080802e-14,
+     0.03244030760413352,
+     0.03905872206937033
+    ],
+    "implied_max_timing_error_s": {
+     "P": 0.022,
+     "S": 0.041
+    }
+   },
+   "velocity_header": {
+    "vel_tokens_from_saved_file": [
+     "1.0",
+     "3.125"
+    ],
+    "differs_from_segments_data": false
+   },
+   "metrics": {
+    "Mw": 7.674840093500586,
+    "peak_slip_m": 5.346655879999999,
+    "t95_s": 92.56698267062562,
+    "main_pulse_end_s": 83.61,
+    "objective": 0.169396609,
+    "avg_misfit": 0.16441432273753745,
+    "P_cc": 0.3365565109772538,
+    "SH_cc": 0.4990615779814273,
+    "P_syn_over_obs": 0.24854474465519827,
+    "SH_syn_over_obs": 0.3657690328311615,
+    "syn_SH_over_P": 12.78551483506302,
+    "obs_SH_over_P": 6.874417403658452,
+    "edge_fractions": {
+     "strike_start_col": 0.006702399270867921,
+     "strike_end_col": 0.0015816945112497882,
+     "down_dip_row": 0.0708645397518761,
+     "up_dip_row": 0.18718060084009203
+    },
+    "up_dip_row_counted": true,
+    "W26_triggered_edges": [
+     "up_dip_row"
+    ],
+    "grid": "51x5 cells 10.00x5.00 km",
+    "strike": 173.31034170592088,
+    "dip": 88.77066431873563,
+    "max_vel": 3.125,
+    "centroid_depth_km": 16.752678059816247,
+    "solution_sha256": "c6b42a1bdb5d7514946e354d485cc2876a57b5febb18a0993da7aa7e30ea8277",
+    "n_P": 38,
+    "n_SH": 29,
+    "L_central80_km": 168.0,
+    "L_col20pct_km": 180.0,
+    "grid_length_km": 510.0
+   },
+   "fit_quality_gate_W63": false,
+   "W26_fires": false,
+   "W58_compact_extent": false
+  },
+  "PC_PU_NP1": {
+   "status": "completed",
+   "error": null,
+   "purpose": "plane correction NP1 51x5 patched unsplit (same-GF reference)",
+   "src": "<coseismic-agent-v6>/runs/20261015T205637Z_us7000pn9s_ff_plane_correction/events/us7000pn9s/ff/artifacts/NP1",
+   "gt": "patched",
+   "mode": "replay",
+   "green_tele": "patched_installed_via_shared_cache",
+   "run_modelling_s": 356.2170994281769,
+   "recorded_input_check": {
+    "admission_manifest": "absent (pre-campaign run); inputs compared with the saved run folder only"
+   },
+   "solucion_identical_to_src": null,
+   "src_objective_avg_misfit": [
+    0.174258277,
+    0.16794208213535203
+   ],
+   "nnxs_plan": null,
+   "split_point_source_check": null,
+   "velocity_header": null,
+   "metrics": {
+    "Mw": 7.674641064684243,
+    "peak_slip_m": 5.56877258,
+    "t95_s": 149.7781222277046,
+    "main_pulse_end_s": 96.55,
+    "objective": 0.172694862,
+    "avg_misfit": 0.16660904321678904,
+    "P_cc": 0.505234341848696,
+    "SH_cc": 0.6018728464704172,
+    "P_syn_over_obs": 0.32280160328435803,
+    "SH_syn_over_obs": 0.3465513559784629,
+    "syn_SH_over_P": 8.755945597472312,
+    "obs_SH_over_P": 6.874417403658452,
+    "edge_fractions": {
+     "strike_start_col": 0.03571052319666748,
+     "strike_end_col": 0.005225593399995882,
+     "down_dip_row": 0.09695549732421672,
+     "up_dip_row": 0.18795685122174222
+    },
+    "up_dip_row_counted": true,
+    "W26_triggered_edges": [
+     "up_dip_row"
+    ],
+    "grid": "51x5 cells 10.00x5.00 km",
+    "strike": 263.5505197950265,
+    "dip": 78.94693111349466,
+    "max_vel": 3.125,
+    "centroid_depth_km": 16.860696699084215,
+    "solution_sha256": "e80f4c725118713288f4a0f3abf24c6ac1f0b06283c5a4f8ee5e402b564e15d5",
+    "n_P": 38,
+    "n_SH": 29,
+    "L_central80_km": 305.4,
+    "L_col20pct_km": 290.0,
+    "grid_length_km": 510.0
+   },
+   "fit_quality_gate_W63": true,
+   "W26_fires": true,
+   "W58_compact_extent": false
+  },
+  "PC_PU_NP2": {
+   "status": "completed",
+   "error": null,
+   "purpose": "plane correction NP2 51x5 patched unsplit (same-GF reference)",
+   "src": "<coseismic-agent-v6>/runs/20261015T205637Z_us7000pn9s_ff_plane_correction/events/us7000pn9s/ff/artifacts/NP2",
+   "gt": "patched",
+   "mode": "replay",
+   "green_tele": "patched_installed_via_shared_cache",
+   "run_modelling_s": 348.493444442749,
+   "recorded_input_check": {
+    "admission_manifest": "absent (pre-campaign run); inputs compared with the saved run folder only"
+   },
+   "solucion_identical_to_src": null,
+   "src_objective_avg_misfit": [
+    0.170257747,
+    0.16494508047530096
+   ],
+   "nnxs_plan": null,
+   "split_point_source_check": null,
+   "velocity_header": null,
+   "metrics": {
+    "Mw": 7.675993676959191,
+    "peak_slip_m": 5.054665529999999,
+    "t95_s": 89.34299449018486,
+    "main_pulse_end_s": 87.73,
+    "objective": 0.169805512,
+    "avg_misfit": 0.16475775838518936,
+    "P_cc": 0.3346104935419011,
+    "SH_cc": 0.51366382936127,
+    "P_syn_over_obs": 0.25030340349324826,
+    "SH_syn_over_obs": 0.3577205519432436,
+    "syn_SH_over_P": 12.329052807468518,
+    "obs_SH_over_P": 6.874417403658452,
+    "edge_fractions": {
+     "strike_start_col": 0.0079065017575158,
+     "strike_end_col": 0.0020939848860578297,
+     "down_dip_row": 0.12152794348424659,
+     "up_dip_row": 0.1497326805306654
+    },
+    "up_dip_row_counted": true,
+    "W26_triggered_edges": [
+     "down_dip_row",
+     "up_dip_row"
+    ],
+    "grid": "51x5 cells 10.00x5.00 km",
+    "strike": 173.31034170592088,
+    "dip": 88.77066431873563,
+    "max_vel": 3.125,
+    "centroid_depth_km": 18.011499967785838,
+    "solution_sha256": "2f6666d82020e24e97f83975daed2ed00e307997de7e81b2862d199fbcc7a721",
+    "n_P": 38,
+    "n_SH": 29,
+    "L_central80_km": 177.7,
+    "L_col20pct_km": 190.0,
+    "grid_length_km": 510.0
+   },
+   "fit_quality_gate_W63": false,
+   "W26_fires": false,
+   "W58_compact_extent": false
+  },
+  "RG_NP1_gcmt85": {
+   "status": "completed",
+   "error": null,
+   "purpose": "W47 reference geometry: Global CMT M202503280620A plane 85/85/30 paired with ZR NP1 267.3/89.5; geometry-only change, patched GF, 3.125 km/s",
+   "src": "<project>/handoff/three_layer_rupture_campaign_20261202/ff_work/round01_managed_v2/events/us7000pn9s/ff/runs_consumer_v2/NP1/B_seed-7",
+   "gt": "patched",
+   "mode": "replay",
+   "green_tele": "patched_installed_via_shared_cache",
+   "run_modelling_s": 404.5203742980957,
+   "recorded_input_check": {
+    "admission_inputs_compared": {
+     "Wavelets_surf_tele.txt": true,
+     "Wavelets_tele_body.txt": true,
+     "annealing.txt": true,
+     "annealing_prop.json": true,
+     "body_gf_completeness_gate.json": true,
+     "body_temporal_gate.json": true,
+     "body_temporal_gate.json.sha256": true,
+     "body_wave_weight.txt": true,
+     "body_wave_window_warnings.jsonl": true,
+     "channels_body.txt": true,
+     "channels_surf.txt": true,
+     "fault&rise_time.txt": true,
+     "ff_surface_geometry_qc.json": true,
+     "filter_tele.txt": true,
+     "filtro_tele.txt": true,
+     "instrumental_response.txt": true,
+     "model_space.json": true,
+     "model_space.txt": true,
+     "point_sources.txt": true,
+     "regularization_borders.txt": true,
+     "sampling_filter.json": true,
+     "segments_data.json": true,
+     "shear_model.txt": true,
+     "special_model_space.txt": true,
+     "special_regularization_borders.txt": true,
+     "surf_filter.txt": true,
+     "surf_temporal_gate.json": true,
+     "surf_temporal_gate.json.sha256": true,
+     "surf_waves.json": true,
+     "tele_waves.json": true,
+     "temporal_source_ledger.json": true,
+     "temporal_source_ledger.json.sha256": true,
+     "tensor_info.json": true,
+     "vel_model.txt": true,
+     "velmodel_data.json": true,
+     "waveforms_body.txt": true,
+     "waveforms_surf.txt": true,
+     "wavelets_body.txt": true,
+     "wavelets_surf.txt": true
+    },
+    "not_in_admission_manifest": [
+     "NET_MOMENT_TENSOR.json"
+    ],
+    "admission_files_not_copied": [
+     "PRIVATE_STRUCTURAL_SOURCE_GATE.json",
+     "RUN_STATUS.json",
+     "arm_prepare.json",
+     "channel",
+     "fault&r",
+     "filtro_",
+     "instrum",
+     "point_s",
+     "vel_mod",
+     "wavefor"
+    ],
+    "geometry_sha256_matches_RUN_STATUS": true,
+    "annealing_sha256_matches_RUN_STATUS": true,
+    "all_admission_inputs_identical": true
+   },
+   "solucion_identical_to_src": false,
+   "src_objective_avg_misfit": [
+    0.19161503,
+    0.17689738135686012
+   ],
+   "nnxs_plan": null,
+   "split_point_source_check": null,
+   "velocity_header": null,
+   "metrics": {
+    "Mw": 7.887944736737941,
+    "peak_slip_m": 10.413911129999999,
+    "t95_s": 89.38539883181322,
+    "main_pulse_end_s": null,
+    "objective": 0.199950695,
+    "avg_misfit": 0.18682849221701742,
+    "P_cc": 0.7655654698581517,
+    "SH_cc": 0.8023231998244437,
+    "P_syn_over_obs": 0.6982572425375146,
+    "SH_syn_over_obs": 0.696449096197053,
+    "syn_SH_over_P": 9.024566755295169,
+    "obs_SH_over_P": 8.404526204100014,
+    "edge_fractions": {
+     "strike_start_col": 0.029169209653915992,
+     "strike_end_col": 0.013222806713869705,
+     "down_dip_row": 0.1091007895636343,
+     "up_dip_row": 0.08114518668064853
+    },
+    "up_dip_row_counted": false,
+    "W26_triggered_edges": [
+     "down_dip_row"
+    ],
+    "grid": "35x7 cells 5.82x4.24 km",
+    "strike": 85,
+    "dip": 85,
+    "max_vel": 3.125,
+    "centroid_depth_km": 17.43300167841251,
+    "solution_sha256": "9e609c1a355ab29b91e052756332bd410293523b125b7cd9fa41c7e5103c2954",
+    "n_P": 38,
+    "n_SH": 29,
+    "L_central80_km": 166.8,
+    "L_col20pct_km": 203.9,
+    "grid_length_km": 203.9
+   },
+   "fit_quality_gate_W63": true,
+   "W26_fires": true,
+   "W58_compact_extent": false
+  },
+  "RG_NP2_gcmt353": {
+   "status": "completed",
+   "error": null,
+   "purpose": "W47 reference geometry (B layer, diagnostic): Global CMT M202503280620A (mar25.ndk / M202503280620A.ndk) plane 353/60/175 paired by geometry with ZR NP2 357.9/43.3; ZR tensor, M0 prior, hypocentre, data unchanged; patched GF; 3.125 km/s",
+   "src": "<project>/handoff/three_layer_rupture_campaign_20261202/ff_work/round01_managed_v2/events/us7000pn9s/ff/runs_consumer_v2/NP2/B_seed-7",
+   "gt": "patched",
+   "mode": "replay",
+   "green_tele": "patched_installed_via_shared_cache",
+   "run_modelling_s": 423.32875967025757,
+   "recorded_input_check": {
+    "admission_inputs_compared": {
+     "Wavelets_surf_tele.txt": true,
+     "Wavelets_tele_body.txt": true,
+     "annealing.txt": true,
+     "annealing_prop.json": true,
+     "body_gf_completeness_gate.json": true,
+     "body_temporal_gate.json": true,
+     "body_temporal_gate.json.sha256": true,
+     "body_wave_weight.txt": true,
+     "body_wave_window_warnings.jsonl": true,
+     "channels_body.txt": true,
+     "channels_surf.txt": true,
+     "fault&rise_time.txt": true,
+     "ff_surface_geometry_qc.json": true,
+     "filter_tele.txt": true,
+     "filtro_tele.txt": true,
+     "instrumental_response.txt": true,
+     "model_space.json": true,
+     "model_space.txt": true,
+     "point_sources.txt": true,
+     "regularization_borders.txt": true,
+     "sampling_filter.json": true,
+     "segments_data.json": true,
+     "shear_model.txt": true,
+     "special_model_space.txt": true,
+     "special_regularization_borders.txt": true,
+     "surf_filter.txt": true,
+     "surf_temporal_gate.json": true,
+     "surf_temporal_gate.json.sha256": true,
+     "surf_waves.json": true,
+     "tele_waves.json": true,
+     "temporal_source_ledger.json": true,
+     "temporal_source_ledger.json.sha256": true,
+     "tensor_info.json": true,
+     "vel_model.txt": true,
+     "velmodel_data.json": true,
+     "waveforms_body.txt": true,
+     "waveforms_surf.txt": true,
+     "wavelets_body.txt": true,
+     "wavelets_surf.txt": true
+    },
+    "not_in_admission_manifest": [
+     "NET_MOMENT_TENSOR.json"
+    ],
+    "admission_files_not_copied": [
+     "PRIVATE_STRUCTURAL_SOURCE_GATE.json",
+     "RUN_STATUS.json",
+     "arm_prepare.json",
+     "channel",
+     "fault&r",
+     "filtro_",
+     "instrum",
+     "point_s",
+     "vel_mod",
+     "wavefor"
+    ],
+    "geometry_sha256_matches_RUN_STATUS": true,
+    "annealing_sha256_matches_RUN_STATUS": true,
+    "all_admission_inputs_identical": true
+   },
+   "solucion_identical_to_src": false,
+   "src_objective_avg_misfit": [
+    0.184654087,
+    0.1656690903115299
+   ],
+   "nnxs_plan": null,
+   "split_point_source_check": null,
+   "velocity_header": null,
+   "metrics": {
+    "Mw": 7.887759494127868,
+    "peak_slip_m": 13.62336548,
+    "t95_s": 90.2862652223863,
+    "main_pulse_end_s": null,
+    "objective": 0.182624489,
+    "avg_misfit": 0.16810512323050417,
+    "P_cc": 0.8186812239887229,
+    "SH_cc": 0.83099356638032,
+    "P_syn_over_obs": 0.7293431442579059,
+    "SH_syn_over_obs": 0.7018476241250154,
+    "syn_SH_over_P": 8.541787471295233,
+    "obs_SH_over_P": 8.404526204100014,
+    "edge_fractions": {
+     "strike_start_col": 0.03933688247770395,
+     "strike_end_col": 0.0029383774516157516,
+     "down_dip_row": 0.08907838376680431,
+     "up_dip_row": 0.04898786757522588
+    },
+    "up_dip_row_counted": false,
+    "W26_triggered_edges": [],
+    "grid": "35x7 cells 5.82x4.24 km",
+    "strike": 353,
+    "dip": 60,
+    "max_vel": 3.125,
+    "centroid_depth_km": 12.376272011521388,
+    "solution_sha256": "e7ce44371fdc36cd6909fd20aa302fda1bf5f11e99977b13938b7dd378d44d5a",
+    "n_P": 38,
+    "n_SH": 29,
+    "L_central80_km": 139.2,
+    "L_col20pct_km": 186.4,
+    "grid_length_km": 203.9
+   },
+   "fit_quality_gate_W63": true,
+   "W26_fires": false,
+   "W58_compact_extent": false
+  },
+  "V3F_CTRL": {
+   "status": "completed",
+   "error": null,
+   "purpose": "control V3F 53x6 seed -7 (S1F byte-identical inputs and Solucion): old binary unsplit",
+   "src": "<coseismic-agent-v6>/runs/20261128T081213Z_m75_32_remote_prefetch/benchmark/us7000pn9s/modeA_v0p3final/runs/V3F_seed-7",
+   "gt": "old",
+   "mode": "replay",
+   "green_tele": "<coseismic-agent-v6>/runtime/neic-finitefault/fortran_code/bin_inversion_gfortran_f95/green_tele.pre_shfix_20261205",
+   "run_modelling_s": 497.9154784679413,
+   "recorded_input_check": {
+    "admission_manifest": "absent (pre-campaign run); inputs compared with the saved run folder only"
+   },
+   "solucion_identical_to_src": true,
+   "src_objective_avg_misfit": [
+    0.19087182,
+    0.17471195688448424
+   ],
+   "nnxs_plan": null,
+   "split_point_source_check": null,
+   "velocity_header": null,
+   "metrics": {
+    "Mw": 7.803800485833073,
+    "peak_slip_m": 7.25223145,
+    "t95_s": 122.51722326751232,
+    "main_pulse_end_s": 86.02,
+    "objective": 0.19087182,
+    "avg_misfit": 0.17471195688448424,
+    "P_cc": 0.5698625899418395,
+    "SH_cc": 0.6042245971023624,
+    "P_syn_over_obs": 0.623459382796925,
+    "SH_syn_over_obs": 0.46260182065405403,
+    "syn_SH_over_P": 9.821590320870605,
+    "obs_SH_over_P": 8.506687347601328,
+    "edge_fractions": {
+     "strike_start_col": 0.002236382900196255,
+     "strike_end_col": 0.010452491899954591,
+     "down_dip_row": 0.05668159066245441,
+     "up_dip_row": 0.14318600105520612
+    },
+    "up_dip_row_counted": false,
+    "W26_triggered_edges": [],
+    "grid": "53x6 cells 9.00x6.36 km",
+    "strike": 174.6881006242411,
+    "dip": 85.11008124263064,
+    "max_vel": 3.125,
+    "centroid_depth_km": 13.619445268453125,
+    "solution_sha256": "528f3d29115db8c89fe5ebcd1b88771221495b450a5e1304bc23b498db9608ed",
+    "n_P": 38,
+    "n_SH": 29,
+    "L_central80_km": 292.4,
+    "L_col20pct_km": 441.0,
+    "grid_length_km": 477.0
+   },
+   "fit_quality_gate_W63": true,
+   "W26_fires": false,
+   "W58_compact_extent": false
+  },
+  "V3F_PS_s29": {
+   "status": "completed",
+   "error": null,
+   "purpose": "V3F/S1F 53x6 seed -29 patched NNXS split",
+   "src": "<coseismic-agent-v6>/runs/20261128T081213Z_m75_32_remote_prefetch/benchmark/us7000pn9s/modeA_v0p3final/runs/V3F_seed-29",
+   "gt": "patched",
+   "mode": "split",
+   "green_tele": "patched_installed_via_shared_cache",
+   "run_modelling_s": 493.847097158432,
+   "recorded_input_check": {
+    "admission_manifest": "absent (pre-campaign run); inputs compared with the saved run folder only"
+   },
+   "solucion_identical_to_src": null,
+   "src_objective_avg_misfit": [
+    0.191342115,
+    0.1752532689739162
+   ],
+   "nnxs_plan": {
+    "schema": "coseismic.ff_nnxs_split.v1",
+    "reason": "green_tele NNXS=50",
+    "original_columns": 53,
+    "original_hyp_stk": 11,
+    "sizes": [
+     27,
+     26
+    ],
+    "offsets": [
+     0,
+     27
+    ],
+    "dip_subfaults": 6,
+    "hyp_in_first_chunk": true
+   },
+   "split_point_source_check": {
+    "max_position_diff_km": 0.19225041566412535,
+    "max_depth_diff_km": 3.552713678800501e-15,
+    "max_abs_diff_cols_4_to_7": [
+     0.0,
+     0.0,
+     0.018662460584835117,
+     0.029417703066258127
+    ],
+    "implied_max_timing_error_s": {
+     "P": 0.015,
+     "S": 0.029
+    }
+   },
+   "velocity_header": {
+    "vel_tokens_from_saved_file": [
+     "1.0",
+     "6.0000"
+    ],
+    "differs_from_segments_data": true
+   },
+   "metrics": {
+    "Mw": 7.802492929832121,
+    "peak_slip_m": 6.79278687,
+    "t95_s": 93.85065451184533,
+    "main_pulse_end_s": 86.04,
+    "objective": 0.191871732,
+    "avg_misfit": 0.17510727701948228,
+    "P_cc": 0.5332428589442479,
+    "SH_cc": 0.5935217903869806,
+    "P_syn_over_obs": 0.5861096314289101,
+    "SH_syn_over_obs": 0.6999231710540853,
+    "syn_SH_over_P": 15.14001272851976,
+    "obs_SH_over_P": 8.506687347601328,
+    "edge_fractions": {
+     "strike_start_col": 0.0012312062517248453,
+     "strike_end_col": 0.0015283933716460326,
+     "down_dip_row": 0.04004555113248806,
+     "up_dip_row": 0.17676527338225134
+    },
+    "up_dip_row_counted": false,
+    "W26_triggered_edges": [],
+    "grid": "53x6 cells 9.00x6.36 km",
+    "strike": 174.6881006242411,
+    "dip": 85.11008124263064,
+    "max_vel": 3.125,
+    "centroid_depth_km": 12.202310498985485,
+    "solution_sha256": "24b228a24191c8bbc4c93f4e75d543dec702ff870e1e9eaa7249a40306a58864",
+    "n_P": 38,
+    "n_SH": 29,
+    "L_central80_km": 310.7,
+    "L_col20pct_km": 378.0,
+    "grid_length_km": 477.0
+   },
+   "fit_quality_gate_W63": true,
+   "W26_fires": false,
+   "W58_compact_extent": false
+  },
+  "V3F_PS_s43": {
+   "status": "completed",
+   "error": null,
+   "purpose": "V3F/S1F 53x6 seed -43 patched NNXS split",
+   "src": "<coseismic-agent-v6>/runs/20261128T081213Z_m75_32_remote_prefetch/benchmark/us7000pn9s/modeA_v0p3final/runs/V3F_seed-43",
+   "gt": "patched",
+   "mode": "split",
+   "green_tele": "patched_installed_via_shared_cache",
+   "run_modelling_s": 567.1880354881287,
+   "recorded_input_check": {
+    "admission_manifest": "absent (pre-campaign run); inputs compared with the saved run folder only"
+   },
+   "solucion_identical_to_src": null,
+   "src_objective_avg_misfit": [
+    0.192172214,
+    0.17939066570582057
+   ],
+   "nnxs_plan": {
+    "schema": "coseismic.ff_nnxs_split.v1",
+    "reason": "green_tele NNXS=50",
+    "original_columns": 53,
+    "original_hyp_stk": 11,
+    "sizes": [
+     27,
+     26
+    ],
+    "offsets": [
+     0,
+     27
+    ],
+    "dip_subfaults": 6,
+    "hyp_in_first_chunk": true
+   },
+   "split_point_source_check": {
+    "max_position_diff_km": 0.19225041566412535,
+    "max_depth_diff_km": 3.552713678800501e-15,
+    "max_abs_diff_cols_4_to_7": [
+     0.0,
+     0.0,
+     0.018662460584835117,
+     0.029417703066258127
+    ],
+    "implied_max_timing_error_s": {
+     "P": 0.015,
+     "S": 0.029
+    }
+   },
+   "velocity_header": {
+    "vel_tokens_from_saved_file": [
+     "1.0",
+     "6.0000"
+    ],
+    "differs_from_segments_data": true
+   },
+   "metrics": {
+    "Mw": 7.802372812147412,
+    "peak_slip_m": 6.51752258,
+    "t95_s": 94.47443952191544,
+    "main_pulse_end_s": 90.91,
+    "objective": 0.192168415,
+    "avg_misfit": 0.17671873582332429,
+    "P_cc": 0.5112629881732123,
+    "SH_cc": 0.6102301386837347,
+    "P_syn_over_obs": 0.5870788151297316,
+    "SH_syn_over_obs": 0.6826320045229706,
+    "syn_SH_over_P": 15.155967251187803,
+    "obs_SH_over_P": 8.506687347601328,
+    "edge_fractions": {
+     "strike_start_col": 0.002198305287784767,
+     "strike_end_col": 0.0009038838556965186,
+     "down_dip_row": 0.028095057585636837,
+     "up_dip_row": 0.16618390908348302
+    },
+    "up_dip_row_counted": false,
+    "W26_triggered_edges": [],
+    "grid": "53x6 cells 9.00x6.36 km",
+    "strike": 174.6881006242411,
+    "dip": 85.11008124263064,
+    "max_vel": 3.125,
+    "centroid_depth_km": 12.029642868525869,
+    "solution_sha256": "3adae3f1120d0e4f7c336e9e134aec964fbe4b265f4429e381d1bda3fc6eaa2a",
+    "n_P": 38,
+    "n_SH": 29,
+    "L_central80_km": 287.5,
+    "L_col20pct_km": 351.0,
+    "grid_length_km": 477.0
+   },
+   "fit_quality_gate_W63": true,
+   "W26_fires": false,
+   "W58_compact_extent": false
+  },
+  "V3F_PS_s7": {
+   "status": "completed",
+   "error": null,
+   "purpose": "V3F/S1F 53x6 seed -7 patched NNXS split",
+   "src": "<coseismic-agent-v6>/runs/20261128T081213Z_m75_32_remote_prefetch/benchmark/us7000pn9s/modeA_v0p3final/runs/V3F_seed-7",
+   "gt": "patched",
+   "mode": "split",
+   "green_tele": "patched_installed_via_shared_cache",
+   "run_modelling_s": 449.0459864139557,
+   "recorded_input_check": {
+    "admission_manifest": "absent (pre-campaign run); inputs compared with the saved run folder only"
+   },
+   "solucion_identical_to_src": null,
+   "src_objective_avg_misfit": [
+    0.19087182,
+    0.17471195688448424
+   ],
+   "nnxs_plan": {
+    "schema": "coseismic.ff_nnxs_split.v1",
+    "reason": "green_tele NNXS=50",
+    "original_columns": 53,
+    "original_hyp_stk": 11,
+    "sizes": [
+     27,
+     26
+    ],
+    "offsets": [
+     0,
+     27
+    ],
+    "dip_subfaults": 6,
+    "hyp_in_first_chunk": true
+   },
+   "split_point_source_check": {
+    "max_position_diff_km": 0.19225041566412535,
+    "max_depth_diff_km": 3.552713678800501e-15,
+    "max_abs_diff_cols_4_to_7": [
+     0.0,
+     0.0,
+     0.018662460584835117,
+     0.029417703066258127
+    ],
+    "implied_max_timing_error_s": {
+     "P": 0.015,
+     "S": 0.029
+    }
+   },
+   "velocity_header": {
+    "vel_tokens_from_saved_file": [
+     "1.0",
+     "6.0000"
+    ],
+    "differs_from_segments_data": true
+   },
+   "metrics": {
+    "Mw": 7.802712284481322,
+    "peak_slip_m": 5.88858398,
+    "t95_s": 89.76088650734367,
+    "main_pulse_end_s": 86.99,
+    "objective": 0.190555215,
+    "avg_misfit": 0.1756855127827456,
+    "P_cc": 0.5187507430636104,
+    "SH_cc": 0.604023202856138,
+    "P_syn_over_obs": 0.5824767913887445,
+    "SH_syn_over_obs": 0.6843096563304824,
+    "syn_SH_over_P": 15.310670024842736,
+    "obs_SH_over_P": 8.506687347601328,
+    "edge_fractions": {
+     "strike_start_col": 0.0018511523966573491,
+     "strike_end_col": 0.0013700601355270924,
+     "down_dip_row": 0.03501604233970013,
+     "up_dip_row": 0.15695033781757473
+    },
+    "up_dip_row_counted": false,
+    "W26_triggered_edges": [],
+    "grid": "53x6 cells 9.00x6.36 km",
+    "strike": 174.6881006242411,
+    "dip": 85.11008124263064,
+    "max_vel": 3.125,
+    "centroid_depth_km": 12.940653644971524,
+    "solution_sha256": "7898757c07036ff96385348b9335d539d10717190938a7dd87985afefa4aa457",
+    "n_P": 38,
+    "n_SH": 29,
+    "L_central80_km": 278.2,
+    "L_col20pct_km": 324.0,
+    "grid_length_km": 477.0
+   },
+   "fit_quality_gate_W63": true,
+   "W26_fires": false,
+   "W58_compact_extent": false
+  },
+  "V3F_PU": {
+   "status": "completed",
+   "error": null,
+   "purpose": "V3F 53x6 seed -7 patched unsplit (same-GF reference)",
+   "src": "<coseismic-agent-v6>/runs/20261128T081213Z_m75_32_remote_prefetch/benchmark/us7000pn9s/modeA_v0p3final/runs/V3F_seed-7",
+   "gt": "patched",
+   "mode": "replay",
+   "green_tele": "patched_installed_via_shared_cache",
+   "run_modelling_s": 484.9870307445526,
+   "recorded_input_check": {
+    "admission_manifest": "absent (pre-campaign run); inputs compared with the saved run folder only"
+   },
+   "solucion_identical_to_src": null,
+   "src_objective_avg_misfit": [
+    0.19087182,
+    0.17471195688448424
+   ],
+   "nnxs_plan": null,
+   "split_point_source_check": null,
+   "velocity_header": null,
+   "metrics": {
+    "Mw": 7.803483949853909,
+    "peak_slip_m": 6.56300659,
+    "t95_s": 84.4715277800536,
+    "main_pulse_end_s": 89.54,
+    "objective": 0.190788403,
+    "avg_misfit": 0.17438718160448766,
+    "P_cc": 0.5096659244722467,
+    "SH_cc": 0.5871024341795223,
+    "P_syn_over_obs": 0.5674985583390639,
+    "SH_syn_over_obs": 0.6428425877971217,
+    "syn_SH_over_P": 14.605064981029475,
+    "obs_SH_over_P": 8.506687347601328,
+    "edge_fractions": {
+     "strike_start_col": 0.005240884963175406,
+     "strike_end_col": 0.033584875712252125,
+     "down_dip_row": 0.0423287013079991,
+     "up_dip_row": 0.15283874546342244
+    },
+    "up_dip_row_counted": false,
+    "W26_triggered_edges": [],
+    "grid": "53x6 cells 9.00x6.36 km",
+    "strike": 174.6881006242411,
+    "dip": 85.11008124263064,
+    "max_vel": 3.125,
+    "centroid_depth_km": 13.366485961659361,
+    "solution_sha256": "3c23540ea4ac2901d24648ac427f646dcdf319c969b5edb6223ef5098afd378b",
+    "n_P": 38,
+    "n_SH": 29,
+    "L_central80_km": 365.3,
+    "L_col20pct_km": 450.0,
+    "grid_length_km": 477.0
+   },
+   "fit_quality_gate_W63": true,
+   "W26_fires": false,
+   "W58_compact_extent": false
+  }
+ },
+ "pairs": {
+  "A": {
+   "published_metrics_old_gf": {
+    "NP1": {
+     "Mw": 7.890970728061372,
+     "peak_slip_m": 8.69031494,
+     "t95_s": 85.29436770343203,
+     "objective": 0.19161503,
+     "avg_misfit": 0.17689738135686012,
+     "P_cc": 0.645002537452964,
+     "SH_cc": 0.7889476031145088,
+     "syn_SH_over_P": 3.649380996714619,
+     "obs_SH_over_P": 8.404526204100014,
+     "edge_fractions": {
+      "strike_start_col": 0.019269371398830445,
+      "strike_end_col": 0.02038367787235314,
+      "down_dip_row": 0.09236839951102956,
+      "up_dip_row": 0.09197742631847214
+     },
+     "W26_triggered_edges": [],
+     "solution_sha256": "3b1c6df49628da0cde5169ecf88b56beb9adc99f3d7d3bae825d233c2fb0628c",
+     "L_central80_km": 173.5,
+     "L_col20pct_km": 203.9,
+     "grid_length_km": 203.9
+    },
+    "NP2": {
+     "Mw": 7.889102726391419,
+     "peak_slip_m": 14.474991460000002,
+     "t95_s": 89.15961653013696,
+     "objective": 0.184654087,
+     "avg_misfit": 0.1656690903115299,
+     "P_cc": 0.8109318115213957,
+     "SH_cc": 0.791428552707396,
+     "syn_SH_over_P": 4.789610069328637,
+     "obs_SH_over_P": 8.404526204100014,
+     "edge_fractions": {
+      "strike_start_col": 0.04360664016280607,
+      "strike_end_col": 0.001308001169071322,
+      "down_dip_row": 0.07297053055593611,
+      "up_dip_row": 0.06994488249419517
+     },
+     "W26_triggered_edges": [],
+     "solution_sha256": "7b1ec6e61e1b94336face4854f07901c40d0d7025b569ece88c2ec8df44f37b9",
+     "L_central80_km": 144.3,
+     "L_col20pct_km": 186.4,
+     "grid_length_km": 203.9
+    }
+   },
+   "R1_published_old_gf": {
+    "margin_pct": 3.77,
+    "lower": "NP2",
+    "objectives": [
+     0.19161503,
+     0.184654087
+    ],
+    "misfits": [
+     0.17689738135686012,
+     0.1656690903115299
+    ]
+   },
+   "R1_patched": {
+    "margin_pct": 5.778,
+    "lower": "NP2",
+    "objectives": [
+     0.192080334,
+     0.181587666
+    ]
+   },
+   "sign_unchanged": true,
+   "resolved_by_far_field_old": false,
+   "resolved_by_far_field_new": true,
+   "within_2pp_of_5pct_W70": true,
+   "W71_shp": {
+    "NP1_patched": {
+     "n_pairs": 18,
+     "frac_P_nodal_lt02": 0.389,
+     "frac_SH_nodal_lt02": 0.056,
+     "all_pairs": {
+      "n": 18,
+      "median_obs_SH_over_P": 8.404526204100014,
+      "median_syn_SH_over_P": 7.712971310980686,
+      "median_perpair_syn_over_obs": 1.0550175865226463
+     },
+     "nonnodal_geometry": {
+      "n": 4,
+      "median_obs_SH_over_P": 6.294794778774953,
+      "median_syn_SH_over_P": 7.0590607727669425,
+      "median_perpair_syn_over_obs": 0.8954978672115586
+     },
+     "W71_filtered": {
+      "n": 4,
+      "median_obs_SH_over_P": 6.294794778774953,
+      "median_syn_SH_over_P": 7.0590607727669425,
+      "median_perpair_syn_over_obs": 0.8954978672115586
+     }
+    },
+    "NP2_patched": {
+     "n_pairs": 18,
+     "frac_P_nodal_lt02": 0.389,
+     "frac_SH_nodal_lt02": 0.056,
+     "all_pairs": {
+      "n": 18,
+      "median_obs_SH_over_P": 8.404526204100014,
+      "median_syn_SH_over_P": 7.419540279456102,
+      "median_perpair_syn_over_obs": 1.0729598682550878
+     },
+     "nonnodal_geometry": {
+      "n": 4,
+      "median_obs_SH_over_P": 6.294794778774953,
+      "median_syn_SH_over_P": 5.950689646321465,
+      "median_perpair_syn_over_obs": 0.915284220017296
+     },
+     "W71_filtered": {
+      "n": 4,
+      "median_obs_SH_over_P": 6.294794778774953,
+      "median_syn_SH_over_P": 5.950689646321465,
+      "median_perpair_syn_over_obs": 0.915284220017296
+     }
+    },
+    "NP1_published": {
+     "n_pairs": 18,
+     "frac_P_nodal_lt02": 0.389,
+     "frac_SH_nodal_lt02": 0.056,
+     "all_pairs": {
+      "n": 18,
+      "median_obs_SH_over_P": 8.404526204100014,
+      "median_syn_SH_over_P": 3.649380996714619,
+      "median_perpair_syn_over_obs": 0.5894720869580099
+     },
+     "nonnodal_geometry": {
+      "n": 4,
+      "median_obs_SH_over_P": 6.294794778774953,
+      "median_syn_SH_over_P": 3.7962877940589173,
+      "median_perpair_syn_over_obs": 0.48410065891051746
+     },
+     "W71_filtered": {
+      "n": 3,
+      "median_obs_SH_over_P": 8.621793906326944,
+      "median_syn_SH_over_P": 4.044638976073918,
+      "median_perpair_syn_over_obs": 0.5054233073835637
+     }
+    },
+    "NP2_published": {
+     "n_pairs": 18,
+     "frac_P_nodal_lt02": 0.389,
+     "frac_SH_nodal_lt02": 0.056,
+     "all_pairs": {
+      "n": 18,
+      "median_obs_SH_over_P": 8.404526204100014,
+      "median_syn_SH_over_P": 4.789610069328637,
+      "median_perpair_syn_over_obs": 0.6589519398137091
+     },
+     "nonnodal_geometry": {
+      "n": 4,
+      "median_obs_SH_over_P": 6.294794778774953,
+      "median_syn_SH_over_P": 3.9728181106523754,
+      "median_perpair_syn_over_obs": 0.5919423206865503
+     },
+     "W71_filtered": {
+      "n": 4,
+      "median_obs_SH_over_P": 6.294794778774953,
+      "median_syn_SH_over_P": 3.9728181106523754,
+      "median_perpair_syn_over_obs": 0.5919423206865503
+     }
+    }
+   }
+  }
+ },
+ "controls": {
+  "CTRL_NP1": true,
+  "CTRL_NP2": true,
+  "EXP90_CTRL": true,
+  "EXP110_CTRL": true,
+  "V3F_CTRL": true,
+  "PC_CTRL_NP1": true
+ },
+ "nnxs": {
+  "EXP90": {
+   "control": "EXP90_CTRL",
+   "control_identical": true,
+   "PU": {
+    "objective": 0.19637391,
+    "avg_misfit": 0.16962535459889966,
+    "Mw": 7.898470666660639,
+    "peak_slip_m": 13.66659058,
+    "t95_s": 163.6077743344305,
+    "P_cc": 0.7373703465673357,
+    "SH_cc": 0.6958625801593039,
+    "syn_SH_over_P": 4.7642187814533425,
+    "L_central80_km": 277.3,
+    "L_col20pct_km": 262.1,
+    "grid_length_km": 524.2
+   },
+   "PS": {
+    "EXP90_PS": {
+     "objective": 0.172393173,
+     "avg_misfit": 0.15115081732395458,
+     "Mw": 7.8985491501730785,
+     "peak_slip_m": 16.44687134,
+     "t95_s": 158.3890510130616,
+     "P_cc": 0.7862475953453703,
+     "SH_cc": 0.8503905563065834,
+     "syn_SH_over_P": 6.6979123780276915,
+     "edge_fractions": {
+      "strike_start_col": 0.0011922998419118635,
+      "strike_end_col": 0.018622403133863288,
+      "down_dip_row": 0.07616725901881075,
+      "up_dip_row": 0.11284576899033301
+     },
+     "W26_triggered_edges": [],
+     "L_central80_km": 301.2,
+     "L_col20pct_km": 372.8,
+     "grid_length_km": 524.2,
+     "plan": {
+      "schema": "coseismic.ff_nnxs_split.v1",
+      "reason": "green_tele NNXS=50",
+      "original_columns": 90,
+      "original_hyp_stk": 61,
+      "sizes": [
+       45,
+       45
+      ],
+      "offsets": [
+       0,
+       45
+      ],
+      "dip_subfaults": 7,
+      "hyp_in_first_chunk": false
+     },
+     "point_source_check": {
+      "max_position_diff_km": 0.12219439198364668,
+      "max_depth_diff_km": 3.552713678800501e-15,
+      "max_abs_diff_cols_4_to_7": [
+       1.1368683772161603e-13,
+       5.684341886080802e-14,
+       0.10384337900186047,
+       359.99061783096886
+      ],
+      "implied_max_timing_error_s": {
+       "P": 0.01,
+       "S": 0.018
+      }
+     },
+     "objective_change_vs_PU_pct": -12.21
+    }
+   }
+  },
+  "EXP110": {
+   "control": "EXP110_CTRL",
+   "control_identical": true,
+   "PU": {
+    "objective": 0.205929294,
+    "avg_misfit": 0.18403308474708727,
+    "Mw": 7.892631046046571,
+    "peak_slip_m": 8.5981665,
+    "t95_s": 96.87680428559679,
+    "P_cc": 0.666475478671587,
+    "SH_cc": 0.5775573609709386,
+    "syn_SH_over_P": 4.622315291497452,
+    "L_central80_km": 270.5,
+    "L_col20pct_km": 355.3,
+    "grid_length_km": 524.2
+   },
+   "PS": {
+    "EXP110_PS": {
+     "objective": 0.174363971,
+     "avg_misfit": 0.15698277328325172,
+     "Mw": 7.895551661811423,
+     "peak_slip_m": 9.016080930000001,
+     "t95_s": 96.63322355792124,
+     "P_cc": 0.736493400658716,
+     "SH_cc": 0.8542460992869529,
+     "syn_SH_over_P": 7.007167088918302,
+     "edge_fractions": {
+      "strike_start_col": 0.0028328579443146775,
+      "strike_end_col": 0.0030081897121336763,
+      "down_dip_row": 0.08743219362017304,
+      "up_dip_row": 0.08463825550429253
+     },
+     "W26_triggered_edges": [],
+     "L_central80_km": 242.3,
+     "L_col20pct_km": 361.1,
+     "grid_length_km": 524.2,
+     "plan": {
+      "schema": "coseismic.ff_nnxs_split.v1",
+      "reason": "green_tele NNXS=50",
+      "original_columns": 90,
+      "original_hyp_stk": 61,
+      "sizes": [
+       45,
+       45
+      ],
+      "offsets": [
+       0,
+       45
+      ],
+      "dip_subfaults": 7,
+      "hyp_in_first_chunk": false
+     },
+     "point_source_check": {
+      "max_position_diff_km": 0.12219439198364668,
+      "max_depth_diff_km": 3.552713678800501e-15,
+      "max_abs_diff_cols_4_to_7": [
+       1.1368683772161603e-13,
+       5.684341886080802e-14,
+       0.10384337900186047,
+       359.99061783096886
+      ],
+      "implied_max_timing_error_s": {
+       "P": 0.01,
+       "S": 0.018
+      }
+     },
+     "objective_change_vs_PU_pct": -15.33
+    }
+   }
+  },
+  "V3F_S1F": {
+   "control": "V3F_CTRL",
+   "control_identical": true,
+   "PU": {
+    "objective": 0.190788403,
+    "avg_misfit": 0.17438718160448766,
+    "Mw": 7.803483949853909,
+    "peak_slip_m": 6.56300659,
+    "t95_s": 84.4715277800536,
+    "P_cc": 0.5096659244722467,
+    "SH_cc": 0.5871024341795223,
+    "syn_SH_over_P": 14.605064981029475,
+    "L_central80_km": 365.3,
+    "L_col20pct_km": 450.0,
+    "grid_length_km": 477.0
+   },
+   "PS": {
+    "V3F_PS_s7": {
+     "objective": 0.190555215,
+     "avg_misfit": 0.1756855127827456,
+     "Mw": 7.802712284481322,
+     "peak_slip_m": 5.88858398,
+     "t95_s": 89.76088650734367,
+     "P_cc": 0.5187507430636104,
+     "SH_cc": 0.604023202856138,
+     "syn_SH_over_P": 15.310670024842736,
+     "edge_fractions": {
+      "strike_start_col": 0.0018511523966573491,
+      "strike_end_col": 0.0013700601355270924,
+      "down_dip_row": 0.03501604233970013,
+      "up_dip_row": 0.15695033781757473
+     },
+     "W26_triggered_edges": [],
+     "L_central80_km": 278.2,
+     "L_col20pct_km": 324.0,
+     "grid_length_km": 477.0,
+     "plan": {
+      "schema": "coseismic.ff_nnxs_split.v1",
+      "reason": "green_tele NNXS=50",
+      "original_columns": 53,
+      "original_hyp_stk": 11,
+      "sizes": [
+       27,
+       26
+      ],
+      "offsets": [
+       0,
+       27
+      ],
+      "dip_subfaults": 6,
+      "hyp_in_first_chunk": true
+     },
+     "point_source_check": {
+      "max_position_diff_km": 0.19225041566412535,
+      "max_depth_diff_km": 3.552713678800501e-15,
+      "max_abs_diff_cols_4_to_7": [
+       0.0,
+       0.0,
+       0.018662460584835117,
+       0.029417703066258127
+      ],
+      "implied_max_timing_error_s": {
+       "P": 0.015,
+       "S": 0.029
+      }
+     },
+     "objective_change_vs_PU_pct": -0.12
+    },
+    "V3F_PS_s29": {
+     "objective": 0.191871732,
+     "avg_misfit": 0.17510727701948228,
+     "Mw": 7.802492929832121,
+     "peak_slip_m": 6.79278687,
+     "t95_s": 93.85065451184533,
+     "P_cc": 0.5332428589442479,
+     "SH_cc": 0.5935217903869806,
+     "syn_SH_over_P": 15.14001272851976,
+     "edge_fractions": {
+      "strike_start_col": 0.0012312062517248453,
+      "strike_end_col": 0.0015283933716460326,
+      "down_dip_row": 0.04004555113248806,
+      "up_dip_row": 0.17676527338225134
+     },
+     "W26_triggered_edges": [],
+     "L_central80_km": 310.7,
+     "L_col20pct_km": 378.0,
+     "grid_length_km": 477.0,
+     "plan": {
+      "schema": "coseismic.ff_nnxs_split.v1",
+      "reason": "green_tele NNXS=50",
+      "original_columns": 53,
+      "original_hyp_stk": 11,
+      "sizes": [
+       27,
+       26
+      ],
+      "offsets": [
+       0,
+       27
+      ],
+      "dip_subfaults": 6,
+      "hyp_in_first_chunk": true
+     },
+     "point_source_check": {
+      "max_position_diff_km": 0.19225041566412535,
+      "max_depth_diff_km": 3.552713678800501e-15,
+      "max_abs_diff_cols_4_to_7": [
+       0.0,
+       0.0,
+       0.018662460584835117,
+       0.029417703066258127
+      ],
+      "implied_max_timing_error_s": {
+       "P": 0.015,
+       "S": 0.029
+      }
+     }
+    },
+    "V3F_PS_s43": {
+     "objective": 0.192168415,
+     "avg_misfit": 0.17671873582332429,
+     "Mw": 7.802372812147412,
+     "peak_slip_m": 6.51752258,
+     "t95_s": 94.47443952191544,
+     "P_cc": 0.5112629881732123,
+     "SH_cc": 0.6102301386837347,
+     "syn_SH_over_P": 15.155967251187803,
+     "edge_fractions": {
+      "strike_start_col": 0.002198305287784767,
+      "strike_end_col": 0.0009038838556965186,
+      "down_dip_row": 0.028095057585636837,
+      "up_dip_row": 0.16618390908348302
+     },
+     "W26_triggered_edges": [],
+     "L_central80_km": 287.5,
+     "L_col20pct_km": 351.0,
+     "grid_length_km": 477.0,
+     "plan": {
+      "schema": "coseismic.ff_nnxs_split.v1",
+      "reason": "green_tele NNXS=50",
+      "original_columns": 53,
+      "original_hyp_stk": 11,
+      "sizes": [
+       27,
+       26
+      ],
+      "offsets": [
+       0,
+       27
+      ],
+      "dip_subfaults": 6,
+      "hyp_in_first_chunk": true
+     },
+     "point_source_check": {
+      "max_position_diff_km": 0.19225041566412535,
+      "max_depth_diff_km": 3.552713678800501e-15,
+      "max_abs_diff_cols_4_to_7": [
+       0.0,
+       0.0,
+       0.018662460584835117,
+       0.029417703066258127
+      ],
+      "implied_max_timing_error_s": {
+       "P": 0.015,
+       "S": 0.029
+      }
+     }
+    }
+   }
+  },
+  "PC_NP1": {
+   "control": "PC_CTRL_NP1",
+   "control_identical": true,
+   "PU": {
+    "objective": 0.172694862,
+    "avg_misfit": 0.16660904321678904,
+    "Mw": 7.674641064684243,
+    "peak_slip_m": 5.56877258,
+    "t95_s": 149.7781222277046,
+    "P_cc": 0.505234341848696,
+    "SH_cc": 0.6018728464704172,
+    "syn_SH_over_P": 8.755945597472312,
+    "L_central80_km": 305.4,
+    "L_col20pct_km": 290.0,
+    "grid_length_km": 510.0
+   },
+   "PS": {
+    "PC_PS_NP1": {
+     "objective": 0.173317865,
+     "avg_misfit": 0.16669317308297654,
+     "Mw": 7.674883865930813,
+     "peak_slip_m": 4.76740814,
+     "t95_s": 150.0529714755419,
+     "P_cc": 0.4984992528339184,
+     "SH_cc": 0.6047239896180986,
+     "syn_SH_over_P": 8.622244521017972,
+     "edge_fractions": {
+      "strike_start_col": 0.0373108438352102,
+      "strike_end_col": 0.0022366768665209886,
+      "down_dip_row": 0.10100030376179922,
+      "up_dip_row": 0.1978457772973533
+     },
+     "W26_triggered_edges": [
+      "down_dip_row",
+      "up_dip_row"
+     ],
+     "L_central80_km": 318.3,
+     "L_col20pct_km": 470.0,
+     "grid_length_km": 510.0,
+     "plan": {
+      "schema": "coseismic.ff_nnxs_split.v1",
+      "reason": "green_tele NNXS=50",
+      "original_columns": 51,
+      "original_hyp_stk": 11,
+      "sizes": [
+       26,
+       25
+      ],
+      "offsets": [
+       0,
+       26
+      ],
+      "dip_subfaults": 5,
+      "hyp_in_first_chunk": true
+     },
+     "point_source_check": {
+      "max_position_diff_km": 0.28118709353964394,
+      "max_depth_diff_km": 0.0,
+      "max_abs_diff_cols_4_to_7": [
+       1.1368683772161603e-13,
+       5.684341886080802e-14,
+       0.2805159563610573,
+       0.005011237996086493
+      ],
+      "implied_max_timing_error_s": {
+       "P": 0.022,
+       "S": 0.042
+      }
+     },
+     "objective_change_vs_PU_pct": 0.36
+    }
+   }
+  },
+  "PC_NP2": {
+   "control": null,
+   "control_identical": null,
+   "PU": {
+    "objective": 0.169805512,
+    "avg_misfit": 0.16475775838518936,
+    "Mw": 7.675993676959191,
+    "peak_slip_m": 5.054665529999999,
+    "t95_s": 89.34299449018486,
+    "P_cc": 0.3346104935419011,
+    "SH_cc": 0.51366382936127,
+    "syn_SH_over_P": 12.329052807468518,
+    "L_central80_km": 177.7,
+    "L_col20pct_km": 190.0,
+    "grid_length_km": 510.0
+   },
+   "PS": {
+    "PC_PS_NP2": {
+     "objective": 0.169396609,
+     "avg_misfit": 0.16441432273753745,
+     "Mw": 7.674840093500586,
+     "peak_slip_m": 5.346655879999999,
+     "t95_s": 92.56698267062562,
+     "P_cc": 0.3365565109772538,
+     "SH_cc": 0.4990615779814273,
+     "syn_SH_over_P": 12.78551483506302,
+     "edge_fractions": {
+      "strike_start_col": 0.006702399270867921,
+      "strike_end_col": 0.0015816945112497882,
+      "down_dip_row": 0.0708645397518761,
+      "up_dip_row": 0.18718060084009203
+     },
+     "W26_triggered_edges": [
+      "up_dip_row"
+     ],
+     "L_central80_km": 168.0,
+     "L_col20pct_km": 180.0,
+     "grid_length_km": 510.0,
+     "plan": {
+      "schema": "coseismic.ff_nnxs_split.v1",
+      "reason": "green_tele NNXS=50",
+      "original_columns": 51,
+      "original_hyp_stk": 11,
+      "sizes": [
+       26,
+       25
+      ],
+      "offsets": [
+       0,
+       26
+      ],
+      "dip_subfaults": 5,
+      "hyp_in_first_chunk": true
+     },
+     "point_source_check": {
+      "max_position_diff_km": 0.27054427331434916,
+      "max_depth_diff_km": 3.552713678800501e-15,
+      "max_abs_diff_cols_4_to_7": [
+       1.1368683772161603e-13,
+       5.684341886080802e-14,
+       0.03244030760413352,
+       0.03905872206937033
+      ],
+      "implied_max_timing_error_s": {
+       "P": 0.022,
+       "S": 0.041
+      }
+     },
+     "objective_change_vs_PU_pct": -0.24
+    }
+   }
+  }
+ },
+ "config": {
+  "pairs": {
+   "A": [
+    "PB_NP1",
+    "PB_NP2"
+   ]
+  },
+  "published": {
+   "A": [
+    "<project>/handoff/three_layer_rupture_campaign_20261202/ff_work/round01_managed_v2/events/us7000pn9s/ff/runs_consumer_v2/NP1/B_seed-7",
+    "<project>/handoff/three_layer_rupture_campaign_20261202/ff_work/round01_managed_v2/events/us7000pn9s/ff/runs_consumer_v2/NP2/B_seed-7"
+   ]
+  },
+  "controls": [
+   "CTRL_NP1",
+   "CTRL_NP2",
+   "EXP90_CTRL",
+   "EXP110_CTRL",
+   "V3F_CTRL",
+   "PC_CTRL_NP1"
+  ],
+  "nnxs": {
+   "EXP90": {
+    "PU": "EXP90_PU",
+    "PS": [
+     "EXP90_PS"
+    ],
+    "CTRL": "EXP90_CTRL"
+   },
+   "EXP110": {
+    "PU": "EXP110_PU",
+    "PS": [
+     "EXP110_PS"
+    ],
+    "CTRL": "EXP110_CTRL"
+   },
+   "V3F_S1F": {
+    "PU": "V3F_PU",
+    "PS": [
+     "V3F_PS_s7",
+     "V3F_PS_s29",
+     "V3F_PS_s43"
+    ],
+    "CTRL": "V3F_CTRL"
+   },
+   "PC_NP1": {
+    "PU": "PC_PU_NP1",
+    "PS": [
+     "PC_PS_NP1"
+    ],
+    "CTRL": "PC_CTRL_NP1"
+   },
+   "PC_NP2": {
+    "PU": "PC_PU_NP2",
+    "PS": [
+     "PC_PS_NP2"
+    ],
+    "CTRL": null
+   }
+  },
+  "empirical_length_km": 160,
+  "empirical_length_source": "Wells & Coppersmith (1994) strike-slip subsurface rupture length log L = -2.57 + 0.62 Mw, Mw 7.7 (catalogue) -> 160 km",
+  "mechanism_class": "strike-slip",
+  "w58_literature_peak_m": null
+ }
+}
