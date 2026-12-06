@@ -1,0 +1,13 @@
+{
+ "written_utc": "2026-12-05T18:22:34Z",
+ "written_before": "any forward prediction of the 2026-12-05 FF models against these observations (FF runs still annealing at this time)",
+ "observations": {
+  "insar": "COMET LiCSAR Sentinel-1 163D pair 20231122_20231204, three frames, recomputed points (three_layer nearfield_audit/us7000lff4/recompute/insar_163D_*.csv; sha256 identical to the 2026-11-29 historical CSVs per RAW_REPRODUCTION_AND_GATE.json); LOS positive toward satellite; look vector ground->satellite",
+  "gnss": "NGL IGS20 daily DVAO offset (RAW_REPRODUCTION_AND_GATE.json); PGEN/PMIN offsets computed 2026-12-05 are below their pre-event scatter and are not used"
+ },
+ "training": ["163D_08148 (epicentral coast)", "163D_07930 (north)"],
+ "holdout": ["163D_08317 (south frame, whole frame = geographic block)", "DVAO (184 km SW)"],
+ "ramp_policy": "per-frame linear ramp (offset + east + north gradient) estimated on training frames only; the holdout frame gets NO ramp or offset fit (raw prediction RMS and correlation reported; an offset-only variant is labelled as using holdout data)",
+ "sequence_policy": "every observation spans the 2023-12-02 16:03 M6.4, 18:09 M6.3, 20:52 M6.0, 2023-12-03 10:35 M6.6, 14:35 M6.0, 19:49 M6.9 events and ~2 days of afterslip; a labelled variant adds fixed USGS-Mww aftershock sources; neither variant removes afterslip",
+ "role": "C far-field control only (forward prediction of teleseismic-only FF models). No near-field joint inversion is admitted for this event (sequence contamination, no independent ascending track, single GNSS station)."
+}

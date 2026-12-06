@@ -1,0 +1,143 @@
+{
+ "rows": [
+  {
+   "key": "A_production_ZR",
+   "M0": 1.7650550007254775e+20,
+   "Mw": 7.431,
+   "planes": [
+    [
+     281.8,
+     17.9,
+     14.3
+    ],
+    [
+     178.2,
+     85.6,
+     107.4
+    ]
+   ],
+   "kagan_to_A_deg": 0.0,
+   "source": "<project>/handoff/codex_event_campaign_20261205/runs/us6000f65h_claude/fm_w32/events/us6000f65h/meta",
+   "note": "W32 larger-pool re-solve, gate FAILED; not used for FF"
+  },
+  {
+   "key": "production_first_solve_gate_failed",
+   "M0": 1.4883107029147258e+20,
+   "Mw": 7.382,
+   "planes": [
+    [
+     155.3,
+     79.8,
+     107.9
+    ],
+    [
+     274.0,
+     20.5,
+     30.3
+    ]
+   ],
+   "kagan_to_A_deg": 23.7,
+   "note": "first production-config solve, gate FAILED"
+  },
+  {
+   "key": "B1_selector_chosen",
+   "M0": 7.991560199906805e+19,
+   "Mw": 7.202,
+   "planes": [
+    [
+     266.0,
+     48.8,
+     32.8
+    ],
+    [
+     153.1,
+     66.0,
+     133.8
+    ]
+   ],
+   "kagan_to_A_deg": 45.0,
+   "t_weight": 0.25
+  },
+  {
+   "key": "usgs_mww",
+   "M0": 7.598232688592788e+19,
+   "Mw": 7.187,
+   "planes": [
+    [
+     266.1,
+     50.6,
+     33.8
+    ],
+    [
+     153.1,
+     64.5,
+     135.3
+    ]
+   ],
+   "kagan_to_A_deg": 46.8,
+   "note": "full Mww tensor; A FF fallback mechanism"
+  },
+  {
+   "key": "gcmt",
+   "M0": 6.338978624352664e+19,
+   "Mw": 7.135,
+   "planes": [
+    [
+     267.3,
+     63.5,
+     44.0
+    ],
+    [
+     153.9,
+     51.6,
+     145.2
+    ]
+   ],
+   "kagan_to_A_deg": 61.5
+  }
+ ],
+ "W47_trigger": {
+  "pairs": [
+   {
+    "zr_plane": [
+     266.1,
+     50.6,
+     33.8
+    ],
+    "ref": "gcmt",
+    "ref_plane": [
+     267.3,
+     63.5,
+     44.0
+    ],
+    "strike_diff": 1.2,
+    "dip_diff": -12.9
+   },
+   {
+    "zr_plane": [
+     153.1,
+     64.5,
+     135.3
+    ],
+    "ref": "gcmt",
+    "ref_plane": [
+     153.9,
+     51.6,
+     145.2
+    ],
+    "strike_diff": 0.8,
+    "dip_diff": 12.9
+   }
+  ],
+  "note": "A FF uses the USGS fallback (both ZR solves failed), so W47 compares the A FF mechanism (USGS) with GCMT",
+  "max_abs_dip_diff": 12.9,
+  "M0_ratio_vs_gcmt": 1.199,
+  "M0_ratio_vs_usgs": 1.0,
+  "ZR_W32_M0_ratio_vs_usgs": 2.323,
+  "refgeom_triggered": true
+ },
+ "sources": {
+  "gcmt": "globalcmt.org 202108141229A read 2026-12-05",
+  "usgs": "ComCat moment-tensor us_6000f65h_mww read 2026-12-05"
+ }
+}

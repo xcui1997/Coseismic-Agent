@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="2026 年 10 月 22 日 Mww 7.0 巴青正断地震的远场机制、反投影与有限断层结果，参考几何运行，近场 InSAR 联合反演，文献对照与科学问题。" name="description"/>
+<title>2026 年西藏那曲巴青地震 | 地震破裂分析</title>
+<link href="../../assets/style.css?v=519446331a" rel="stylesheet"/>
+<script>document.documentElement.classList.add("js");</script>
+<script defer="" src="../../assets/tabs.js?v=519446331a"></script>
+<link href="../../assets/scientific-exploration.css?v=519446331a" rel="stylesheet"/><script defer="" src="scientific-exploration-data.js?v=519446331a"></script><script defer="" src="../../assets/scientific-exploration.js?v=519446331a"></script></head>
+<body>
+<header class="site-header"><div class="wrap header-inner"><a class="brand" href="../../index-zh.html?v=519446331a">EARTHQUAKE <span>RESEARCH</span></a><div class="header-actions"><span class="header-note">事件报告 · 研究结果</span><nav aria-label="选择语言" class="language-switch"><a aria-current="page" href="index-zh.html?v=519446331a" lang="zh-CN">中文</a><a href="index.html?v=519446331a" lang="en">English</a></nav></div></div></header>
+<main id="top">
+<section class="hero wrap">
+<div class="eyebrow">EVENT REPORT <span> / </span> US6000U43G</div>
+<h1>2026 年西藏那曲巴青地震</h1>
+<p class="subtitle">Northern Qiangtang block, central Tibetan Plateau</p>
+<div aria-label="地震基本信息" class="event-meta">
+<div class="magnitude"><span>目录震级</span><strong>M<sub>w</sub> 7.0</strong></div>
+<div><span>发震时间</span><strong>2026-10-22<br/>14:33:40.279 UTC</strong></div>
+<div><span>震中位置</span><strong>32.355°N<br/>93.818°E</strong></div>
+<div><span>目录深度</span><strong>18 km</strong></div>
+</div>
+<p class="source-note">目录参数取自 <a href="https://earthquake.usgs.gov/earthquakes/eventpage/us6000u43g/executive">USGS 事件页面</a>（输入快照）。</p>
+</section>
+<nav aria-label="分析步骤" class="section-nav"><div class="wrap nav-inner">
+<div aria-label="选择分析步骤" class="version-tabs" role="tablist">
+<button aria-controls="panel-automatic" aria-selected="true" class="version-tab" id="tab-automatic" role="tab" tabindex="0" type="button"><span>A</span> 自动远场</button>
+<button aria-controls="panel-agent" aria-selected="false" class="version-tab" id="tab-agent" role="tab" tabindex="-1" type="button"><span>B</span> Agent 修正</button>
+<button aria-controls="panel-nearfield" aria-selected="false" class="version-tab" id="tab-nearfield" role="tab" tabindex="-1" type="button"><span>C</span> 联合反演</button>
+<button aria-controls="panel-science" aria-selected="false" class="version-tab" id="tab-science" role="tab" tabindex="-1" type="button"><span>D</span> 科学探索</button>
+</div><a class="references-link" href="#references">参考与数据</a>
+</div></nav>
+<div class="wrap content"><p class="source-note">报告草稿 · 事件科学复核及缺失结果的补算正在进行。</p>
+<section class="section overview" id="overview">
+<div class="section-head"><p class="kicker">OVERVIEW</p><h2>事件概览</h2></div>
+<div class="section-body">
+<p class="lead">羌塘北部 NNE 走向断层上的一次浅源正断地震，地表破裂在震中以东约 15 km。生产 W 震相未通过质量门（质心在深度下界，矩为 USGS 的 2.2 倍），因此 A 没有可接受的有限断层；pP 在 4–6 s 内到达，BP 无法获得。诊断性 FF 无法选择节面（差距 7.7% 与 1.3%，符号相反）。近场 InSAR 要求浅而集中的滑动，在 GCMT 西倾节面上拟合最好，但其节面检验依赖几何；独立证据条件性偏好西倾节面。</p>
+<div class="status-note"><strong>当前进展</strong><span>2026-12-05/06：从零运行平衡 BP（AU/EU/AK）并做同算子噪声；在未通过质量门的 ZR（诊断）与 GCMT（A_ref_input）两组节面上重新取数运行 FF；C 使用 NISAR（训练/留出）与独立 Sentinel-1，含四个原生联合运行；文献（D）。所有结果暂缓发布；尚无人工反馈。</span></div>
+</div>
+</section>
+<div aria-labelledby="tab-automatic" id="panel-automatic" role="tabpanel" tabindex="0">
+<section aria-labelledby="automatic-title" class="stage-heading" id="automatic"><div class="stage-marker">A</div><div><p class="kicker">AUTOMATIC FAR-FIELD</p><h2 id="automatic-title">自动远场分析</h2><p>远震波形 → 规则 → 反演：W-phase 震源机制、反投影和有限断层。</p></div></section>
+<section class="section" id="mechanism">
+<div class="section-head"><p class="kicker">A · W-PHASE</p><h2>震源机制</h2></div>
+<div class="section-body">
+<p class="slot-summary">生产 W 震相 ZR（Mode A 2026-11-29，冻结）未通过质量门，唯一原因是与参考解不一致：覆盖良好（49 站/97 条记录，空隙 38.9°，4 象限），但与 USGS 的 Kagan 角 38.3°、与 GCMT 29.3°。节面 28/73/-83 与 183/19/-113；Mw 7.18，M0 为 USGS 的 219%；质心深度在 11 km 下界。诊断：浅源不确定性（W63），不是覆盖问题，因此不做扩大台站池重解。无可接受的生产机制。</p><figure><img alt="未通过质量门的生产 ZR、Mode A′、研究 ZR 与 T 解、USGS Mww 与 GCMT 的震源球" loading="lazy" src="figures/mechanisms_zr_tweight.png"/><figcaption>下半球震源球，标注 Mw 与相对生产 ZR（A）的 Kagan 角。A 与 Mode A′ 未通过质量门；T 候选质量不合格（深度在 10 km 节点）；USGS 与 GCMT 为描述性参考。</figcaption></figure><div class="metrics"><div><span>质量门</span><b>failed</b></div><div><span>台站/记录</span><b>49 / 97</b></div><div><span>方位空隙</span><b>38.9°</b></div><div><span>Mw（ZR）</span><b>7.18</b></div><div><span>与 USGS/GCMT 的 Kagan 角</span><b>38.3° / 29.3°</b></div><div><span>质心深度</span><b>11 km (bound)</b></div></div><details class="aux"><summary>辅助图与说明</summary><div class="details-body"><p>冻结解：质心深度 11 km（最小深度界）、持续时间 40 s（下限）、东移 100 km、拟合 0.928。M0 7.50e+19 N m 为 USGS Mww 的 219%、GCMT 的 207%；倾角 73°/19°，GCMT 为 44°/47°，USGS 为 43°/57°。诊断性 Mode A′ 解（P-W1a，50 站）同样失败（Kagan 44.8°，Mw 7.05）。震源浅于约 30 km 时长周期 Mrθ/Mrφ 项难以约束（Kanamori & Given 1981），倾角与矩相互折中；质心卡在最浅深度正是这一失败类别（BRIEF W63），增加台站解决不了。</p><p>辅助检查，研究性 ZRT T 权重选择器（30 站/49 条记录，空隙 50°）：ZR 最弱方向是 Mrθ/Mrφ 倾滑对（最弱/最强奇异值 0.097），各权重均停在最浅节点（10 km）。选中 w = 0.75（无标记），Mw 7.03，186/66/-102 / 33/27/-65，与 A 的 Kagan 48.1°；w = 0 为 Mw 6.99，186/33/-109 / 28/59/-78。质量报告标记深度在网格节点（W60 下属严重）、深度与持续时间触界、折叠 Kagan 达 40°，因此该候选不运行 FF（W50）。</p><p>参考解（描述性）：USGS Mww 175/57/-119 与 40/43/-54，M0 3.42 × 10^19 N m，11.5 km；GCMT 192/47/-99 与 25/44/-80，M0 3.63 × 10^19 N m，12.8 km，质心 +6.9 s，半持续时间 7.5 s。两者都给出约 12 km 深、倾角 43–57° 的中等倾角正断层；均不确定哪一节面破裂。</p><p class="figure-links"><a href="data/fm-modeA-gate-frozen.json">生产 FM 质量门（未通过）</a> · <a href="data/fm-production-mechanism.json">生产 ZR 机制</a> · <a href="data/fm-tweight-quality-report.json">T 候选质量报告</a> · <a href="data/fm-mechanism-comparison.json">机制对照</a> · <a href="data/fm-modeA-prime-gate.json">Mode A′ 质量门（未通过）</a> · <a href="data/fm-tweight-decision.json">T 权重决策</a> · <a href="data/gcmt-reference.json">GCMT 参考</a></p></div></details>
+</div>
+</section>
+<section class="section" id="bp">
+<div class="section-head"><p class="kicker">A · BACK-PROJECTION</p><h2>高频辐射</h2></div>
+<div class="section-body">
+<p class="slot-summary">从零运行平衡 BP（W57；75 km 格、40–90°、0.5–2 Hz BMFM、同算子 P 前噪声）：AU 127 站（PSF 通过）、EU 463 站（PSF 通过）、AK 134 站（PSF 未分辨）；NA 未运行（≤ 90° 仅 4 站）。所有帧都通过噪声门，但 11.5–18 km 深度下 pP 比 P 晚 3.6–6.0 s，深度震相截止早于首个窗中心（5 s）：没有可解释的帧。BP 方向、长度与持续时间无法获得（W62）。诊断。</p><figure><img alt="AU、EU、AK 的 PSF、BMFM 峰位图、距离—时间图及事件与噪声统计" loading="lazy" src="figures/bp_guards_3arrays.png"/><figcaption>每行一个阵列。左：PSF（0.5–2 Hz）及半功率等值线。第二列：0–38 s 峰位（颜色 = P 后窗中心；× = 次峰），星 = ComCat 震中，品红箭头指向阵列。第三列：距震中距离与窗中心时间；灰带 = 含 pP 的窗口（全部）。右：网格最大统计量与同算子 P 前噪声最大值。窗中心相对对齐后的 P，不是校准源时间。没有可解释的帧。</figcaption></figure><p class="figure-links"><a href="data/bp-frames-guarded.csv">全部帧及守卫标志</a> · <a href="data/bp-guards.json">守卫汇总（PSF、噪声、pP）</a> · <a href="data/bp-direction-from-table.json">峰值表（W56）</a> · <a href="data/sequence-check-w35.json">序列检查（W35）</a></p><details class="aux"><summary>辅助图与说明</summary><div class="details-body"><p>为何从零运行（W57）：2026-12-02 的 BP 批处理从未运行本事件；Mode A（2026-11-29）只用了 AU 与 AK，未平衡，EU 失败、NA 无台站。2026-12-05 23:00–23:21 UTC 重新 FDSN 取数；噪声/成像 23:21–23:40 UTC。起时与位置：当前 ComCat（14:33:40.279，32.3547°N 93.8178°E，18 km）。W35：ComCat ±60 s/200 km、M ≥ 6.5 只返回主震。</p><p>守卫：W46——所有最终台站 40–90°。W37——AU 731 km²/旁瓣 0.076（通过；孔径从下载到最终缩小 36%），EU 1149 km²/0.10（通过），AK 3865 km²/0.28（未分辨）。W36——EU 一站（FR.URDF，RMS 比 2.05）被标记。W40——窗中心 5–40 s 的每帧都 ≥ 噪声最大值的 2 倍。W44/W53/W57/W62——截止 = min(pP−P) − 5 s = −1.4 s（11.5 km）、−1.0 s（12.8 km）、+0.6–0.8 s（18 km），都早于首个 5 s 窗中心。</p><p>峰值表（W56，bp-direction-from-table.json；仅供参考，每帧都含 pP）：AU 最远单峰帧 22 s 时向 140° 58 km，平均向 150° 24 km；EU 36 s 时向 254° 78 km，平均向 233° 13 km；AK（PSF 未分辨）向 112° 30 km。两个 PSF 合格阵列的平均方位相差 83°（W54 不通过），且 AU 轨迹沿 AU 反方位（约 148°），这是深度震相/阵列几何伪影的特征。峰值表窗口 0–38 s 按 t95 = 28 s 设定；后来的 FF 给出 t95 44–55 s，但没有帧可解释，结论不变。</p><p>与 Mode A 对比：Mode A 的 AU 轨迹同样向东南移动（16–28 s 约 50–58 km）。其主要结论方向（208°）与“hf_duration 48 s”没有依据（不使用 W38 的时间）：在带 pP 门控的平衡运行下这些量无法获得。</p></div></details>
+</div>
+</section>
+<section class="section" id="fault">
+<div class="section-head"><p class="kicker">A · FINITE FAULT</p><h2>有限断层模型</h2></div>
+<div class="section-body">
+<div class="empty-state"><span aria-hidden="true" class="empty-mark">—</span><div><h3>尚未生成</h3><p>失败/等待：无可接受的生产机制。生产 W 震相 ZR 未通过质量门，质心在 11 km 最小深度界（浅源不确定性，W63），因此 A_auto 没有可用于启动有限断层的机制；尽管安装版 FF 策略提供外部（USGS/GCMT）机制后备，A_auto 也不使用。实际运行的有限断层分别带标签放在其他位置：基于未通过质量门的 ZR 节面者在 B 第一层（诊断），基于 GCMT 节面者在 B 第二层（A_ref_input），含 NISAR 者在 C。</p></div></div>
+</div>
+</section>
+<section class="section" id="automatic-integrated">
+<div class="section-head"><p class="kicker">A · INTEGRATED RESULTS</p><h2>BP–FF 综合</h2></div>
+<div class="section-body">
+<div class="empty-state"><span aria-hidden="true" class="empty-mark">—</span><div><h3>尚未生成</h3><p>无结果：A 没有有限断层（无可接受的生产机制），BP 也没有可解释的帧（每个窗口都含 pP），因此没有 BP–FF 综合。</p></div></div>
+</div>
+</section>
+</div>
+<div aria-labelledby="tab-agent" id="panel-agent" role="tabpanel" tabindex="0">
+<section class="section stage-section" id="agent">
+<div class="section-head"><div class="stage-marker small">B</div><p class="kicker">AGENT-GUIDED FAR-FIELD</p><h2>Agent 引导修正</h2></div>
+<div class="section-body">
+<p class="lead">第一层评价基于本事件自身（未通过质量门）机制实际完成的运行；第二层把震后研究与外部几何分支（A_ref_input）同第一层对照。</p>
+<div class="status-note"><strong>当前状态</strong><span>Agent 引导，诊断；尚无人工反馈。</span></div>
+<div class="agent-tier" id="agent-basic">
+<div class="tier-label">01 · SELF-CHECK &amp; TECTONICS</div><h3>第一层：模块自检与区域背景</h3>
+<p class="slot-summary">第一层 = 基于未通过质量门的 ZR 两节面的诊断性 FF（不是 A，W63）：Mw 7.18（USGS 的 2.15 倍），滑动铺满 90 km 网格，t95 49–55 s；目标函数差距 7.7% 偏向陡的东南东倾节面，但 GCMT 几何使其反转（1.3% 偏西倾）→ 远场未分辨（W62）。未触发 W26/W58；T 候选质量不合格未运行；余震面检验不适用。独立证据（震中以东约 15 km 的地表破裂、Sentinel-1）条件性偏好西倾节面。尚无人工反馈。</p><figure><img alt="基于未通过质量门的 ZR NP1（28°/73°）的诊断性 FF：地表投影、滑动与矩率" loading="lazy" src="figures/ffzr_np1_b_seedm7.png"/><figcaption>左：保存子断层的地表投影（星 = 当前 ComCat 震中；FF 震源为在其西南西 3.7 km 的 event.txt 位置）。中：节面上的滑动（所有运行共用 0–6 m 色标），以震源为原点沿走向与倾向。右：起时后的矩率，标出 t95 与主脉冲结束。仅远震，诊断，暂缓发布。</figcaption></figure><figure><img alt="基于未通过质量门的 ZR NP2（183°/19°）的诊断性 FF" loading="lazy" src="figures/ffzr_np2_b_seedm7.png"/><figcaption>与 NP1 图相同，为浅倾西倾的 ZR 节面；网格顶部在 6.2 km。</figcaption></figure><details class="aux"><summary>辅助图与说明 · 2</summary><div class="details-body"><p>基于未通过质量门的生产 ZR 的诊断性 FF（不是 A 的结果，W63；科学执行模式，原生准入通过，暂缓发布）：重新 FDSN 取数（第 3 次尝试，2026-12-06 00:17–00:25 UTC；体波 61 道/42 站，面波 53/35），ZR 张量与矩，3.125 km/s，起时 14:33:40.289 与位置 32.3376°N 93.7837°E 取自时间守卫锁定的 Grond event.txt（在当前 ComCat 西南西 3.7 km）。ZR NP1 东南东倾（28°/73°）：Mw 7.18、峰值滑动 2.90 m、t95 49.3 s、目标函数 0.2174、误差 0.1867；ZR NP2 西倾（183°/19°）：Mw 7.18、峰值滑动 2.17 m、t95 55.3 s、目标函数 0.2341、误差 0.1859。目标函数差距 7.7% 偏向陡的东南东倾节面。观测 SH/P 2.48，合成 1.82 / 1.63；P 相关中位数 0.61 / 0.61，SH 0.35 / 0.45（不用 SH 振幅，W34）。</p><p>内部检查。W26/W58 的拟合门槛（误差 < 0.5、P 相关 > 0.5）：满足。W26 逐单边：NP1 首列 8.7%、末列 1.7%、顶行 11.4%、底行 3.8%——其顶行到 0.5 km（地表安全调整），不计；NP2 首列 9.4%、末列 2.2%、顶行 6.4%、底行 5.9%——顶行在 6.2 km，计入。最大计入边 9.4% < 10%：未触发。W58：主滑动沿走向 86 / 72 km，Wells & Coppersmith（1994）正断层长度为 51 km，峰值滑动低于 USGS 的 5.5 m：不紧凑，未触发——滑动反而铺满整个 90 km 网格。主脉冲结束 55 / 62 s，t95 49 / 55 s。FF Mw 7.18 保持 ZR 矩，为 USGS 的 215%（W30）。</p><p>未运行及原因：T 权重候选（w = 0.75）——质量不合格（深度在 10 km 节点，W60 下属严重；W50）；6.0 km/s 变体——Mww 7.0 < 7.5 且 BP 为诊断；嵌套扩网——未触发 W26；低平滑/更长网格——未触发 W58；W32 扩大台站池的 FM 重解——失败属于深度下界类（W63），不是覆盖问题。</p><p>余震面检验（W60）：不适用——100 km 内 49 个 ComCat M ≥ 3 余震中有 47 个深度固定为 10 km，没有平面拟合或深度误差可用。平面长轴 36°（NNE），中心在震中以东 8 km、以北 12 km；只有走向信息，不能区分节面。CENC 报告 310 个重定位余震浅于约 20 km、呈 NNE 展布，仅有新闻稿图件。</p><p>节面评估（W41/W51/W54/W62，按几何配对）：远场差距在 ZR 几何下 7.7% 偏东南东倾，在 GCMT 几何下 1.3% 偏西倾（B 第二层）→ 变号，远场未分辨。独立、对节面敏感的证据：地表破裂在震中以东约 15 km、迹线近南北（约 18 km 深的震源在 47° 西倾节面上到地表约在东 17 km；东南东倾节面则会出露在西北西）；从未用于任何反演的 Sentinel-1 LiCSAR 在两种几何下都偏好西倾模型（C）；USGS 用 192°/50° 拟合 NISAR。反对证据：CENC/地质所新闻稿把 InSAR 解读为东南倾。页面措辞：远场未分辨；独立证据条件性偏好西倾节面。</p><p>响应审计（W2，仅引用）：26 站的 238 个通道中有 118 个含多级 PolesZeros；所用道中体波 28/61、面波 23/53 受影响；振幅误差 0.06–0.68%（只取首级响应），不影响结果。</p><p>震前：藏中通过并存的正断与走滑以约 10 mm/yr 沿 ESE–WNW 伸展（Molnar & Lyon-Caen 1989）；雅鲁藏布以北的裂谷较短，位于走滑段交汇处（Armijo 等 1986）；震中位于嘉黎与甘孜—玉树断裂之间的向东伸展带内（Wang & Shen 2020）。青藏 Mw 6–7 正断地震倾角 40–50°，滑动在顶部 10–15 km，需要 InSAR 才能分辨节面（Elliott 等 2010）；最近的已研究类比是 2016 年 Mw 5.9 杂多斜向正断地震（Yu 等 2020），最近的大地震是 2025 年 Dingri Mw 7.0 地堑型地震（Guo 等 2026）。</p><figure><img alt="代表性波形拟合，ZR NP1" loading="lazy" src="figures/ffzr_np1_waveform_fits.png"/><figcaption>观测（深色）与合成（红色）训练波形：三个方位的 P、SH、Rayleigh 与 Love；每道按观测峰值归一化，并标出 NRMSE。完整指标见 data/ffzr_np1_waveform_metrics.csv。</figcaption></figure><figure><img alt="代表性波形拟合，ZR NP2" loading="lazy" src="figures/ffzr_np2_waveform_fits.png"/><figcaption>同上，NP2。</figcaption></figure><p class="figure-links"><a href="data/ffzr-summary.json">FF 指标（全部运行）</a> · <a href="data/ffzr-np1-model.txt">ZR NP1 模型</a> · <a href="data/ffzr-np2-model.txt">ZR NP2 模型</a> · <a href="data/ff-w58-extent.json">W58 范围检查</a> · <a href="data/aftershock-trend.json">余震走向（W60 不适用）</a> · <a href="data/ffzr_np1_waveform_metrics.csv">NP1 波形指标</a> · <a href="data/ff-response-audit-w2.json">响应审计（W2）</a> · <a href="data/origin-precision.json">FF 所用起时</a></p></div></details>
+</div>
+<div class="agent-tier" id="agent-advanced">
+<div class="tier-label">02 · PUBLISHED STUDIES &amp; HUMAN FEEDBACK</div><h3>第二层：发表研究与人工反馈</h3>
+<p class="slot-summary">A_ref_input（GCMT 节面、ZR 矩；诊断）：两节面均完成，Mw 7.18；西倾 192°/47° 节面仅以 1.3% 占优（与 ZR 一对相反），且两者都比 ZR 几何拟合差。已发表模型（USGS、CENC、中科院青藏所）一致给出 Mw 6.95–7.0、16–22 s 与浅部滑动，地表破裂在震中以东约 15 km；节面不一致（USGS 西倾，CENC 新闻稿东南倾）。本项目 2 倍的矩解释了大部分差异。尚无人工反馈。</p><figure><img alt="GCMT 西倾节面（192°/47°）上的 A_ref_input FF" loading="lazy" src="figures/ref_ffzr_np2_b_seedm7.png"/><figcaption>GCMT 192°/47° 节面配 ZR 矩，3.125 km/s，仅远震，诊断；色标与第一层相同。顶行在地表。</figcaption></figure><details class="aux"><summary>辅助图与说明 · 1</summary><div class="details-body"><p>A_ref_input 条件分支（外部几何；在无可接受 ZR 时不是 W47 候选）：GCMT 节面配 ZR 张量与矩，诊断执行模式，独立冻结先验工作区与私有登记，重新取数（2026-12-06 00:25–00:32 UTC，W48），3.125 km/s，原生准入通过，暂缓发布。GCMT 东南东倾节面 25°/44°：Mw 7.18、峰值滑动 2.37 m、t95 46.3 s、目标函数 0.2625、误差 0.2285；GCMT 西倾节面 192°/47°：Mw 7.18、峰值滑动 2.44 m、t95 44.3 s、目标函数 0.2592、误差 0.2255。目标函数相对 ZR 几何：+20.7%（东南东倾）与 +10.7%（西倾）；节面差距 1.25% 偏西倾——与 ZR 一对符号相反且小于 5%。合成 SH/P 0.91 / 0.91（观测 2.48），P 相关 0.49 / 0.40，SH 相关 -0.06 / -0.08：GCMT 几何对远震波形的拟合比 ZR 几何差，这在 ZR 节面本就拟合同一资料时是预期的。最大单边 5.8%（两者顶行都在地表）。</p><p>已读的发表结果（2026-12-05 联网检索；来源见 D）：USGS FFM v2 用 192°/50°、滑动角 −119°、Mw 6.95、破裂速度 1.98 km/s，远震 + 1347 个 NISAR 偏移点，峰值滑动 5.53 m 位于 6.6 km，顶部 3 km 内最大 2.7 m。CENC：机制 26/53/−81，强震模型约 22 s、以双侧为主，峰值滑动 2.9 m 位于震中东南约 10 km；310 个重定位余震浅于约 20 km、呈 NNE 展布。中科院青藏所远震：约 16 s、Mw 6.95、峰值 1.96 m、约 9 km。中国地震局野外组：地表破裂在震中以东约 15 km，正断兼左旋，垂直约 3.5 m、左旋 0.9 m；新华社：发震构造为玛如乡断裂带，迹线近南北；烈度图：IX 度，地表破裂约 25 km。CENC/地质所新闻稿把 InSAR 解读为东南倾断层。</p><p>与第一层对照。一致：NNE 走向构造上的正断，主要矩释放在前约 20–35 s 内，参考解给出浅源（≤ 12 km）。不同：（1）矩——所有已发表模型 Mw 6.95–7.0，本项目远场模型沿用未通过质量门的 ZR 矩（Mw 7.18，约 2.1 倍），这是本项目滑动铺满 90 km、t95 为 44–55 s 而非约 16–22 s 的主要原因；（2）滑动深度——已发表的峰值滑动在 6–10 km 并有地表破裂，本项目的滑动宽而深达约 30 km；（3）节面——已发表的单面模型互相矛盾（USGS 西倾；CENC 新闻稿东南倾）；本项目远场无法分辨，独立资料偏向西倾。这些差异来自矩与几何先验，而不是资料处理（W2 审计 ≤ 0.7%）。</p><figure><img alt="GCMT 东南东倾节面（25°/44°）上的 A_ref_input FF" loading="lazy" src="figures/ref_ffzr_np1_b_seedm7.png"/><figcaption>同上，GCMT 25°/44° 节面。</figcaption></figure><p class="figure-links"><a href="https://earthquake.usgs.gov/earthquakes/eventpage/us6000u43g/finite-fault">USGS 有限断层</a> · <a href="https://www.stdaily.com/web/gdxw/2026-10/25/content_602554.html">CENC 技术图件（科技日报）</a> · <a href="https://m.gmw.cn/2026-10/26/content_1304579587.htm">中国地震局地表破裂报道</a> · <a href="data/ffzr-ref-np2-model.txt">GCMT 西倾模型</a> · <a href="https://itpcas.cas.cn/new_kycg/new_kyjz/202610/t20261023_8297160.html">中科院青藏所破裂过程</a> · <a href="data/ffzr-ref-np1-model.txt">GCMT 东南东倾模型</a></p></div></details>
+</div>
+</div>
+</section>
+</div>
+<div aria-labelledby="tab-nearfield" id="panel-nearfield" role="tabpanel" tabindex="0">
+<section class="section stage-section" id="nearfield">
+<div class="section-head"><div class="stage-marker small">C</div><p class="kicker">JOINT INVERSION</p><h2>近场联合反演</h2></div>
+<div class="section-body">
+<p class="slot-summary">已触发：真实 InSAR（750 km 内无 2026 年 10 月 GNSS）。NISAR p112 偏移（信噪比约 30；训练 1077、留出 270 点，网格内 55 点，W63）；Sentinel-1 077D/070A 从未反演。远场模型对 NISAR 预测差（VR 0.02–0.24）。原生远震 + NISAR 联合把留出 VR 提高到 0.32–0.65，GCMT 西倾联合最好（S1 χ²/N 2.1）。网格内节面偏好随几何翻转，不能区分节面（W62）。诊断，暂缓发布。</p><figure><img alt="远场对照：仅远震模型正演到 NISAR 与 Sentinel-1" loading="lazy" src="figures/c_insar_models.png"/><figcaption>上：NISAR 距离向偏移（轨道 112）观测与四个仅远震模型的 Okada 预测（从未拟合 InSAR）。下：LiCSAR Sentinel-1 077D 视线向（朝向卫星为正）。每个数据集去掉一个常数偏移；每行共用色标；chi2/N 与 VR 按全部点计算。</figcaption></figure><figure><img alt="C 联合模型：NISAR 留出与独立 Sentinel-1" loading="lazy" src="figures/c_insar_joint.png"/><figcaption>布局同上，为原生远震 + NISAR 联合模型。上：品红圈为留出的 NISAR 点（从未反演）；统计量只用留出点。下：Sentinel-1，从未用于任何反演。诊断，暂缓发布。</figcaption></figure><details class="aux"><summary>辅助图与说明 · 1</summary><div class="details-body"><p>检索与来源（W49/W52）。NGL steps.txt 没有本事件条目；500 km 内没有 NGL 台站有 2026 年 10 月资料（LHAZ，396 km，2023 年停止）；最近的在用台站（766–955 km）的静态信号可忽略。CMONOC GNSS 与中国地震局 InSAR 只有新闻图件；中国地震台网数据中心需注册（未注册；已为研究人员记录）。使用：（1）NISAR L 波段像素偏移，轨道 112，2026-10-19..10-31（距离向 568、方位向 779 点；USGS FFM 产品，2026-12-05 重新下载，sha256 与本项目 v17 副本相同）；USGS FFM 也用了这些资料，因此它们独立于本项目模型，但不独立于 USGS。（2）COMET LiCSAR Sentinel-1 077D_05685 与 070A_05678，2026-10-14..11-07，块中值降采样（546 与 439 点；符号经 USGS 模型检验，VR 0.80）。两个时段都包含数天的震后形变与余震（最大 M5.7）。LiCSAR 的两个 NISAR 040 轨帧止于约 93.7°E 以西，未使用。</p><p>噪声与共模（W60/W64）：σ 取 USGS 模型预测 < 3 cm 处的稳健 MAD——NISAR 距离向 0.078 m、方位向 0.054 m；S1 0.020 / 0.023 m。不做 GNSS 网络共模，而是每个数据集去掉一个常数偏移（近场占据了大部分场景，因此不再多去，W64）。远场对照（仅远震模型的 Okada 正演，从未拟合 InSAR）：NISAR χ²/N 21.5 / 25.9（ZR NP1/NP2）与 23.5 / 19.1（GCMT），VR ≤ 0.24，预测 ≤ 0.6 m 而观测 2.0 m；USGS（拟合了 NISAR，仅描述）χ²/N 7.1、VR 0.74。节面偏好：NISAR 在 ZR 几何下偏东南东倾，在 GCMT 几何下偏西倾（GCMT 一对不可分，S 1295 < 2N）→ 不稳定；S1 在两种几何下都偏好西倾模型（Δχ² 33854 与 6314，可分），但所有远场模型的 S1 VR 均为负。</p><p>原生 C 联合（ff_runner_zr C 分支，数据类型 'imagery'；门文件 c_joint/conditional_gate.json）：远震资料 + NISAR 训练点（哈希划分在任何拟合前固定；留出点从未写入 FF 输入），各轨按逆方差加权，每轨一个常数偏移，网格、先验与种子与仅远震运行相同；四个运行均原生准入通过，暂缓发布。远震目标函数上升 +7.8% / +10.2%（ZR）与 +20.7% / +17.9%（GCMT）；Mw 保持 7.18（ZR 矩）；峰值滑动 4.8 / 3.7 / 5.7 / 7.4 m，现集中在震中附近顶部约 10 km。NISAR 留出（全部 270 点）χ²/N 13.6 / 16.0 / 15.3 / 8.5，VR 0.43 / 0.32 / 0.35 / 0.65（USGS 0.70）。所有网格之内（55 点）：ZR 一对偏东南东倾（VR 0.61 对 0.45），GCMT 一对偏西倾（0.65 对 0.47）→ 变号，不作节面证据（W62）。S1（从未反演）：χ²/N 5.5 / 5.8 / 2.4 / 2.1，同样以 GCMT 西倾联合模型最好。</p><p>解读。近场资料要求浅而集中的滑动（地表破裂附近顶部约 10 km 内数米），仅远震模型把它摊开了。整体最好的是 GCMT 西倾联合模型——这也是 USGS 采用的几何，并与震中以东的地表破裂一致——但 C 的节面检验本身依赖几何，因此 C 不决定节面。逐网格的仅 NISAR 静态反演（诊断，NNLS + Laplacian，同一划分）给出留出 VR 0.51 / 0.52（ZR）与 0.30 / 0.68（GCMT），未充分正则化的峰值达 12–39 m；仅作几何诊断。所有 C 模型保持 ZR 的 2 倍矩，其滑动幅值不予采纳。</p><figure><img alt="GCMT 西倾节面上的 C 联合滑动" loading="lazy" src="figures/ref_ffzr_np2_c_seedm7.png"/><figcaption>GCMT 192°/47° 节面上的 C 联合（远震 + NISAR 训练），ZR 矩，色标与 B 相同；滑动集中在震源东北侧顶部约 10 km。诊断，暂缓发布。</figcaption></figure><p class="figure-links"><a href="data/c-nisar-results.json">NISAR 对照、联合留出与可分性</a> · <a href="data/c-s1-results.json">Sentinel-1 独立检验</a> · <a href="data/c-joint-gate.json">C 门（划分、权重）</a> · <a href="https://gws-access.jasmin.ac.uk/public/nceo_geohazards/LiCSAR_products/EQ/us6000u43g.html">LiCSAR 事件产品</a> · <a href="data/ffzr-ref-np2-c-model.txt">GCMT 西倾联合模型</a> · <a href="data/ffzr-np1-c-model.txt">ZR NP1 联合模型</a></p></div></details>
+</div>
+</section>
+</div>
+<div aria-labelledby="tab-science" id="panel-science" role="tabpanel" tabindex="0">
+<section class="section science-exploration" id="scientific-exploration"></section>
+</div>
+<section class="section" id="references">
+<div class="section-head"><p class="kicker">REFERENCES &amp; DATA</p><h2>参考与数据</h2></div>
+<div class="section-body">
+<div class="reference-grid"><div><h3>外部参考</h3><ul><li><a href="https://earthquake.usgs.gov/earthquakes/eventpage/us6000u43g">USGS 事件</a></li><li><a href="https://earthquake.usgs.gov/earthquakes/eventpage/us6000u43g/finite-fault">USGS 有限断层</a></li><li><a href="https://www.globalcmt.org/CMTsearch.html">Global CMT 检索</a></li><li><a href="https://gws-access.jasmin.ac.uk/public/nceo_geohazards/LiCSAR_products/EQ/us6000u43g.html">COMET LiCSAR 产品</a></li><li><a href="https://www.news.cn/politics/20261023/894ba43d78e44ed0bc03781ff0c535fb/c.html">CENC 专家解读（新华社）</a></li></ul></div><div><h3>模型与数据下载</h3><ul><li><a href="data/ffzr-np1-model.txt">ZR NP1（诊断）</a> / <a href="data/ffzr-np2-model.txt">ZR NP2（诊断）</a> / <a href="data/ffzr-ref-np2-model.txt">GCMT 西倾（A_ref_input）</a> / <a href="data/ffzr-ref-np2-c-model.txt">GCMT 西倾联合（C）</a> / <a href="data/source-manifest.json">来源清单（哈希）</a></li></ul></div></div>
+<details><summary>数据说明</summary><div class="details-body"><p>2026-12-04 的 Codex 手工编辑草稿（finish_report.py）已被取代并移出 public/。FF 震源为 event.txt 位置（32.3376°N 93.7837°E，18 km），在当前 ComCat 西南西 3.7 km；图中标注当前 ComCat 震中。</p></div></details>
+<p class="updated">结果快照: 2026-12-06 · 事件 ID: us6000u43g</p>
+</div>
+</section>
+</div>
+</main>
+<footer><div class="wrap">Earthquake research <span>·</span> Event report</div></footer>
+</body>
+</html>

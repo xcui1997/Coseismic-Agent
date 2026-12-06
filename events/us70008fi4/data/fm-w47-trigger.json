@@ -1,0 +1,150 @@
+{
+ "rows": [
+  {
+   "key": "A_production_ZR",
+   "M0": 2.402793219443593e+20,
+   "Mw": 7.52,
+   "planes": [
+    [
+     38.8,
+     47.3,
+     110.9
+    ],
+    [
+     189.4,
+     46.6,
+     68.8
+    ]
+   ],
+   "kagan_to_A_deg": 0.0
+  },
+  {
+   "key": "B1_selector_chosen",
+   "M0": 2.2485755019561242e+20,
+   "Mw": 7.501,
+   "planes": [
+    [
+     28.5,
+     38.2,
+     98.1
+    ],
+    [
+     198.2,
+     52.2,
+     83.7
+    ]
+   ],
+   "kagan_to_A_deg": 12.6,
+   "t_weight": 0.25
+  },
+  {
+   "key": "usgs_mww",
+   "M0": 1.96e+20,
+   "Mw": 7.462,
+   "planes": [
+    [
+     23.4,
+     42.9,
+     91.8
+    ],
+    [
+     200.9,
+     47.1,
+     88.3
+    ]
+   ],
+   "kagan_to_A_deg": 14.3,
+   "note": "double couple from nodal plane + M0"
+  },
+  {
+   "key": "gcmt",
+   "M0": 2.067654589142007e+20,
+   "Mw": 7.477,
+   "planes": [
+    [
+     31.9,
+     42.9,
+     102.9
+    ],
+    [
+     194.5,
+     48.4,
+     78.2
+    ]
+   ],
+   "kagan_to_A_deg": 7.3
+  }
+ ],
+ "W47_trigger": {
+  "pairs": [
+   {
+    "zr_plane": [
+     38.8,
+     47.3,
+     110.9
+    ],
+    "ref": "gcmt",
+    "ref_plane": [
+     31.9,
+     42.9,
+     102.9
+    ],
+    "strike_diff": 6.9,
+    "dip_diff": 4.4
+   },
+   {
+    "zr_plane": [
+     38.8,
+     47.3,
+     110.9
+    ],
+    "ref": "usgs_mww",
+    "ref_plane": [
+     23.4,
+     42.9,
+     91.8
+    ],
+    "strike_diff": 15.4,
+    "dip_diff": 4.4
+   },
+   {
+    "zr_plane": [
+     189.4,
+     46.6,
+     68.8
+    ],
+    "ref": "gcmt",
+    "ref_plane": [
+     194.5,
+     48.4,
+     78.2
+    ],
+    "strike_diff": 5.1,
+    "dip_diff": -1.8
+   },
+   {
+    "zr_plane": [
+     189.4,
+     46.6,
+     68.8
+    ],
+    "ref": "usgs_mww",
+    "ref_plane": [
+     200.9,
+     47.1,
+     88.3
+    ],
+    "strike_diff": 11.5,
+    "dip_diff": -0.5
+   }
+  ],
+  "max_abs_dip_diff": 4.4,
+  "M0_ratio_vs_gcmt": 1.162,
+  "M0_ratio_vs_usgs": 1.226,
+  "refgeom_triggered": false
+ },
+ "sources": {
+  "gcmt": "globalcmt.org 202003250249A read 2026-12-05",
+  "usgs": "ComCat moment-tensor us_70008fi4_mww read 2026-12-05"
+ }
+}

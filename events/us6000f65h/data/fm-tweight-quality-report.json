@@ -1,0 +1,189 @@
+{
+ "schema": "coseismic.fm_quality_report.v1",
+ "event_id": "us6000f65h",
+ "results": "<project>/handoff/codex_event_campaign_20261205/runs/us6000f65h_claude/fm_tweight/us6000f65h/ZRTgate_v3/multiweight/prefix_8000s/w0.25/RESULTS.json",
+ "results_sha256": "36f693d8f4508a87fc80057dcba66cae137bb3ffcbaf9eb5f139b400fa36696d",
+ "components": [
+  "Z",
+  "R",
+  "T"
+ ],
+ "Mw": 7.2017543835445785,
+ "nodal_planes_sdr_deg": [
+  [
+   266.0370963934508,
+   48.79252734617256,
+   32.75863920019636
+  ],
+  [
+   153.06564677797354,
+   65.97807577669914,
+   133.84174723633225
+  ]
+ ],
+ "source": {
+  "north_shift": 0.0,
+  "east_shift": -75000.0,
+  "depth": 10000.0,
+  "duration": 20.0,
+  "time_shift": 10.0
+ },
+ "coverage": {
+  "stations": 26,
+  "records": 41,
+  "records_by_component": {
+   "Z": 18,
+   "R": 9,
+   "T": 14
+  },
+  "azimuth_gap_deg": 80.58730285038155,
+  "quadrant_stations": [
+   7,
+   7,
+   2,
+   10
+  ],
+  "largest_quadrant_fraction": 0.38461538461538464,
+  "cells_total": 108,
+  "cells_complete": 7,
+  "cells_empty": 74,
+  "distance_range_deg": [
+   22.45641168902528,
+   74.41386102779461
+  ],
+  "distance_stations": {
+   "20-40": 5,
+   "40-60": 9,
+   "60-80": 12
+  },
+  "snr": {
+   "min": 3.0189970770857206,
+   "median": 5.259216322636739,
+   "n_below_5": 17
+  },
+  "cells_without_any_eligible_station": 74,
+  "cells_with_unselected_candidates": 2
+ },
+ "constraint": {
+  "zr_weak_direction": {
+   "Mnn": -0.001,
+   "Mee": -0.008,
+   "Mne": 0.013,
+   "Mnd": -0.069,
+   "Med": 0.997
+  },
+  "zr_weak_is_dip_slip_pair": true,
+  "zr_weakest_to_strongest_singular_value": 0.07935537662563925,
+  "t_share_of_weak_direction_constraint": 0.8631649862186254,
+  "largest_station_share_on_weak_direction": 0.3989138166153818,
+  "top_stations_on_weak_direction": [
+   {
+    "station": "IU.SSPA",
+    "share": 0.3989138166153818
+   },
+   {
+    "station": "C.GO03",
+    "share": 0.09249920778899794
+   },
+   {
+    "station": "II.NNA",
+    "share": 0.09176867942221008
+   }
+  ]
+ },
+ "stability": {
+  "random10_station_p50_deg": 2.941767034536443,
+  "random10_station_p95_deg": 8.78711670536261,
+  "refits": 300,
+  "fold_kagan_to_full_deg": [
+   3.93,
+   40.71,
+   1.62,
+   4.87,
+   1.62
+  ],
+  "fold_kagan_max_deg": 40.71339804153591,
+  "t_weight_used": 0.25,
+  "t_leverage_cap_used": 0.25
+ },
+ "numerics": {
+  "prefix_convergence": "passed",
+  "boundary_flags": [
+   "depth",
+   "duration"
+  ],
+  "run_status": "completed_conditional_research"
+ },
+ "thresholds": {
+  "stations_min": 20,
+  "records_min": 40,
+  "gap_warn_deg": 60,
+  "gap_severe_deg": 90,
+  "quadrant_fraction_warn": 0.5,
+  "complete_cell_fraction_warn": 0.2,
+  "max_distance_warn_deg": 65,
+  "single_station_leverage_warn": 0.25,
+  "stability_warn_deg": 10,
+  "stability_severe_deg": 20,
+  "fold_spread_warn_deg": 15,
+  "ff_shared_fraction_note": 0.3
+ },
+ "references": {
+  "kagan_deg": {
+   "USGS": 2.085725105438301,
+   "GCMT": 18.069101967873774
+  },
+  "use": "descriptive only; never a gate or selection criterion"
+ },
+ "agent_brief": [
+  {
+   "level": "warn",
+   "key": "azimuth_gap",
+   "what": "最大方位空隙 81°",
+   "why": "空隙方向缺少辐射花样约束",
+   "suggested_check": "补充空隙方位的台站，或检验节面在该方位的预测"
+  },
+  {
+   "level": "warn",
+   "key": "sparse_cells",
+   "what": "完整覆盖格 7/108；其中 74 格完全没有合格台站",
+   "why": "方位和震中距组合覆盖不足，覆盖指标看起来合格时也可能不稳定",
+   "suggested_check": "查看空格是\"无站可用\"还是\"有站未选\"；后者可放宽每格名额重算"
+  },
+  {
+   "level": "info",
+   "key": "weak_dip_slip",
+   "what": "Z/R 约束最弱的方向是 Mrθ/Mrφ（倾滑分量），T 提供其中 86% 的约束",
+   "why": "中等倾角倾滑机制最依赖这个方向；近直立走滑在这个方向的真实值接近 0，T 的误差会变成虚假倾滑",
+   "suggested_check": "用 dispatch_fm_tweight.py 由数据选择 T 权重；不要按与目录解的接近程度选择"
+  },
+  {
+   "level": "warn",
+   "key": "single_station_leverage",
+   "what": "IU.SSPA 占弱方向约束的 40%",
+   "why": "解在最弱的方向上依赖单个台站",
+   "suggested_check": "去掉该站重算对比；检查该站方位与响应元数据"
+  },
+  {
+   "level": "warn",
+   "key": "fold_spread",
+   "what": "各折解与全数据解最大相差 40.7°",
+   "why": "换一批训练台站并重新搜索源参数后，解变化大",
+   "suggested_check": "查看相差最大的折缺了哪些台站或方位"
+  },
+  {
+   "level": "warn",
+   "key": "depth_unresolved_shallow",
+   "what": "源深度停在最浅节点 10 km",
+   "why": "浅源时目标函数通常随深度变浅而下降（Mrθ/Mrφ 激发趋近于零，深度与矩、倾滑分量相互折中），这表示深度未被约束，不代表真实质心更浅；2026-12-04 加入 5 km 节点的检验中，四个事件都继续移向最浅节点，留站预测几乎不变，Mw 增大、机制转动 9–22°",
+   "suggested_check": "把深度当作未约束参数报告；给出 Mw 和机制随深度的变化；不要据此继续加更浅的节点"
+  },
+  {
+   "level": "warn",
+   "key": "parameter_at_boundary",
+   "what": "参数触及搜索边界：duration",
+   "why": "真实最优可能在网格之外",
+   "suggested_check": "扩大对应参数的搜索范围"
+  }
+ ]
+}

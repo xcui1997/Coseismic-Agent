@@ -1,0 +1,74 @@
+{
+  "schema": "us6000f65h.bp_guards.v1",
+  "arrays": {
+    "EU": {
+      "source_run": "<project>/handoff/campaign_review_20261129/haiti_bp_independent_20261202/bp_noise/prepared/us6000f65h/EU/imaging/full",
+      "stations": 456,
+      "station_distance_deg": [
+        58.77,
+        88.12
+      ],
+      "W46": {
+        "outside_40_90": 0,
+        "status": "pass"
+      },
+      "W37": {
+        "half_power_area_km2": 1290,
+        "sidelobe_beyond_60km": 0.083,
+        "status": "pass"
+      },
+      "W36": {
+        "statistic": "RMS(703-713 s)/RMS(pre-noise)",
+        "median": 0.99,
+        "max": 3.8,
+        "stations_ge2": 11,
+        "status": "pass"
+      },
+      "W40": {
+        "noise_max_statistic": 2.6896450873140068,
+        "frames_total": 481,
+        "frames_0_60s": 51,
+        "frames_0_60s_pass": 51,
+        "frames_0_60s_two_peaks": 2,
+        "frames_0_60s_edge": 0,
+        "status": "computed"
+      }
+    },
+    "NA": {
+      "source_run": "<project>/handoff/campaign_review_20261129/haiti_bp_independent_20261202/bp_noise/prepared/us6000f65h/NA/imaging/full",
+      "stations": 157,
+      "station_distance_deg": [
+        40.0,
+        53.74
+      ],
+      "W46": {
+        "outside_40_90": 0,
+        "status": "pass"
+      },
+      "W37": {
+        "half_power_area_km2": 2698,
+        "sidelobe_beyond_60km": 0.538,
+        "status": "unresolved"
+      },
+      "W36": {
+        "statistic": "RMS(703-713 s)/RMS(pre-noise)",
+        "median": 0.93,
+        "max": 1.61,
+        "stations_ge2": 0,
+        "status": "pass"
+      },
+      "W40": {
+        "noise_max_statistic": 2.645100397041477,
+        "frames_total": 481,
+        "frames_0_60s": 47,
+        "frames_0_60s_pass": 47,
+        "frames_0_60s_two_peaks": 47,
+        "frames_0_60s_edge": 0,
+        "status": "computed"
+      }
+    }
+  },
+  "code": "<project>/handoff/codex_event_campaign_20261205/runs/us6000f65h_claude/implementation/bp_guards.py",
+  "W35": "ComCat 2026-12-05: no M>=4 event within +-2 min / 200 km of us6000f65h; single-event origin 12:29:08.454",
+  "W44_W57": "hypocentre 10 km (catalog): pP-P ~3-4 s at 40-90 deg; W57 cutoff = pP - half window (5 s) < 0 -> pP inside the first 10 s window; no later exclusion window; shallow-source depth phases add 3-4 s of energy to every frame"
+}

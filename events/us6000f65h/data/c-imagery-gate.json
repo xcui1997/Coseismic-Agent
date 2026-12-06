@@ -1,0 +1,40 @@
+{
+  "schema": "us6000f65h.c_imagery_gate.v1",
+  "event_id": "us6000f65h",
+  "status": "accepted_for_conditional_training",
+  "checks": {
+    "event_scope": true,
+    "units": true,
+    "coordinates": true,
+    "time_or_offset_interval": true,
+    "weight_semantics": true
+  },
+  "check_notes": {
+    "event_scope": "S1 D142 2021-08-03..2021-08-15 contains the mainshock and ~22 h of post-event deformation incl. aftershocks (M5.8 2021-08-15 03:20 UTC may fall in window); not an instantaneous coseismic offset",
+    "units": "native insar_data.txt in cm (track file metres x 100), re-verified max |diff| 7.11e-15",
+    "coordinates": "lon/lat WGS84 from USGS product",
+    "time_or_offset_interval": "single interval 20210803-20210815",
+    "weight_semantics": "single track weight 1.0, per-track linear ramp estimated in the inversion from training points only"
+  },
+  "datasets": {
+    "imagery": {
+      "files": [
+        {
+          "path": "<project>/handoff/three_layer_rupture_campaign_20261202/remaining_actual_20261202/nearfield_audit/us6000f65h/imagery_only_gate/imagery_data.json",
+          "sha256": "278ed47b9d35fd9a3138dcf3bf651da838772a1149f62350809a2bf15a906e92",
+          "native_name": "imagery_data.json"
+        },
+        {
+          "path": "<project>/handoff/three_layer_rupture_campaign_20261202/remaining_actual_20261202/nearfield_audit/us6000f65h/imagery_only_gate/insar_data.txt",
+          "sha256": "5ac26deeefb1cd6bc573a9be70159c9f1f06c484c9234f0490c717b7aa868e8a",
+          "native_name": "insar_data.txt"
+        }
+      ]
+    }
+  },
+  "training_points": 956,
+  "held_points": 69,
+  "min_train_to_held_km": 5.011,
+  "split_manifest": "<project>/handoff/three_layer_rupture_campaign_20261202/remaining_actual_20261202/nearfield_audit/us6000f65h/D142_buffered_20261202/SPLIT_MANIFEST.json",
+  "limitations": "Holdout is one spatial block defined 2026-12-02 after original image processing (not raw-image blind); 142D covers ~22 h post-event; GNSS absent (Raimbault 2023 Zenodo record blocked by HTTP 403 on 2026-12-05)."
+}

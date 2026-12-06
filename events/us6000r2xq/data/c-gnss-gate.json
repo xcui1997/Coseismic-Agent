@@ -1,0 +1,50 @@
+{
+ "status": "observation_import_gates_not_scientific_release",
+ "created_utc": "2026-12-05T21:30:03Z",
+ "cases": [
+  {
+   "event_id": "us6000r2xq",
+   "status": "ready_conditional_daily_GNSS_offsets",
+   "ready_for_observation_import_with_stated_scope": true,
+   "scientific_release": false,
+   "multi_subevent_qualified": false,
+   "native_station_count": 6,
+   "static_json": {
+    "path": "<project>/handoff/codex_event_campaign_20261205/runs/us6000r2xq_claude/c_joint/training_plus_zero_weight_prediction_sites.json",
+    "sha256": "84f89af0419dbaa7d5f184fb59dae70e4799dd794f657d86d7338fb05478e8ba"
+   },
+   "native_txt_observations_exact": true,
+   "coordinate_system": "WGS84 latitude, longitude",
+   "observed_unit": "cm",
+   "component_order": [
+    "up",
+    "north",
+    "east"
+   ],
+   "observed_signs": "positive up, north, east",
+   "source_scope": "NGL IGS20 daily positions: mean 2025-08-23..27 minus linear trend 2025-07-10..08-21 evaluated at origin; event day excluded; no M>=5.5 aftershock within 700 km in the window; up to 5 days of early postseismic deformation included; pre-window 69 d after the 2025-05-02 Mw 7.4. Distances 262-562 km: regional, not near-field.",
+   "raw_source_bindings": {
+    "tenv3_dir": "<project>/handoff/codex_event_campaign_20261205/runs/us6000r2xq_claude/c_gnss/raw",
+    "sha256sums": "7c705119989b81e778c8980ea841035d39519af2ba145ecf0bf65f5f198578fa",
+    "url": "https://geodesy.unr.edu/gps_timeseries/IGS20/tenv3/IGS20/<STA>.tenv3",
+    "retrieved_utc": "2026-12-05T21:30:03Z",
+    "observed_steps": "<project>/handoff/codex_event_campaign_20261205/runs/us6000r2xq_claude/c_gnss/C_OBSERVED_STEPS.json",
+    "observed_steps_sha256": "af95962224ca133a3890522f29e2fce064c9e570e83a38176de977249a98907e"
+   },
+   "split": {
+    "training": [
+     "BLGS",
+     "DAL5",
+     "MBIO",
+     "ROBN"
+    ],
+    "holdout": [
+     "SPGT",
+     "PALM"
+    ],
+    "rule": "western Antarctic Peninsula sector (SPGT, PALM) held out; fixed before C runs and before predictions"
+   },
+   "holdout_handling": "SPGT, PALM appended with zero value and zero weight (prediction only); true values in frozen_holdout_observations.json"
+  }
+ ]
+}

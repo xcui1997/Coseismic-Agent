@@ -1,0 +1,101 @@
+"""Claude 2026-12-05 us6000kawn: C applicability check with the nearest continuous GNSS (NGL IGS20 daily tenv3, retrieved
+2026-12-05T17:52Z; SAMO 356 km, FTNA 416 km, ASPA 430 km from the epicentre). No GNSS within 300 km and no InSAR product exists, so
+this is NOT a near-field joint inversion; it only tests whether the expected static signal is detectable at all.
+PRE-REGISTERED (before predictions): step = mean(2023-05-11..05-17) - linear pre-event trend (2023-02-01..2023-05-09) at the event
+time (May 10 daily solution excluded: it mixes ~16 h pre / 8 h post). 1-sigma as in the iitd LAE1 estimator (pre residual scatter/sqrt(n)
+and post scatter/sqrt(n) in quadrature, floored at the median formal daily sigma). Predictions: Okada half-space (lambda = mu = 60 GPa)
+from each saved FF model (copied predict() from the iitd c_lae1.py). Decision: detectable only if |pred| > 2 sigma for some component."""
+import os, sys, json, math
+for k in ('OMP_NUM_THREADS', 'OPENBLAS_NUM_THREADS', 'MKL_NUM_THREADS'):
+    os.environ[k] = '1'
+import numpy as np, importlib.util, datetime as dt
+from pathlib import Path
+from pyrocko.modelling import okada_ext
+from pyrocko import orthodrome as od
+B = Path('<project>/handoff/codex_event_campaign_20261205/runs/us6000kawn_claude'); IN = B / 'c_search/input'
+spec = importlib.util.spec_from_file_location('g', '<project>/handoff/three_layer_rupture_campaign_20261202/implementation/bpff_plot_overlay.py')
+G = importlib.util.module_from_spec(spec); spec.loader.exec_module(G)
+LAM = MU = 60e9
+def yr(y, mo, d, h=0.0):
+    a = dt.datetime(y, mo, d) + dt.timedelta(hours=h); b = dt.datetime(y, 1, 1); return y + (a - b).total_seconds() / (365.25 * 86400)
+tq = yr(2023, 5, 10, 16.03)
+runs = {'A_NP1_3.125': 'zr_20261205/us6000kawn/ff/runs_consumer_v2/NP1/B_seed-7', 'A_NP2_3.125': 'zr_20261205/us6000kawn/ff/runs_consumer_v2/NP2/B_seed-7',
+        'B1_refgeom_GCMT_NP1': 'zr_20261205_refgeom/us6000kawn/runs/NP1/B_seed-7', 'B1_refgeom_GCMT_NP2': 'zr_20261205_refgeom/us6000kawn/runs/NP2/B_seed-7'}
+out = dict(design=__doc__, stations={})
+for st in ['SAMO', 'FTNA', 'ASPA']:
+    rows = [l.split() for l in (IN / f'{st}.tenv3').read_text().splitlines()[1:]]
+    t = np.array([float(r[2]) for r in rows]); X = np.array([[float(r[8]), float(r[10]), float(r[12])] for r in rows]); sig = np.array([[float(r[14]), float(r[15]), float(r[16])] for r in rows])
+    lat_s, lon_s = float(rows[0][20]), float(rows[0][21])
+    pre = (t >= yr(2023, 2, 1)) & (t < yr(2023, 5, 10)); post = (t >= yr(2023, 5, 11)) & (t < yr(2023, 5, 18))
+    rec = dict(lat=lat_s, lon=lon_s, n_pre=int(pre.sum()), n_post=int(post.sum()))
+    if pre.sum() < 20 or post.sum() < 3:
+        rec['status'] = 'insufficient_data'; out['stations'][st] = rec; continue
+    step, ss = [], []
+    for c in range(3):
+        p = np.polyfit(t[pre] - tq, X[pre, c], 1); res = X[pre, c] - np.polyval(p, t[pre] - tq)
+        step.append(float(X[post, c].mean() - p[1] - p[0] * (t[post].mean() - tq)))
+        e = math.sqrt((res.std(ddof=2) / math.sqrt(pre.sum())) ** 2 + (X[post, c].std(ddof=1) / math.sqrt(post.sum())) ** 2)
+        ss.append(max(e, float(np.median(sig[post, c]))))
+    rec.update(step_enu_mm=[1e3 * v for v in step], sigma_enu_mm=[1e3 * v for v in ss], dist_km=float(od.distance_accurate50m(-15.6278, -174.4925, lat_s, lon_s) / 1e3), models={})
+    for k, r in runs.items():
+        run = B / r
+        if not (run / 'Solucion.txt').exists():
+            rec['models'][k] = 'missing'; continue
+        models, _ = G.ff_model(run); src, dis = [], []
+        for m in models:
+            seg = m['seg']; L, W = seg['delta_strike'] * 1e3, seg['delta_dip'] * 1e3
+            for q in m['rows']:
+                la, lo, dep, slip, rake = q[0], q[1], q[2], q[3] / 100, q[4]
+                n, e = od.latlon_to_ne_numpy(np.array([lat_s]), np.array([lon_s]), np.array([la]), np.array([lo]))
+                src.append([n[0], e[0], dep * 1e3, seg['strike'], seg['dip'], -L / 2, L / 2, -W / 2, W / 2])
+                dis.append([math.cos(math.radians(rake)) * slip, math.sin(math.radians(rake)) * slip, 0.0])
+        res = np.asarray(okada_ext.okada(np.array(src), np.array(dis), np.zeros((1, 3)), LAM, MU, nthreads=1, rotate_sdn=0, stack_sources=1))
+        d = res[0, :3] if res.ndim == 2 else res.sum(0)[0, :3]
+        pred = [1e3 * d[1], 1e3 * d[0], -1e3 * d[2]]
+        rec['models'][k] = dict(pred_enu_mm=pred, pred_over_2sigma=[abs(a) / (2 * b) for a, b in zip(pred, rec['sigma_enu_mm'])])
+    out['stations'][st] = rec
+det = [k for s in out['stations'].values() for k, v in s.get('models', {}).items() if isinstance(v, dict) and max(v['pred_over_2sigma']) > 1]
+out['decision'] = 'detectable for ' + ', '.join(sorted(set(det))) if det else 'not detectable: every model predicts < 2 sigma at every station and component -> C not triggered (no joint inversion)'
+json.dump(out, open(B / 'c_search/C_REGIONAL_GNSS_CHECK.json', 'w'), indent=1)
+print(json.dumps({s: {k: v for k, v in r.items() if k in ('step_enu_mm', 'sigma_enu_mm', 'dist_km', 'models', 'status')} for s, r in out['stations'].items()}, indent=1, default=str)); print(out['decision'])
+
+# ---- POST-HOC (declared after seeing that predictions reach 2-4 mm, i.e. above the a-priori expectation of < 1 mm):
+# (1) empirical noise of the same step estimator at 60 pseudo-event dates (2021-06 .. 2024-06, excluding +/-30 days around the
+#     mainshock and any day with a missing post window), per station/component; (2) horizontal-only chi2 and vector misfit with the
+#     empirical sigma for every model and the null; (3) a plane-discrimination statistic (difference of chi2 between planes).
+rng = np.random.default_rng(20261205)
+for st, rec in out['stations'].items():
+    if 'step_enu_mm' not in rec:
+        continue
+    rows = [l.split() for l in (IN / f'{st}.tenv3').read_text().splitlines()[1:]]
+    t = np.array([float(r[2]) for r in rows]); X = np.array([[float(r[8]), float(r[10]), float(r[12])] for r in rows])
+    cands = np.arange(yr(2021, 6, 1), yr(2024, 6, 1), 1 / 365.25); cands = cands[np.abs(cands - tq) > 30 / 365.25]
+    steps = []
+    for tc in rng.permutation(cands):
+        pre = (t >= tc - 98 / 365.25) & (t < tc - 1 / 365.25); post = (t >= tc + 1 / 365.25) & (t < tc + 8 / 365.25)
+        if pre.sum() < 40 or post.sum() < 4:
+            continue
+        s = []
+        for c in range(3):
+            p = np.polyfit(t[pre] - tc, X[pre, c], 1); s.append(1e3 * (X[post, c].mean() - p[1] - p[0] * (t[post].mean() - tc)))
+        steps.append(s)
+        if len(steps) == 60:
+            break
+    steps = np.array(steps); emp = steps.std(axis=0, ddof=1) if len(steps) > 5 else np.array([np.nan] * 3)
+    rec['posthoc_empirical'] = dict(n_pseudo_dates=int(len(steps)), empirical_sigma_enu_mm=emp.tolist(),
+                                    observed_step_percentile_enu=[float((np.abs(steps[:, c]) < abs(rec['step_enu_mm'][c])).mean() * 100) for c in range(3)] if len(steps) else None)
+summ = {}
+for k in list(runs) + ['null']:
+    chi, mis, n = 0.0, 0.0, 0
+    for st, rec in out['stations'].items():
+        if 'posthoc_empirical' not in rec:
+            continue
+        obs = np.array(rec['step_enu_mm'][:2]); sg = np.array(rec['posthoc_empirical']['empirical_sigma_enu_mm'][:2])
+        pred = np.zeros(2) if k == 'null' else np.array(rec['models'][k]['pred_enu_mm'][:2])
+        chi += float((((pred - obs) / sg) ** 2).sum()); mis += float(np.sum((pred - obs) ** 2)); n += 2
+    summ[k] = dict(horizontal_chi2_empirical=chi, n=n, rms_horizontal_misfit_mm=float(np.sqrt(mis / n)))
+out['posthoc_horizontal_summary'] = summ
+out['posthoc_note'] = ('Post-hoc. Predictions differ between planes/geometries by <= 1 mm, below the empirical sigma, so the regional GNSS cannot '
+                       'discriminate planes; it is an amplitude/sign hold-out only. Not a near-field data set: no joint inversion.')
+json.dump(out, open(B / 'c_search/C_REGIONAL_GNSS_CHECK.json', 'w'), indent=1)
+print(json.dumps({s: r.get('posthoc_empirical') for s, r in out['stations'].items()}, indent=1)); print(json.dumps(summ, indent=1))

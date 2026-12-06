@@ -1,0 +1,152 @@
+{
+ "design": "Claude 2026-12-05 us6000t7zp (estimator copied from runs/us6000r2xq_claude/implementation/c_regional_gnss.py; dates/stations changed):\nGNSS sequence steps from NGL IGS20 daily tenv3 (downloaded 2026-12-05, c_gnss/raw/ACQUIRED_UTC.txt, SHA256SUMS; NGL steps.txt flags both\nus6000t7zc and us6000t7zp at these sites, type 2 = catalogue-based potential step). DAILY SOLUTIONS CONTAIN BOTH EVENTS (32 s apart) -> they measure\nthe SEQUENCE offset only (W58: not usable for a single event; usable as a test of a sequence-level model such as the t7zc-origin FF here).\nPRE-REGISTERED before any model prediction: step = mean(2026-06-25..2026-06-29) minus a linear trend fitted to 2026-05-13..2026-06-23 (42 d), evaluated at\n2026-06-24 22:04:32 UTC (the 24 Jun daily solution mixes ~22 h pre / 2 h post and is excluded). 1-sigma = empirical, same estimator at up to 80\npseudo-event dates (>= 2021, excluding +-30 d of the event); stations with < 25 pre days are not used (COR0, MARA: 4 pre days; BARQ: no data in window).",
+ "stations": {
+  "CCS1": {
+   "lat": 10.4891126242,
+   "lon": -66.887776634,
+   "n_pre": 42,
+   "n_post": 5,
+   "step_enu_mm": [
+    -464.3470641463955,
+    -5.405325442838841,
+    34.001478271306055
+   ],
+   "n_pseudo_dates": 80,
+   "empirical_sigma_enu_mm": [
+    1.1534920317527935,
+    1.1153201326231734,
+    3.515227765328826
+   ],
+   "status": "ok"
+  },
+  "CN40": {
+   "lat": 12.1800435418,
+   "lon": -68.9580145176,
+   "n_pre": 42,
+   "n_post": 5,
+   "step_enu_mm": [
+    9.916590791828956,
+    -7.0575293793895675,
+    8.780567253651622
+   ],
+   "n_pseudo_dates": 80,
+   "empirical_sigma_enu_mm": [
+    0.9171476299072898,
+    1.0866842628153461,
+    3.0835259149658962
+   ],
+   "status": "ok"
+  },
+  "BON3": {
+   "lat": 12.1472893061,
+   "lon": -68.2736891807,
+   "n_pre": 42,
+   "n_post": 5,
+   "step_enu_mm": [
+    11.336714841343044,
+    -6.192440430559427,
+    7.9214849914748635
+   ],
+   "n_pseudo_dates": 80,
+   "empirical_sigma_enu_mm": [
+    0.9690157910815888,
+    0.9385074853170392,
+    3.0319567186881513
+   ],
+   "status": "ok"
+  },
+  "BONK": {
+   "lat": 12.1472523187,
+   "lon": -68.2736639221,
+   "n_pre": 42,
+   "n_post": 5,
+   "step_enu_mm": [
+    10.999266291479904,
+    -6.924861652806022,
+    6.888263142514121
+   ],
+   "n_pseudo_dates": 80,
+   "empirical_sigma_enu_mm": [
+    0.9261702426063111,
+    0.9880752854335795,
+    3.648947624042562
+   ],
+   "status": "ok"
+  },
+  "AUA1": {
+   "lat": 12.5085224039,
+   "lon": -70.0085394622,
+   "n_pre": 42,
+   "n_post": 5,
+   "step_enu_mm": [
+    5.782076098297487,
+    -3.8196373822721927,
+    1.1224734667160028
+   ],
+   "n_pseudo_dates": 80,
+   "empirical_sigma_enu_mm": [
+    1.268140873470669,
+    1.07093163039449,
+    3.595820088108004
+   ],
+   "status": "ok"
+  },
+  "BRN5": {
+   "lat": 8.6629344737,
+   "lon": -70.251025206,
+   "n_pre": 42,
+   "n_post": 4,
+   "step_enu_mm": [
+    -3.4555310520168265,
+    -3.0783309345958316,
+    3.884003356598519
+   ],
+   "n_pseudo_dates": 80,
+   "empirical_sigma_enu_mm": [
+    0.9709487651126321,
+    1.4670521283349343,
+    3.3888248721838874
+   ],
+   "status": "ok"
+  },
+  "CN19": {
+   "lat": 12.6118482727,
+   "lon": -70.0485013427,
+   "n_pre": 42,
+   "n_post": 5,
+   "step_enu_mm": [
+    5.2155402914007185,
+    -2.959635055559288,
+    1.7260616089088472
+   ],
+   "n_pseudo_dates": 80,
+   "empirical_sigma_enu_mm": [
+    0.8488241021504719,
+    0.8415379213595326,
+    2.8057036319618733
+   ],
+   "status": "ok"
+  },
+  "COR0": {
+   "lat": 11.4196447161,
+   "lon": -69.6596724039,
+   "n_pre": 3,
+   "n_post": 4,
+   "status": "insufficient_data"
+  },
+  "MARA": {
+   "lat": 10.6739810886,
+   "lon": -71.6244290686,
+   "n_pre": 3,
+   "n_post": 5,
+   "status": "insufficient_data"
+  },
+  "BARQ": {
+   "lat": 10.0791097605,
+   "lon": -69.2904218844,
+   "n_pre": 0,
+   "n_post": 0,
+   "status": "insufficient_data"
+  }
+ }
+}

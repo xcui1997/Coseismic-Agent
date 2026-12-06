@@ -1,0 +1,201 @@
+{
+  "schema": "us7000asvb.bp_campaign_reuse_audit.v1",
+  "audited_at_utc": "2026-12-05T07:55:06.003659+00:00",
+  "event": "us7000asvb",
+  "status": "completed_diagnostic_not_scientifically_promoted",
+  "source_event_root": "<project>/handoff/campaign_review_20261129/bp_campaign32_20261201/events/us7000asvb",
+  "source_time": "reference_start + 5 s − mean_delay at the saved peak; per-peak source time",
+  "display_axis": "azimuth 234 degrees clockwise from north, positive SW; origin (55.0715, -158.596), WGS84 geodesic; axis from USGS FF reference for display only",
+  "conditions": [
+    "BMFM positive response is not calibrated radiated energy",
+    "1 s steps use overlapping 10 s windows; sample count is not independent temporal resolution",
+    "no scientific promotion, rupture velocity, or independent fault-plane claim without independent validation",
+    "MUSIC strongest frames are rejected time_boundary"
+  ],
+  "native_snapshot": {
+    "path": "<project>/handoff/campaign_review_20261129/bp_campaign32_20261201/events/us7000asvb/native_snapshots/1b470f927836beba3159.json",
+    "sha256": "49038a09b7ca828da810ee3918787c9033a5f7791ad2972c5b9c88d988b0bada"
+  },
+  "source_report_manifest": {
+    "path": "<project>/handoff/campaign_review_20261129/bp_campaign32_20261201/events/us7000asvb/report/MANIFEST.json",
+    "sha256": "f680653fb7d960b8a06a0d817132abbe65995e8e4e208ca5a85617b80b6f5f2c"
+  },
+  "source_review": {
+    "path": "<project>/handoff/campaign_review_20261129/bp_campaign32_20261201/quality_review/events/us7000asvb/revisions/f680653fb7d960b8_9af9190920_bd3d5398/REVIEW.md",
+    "sha256": "1307fe56cfb71596f0a689b928484065baa8ea593dd143d6e46748a6bc9b3910"
+  },
+  "arrays": {
+    "EU": {
+      "variant": "velocity",
+      "actual_stations": 420,
+      "occupied_fixed_laea_75km_cells": 420,
+      "maximum_sites_per_cell": 1,
+      "source_distance_deg": [
+        64.77187241221925,
+        89.71918023878523
+      ],
+      "imaging_parameters": {
+        "input_band": 4,
+        "band": 4,
+        "parr": 650.0,
+        "duration": 120.0,
+        "begin": 0,
+        "step": 1.0,
+        "ps": 101,
+        "qs": 101,
+        "latrange": [
+          -5.0,
+          5.0
+        ],
+        "lonrange": [
+          -5.0,
+          5.0
+        ],
+        "fs": 2,
+        "win": 10.0,
+        "nw": 0.5,
+        "music_n_signal": 1,
+        "beam_reference_window": true,
+        "method": "both"
+      },
+      "grid_spacing_deg": 0.1,
+      "reference_window_gauge": "verified",
+      "calibration_enabled": false,
+      "source_acquisition": {
+        "station_queries": {
+          "path": "<project>/handoff/campaign_review_20261129/bp_campaign32_20261201/events/us7000asvb/arrays/EU/level_00/acquisition/STATION_QUERY_RECEIPTS.json",
+          "sha256": "132a404961e83352304bb42635749c16b5a05672dd9e74fa6ffb116b394dc284"
+        },
+        "station_query_utc": [
+          "2026-12-01T22:40:13.356749+00:00",
+          "2026-12-01T22:40:13.357438+00:00",
+          "2026-12-01T22:40:13.362017+00:00",
+          "2026-12-01T22:40:13.359515+00:00",
+          "2026-12-01T22:40:13.363079+00:00",
+          "2026-12-01T22:40:13.364452+00:00",
+          "2026-12-01T22:40:13.365581+00:00",
+          "2026-12-01T22:40:13.366513+00:00",
+          "2026-12-01T22:40:13.540622+00:00",
+          "2026-12-01T22:40:13.932955+00:00",
+          "2026-12-01T22:40:14.060352+00:00"
+        ],
+        "individual_record_receipts_directory": "<project>/handoff/campaign_review_20261129/bp_campaign32_20261201/events/us7000asvb/arrays/EU/level_00/acquisition/records",
+        "received_utc_range": [
+          "2026-12-01T22:40:30.472816+00:00",
+          "2026-12-01T22:45:15.665213+00:00"
+        ],
+        "meaning": "record receipts contain response and waveform request URLs, timestamps and SHA256; per-request times and reuse must be read there"
+      },
+      "array_spec": {
+        "path": "<project>/handoff/campaign_review_20261129/bp_campaign32_20261201/events/us7000asvb/arrays/EU/level_00/ARRAY_SPEC.json",
+        "sha256": "b3c793d64bae5e4003d4539c22275229c088cd191a6b4d7ce9eb785c56e4d9e3"
+      },
+      "execution_receipt": {
+        "path": "<project>/handoff/campaign_review_20261129/bp_campaign32_20261201/events/us7000asvb/arrays/EU/level_00/native/velocity/EXECUTION.json",
+        "sha256": "b08742399a56f328c43c593f4654e621ca9478e27d500d0aecd93d0e8b3265c0"
+      },
+      "run_metadata": {
+        "path": "<project>/handoff/campaign_review_20261129/bp_campaign32_20261201/events/us7000asvb/arrays/EU/level_00/native/velocity/results/run_metadata.json",
+        "sha256": "37ba1edff338e23887cb4549c01dc15a74ac25dcfb31f0ae416d07f654132257"
+      },
+      "aligned_input": {
+        "path": "<project>/handoff/campaign_review_20261129/bp_campaign32_20261201/events/us7000asvb/arrays/EU/level_00/native/velocity/processed/ret_aligned.npz",
+        "sha256": "8b18ff75c2fb62b279c004c2cfcbe38598afb44cb50990ba08d0329f4f6211d0"
+      },
+      "raw_waveforms": {
+        "path": "<project>/handoff/campaign_review_20261129/bp_campaign32_20261201/events/us7000asvb/arrays/EU/level_00/native/velocity/raw/waveforms.mseed",
+        "sha256": "6d3a8eee9ac389d72ab8acc6aa322b3b319d3dbb632e99d70c0fd3877352c4b8"
+      },
+      "bmfm_result": {
+        "path": "<project>/handoff/campaign_review_20261129/bp_campaign32_20261201/events/us7000asvb/arrays/EU/level_00/native/velocity/results/result_bmfm.npz",
+        "sha256": "db857ea522ed1d8e9410df06fa1d6add9fe7b60ff8675f9cc89a778dd94dbc0d"
+      }
+    },
+    "NA": {
+      "variant": "velocity",
+      "actual_stations": 257,
+      "occupied_fixed_laea_75km_cells": 257,
+      "maximum_sites_per_cell": 1,
+      "source_distance_deg": [
+        40.145008969754315,
+        76.60799158959749
+      ],
+      "imaging_parameters": {
+        "input_band": 4,
+        "band": 4,
+        "parr": 650.0,
+        "duration": 120.0,
+        "begin": 0,
+        "step": 1.0,
+        "ps": 101,
+        "qs": 101,
+        "latrange": [
+          -5.0,
+          5.0
+        ],
+        "lonrange": [
+          -5.0,
+          5.0
+        ],
+        "fs": 2,
+        "win": 10.0,
+        "nw": 0.5,
+        "music_n_signal": 1,
+        "beam_reference_window": true,
+        "method": "both"
+      },
+      "grid_spacing_deg": 0.1,
+      "reference_window_gauge": "verified",
+      "calibration_enabled": false,
+      "source_acquisition": {
+        "station_queries": {
+          "path": "<project>/handoff/campaign_review_20261129/bp_campaign32_20261201/events/us7000asvb/arrays/NA/level_00/acquisition/STATION_QUERY_RECEIPTS.json",
+          "sha256": "357eb80fda8254b712dba6ff66b2bffb0937939d9edccf2c9ce1386e7ca2d327"
+        },
+        "station_query_utc": [
+          "2026-12-01T23:01:05.379724+00:00",
+          "2026-12-01T23:01:05.380393+00:00",
+          "2026-12-01T23:01:05.381085+00:00"
+        ],
+        "individual_record_receipts_directory": "<project>/handoff/campaign_review_20261129/bp_campaign32_20261201/events/us7000asvb/arrays/NA/level_00/acquisition/records",
+        "received_utc_range": [
+          "2026-12-01T23:01:20.445001+00:00",
+          "2026-12-01T23:02:03.227840+00:00"
+        ],
+        "meaning": "record receipts contain response and waveform request URLs, timestamps and SHA256; per-request times and reuse must be read there"
+      },
+      "array_spec": {
+        "path": "<project>/handoff/campaign_review_20261129/bp_campaign32_20261201/events/us7000asvb/arrays/NA/level_00/ARRAY_SPEC.json",
+        "sha256": "950b7c5023cc83fc40acb3785a421d92330ba274b22b7eb969a82f8bd9fa4fbd"
+      },
+      "execution_receipt": {
+        "path": "<project>/handoff/campaign_review_20261129/bp_campaign32_20261201/events/us7000asvb/arrays/NA/level_00/native/velocity/EXECUTION.json",
+        "sha256": "f9090b826a35e547d6a7858a59bd9041f742ea2b6318a05c7070089aecd23b97"
+      },
+      "run_metadata": {
+        "path": "<project>/handoff/campaign_review_20261129/bp_campaign32_20261201/events/us7000asvb/arrays/NA/level_00/native/velocity/results/run_metadata.json",
+        "sha256": "a1f4efc4ea66508a6b5ff52f18739c5e72d3120d9e8552cafc18075e8c75c0f3"
+      },
+      "aligned_input": {
+        "path": "<project>/handoff/campaign_review_20261129/bp_campaign32_20261201/events/us7000asvb/arrays/NA/level_00/native/velocity/processed/ret_aligned.npz",
+        "sha256": "d7f57d5ca00908b01bf6475315004bc91130a18fe7f52e2cfd98c5734c05ff93"
+      },
+      "raw_waveforms": {
+        "path": "<project>/handoff/campaign_review_20261129/bp_campaign32_20261201/events/us7000asvb/arrays/NA/level_00/native/velocity/raw/waveforms.mseed",
+        "sha256": "858de8d02534f2705708e5acfa232f99017e4b9888c5315676b5cf519987a306"
+      },
+      "bmfm_result": {
+        "path": "<project>/handoff/campaign_review_20261129/bp_campaign32_20261201/events/us7000asvb/arrays/NA/level_00/native/velocity/results/result_bmfm.npz",
+        "sha256": "de153dccc775073ae65ede9e131a8540f418942c6bf1080c0bb4108a3627a2f2"
+      }
+    }
+  },
+  "copied_figure": {
+    "path": "<project>/handoff/event_review_magnitude_20261203/05_us7000asvb/public/figures/bp_campaign_bmfm.png",
+    "sha256": "52676c694761a8cbd3d3fc95f6c1a7ce1fe94ba743a121aac5260dd9fb634343"
+  },
+  "copied_all_variant_peaks_csv": {
+    "path": "<project>/handoff/event_review_magnitude_20261203/05_us7000asvb/public/data/bp_campaign_peaks.csv",
+    "sha256": "c8ac3636f68b1da34f6562dd359afad911db2e159b93a3de8d7e7858d0aedc59"
+  }
+}

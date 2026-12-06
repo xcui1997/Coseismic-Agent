@@ -1,0 +1,171 @@
+"""us6000u18k C (Claude, 2026-12-05; adapted from runs/us6000tkt2_nearfield_c_claude/c_static_joint.py): far-field control vs
+real near-field data and a static joint (far-field-prior) slip inversion with a pre-registered geographic hold-out.
+
+Pre-registration (written before any fit was computed):
+  * Observations: USGS finite-fault product us6000u18k_1 resampled NISAR range-offset LOS points (resampled_interferograms.zip,
+    retrieved 2026-12-05T08:14:30Z, sha256 5cbf7b44...451f): p141 descending 2026-09-27 -> 2026-10-09 (1375 pts; post-event
+    acquisition 23:53 UTC, after the Mw 6.6 us6000u19w at 20:25 UTC) and p040 2026-10-02 -> 2026-10-14 (3259 pts after dropping
+    one zero look vector; includes Mw 6.6, M6.0 10-10 and M6.1 10-12). Displacement in metres, positive AWAY from the satellite;
+    (los_x, los_y, los_z) is the unit satellite-to-ground look vector (E, N, Up), so LOS = u_ENU . s.
+  * Hold-out block: every observation with -80.85 <= lon < -80.70 (both tracks; the only longitude band both tracks cover).
+    Training excludes a 0.05 deg buffer on both sides. Nothing in the hold-out block is used for any fitted quantity.
+  * Far-field control: the A-baseline FF models (production ZR prior, teleseismic body+surface waves only), forward modelled with
+    Okada (1992) half-space, lambda = mu = 30 GPa. Per-track offset + linear ramp estimated from TRAINING residuals only.
+  * Joint: same fault grid and per-cell rake as each FF model; non-negative slip; minimise
+        |W (G s + R r - d)|^2 + alpha^2 |(s - s_FF)/s_scale|^2 ; alpha by 4-fold longitude-band CV inside training only.
+  * Uncertainty: none published -> ASSUMED sigma = 0.10 m for every range-offset point (declared; range offsets are noisier than phase).
+Limits: both pairs contain the Mw 6.6 aftershock (western end, ~3-5 % of the mainshock moment) and p040 also later M6 events and
+~5 days of early postseismic motion; the USGS FFM itself was fitted to these data (not independent of USGS, but independent of
+our teleseismic models). Static-only joint, not a waveform joint inversion.
+"""
+import csv, json, hashlib, importlib.util, math, sys
+from pathlib import Path
+import numpy as np
+from scipy.optimize import nnls
+from pyrocko.modelling import okada_ext
+
+OUT = Path(__file__).resolve().parent
+impl = Path('<project>/handoff/three_layer_rupture_campaign_20261202/implementation')
+s = importlib.util.spec_from_file_location('geom', impl / 'bpff_plot_overlay.py'); G = importlib.util.module_from_spec(s); s.loader.exec_module(G)
+WS = Path('<project>/handoff/codex_event_campaign_20261205/runs/us6000u18k_claude/zr_20261205/us6000u18k/ff/runs_consumer_v2')
+NF = OUT
+ZIP = Path('<coseismic-agent-v6>/runs/us6000u18k/nearfield/USGS_us6000u18k_resampled_interferograms.zip')
+sha = lambda p: hashlib.sha256(Path(p).read_bytes()).hexdigest()
+assert sha(ZIP) == '5cbf7b44b57d3838a3ec0a8738dd4f1222c700664d52ea25aa5055283bd9451f'
+LAT0, LON0 = 7.6069, -80.7566
+KM = 111.195
+HOLD = (-80.85, -80.70); BUF = 0.05; SIG = 0.10
+MU = 3e10
+
+
+def ne(lat, lon):
+    return (np.asarray(lat) - LAT0) * KM * 1e3, (np.asarray(lon) - LON0) * KM * math.cos(math.radians(LAT0)) * 1e3
+
+
+obs = []
+FILES = {'p141': OUT / 'nisar-rngoff-p141-20260927-20261009_resampled_1000m.txt', 'p040': OUT / 'nisar-rngoff-p040-20261002-20261014_resampled_1000m.txt'}
+for tr, p in FILES.items():
+    a = np.loadtxt(p, comments='#')
+    for r in a:
+        if np.linalg.norm(r[3:6]) < 0.5:
+            continue
+        obs.append(dict(kind='los', track=tr, name=tr, lon=r[0], lat=r[1], d=r[2], sigma=SIG, v=(r[3], r[4], r[5])))
+lon = np.array([o['lon'] for o in obs]); lat = np.array([o['lat'] for o in obs]); d = np.array([o['d'] for o in obs]); sig = np.array([o['sigma'] for o in obs])
+V = np.array([o['v'] for o in obs]); kind = np.array([o['kind'] for o in obs]); track = np.array([o['track'] for o in obs])
+hold = (lon >= HOLD[0]) & (lon < HOLD[1])
+buf = ((lon >= HOLD[0] - BUF) & (lon < HOLD[0])) | ((lon >= HOLD[1]) & (lon < HOLD[1] + BUF))
+train = ~hold & ~buf
+N, E = ne(lat, lon); rec = np.column_stack([N, E, np.zeros_like(N)])
+tracks = ['p141', 'p040']
+
+
+def ramp_matrix(mask_rows):
+    """Per-track offset + east/north ramp columns (zero for BMKG rows)."""
+    R = np.zeros((len(obs), 3 * len(tracks)))
+    for i, t in enumerate(tracks):
+        m = track == t
+        R[m, 3 * i] = 1; R[m, 3 * i + 1] = E[m] / 1e5; R[m, 3 * i + 2] = N[m] / 1e5
+    return R
+
+
+R = ramp_matrix(None)
+
+
+def greens(models):
+    cols, sff, rake, cells = [], [], [], []
+    for mdl in models:
+        seg = mdl['seg']; rows = mdl['rows']; nd, ns = mdl['slip'].shape
+        la = 0.25 * (mdl['latitude'][:-1, :-1] + mdl['latitude'][1:, :-1] + mdl['latitude'][:-1, 1:] + mdl['latitude'][1:, 1:])
+        lo = 0.25 * (mdl['longitude'][:-1, :-1] + mdl['longitude'][1:, :-1] + mdl['longitude'][:-1, 1:] + mdl['longitude'][1:, 1:])
+        de = 0.25 * (mdl['depth'][:-1, :-1] + mdl['depth'][1:, :-1] + mdl['depth'][:-1, 1:] + mdl['depth'][1:, 1:])
+        L, W = seg['delta_strike'] * 1e3, seg['delta_dip'] * 1e3
+        for j in range(nd):
+            for i in range(ns):
+                k = j * ns + i; rk = rows[k, 4]; st = rows[k, 5]; dp = rows[k, 6]
+                n0, e0 = ne(la[j, i], lo[j, i])
+                src = np.array([[float(n0), float(e0), de[j, i] * 1e3, st, dp, -L / 2, L / 2, -W / 2, W / 2]])
+                disl = np.array([[math.cos(math.radians(rk)), math.sin(math.radians(rk)), 0.0]])
+                u = okada_ext.okada(src, disl, rec, MU, MU, nthreads=1)[:, :3]  # north, east, down per 1 m slip
+                los = V[:, 0] * u[:, 1] + V[:, 1] * u[:, 0] - V[:, 2] * u[:, 2]  # (E,N,Up) look . (uE,uN,-uDown)
+                cols.append(los); sff.append(rows[k, 3] / 100); rake.append(rk); cells.append((la[j, i], lo[j, i], de[j, i]))
+    return np.column_stack(cols), np.array(sff), np.array(rake), np.array(cells)
+
+
+def fit_ramp(resid, mask):
+    """Least-squares per-track offset/ramp on the given rows (training only)."""
+    Wm = (1 / sig)[mask][:, None]
+    A = R[mask] * Wm; b = resid[mask] * Wm[:, 0]
+    use = np.abs(A).sum(0) > 0
+    r = np.zeros(R.shape[1]); r[use] = np.linalg.lstsq(A[:, use], b, rcond=None)[0]
+    return r
+
+
+def stats(pred, mask):
+    out = {}
+    for name, m in [(t, track == t) for t in tracks]:
+        mm = mask & m
+        if mm.any():
+            res = d[mm] - pred[mm]
+            out[name] = dict(n=int(mm.sum()), rms_cm=float(np.sqrt(np.mean(res ** 2)) * 100), wrms=float(np.sqrt(np.mean((res / sig[mm]) ** 2))),
+                             data_rms_cm=float(np.sqrt(np.mean(d[mm] ** 2)) * 100))
+    return out
+
+
+def joint(Gm, sff, mask, alpha, scale):
+    """Non-negative slip with FF prior; ramps solved by alternating (ramp from training rows of `mask`)."""
+    Wm = 1 / sig[mask]
+    s = sff.copy(); r = np.zeros(R.shape[1])
+    for _ in range(6):
+        r = fit_ramp(d - Gm @ s, mask)
+        A = np.vstack([Gm[mask] * Wm[:, None], alpha * np.eye(len(sff)) / scale])
+        b = np.concatenate([(d[mask] - R[mask] @ r) * Wm, alpha * sff / scale])
+        s, _ = nnls(A, b, maxiter=20000)
+    r = fit_ramp(d - Gm @ s, mask)
+    return s, r
+
+
+result = dict(schema='us6000u18k_C_static_v1', preregistration=__doc__, hold_block_lon=HOLD, buffer_deg=BUF, sigma_assumed_m=SIG,
+              counts=dict(train=int(train.sum()), hold=int(hold.sum()), buffer=int(buf.sum()), hold_by={t: int((hold & (track == t)).sum()) for t in tracks},
+                          train_by={t: int((train & (track == t)).sum()) for t in tracks}),
+              inputs={str(ZIP): sha(ZIP), **{str(p): sha(p) for p in FILES.values()}}, models={})
+bands = np.quantile(lon[train], [0.25, 0.5, 0.75])
+fold = np.digitize(lon, bands)
+import os
+SUBS = [x.split('=') for x in os.environ.get('C_RUNS', 'NP1_3.125=NP1/B_seed-7,NP2_3.125=NP2/B_seed-7,NP1_6.0=NP1/B_v6_seed-7,NP2_6.0=NP2/B_v6_seed-7').split(',')]
+for name, sub in SUBS:
+    run = (WS / sub) if not sub.startswith('/') else Path(sub)
+    models, files = G.ff_model(run)
+    Gm, sff, rake, cells = greens(models)
+    m0_ff = float(MU * np.sum(sff) * models[0]['seg']['delta_strike'] * models[0]['seg']['delta_dip'] * 1e6)
+    pred_ff0 = Gm @ sff
+    r_ff = fit_ramp(d - pred_ff0, train)
+    pred_ff = pred_ff0 + R @ r_ff
+    entry = dict(run=str(run), solution_sha256=sha(run / 'Solucion.txt'), far_field_control=dict(train=stats(pred_ff, train), hold=stats(pred_ff, hold)),
+                 far_field_M0_Nm_static_mu30=m0_ff)
+    if name.endswith('3.125'):
+        scale = max(sff.max(), 1.0)
+        cv = {}
+        for a in (0.3, 1.0, 3.0, 10.0, 30.0):
+            err = []
+            for f in range(4):
+                tr_m = train & (fold != f); te = train & (fold == f)
+                sj, rj = joint(Gm, sff, tr_m, a, scale)
+                pr = Gm @ sj + R @ rj
+                err.append(np.mean(((d[te] - pr[te]) / sig[te]) ** 2))
+            cv[a] = float(np.mean(err))
+        a_best = min(cv, key=cv.get)
+        sj, rj = joint(Gm, sff, train, a_best, scale)
+        pj = Gm @ sj + R @ rj
+        m0_j = float(MU * np.sum(sj) * models[0]['seg']['delta_strike'] * models[0]['seg']['delta_dip'] * 1e6)
+        entry['joint'] = dict(alpha_cv_training_only=cv, alpha=a_best, train=stats(pj, train), hold=stats(pj, hold),
+                              M0_ratio_joint_over_ff=m0_j / m0_ff, peak_slip_m=float(sj.max()), ff_peak_slip_m=float(sff.max()))
+        np.savez_compressed(OUT / f'joint_{name}.npz', cells=cells, slip_ff=sff, slip_joint=sj, rake=rake, pred_ff=pred_ff, pred_joint=pj,
+                            d=d, sigma=sig, lon=lon, lat=lat, kind=kind, track=track, hold=hold, train=train)
+    result['models'][name] = entry
+(OUT / 'C_STATIC_RESULTS.json').write_text(json.dumps(result, indent=1) + '\n')
+summ = {k: dict(ff_hold={kk: round(vv['rms_cm'], 2) for kk, vv in v['far_field_control']['hold'].items()},
+                ff_train={kk: round(vv['rms_cm'], 2) for kk, vv in v['far_field_control']['train'].items()},
+                joint_hold={kk: round(vv['rms_cm'], 2) for kk, vv in v.get('joint', {}).get('hold', {}).items()},
+                joint_train={kk: round(vv['rms_cm'], 2) for kk, vv in v.get('joint', {}).get('train', {}).items()},
+                alpha=v.get('joint', {}).get('alpha'), m0ratio=v.get('joint', {}).get('M0_ratio_joint_over_ff')) for k, v in result['models'].items()}
+print(json.dumps(dict(counts=result['counts'], summary=summ), indent=1))

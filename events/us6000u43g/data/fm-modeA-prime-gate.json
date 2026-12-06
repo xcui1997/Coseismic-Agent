@@ -1,0 +1,49 @@
+{
+  "schema": "coseismic_agent.fm.wphase_quality_gate.v1",
+  "status": "failed",
+  "tier": "low",
+  "local_wphase_preferred_allowed": false,
+  "preferred_fm_source": "USGS",
+  "station_count": 50,
+  "observation_count": 99,
+  "azimuth_gap_deg": 38.92,
+  "occupied_quadrants": 4,
+  "quadrant_station_counts": [
+    14,
+    13,
+    10,
+    13
+  ],
+  "max_quadrant_fraction": 0.28,
+  "existing_solver_qc_status": "passed",
+  "existing_solver_qc_flags": [],
+  "reference_consistency": {
+    "status": "disagree",
+    "local_vs_usgs_kagan_deg": 44.796,
+    "local_vs_public_cmt_kagan_deg": null,
+    "usgs_vs_public_cmt_kagan_deg": null,
+    "consistent_limit_deg": 25.0,
+    "borderline_limit_deg": 35.0
+  },
+  "blocking_reasons": [
+    "local_wphase_reference_disagreement"
+  ],
+  "warnings": [
+    "local_wphase_not_reliable_enough_for_preferred_fm_use"
+  ],
+  "recommendations": [
+    "attempt_more_wphase_station_data_or_relaxed_station_pool_before_using_local_fm",
+    "prefer_public_reference_mechanism_for_fm_context_until_local_wphase_qc_passes"
+  ],
+  "thresholds": {
+    "medium_min_stations": 12,
+    "medium_min_observations": 24,
+    "target_max_azimuth_gap_deg": 60.0,
+    "medium_max_azimuth_gap_deg": 90.0,
+    "medium_min_occupied_quadrants": 3,
+    "medium_max_quadrant_fraction": 0.6,
+    "high_min_stations": 20,
+    "high_min_observations": 40,
+    "high_max_azimuth_gap_deg": 60.0
+  }
+}

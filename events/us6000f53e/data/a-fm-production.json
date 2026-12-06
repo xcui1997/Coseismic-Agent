@@ -1,0 +1,126 @@
+{
+ "source": "installed production local W-phase (Mode A v0p3 run 2026-11-29, solver run 20261129T095718066323Z_52d5d4d4)",
+ "mechanism": {
+  "source": "wphase",
+  "planes": [
+   {
+    "strike": 224.9599400664615,
+    "dip": 44.81549817851079,
+    "rake": 113.90716266592638
+   },
+   {
+    "strike": 12.95885484662257,
+    "dip": 49.88271483622292,
+    "rake": 68.06760878948563
+   }
+  ],
+  "preferred_plane": 1,
+  "moment_tensor": {
+   "mrr": 5.4906858104919844e+20,
+   "mtt": -7.1968239886503895e+19,
+   "mpp": -4.7710034116269454e+20,
+   "mrt": -1.028576575715221e+20,
+   "mrp": 1.183034426982419e+20,
+   "mtp": -3.192226456811668e+20
+  },
+  "centroid_time": "2021-08-12T18:36:17",
+  "scalar_moment": 6.273904164742167e+20,
+  "moment_unit": "N_m",
+  "magnitude_type": "Mw",
+  "notes": "local W-phase style inversion using shared Grond-prepared waveforms and global GF store; fit_metric=0.8225; targets=100"
+ },
+ "quality_gate": {
+  "schema": "coseismic_agent.fm.wphase_quality_gate.v1",
+  "status": "passed",
+  "tier": "high",
+  "local_wphase_preferred_allowed": true,
+  "preferred_fm_source": "local_wphase",
+  "station_count": 52,
+  "observation_count": 100,
+  "azimuth_gap_deg": 41.95,
+  "occupied_quadrants": 4,
+  "quadrant_station_counts": [
+   8,
+   15,
+   15,
+   14
+  ],
+  "max_quadrant_fraction": 0.288,
+  "existing_solver_qc_status": "passed",
+  "existing_solver_qc_flags": [],
+  "reference_consistency": {
+   "status": "borderline",
+   "local_vs_usgs_kagan_deg": 33.722,
+   "local_vs_public_cmt_kagan_deg": null,
+   "usgs_vs_public_cmt_kagan_deg": null,
+   "consistent_limit_deg": 25.0,
+   "borderline_limit_deg": 35.0
+  },
+  "blocking_reasons": [],
+  "warnings": [
+   "local_wphase_reference_borderline"
+  ],
+  "recommendations": [],
+  "thresholds": {
+   "medium_min_stations": 12,
+   "medium_min_observations": 24,
+   "target_max_azimuth_gap_deg": 60.0,
+   "medium_max_azimuth_gap_deg": 90.0,
+   "medium_min_occupied_quadrants": 3,
+   "medium_max_quadrant_fraction": 0.6,
+   "high_min_stations": 20,
+   "high_min_observations": 40,
+   "high_max_azimuth_gap_deg": 60.0
+  }
+ },
+ "diagnostics_scalar": {
+  "fit_metric": 0.822507,
+  "used_station_count": 52,
+  "observation_count": 100,
+  "accepted_observation_count": 100,
+  "accepted_station_count": 52,
+  "time_shift_seconds": 60.0,
+  "depth_m": 30290.0,
+  "duration_seconds": 75.0,
+  "north_shift_m": -150000.0,
+  "east_shift_m": 0.0,
+  "residual_norm": 0.008498,
+  "condition_estimate": 6.711425,
+  "irls_weight_min": 1863.728632,
+  "irls_weight_max": 1000000.0,
+  "qc_status": "passed"
+ },
+ "usgs_reference_descriptive_only": {
+  "schema": "coseismic_agent.reference_mechanism.usgs.v1",
+  "status": "ok",
+  "source": "USGS",
+  "event_id": "us6000f53e",
+  "code": "us_6000f53e_mww",
+  "derived_magnitude": "8.1",
+  "scalar_moment_nm": 1.99e+21,
+  "planes": [
+   {
+    "strike": 222.95,
+    "dip": 11.17,
+    "rake": 109.89
+   },
+   {
+    "strike": 22.7,
+    "dip": 79.5,
+    "rake": 86.16
+   }
+  ],
+  "local_comparison": {
+   "local_wphase_scalar_moment_nm": 6.273904164742167e+20,
+   "best_simple_plane_match": {
+    "local_plane": "NP1",
+    "usgs_plane": "NP1",
+    "strike_diff_deg": 2.0099400664615246,
+    "dip_diff_deg": 33.64549817851079,
+    "rake_diff_deg": 4.017162665926378,
+    "mean_abs_diff_deg": 13.224200303632898
+   }
+  }
+ },
+ "evidence_sha256": "8b2ada4394de926122f87a39fc648278241bb67db31e1ce1e23a05315d8c2767"
+}

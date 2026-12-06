@@ -1,0 +1,40 @@
+{
+  "schema": "coseismic.solver_time_gate.v1",
+  "receipt_id": "7c5ea520f5e94624840ce80fc286e9e8",
+  "status": "fail",
+  "items": [
+    {
+      "status": "fail",
+      "issues": [
+        {
+          "code": "ORIGIN_TIME_MISMATCH",
+          "severity": "error",
+          "details": {
+            "consumed_minus_prepared_s": -0.9180002212524414
+          }
+        }
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "code": "ORIGIN_TIME_MISMATCH",
+      "severity": "error",
+      "details": {
+        "consumed_minus_prepared_s": -0.9180002212524414
+      }
+    }
+  ],
+  "execution_mode": "diagnostic",
+  "scientific_release_allowed": false,
+  "input_bindings": [
+    {
+      "path": "<coseismic-agent-v6>/runs/20261129T102726Z_us60007idc_modeA_v0p3/events/us60007idc/mechanism/grond/project/data/events/us60007idc/event.txt",
+      "sha256": "d2d8ef5bd78046d08046f599197657e818895eb32d5d752697a25b13702b4045"
+    },
+    {
+      "path": "<coseismic-agent-v6>/runs/20261129T102726Z_us60007idc_modeA_v0p3/events/us60007idc/ff/artifacts/project/tensor_info.json",
+      "sha256": "11142f344b6a4d8a5bd4c5dfd4142bcf65f6a752be7e7e7e6a9e77c442deab8f"
+    }
+  ]
+}

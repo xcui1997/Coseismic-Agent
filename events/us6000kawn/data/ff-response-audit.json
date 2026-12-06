@@ -1,0 +1,47 @@
+{
+ "status": "diagnostic count after acquisition; no exclusion applied (installed runtime keeps first PZ stage only)",
+ "frequency_hz": [
+  0.004,
+  0.006,
+  0.01,
+  0.1,
+  0.5,
+  1.0
+ ],
+ "compared_channels": 252,
+ "errors": 0,
+ "evalresp_warning_channels": 1,
+ "multi_paz_channels": 66,
+ "multi_paz_stations": 19,
+ "max_abs_amplitude_relative_error_multi_by_frequency": [
+  6.933733199332437e-05,
+  6.869377240104058e-05,
+  6.687412890649114e-05,
+  0.00026389879655241977,
+  0.003557073658521981,
+  0.006867799756512749
+ ],
+ "max_abs_phase_difference_deg_multi_by_frequency": [
+  0.1763726243223332,
+  0.26455894099352467,
+  0.4409315923753176,
+  4.4093529911794755,
+  22.050869519285463,
+  44.119734677190756
+ ],
+ "method": "Compare stored first-stage displacement SACPZ complex transfer against full original StationXML evalresp DISP at listed frequencies; transfer discrepancy is not a waveform or model impact test.",
+ "used_trace_count": {
+  "used_traces": 77,
+  "P": 48,
+  "SH": 29,
+  "affected_traces": 28,
+  "affected_P": 15,
+  "affected_SH": 13,
+  "affected_stations": 17,
+  "used_stations": 52,
+  "acquired_channels": 252,
+  "multi_channels": 66,
+  "multi_stations": 19,
+  "rule": "a used trace counts as affected when its station has any multi-stage PolesZeros channel in the acquisition (station-level, as in the iitd count)"
+ }
+}

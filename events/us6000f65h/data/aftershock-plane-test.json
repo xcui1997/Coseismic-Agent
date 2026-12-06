@@ -1,0 +1,78 @@
+{
+ "design": "Claude 2026-12-05 us6000f65h (adapted from runs/us7000s789_claude/implementation/d_aftershock_planes.py; catalogue, origin and planes changed;\nmap-view strike test added because ComCat depths of this shallow sequence are mostly fixed at 10 km): B1 aftershock-geometry test (W60).\nComCat M>=2.5 events within 100 km of the epicentre in the first 60 days (d_aftershocks/comcat_aftershocks.csv, query 2026-12-05).\n(1) 3-D PCA plane and bootstrap angle to each nodal-plane normal; (2) map-view principal axis (strike of epicentral elongation) vs nodal-plane\nstrikes; (3) separability: synthetic clouds on each nodal plane with the observed in-plane spread plus each event's catalogue errors, 1000 times,\nfraction whose recovered map-view axis is within 20 deg of the true plane strike vs of the other plane's strike.",
+ "n_events": 40,
+ "depth_fixed_10km": 24,
+ "median_horizontal_error_km": 5.05,
+ "median_depth_error_km": 1.95,
+ "pca_std_axes_km": [
+  1.654391704201344,
+  8.238147698156396,
+  21.772233824945747
+ ],
+ "mapview_axis_strike_deg": 89.1,
+ "mapview_elongation_ratio": 2.65,
+ "planes": {
+  "USGS_NP1_266/51": {
+   "strike_diff_to_mapview_axis_deg": 3.1,
+   "bootstrap_strike_diff_p5_p50_p95": [
+    0.3,
+    3.3,
+    9.6
+   ],
+   "rms_distance_km_through_epicentre": 7.706684848275595
+  },
+  "USGS_NP2_153/65": {
+   "strike_diff_to_mapview_axis_deg": 63.9,
+   "bootstrap_strike_diff_p5_p50_p95": [
+    57.4,
+    63.9,
+    69.2
+   ],
+   "rms_distance_km_through_epicentre": 23.986891758320095
+  },
+  "GCMT_NP1_267/63": {
+   "strike_diff_to_mapview_axis_deg": 1.9,
+   "bootstrap_strike_diff_p5_p50_p95": [
+    0.2,
+    2.6,
+    8.4
+   ],
+   "rms_distance_km_through_epicentre": 8.506580536993463
+  },
+  "GCMT_NP2_154/52": {
+   "strike_diff_to_mapview_axis_deg": 64.8,
+   "bootstrap_strike_diff_p5_p50_p95": [
+    58.3,
+    64.8,
+    70.0
+   ],
+   "rms_distance_km_through_epicentre": 21.180020363906774
+  }
+ },
+ "separability": {
+  "true_USGS_NP1_266/51": {
+   "USGS_NP1_266/51": 1.0,
+   "USGS_NP2_153/65": 0.0,
+   "GCMT_NP1_267/63": 1.0,
+   "GCMT_NP2_154/52": 0.0
+  },
+  "true_USGS_NP2_153/65": {
+   "USGS_NP1_266/51": 0.0,
+   "USGS_NP2_153/65": 1.0,
+   "GCMT_NP1_267/63": 0.0,
+   "GCMT_NP2_154/52": 1.0
+  },
+  "true_GCMT_NP1_267/63": {
+   "USGS_NP1_266/51": 1.0,
+   "USGS_NP2_153/65": 0.0,
+   "GCMT_NP1_267/63": 1.0,
+   "GCMT_NP2_154/52": 0.0
+  },
+  "true_GCMT_NP2_154/52": {
+   "USGS_NP1_266/51": 0.0,
+   "USGS_NP2_153/65": 1.0,
+   "GCMT_NP1_267/63": 0.0,
+   "GCMT_NP2_154/52": 1.0
+  }
+ }
+}

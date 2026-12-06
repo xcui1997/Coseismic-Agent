@@ -1,0 +1,552 @@
+{
+ "event_id": "us6000f65h",
+ "design": "Claude 2026-12-05 us6000f65h (adapted from three_layer .../nearfield_audit/us6000f65h/forward_142d_defaultslip05.py; model list, output dir and\nplane handling changed): native static-GF (gf_static_f95, installed binary, run per geometry) LOS predictions of saved FF models at the 956\ntraining + 69 held-out D142 points. B-branch (far-field control) models get a descriptive linear ramp fitted to TRAINING residuals only; C models\nuse their native ramp coefficients. Held-out data are never used for any fit. Also writes the synthetic separability test (W54): RMS LOS\ndifference between the NP1 and NP2 control models at the same points vs the data noise proxy (RMS of the far-field residual is NOT used; noise\nproxy = std of the 142D LOS over the 20% of training points farthest from the epicentre).\nUsage: c_forward_142d.py <label>=<run dir> ... (runs sharing a geometry share one GF computation).",
+ "training_points": 956,
+ "held_points": 69,
+ "noise_proxy_cm": 4.0703720928234794,
+ "models": {
+  "A_NP1_B": {
+   "run": "<project>/handoff/codex_event_campaign_20261205/runs/us6000f65h_claude/ff_usgsref/us6000f65h/ff/runs_consumer_v2/NP1/B_seed-7",
+   "solution_sha256": "ff1b762b177f05287b1a350b9c805b6ffb155e61a35ec937bc5a498ccb2997c0",
+   "training_elastic_zero_ramp": {
+    "n": 956,
+    "rms_cm": 31.743214072568854,
+    "mae_cm": 17.33505038329933,
+    "mean_residual_cm": 10.126753714701398
+   },
+   "held_elastic_zero_ramp": {
+    "n": 69,
+    "rms_cm": 28.342051717537704,
+    "mae_cm": 18.743722424698454,
+    "mean_residual_cm": -5.671726082204411
+   },
+   "training_with_training_ramp": {
+    "n": 956,
+    "rms_cm": 27.17344619837771,
+    "mae_cm": 16.79046392957904,
+    "mean_residual_cm": 3.258388445159288e-14
+   },
+   "held_with_training_ramp": {
+    "n": 69,
+    "rms_cm": 38.78850462187499,
+    "mae_cm": 27.066292144498405,
+    "mean_residual_cm": -22.021969345906374
+   },
+   "ramp_origin": "descriptive least squares on training residuals only (not part of the far-field inversion)",
+   "ramp_coefficients": [
+    15.808206971353187,
+    -86.59410048508582,
+    18.999940370516114
+   ],
+   "native_synthetic_closure_cm": null,
+   "gf_dir": "<project>/handoff/codex_event_campaign_20261205/runs/us6000f65h_claude/c_joint/forward/gf_0"
+  },
+  "A_NP1_C": {
+   "run": "<project>/handoff/codex_event_campaign_20261205/runs/us6000f65h_claude/ff_usgsref/us6000f65h/ff/runs_consumer_v2/NP1/C_seed-7",
+   "solution_sha256": "3cea0132cdbdf092b29638d06328163a9bc3cd7f66d4c4a30a59ddeb76ffdd51",
+   "training_elastic_zero_ramp": {
+    "n": 956,
+    "rms_cm": 8.156923055236192,
+    "mae_cm": 7.193497703678113,
+    "mean_residual_cm": 7.072639956259057
+   },
+   "held_elastic_zero_ramp": {
+    "n": 69,
+    "rms_cm": 16.356191418773342,
+    "mae_cm": 12.719790262361936,
+    "mean_residual_cm": -3.621794279328877
+   },
+   "training_with_training_ramp": {
+    "n": 956,
+    "rms_cm": 3.6014841478399733,
+    "mae_cm": 2.5925918229378264,
+    "mean_residual_cm": 0.03859869839351621
+   },
+   "held_with_training_ramp": {
+    "n": 69,
+    "rms_cm": 20.613239357742103,
+    "mae_cm": 13.864916274537132,
+    "mean_residual_cm": -11.941931054810881
+   },
+   "ramp_origin": "native C ramp coefficients",
+   "ramp_coefficients": [
+    4.556416034698486,
+    -11.38089656829834,
+    -4.513905048370361
+   ],
+   "native_synthetic_closure_cm": 1.1119606666110116e-05,
+   "gf_dir": "<project>/handoff/codex_event_campaign_20261205/runs/us6000f65h_claude/c_joint/forward/gf_0"
+  },
+  "A_NP2_B": {
+   "run": "<project>/handoff/codex_event_campaign_20261205/runs/us6000f65h_claude/ff_usgsref/us6000f65h/ff/runs_consumer_v2/NP2/B_seed-7",
+   "solution_sha256": "bcdae58e467a427d1975d0def6c13a9f4c649baef6903c5c1c1e9e02fa4b6b53",
+   "training_elastic_zero_ramp": {
+    "n": 956,
+    "rms_cm": 39.56449805517896,
+    "mae_cm": 30.842714794788453,
+    "mean_residual_cm": 25.010324367692355
+   },
+   "held_elastic_zero_ramp": {
+    "n": 69,
+    "rms_cm": 15.525968462890429,
+    "mae_cm": 14.91598700435758,
+    "mean_residual_cm": 14.91598700435758
+   },
+   "training_with_training_ramp": {
+    "n": 956,
+    "rms_cm": 29.553737002014838,
+    "mae_cm": 21.093652807579872,
+    "mean_residual_cm": -1.3081121495165024e-14
+   },
+   "held_with_training_ramp": {
+    "n": 69,
+    "rms_cm": 3.951774712361431,
+    "mae_cm": 3.133791619920272,
+    "mean_residual_cm": -0.031228668949255335
+   },
+   "ramp_origin": "descriptive least squares on training residuals only (not part of the far-field inversion)",
+   "ramp_coefficients": [
+    -50.43126689072163,
+    14.398920070076702,
+    -4.630366135985337
+   ],
+   "native_synthetic_closure_cm": null,
+   "gf_dir": "<project>/handoff/codex_event_campaign_20261205/runs/us6000f65h_claude/c_joint/forward/gf_1"
+  },
+  "A_NP2_C": {
+   "run": "<project>/handoff/codex_event_campaign_20261205/runs/us6000f65h_claude/ff_usgsref/us6000f65h/ff/runs_consumer_v2/NP2/C_seed-7",
+   "solution_sha256": "16c5338b8e351984ecd4368468a7330b7a12c2f891050372a1cd0fa0a13c04c7",
+   "training_elastic_zero_ramp": {
+    "n": 956,
+    "rms_cm": 10.501786109693612,
+    "mae_cm": 9.17113137190029,
+    "mean_residual_cm": 8.723592699364882
+   },
+   "held_elastic_zero_ramp": {
+    "n": 69,
+    "rms_cm": 7.4254264874336915,
+    "mae_cm": 6.314914369921249,
+    "mean_residual_cm": 6.0703189987227635
+   },
+   "training_with_training_ramp": {
+    "n": 956,
+    "rms_cm": 5.719273836249549,
+    "mae_cm": 4.298454191885158,
+    "mean_residual_cm": 0.020210059490618357
+   },
+   "held_with_training_ramp": {
+    "n": 69,
+    "rms_cm": 4.27144127398906,
+    "mae_cm": 3.3175053988506003,
+    "mean_residual_cm": -1.1371472555911941
+   },
+   "ramp_origin": "native C ramp coefficients",
+   "ramp_coefficients": [
+    -7.585698127746582,
+    1.691343903541565,
+    -5.432593822479248
+   ],
+   "native_synthetic_closure_cm": 9.169576490108966e-06,
+   "gf_dir": "<project>/handoff/codex_event_campaign_20261205/runs/us6000f65h_claude/c_joint/forward/gf_1"
+  },
+  "A_NP1_B_v6": {
+   "run": "<project>/handoff/codex_event_campaign_20261205/runs/us6000f65h_claude/ff_usgsref/us6000f65h/ff/runs_consumer_v2/NP1/B_v6_seed-7",
+   "solution_sha256": "0a0dc0562658b2b00e7f53037d60ba277b95250c893d3b63831f0f175a27dd6f",
+   "training_elastic_zero_ramp": {
+    "n": 956,
+    "rms_cm": 29.956472185072435,
+    "mae_cm": 17.27744435594646,
+    "mean_residual_cm": 9.898148712086174
+   },
+   "held_elastic_zero_ramp": {
+    "n": 69,
+    "rms_cm": 34.58194426648564,
+    "mae_cm": 19.27874439378279,
+    "mean_residual_cm": -7.405410319180872
+   },
+   "training_with_training_ramp": {
+    "n": 956,
+    "rms_cm": 26.68399136203202,
+    "mae_cm": 15.873142662521039,
+    "mean_residual_cm": 1.224868649092725e-14
+   },
+   "held_with_training_ramp": {
+    "n": 69,
+    "rms_cm": 42.940394040825055,
+    "mae_cm": 26.710555348893664,
+    "mean_residual_cm": -23.640004627269423
+   },
+   "ramp_origin": "descriptive least squares on training residuals only (not part of the far-field inversion)",
+   "ramp_coefficients": [
+    21.986985853079663,
+    -58.40573186376999,
+    3.771632400499321
+   ],
+   "native_synthetic_closure_cm": null,
+   "gf_dir": "<project>/handoff/codex_event_campaign_20261205/runs/us6000f65h_claude/c_joint/forward/gf_2"
+  },
+  "A_NP2_B_v6": {
+   "run": "<project>/handoff/codex_event_campaign_20261205/runs/us6000f65h_claude/ff_usgsref/us6000f65h/ff/runs_consumer_v2/NP2/B_v6_seed-7",
+   "solution_sha256": "c1eeeb397c2cfd3d82c0302ca79042b99c90933a6fa7713d4f466ae717fe65d6",
+   "training_elastic_zero_ramp": {
+    "n": 956,
+    "rms_cm": 32.2665339132556,
+    "mae_cm": 27.043068330050257,
+    "mean_residual_cm": 20.964430534366095
+   },
+   "held_elastic_zero_ramp": {
+    "n": 69,
+    "rms_cm": 13.374755488462768,
+    "mae_cm": 12.495583564795947,
+    "mean_residual_cm": 12.495583564795947
+   },
+   "training_with_training_ramp": {
+    "n": 956,
+    "rms_cm": 23.925225050698433,
+    "mae_cm": 17.66922378822949,
+    "mean_residual_cm": 7.729753610779333e-16
+   },
+   "held_with_training_ramp": {
+    "n": 69,
+    "rms_cm": 5.0896391773749174,
+    "mae_cm": 3.993242969493142,
+    "mean_residual_cm": -1.8876028143928554
+   },
+   "ramp_origin": "descriptive least squares on training residuals only (not part of the far-field inversion)",
+   "ramp_coefficients": [
+    -35.72011644048852,
+    -4.4139814670623885,
+    -0.20678656742095658
+   ],
+   "native_synthetic_closure_cm": null,
+   "gf_dir": "<project>/handoff/codex_event_campaign_20261205/runs/us6000f65h_claude/c_joint/forward/gf_3"
+  },
+  "REF_NP1_B": {
+   "run": "<project>/handoff/codex_event_campaign_20261205/runs/us6000f65h_claude/ff_gcmtref/us6000f65h/ff/runs_consumer_v2/NP1/B_seed-7",
+   "solution_sha256": "25cc792a318e2d6dbd8d1fc5c35e3857249d51d34fe7dab3358c49d025c30044",
+   "training_elastic_zero_ramp": {
+    "n": 956,
+    "rms_cm": 26.08468098486548,
+    "mae_cm": 18.235139203243254,
+    "mean_residual_cm": 11.651903624541912
+   },
+   "held_elastic_zero_ramp": {
+    "n": 69,
+    "rms_cm": 37.045283550951375,
+    "mae_cm": 28.193724398430774,
+    "mean_residual_cm": -3.701662042395469
+   },
+   "training_with_training_ramp": {
+    "n": 956,
+    "rms_cm": 23.17872151118248,
+    "mae_cm": 12.839478075062278,
+    "mean_residual_cm": -1.3794637213083116e-14
+   },
+   "held_with_training_ramp": {
+    "n": 69,
+    "rms_cm": 39.7006824417613,
+    "mae_cm": 25.636399826537392,
+    "mean_residual_cm": -16.998585264119697
+   },
+   "ramp_origin": "descriptive least squares on training residuals only (not part of the far-field inversion)",
+   "ramp_coefficients": [
+    11.793934045681558,
+    15.57699962519461,
+    -24.614919654524833
+   ],
+   "native_synthetic_closure_cm": null,
+   "gf_dir": "<project>/handoff/codex_event_campaign_20261205/runs/us6000f65h_claude/c_joint/forward/gf_4"
+  },
+  "REF_NP1_C": {
+   "run": "<project>/handoff/codex_event_campaign_20261205/runs/us6000f65h_claude/ff_gcmtref/us6000f65h/ff/runs_consumer_v2/NP1/C_seed-7",
+   "solution_sha256": "6e2f9fa642362c591f5d2c7d5852429ef7de099204fd9edbd71fabe656580b28",
+   "training_elastic_zero_ramp": {
+    "n": 956,
+    "rms_cm": 11.288653948371378,
+    "mae_cm": 10.538113276946302,
+    "mean_residual_cm": 10.06711824204098
+   },
+   "held_elastic_zero_ramp": {
+    "n": 69,
+    "rms_cm": 28.975813558628623,
+    "mae_cm": 23.745832592422307,
+    "mean_residual_cm": -3.099647925075713
+   },
+   "training_with_training_ramp": {
+    "n": 956,
+    "rms_cm": 4.956948075980667,
+    "mae_cm": 3.3931030868641434,
+    "mean_residual_cm": 0.015948683880567936
+   },
+   "held_with_training_ramp": {
+    "n": 69,
+    "rms_cm": 31.71837419536271,
+    "mae_cm": 21.960168221744276,
+    "mean_residual_cm": -14.267856967663091
+   },
+   "ramp_origin": "native C ramp coefficients",
+   "ramp_coefficients": [
+    7.009695529937744,
+    5.531989097595215,
+    -16.14345359802246
+   ],
+   "native_synthetic_closure_cm": 1.0323850979432336e-05,
+   "gf_dir": "<project>/handoff/codex_event_campaign_20261205/runs/us6000f65h_claude/c_joint/forward/gf_4"
+  },
+  "REF_NP2_B": {
+   "run": "<project>/handoff/codex_event_campaign_20261205/runs/us6000f65h_claude/ff_gcmtref/us6000f65h/ff/runs_consumer_v2/NP2/B_seed-7",
+   "solution_sha256": "94257a75755ecab4f04e23efe6e7fde8c4f57a259ef65a8fa1590d50ac33f271",
+   "training_elastic_zero_ramp": {
+    "n": 956,
+    "rms_cm": 38.53172897148154,
+    "mae_cm": 27.33211784138672,
+    "mean_residual_cm": 15.041846272178129
+   },
+   "held_elastic_zero_ramp": {
+    "n": 69,
+    "rms_cm": 13.72448780027932,
+    "mae_cm": 12.639837152151019,
+    "mean_residual_cm": 12.608041822276833
+   },
+   "training_with_training_ramp": {
+    "n": 956,
+    "rms_cm": 35.16491131494581,
+    "mae_cm": 22.167778898267724,
+    "mean_residual_cm": 1.9027085811149125e-14
+   },
+   "held_with_training_ramp": {
+    "n": 69,
+    "rms_cm": 8.89009713070724,
+    "mae_cm": 7.026575341455382,
+    "mean_residual_cm": -3.8988857530973093
+   },
+   "ramp_origin": "descriptive least squares on training residuals only (not part of the far-field inversion)",
+   "ramp_coefficients": [
+    1.347267293628936,
+    -32.377274032951476,
+    -1.7435905802371607
+   ],
+   "native_synthetic_closure_cm": null,
+   "gf_dir": "<project>/handoff/codex_event_campaign_20261205/runs/us6000f65h_claude/c_joint/forward/gf_5"
+  },
+  "REF_NP2_C": {
+   "run": "<project>/handoff/codex_event_campaign_20261205/runs/us6000f65h_claude/ff_gcmtref/us6000f65h/ff/runs_consumer_v2/NP2/C_seed-7",
+   "solution_sha256": "c851e98210c0547584dfa2c2aa2acb2bf095df9fb1620fe66c95c66483cef2df",
+   "training_elastic_zero_ramp": {
+    "n": 956,
+    "rms_cm": 9.138618365756379,
+    "mae_cm": 8.17565514598652,
+    "mean_residual_cm": 7.851310458495011
+   },
+   "held_elastic_zero_ramp": {
+    "n": 69,
+    "rms_cm": 6.297043675111164,
+    "mae_cm": 5.336994927209262,
+    "mean_residual_cm": 4.616094440979223
+   },
+   "training_with_training_ramp": {
+    "n": 956,
+    "rms_cm": 4.517513081117448,
+    "mae_cm": 3.1493264057435097,
+    "mean_residual_cm": 0.01650195173282254
+   },
+   "held_with_training_ramp": {
+    "n": 69,
+    "rms_cm": 5.075886995164686,
+    "mae_cm": 4.241382978469504,
+    "mean_residual_cm": -2.7272595067005936
+   },
+   "ramp_origin": "native C ramp coefficients",
+   "ramp_coefficients": [
+    -0.9943913817405701,
+    8.120828628540039,
+    -10.823872566223145
+   ],
+   "native_synthetic_closure_cm": 1.650048771928425e-05,
+   "gf_dir": "<project>/handoff/codex_event_campaign_20261205/runs/us6000f65h_claude/c_joint/forward/gf_5"
+  }
+ },
+ "separability": {
+  "A_NP1_B__vs__A_NP1_C": {
+   "rms_diff_cm": 28.154543096982646,
+   "frac_points_gt_3noise": 0.3678048780487805
+  },
+  "A_NP1_B__vs__A_NP2_B": {
+   "rms_diff_cm": 44.75964637928584,
+   "frac_points_gt_3noise": 0.7746341463414634
+  },
+  "A_NP1_B__vs__A_NP2_C": {
+   "rms_diff_cm": 29.20679571707646,
+   "frac_points_gt_3noise": 0.36390243902439023
+  },
+  "A_NP1_B__vs__A_NP1_B_v6": {
+   "rms_diff_cm": 13.82255030959278,
+   "frac_points_gt_3noise": 0.11804878048780487
+  },
+  "A_NP1_B__vs__A_NP2_B_v6": {
+   "rms_diff_cm": 36.73234203997245,
+   "frac_points_gt_3noise": 0.7551219512195122
+  },
+  "A_NP1_B__vs__REF_NP1_B": {
+   "rms_diff_cm": 31.07937939388432,
+   "frac_points_gt_3noise": 0.7326829268292683
+  },
+  "A_NP1_B__vs__REF_NP1_C": {
+   "rms_diff_cm": 29.956393343924702,
+   "frac_points_gt_3noise": 0.48878048780487804
+  },
+  "A_NP1_B__vs__REF_NP2_B": {
+   "rms_diff_cm": 38.80930557342589,
+   "frac_points_gt_3noise": 0.7209756097560975
+  },
+  "A_NP1_B__vs__REF_NP2_C": {
+   "rms_diff_cm": 29.927896239421838,
+   "frac_points_gt_3noise": 0.455609756097561
+  },
+  "A_NP1_C__vs__A_NP2_B": {
+   "rms_diff_cm": 35.43667115791259,
+   "frac_points_gt_3noise": 0.5658536585365853
+  },
+  "A_NP1_C__vs__A_NP2_C": {
+   "rms_diff_cm": 7.840527095366775,
+   "frac_points_gt_3noise": 0.07317073170731707
+  },
+  "A_NP1_C__vs__A_NP1_B_v6": {
+   "rms_diff_cm": 27.22679325412092,
+   "frac_points_gt_3noise": 0.3151219512195122
+  },
+  "A_NP1_C__vs__A_NP2_B_v6": {
+   "rms_diff_cm": 28.12357496269055,
+   "frac_points_gt_3noise": 0.5853658536585366
+  },
+  "A_NP1_C__vs__REF_NP1_B": {
+   "rms_diff_cm": 24.202656514578685,
+   "frac_points_gt_3noise": 0.32195121951219513
+  },
+  "A_NP1_C__vs__REF_NP1_C": {
+   "rms_diff_cm": 7.880442151237765,
+   "frac_points_gt_3noise": 0.06829268292682927
+  },
+  "A_NP1_C__vs__REF_NP2_B": {
+   "rms_diff_cm": 35.20174939965319,
+   "frac_points_gt_3noise": 0.6039024390243902
+  },
+  "A_NP1_C__vs__REF_NP2_C": {
+   "rms_diff_cm": 6.817012380394614,
+   "frac_points_gt_3noise": 0.0702439024390244
+  },
+  "A_NP2_B__vs__A_NP2_C": {
+   "rms_diff_cm": 30.988119194843826,
+   "frac_points_gt_3noise": 0.5180487804878049
+  },
+  "A_NP2_B__vs__A_NP1_B_v6": {
+   "rms_diff_cm": 43.74014928784552,
+   "frac_points_gt_3noise": 0.7014634146341463
+  },
+  "A_NP2_B__vs__A_NP2_B_v6": {
+   "rms_diff_cm": 13.242623455403786,
+   "frac_points_gt_3noise": 0.20878048780487804
+  },
+  "A_NP2_B__vs__REF_NP1_B": {
+   "rms_diff_cm": 38.21477482563852,
+   "frac_points_gt_3noise": 0.48292682926829267
+  },
+  "A_NP2_B__vs__REF_NP1_C": {
+   "rms_diff_cm": 33.86705045743545,
+   "frac_points_gt_3noise": 0.5141463414634146
+  },
+  "A_NP2_B__vs__REF_NP2_B": {
+   "rms_diff_cm": 40.02008756869785,
+   "frac_points_gt_3noise": 0.4721951219512195
+  },
+  "A_NP2_B__vs__REF_NP2_C": {
+   "rms_diff_cm": 33.64046253693693,
+   "frac_points_gt_3noise": 0.5180487804878049
+  },
+  "A_NP2_C__vs__A_NP1_B_v6": {
+   "rms_diff_cm": 27.92999542114201,
+   "frac_points_gt_3noise": 0.29560975609756096
+  },
+  "A_NP2_C__vs__A_NP2_B_v6": {
+   "rms_diff_cm": 23.518664766639294,
+   "frac_points_gt_3noise": 0.5443902439024391
+  },
+  "A_NP2_C__vs__REF_NP1_B": {
+   "rms_diff_cm": 23.821768403897924,
+   "frac_points_gt_3noise": 0.2546341463414634
+  },
+  "A_NP2_C__vs__REF_NP1_C": {
+   "rms_diff_cm": 9.485013905438068,
+   "frac_points_gt_3noise": 0.10146341463414635
+  },
+  "A_NP2_C__vs__REF_NP2_B": {
+   "rms_diff_cm": 33.56648470048428,
+   "frac_points_gt_3noise": 0.5190243902439025
+  },
+  "A_NP2_C__vs__REF_NP2_C": {
+   "rms_diff_cm": 4.687867457085252,
+   "frac_points_gt_3noise": 0.011707317073170732
+  },
+  "A_NP1_B_v6__vs__A_NP2_B_v6": {
+   "rms_diff_cm": 36.00706730796741,
+   "frac_points_gt_3noise": 0.6770731707317074
+  },
+  "A_NP1_B_v6__vs__REF_NP1_B": {
+   "rms_diff_cm": 29.007625293156714,
+   "frac_points_gt_3noise": 0.4351219512195122
+  },
+  "A_NP1_B_v6__vs__REF_NP1_C": {
+   "rms_diff_cm": 28.17027784176633,
+   "frac_points_gt_3noise": 0.4380487804878049
+  },
+  "A_NP1_B_v6__vs__REF_NP2_B": {
+   "rms_diff_cm": 38.620577410728984,
+   "frac_points_gt_3noise": 0.6234146341463415
+  },
+  "A_NP1_B_v6__vs__REF_NP2_C": {
+   "rms_diff_cm": 28.448989362036723,
+   "frac_points_gt_3noise": 0.3873170731707317
+  },
+  "A_NP2_B_v6__vs__REF_NP1_B": {
+   "rms_diff_cm": 31.779951684261388,
+   "frac_points_gt_3noise": 0.48
+  },
+  "A_NP2_B_v6__vs__REF_NP1_C": {
+   "rms_diff_cm": 26.81908520949236,
+   "frac_points_gt_3noise": 0.5346341463414634
+  },
+  "A_NP2_B_v6__vs__REF_NP2_B": {
+   "rms_diff_cm": 32.83828993010515,
+   "frac_points_gt_3noise": 0.3297560975609756
+  },
+  "A_NP2_B_v6__vs__REF_NP2_C": {
+   "rms_diff_cm": 26.37477193905346,
+   "frac_points_gt_3noise": 0.5424390243902439
+  },
+  "REF_NP1_B__vs__REF_NP1_C": {
+   "rms_diff_cm": 21.163758531893734,
+   "frac_points_gt_3noise": 0.23804878048780487
+  },
+  "REF_NP1_B__vs__REF_NP2_B": {
+   "rms_diff_cm": 38.367228035613735,
+   "frac_points_gt_3noise": 0.4653658536585366
+  },
+  "REF_NP1_B__vs__REF_NP2_C": {
+   "rms_diff_cm": 24.133815893084094,
+   "frac_points_gt_3noise": 0.29560975609756096
+  },
+  "REF_NP1_C__vs__REF_NP2_B": {
+   "rms_diff_cm": 35.00655562304986,
+   "frac_points_gt_3noise": 0.5160975609756098
+  },
+  "REF_NP1_C__vs__REF_NP2_C": {
+   "rms_diff_cm": 8.935039599566322,
+   "frac_points_gt_3noise": 0.08780487804878048
+  },
+  "REF_NP2_B__vs__REF_NP2_C": {
+   "rms_diff_cm": 34.1005927176071,
+   "frac_points_gt_3noise": 0.5151219512195122
+  }
+ },
+ "held_data_used_for_any_fit": false
+}

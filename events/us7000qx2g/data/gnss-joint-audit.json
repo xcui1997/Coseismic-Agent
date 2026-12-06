@@ -1,0 +1,150 @@
+{
+  "event_id": "us7000qx2g",
+  "status": "conditionally_admitted_for_diagnostic_training_only",
+  "origin_utc": "2025-09-18T18:58:14Z",
+  "coordinate_reference": "IGS20 geographic degrees",
+  "kinematic_product": "NGL kenv 5 min, positions relative to constant ENU reference; differences cancel reference",
+  "time": "GPS = UTC + 18 seconds; event 18:58:32 GPS; pre 18:00–18:50, post 19:10–20:00 GPS",
+  "station_roles": {
+    "training": [
+      "PPKK"
+    ],
+    "spatial_holdout": [
+      "KLCH",
+      "SKUR"
+    ]
+  },
+  "native_prediction_sites": "Holdout observed values and weights set to literal zero, because native max_gps uses every observation even when weight is zero; true observations in separate file only.",
+  "units": "centimeters, native up north east",
+  "weights": "native relative [0.5,1,1], not inverse covariance; error audit values do not drive fitting",
+  "uncertainty": "max(hypot(1.4826*MAD_pre, 1.4826*MAD_post), sqrt(2)*max(median formal sigma_pre, median formal sigma_post)); conservative comparison scale, not offset posterior or validated errors; correlated 5-min samples not divided by sqrt(n)",
+  "limitations": [
+    "post may include early afterslip; 5-min smoothing and latency; static estimate and pure coseismic interpretation unverified",
+    "formal station errors do not describe reference-frame common-mode correlations",
+    "one training site cannot resolve a distributed slip model",
+    "two regional holdout stations are not enough for population-level validation",
+    "LOS excluded: event/time/sign contracts not satisfied"
+  ],
+  "stations": [
+    {
+      "station": "PPKK",
+      "location": [
+        53.08,
+        158.64
+      ],
+      "source_url": "https://geodesy.unr.edu/gps_timeseries/IGS20/kenv/PPKK/PPKK.2025.kenv.zip",
+      "archive_sha256": "6c9d833c5d30e5105c69131a2e1a005b8488b34744789463858d1cb3ea2f3e7e",
+      "member": "PPKK.2025.261.kenv.gz",
+      "station_page": "https://geodesy.unr.edu/NGLStationPages/stations/PPKK.sta",
+      "station_page_sha256": "6ef1f19406af5dfad2fc70c1d29d5acc13d50685ca55364e75600677814a4fd0",
+      "station_page_retrieved_utc": "2026-12-05T07:56:13.169275+00:00",
+      "pre_n": 11,
+      "post_n": 11,
+      "step_ENU_cm": [
+        9.578299999999999,
+        -3.0715,
+        0.47559999999999997
+      ],
+      "pre_robust_sigma_ENU_cm": [
+        0.23558514,
+        1.2908998200000001,
+        1.46584662
+      ],
+      "post_robust_sigma_ENU_cm": [
+        0.6794755799999984,
+        0.8143921799999999,
+        1.08793188
+      ],
+      "median_formal_sigma_ENU_cm": [
+        0.6840999999999999,
+        0.8250000000000001,
+        2.6089
+      ],
+      "conservative_review_scale_ENU_cm": [
+        0.9674634980194343,
+        1.526321384283528,
+        3.689541762875168
+      ]
+    },
+    {
+      "station": "KLCH",
+      "location": [
+        56.318,
+        160.856
+      ],
+      "source_url": "https://geodesy.unr.edu/gps_timeseries/IGS20/kenv/KLCH/KLCH.2025.kenv.zip",
+      "archive_sha256": "c5adc7e5f093817b5ff64db7e17f80ba32f4bac491e2c17f20665befe4f58c87",
+      "member": "KLCH.2025.261.kenv.gz",
+      "station_page": "https://geodesy.unr.edu/NGLStationPages/stations/KLCH.sta",
+      "station_page_sha256": "1ddd87f3d33fa4bfbbade419001a4492e77524c24eb2167409d16b1b03839970",
+      "station_page_retrieved_utc": "2026-12-05T07:56:13.326899+00:00",
+      "pre_n": 11,
+      "post_n": 11,
+      "step_ENU_cm": [
+        0.9499000000000001,
+        -1.9214000000000002,
+        -3.3495
+      ],
+      "pre_robust_sigma_ENU_cm": [
+        0.43366049999999995,
+        0.95835264,
+        2.1849076199999997
+      ],
+      "post_robust_sigma_ENU_cm": [
+        0.78488844,
+        0.52513692,
+        1.56962862
+      ],
+      "median_formal_sigma_ENU_cm": [
+        0.6697,
+        0.8077000000000001,
+        2.5543
+      ],
+      "conservative_review_scale_ENU_cm": [
+        0.9470988227212618,
+        1.142260294328749,
+        3.612325702369597
+      ]
+    },
+    {
+      "station": "SKUR",
+      "location": [
+        50.668,
+        156.114
+      ],
+      "source_url": "https://geodesy.unr.edu/gps_timeseries/IGS20/kenv/SKUR/SKUR.2025.kenv.zip",
+      "archive_sha256": "233591d85e4b231670778938ebd690e422cb963e65c30cc8e1d35a78e7558464",
+      "member": "SKUR.2025.261.kenv.gz",
+      "station_page": "https://geodesy.unr.edu/NGLStationPages/stations/SKUR.sta",
+      "station_page_sha256": "7bafab0f5f6db19097875e148071d672dd750d7aa66bef55e7b440ebc1a763a9",
+      "station_page_retrieved_utc": "2026-12-05T07:56:13.481875+00:00",
+      "pre_n": 11,
+      "post_n": 11,
+      "step_ENU_cm": [
+        -0.06640000000000001,
+        -0.6363,
+        -1.6209000000000002
+      ],
+      "pre_robust_sigma_ENU_cm": [
+        0.5620536599999999,
+        2.22938562,
+        3.11464608
+      ],
+      "post_robust_sigma_ENU_cm": [
+        0.5212821599999999,
+        0.3337332599999999,
+        1.8081789599999998
+      ],
+      "median_formal_sigma_ENU_cm": [
+        0.7764,
+        0.9364000000000001,
+        2.9612
+      ],
+      "conservative_review_scale_ENU_cm": [
+        1.097995409826471,
+        2.2542267258403736,
+        4.187769200899209
+      ]
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "schema": "us70008fi4.bp_guards.v1",
+  "arrays": {
+    "NA": {
+      "source_run": "<project>/handoff/codex_event_campaign_20261205/runs/us70008fi4_claude/bp_stage/us70008fi4/bp_noise/prepared/us70008fi4/NA/imaging/full",
+      "stations": 196,
+      "station_azimuth_range_deg": [
+        51.7,
+        71.1
+      ],
+      "station_distance_deg": [
+        45.83,
+        66.16
+      ],
+      "W46": {
+        "outside_40_90": 0,
+        "status": "pass"
+      },
+      "W37": {
+        "half_power_area_km2": 2679,
+        "sidelobe_beyond_60km": 0.273,
+        "status": "unresolved"
+      },
+      "W36": {
+        "statistic": "RMS(700-710 s)/RMS(600-690 s), stage-1 CC window starts 713 s (check window ends at -3 s, W49)",
+        "median": 0.94,
+        "max": 2.01,
+        "stations_ge2": 1,
+        "status": "alignment_on_coda_flag_for_1_stations"
+      },
+      "W40": {
+        "noise_max_statistic": 2.724,
+        "frames_total": 481,
+        "frames_pass": 129,
+        "frames_0_90s": 86,
+        "frames_0_90s_pass": 86,
+        "frames_0_90s_two_peaks": 46,
+        "frames_0_90s_edge": 0
+      }
+    },
+    "EU": {
+      "source_run": "<project>/handoff/codex_event_campaign_20261205/runs/us70008fi4_claude/bp_stage/us70008fi4/bp_noise/prepared/us70008fi4/EU/imaging/full",
+      "stations": 390,
+      "station_azimuth_range_deg": [
+        320.3,
+        352.6
+      ],
+      "station_distance_deg": [
+        65.26,
+        89.99
+      ],
+      "W46": {
+        "outside_40_90": 0,
+        "status": "pass"
+      },
+      "W37": {
+        "half_power_area_km2": 1542,
+        "sidelobe_beyond_60km": 0.182,
+        "status": "pass"
+      },
+      "W36": {
+        "statistic": "RMS(700-710 s)/RMS(600-690 s), stage-1 CC window starts 713 s (check window ends at -3 s, W49)",
+        "median": 0.91,
+        "max": 1.84,
+        "stations_ge2": 0,
+        "status": "pass"
+      },
+      "W40": {
+        "noise_max_statistic": 2.895,
+        "frames_total": 481,
+        "frames_pass": 114,
+        "frames_0_90s": 86,
+        "frames_0_90s_pass": 86,
+        "frames_0_90s_two_peaks": 62,
+        "frames_0_90s_edge": 0
+      }
+    },
+    "AU": {
+      "source_run": "<project>/handoff/codex_event_campaign_20261205/runs/us70008fi4_claude/bp_stage/us70008fi4/bp_noise/prepared/us70008fi4/AU/imaging/full",
+      "stations": 85,
+      "station_azimuth_range_deg": [
+        184.4,
+        239.9
+      ],
+      "station_distance_deg": [
+        53.37,
+        89.47
+      ],
+      "W46": {
+        "outside_40_90": 0,
+        "status": "pass"
+      },
+      "W37": {
+        "half_power_area_km2": 568,
+        "sidelobe_beyond_60km": 0.058,
+        "status": "pass"
+      },
+      "W36": {
+        "statistic": "RMS(700-710 s)/RMS(600-690 s), stage-1 CC window starts 713 s (check window ends at -3 s, W49)",
+        "median": 0.97,
+        "max": 2.03,
+        "stations_ge2": 1,
+        "status": "alignment_on_coda_flag_for_1_stations"
+      },
+      "W40": {
+        "noise_max_statistic": 3.006,
+        "frames_total": 481,
+        "frames_pass": 65,
+        "frames_0_90s": 86,
+        "frames_0_90s_pass": 65,
+        "frames_0_90s_two_peaks": 37,
+        "frames_0_90s_edge": 0
+      }
+    }
+  },
+  "method": {
+    "W37": "linearised plane-wave response, 0.5-2 Hz, iasp91 P slowness, same grid",
+    "W40": "frame statistic / same-operator noise max",
+    "frame_window": "0-90 s summary (FF t95 + 10 s applied in interpretation)"
+  }
+}

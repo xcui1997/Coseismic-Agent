@@ -1,0 +1,33 @@
+{
+ "event_id": "us7000fxq2",
+ "checked_utc": "2026-12-05T21:21:23Z",
+ "checklist": [
+  {
+   "source": "NGL steps.txt (W52)",
+   "url": "https://geodesy.unr.edu/NGLStationPages/steps.txt",
+   "result": "type-2 'us7000fxq2' entries for all stations within NGL's 912 km catalogue influence radius (a-priori radius, not detected steps): e.g. BIEC 385 km, CNEC 384 km, CONE 459 km, ASEC 466 km, CRUZ 576 km, CSEC 577 km"
+  },
+  {
+   "source": "NGL DataHoldings + IGS20 tenv3 (W52)",
+   "url": "https://geodesy.unr.edu/gps_timeseries/IGS20/tenv3/IGS20/<STA>.tenv3",
+   "result": "9 stations within 500 km span the date (RIOP 374, CNEC 384, BIEC 385, VZCY 388, LPIU 431, VCES 445, CONE 459, SHEC 463, ASEC 466 km); tenv3 downloaded; 6 have enough days for the pre-registered estimator; no open station within 370 km (LIQ_ Iquitos 396 km ends 2021-10-28)"
+  },
+  {
+   "source": "COMET LiCSAR event page",
+   "url": "https://gws-access.jasmin.ac.uk/public/nceo_geohazards/LiCSAR_products/EQ/us7000fxq2.html",
+   "result": "Sentinel-1 coseismic pairs listed for tracks 120A, 121A, 040D, 047A, 142D, 018A, 069D, 171D (6-12 day pairs, e.g. 120A_08993_090910 20211123_20211129); page fetched; interferograms NOT downloaded in this run (server listing timed out at 120 s; signal/noise assessment below)"
+  },
+  {
+   "source": "Peruvian IGP / Ecuador IGEPN networks",
+   "result": "no open download of event-window data found (not requested; no form submitted)"
+  },
+  {
+   "source": "Published geodetic models",
+   "result": "none found (web search 2026-12-05; Zeng et al. 2025 and the 2026-11-29 dossier report teleseismic-only models)"
+  }
+ ],
+ "gnss_applicability": "not applicable: all predictions < 2 sigma_emp",
+ "gnss_predictions_max_horizontal_mm": 0.8539914397205216,
+ "insar_assessment": "Okada predictions from the four A FF models: 43-51 mm subsidence and <= 5 mm horizontal directly above the source, decaying over ~150-200 km; at 228 km (Chachapoyas) < 1 mm. A broad ~4-5 cm LOS signal is at the level of tropospheric delay in 6-12 day tropical pairs over the Amazon foreland/Andes, so detection would require multi-pair stacking and atmospheric correction; not attempted here (proposed).",
+ "decision": "C not triggered: no open near-field geodesy whose predicted signal exceeds 2 sigma noise; GNSS checked as a hold-out (not plane-discriminating); InSAR recorded as available but not processed."
+}

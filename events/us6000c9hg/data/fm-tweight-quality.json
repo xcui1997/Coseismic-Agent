@@ -1,0 +1,144 @@
+{
+ "schema": "coseismic.fm_quality_report.v1",
+ "event_id": "us6000c9hg",
+ "results": "<project>/handoff/codex_event_campaign_20261205/runs/us6000c9hg_claude/fm_tweight/us6000c9hg/ZRTgate_v3/multiweight/prefix_8000s/w0.0/RESULTS.json",
+ "results_sha256": "db13f759022584fba678bd993aefc8178ad8b7a5429ef3ee1094886307b8618e",
+ "components": [
+  "Z",
+  "R",
+  "T"
+ ],
+ "Mw": 7.578323538061088,
+ "nodal_planes_sdr_deg": [
+  [
+   85.63462654896468,
+   82.94223702208805,
+   34.81592117797061
+  ],
+  [
+   350.7507106557929,
+   55.485444873672634,
+   171.4242301415133
+  ]
+ ],
+ "source": {
+  "north_shift": 0.0,
+  "east_shift": 25000.0,
+  "depth": 30000.0,
+  "duration": 40.0,
+  "time_shift": 30.0
+ },
+ "coverage": {
+  "stations": 71,
+  "records": 120,
+  "records_by_component": {
+   "Z": 54,
+   "R": 26,
+   "T": 40
+  },
+  "azimuth_gap_deg": 56.14850317626258,
+  "quadrant_stations": [
+   25,
+   14,
+   11,
+   21
+  ],
+  "largest_quadrant_fraction": 0.352112676056338,
+  "cells_total": 108,
+  "cells_complete": 52,
+  "cells_empty": 40,
+  "distance_range_deg": [
+   20.107124462006205,
+   79.85954324398314
+  ],
+  "distance_stations": {
+   "20-40": 23,
+   "40-60": 25,
+   "60-80": 23
+  },
+  "snr": {
+   "min": 3.092013522005337,
+   "median": 17.58480758660884,
+   "n_below_5": 12
+  },
+  "cells_without_any_eligible_station": 40,
+  "cells_with_unselected_candidates": 33
+ },
+ "constraint": {
+  "zr_weak_direction": {
+   "Mnn": -0.005,
+   "Mee": 0.005,
+   "Mne": -0.002,
+   "Mnd": -0.935,
+   "Med": 0.355
+  },
+  "zr_weak_is_dip_slip_pair": true,
+  "zr_weakest_to_strongest_singular_value": 0.16343514128587214,
+  "t_share_of_weak_direction_constraint": 0.8522771293859612,
+  "largest_station_share_on_weak_direction": 0.10666137846889899,
+  "top_stations_on_weak_direction": [
+   {
+    "station": "CN.YKAW3",
+    "share": 0.10666137846889899
+   },
+   {
+    "station": "UW.MOX",
+    "share": 0.09669862788528076
+   },
+   {
+    "station": "UW.LIGO",
+    "share": 0.08521692634692178
+   }
+  ]
+ },
+ "stability": {
+  "random10_station_p50_deg": 1.0870335669046467,
+  "random10_station_p95_deg": 2.9817121801461797,
+  "refits": 300,
+  "fold_kagan_to_full_deg": [
+   4.71,
+   0.71,
+   2.05,
+   9.33,
+   3.03
+  ],
+  "fold_kagan_max_deg": 9.327220590181,
+  "t_weight_used": 0.0,
+  "t_leverage_cap_used": 0.25
+ },
+ "numerics": {
+  "prefix_convergence": "passed",
+  "boundary_flags": [],
+  "run_status": "completed_conditional_research"
+ },
+ "thresholds": {
+  "stations_min": 20,
+  "records_min": 40,
+  "gap_warn_deg": 60,
+  "gap_severe_deg": 90,
+  "quadrant_fraction_warn": 0.5,
+  "complete_cell_fraction_warn": 0.2,
+  "max_distance_warn_deg": 65,
+  "single_station_leverage_warn": 0.25,
+  "stability_warn_deg": 10,
+  "stability_severe_deg": 20,
+  "fold_spread_warn_deg": 15,
+  "ff_shared_fraction_note": 0.3
+ },
+ "references": {
+  "kagan_deg": {
+   "USGS": 7.157635801784929,
+   "GCMT": 7.832779006563035
+  },
+  "use": "descriptive only; never a gate or selection criterion"
+ },
+ "agent_brief": [
+  {
+   "level": "info",
+   "key": "weak_dip_slip",
+   "what": "Z/R 约束最弱的方向是 Mrθ/Mrφ（倾滑分量），T 提供其中 85% 的约束",
+   "why": "中等倾角倾滑机制最依赖这个方向；近直立走滑在这个方向的真实值接近 0，T 的误差会变成虚假倾滑",
+   "suggested_check": "用 dispatch_fm_tweight.py 由数据选择 T 权重；不要按与目录解的接近程度选择"
+  }
+ ]
+}

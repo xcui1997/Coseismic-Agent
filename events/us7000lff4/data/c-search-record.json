@@ -1,0 +1,13 @@
+{
+ "event_id": "us7000lff4",
+ "searched_utc": "2026-12-05T18:15Z-18:40Z",
+ "sources": [
+  {"source": "COMET LiCSAR responder page us7000lff4 (https://gws-access.jasmin.ac.uk/public/nceo_geohazards/LiCSAR_products/EQ/us7000lff4.html)", "result": "8 frames with interferograms: 163D (07930, 08148, 08317), 061D (07906, 08107, 08277), 069A (07955, 08127); shortest coseismic 163D pair 20231122_20231204 spans the 2023-12-03 M6.6 and M6.9; 069A/061D frames lie west of ~125.75E (nearest coherent pixel 146-222 km, historical PREREG.md)", "used": "163D three frames, recomputed points from the 2026-12-02 audit (sha256 identical to historical CSVs)"},
+  {"source": "Nevada Geodetic Laboratory IGS20 tenv3 (DataHoldings.txt, downloaded 2026-12-05)", "result": "within 400 km with data spanning the event: DVAO 184 km (offset E 0.72 +- 0.12 cm), PGEN/PMIN 308 km (offsets 0.6-1.9 mm, below pre-event scatter 1.5-2.5 mm, not used); PTAC/PCEB/PDUM no data in window; PDAV/PTGO/PGUI/PTCG/PCOT/PBIS no daily data in window (2026-11-29 check)", "used": "DVAO as holdout"},
+  {"source": "PHIVOLCS Open-File Report 25-01 'GPS Motions Associated with the December 2023 Offshore Surigao del Sur Earthquakes' (Bacolcol et al. 2025)", "result": "abstract read: campaign GPS 199-281 mm horizontal at 29-57 km, VADASE 55-291 mm; joint GPS+teleseismic FFM max slip 1.81 m at 16-40 km. Full report and station table behind a Google Form request (bit.ly link -> docs.google.com/forms) that asks for requester details; not submitted (no personal data sent to external services)", "used": "not obtainable; cited in B2/D only"},
+  {"source": "Varela 2024, ISPRS Annals X-5-2024 213-218 (Sentinel-1 deformation, Hinatuan)", "result": "abstract: uplift up to 7.2 cm, subsidence to -9 cm; no data product released", "used": "no"},
+  {"source": "USGS ComCat products", "result": "no geodetic product; finite-fault (teleseismic) only", "used": "descriptive"},
+  {"source": "Post-event literature (OpenAlex/Crossref/web search 2026-12-05)", "result": "no published InSAR/GNSS slip inversion with released data found", "used": "no"}
+ ],
+ "verdict": "C limited to a far-field control forward test on sequence-contaminated LiCSAR 163D + DVAO; no near-field joint inversion admitted (data span the M6.4-M6.9 aftershocks and early afterslip; single descending track; one GNSS site; event-matched campaign/VADASE GNSS not obtainable)."
+}

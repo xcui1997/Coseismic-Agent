@@ -1,0 +1,267 @@
+{
+ "design": "Claude 2026-12-05 us70008fi4 (adapted from runs/us6000rgf4_claude/implementation/c_regional_gnss.py): C applicability by predicted\nstatic amplitude vs observed noise (W49). The only open continuous GNSS within 500 km with daily solutions spanning 2020-03-25 is PETS\n(Petropavlovsk-Kamchatsky, 456 km NNE; NGL IGS20 tenv3 downloaded 2026-12-05, SHA256SUMS in c_gnss/raw). PETT (462 km) has no data\nwithin +-60 d; SKUR (Severo-Kurilsk, 221 km) starts 2021-10. Predictions are also given at the SKUR coordinates (no observation) to\nshow what a Paramushir station could have recorded. No InSAR over the source (open ocean; nearest land 150-200 km).\n\nPRE-REGISTERED (written before any model prediction was computed):\n * step = mean(2020-03-26..2020-03-30) minus a linear trend fitted to 2020-02-10..2020-03-24 evaluated at the event time\n   (2020-03-25 02:49 UTC). The 25 Mar daily solution is excluded (mixes ~3 h pre / 21 h post).\n * 1-sigma: empirical, from the same estimator at pseudo-event dates 2016-01..2021-12 excluding +-30 d around the event; formal sigma for reference.\n   (Amended after the first 'obs' pass and before any prediction: 2022-2023 contain a ~0.25 m east offset that inflated sigma to 43 mm.)\n * Predictions: Okada half-space (lambda = mu = 30 GPa) from each saved FF model (A NP1/NP2 3.125 and 6.0 km/s; B1 T-candidate NP1/NP2).\n * Decision rule: C hold-out is applicable if some model predicts |pred| > 2 sigma_emp at some observed station/component (horizontal).\n   Plane discrimination needs a chi2 difference > 4 between the planes with the same sign at 3.125 and 6.0 km/s; otherwise not discriminating.\nUsage: python c_regional_gnss.py [obs]   ('obs' = observations and noise only)",
+ "stations": {
+  "PETS": {
+   "lat": 53.0233000374,
+   "lon": -201.3498655711,
+   "dist_km": 456.3020297254246,
+   "n_pre": 44,
+   "n_post": 5,
+   "step_enu_mm": [
+    -1.7426172840624905,
+    -0.30803046457775585,
+    0.979118414607994
+   ],
+   "formal_daily_sigma_enu_mm": [
+    0.877,
+    1.196,
+    4.321000000000001
+   ],
+   "n_pseudo_dates": 80,
+   "empirical_sigma_enu_mm": [
+    1.1686127681026925,
+    1.1349178407552065,
+    5.238841723665708
+   ],
+   "observed_percentile_enu": [
+    92.5,
+    15.0,
+    18.75
+   ],
+   "status": "ok",
+   "models": {
+    "A_NP1_3.125": {
+     "pred_enu_mm": [
+      0.27548692308680506,
+      -0.0692314323202764,
+      -0.5095174941334899
+     ],
+     "pred_over_2sigma": [
+      0.11786920809280277,
+      0.030500636184469458,
+      0.0486288306661202
+     ]
+    },
+    "A_NP2_3.125": {
+     "pred_enu_mm": [
+      0.24082846385567397,
+      -0.05890933608316714,
+      -0.48500886522101855
+     ],
+     "pred_over_2sigma": [
+      0.1030403185850315,
+      0.02595312804491962,
+      0.04628970398457176
+     ]
+    },
+    "A_NP1_6.0": {
+     "pred_enu_mm": [
+      0.275017678075383,
+      -0.06713661885493155,
+      -0.5110584117572378
+     ],
+     "pred_over_2sigma": [
+      0.11766843798989525,
+      0.02957774406394781,
+      0.04877589729888245
+     ]
+    },
+    "A_NP2_6.0": {
+     "pred_enu_mm": [
+      0.24916424501956422,
+      -0.07817165810590584,
+      -0.48630581812976
+     ],
+     "pred_over_2sigma": [
+      0.10660684694729809,
+      0.03443934675213503,
+      0.046413486394611236
+     ]
+    },
+    "B_tcand_NP1": {
+     "pred_enu_mm": [
+      0.21843997112441124,
+      -0.04270983373888673,
+      -0.42931666532687524
+     ],
+     "pred_over_2sigma": [
+      0.0934612290258734,
+      0.01881626678388737,
+      0.04097438784870131
+     ]
+    },
+    "B_tcand_NP2": {
+     "pred_enu_mm": [
+      0.2386301852043036,
+      -0.05554952642638825,
+      -0.4202684821985799
+     ],
+     "pred_over_2sigma": [
+      0.10209976808302929,
+      0.02447292853790369,
+      0.04011082070871486
+     ]
+    }
+   }
+  },
+  "PETT": {
+   "lat": 53.0804531024,
+   "lon": -201.3597937107,
+   "dist_km": 462.4840164853937,
+   "n_pre": 0,
+   "n_post": 0,
+   "status": "insufficient_data"
+  },
+  "SKUR_location_no_data": {
+   "lat": 50.668,
+   "lon": 156.1142,
+   "dist_km": 220.853580708384,
+   "status": "virtual_no_observation",
+   "empirical_sigma_enu_mm": [
+    1.5,
+    1.5,
+    4.0
+   ],
+   "sigma_note": "nominal daily noise for display only",
+   "models": {
+    "A_NP1_3.125": {
+     "pred_enu_mm": [
+      6.054439985476472,
+      -6.133732428350485,
+      -1.450574100963671
+     ],
+     "pred_over_2sigma": [
+      2.0181466618254906,
+      2.0445774761168285,
+      0.18132176262045888
+     ]
+    },
+    "A_NP2_3.125": {
+     "pred_enu_mm": [
+      5.297720914525685,
+      -5.2559492736717255,
+      -1.306260750117437
+     ],
+     "pred_over_2sigma": [
+      1.7659069715085618,
+      1.7519830912239085,
+      0.16328259376467963
+     ]
+    },
+    "A_NP1_6.0": {
+     "pred_enu_mm": [
+      6.062342468910766,
+      -6.128083685990689,
+      -1.4499600508628976
+     ],
+     "pred_over_2sigma": [
+      2.0207808229702553,
+      2.0426945619968966,
+      0.1812450063578622
+     ]
+    },
+    "A_NP2_6.0": {
+     "pred_enu_mm": [
+      5.549520579247166,
+      -5.4720267240568425,
+      -1.311098629224868
+     ],
+     "pred_over_2sigma": [
+      1.8498401930823887,
+      1.8240089080189474,
+      0.1638873286531085
+     ]
+    },
+    "B_tcand_NP1": {
+     "pred_enu_mm": [
+      4.136626070965607,
+      -3.845233453519184,
+      -0.9720787019431977
+     ],
+     "pred_over_2sigma": [
+      1.3788753569885357,
+      1.2817444845063946,
+      0.12150983774289971
+     ]
+    },
+    "B_tcand_NP2": {
+     "pred_enu_mm": [
+      4.273036452012826,
+      -3.918100371633914,
+      -0.795401034330065
+     ],
+     "pred_over_2sigma": [
+      1.4243454840042753,
+      1.3060334572113046,
+      0.09942512929125813
+     ]
+    }
+   }
+  }
+ },
+ "applicability": "not applicable: all predictions < 2 sigma_emp",
+ "horizontal_summary": {
+  "A_NP1_3.125": {
+   "horizontal_chi2": 3.0265355976057027,
+   "n": 2,
+   "rms_horizontal_misfit_mm": 1.436970697112644,
+   "per_station_chi2": {
+    "PETS": 3.0265355976057027
+   }
+  },
+  "A_NP2_3.125": {
+   "horizontal_chi2": 2.928891882703348,
+   "n": 2,
+   "rms_horizontal_misfit_mm": 1.4135272143819984,
+   "per_station_chi2": {
+    "PETS": 2.928891882703348
+   }
+  },
+  "A_NP1_6.0": {
+   "horizontal_chi2": 3.025929053844817,
+   "n": 2,
+   "rms_horizontal_misfit_mm": 1.4368160434356638,
+   "per_station_chi2": {
+    "PETS": 3.025929053844817
+   }
+  },
+  "A_NP2_6.0": {
+   "horizontal_chi2": 2.945993104998677,
+   "n": 2,
+   "rms_horizontal_misfit_mm": 1.417749754100686,
+   "per_station_chi2": {
+    "PETS": 2.945993104998677
+   }
+  },
+  "B_tcand_NP1": {
+   "horizontal_chi2": 2.870695969201293,
+   "n": 2,
+   "rms_horizontal_misfit_mm": 1.3993106508688342,
+   "per_station_chi2": {
+    "PETS": 2.870695969201293
+   }
+  },
+  "B_tcand_NP2": {
+   "horizontal_chi2": 2.923818380702646,
+   "n": 2,
+   "rms_horizontal_misfit_mm": 1.4122832857833216,
+   "per_station_chi2": {
+    "PETS": 2.923818380702646
+   }
+  },
+  "null": {
+   "horizontal_chi2": 2.2972958518391664,
+   "n": 2,
+   "rms_horizontal_misfit_mm": 1.2513188574103162,
+   "per_station_chi2": {
+    "PETS": 2.2972958518391664
+   }
+  }
+ },
+ "plane_discrimination": {
+  "chi2_NP1_minus_NP2_3125": 0.0976437149023548,
+  "chi2_NP1_minus_NP2_60": 0.07993594884614019,
+  "chi2_tcand_NP1_minus_NP2": -0.053122411501353106,
+  "verdict": "not plane-discriminating"
+ }
+}

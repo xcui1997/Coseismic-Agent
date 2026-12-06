@@ -1,0 +1,167 @@
+{
+ "schema": "coseismic.fm_quality_report.v1",
+ "event_id": "us7000fxq2",
+ "results": "<project>/handoff/codex_event_campaign_20261205/runs/us7000fxq2_claude/fm_tweight/us7000fxq2/ZRTgate_v3/multiweight/prefix_8000s/w0.0/RESULTS.json",
+ "results_sha256": "d99d68e7aa399e2b6b5d5b859af590aca613b962f7daa77e294c16bea8402983",
+ "components": [
+  "Z",
+  "R",
+  "T"
+ ],
+ "Mw": 7.361266423227319,
+ "nodal_planes_sdr_deg": [
+  [
+   55.97377871075485,
+   47.728392971088354,
+   -32.75651200062196
+  ],
+  [
+   169.37521831052547,
+   66.39852375656605,
+   -132.7732346801027
+  ]
+ ],
+ "source": {
+  "north_shift": -450000.0,
+  "east_shift": -325000.0,
+  "depth": 90000.0,
+  "duration": 20.0,
+  "time_shift": 0.0
+ },
+ "coverage": {
+  "stations": 32,
+  "records": 54,
+  "records_by_component": {
+   "R": 12,
+   "Z": 25,
+   "T": 17
+  },
+  "azimuth_gap_deg": 66.41870277273912,
+  "quadrant_stations": [
+   10,
+   8,
+   8,
+   6
+  ],
+  "largest_quadrant_fraction": 0.3125,
+  "cells_total": 108,
+  "cells_complete": 20,
+  "cells_empty": 74,
+  "distance_range_deg": [
+   20.202500372754667,
+   73.86346836051167
+  ],
+  "distance_stations": {
+   "20-40": 12,
+   "40-60": 11,
+   "60-80": 9
+  },
+  "snr": {
+   "min": 3.001546904335755,
+   "median": 13.643606302341013,
+   "n_below_5": 13
+  },
+  "cells_without_any_eligible_station": 74,
+  "cells_with_unselected_candidates": 9
+ },
+ "constraint": {
+  "zr_weak_direction": {
+   "Mnn": -0.513,
+   "Mee": 0.785,
+   "Mne": 0.038,
+   "Mnd": -0.05,
+   "Med": -0.341
+  },
+  "zr_weak_is_dip_slip_pair": false,
+  "zr_weakest_to_strongest_singular_value": 0.3604096597132968,
+  "t_share_of_weak_direction_constraint": 0.8988042753322969,
+  "largest_station_share_on_weak_direction": 0.23337904160349177,
+  "top_stations_on_weak_direction": [
+   {
+    "station": "C1.VA02",
+    "share": 0.23337904160349177
+   },
+   {
+    "station": "OC.DOCA",
+    "share": 0.21060381991750066
+   },
+   {
+    "station": "C.GO04",
+    "share": 0.17686472986482418
+   }
+  ]
+ },
+ "stability": {
+  "random10_station_p50_deg": 2.302146892926515,
+  "random10_station_p95_deg": 6.193395576915219,
+  "refits": 300,
+  "fold_kagan_to_full_deg": [
+   68.73,
+   54.52,
+   63.43,
+   68.81,
+   71.53
+  ],
+  "fold_kagan_max_deg": 71.52658802981921,
+  "t_weight_used": 0.0,
+  "t_leverage_cap_used": 0.25
+ },
+ "numerics": {
+  "prefix_convergence": "passed",
+  "boundary_flags": [
+   "duration"
+  ],
+  "run_status": "completed_conditional_research"
+ },
+ "thresholds": {
+  "stations_min": 20,
+  "records_min": 40,
+  "gap_warn_deg": 60,
+  "gap_severe_deg": 90,
+  "quadrant_fraction_warn": 0.5,
+  "complete_cell_fraction_warn": 0.2,
+  "max_distance_warn_deg": 65,
+  "single_station_leverage_warn": 0.25,
+  "stability_warn_deg": 10,
+  "stability_severe_deg": 20,
+  "fold_spread_warn_deg": 15,
+  "ff_shared_fraction_note": 0.3
+ },
+ "references": {
+  "kagan_deg": {
+   "USGS": 50.19662233561449,
+   "GCMT": 52.006187377186514
+  },
+  "use": "descriptive only; never a gate or selection criterion"
+ },
+ "agent_brief": [
+  {
+   "level": "warn",
+   "key": "azimuth_gap",
+   "what": "最大方位空隙 66°",
+   "why": "空隙方向缺少辐射花样约束",
+   "suggested_check": "补充空隙方位的台站，或检验节面在该方位的预测"
+  },
+  {
+   "level": "warn",
+   "key": "sparse_cells",
+   "what": "完整覆盖格 20/108；其中 74 格完全没有合格台站",
+   "why": "方位和震中距组合覆盖不足，覆盖指标看起来合格时也可能不稳定",
+   "suggested_check": "查看空格是\"无站可用\"还是\"有站未选\"；后者可放宽每格名额重算"
+  },
+  {
+   "level": "warn",
+   "key": "fold_spread",
+   "what": "各折解与全数据解最大相差 71.5°",
+   "why": "换一批训练台站并重新搜索源参数后，解变化大",
+   "suggested_check": "查看相差最大的折缺了哪些台站或方位"
+  },
+  {
+   "level": "warn",
+   "key": "parameter_at_boundary",
+   "what": "参数触及搜索边界：duration",
+   "why": "真实最优可能在网格之外",
+   "suggested_check": "扩大对应参数的搜索范围"
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "design": "Claude 2026-12-05 us7000s789 (new): B1/D aftershock-geometry test of the nodal planes with ComCat M>=4 events within 100 km and\n150-320 km depth (d_aftershocks/comcat_aftershocks.csv, retrieved per RETRIEVED_UTC). Teleseismic locations (depth error ~10-15 km), so\nthis is weak evidence. Computes (1) PCA of hypocentres within 60 days (plane = smallest-variance normal), (2) RMS distance of the\naftershocks to each candidate nodal plane passing through the ComCat hypocentre and through the GCMT centroid, (3) 1000 bootstrap\nresamples of the PCA normal's angle to each plane normal.",
+ "n_events": 40,
+ "centroid_NED_km": [
+  7.334370374999852,
+  3.4430254569854393,
+  224.38780000000003
+ ],
+ "eigenvalues_km2": [
+  127.97619658145192,
+  628.4051957766585,
+  812.7435386560405
+ ],
+ "std_axes_km": [
+  11.312656477655985,
+  25.0680114045103,
+  28.50865725803375
+ ],
+ "pca_plane_strike_dip": [
+  38.135446888253476,
+  87.66396824554766
+ ],
+ "planes": {
+  "GCMT_NP_steep_22.9/81.3": {
+   "angle_pca_normal_deg": 16.408746526458085,
+   "bootstrap_angle_p5_p50_p95": [
+    9.020952045189404,
+    17.153442824871746,
+    25.341406455673482
+   ],
+   "rms_distance_km_through_comcat_hypocentre": 13.459298633425526,
+   "rms_distance_km_through_gcmt_centroid": 30.70407976772921
+  },
+  "GCMT_NP_flat_258.4/15.0": {
+   "angle_pca_normal_deg": 80.86850576907936,
+   "bootstrap_angle_p5_p50_p95": [
+    73.52822898281447,
+    80.59385879775073,
+    88.81215197729404
+   ],
+   "rms_distance_km_through_comcat_hypocentre": 27.816768265606164,
+   "rms_distance_km_through_gcmt_centroid": 36.241884684864
+  },
+  "ZR_NP1_258.0/33.9": {
+   "angle_pca_normal_deg": 66.7938023046198,
+   "bootstrap_angle_p5_p50_p95": [
+    59.78841983666913,
+    66.83239297804519,
+    78.5759835212968
+   ],
+   "rms_distance_km_through_comcat_hypocentre": 27.40235465854492,
+   "rms_distance_km_through_gcmt_centroid": 35.54171413644925
+  },
+  "ZR_NP2_17.5/71.7": {
+   "angle_pca_normal_deg": 25.776571508487294,
+   "bootstrap_angle_p5_p50_p95": [
+    15.907048873649565,
+    26.362791849476714,
+    33.98590519340022
+   ],
+   "rms_distance_km_through_comcat_hypocentre": 16.271859070988157,
+   "rms_distance_km_through_gcmt_centroid": 28.085558186905075
+  }
+ },
+ "separability": {
+  "true_flat_plane": {
+   "steep": 0.0,
+   "flat": 1.0
+  },
+  "true_steep_plane": {
+   "steep": 1.0,
+   "flat": 0.0
+  },
+  "depth_std_obs_km": 25.311594188434675,
+  "median_depth_error_km": 8.1495,
+  "median_horizontal_error_km": 11.71
+ }
+}

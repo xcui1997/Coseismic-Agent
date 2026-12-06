@@ -1,0 +1,154 @@
+{
+  "schema": "us6000pi9w.bp_guards.v1",
+  "arrays": {
+    "EU": {
+      "source_run": "<project>/handoff/codex_event_campaign_20261205/runs/us6000pi9w_claude/bp_stage/us6000pi9w/bp_noise/prepared/us6000pi9w/EU/imaging/full",
+      "stations": 457,
+      "depth_phase_delay_s": {
+        "pP_minus_P": [
+          3.2,
+          3.3
+        ],
+        "sP_minus_P": [
+          4.5,
+          4.6
+        ],
+        "cutoff_rule": "window centre <= min(pP-P) - 5 s (W57)"
+      },
+      "station_azimuth_range_deg": [
+        294.5,
+        325.1
+      ],
+      "station_distance_deg": [
+        47.78,
+        78.37
+      ],
+      "W46": {
+        "outside_40_90": 0,
+        "status": "pass"
+      },
+      "W37": {
+        "half_power_area_km2": 1194,
+        "sidelobe_beyond_60km": 0.091,
+        "status": "pass"
+      },
+      "W36": {
+        "statistic": "RMS(700-710 s)/RMS(600-690 s), stage-1 CC window starts 713 s (check window ends at -3 s, W49)",
+        "median": 0.96,
+        "max": 1.84,
+        "stations_ge2": 0,
+        "status": "pass"
+      },
+      "W40": {
+        "noise_max_statistic": 3.126,
+        "frames_total": 481,
+        "frames_pass": 173,
+        "frames_0_60s": 56,
+        "frames_0_60s_pass": 56,
+        "frames_0_60s_two_peaks": 15,
+        "frames_0_60s_edge": 0
+      }
+    },
+    "AU": {
+      "source_run": "<project>/handoff/codex_event_campaign_20261205/runs/us6000pi9w_claude/bp_stage/us6000pi9w/bp_noise/prepared/us6000pi9w/AU/imaging/full",
+      "stations": 179,
+      "depth_phase_delay_s": {
+        "pP_minus_P": [
+          3.1,
+          3.3
+        ],
+        "sP_minus_P": [
+          4.4,
+          4.6
+        ],
+        "cutoff_rule": "window centre <= min(pP-P) - 5 s (W57)"
+      },
+      "station_azimuth_range_deg": [
+        106.1,
+        155.4
+      ],
+      "station_distance_deg": [
+        42.09,
+        89.84
+      ],
+      "W46": {
+        "outside_40_90": 0,
+        "status": "pass"
+      },
+      "W37": {
+        "half_power_area_km2": 760,
+        "sidelobe_beyond_60km": 0.132,
+        "status": "pass"
+      },
+      "W36": {
+        "statistic": "RMS(700-710 s)/RMS(600-690 s), stage-1 CC window starts 713 s (check window ends at -3 s, W49)",
+        "median": 0.94,
+        "max": 1.91,
+        "stations_ge2": 0,
+        "status": "pass"
+      },
+      "W40": {
+        "noise_max_statistic": 2.839,
+        "frames_total": 481,
+        "frames_pass": 113,
+        "frames_0_60s": 56,
+        "frames_0_60s_pass": 56,
+        "frames_0_60s_two_peaks": 28,
+        "frames_0_60s_edge": 0
+      }
+    },
+    "AK": {
+      "source_run": "<project>/handoff/codex_event_campaign_20261205/runs/us6000pi9w_claude/bp_stage/us6000pi9w/bp_noise/prepared/us6000pi9w/AK/imaging/full",
+      "stations": 102,
+      "depth_phase_delay_s": {
+        "pP_minus_P": [
+          3.3,
+          3.3
+        ],
+        "sP_minus_P": [
+          4.6,
+          4.6
+        ],
+        "cutoff_rule": "window centre <= min(pP-P) - 5 s (W57)"
+      },
+      "station_azimuth_range_deg": [
+        14.3,
+        29.8
+      ],
+      "station_distance_deg": [
+        69.62,
+        89.68
+      ],
+      "W46": {
+        "outside_40_90": 0,
+        "status": "pass"
+      },
+      "W37": {
+        "half_power_area_km2": 4668,
+        "sidelobe_beyond_60km": 0.301,
+        "status": "unresolved"
+      },
+      "W36": {
+        "statistic": "RMS(700-710 s)/RMS(600-690 s), stage-1 CC window starts 713 s (check window ends at -3 s, W49)",
+        "median": 0.91,
+        "max": 2.02,
+        "stations_ge2": 1,
+        "status": "alignment_on_coda_flag_for_1_stations"
+      },
+      "W40": {
+        "noise_max_statistic": 3.64,
+        "frames_total": 481,
+        "frames_pass": 85,
+        "frames_0_60s": 56,
+        "frames_0_60s_pass": 48,
+        "frames_0_60s_two_peaks": 30,
+        "frames_0_60s_edge": 0
+      }
+    }
+  },
+  "method": {
+    "W37": "linearised plane-wave response, 0.5-2 Hz, iasp91 P slowness, same grid",
+    "W40": "frame statistic / same-operator noise max",
+    "frame_window": "0-60 s summary (FF t95 + 10 s applied in interpretation)"
+  }
+}

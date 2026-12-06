@@ -1,0 +1,177 @@
+"""us6000tkt2 C (Claude, 2026-12-05): far-field control vs real near-field data, and a static joint (far-field-prior) slip
+inversion with a pre-registered geographic hold-out.
+
+Pre-registration (written before any fit was computed):
+  * Observations: BMKG strong-motion static offsets (8 stations, Table 1 of the BMKG/STMKG report, U/N/E cm; transcription
+    hash-checked) and LiCSAR LOS points of 061D, 112A, 163D (recomputed 2026-12-02, sha256 identical to the historical CSV).
+  * Hold-out block: every observation with 121.15 <= lon < 121.55 (all tracks and BMKG NANFI). Training excludes a 0.05 deg
+    buffer on both sides (121.10-121.15, 121.55-121.60). Nothing in the hold-out block is used for any fitted quantity.
+  * Far-field control: the four A-baseline FF models (production ZR prior, teleseismic body+surface waves only), forward
+    modelled with Okada (1992) half-space, lambda = mu = 30 GPa. Per-track offset + linear ramp estimated from TRAINING
+    residuals only and then applied to hold-out points of the same track.
+  * Joint: same fault grid and per-cell rake as each FF model; non-negative slip; minimise
+        |W (G s + R r - d)|^2 + alpha^2 |(s - s_FF)/s_scale|^2
+    (far-field model as prior; r = per-track offset/ramp). alpha chosen by 4-fold longitude-band CV inside training only.
+  * Uncertainties: LiCSAR sigma_m from the CSV; BMKG has no published errors -> ASSUMED 5 cm per component (declared).
+  * Sign: LiCSAR los_m positive toward the satellite; e/n/u is the ground-to-satellite unit vector; LOS = d . (e, n, u).
+Limits: LiCSAR pairs span 12-18 days around the mainshock (aftershocks incl. an Mw 6.1 ~30 min later, early postseismic);
+BMKG offsets are double-integrated accelerograms (baseline-sensitive). Static-only joint, not a waveform joint inversion.
+"""
+import csv, json, hashlib, importlib.util, math, sys
+from pathlib import Path
+import numpy as np
+from scipy.optimize import nnls
+from pyrocko.modelling import okada_ext
+
+OUT = Path(__file__).resolve().parent
+impl = Path('<project>/handoff/three_layer_rupture_campaign_20261202/implementation')
+s = importlib.util.spec_from_file_location('geom', impl / 'bpff_plot_overlay.py'); G = importlib.util.module_from_spec(s); s.loader.exec_module(G)
+WS = Path('<project>/handoff/codex_event_campaign_20261205/runs/us6000tkt2_ff_zr_claude/zr_20261205/us6000tkt2/ff/runs_consumer_v2')
+NF = Path('<project>/handoff/three_layer_rupture_campaign_20261202/remaining_actual_20261202/nearfield_audit/us6000tkt2/recompute')
+BM = Path('<coseismic-agent-v6>/runs/us6000tkt2/nearfield')
+sha = lambda p: hashlib.sha256(Path(p).read_bytes()).hexdigest()
+LAT0, LON0 = -8.3358, 121.3446
+KM = 111.195
+HOLD = (121.15, 121.55); BUF = 0.05; SIG_BMKG = 0.05
+MU = 3e10
+
+
+def ne(lat, lon):
+    return (np.asarray(lat) - LAT0) * KM * 1e3, (np.asarray(lon) - LON0) * KM * math.cos(math.radians(LAT0)) * 1e3
+
+
+# ---- observations ----
+obs = []  # rows: dict(kind, track, lon, lat, d [m], sigma [m], unit vector (e,n,u))
+receipt = json.loads((BM / 'BMKG_PREFLIGHT_RECEIPT.json').read_text())
+assert sha(BM / 'bmkg_static_offsets_transcription.csv') == receipt['transcription_sha256']
+assert sha(BM / 'BMKG_strongmotion.pdf') == receipt['source_sha256']
+for r in csv.DictReader((BM / 'bmkg_static_offsets_transcription.csv').open()):
+    for comp, vec in (('up_cm', (0, 0, 1)), ('north_cm', (0, 1, 0)), ('east_cm', (1, 0, 0))):
+        obs.append(dict(kind='bmkg', track='BMKG', name=r['station'] + ':' + comp[0].upper(), lon=float(r['lon_deg']), lat=float(r['lat_deg']),
+                        d=float(r[comp]) / 100, sigma=SIG_BMKG, v=vec))
+audit = json.loads((NF.parent / 'RAW_REPRODUCTION_AND_GATE.json').read_text())
+for tr, meta in audit['tracks'].items():
+    p = Path(meta['csv']['path']); assert sha(p) == meta['csv']['sha256']
+    for r in csv.DictReader(p.open()):
+        obs.append(dict(kind='los', track=tr[:4], name=tr[:4], lon=float(r['lon']), lat=float(r['lat']), d=float(r['los_m']), sigma=float(r['sigma_m']),
+                        v=(float(r['e']), float(r['n']), float(r['u']))))
+lon = np.array([o['lon'] for o in obs]); lat = np.array([o['lat'] for o in obs]); d = np.array([o['d'] for o in obs]); sig = np.array([o['sigma'] for o in obs])
+V = np.array([o['v'] for o in obs]); kind = np.array([o['kind'] for o in obs]); track = np.array([o['track'] for o in obs])
+hold = (lon >= HOLD[0]) & (lon < HOLD[1])
+buf = ((lon >= HOLD[0] - BUF) & (lon < HOLD[0])) | ((lon >= HOLD[1]) & (lon < HOLD[1] + BUF))
+train = ~hold & ~buf
+N, E = ne(lat, lon); rec = np.column_stack([N, E, np.zeros_like(N)])
+tracks = ['061D', '112A', '163D']
+
+
+def ramp_matrix(mask_rows):
+    """Per-track offset + east/north ramp columns (zero for BMKG rows)."""
+    R = np.zeros((len(obs), 3 * len(tracks)))
+    for i, t in enumerate(tracks):
+        m = track == t
+        R[m, 3 * i] = 1; R[m, 3 * i + 1] = E[m] / 1e5; R[m, 3 * i + 2] = N[m] / 1e5
+    return R
+
+
+R = ramp_matrix(None)
+
+
+def greens(models):
+    cols, sff, rake, cells = [], [], [], []
+    for mdl in models:
+        seg = mdl['seg']; rows = mdl['rows']; nd, ns = mdl['slip'].shape
+        la = 0.25 * (mdl['latitude'][:-1, :-1] + mdl['latitude'][1:, :-1] + mdl['latitude'][:-1, 1:] + mdl['latitude'][1:, 1:])
+        lo = 0.25 * (mdl['longitude'][:-1, :-1] + mdl['longitude'][1:, :-1] + mdl['longitude'][:-1, 1:] + mdl['longitude'][1:, 1:])
+        de = 0.25 * (mdl['depth'][:-1, :-1] + mdl['depth'][1:, :-1] + mdl['depth'][:-1, 1:] + mdl['depth'][1:, 1:])
+        L, W = seg['delta_strike'] * 1e3, seg['delta_dip'] * 1e3
+        for j in range(nd):
+            for i in range(ns):
+                k = j * ns + i; rk = rows[k, 4]; st = rows[k, 5]; dp = rows[k, 6]
+                n0, e0 = ne(la[j, i], lo[j, i])
+                src = np.array([[float(n0), float(e0), de[j, i] * 1e3, st, dp, -L / 2, L / 2, -W / 2, W / 2]])
+                disl = np.array([[math.cos(math.radians(rk)), math.sin(math.radians(rk)), 0.0]])
+                u = okada_ext.okada(src, disl, rec, MU, MU, nthreads=1)[:, :3]  # north, east, down per 1 m slip
+                los = V[:, 0] * u[:, 1] + V[:, 1] * u[:, 0] - V[:, 2] * u[:, 2]
+                cols.append(los); sff.append(rows[k, 3] / 100); rake.append(rk); cells.append((la[j, i], lo[j, i], de[j, i]))
+    return np.column_stack(cols), np.array(sff), np.array(rake), np.array(cells)
+
+
+def fit_ramp(resid, mask):
+    """Least-squares per-track offset/ramp on the given rows (training only)."""
+    Wm = (1 / sig)[mask][:, None]
+    A = R[mask] * Wm; b = resid[mask] * Wm[:, 0]
+    use = np.abs(A).sum(0) > 0
+    r = np.zeros(R.shape[1]); r[use] = np.linalg.lstsq(A[:, use], b, rcond=None)[0]
+    return r
+
+
+def stats(pred, mask):
+    out = {}
+    for name, m in (('bmkg', kind == 'bmkg'), *[(t, track == t) for t in tracks]):
+        mm = mask & m
+        if mm.any():
+            res = d[mm] - pred[mm]
+            out[name] = dict(n=int(mm.sum()), rms_cm=float(np.sqrt(np.mean(res ** 2)) * 100), wrms=float(np.sqrt(np.mean((res / sig[mm]) ** 2))),
+                             data_rms_cm=float(np.sqrt(np.mean(d[mm] ** 2)) * 100))
+    return out
+
+
+def joint(Gm, sff, mask, alpha, scale):
+    """Non-negative slip with FF prior; ramps solved by alternating (ramp from training rows of `mask`)."""
+    Wm = 1 / sig[mask]
+    s = sff.copy(); r = np.zeros(R.shape[1])
+    for _ in range(6):
+        r = fit_ramp(d - Gm @ s, mask)
+        A = np.vstack([Gm[mask] * Wm[:, None], alpha * np.eye(len(sff)) / scale])
+        b = np.concatenate([(d[mask] - R[mask] @ r) * Wm, alpha * sff / scale])
+        s, _ = nnls(A, b, maxiter=20000)
+    r = fit_ramp(d - Gm @ s, mask)
+    return s, r
+
+
+result = dict(schema='us6000tkt2_C_static_v1', preregistration=__doc__, hold_block_lon=HOLD, buffer_deg=BUF, sigma_bmkg_assumed_m=SIG_BMKG,
+              counts=dict(train=int(train.sum()), hold=int(hold.sum()), buffer=int(buf.sum()),
+                          hold_by=dict(bmkg=int((hold & (kind == 'bmkg')).sum()), **{t: int((hold & (track == t)).sum()) for t in tracks})),
+              inputs={str(BM / 'bmkg_static_offsets_transcription.csv'): receipt['transcription_sha256'],
+                      **{m['csv']['path']: m['csv']['sha256'] for m in audit['tracks'].values()}}, models={})
+bands = np.quantile(lon[train], [0.25, 0.5, 0.75])
+fold = np.digitize(lon, bands)
+for name, sub in [('NP1_3.125', 'NP1/B_seed-7'), ('NP2_3.125', 'NP2/B_seed-7'), ('NP1_6.0', 'NP1/B_v6_seed-7'), ('NP2_6.0', 'NP2/B_v6_seed-7')]:
+    run = WS / sub
+    models, files = G.ff_model(run)
+    Gm, sff, rake, cells = greens(models)
+    m0_ff = float(MU * np.sum(sff) * models[0]['seg']['delta_strike'] * models[0]['seg']['delta_dip'] * 1e6)
+    pred_ff0 = Gm @ sff
+    r_ff = fit_ramp(d - pred_ff0, train)
+    pred_ff = pred_ff0 + R @ r_ff
+    entry = dict(run=str(run), solution_sha256=sha(run / 'Solucion.txt'), far_field_control=dict(train=stats(pred_ff, train), hold=stats(pred_ff, hold)),
+                 far_field_bmkg_prediction_cm={o['name']: round(float(pred_ff0[i]) * 100, 2) for i, o in enumerate(obs) if o['kind'] == 'bmkg'},
+                 far_field_M0_Nm_static_mu30=m0_ff)
+    if name.endswith('3.125'):
+        scale = max(sff.max(), 1.0)
+        cv = {}
+        for a in (0.3, 1.0, 3.0, 10.0, 30.0):
+            err = []
+            for f in range(4):
+                tr_m = train & (fold != f); te = train & (fold == f)
+                sj, rj = joint(Gm, sff, tr_m, a, scale)
+                pr = Gm @ sj + R @ rj
+                err.append(np.mean(((d[te] - pr[te]) / sig[te]) ** 2))
+            cv[a] = float(np.mean(err))
+        a_best = min(cv, key=cv.get)
+        sj, rj = joint(Gm, sff, train, a_best, scale)
+        pj = Gm @ sj + R @ rj
+        m0_j = float(MU * np.sum(sj) * models[0]['seg']['delta_strike'] * models[0]['seg']['delta_dip'] * 1e6)
+        entry['joint'] = dict(alpha_cv_training_only=cv, alpha=a_best, train=stats(pj, train), hold=stats(pj, hold),
+                              M0_ratio_joint_over_ff=m0_j / m0_ff, peak_slip_m=float(sj.max()), ff_peak_slip_m=float(sff.max()),
+                              bmkg_prediction_cm={o['name']: round(float(pj[i]) * 100, 2) for i, o in enumerate(obs) if o['kind'] == 'bmkg'})
+        np.savez_compressed(OUT / f'joint_{name}.npz', cells=cells, slip_ff=sff, slip_joint=sj, rake=rake, pred_ff=pred_ff, pred_joint=pj,
+                            d=d, sigma=sig, lon=lon, lat=lat, kind=kind, track=track, hold=hold, train=train)
+    result['models'][name] = entry
+(OUT / 'C_STATIC_RESULTS.json').write_text(json.dumps(result, indent=1) + '\n')
+summ = {k: dict(ff_hold={kk: round(vv['rms_cm'], 2) for kk, vv in v['far_field_control']['hold'].items()},
+                ff_train={kk: round(vv['rms_cm'], 2) for kk, vv in v['far_field_control']['train'].items()},
+                joint_hold={kk: round(vv['rms_cm'], 2) for kk, vv in v.get('joint', {}).get('hold', {}).items()},
+                joint_train={kk: round(vv['rms_cm'], 2) for kk, vv in v.get('joint', {}).get('train', {}).items()},
+                alpha=v.get('joint', {}).get('alpha'), m0ratio=v.get('joint', {}).get('M0_ratio_joint_over_ff')) for k, v in result['models'].items()}
+print(json.dumps(dict(counts=result['counts'], summary=summ), indent=1))

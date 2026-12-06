@@ -1,0 +1,5128 @@
+{
+  "event_id": "us7000asvb",
+  "event": {
+    "event_id": "us7000asvb",
+    "origin_time": "2020-07-22T06:12:44.810000+00:00",
+    "lat": 55.0715,
+    "lon": -158.596,
+    "depth_km": 28,
+    "magnitude": 7.8,
+    "source_catalog": "USGS ComCat frozen snapshot",
+    "event_name": "2020 Perryville, Alaska Earthquake",
+    "magnitude_type": "mww",
+    "region": "2020 Perryville, Alaska Earthquake"
+  },
+  "target": "Equivalent single CMT for frozen event origin; catalogue scope matching separately audited",
+  "data_directory": "<project>/handoff/three_layer_rupture_campaign_20261202/data/us7000asvb/v3/prepared",
+  "components": [
+    "Z",
+    "R",
+    "T"
+  ],
+  "t_weight": 0.25,
+  "t_leverage_cap": 0.25,
+  "source_design": {
+    "schema": "wphase.quality_source.source_design.v1",
+    "target": "Equivalent single CMT for frozen event origin; catalogue scope matching separately audited",
+    "event_id": "us7000asvb",
+    "integration": "trapezoid20, dt20, antialias0.1",
+    "STF": {
+      "type": "HalfSinusoidSTF",
+      "anchor": 0,
+      "parameterization": "onset_s relative to frozen catalogue origin; time_shift_s=onset_s+duration_s/2",
+      "onset_lower_bound_s": -20,
+      "note": "The lower onset bound is a newly explicit causal source-model constraint allowing modest origin uncertainty; not an agency tensor/M0 prior. Legacy source with negative onset remains a separate unchanged bridge control."
+    },
+    "coarse": {
+      "north_km": [
+        -300,
+        -150,
+        0,
+        150,
+        300
+      ],
+      "east_km": [
+        -300,
+        -150,
+        0,
+        150,
+        300
+      ],
+      "actual_depth_km": [
+        20,
+        40,
+        60
+      ],
+      "duration_s": [
+        40,
+        100,
+        200,
+        300,
+        400
+      ],
+      "onset_s": [
+        -20,
+        0,
+        20,
+        40,
+        80
+      ]
+    },
+    "actual_available_depths_km": [
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80
+    ],
+    "refinement": {
+      "coarse_seeds": 3,
+      "seed_deduplication": "Distinct exact (north,east,actual_depth) tuples, in training-objective order",
+      "first": {
+        "north_east_offsets_km": [
+          -75,
+          0,
+          75
+        ],
+        "depth_offsets_km": [
+          -10,
+          0,
+          10
+        ],
+        "duration_offsets_s": [
+          -40,
+          0,
+          40
+        ],
+        "onset_offsets_s": [
+          -20,
+          0,
+          20
+        ]
+      },
+      "second_best_seed_only": {
+        "north_east_offsets_km": [
+          -25,
+          0,
+          25
+        ],
+        "depth_offsets_km": [
+          -10,
+          0,
+          10
+        ],
+        "duration_offsets_s": [
+          -20,
+          0,
+          20
+        ],
+        "onset_offsets_s": [
+          -10,
+          0,
+          10
+        ]
+      }
+    },
+    "global_bounds": {
+      "north_east_km": [
+        -600,
+        600
+      ],
+      "actual_depth_km": [
+        10,
+        80
+      ],
+      "duration_s": [
+        20,
+        600
+      ],
+      "onset_s": [
+        -20,
+        160
+      ]
+    },
+    "boundary_expansion": "After first refinement, if selected source reaches initial horizontal +/-300, duration400 or onset80 outward boundary (or exceeds it through refinement), evaluate one bounded 3-point stencil centred 150km farther on that spatial side / duration500 then600 / onset120 then160, with other coordinates varied by first-refinement offsets. At most two outward rounds per cohort. Always retain global-boundary flags and do not describe boundary-hitting estimates as resolved.",
+    "cohorts": "Original E B primary training; canonical180 quality-balanced component cohort; final targeted-expansion quality-balanced component cohort. Each follows exactly the same frozen grid algorithm independently; no heldout or catalogue result selects nodes. Canonical180 is an explicitly intermediate acquisition snapshot, not final if targeted expansion supplies more qualified cells.",
+    "solver": {
+      "tensor": "Five-parameter deviatoric",
+      "initialization": "OLS",
+      "IRLS_iterations": 6,
+      "residual_floor": 1e-06,
+      "common_scale": "Original E original_station_count, unchanged for all cohorts",
+      "record_weights": "Uniform in primary four-cell comparison. Actual pre-event noise controls component eligibility and data selection; inverse-noise/azimuth residual reweighting is not silently added to the primary solver."
+    },
+    "training_selection": {
+      "formula": "mean over selected training records of sum(abs(Y-Ac))/(sum(abs(Y))+1e-12)",
+      "order": [
+        "training score ascending, without rounding/tolerance",
+        "horizontal squared distance ascending",
+        "actual depth ascending",
+        "duration ascending",
+        "onset ascending",
+        "north ascending",
+        "east ascending"
+      ],
+      "no_reference_input": true,
+      "no_heldout_selection": true
+    },
+    "controls": [
+      "Original B/source frozen reproduced",
+      "Quality-balanced data at unchanged old source including old time",
+      "Original B data with released source model",
+      "Quality-balanced data with released source model"
+    ],
+    "tests": "Both old N common heldout and E B primary heldout observed arrays remain unchanged. Their new designs must be regenerated for the new source. New-site heldout is separate. Report both pooled and equal-record NRMSE, CC, Mw/reference differences and fixed-selected-source leave-one-90degree-sector sensitivity. No candidate is promoted from Kagan alone.",
+    "wide_window_diagnostic": "All selected sources evaluated on the same data-independent per-record window P to P+max(15*distance_deg,1200)s, with unchanged response/filter/10s grid and 1000s taper, when real support exists. Diagnostic may contain S/surface waves and is not called pure W-phase. Not used for source or catalogue-based selection. Also report source support versus original plateau and nonzero taper support.",
+    "limits": "Source factor jointly releases location, depth, STF and explicit onset constraint; its gains cannot be attributed to location alone. No formal uncertainty interval or absolute GF physics calibration follows from grid, numerical closure or catalogue similarity. Single-point equivalent CMT may remain inadequate for the complete sequence."
+  },
+  "models": {
+    "legacy": {
+      "selected": {
+        "source_parameters": {
+          "north_shift": -25000.0,
+          "east_shift": -25000.0,
+          "depth": 20000.0,
+          "duration": 60.0,
+          "time_shift": 40.0
+        },
+        "coefficients": [
+          -371.8007653967127,
+          -124.14792461216835,
+          180.27790886472502,
+          438.54404199136206,
+          -104.48402367786433
+        ],
+        "training_objective": 0.45141571997275726,
+        "M0_Nm": 6.599581214917987e+20,
+        "Mw": 7.813010918460166,
+        "tensor_USE_Nm": [
+          [
+            4.9594869000888104e+20,
+            4.3854404199136205e+20,
+            1.0448402367786433e+20
+          ],
+          [
+            4.3854404199136205e+20,
+            -3.718007653967127e+20,
+            -1.8027790886472502e+20
+          ],
+          [
+            1.0448402367786433e+20,
+            -1.8027790886472502e+20,
+            -1.2414792461216835e+20
+          ]
+        ],
+        "design_rank": 5,
+        "design_condition": 8.234994773082764,
+        "fit_converged": true,
+        "algorithm": "historical_six_IRLS_not_a_convex_optimum_certificate",
+        "status": "completed"
+      },
+      "fit_audit": {
+        "coefficients": [
+          -371.8007653967127,
+          -124.14792461216835,
+          180.27790886472502,
+          438.54404199136206,
+          -104.48402367786433
+        ],
+        "training_objective": 0.45141571997275726,
+        "M0_Nm": 6.599581214917987e+20,
+        "Mw": 7.813010918460166,
+        "tensor_USE_Nm": [
+          [
+            4.9594869000888104e+20,
+            4.3854404199136205e+20,
+            1.0448402367786433e+20
+          ],
+          [
+            4.3854404199136205e+20,
+            -3.718007653967127e+20,
+            -1.8027790886472502e+20
+          ],
+          [
+            1.0448402367786433e+20,
+            -1.8027790886472502e+20,
+            -1.2414792461216835e+20
+          ]
+        ],
+        "design_rank": 5,
+        "design_condition": 8.234994773082764,
+        "fit_converged": true,
+        "algorithm": "historical_six_IRLS_not_a_convex_optimum_certificate"
+      },
+      "training": {
+        "records": 96,
+        "stations": 50,
+        "residual_square": 4.862633896130972e-05,
+        "pooled_nrmse": 0.6419808463606628,
+        "equal_record_rms_nrmse": 0.610246984289257,
+        "median_cc": 0.9293113776098663,
+        "mean_normalized_L1": 0.47854702473445493,
+        "per_record": [
+          {
+            "index": 0,
+            "nslc_id": "AU.MANU.00.Z",
+            "station": "AU.MANU",
+            "observed_square": 1.7822465916118082e-07,
+            "residual_square": 7.893535256767611e-08,
+            "nrmse": 0.6655058541731116,
+            "cc": 0.9218665349309136,
+            "normalized_L1": 0.6540736823185335,
+            "amplitude_ratio": 0.38081618519738675
+          },
+          {
+            "index": 1,
+            "nslc_id": "CM.URI.00.Z",
+            "station": "CM.URI",
+            "observed_square": 5.6721716299537815e-08,
+            "residual_square": 8.276894585114309e-09,
+            "nrmse": 0.38199618914244404,
+            "cc": 0.9265568682581333,
+            "normalized_L1": 0.43054229336659583,
+            "amplitude_ratio": 0.8766580166598942
+          },
+          {
+            "index": 2,
+            "nslc_id": "CN.DRLN..Z",
+            "station": "CN.DRLN",
+            "observed_square": 7.741173620499525e-08,
+            "residual_square": 8.174768647723283e-09,
+            "nrmse": 0.32496331120554395,
+            "cc": 0.9487258397709036,
+            "normalized_L1": 0.2751482314488623,
+            "amplitude_ratio": 0.8682553119409946
+          },
+          {
+            "index": 3,
+            "nslc_id": "CN.DRLN..R",
+            "station": "CN.DRLN",
+            "observed_square": 1.1446887106449878e-07,
+            "residual_square": 2.5186436574812564e-08,
+            "nrmse": 0.46907216634503857,
+            "cc": 0.9123107416573869,
+            "normalized_L1": 0.4558563964739556,
+            "amplitude_ratio": 1.1382238115576642
+          },
+          {
+            "index": 4,
+            "nslc_id": "CN.SJNN..Z",
+            "station": "CN.SJNN",
+            "observed_square": 5.983738195235275e-08,
+            "residual_square": 5.5609682111869584e-09,
+            "nrmse": 0.30485190579837296,
+            "cc": 0.9553678996270691,
+            "normalized_L1": 0.3061217958541399,
+            "amplitude_ratio": 1.0343190256872457
+          },
+          {
+            "index": 5,
+            "nslc_id": "DK.NOR..Z",
+            "station": "DK.NOR",
+            "observed_square": 3.7983025158714555e-07,
+            "residual_square": 4.778704570719409e-08,
+            "nrmse": 0.35469928710604254,
+            "cc": 0.935498542695101,
+            "normalized_L1": 0.2887321747623597,
+            "amplitude_ratio": 1.0206873466972302
+          },
+          {
+            "index": 6,
+            "nslc_id": "DK.SOEG.00.Z",
+            "station": "DK.SOEG",
+            "observed_square": 2.0398078174935377e-07,
+            "residual_square": 7.476479527914521e-09,
+            "nrmse": 0.19144937297060907,
+            "cc": 0.9835255882596422,
+            "normalized_L1": 0.18596657635164338,
+            "amplitude_ratio": 0.9131504613152668
+          },
+          {
+            "index": 7,
+            "nslc_id": "G.IVI.00.Z",
+            "station": "G.IVI",
+            "observed_square": 9.435828720320029e-08,
+            "residual_square": 1.3900054400144941e-08,
+            "nrmse": 0.3838117141339818,
+            "cc": 0.9261366856162311,
+            "normalized_L1": 0.31536180982273054,
+            "amplitude_ratio": 1.0291579969565767
+          },
+          {
+            "index": 8,
+            "nslc_id": "G.IVI.00.R",
+            "station": "G.IVI",
+            "observed_square": 1.4808940563109165e-07,
+            "residual_square": 1.5172674322786404e-08,
+            "nrmse": 0.32008776418564494,
+            "cc": 0.9581180297948204,
+            "normalized_L1": 0.33919201217093503,
+            "amplitude_ratio": 1.1003146754889348
+          },
+          {
+            "index": 9,
+            "nslc_id": "G.PPTF.00.Z",
+            "station": "G.PPTF",
+            "observed_square": 2.669906805063103e-07,
+            "residual_square": 2.8114455780818558e-08,
+            "nrmse": 0.3245015603643839,
+            "cc": 0.9479574135320399,
+            "normalized_L1": 0.323488262171984,
+            "amplitude_ratio": 0.8859274525283012
+          },
+          {
+            "index": 10,
+            "nslc_id": "G.PPTF.00.R",
+            "station": "G.PPTF",
+            "observed_square": 2.0886684249237862e-06,
+            "residual_square": 9.626981927718487e-08,
+            "nrmse": 0.21468926420365086,
+            "cc": 0.9770325171838659,
+            "normalized_L1": 0.25984445592851446,
+            "amplitude_ratio": 0.9977195191822691
+          },
+          {
+            "index": 11,
+            "nslc_id": "G.WUS.00.Z",
+            "station": "G.WUS",
+            "observed_square": 3.4381331143278794e-07,
+            "residual_square": 2.65400285979515e-08,
+            "nrmse": 0.27783653213418896,
+            "cc": 0.9650104589803384,
+            "normalized_L1": 0.2835396905695809,
+            "amplitude_ratio": 0.8736374868890354
+          },
+          {
+            "index": 12,
+            "nslc_id": "G.WUS.00.R",
+            "station": "G.WUS",
+            "observed_square": 2.5250567669877377e-06,
+            "residual_square": 7.161251832409305e-08,
+            "nrmse": 0.16840651943991977,
+            "cc": 0.9863084323172294,
+            "normalized_L1": 0.20944458183575193,
+            "amplitude_ratio": 0.9519837797842716
+          },
+          {
+            "index": 13,
+            "nslc_id": "GB.CCA1..Z",
+            "station": "GB.CCA1",
+            "observed_square": 1.3495127044905452e-07,
+            "residual_square": 1.7501495465262917e-08,
+            "nrmse": 0.36012153380472745,
+            "cc": 0.933198559298289,
+            "normalized_L1": 0.3203001645704869,
+            "amplitude_ratio": 0.9342801183953974
+          },
+          {
+            "index": 14,
+            "nslc_id": "GB.LINV..Z",
+            "station": "GB.LINV",
+            "observed_square": 2.4369343237557345e-07,
+            "residual_square": 3.683433317379836e-08,
+            "nrmse": 0.3887805175380499,
+            "cc": 0.9222839548231674,
+            "normalized_L1": 0.35585071083151626,
+            "amplitude_ratio": 0.9574206721583395
+          },
+          {
+            "index": 15,
+            "nslc_id": "HV.MLOD..Z",
+            "station": "HV.MLOD",
+            "observed_square": 8.68789718493783e-07,
+            "residual_square": 1.602312531999611e-07,
+            "nrmse": 0.4294536303327543,
+            "cc": 0.9022461309121967,
+            "normalized_L1": 0.3739081349144,
+            "amplitude_ratio": 0.8441702208201731
+          },
+          {
+            "index": 16,
+            "nslc_id": "HV.MLOD..R",
+            "station": "HV.MLOD",
+            "observed_square": 4.720750403673806e-07,
+            "residual_square": 1.223844041806266e-07,
+            "nrmse": 0.5091638004650519,
+            "cc": 0.881529661222726,
+            "normalized_L1": 0.511088977835681,
+            "amplitude_ratio": 1.073500659737346
+          },
+          {
+            "index": 17,
+            "nslc_id": "IC.BJT.00.Z",
+            "station": "IC.BJT",
+            "observed_square": 2.9924371578699404e-07,
+            "residual_square": 1.09666274995638e-08,
+            "nrmse": 0.19143618311224356,
+            "cc": 0.9827780698338857,
+            "normalized_L1": 0.19269574368286474,
+            "amplitude_ratio": 0.926246846837059
+          },
+          {
+            "index": 18,
+            "nslc_id": "IC.BJT.00.R",
+            "station": "IC.BJT",
+            "observed_square": 5.481934136027535e-07,
+            "residual_square": 6.816956264591713e-08,
+            "nrmse": 0.3526373808506194,
+            "cc": 0.9398228965127154,
+            "normalized_L1": 0.34877987642769664,
+            "amplitude_ratio": 1.0156320384131052
+          },
+          {
+            "index": 19,
+            "nslc_id": "IC.ENH.00.Z",
+            "station": "IC.ENH",
+            "observed_square": 2.2395980899703694e-07,
+            "residual_square": 1.2968915249839542e-08,
+            "nrmse": 0.2406394253898074,
+            "cc": 0.9710778993287528,
+            "normalized_L1": 0.21795474719770128,
+            "amplitude_ratio": 0.9467092551772548
+          },
+          {
+            "index": 20,
+            "nslc_id": "IC.ENH.00.R",
+            "station": "IC.ENH",
+            "observed_square": 1.0318275028110563e-06,
+            "residual_square": 2.560350921961187e-08,
+            "nrmse": 0.15752380625317083,
+            "cc": 0.9879205278224208,
+            "normalized_L1": 0.18334364280934037,
+            "amplitude_ratio": 1.0102993288768283
+          },
+          {
+            "index": 21,
+            "nslc_id": "IC.WMQ.00.Z",
+            "station": "IC.WMQ",
+            "observed_square": 4.966280452895284e-07,
+            "residual_square": 3.5335504609952866e-08,
+            "nrmse": 0.2667411555563197,
+            "cc": 0.9707380139996415,
+            "normalized_L1": 0.2668263555840891,
+            "amplitude_ratio": 0.8537719706590353
+          },
+          {
+            "index": 22,
+            "nslc_id": "IC.WMQ.00.R",
+            "station": "IC.WMQ",
+            "observed_square": 2.160426127932023e-06,
+            "residual_square": 4.900854298788223e-08,
+            "nrmse": 0.15061429217893568,
+            "cc": 0.9895268733266259,
+            "normalized_L1": 0.17234582089808806,
+            "amplitude_ratio": 0.9500108975649896
+          },
+          {
+            "index": 23,
+            "nslc_id": "II.ALE.00.Z",
+            "station": "II.ALE",
+            "observed_square": 3.539478060805998e-07,
+            "residual_square": 2.0291973105531367e-08,
+            "nrmse": 0.23943769700447187,
+            "cc": 0.9712601697858851,
+            "normalized_L1": 0.20432806006842263,
+            "amplitude_ratio": 1.022248947937236
+          },
+          {
+            "index": 24,
+            "nslc_id": "II.ALE.00.R",
+            "station": "II.ALE",
+            "observed_square": 3.680016709116435e-07,
+            "residual_square": 1.1196483418310968e-07,
+            "nrmse": 0.5515894173608339,
+            "cc": 0.8355498620885008,
+            "normalized_L1": 0.5333540479566619,
+            "amplitude_ratio": 0.8984087311995997
+          },
+          {
+            "index": 25,
+            "nslc_id": "II.MSVF.00.R",
+            "station": "II.MSVF",
+            "observed_square": 1.0174513047566068e-06,
+            "residual_square": 2.373964768459168e-08,
+            "nrmse": 0.1527496831901189,
+            "cc": 0.9943124921397385,
+            "normalized_L1": 0.201154218364318,
+            "amplitude_ratio": 0.8849035798003859
+          },
+          {
+            "index": 26,
+            "nslc_id": "II.OBN.00.Z",
+            "station": "II.OBN",
+            "observed_square": 4.4392186967544527e-07,
+            "residual_square": 4.844017254295731e-08,
+            "nrmse": 0.3303311811466687,
+            "cc": 0.9529667975042335,
+            "normalized_L1": 0.3165690682330117,
+            "amplitude_ratio": 0.8220996572612191
+          },
+          {
+            "index": 27,
+            "nslc_id": "II.OBN.00.R",
+            "station": "II.OBN",
+            "observed_square": 1.7382646428716596e-06,
+            "residual_square": 9.251536211430397e-08,
+            "nrmse": 0.2307007350558881,
+            "cc": 0.981824990819176,
+            "normalized_L1": 0.2980578652987758,
+            "amplitude_ratio": 1.1122970419330387
+          },
+          {
+            "index": 28,
+            "nslc_id": "II.TLY.00.Z",
+            "station": "II.TLY",
+            "observed_square": 6.203465695711117e-07,
+            "residual_square": 5.831071790855233e-08,
+            "nrmse": 0.30658930553857944,
+            "cc": 0.9641969262590131,
+            "normalized_L1": 0.27353993351116807,
+            "amplitude_ratio": 0.8061902030603434
+          },
+          {
+            "index": 29,
+            "nslc_id": "II.TLY.00.R",
+            "station": "II.TLY",
+            "observed_square": 8.859121130316533e-07,
+            "residual_square": 9.906731639121939e-08,
+            "nrmse": 0.3344027801619815,
+            "cc": 0.9430258527438473,
+            "normalized_L1": 0.329407293907545,
+            "amplitude_ratio": 0.913468660116477
+          },
+          {
+            "index": 30,
+            "nslc_id": "IM.TKL..Z",
+            "station": "IM.TKL",
+            "observed_square": 8.393986688103808e-08,
+            "residual_square": 4.191925493453788e-09,
+            "nrmse": 0.22347175487014498,
+            "cc": 0.9781704452617823,
+            "normalized_L1": 0.23122226013307562,
+            "amplitude_ratio": 0.8899617398534118
+          },
+          {
+            "index": 31,
+            "nslc_id": "IM.TKL..R",
+            "station": "IM.TKL",
+            "observed_square": 1.0838456907398669e-07,
+            "residual_square": 2.589552491196053e-08,
+            "nrmse": 0.4887971125563768,
+            "cc": 0.9036787906360165,
+            "normalized_L1": 0.462560727476659,
+            "amplitude_ratio": 1.1421030795613258
+          },
+          {
+            "index": 32,
+            "nslc_id": "IU.AFI.10.Z",
+            "station": "IU.AFI",
+            "observed_square": 2.2522730401127507e-07,
+            "residual_square": 3.55607841436975e-08,
+            "nrmse": 0.3973517639546219,
+            "cc": 0.9239849614017706,
+            "normalized_L1": 0.3858994576963754,
+            "amplitude_ratio": 0.8160104196521178
+          },
+          {
+            "index": 33,
+            "nslc_id": "IU.DAV.00.Z",
+            "station": "IU.DAV",
+            "observed_square": 5.220198644997802e-08,
+            "residual_square": 9.994681597225617e-09,
+            "nrmse": 0.43756337840038695,
+            "cc": 0.8997889416775368,
+            "normalized_L1": 0.426234824360856,
+            "amplitude_ratio": 0.8848842356582297
+          },
+          {
+            "index": 34,
+            "nslc_id": "IU.GUMO.00.Z",
+            "station": "IU.GUMO",
+            "observed_square": 5.653094071663895e-08,
+            "residual_square": 2.5201275182454885e-09,
+            "nrmse": 0.21113885013445846,
+            "cc": 0.9774563008061237,
+            "normalized_L1": 0.2255028577523115,
+            "amplitude_ratio": 0.9858719334727147
+          },
+          {
+            "index": 35,
+            "nslc_id": "IU.GUMO.00.R",
+            "station": "IU.GUMO",
+            "observed_square": 1.875474581812262e-07,
+            "residual_square": 1.0547456696482793e-08,
+            "nrmse": 0.23714735449623348,
+            "cc": 0.9714386231098853,
+            "normalized_L1": 0.25690723343137345,
+            "amplitude_ratio": 0.9582360908761443
+          },
+          {
+            "index": 36,
+            "nslc_id": "IU.HNR.00.Z",
+            "station": "IU.HNR",
+            "observed_square": 6.201793832180942e-08,
+            "residual_square": 9.753876448397546e-09,
+            "nrmse": 0.3965792276808295,
+            "cc": 0.9320658869615991,
+            "normalized_L1": 0.39807061714901887,
+            "amplitude_ratio": 0.7729142776683238
+          },
+          {
+            "index": 37,
+            "nslc_id": "IU.JOHN.00.Z",
+            "station": "IU.JOHN",
+            "observed_square": 5.610728841102552e-07,
+            "residual_square": 2.0294176960255433e-07,
+            "nrmse": 0.6014175281232087,
+            "cc": 0.8082561762847239,
+            "normalized_L1": 0.5573707750352652,
+            "amplitude_ratio": 0.7794715717581115
+          },
+          {
+            "index": 38,
+            "nslc_id": "IU.KEV.00.Z",
+            "station": "IU.KEV",
+            "observed_square": 4.39685084811248e-07,
+            "residual_square": 2.237723261455163e-08,
+            "nrmse": 0.22559648125721019,
+            "cc": 0.974446798614402,
+            "normalized_L1": 0.2273772614956891,
+            "amplitude_ratio": 0.9335521238763833
+          },
+          {
+            "index": 39,
+            "nslc_id": "IU.KEV.00.R",
+            "station": "IU.KEV",
+            "observed_square": 7.569787471890382e-07,
+            "residual_square": 1.0092440843655882e-07,
+            "nrmse": 0.3651373530920664,
+            "cc": 0.9371862660860251,
+            "normalized_L1": 0.349143846693147,
+            "amplitude_ratio": 1.0430873601554602
+          },
+          {
+            "index": 40,
+            "nslc_id": "IU.MA2.00.Z",
+            "station": "IU.MA2",
+            "observed_square": 1.1606176612358948e-06,
+            "residual_square": 1.8850992388626886e-07,
+            "nrmse": 0.4030162164844089,
+            "cc": 0.9191255659238939,
+            "normalized_L1": 0.3530102659654591,
+            "amplitude_ratio": 0.8783629376016111
+          },
+          {
+            "index": 41,
+            "nslc_id": "IU.MA2.00.R",
+            "station": "IU.MA2",
+            "observed_square": 9.010711010952842e-07,
+            "residual_square": 2.169916496586059e-07,
+            "nrmse": 0.4907292897037227,
+            "cc": 0.8610264775885296,
+            "normalized_L1": 0.46096274088425343,
+            "amplitude_ratio": 0.9543320888889405
+          },
+          {
+            "index": 42,
+            "nslc_id": "IU.MIDW.00.Z",
+            "station": "IU.MIDW",
+            "observed_square": 3.017216726943368e-06,
+            "residual_square": 1.9267374758617288e-06,
+            "nrmse": 0.7991126745763477,
+            "cc": 0.8537865699951184,
+            "normalized_L1": 0.7912462844280371,
+            "amplitude_ratio": 0.272063688018615
+          },
+          {
+            "index": 43,
+            "nslc_id": "IU.MIDW.00.R",
+            "station": "IU.MIDW",
+            "observed_square": 2.927260423417402e-06,
+            "residual_square": 2.218220375123166e-06,
+            "nrmse": 0.8705057908300421,
+            "cc": 0.8137643905820691,
+            "normalized_L1": 0.8945151655433399,
+            "amplitude_ratio": 0.27514338389045495
+          },
+          {
+            "index": 44,
+            "nslc_id": "IU.RAR.00.Z",
+            "station": "IU.RAR",
+            "observed_square": 2.623192076317889e-07,
+            "residual_square": 6.77295873590808e-08,
+            "nrmse": 0.5081292190337632,
+            "cc": 0.8628777401485452,
+            "normalized_L1": 0.48520890762973706,
+            "amplitude_ratio": 0.8113910948646232
+          },
+          {
+            "index": 45,
+            "nslc_id": "IU.RAR.00.R",
+            "station": "IU.RAR",
+            "observed_square": 1.538769311649422e-06,
+            "residual_square": 1.6353797461532815e-08,
+            "nrmse": 0.10309142652434063,
+            "cc": 0.9948663506163099,
+            "normalized_L1": 0.13308649435293343,
+            "amplitude_ratio": 1.0008080415040854
+          },
+          {
+            "index": 46,
+            "nslc_id": "IU.WAKE.00.Z",
+            "station": "IU.WAKE",
+            "observed_square": 8.610712914978834e-08,
+            "residual_square": 6.2324857728221275e-09,
+            "nrmse": 0.2690364309332019,
+            "cc": 0.9756031854375162,
+            "normalized_L1": 0.26572915214166165,
+            "amplitude_ratio": 0.8174926377047851
+          },
+          {
+            "index": 47,
+            "nslc_id": "JP.JCJ..Z",
+            "station": "JP.JCJ",
+            "observed_square": 5.8031468583227245e-08,
+            "residual_square": 2.5438402484085326e-08,
+            "nrmse": 0.662084066746348,
+            "cc": 0.8130222190399009,
+            "normalized_L1": 0.7094583020509044,
+            "amplitude_ratio": 1.1131985570321
+          },
+          {
+            "index": 48,
+            "nslc_id": "JP.JHJ2..Z",
+            "station": "JP.JHJ2",
+            "observed_square": 1.2605191814092105e-07,
+            "residual_square": 4.988169916083965e-08,
+            "nrmse": 0.629065532302515,
+            "cc": 0.7810614766424788,
+            "normalized_L1": 0.7492528200120352,
+            "amplitude_ratio": 0.8867567614705723
+          },
+          {
+            "index": 49,
+            "nslc_id": "JP.JTU..Z",
+            "station": "JP.JTU",
+            "observed_square": 1.7894847810087668e-07,
+            "residual_square": 1.4443899708140938e-08,
+            "nrmse": 0.2841045751219231,
+            "cc": 0.9597921508377919,
+            "normalized_L1": 0.3088911141934703,
+            "amplitude_ratio": 0.9064722675702347
+          },
+          {
+            "index": 50,
+            "nslc_id": "KS.NAWB..R",
+            "station": "KS.NAWB",
+            "observed_square": 1.008185797844327e-07,
+            "residual_square": 3.3185695758298645e-07,
+            "nrmse": 1.8142836048999194,
+            "cc": 0.18102555368339635,
+            "normalized_L1": 2.1888828119307244,
+            "amplitude_ratio": 1.7084747085194714
+          },
+          {
+            "index": 51,
+            "nslc_id": "MM.TMU..Z",
+            "station": "MM.TMU",
+            "observed_square": 1.5282685567733993e-07,
+            "residual_square": 1.6406869576345954e-08,
+            "nrmse": 0.32765215142019116,
+            "cc": 0.9454637950775682,
+            "normalized_L1": 0.3237048018973471,
+            "amplitude_ratio": 0.9491838277711275
+          },
+          {
+            "index": 52,
+            "nslc_id": "N4.P38B.00.Z",
+            "station": "N4.P38B",
+            "observed_square": 8.234108063984019e-08,
+            "residual_square": 3.863663924826207e-09,
+            "nrmse": 0.21661642811369558,
+            "cc": 0.9766205055422552,
+            "normalized_L1": 0.1965256174328426,
+            "amplitude_ratio": 0.9381692856814711
+          },
+          {
+            "index": 53,
+            "nslc_id": "PS.PATS..Z",
+            "station": "PS.PATS",
+            "observed_square": 1.5639391687362084e-07,
+            "residual_square": 3.348435462949216e-08,
+            "nrmse": 0.4627122934565249,
+            "cc": 0.939815397311201,
+            "normalized_L1": 0.4277087182163145,
+            "amplitude_ratio": 0.6268312071210311
+          },
+          {
+            "index": 54,
+            "nslc_id": "PT.KEKH..Z",
+            "station": "PT.KEKH",
+            "observed_square": 8.460875676400469e-07,
+            "residual_square": 1.4421053839810563e-07,
+            "nrmse": 0.4128486248272503,
+            "cc": 0.9154299323499463,
+            "normalized_L1": 0.3612118807606584,
+            "amplitude_ratio": 0.8251396915817948
+          },
+          {
+            "index": 55,
+            "nslc_id": "PT.KHLU..Z",
+            "station": "PT.KHLU",
+            "observed_square": 9.336297162757984e-07,
+            "residual_square": 1.4919208963346866e-07,
+            "nrmse": 0.3997473241063099,
+            "cc": 0.9217864354856808,
+            "normalized_L1": 0.3558255171063557,
+            "amplitude_ratio": 0.8082344936755242
+          },
+          {
+            "index": 56,
+            "nslc_id": "RU.MAK.00.Z",
+            "station": "RU.MAK",
+            "observed_square": 2.803802505334541e-07,
+            "residual_square": 1.1112912327804642e-07,
+            "nrmse": 0.6295645048697884,
+            "cc": 0.7821003054349865,
+            "normalized_L1": 0.6102009850706048,
+            "amplitude_ratio": 0.8682264985118545
+          },
+          {
+            "index": 57,
+            "nslc_id": "TD.TD006..Z",
+            "station": "TD.TD006",
+            "observed_square": 1.887407993033893e-07,
+            "residual_square": 1.6629254127195443e-07,
+            "nrmse": 0.9386495799765036,
+            "cc": 0.9523397837665439,
+            "normalized_L1": 1.0585218735531325,
+            "amplitude_ratio": 0.9450376750391284
+          },
+          {
+            "index": 58,
+            "nslc_id": "TD.TD006..R",
+            "station": "TD.TD006",
+            "observed_square": 4.211849012903153e-07,
+            "residual_square": 5.610084967100361e-07,
+            "nrmse": 1.1541129718349237,
+            "cc": 0.342735574437341,
+            "normalized_L1": 1.116077164217716,
+            "amplitude_ratio": 1.0330515111012348
+          },
+          {
+            "index": 59,
+            "nslc_id": "TX.APMT.00.Z",
+            "station": "TX.APMT",
+            "observed_square": 1.2648587713116892e-07,
+            "residual_square": 4.951360375457432e-09,
+            "nrmse": 0.19785236686863852,
+            "cc": 0.9801192570845795,
+            "normalized_L1": 0.17181993232245643,
+            "amplitude_ratio": 0.9560251097931131
+          },
+          {
+            "index": 60,
+            "nslc_id": "TX.APMT.00.R",
+            "station": "TX.APMT",
+            "observed_square": 2.6773126831359793e-07,
+            "residual_square": 4.78380945413259e-08,
+            "nrmse": 0.4227050036518145,
+            "cc": 0.9125151749757621,
+            "normalized_L1": 0.4024160315270112,
+            "amplitude_ratio": 0.7998139456199447
+          },
+          {
+            "index": 61,
+            "nslc_id": "UO.ALSE..Z",
+            "station": "UO.ALSE",
+            "observed_square": 1.1998700642678254e-05,
+            "residual_square": 1.2173851259373646e-05,
+            "nrmse": 1.0072722895696598,
+            "cc": 0.02461694516292474,
+            "normalized_L1": 1.0082096280228559,
+            "amplitude_ratio": 0.1754849549630768
+          },
+          {
+            "index": 62,
+            "nslc_id": "US.AGMN.00.Z",
+            "station": "US.AGMN",
+            "observed_square": 1.0116709789878813e-07,
+            "residual_square": 1.123665345258879e-08,
+            "nrmse": 0.3332720152274886,
+            "cc": 0.9414293699897355,
+            "normalized_L1": 0.32243646088935474,
+            "amplitude_ratio": 0.8989106923467833
+          },
+          {
+            "index": 63,
+            "nslc_id": "US.AGMN.00.R",
+            "station": "US.AGMN",
+            "observed_square": 1.648875090848847e-05,
+            "residual_square": 1.576874036210276e-05,
+            "nrmse": 0.9779229145454765,
+            "cc": 0.3330206082397621,
+            "normalized_L1": 0.9826307366764632,
+            "amplitude_ratio": 0.0765596099195833
+          },
+          {
+            "index": 64,
+            "nslc_id": "UU.MTPU.01.Z",
+            "station": "UU.MTPU",
+            "observed_square": 2.7375683175038916e-07,
+            "residual_square": 5.411321737574041e-08,
+            "nrmse": 0.44459973050937734,
+            "cc": 0.8955531988266066,
+            "normalized_L1": 0.36934675558840135,
+            "amplitude_ratio": 0.9183451585670229
+          },
+          {
+            "index": 65,
+            "nslc_id": "UU.MTPU.01.R",
+            "station": "UU.MTPU",
+            "observed_square": 2.9840556704088167e-07,
+            "residual_square": 1.8279463044580996e-07,
+            "nrmse": 0.782669223488468,
+            "cc": 0.627207862107815,
+            "normalized_L1": 0.7263332987150409,
+            "amplitude_ratio": 0.7608637082677765
+          },
+          {
+            "index": 66,
+            "nslc_id": "UW.EPH2..R",
+            "station": "UW.EPH2",
+            "observed_square": 4.2447020107298536e-07,
+            "residual_square": 2.845859703364176e-07,
+            "nrmse": 0.8188100030025058,
+            "cc": 0.6582604660140486,
+            "normalized_L1": 0.8273862718036517,
+            "amplitude_ratio": 1.0314500276839298
+          },
+          {
+            "index": 67,
+            "nslc_id": "CN.DRLN..T",
+            "station": "CN.DRLN",
+            "observed_square": 3.3184770028389973e-07,
+            "residual_square": 1.2518133660884563e-07,
+            "nrmse": 0.6141866693342404,
+            "cc": 0.818005888934368,
+            "normalized_L1": 0.531165813207574,
+            "amplitude_ratio": 0.5778713620652638
+          },
+          {
+            "index": 68,
+            "nslc_id": "CN.KGNO..T",
+            "station": "CN.KGNO",
+            "observed_square": 5.025801234396936e-07,
+            "residual_square": 1.9352983348971254e-07,
+            "nrmse": 0.6205421801222012,
+            "cc": 0.8897676500252699,
+            "normalized_L1": 0.5984692142843754,
+            "amplitude_ratio": 0.4672501792759066
+          },
+          {
+            "index": 69,
+            "nslc_id": "DK.NOR..T",
+            "station": "DK.NOR",
+            "observed_square": 2.796234300536211e-06,
+            "residual_square": 7.789634319889011e-07,
+            "nrmse": 0.5278028802201192,
+            "cc": 0.8513871228094689,
+            "normalized_L1": 0.6269430157853279,
+            "amplitude_ratio": 0.7994100029220408
+          },
+          {
+            "index": 70,
+            "nslc_id": "G.IVI.00.T",
+            "station": "G.IVI",
+            "observed_square": 1.4590141696034514e-06,
+            "residual_square": 4.0973679607493244e-07,
+            "nrmse": 0.5299351524511915,
+            "cc": 0.8962296804585913,
+            "normalized_L1": 0.43073628439518064,
+            "amplitude_ratio": 0.6150033581484841
+          },
+          {
+            "index": 71,
+            "nslc_id": "G.PPTF.00.T",
+            "station": "G.PPTF",
+            "observed_square": 2.954695183543445e-07,
+            "residual_square": 1.1778692118543499e-07,
+            "nrmse": 0.6313819947590829,
+            "cc": 0.8147132603568789,
+            "normalized_L1": 0.6130143023818156,
+            "amplitude_ratio": 0.565503304081522
+          },
+          {
+            "index": 72,
+            "nslc_id": "G.WUS.00.T",
+            "station": "G.WUS",
+            "observed_square": 8.734306644960508e-08,
+            "residual_square": 1.1529908005063479e-08,
+            "nrmse": 0.36332786222458385,
+            "cc": 0.9368043929870284,
+            "normalized_L1": 0.4086895086651108,
+            "amplitude_ratio": 0.8363110575164132
+          },
+          {
+            "index": 73,
+            "nslc_id": "HV.MLOD..T",
+            "station": "HV.MLOD",
+            "observed_square": 2.136087876884721e-06,
+            "residual_square": 7.171721580701382e-07,
+            "nrmse": 0.5794315688486972,
+            "cc": 0.8233008446853236,
+            "normalized_L1": 0.67616201434939,
+            "amplitude_ratio": 0.8974487462428643
+          },
+          {
+            "index": 74,
+            "nslc_id": "IC.BJT.00.T",
+            "station": "IC.BJT",
+            "observed_square": 6.832550316501818e-07,
+            "residual_square": 1.6485522535054764e-08,
+            "nrmse": 0.155331644217412,
+            "cc": 0.9880154753371287,
+            "normalized_L1": 0.14642575258124857,
+            "amplitude_ratio": 0.9585367552528652
+          },
+          {
+            "index": 75,
+            "nslc_id": "IC.ENH.00.T",
+            "station": "IC.ENH",
+            "observed_square": 4.4275394082026026e-07,
+            "residual_square": 5.188734435746544e-08,
+            "nrmse": 0.34233358183313517,
+            "cc": 0.940681821685901,
+            "normalized_L1": 0.28650170593822427,
+            "amplitude_ratio": 0.8911361162180782
+          },
+          {
+            "index": 76,
+            "nslc_id": "IC.WMQ.00.T",
+            "station": "IC.WMQ",
+            "observed_square": 1.4646646818011665e-07,
+            "residual_square": 1.718949851936059e-08,
+            "nrmse": 0.34258038949066194,
+            "cc": 0.9410393206679949,
+            "normalized_L1": 0.3650305830988696,
+            "amplitude_ratio": 0.864767068013264
+          },
+          {
+            "index": 77,
+            "nslc_id": "II.ALE.00.T",
+            "station": "II.ALE",
+            "observed_square": 2.6432998606003732e-06,
+            "residual_square": 4.929365889559941e-07,
+            "nrmse": 0.43183944715529093,
+            "cc": 0.897156752284171,
+            "normalized_L1": 0.40653351252131675,
+            "amplitude_ratio": 0.9415193148613601
+          },
+          {
+            "index": 78,
+            "nslc_id": "II.MSVF.00.T",
+            "station": "II.MSVF",
+            "observed_square": 9.500532317493691e-07,
+            "residual_square": 3.841880660636688e-07,
+            "nrmse": 0.6359133836239347,
+            "cc": 0.7897693652928944,
+            "normalized_L1": 0.5568943066144536,
+            "amplitude_ratio": 0.6212698138874803
+          },
+          {
+            "index": 79,
+            "nslc_id": "II.OBN.00.T",
+            "station": "II.OBN",
+            "observed_square": 1.7492221778280877e-07,
+            "residual_square": 6.705462398231276e-08,
+            "nrmse": 0.6191442988568899,
+            "cc": 0.7854483446744724,
+            "normalized_L1": 0.7504346200464064,
+            "amplitude_ratio": 0.7194840783410186
+          },
+          {
+            "index": 80,
+            "nslc_id": "II.TLY.00.T",
+            "station": "II.TLY",
+            "observed_square": 5.014133359791813e-07,
+            "residual_square": 5.0918810837920494e-08,
+            "nrmse": 0.3186700041154821,
+            "cc": 0.9633946695746981,
+            "normalized_L1": 0.2616276187673108,
+            "amplitude_ratio": 1.1242725258176545
+          },
+          {
+            "index": 81,
+            "nslc_id": "IM.TKL..T",
+            "station": "IM.TKL",
+            "observed_square": 5.746777496764683e-07,
+            "residual_square": 2.491423762249854e-08,
+            "nrmse": 0.20821480660505268,
+            "cc": 0.9784417876407929,
+            "normalized_L1": 0.2458642640408595,
+            "amplitude_ratio": 0.9640229496799644
+          },
+          {
+            "index": 82,
+            "nslc_id": "IU.AFI.10.T",
+            "station": "IU.AFI",
+            "observed_square": 1.5419539977689862e-06,
+            "residual_square": 6.146814837646114e-07,
+            "nrmse": 0.6313778716925429,
+            "cc": 0.8586690410948894,
+            "normalized_L1": 0.5696800693142119,
+            "amplitude_ratio": 0.49312938422771385
+          },
+          {
+            "index": 83,
+            "nslc_id": "IU.GUMO.00.T",
+            "station": "IU.GUMO",
+            "observed_square": 1.8806335546831096e-07,
+            "residual_square": 1.0582416245405932e-07,
+            "nrmse": 0.7501365550319254,
+            "cc": 0.6677162689234923,
+            "normalized_L1": 0.6126915852818011,
+            "amplitude_ratio": 0.5073765695654966
+          },
+          {
+            "index": 84,
+            "nslc_id": "IU.JOHN.00.T",
+            "station": "IU.JOHN",
+            "observed_square": 4.474044847275128e-06,
+            "residual_square": 1.229850660558704e-06,
+            "nrmse": 0.5242953703584453,
+            "cc": 0.8610870839007321,
+            "normalized_L1": 0.5589445078420899,
+            "amplitude_ratio": 0.8451856643862151
+          },
+          {
+            "index": 85,
+            "nslc_id": "IU.KEV.00.T",
+            "station": "IU.KEV",
+            "observed_square": 6.832764267401324e-07,
+            "residual_square": 1.9834393972609537e-07,
+            "nrmse": 0.5387797306969251,
+            "cc": 0.870029397194658,
+            "normalized_L1": 0.4624719684985974,
+            "amplitude_ratio": 0.6539241928713588
+          },
+          {
+            "index": 86,
+            "nslc_id": "IU.MA2.00.T",
+            "station": "IU.MA2",
+            "observed_square": 5.891915342842251e-06,
+            "residual_square": 6.95587431526926e-07,
+            "nrmse": 0.343595616069846,
+            "cc": 0.9504113906496275,
+            "normalized_L1": 0.35664672126487196,
+            "amplitude_ratio": 0.9899287344603768
+          },
+          {
+            "index": 87,
+            "nslc_id": "IU.WAKE.00.T",
+            "station": "IU.WAKE",
+            "observed_square": 2.2564470417612107e-06,
+            "residual_square": 1.4313462929563656e-06,
+            "nrmse": 0.7964523282845453,
+            "cc": 0.6140943183162427,
+            "normalized_L1": 0.8130776999083132,
+            "amplitude_ratio": 0.5621284416087724
+          },
+          {
+            "index": 88,
+            "nslc_id": "IU.XMAS.00.T",
+            "station": "IU.XMAS",
+            "observed_square": 1.601287562977183e-06,
+            "residual_square": 4.4126442576690345e-07,
+            "nrmse": 0.5249461960271463,
+            "cc": 0.8530742165583893,
+            "normalized_L1": 0.7022317474872782,
+            "amplitude_ratio": 0.9121895522512933
+          },
+          {
+            "index": 89,
+            "nslc_id": "KS.NAWB..T",
+            "station": "KS.NAWB",
+            "observed_square": 8.815045389134477e-08,
+            "residual_square": 9.210580220638048e-07,
+            "nrmse": 3.2324455522556015,
+            "cc": 0.050615818160611455,
+            "normalized_L1": 3.121900045307112,
+            "amplitude_ratio": 3.151171362051844
+          },
+          {
+            "index": 90,
+            "nslc_id": "TD.TD006..T",
+            "station": "TD.TD006",
+            "observed_square": 2.2139203892274396e-06,
+            "residual_square": 5.235533596433826e-07,
+            "nrmse": 0.486294631805615,
+            "cc": 0.919125382378471,
+            "normalized_L1": 0.48670035305952974,
+            "amplitude_ratio": 0.9230549844089438
+          },
+          {
+            "index": 91,
+            "nslc_id": "TX.APMT.00.T",
+            "station": "TX.APMT",
+            "observed_square": 1.3268537021880196e-06,
+            "residual_square": 1.3223915850901242e-07,
+            "nrmse": 0.315695592187082,
+            "cc": 0.9593091200679511,
+            "normalized_L1": 0.33057356045483344,
+            "amplitude_ratio": 1.102962909909873
+          },
+          {
+            "index": 92,
+            "nslc_id": "UO.ALSE..T",
+            "station": "UO.ALSE",
+            "observed_square": 1.0241493575267652e-05,
+            "residual_square": 1.2015395569977878e-06,
+            "nrmse": 0.3425211457958448,
+            "cc": 0.9460720625777304,
+            "normalized_L1": 0.425142398376633,
+            "amplitude_ratio": 0.8277261296020678
+          },
+          {
+            "index": 93,
+            "nslc_id": "UW.EPH2..T",
+            "station": "UW.EPH2",
+            "observed_square": 4.7394811374601114e-06,
+            "residual_square": 1.6321399291985006e-07,
+            "nrmse": 0.18557236185814524,
+            "cc": 0.9856565784031789,
+            "normalized_L1": 0.23035232589012064,
+            "amplitude_ratio": 1.0658876422836046
+          },
+          {
+            "index": 94,
+            "nslc_id": "CN.RES..T",
+            "station": "CN.RES",
+            "observed_square": 4.3824673302265295e-06,
+            "residual_square": 8.481847749733355e-07,
+            "nrmse": 0.4399323439911804,
+            "cc": 0.8902363429869403,
+            "normalized_L1": 0.5375416693716658,
+            "amplitude_ratio": 0.9225002888910465
+          },
+          {
+            "index": 95,
+            "nslc_id": "DK.TULEG..Z",
+            "station": "DK.TULEG",
+            "observed_square": 2.5345995812129406e-07,
+            "residual_square": 3.303168551590463e-08,
+            "nrmse": 0.3610028979070308,
+            "cc": 0.9330016057860886,
+            "normalized_L1": 0.2803609864492652,
+            "amplitude_ratio": 1.001075845134154
+          }
+        ],
+        "equal_site_mean_normalized_L1": 0.48722102622725916,
+        "equal_site_rms_nrmse": 0.6075140178665966
+      },
+      "training_coverage": {
+        "stations": 50,
+        "records": 96,
+        "maximum_azimuth_gap_deg": 70.02928510154425,
+        "quadrants": [
+          16,
+          8,
+          14,
+          12
+        ],
+        "distance_range_deg": [
+          24.74725501757806,
+          79.72878762670555
+        ]
+      },
+      "numerical_convergence": {
+        "status": "passed",
+        "comparisons": [
+          {
+            "prefix_s": [
+              4000.0,
+              8000.0
+            ],
+            "relative_design_L2": 9.945012790068393e-08,
+            "relative_coefficient_L2": 1.5893859467065397e-08,
+            "absolute_Mw_difference": 9.236984510607726e-10,
+            "Kagan_change_deg": 1.7075472925031877e-06,
+            "passed": true
+          },
+          {
+            "prefix_s": [
+              8000.0,
+              16000.0
+            ],
+            "relative_design_L2": 2.9333952042720425e-05,
+            "relative_coefficient_L2": 1.5646931144671468e-05,
+            "absolute_Mw_difference": 9.17064495453701e-08,
+            "Kagan_change_deg": 0.0007680518490658204,
+            "passed": true
+          }
+        ],
+        "zero_prefix_physical_support_assumption_not_independently_calibrated": true
+      },
+      "diagnostics": {
+        "nodal_planes_sdr_deg": [
+          [
+            71.66669341596979,
+            66.66488332215754,
+            96.99370173559886
+          ],
+          [
+            234.45917453975744,
+            24.304365202207272,
+            74.23839692717712
+          ]
+        ],
+        "epsilon": 0.06166625569033451,
+        "eigenvalues_USE_Nm": [
+          -6.37994308227453e+20,
+          -4.192828018678657e+19,
+          6.799225884142396e+20
+        ],
+        "closest_DC_relative_Frobenius": 0.05502009081526278,
+        "fixed_source_deletions": [
+          {
+            "deletion": "site:AU.MANU",
+            "removed_records": 1,
+            "retained_records": 95,
+            "retained_sites": 49,
+            "status": "completed",
+            "Mw": 7.812693275773736,
+            "Kagan_from_full_deg": 0.05530965001468189,
+            "full_tensor_shape_angle_deg": 0.14897855514765804,
+            "tensor_USE_Nm": [
+              [
+                4.945837552656721e+20,
+                4.379249026819174e+20,
+                1.0474379437542949e+20
+              ],
+              [
+                4.379249026819174e+20,
+                -3.7162580934019174e+20,
+                -1.8144385036789835e+20
+              ],
+              [
+                1.0474379437542949e+20,
+                -1.8144385036789835e+20,
+                -1.2295794592548037e+20
+              ]
+            ]
+          },
+          {
+            "deletion": "site:CM.URI",
+            "removed_records": 1,
+            "retained_records": 95,
+            "retained_sites": 49,
+            "status": "completed",
+            "Mw": 7.813027719112885,
+            "Kagan_from_full_deg": 0.010909145025063816,
+            "full_tensor_shape_angle_deg": 0.012055740927551746,
+            "tensor_USE_Nm": [
+              [
+                4.959733965873227e+20,
+                4.385453228298134e+20,
+                1.0462643343244807e+20
+              ],
+              [
+                4.385453228298134e+20,
+                -3.718160389519596e+20,
+                -1.8027941691273868e+20
+              ],
+              [
+                1.0462643343244807e+20,
+                -1.8027941691273868e+20,
+                -1.2415735763536308e+20
+              ]
+            ]
+          },
+          {
+            "deletion": "site:CN.DRLN",
+            "removed_records": 3,
+            "retained_records": 93,
+            "retained_sites": 49,
+            "status": "completed",
+            "Mw": 7.811599342359309,
+            "Kagan_from_full_deg": 0.6721499575566342,
+            "full_tensor_shape_angle_deg": 0.7353601882429127,
+            "tensor_USE_Nm": [
+              [
+                4.9636138986720035e+20,
+                4.317569706581924e+20,
+                1.1042442000278882e+20
+              ],
+              [
+                4.317569706581924e+20,
+                -3.717944015041147e+20,
+                -1.8069168930071144e+20
+              ],
+              [
+                1.1042442000278882e+20,
+                -1.8069168930071144e+20,
+                -1.2456698836308564e+20
+              ]
+            ]
+          },
+          {
+            "deletion": "site:CN.KGNO",
+            "removed_records": 1,
+            "retained_records": 95,
+            "retained_sites": 49,
+            "status": "completed",
+            "Mw": 7.811248958720595,
+            "Kagan_from_full_deg": 0.19547412784603604,
+            "full_tensor_shape_angle_deg": 0.3792475284195146,
+            "tensor_USE_Nm": [
+              [
+                4.958536628056325e+20,
+                4.332241875437447e+20,
+                1.0190376055036209e+20
+              ],
+              [
+                4.332241875437447e+20,
+                -3.718581973403089e+20,
+                -1.8012789370038973e+20
+              ],
+              [
+                1.0190376055036209e+20,
+                -1.8012789370038973e+20,
+                -1.2399546546532362e+20
+              ]
+            ]
+          },
+          {
+            "deletion": "site:CN.RES",
+            "removed_records": 1,
+            "retained_records": 95,
+            "retained_sites": 49,
+            "status": "completed",
+            "Mw": 7.814048023289687,
+            "Kagan_from_full_deg": 0.3235318513800929,
+            "full_tensor_shape_angle_deg": 0.41992522929773385,
+            "tensor_USE_Nm": [
+              [
+                4.9600923035632625e+20,
+                4.408131044747613e+20,
+                1.0937532309558875e+20
+              ],
+              [
+                4.408131044747613e+20,
+                -3.7191546700686236e+20,
+                -1.803448808269481e+20
+              ],
+              [
+                1.0937532309558875e+20,
+                -1.803448808269481e+20,
+                -1.2409376334946391e+20
+              ]
+            ]
+          },
+          {
+            "deletion": "site:CN.SJNN",
+            "removed_records": 1,
+            "retained_records": 95,
+            "retained_sites": 49,
+            "status": "completed",
+            "Mw": 7.813158058363407,
+            "Kagan_from_full_deg": 0.028221845670330644,
+            "full_tensor_shape_angle_deg": 0.04690103870195165,
+            "tensor_USE_Nm": [
+              [
+                4.964584376666004e+20,
+                4.387777129416532e+20,
+                1.0450515647226221e+20
+              ],
+              [
+                4.387777129416532e+20,
+                -3.7203769316898544e+20,
+                -1.7988511603014615e+20
+              ],
+              [
+                1.0450515647226221e+20,
+                -1.7988511603014615e+20,
+                -1.2442074449761495e+20
+              ]
+            ]
+          },
+          {
+            "deletion": "site:DK.NOR",
+            "removed_records": 2,
+            "retained_records": 94,
+            "retained_sites": 49,
+            "status": "completed",
+            "Mw": 7.815799585758338,
+            "Kagan_from_full_deg": 0.6298267139398295,
+            "full_tensor_shape_angle_deg": 0.8731922663794321,
+            "tensor_USE_Nm": [
+              [
+                4.9645766602060726e+20,
+                4.4528675363240765e+20,
+                1.143091071223177e+20
+              ],
+              [
+                4.4528675363240765e+20,
+                -3.727426295650625e+20,
+                -1.7975797391135395e+20
+              ],
+              [
+                1.143091071223177e+20,
+                -1.7975797391135395e+20,
+                -1.2371503645554478e+20
+              ]
+            ]
+          },
+          {
+            "deletion": "site:DK.SOEG",
+            "removed_records": 1,
+            "retained_records": 95,
+            "retained_sites": 49,
+            "status": "completed",
+            "Mw": 7.8127328188531955,
+            "Kagan_from_full_deg": 0.07355804847844549,
+            "full_tensor_shape_angle_deg": 0.07727812194489489,
+            "tensor_USE_Nm": [
+              [
+                4.9508688283356155e+20,
+                4.383144673018866e+20,
+                1.0436429089461328e+20
+              ],
+              [
+                4.383144673018866e+20,
+                -3.707901225235243e+20,
+                -1.8076043997852703e+20
+              ],
+              [
+                1.0436429089461328e+20,
+                -1.8076043997852703e+20,
+                -1.2429676031003727e+20
+              ]
+            ]
+          },
+          {
+            "deletion": "site:DK.TULEG",
+            "removed_records": 1,
+            "retained_records": 95,
+            "retained_sites": 49,
+            "status": "completed",
+            "Mw": 7.813471464293432,
+            "Kagan_from_full_deg": 0.08416723721681921,
+            "full_tensor_shape_angle_deg": 0.09033250210627733,
+            "tensor_USE_Nm": [
+              [
+                4.964416921703269e+20,
+                4.398309178913989e+20,
+                1.0396934552478496e+20
+              ],
+              [
+                4.398309178913989e+20,
+                -3.7228445061879215e+20,
+                -1.8010868676321886e+20
+              ],
+              [
+                1.0396934552478496e+20,
+                -1.8010868676321886e+20,
+                -1.2415724155153472e+20
+              ]
+            ]
+          },
+          {
+            "deletion": "site:G.IVI",
+            "removed_records": 3,
+            "retained_records": 93,
+            "retained_sites": 49,
+            "status": "completed",
+            "Mw": 7.814503229157048,
+            "Kagan_from_full_deg": 0.5098092880761121,
+            "full_tensor_shape_angle_deg": 0.5701870853511578,
+            "tensor_USE_Nm": [
+              [
+                4.9813392621931266e+20,
+                4.434950716987936e+20,
+                9.948791149632381e+19
+              ],
+              [
+                4.434950716987936e+20,
+                -3.730259978566302e+20,
+                -1.7889422004722087e+20
+              ],
+              [
+                9.948791149632381e+19,
+                -1.7889422004722087e+20,
+                -1.2510792836268245e+20
+              ]
+            ]
+          },
+          {
+            "deletion": "site:G.PPTF",
+            "removed_records": 3,
+            "retained_records": 93,
+            "retained_sites": 49,
+            "status": "completed",
+            "Mw": 7.804570830848766,
+            "Kagan_from_full_deg": 1.0634150574137269,
+            "full_tensor_shape_angle_deg": 1.8637029268148777,
+            "tensor_USE_Nm": [
+              [
+                4.959356818747966e+20,
+                4.105133062085015e+20,
+                9.987199008245894e+19
+              ],
+              [
+                4.105133062085015e+20,
+                -3.720477315839722e+20,
+                -1.8033875662192765e+20
+              ],
+              [
+                9.987199008245894e+19,
+                -1.8033875662192765e+20,
+                -1.2388795029082441e+20
+              ]
+            ]
+          },
+          {
+            "deletion": "site:G.WUS",
+            "removed_records": 3,
+            "retained_records": 93,
+            "retained_sites": 49,
+            "status": "completed",
+            "Mw": 7.8127082923764215,
+            "Kagan_from_full_deg": 0.25271196343750346,
+            "full_tensor_shape_angle_deg": 0.37857082912294443,
+            "tensor_USE_Nm": [
+              [
+                4.935700877508757e+20,
+                4.4013170766210734e+20,
+                1.0688617894986003e+20
+              ],
+              [
+                4.4013170766210734e+20,
+                -3.701230803488205e+20,
+                -1.776900702815876e+20
+              ],
+              [
+                1.0688617894986003e+20,
+                -1.776900702815876e+20,
+                -1.2344700740205517e+20
+              ]
+            ]
+          },
+          {
+            "deletion": "site:GB.CCA1",
+            "removed_records": 1,
+            "retained_records": 95,
+            "retained_sites": 49,
+            "status": "completed",
+            "Mw": 7.8139232431105095,
+            "Kagan_from_full_deg": 0.18609200354889008,
+            "full_tensor_shape_angle_deg": 0.2079832737918407,
+            "tensor_USE_Nm": [
+              [
+                4.964448072859934e+20,
+                4.4147167344700214e+20,
+                1.034402076317315e+20
+              ],
+              [
+                4.4147167344700214e+20,
+                -3.7249052071474594e+20,
+                -1.8004298841756464e+20
+              ],
+              [
+                1.034402076317315e+20,
+                -1.8004298841756464e+20,
+                -1.2395428657124745e+20
+              ]
+            ]
+          },
+          {
+            "deletion": "site:GB.LINV",
+            "removed_records": 1,
+            "retained_records": 95,
+            "retained_sites": 49,
+            "status": "completed",
+            "Mw": 7.811482682843687,
+            "Kagan_from_full_deg": 0.37400275923639403,
+            "full_tensor_shape_angle_deg": 0.490525187988298,
+            "tensor_USE_Nm": [
+              [
+                4.96585253959826e+20,
+                4.3225950563715704e+20,
+                1.0641081240179638e+20
+              ],
+              [
+                4.3225950563715704e+20,
+                -3.7260354349164914e+20,
+                -1.7999602774693796e+20
+              ],
+              [
+                1.0641081240179638e+20,
+                -1.7999602774693796e+20,
+                -1.2398171046817689e+20
+              ]
+            ]
+          },
+          {
+            "deletion": "site:HV.MLOD",
+            "removed_records": 3,
+            "retained_records": 93,
+            "retained_sites": 49,
+            "status": "completed",
+            "Mw": 7.809901876228443,
+            "Kagan_from_full_deg": 0.48577097030700417,
+            "full_tensor_shape_angle_deg": 0.9154952195446078,
+            "tensor_USE_Nm": [
+              [
+                4.967824129032364e+20,
+                4.277497909460804e+20,
+                9.819865255246458e+19
+              ],
+              [
+                4.277497909460804e+20,
+                -3.7358601477342265e+20,
+                -1.814092097969569e+20
+              ],
+              [
+                9.819865255246458e+19,
+                -1.814092097969569e+20,
+                -1.2319639812981372e+20
+              ]
+            ]
+          },
+          {
+            "deletion": "site:IC.BJT",
+            "removed_records": 3,
+            "retained_records": 93,
+            "retained_sites": 49,
+            "status": "completed",
+            "Mw": 7.813988964715801,
+            "Kagan_from_full_deg": 0.5535123735591074,
+            "full_tensor_shape_angle_deg": 0.6850112408049376,
+            "tensor_USE_Nm": [
+              [
+                4.954392615403427e+20,
+                4.406023298504336e+20,
+                1.1230795277122737e+20
+              ],
+              [
+                4.406023298504336e+20,
+                -3.7237547766218896e+20,
+                -1.7921957029689783e+20
+              ],
+              [
+                1.1230795277122737e+20,
+                -1.7921957029689783e+20,
+                -1.2306378387815372e+20
+              ]
+            ]
+          },
+          {
+            "deletion": "site:IC.ENH",
+            "removed_records": 3,
+            "retained_records": 93,
+            "retained_sites": 49,
+            "status": "completed",
+            "Mw": 7.815654726964277,
+            "Kagan_from_full_deg": 1.3273865728662202,
+            "full_tensor_shape_angle_deg": 1.5388631584249484,
+            "tensor_USE_Nm": [
+              [
+                4.971055311280874e+20,
+                4.4195489965315975e+20,
+                1.2293859327368076e+20
+              ],
+              [
+                4.4195489965315975e+20,
+                -3.71760165687239e+20,
+                -1.8060601273455267e+20
+              ],
+              [
+                1.2293859327368076e+20,
+                -1.8060601273455267e+20,
+                -1.253453654408484e+20
+              ]
+            ]
+          },
+          {
+            "deletion": "site:IC.WMQ",
+            "removed_records": 3,
+            "retained_records": 93,
+            "retained_sites": 49,
+            "status": "completed",
+            "Mw": 7.8142808051917765,
+            "Kagan_from_full_deg": 0.5189350635950782,
+            "full_tensor_shape_angle_deg": 0.8367935198738553,
+            "tensor_USE_Nm": [
+              [
+                4.928247090621101e+20,
+                4.4568509329395784e+20,
+                1.0997754310698684e+20
+              ],
+              [
+                4.4568509329395784e+20,
+                -3.70071335583687e+20,
+                -1.7664428847418665e+20
+              ],
+              [
+                1.0997754310698684e+20,
+                -1.7664428847418665e+20,
+                -1.227533734784231e+20
+              ]
+            ]
+          },
+          {
+            "deletion": "site:II.ALE",
+            "removed_records": 3,
+            "retained_records": 93,
+            "retained_sites": 49,
+            "status": "completed",
+            "Mw": 7.81448494077134,
+            "Kagan_from_full_deg": 0.3290097125399349,
+            "full_tensor_shape_angle_deg": 0.41256432557556066,
+            "tensor_USE_Nm": [
+              [
+                4.9704342545517e+20,
+                4.411731135284597e+20,
+                1.0955703892431032e+20
+              ],
+              [
+                4.411731135284597e+20,
+                -3.7302129159423944e+20,
+                -1.804894537542259e+20
+              ],
+              [
+                1.0955703892431032e+20,
+                -1.804894537542259e+20,
+                -1.2402213386093055e+20
+              ]
+            ]
+          },
+          {
+            "deletion": "site:II.MSVF",
+            "removed_records": 2,
+            "retained_records": 94,
+            "retained_sites": 49,
+            "status": "completed",
+            "Mw": 7.810710813743953,
+            "Kagan_from_full_deg": 0.5068638412188277,
+            "full_tensor_shape_angle_deg": 0.48514113787674146,
+            "tensor_USE_Nm": [
+              [
+                4.924662823648997e+20,
+                4.3299487402576085e+20,
+                1.068388436128451e+20
+              ],
+              [
+                4.3299487402576085e+20,
+                -3.6716398962029815e+20,
+                -1.8238305923382097e+20
+              ],
+              [
+                1.068388436128451e+20,
+                -1.8238305923382097e+20,
+                -1.253022927446015e+20
+              ]
+            ]
+          },
+          {
+            "deletion": "site:II.OBN",
+            "removed_records": 3,
+            "retained_records": 93,
+            "retained_sites": 49,
+            "status": "completed",
+            "Mw": 7.8207656242138635,
+            "Kagan_from_full_deg": 0.853464679273009,
+            "full_tensor_shape_angle_deg": 1.3255557078142282,
+            "tensor_USE_Nm": [
+              [
+                4.9816221931694667e+20,
+                4.619177797099601e+20,
+                1.0672365233213622e+20
+              ],
+              [
+                4.619177797099601e+20,
+                -3.751242560316875e+20,
+                -1.8095018849043415e+20
+              ],
+              [
+                1.0672365233213622e+20,
+                -1.8095018849043415e+20,
+                -1.2303796328525916e+20
+              ]
+            ]
+          },
+          {
+            "deletion": "site:II.TLY",
+            "removed_records": 3,
+            "retained_records": 93,
+            "retained_sites": 49,
+            "status": "completed",
+            "Mw": 7.810301738191537,
+            "Kagan_from_full_deg": 0.21614711696726255,
+            "full_tensor_shape_angle_deg": 0.3877213751324808,
+            "tensor_USE_Nm": [
+              [
+                4.941014200507891e+20,
+                4.318776481680302e+20,
+                1.0186263234832531e+20
+              ],
+              [
+                4.318776481680302e+20,
+                -3.718283845692615e+20,
+                -1.7861593768971184e+20
+              ],
+              [
+                1.0186263234832531e+20,
+                -1.7861593768971184e+20,
+                -1.222730354815276e+20
+              ]
+            ]
+          },
+          {
+            "deletion": "site:IM.TKL",
+            "removed_records": 3,
+            "retained_records": 93,
+            "retained_sites": 49,
+            "status": "completed",
+            "Mw": 7.812798150298141,
+            "Kagan_from_full_deg": 0.0707624277985148,
+            "full_tensor_shape_angle_deg": 0.12729540049617943,
+            "tensor_USE_Nm": [
+              [
+                4.965691182035458e+20,
+                4.374425070078441e+20,
+                1.0356597194977724e+20
+              ],
+              [
+                4.374425070078441e+20,
+                -3.720564126721388e+20,
+                -1.8046621347341546e+20
+              ],
+              [
+                1.0356597194977724e+20,
+                -1.8046621347341546e+20,
+                -1.2451270553140696e+20
+              ]
+            ]
+          },
+          {
+            "deletion": "site:IU.AFI",
+            "removed_records": 2,
+            "retained_records": 94,
+            "retained_sites": 49,
+            "status": "completed",
+            "Mw": 7.813020980763874,
+            "Kagan_from_full_deg": 0.4205629155547636,
+            "full_tensor_shape_angle_deg": 0.4622429344506955,
+            "tensor_USE_Nm": [
+              [
+                4.953983831139442e+20,
+                4.4034613378306625e+20,
+                9.952698665593672e+19
+              ],
+              [
+                4.4034613378306625e+20,
+                -3.7097535447859895e+20,
+                -1.802858217907513e+20
+              ],
+              [
+                9.952698665593672e+19,
+                -1.802858217907513e+20,
+                -1.2442302863534526e+20
+              ]
+            ]
+          },
+          {
+            "deletion": "site:IU.DAV",
+            "removed_records": 1,
+            "retained_records": 95,
+            "retained_sites": 49,
+            "status": "completed",
+            "Mw": 7.813045618756034,
+            "Kagan_from_full_deg": 0.06448838746404938,
+            "full_tensor_shape_angle_deg": 0.06903533769808055,
+            "tensor_USE_Nm": [
+              [
+                4.960544289816036e+20,
+                4.384285982496503e+20,
+                1.052609973092553e+20
+              ],
+              [
+                4.384285982496503e+20,
+                -3.717407386137297e+20,
+                -1.8025561976057587e+20
+              ],
+              [
+                1.052609973092553e+20,
+                -1.8025561976057587e+20,
+                -1.2431369036787393e+20
+              ]
+            ]
+          },
+          {
+            "deletion": "site:IU.GUMO",
+            "removed_records": 3,
+            "retained_records": 93,
+            "retained_sites": 49,
+            "status": "completed",
+            "Mw": 7.813453804530537,
+            "Kagan_from_full_deg": 1.1410510979801383,
+            "full_tensor_shape_angle_deg": 1.233447369595953,
+            "tensor_USE_Nm": [
+              [
+                4.956281629109982e+20,
+                4.433346011538908e+20,
+                9.106755062754e+19
+              ],
+              [
+                4.433346011538908e+20,
+                -3.7191161952384025e+20,
+                -1.8001311725823512e+20
+              ],
+              [
+                9.106755062754e+19,
+                -1.8001311725823512e+20,
+                -1.2371654338715792e+20
+              ]
+            ]
+          },
+          {
+            "deletion": "site:IU.HNR",
+            "removed_records": 1,
+            "retained_records": 95,
+            "retained_sites": 49,
+            "status": "completed",
+            "Mw": 7.81246973048408,
+            "Kagan_from_full_deg": 0.24271001545033608,
+            "full_tensor_shape_angle_deg": 0.2632730669312332,
+            "tensor_USE_Nm": [
+              [
+                4.958516069782893e+20,
+                4.362351196122637e+20,
+                1.0679823769206912e+20
+              ],
+              [
+                4.362351196122637e+20,
+                -3.716926425043369e+20,
+                -1.8025742233831716e+20
+              ],
+              [
+                1.0679823769206912e+20,
+                -1.8025742233831716e+20,
+                -1.2415896447395239e+20
+              ]
+            ]
+          },
+          {
+            "deletion": "site:IU.JOHN",
+            "removed_records": 2,
+            "retained_records": 94,
+            "retained_sites": 49,
+            "status": "completed",
+            "Mw": 7.811700177191415,
+            "Kagan_from_full_deg": 0.5849113685052303,
+            "full_tensor_shape_angle_deg": 0.7099146166399974,
+            "tensor_USE_Nm": [
+              [
+                4.955376813211508e+20,
+                4.362852802298187e+20,
+                9.613788783529958e+19
+              ],
+              [
+                4.362852802298187e+20,
+                -3.710185459858823e+20,
+                -1.8075661319631038e+20
+              ],
+              [
+                9.613788783529958e+19,
+                -1.8075661319631038e+20,
+                -1.245191353352685e+20
+              ]
+            ]
+          },
+          {
+            "deletion": "site:IU.KEV",
+            "removed_records": 3,
+            "retained_records": 93,
+            "retained_sites": 49,
+            "status": "completed",
+            "Mw": 7.818230137009612,
+            "Kagan_from_full_deg": 0.7145922810881441,
+            "full_tensor_shape_angle_deg": 1.1474624639295545,
+            "tensor_USE_Nm": [
+              [
+                4.9587880385938155e+20,
+                4.5645949216185424e+20,
+                1.0538649775490384e+20
+              ],
+              [
+                4.5645949216185424e+20,
+                -3.7142665893632796e+20,
+                -1.800039604692073e+20
+              ],
+              [
+                1.0538649775490384e+20,
+                -1.800039604692073e+20,
+                -1.244521449230536e+20
+              ]
+            ]
+          },
+          {
+            "deletion": "site:IU.MA2",
+            "removed_records": 3,
+            "retained_records": 93,
+            "retained_sites": 49,
+            "status": "completed",
+            "Mw": 7.815182201103806,
+            "Kagan_from_full_deg": 0.22806577297169392,
+            "full_tensor_shape_angle_deg": 0.4081623637058797,
+            "tensor_USE_Nm": [
+              [
+                4.963897217307985e+20,
+                4.4432235680390624e+20,
+                1.0794718608911181e+20
+              ],
+              [
+                4.4432235680390624e+20,
+                -3.7315315801286935e+20,
+                -1.8065149719946766e+20
+              ],
+              [
+                1.0794718608911181e+20,
+                -1.8065149719946766e+20,
+                -1.2323656371792916e+20
+              ]
+            ]
+          },
+          {
+            "deletion": "site:IU.MIDW",
+            "removed_records": 2,
+            "retained_records": 94,
+            "retained_sites": 49,
+            "status": "completed",
+            "Mw": 7.811548998608753,
+            "Kagan_from_full_deg": 0.17524916127736406,
+            "full_tensor_shape_angle_deg": 0.2019854501299932,
+            "tensor_USE_Nm": [
+              [
+                4.938654859395828e+20,
+                4.353556555962135e+20,
+                1.0586418915176558e+20
+              ],
+              [
+                4.353556555962135e+20,
+                -3.70921598457483e+20,
+                -1.7923761528438928e+20
+              ],
+              [
+                1.0586418915176558e+20,
+                -1.7923761528438928e+20,
+                -1.2294388748209984e+20
+              ]
+            ]
+          },
+          {
+            "deletion": "site:IU.RAR",
+            "removed_records": 2,
+            "retained_records": 94,
+            "retained_sites": 49,
+            "status": "completed",
+            "Mw": 7.810758429795083,
+            "Kagan_from_full_deg": 0.3687456492137492,
+            "full_tensor_shape_angle_deg": 0.559226909951095,
+            "tensor_USE_Nm": [
+              [
+                4.963275713740499e+20,
+                4.303526576817828e+20,
+                1.0477283752066218e+20
+              ],
+              [
+                4.303526576817828e+20,
+                -3.7218410386572594e+20,
+                -1.8028495030246834e+20
+              ],
+              [
+                1.0477283752066218e+20,
+                -1.8028495030246834e+20,
+                -1.2414346750832398e+20
+              ]
+            ]
+          },
+          {
+            "deletion": "site:IU.WAKE",
+            "removed_records": 2,
+            "retained_records": 94,
+            "retained_sites": 49,
+            "status": "completed",
+            "Mw": 7.811528643054762,
+            "Kagan_from_full_deg": 0.35440865167087515,
+            "full_tensor_shape_angle_deg": 0.47861520183609146,
+            "tensor_USE_Nm": [
+              [
+                4.950329938174351e+20,
+                4.3502552288386535e+20,
+                9.922504603799555e+19
+              ],
+              [
+                4.3502552288386535e+20,
+                -3.721561742947734e+20,
+                -1.8079473167112448e+20
+              ],
+              [
+                9.922504603799555e+19,
+                -1.8079473167112448e+20,
+                -1.2287681952266171e+20
+              ]
+            ]
+          },
+          {
+            "deletion": "site:IU.XMAS",
+            "removed_records": 1,
+            "retained_records": 95,
+            "retained_sites": 49,
+            "status": "completed",
+            "Mw": 7.813292678532106,
+            "Kagan_from_full_deg": 0.3069137466121565,
+            "full_tensor_shape_angle_deg": 0.34388710834626074,
+            "tensor_USE_Nm": [
+              [
+                4.9597393126581155e+20,
+                4.3839322947970525e+20,
+                1.0848014278824811e+20
+              ],
+              [
+                4.3839322947970525e+20,
+                -3.7175236123994626e+20,
+                -1.806272893686887e+20
+              ],
+              [
+                1.0848014278824811e+20,
+                -1.806272893686887e+20,
+                -1.242215700258653e+20
+              ]
+            ]
+          },
+          {
+            "deletion": "site:JP.JCJ",
+            "removed_records": 1,
+            "retained_records": 95,
+            "retained_sites": 49,
+            "status": "completed",
+            "Mw": 7.813314854171221,
+            "Kagan_from_full_deg": 0.36152652620965137,
+            "full_tensor_shape_angle_deg": 0.38613005172435594,
+            "tensor_USE_Nm": [
+              [
+                4.972892064523046e+20,
+                4.379713104688075e+20,
+                1.0856480609254203e+20
+              ],
+              [
+                4.379713104688075e+20,
+                -3.7111046378207445e+20,
+                -1.7995728853782164e+20
+              ],
+              [
+                1.0856480609254203e+20,
+                -1.7995728853782164e+20,
+                -1.2617874267023018e+20
+              ]
+            ]
+          },
+          {
+            "deletion": "site:JP.JHJ2",
+            "removed_records": 1,
+            "retained_records": 95,
+            "retained_sites": 49,
+            "status": "completed",
+            "Mw": 7.81335050548226,
+            "Kagan_from_full_deg": 0.4258051257222603,
+            "full_tensor_shape_angle_deg": 0.458151173040595,
+            "tensor_USE_Nm": [
+              [
+                4.9656278671995955e+20,
+                4.381809867031855e+20,
+                1.0969316755523129e+20
+              ],
+              [
+                4.381809867031855e+20,
+                -3.711429431874248e+20,
+                -1.8029569004323488e+20
+              ],
+              [
+                1.0969316755523129e+20,
+                -1.8029569004323488e+20,
+                -1.254198435325348e+20
+              ]
+            ]
+          },
+          {
+            "deletion": "site:JP.JTU",
+            "removed_records": 1,
+            "retained_records": 95,
+            "retained_sites": 49,
+            "status": "completed",
+            "Mw": 7.813807238125241,
+            "Kagan_from_full_deg": 0.630592579238552,
+            "full_tensor_shape_angle_deg": 0.7466102860740266,
+            "tensor_USE_Nm": [
+              [
+                4.954308698428569e+20,
+                4.395367201879877e+20,
+                1.132153012660647e+20
+              ],
+              [
+                4.395367201879877e+20,
+                -3.717259006209861e+20,
+                -1.801930117093299e+20
+              ],
+              [
+                1.132153012660647e+20,
+                -1.801930117093299e+20,
+                -1.2370496922187075e+20
+              ]
+            ]
+          },
+          {
+            "deletion": "site:KS.NAWB",
+            "removed_records": 2,
+            "retained_records": 94,
+            "retained_sites": 49,
+            "status": "completed",
+            "Mw": 7.813845925998913,
+            "Kagan_from_full_deg": 0.4383662803076993,
+            "full_tensor_shape_angle_deg": 0.5135742857733837,
+            "tensor_USE_Nm": [
+              [
+                4.994564762254162e+20,
+                4.385822856409907e+20,
+                1.0081341076201975e+20
+              ],
+              [
+                4.385822856409907e+20,
+                -3.712407542763586e+20,
+                -1.8354449063699766e+20
+              ],
+              [
+                1.0081341076201975e+20,
+                -1.8354449063699766e+20,
+                -1.2821572194905758e+20
+              ]
+            ]
+          },
+          {
+            "deletion": "site:MM.TMU",
+            "removed_records": 1,
+            "retained_records": 95,
+            "retained_sites": 49,
+            "status": "completed",
+            "Mw": 7.813114325085099,
+            "Kagan_from_full_deg": 0.019605315708108598,
+            "full_tensor_shape_angle_deg": 0.019121247104520525,
+            "tensor_USE_Nm": [
+              [
+                4.9613558210468925e+20,
+                4.3866174228820866e+20,
+                1.0469101088075122e+20
+              ],
+              [
+                4.3866174228820866e+20,
+                -3.718174194894824e+20,
+                -1.804016543103843e+20
+              ],
+              [
+                1.0469101088075122e+20,
+                -1.804016543103843e+20,
+                -1.2431816261520685e+20
+              ]
+            ]
+          },
+          {
+            "deletion": "site:N4.P38B",
+            "removed_records": 1,
+            "retained_records": 95,
+            "retained_sites": 49,
+            "status": "completed",
+            "Mw": 7.812856603274337,
+            "Kagan_from_full_deg": 0.4320430470899494,
+            "full_tensor_shape_angle_deg": 0.4668292624795586,
+            "tensor_USE_Nm": [
+              [
+                4.9553109539770545e+20,
+                4.3943243093554574e+20,
+                9.920265331561672e+19
+              ],
+              [
+                4.3943243093554574e+20,
+                -3.72040932980527e+20,
+                -1.8036350008133734e+20
+              ],
+              [
+                9.920265331561672e+19,
+                -1.8036350008133734e+20,
+                -1.2349016241717844e+20
+              ]
+            ]
+          },
+          {
+            "deletion": "site:PS.PATS",
+            "removed_records": 1,
+            "retained_records": 95,
+            "retained_sites": 49,
+            "status": "completed",
+            "Mw": 7.81318042636814,
+            "Kagan_from_full_deg": 0.3778949491955651,
+            "full_tensor_shape_angle_deg": 0.4216370935406368,
+            "tensor_USE_Nm": [
+              [
+                4.942781954583982e+20,
+                4.4063451082901776e+20,
+                1.0068531158723646e+20
+              ],
+              [
+                4.4063451082901776e+20,
+                -3.713556494586871e+20,
+                -1.819223784066224e+20
+              ],
+              [
+                1.0068531158723646e+20,
+                -1.819223784066224e+20,
+                -1.2292254599971108e+20
+              ]
+            ]
+          },
+          {
+            "deletion": "site:PT.KEKH",
+            "removed_records": 1,
+            "retained_records": 95,
+            "retained_sites": 49,
+            "status": "completed",
+            "Mw": 7.810956177740293,
+            "Kagan_from_full_deg": 0.26140037341170635,
+            "full_tensor_shape_angle_deg": 0.33589599357542255,
+            "tensor_USE_Nm": [
+              [
+                4.9478255325223675e+20,
+                4.326464405023447e+20,
+                1.048563093541178e+20
+              ],
+              [
+                4.326464405023447e+20,
+                -3.703786480199919e+20,
+                -1.8026482498322422e+20
+              ],
+              [
+                1.048563093541178e+20,
+                -1.8026482498322422e+20,
+                -1.2440390523224482e+20
+              ]
+            ]
+          },
+          {
+            "deletion": "site:PT.KHLU",
+            "removed_records": 1,
+            "retained_records": 95,
+            "retained_sites": 49,
+            "status": "completed",
+            "Mw": 7.810233322593964,
+            "Kagan_from_full_deg": 0.32817355866073245,
+            "full_tensor_shape_angle_deg": 0.49064396366846186,
+            "tensor_USE_Nm": [
+              [
+                4.949869975176016e+20,
+                4.3017639257357084e+20,
+                1.040835980511234e+20
+              ],
+              [
+                4.3017639257357084e+20,
+                -3.70648940749788e+20,
+                -1.8015583164768502e+20
+              ],
+              [
+                1.040835980511234e+20,
+                -1.8015583164768502e+20,
+                -1.2433805676781358e+20
+              ]
+            ]
+          },
+          {
+            "deletion": "site:RU.MAK",
+            "removed_records": 1,
+            "retained_records": 95,
+            "retained_sites": 49,
+            "status": "completed",
+            "Mw": 7.81395664425859,
+            "Kagan_from_full_deg": 0.10593330406438822,
+            "full_tensor_shape_angle_deg": 0.2021346644915854,
+            "tensor_USE_Nm": [
+              [
+                4.959757609894431e+20,
+                4.415009126722938e+20,
+                1.0564848247567778e+20
+              ],
+              [
+                4.415009126722938e+20,
+                -3.718160262562864e+20,
+                -1.802424685484231e+20
+              ],
+              [
+                1.0564848247567778e+20,
+                -1.802424685484231e+20,
+                -1.2415973473315673e+20
+              ]
+            ]
+          },
+          {
+            "deletion": "site:TD.TD006",
+            "removed_records": 3,
+            "retained_records": 93,
+            "retained_sites": 49,
+            "status": "completed",
+            "Mw": 7.813338033326368,
+            "Kagan_from_full_deg": 0.8708968673724238,
+            "full_tensor_shape_angle_deg": 1.0502114180046054,
+            "tensor_USE_Nm": [
+              [
+                4.989055852183703e+20,
+                4.3975037758706444e+20,
+                9.277929334500488e+19
+              ],
+              [
+                4.3975037758706444e+20,
+                -3.721379340791532e+20,
+                -1.811349815688537e+20
+              ],
+              [
+                9.277929334500488e+19,
+                -1.811349815688537e+20,
+                -1.267676511392171e+20
+              ]
+            ]
+          },
+          {
+            "deletion": "site:TX.APMT",
+            "removed_records": 3,
+            "retained_records": 93,
+            "retained_sites": 49,
+            "status": "completed",
+            "Mw": 7.8139367542662495,
+            "Kagan_from_full_deg": 0.815357969316179,
+            "full_tensor_shape_angle_deg": 0.8613038949124205,
+            "tensor_USE_Nm": [
+              [
+                4.953137310544943e+20,
+                4.4380380140464505e+20,
+                9.586630483396346e+19
+              ],
+              [
+                4.4380380140464505e+20,
+                -3.724099880834876e+20,
+                -1.8061527735898574e+20
+              ],
+              [
+                9.586630483396346e+19,
+                -1.8061527735898574e+20,
+                -1.2290374297100671e+20
+              ]
+            ]
+          },
+          {
+            "deletion": "site:UO.ALSE",
+            "removed_records": 2,
+            "retained_records": 94,
+            "retained_sites": 49,
+            "status": "completed",
+            "Mw": 7.8115976623988495,
+            "Kagan_from_full_deg": 1.1105168405553993,
+            "full_tensor_shape_angle_deg": 1.2135522267747316,
+            "tensor_USE_Nm": [
+              [
+                4.960238947987512e+20,
+                4.305815418549191e+20,
+                1.1630172594657598e+20
+              ],
+              [
+                4.305815418549191e+20,
+                -3.7293969306436344e+20,
+                -1.7958329693115197e+20
+              ],
+              [
+                1.1630172594657598e+20,
+                -1.7958329693115197e+20,
+                -1.2308420173438771e+20
+              ]
+            ]
+          },
+          {
+            "deletion": "site:US.AGMN",
+            "removed_records": 2,
+            "retained_records": 94,
+            "retained_sites": 49,
+            "status": "completed",
+            "Mw": 7.812688282523387,
+            "Kagan_from_full_deg": 0.3069792323370145,
+            "full_tensor_shape_angle_deg": 0.3860932161893408,
+            "tensor_USE_Nm": [
+              [
+                4.959558682355484e+20,
+                4.391824939709266e+20,
+                1.0035971911882501e+20
+              ],
+              [
+                4.391824939709266e+20,
+                -3.704086478875318e+20,
+                -1.793134837806205e+20
+              ],
+              [
+                1.0035971911882501e+20,
+                -1.793134837806205e+20,
+                -1.2554722034801657e+20
+              ]
+            ]
+          },
+          {
+            "deletion": "site:UU.MTPU",
+            "removed_records": 2,
+            "retained_records": 94,
+            "retained_sites": 49,
+            "status": "completed",
+            "Mw": 7.812774462383441,
+            "Kagan_from_full_deg": 0.5396065491097114,
+            "full_tensor_shape_angle_deg": 0.6062311415782492,
+            "tensor_USE_Nm": [
+              [
+                4.965219336846201e+20,
+                4.386150970349392e+20,
+                9.760571666063734e+19
+              ],
+              [
+                4.386150970349392e+20,
+                -3.732573966871426e+20,
+                -1.7999772982489668e+20
+              ],
+              [
+                9.760571666063734e+19,
+                -1.7999772982489668e+20,
+                -1.2326453699747755e+20
+              ]
+            ]
+          },
+          {
+            "deletion": "site:UW.EPH2",
+            "removed_records": 2,
+            "retained_records": 94,
+            "retained_sites": 49,
+            "status": "completed",
+            "Mw": 7.818078977259763,
+            "Kagan_from_full_deg": 0.6550418462256636,
+            "full_tensor_shape_angle_deg": 0.8997515116080613,
+            "tensor_USE_Nm": [
+              [
+                4.982784433667388e+20,
+                4.539486253539833e+20,
+                1.0278121698321955e+20
+              ],
+              [
+                4.539486253539833e+20,
+                -3.732431758096005e+20,
+                -1.8115335330643968e+20
+              ],
+              [
+                1.0278121698321955e+20,
+                -1.8115335330643968e+20,
+                -1.2503526755713832e+20
+              ]
+            ]
+          },
+          {
+            "deletion": "azimuth90:0",
+            "removed_records": 28,
+            "retained_records": 68,
+            "retained_sites": 34,
+            "status": "completed",
+            "Mw": 7.8165480632016475,
+            "Kagan_from_full_deg": 0.4558630035840322,
+            "full_tensor_shape_angle_deg": 0.8832752250505012,
+            "tensor_USE_Nm": [
+              [
+                5.0862535838970715e+20,
+                4.42607353305997e+20,
+                1.0166184987695312e+20
+              ],
+              [
+                4.42607353305997e+20,
+                -3.782255653974041e+20,
+                -1.7522032058451087e+20
+              ],
+              [
+                1.0166184987695312e+20,
+                -1.7522032058451087e+20,
+                -1.3039979299230307e+20
+              ]
+            ]
+          },
+          {
+            "deletion": "azimuth90:1",
+            "removed_records": 17,
+            "retained_records": 79,
+            "retained_sites": 42,
+            "status": "completed",
+            "Mw": 7.802034763454963,
+            "Kagan_from_full_deg": 1.6344932659043727,
+            "full_tensor_shape_angle_deg": 3.2245328128313364,
+            "tensor_USE_Nm": [
+              [
+                4.9892335711765915e+20,
+                3.982725213872243e+20,
+                8.851549445197275e+19
+              ],
+              [
+                3.982725213872243e+20,
+                -3.792291761391446e+20,
+                -1.83720848820576e+20
+              ],
+              [
+                8.851549445197275e+19,
+                -1.83720848820576e+20,
+                -1.1969418097851451e+20
+              ]
+            ]
+          },
+          {
+            "deletion": "azimuth90:2",
+            "removed_records": 22,
+            "retained_records": 74,
+            "retained_sites": 36,
+            "status": "completed",
+            "Mw": 7.799543480012456,
+            "Kagan_from_full_deg": 1.591274303061921,
+            "full_tensor_shape_angle_deg": 2.1625237914982494,
+            "tensor_USE_Nm": [
+              [
+                4.827736320449229e+20,
+                4.080413190587961e+20,
+                8.567894912757924e+19
+              ],
+              [
+                4.080413190587961e+20,
+                -3.5836266071935274e+20,
+                -1.858197306171813e+20
+              ],
+              [
+                8.567894912757924e+19,
+                -1.858197306171813e+20,
+                -1.2441097132557015e+20
+              ]
+            ]
+          },
+          {
+            "deletion": "azimuth90:3",
+            "removed_records": 29,
+            "retained_records": 67,
+            "retained_sites": 38,
+            "status": "completed",
+            "Mw": 7.853809635985169,
+            "Kagan_from_full_deg": 6.0472030728390775,
+            "full_tensor_shape_angle_deg": 9.749314738205754,
+            "tensor_USE_Nm": [
+              [
+                4.914118341378365e+20,
+                5.535326263938307e+20,
+                2.10063330201956e+20
+              ],
+              [
+                5.535326263938307e+20,
+                -3.7234274403701175e+20,
+                -1.7222168113947538e+20
+              ],
+              [
+                2.10063330201956e+20,
+                -1.7222168113947538e+20,
+                -1.1906909010082474e+20
+              ]
+            ]
+          }
+        ],
+        "limitation": "Deletion refits hold source fixed; independently source-researched hash folds are separate and not formal confidence intervals."
+      },
+      "exports": {
+        "<project>/handoff/three_layer_rupture_campaign_20261202/fm_t_weight_gate_runs_20261204/search/us7000asvb/w0.25_cap0.25/legacy/selected/training/records.json": "c133746e561ffb9680fea33d392a5c0e2ea6f8ba7018c1fa4dc9a9ba9cd6c551",
+        "<project>/handoff/three_layer_rupture_campaign_20261202/fm_t_weight_gate_runs_20261204/search/us7000asvb/w0.25_cap0.25/legacy/selected/training/observations.npz": "6e097269ee1edd0fe846c54a01553ad56c6f6a36fc01258c1909b8a1b99519bd",
+        "<project>/handoff/three_layer_rupture_campaign_20261202/fm_t_weight_gate_runs_20261204/search/us7000asvb/w0.25_cap0.25/legacy/selected/training/designs.npz": "1d52b0c11eeaa5921c45e093794da3b502f2f703933e01487182c52646cc8fdf",
+        "<project>/handoff/three_layer_rupture_campaign_20261202/fm_t_weight_gate_runs_20261204/search/us7000asvb/w0.25_cap0.25/legacy/selected/training/predictions.npz": "962a8d5784981f27841e077a605bc14c92414538275ee87043c1507af9e8996b",
+        "<project>/handoff/three_layer_rupture_campaign_20261202/fm_t_weight_gate_runs_20261204/search/us7000asvb/w0.25_cap0.25/legacy/selected/primary_seen_audit/records.json": "d6e504d651b91f42cfa80a41054abcda4d77c22d81294854a574d803587a5a78",
+        "<project>/handoff/three_layer_rupture_campaign_20261202/fm_t_weight_gate_runs_20261204/search/us7000asvb/w0.25_cap0.25/legacy/selected/primary_seen_audit/observations.npz": "2609f8ed4985324ba84087cd0c014d5d14c7a07feb399ceba451a36126a685d9",
+        "<project>/handoff/three_layer_rupture_campaign_20261202/fm_t_weight_gate_runs_20261204/search/us7000asvb/w0.25_cap0.25/legacy/selected/primary_seen_audit/designs.npz": "d3ac6c1cf87ff0c30b5f2efa19e3716f51a8f0e78ebe7dc3031d068fffaf0f6a",
+        "<project>/handoff/three_layer_rupture_campaign_20261202/fm_t_weight_gate_runs_20261204/search/us7000asvb/w0.25_cap0.25/legacy/selected/primary_seen_audit/predictions.npz": "739e8b1fc146ac1bb8fcca287cd406e3757e78110387107d8376ee11545e0847",
+        "<project>/handoff/three_layer_rupture_campaign_20261202/fm_t_weight_gate_runs_20261204/search/us7000asvb/w0.25_cap0.25/legacy/selected/additional_seen_audit/records.json": "64f69002574c40cd4920e23062856fc04a4b37485709e9b7f5fca453b4a852ee",
+        "<project>/handoff/three_layer_rupture_campaign_20261202/fm_t_weight_gate_runs_20261204/search/us7000asvb/w0.25_cap0.25/legacy/selected/additional_seen_audit/observations.npz": "e29771afc3c9ae45df5d213acc57b9917b68231e1fe8a79700996ac3fd856e99",
+        "<project>/handoff/three_layer_rupture_campaign_20261202/fm_t_weight_gate_runs_20261204/search/us7000asvb/w0.25_cap0.25/legacy/selected/additional_seen_audit/designs.npz": "ac73f29fc2a22ee6b09eb041ca57995a3e5e183047e36399fc610b28a651825c",
+        "<project>/handoff/three_layer_rupture_campaign_20261202/fm_t_weight_gate_runs_20261204/search/us7000asvb/w0.25_cap0.25/legacy/selected/additional_seen_audit/predictions.npz": "99d8d8379bfc4cd7b168a8d93b84100b5d0d8783a16b5416ac73be6d257a429d"
+      },
+      "unresolved_nodes": 0,
+      "primary_seen_audit": {
+        "records": 11,
+        "stations": 6,
+        "residual_square": 2.2728781832164754e-05,
+        "pooled_nrmse": 0.931924121561266,
+        "equal_record_rms_nrmse": 0.7533612298581098,
+        "median_cc": 0.6929683685863791,
+        "mean_normalized_L1": 0.6804260789509506,
+        "per_record": [
+          {
+            "index": 0,
+            "nslc_id": "AZ.LVA2..Z",
+            "station": "AZ.LVA2",
+            "observed_square": 3.991829392114186e-07,
+            "residual_square": 1.1757636562336628e-07,
+            "nrmse": 0.5427177553787685,
+            "cc": 0.8390226567637278,
+            "normalized_L1": 0.5001707429388705,
+            "amplitude_ratio": 0.9238090597165761
+          },
+          {
+            "index": 1,
+            "nslc_id": "CN.KUKN..Z",
+            "station": "CN.KUKN",
+            "observed_square": 4.423867081837211e-07,
+            "residual_square": 2.3620257305170977e-07,
+            "nrmse": 0.7307036508199388,
+            "cc": 0.6929683685863791,
+            "normalized_L1": 0.6554268234512001,
+            "amplitude_ratio": 0.6977443674397279
+          },
+          {
+            "index": 2,
+            "nslc_id": "CN.KUKN..R",
+            "station": "CN.KUKN",
+            "observed_square": 3.131822026137331e-07,
+            "residual_square": 1.5116958301174815e-07,
+            "nrmse": 0.6947581826459656,
+            "cc": 0.8755009318394239,
+            "normalized_L1": 0.673331363732151,
+            "amplitude_ratio": 1.3097047656676246
+          },
+          {
+            "index": 3,
+            "nslc_id": "CN.PMAQ..Z",
+            "station": "CN.PMAQ",
+            "observed_square": 5.914855852563633e-08,
+            "residual_square": 5.5335360585310225e-09,
+            "nrmse": 0.3058646520001682,
+            "cc": 0.9505998156939968,
+            "normalized_L1": 0.2860787742412601,
+            "amplitude_ratio": 0.9457239221810491
+          },
+          {
+            "index": 4,
+            "nslc_id": "CN.PMAQ..R",
+            "station": "CN.PMAQ",
+            "observed_square": 1.4346919411372938e-06,
+            "residual_square": 1.6300744264068224e-06,
+            "nrmse": 1.065919451638808,
+            "cc": -0.0810219283229152,
+            "normalized_L1": 1.0635292320357133,
+            "amplitude_ratio": 0.28556341102457944
+          },
+          {
+            "index": 5,
+            "nslc_id": "II.ARTI.00.Z",
+            "station": "II.ARTI",
+            "observed_square": 6.129597457286258e-07,
+            "residual_square": 4.1515489309530514e-08,
+            "nrmse": 0.26024902026765745,
+            "cc": 0.9707639390904104,
+            "normalized_L1": 0.25343991098966817,
+            "amplitude_ratio": 0.8698100755052732
+          },
+          {
+            "index": 6,
+            "nslc_id": "II.ARTI.00.R",
+            "station": "II.ARTI",
+            "observed_square": 8.411196664282584e-06,
+            "residual_square": 8.502481593871223e-06,
+            "nrmse": 1.0054117502043298,
+            "cc": 0.23480895247081268,
+            "normalized_L1": 1.0074657249089696,
+            "amplitude_ratio": 0.4954733110280078
+          },
+          {
+            "index": 7,
+            "nslc_id": "IU.FUNA.00.Z",
+            "station": "IU.FUNA",
+            "observed_square": 1.7958146950269127e-07,
+            "residual_square": 1.8090596971494863e-08,
+            "nrmse": 0.31739179002644535,
+            "cc": 0.9518101559808992,
+            "normalized_L1": 0.31230637866405453,
+            "amplitude_ratio": 0.8699732618163836
+          },
+          {
+            "index": 8,
+            "nslc_id": "IU.FUNA.00.R",
+            "station": "IU.FUNA",
+            "observed_square": 9.164512362470455e-06,
+            "residual_square": 7.175983434343957e-06,
+            "nrmse": 0.8848833694829062,
+            "cc": 0.5063619840560758,
+            "normalized_L1": 0.9217331494446157,
+            "amplitude_ratio": 0.3077810869853812
+          },
+          {
+            "index": 9,
+            "nslc_id": "TX.EF03.00.Z",
+            "station": "TX.EF03",
+            "observed_square": 3.989852877274755e-06,
+            "residual_square": 3.988619019465246e-06,
+            "nrmse": 0.9998453635692186,
+            "cc": 0.11405992987677431,
+            "normalized_L1": 1.0054616069287736,
+            "amplitude_ratio": 0.1815681568407782
+          },
+          {
+            "index": 10,
+            "nslc_id": "TX.EF03.00.R",
+            "station": "TX.EF03",
+            "observed_square": 1.1639873524935772e-06,
+            "residual_square": 8.615352140511246e-07,
+            "nrmse": 0.8603246885735845,
+            "cc": 0.5213922232083377,
+            "normalized_L1": 0.8057431611251817,
+            "amplitude_ratio": 0.42846298925912457
+          }
+        ],
+        "equal_site_mean_normalized_L1": 0.6654048009499441,
+        "equal_site_rms_nrmse": 0.7381072150660053
+      },
+      "additional_seen_audit": {
+        "records": 22,
+        "stations": 11,
+        "residual_square": 2.135142488405228,
+        "pooled_nrmse": 1.0002053667946305,
+        "equal_record_rms_nrmse": 0.889073583574075,
+        "median_cc": 0.4541029064822807,
+        "mean_normalized_L1": 0.8648147510178287,
+        "per_record": [
+          {
+            "index": 0,
+            "nslc_id": "AZ.LVA2..R",
+            "station": "AZ.LVA2",
+            "observed_square": 7.17751543895986e-05,
+            "residual_square": 7.182027930459372e-05,
+            "nrmse": 1.00031429974006,
+            "cc": 0.02252083461252487,
+            "normalized_L1": 0.995134966274543,
+            "amplitude_ratio": 0.05920510549162437
+          },
+          {
+            "index": 1,
+            "nslc_id": "MI.DPS..Z",
+            "station": "MI.DPS",
+            "observed_square": 1.859728112481729e-06,
+            "residual_square": 1.5977236763406145e-06,
+            "nrmse": 0.9268855410299606,
+            "cc": 0.48804463561925854,
+            "normalized_L1": 0.9615738292552474,
+            "amplitude_ratio": 0.17146027830508848
+          },
+          {
+            "index": 2,
+            "nslc_id": "MI.DPS..R",
+            "station": "MI.DPS",
+            "observed_square": 9.035188752304191e-07,
+            "residual_square": 9.682136944040172e-07,
+            "nrmse": 1.0351826765994443,
+            "cc": 0.1288437343876967,
+            "normalized_L1": 1.0790234532687928,
+            "amplitude_ratio": 0.42145297308122803
+          },
+          {
+            "index": 3,
+            "nslc_id": "PB.B027..Z",
+            "station": "PB.B027",
+            "observed_square": 1.9853826201961862,
+            "residual_square": 1.985171289594057,
+            "nrmse": 0.9999467769527247,
+            "cc": 0.11876888830140035,
+            "normalized_L1": 0.9999237559443592,
+            "amplitude_ratio": 0.0004359741087281322
+          },
+          {
+            "index": 4,
+            "nslc_id": "PB.B027..R",
+            "station": "PB.B027",
+            "observed_square": 0.04449550919450967,
+            "residual_square": 0.044407332091483245,
+            "nrmse": 0.9990086546566294,
+            "cc": 0.16779951951581593,
+            "normalized_L1": 1.0000457522907364,
+            "amplitude_ratio": 0.003363187208133968
+          },
+          {
+            "index": 5,
+            "nslc_id": "PE.PADC..Z",
+            "station": "PE.PADC",
+            "observed_square": 5.053255977333332e-08,
+            "residual_square": 1.206743062041062e-08,
+            "nrmse": 0.48867683913719456,
+            "cc": 0.8788066416102833,
+            "normalized_L1": 0.43943979981263165,
+            "amplitude_ratio": 1.0164615737158298
+          },
+          {
+            "index": 6,
+            "nslc_id": "PE.PADC..R",
+            "station": "PE.PADC",
+            "observed_square": 5.937857144207725e-07,
+            "residual_square": 4.848255046536026e-07,
+            "nrmse": 0.9036034005303923,
+            "cc": 0.42016117734530284,
+            "normalized_L1": 0.8745608577836897,
+            "amplitude_ratio": 0.4489615476651795
+          },
+          {
+            "index": 7,
+            "nslc_id": "RU.R25.00.Z",
+            "station": "RU.R25",
+            "observed_square": 5.139196622241601e-07,
+            "residual_square": 2.5103338689531927e-07,
+            "nrmse": 0.6989049652614536,
+            "cc": 0.7198756352497894,
+            "normalized_L1": 0.7117875019985924,
+            "amplitude_ratio": 0.6408556877478532
+          },
+          {
+            "index": 8,
+            "nslc_id": "RU.R25.00.R",
+            "station": "RU.R25",
+            "observed_square": 1.5886611866353533e-05,
+            "residual_square": 1.071608395707856e-05,
+            "nrmse": 0.8213011125833208,
+            "cc": 0.647984365255301,
+            "normalized_L1": 0.8299146691535806,
+            "amplitude_ratio": 0.3444076382919123
+          },
+          {
+            "index": 9,
+            "nslc_id": "TA.A36M..Z",
+            "station": "TA.A36M",
+            "observed_square": 5.662616918014715e-07,
+            "residual_square": 3.1948074217148954e-07,
+            "nrmse": 0.7511276535063628,
+            "cc": 0.6850887078280045,
+            "normalized_L1": 0.6475560180551178,
+            "amplitude_ratio": 0.8964123594238202
+          },
+          {
+            "index": 10,
+            "nslc_id": "TA.A36M..R",
+            "station": "TA.A36M",
+            "observed_square": 1.8620120778044818e-06,
+            "residual_square": 1.0056462847787283e-06,
+            "nrmse": 0.7349053007992712,
+            "cc": 0.6979902439163482,
+            "normalized_L1": 0.8785600096063141,
+            "amplitude_ratio": 0.634724832313658
+          },
+          {
+            "index": 11,
+            "nslc_id": "AZ.LVA2..T",
+            "station": "AZ.LVA2",
+            "observed_square": 2.8625224070383145e-06,
+            "residual_square": 4.560475817830777e-06,
+            "nrmse": 1.2622071359474618,
+            "cc": 0.30487636067140905,
+            "normalized_L1": 1.2857475387254362,
+            "amplitude_ratio": 1.147059278050858
+          },
+          {
+            "index": 12,
+            "nslc_id": "CN.KUKN..T",
+            "station": "CN.KUKN",
+            "observed_square": 5.785441361222707e-06,
+            "residual_square": 3.2688885595168637e-07,
+            "nrmse": 0.2377014382682418,
+            "cc": 0.9739592726704414,
+            "normalized_L1": 0.2655228866187645,
+            "amplitude_ratio": 0.8922463982719494
+          },
+          {
+            "index": 13,
+            "nslc_id": "CN.PMAQ..T",
+            "station": "CN.PMAQ",
+            "observed_square": 6.622095222113964e-07,
+            "residual_square": 2.888083800363986e-07,
+            "nrmse": 0.6604001824507053,
+            "cc": 0.8300605537970727,
+            "normalized_L1": 0.7200157186561256,
+            "amplitude_ratio": 0.46767068003695766
+          },
+          {
+            "index": 14,
+            "nslc_id": "II.ARTI.00.T",
+            "station": "II.ARTI",
+            "observed_square": 2.0004936886796945e-06,
+            "residual_square": 2.2300798802358884e-06,
+            "nrmse": 1.0558242120471628,
+            "cc": -0.509307651822214,
+            "normalized_L1": 1.0562985458219154,
+            "amplitude_ratio": 0.1024355302380887
+          },
+          {
+            "index": 15,
+            "nslc_id": "IU.FUNA.00.T",
+            "station": "IU.FUNA",
+            "observed_square": 3.6790896693705404e-05,
+            "residual_square": 3.844550138007238e-05,
+            "nrmse": 1.0222393110234647,
+            "cc": -0.14746253533354844,
+            "normalized_L1": 1.0056048495926926,
+            "amplitude_ratio": 0.10905530611194321
+          },
+          {
+            "index": 16,
+            "nslc_id": "MI.DPS..T",
+            "station": "MI.DPS",
+            "observed_square": 1.687603724344014e-06,
+            "residual_square": 1.319419885590342e-06,
+            "nrmse": 0.8842117362464015,
+            "cc": 0.6839886828625886,
+            "normalized_L1": 0.8694913150749934,
+            "amplitude_ratio": 0.17861490362228236
+          },
+          {
+            "index": 17,
+            "nslc_id": "PB.B027..T",
+            "station": "PB.B027",
+            "observed_square": 0.104087537178996,
+            "residual_square": 0.10528598319450452,
+            "nrmse": 1.005740437761542,
+            "cc": -0.6807871339401985,
+            "normalized_L1": 1.0044266028658526,
+            "amplitude_ratio": 0.008224054573463143
+          },
+          {
+            "index": 18,
+            "nslc_id": "PE.PADC..T",
+            "station": "PE.PADC",
+            "observed_square": 1.9302160180860154e-06,
+            "residual_square": 1.4428167907403285e-06,
+            "nrmse": 0.8645749260823286,
+            "cc": 0.6884236382473258,
+            "normalized_L1": 0.8715793244742849,
+            "amplitude_ratio": 0.21976772244409776
+          },
+          {
+            "index": 19,
+            "nslc_id": "RU.R25.00.T",
+            "station": "RU.R25",
+            "observed_square": 0.00013316640550770138,
+            "residual_square": 0.00013169076998872177,
+            "nrmse": 0.9944439956471703,
+            "cc": 0.3159502836651754,
+            "normalized_L1": 0.993960685417193,
+            "amplitude_ratio": 0.018405413587198195
+          },
+          {
+            "index": 20,
+            "nslc_id": "TA.A36M..T",
+            "station": "TA.A36M",
+            "observed_square": 1.929062809460926e-05,
+            "residual_square": 8.638129255119394e-06,
+            "nrmse": 0.6691703118321195,
+            "cc": 0.96008036749763,
+            "normalized_L1": 0.6210930779518349,
+            "amplitude_ratio": 0.663966927404963
+          },
+          {
+            "index": 21,
+            "nslc_id": "TX.EF03.00.T",
+            "station": "TX.EF03",
+            "observed_square": 1.929234004033762e-06,
+            "residual_square": 1.7652809667873333e-06,
+            "nrmse": 0.9565649537527408,
+            "cc": 0.39299240399903695,
+            "normalized_L1": 0.9146633637495358,
+            "amplitude_ratio": 0.6918808138875318
+          }
+        ],
+        "equal_site_mean_normalized_L1": 0.8512295910233422,
+        "equal_site_rms_nrmse": 0.8845750205918077
+      },
+      "boundary_flags": []
+    }
+  },
+  "folds": [
+    {
+      "scheme": "legacy:fold0",
+      "mode": "legacy",
+      "fold": "0",
+      "selected": {
+        "source_parameters": {
+          "north_shift": 0.0,
+          "east_shift": -25000.0,
+          "depth": 20000.0,
+          "duration": 60.0,
+          "time_shift": 40.0
+        },
+        "coefficients": [
+          -361.17675248664796,
+          -130.1561702129065,
+          176.52724730453227,
+          533.3013584686256,
+          -182.7567663664904
+        ],
+        "training_objective": 0.4057660663056731,
+        "M0_Nm": 7.371369626419655e+20,
+        "Mw": 7.845032125866501,
+        "tensor_USE_Nm": [
+          [
+            4.913329226995545e+20,
+            5.333013584686256e+20,
+            1.827567663664904e+20
+          ],
+          [
+            5.333013584686256e+20,
+            -3.61176752486648e+20,
+            -1.7652724730453226e+20
+          ],
+          [
+            1.827567663664904e+20,
+            -1.7652724730453226e+20,
+            -1.3015617021290648e+20
+          ]
+        ],
+        "design_rank": 5,
+        "design_condition": 8.308027578263236,
+        "fit_converged": true,
+        "algorithm": "historical_six_IRLS_not_a_convex_optimum_certificate",
+        "status": "completed"
+      },
+      "training_sites": [
+        "AU.MANU",
+        "CN.DRLN",
+        "CN.RES",
+        "CN.SJNN",
+        "DK.NOR",
+        "DK.SOEG",
+        "DK.TULEG",
+        "G.IVI",
+        "G.PPTF",
+        "G.WUS",
+        "GB.CCA1",
+        "GB.LINV",
+        "HV.MLOD",
+        "IC.BJT",
+        "IC.ENH",
+        "II.ALE",
+        "II.OBN",
+        "II.TLY",
+        "IU.AFI",
+        "IU.DAV",
+        "IU.GUMO",
+        "IU.HNR",
+        "IU.JOHN",
+        "IU.KEV",
+        "IU.MA2",
+        "IU.RAR",
+        "IU.WAKE",
+        "JP.JCJ",
+        "JP.JHJ2",
+        "JP.JTU",
+        "N4.P38B",
+        "PS.PATS",
+        "PT.KEKH",
+        "PT.KHLU",
+        "RU.MAK",
+        "TD.TD006",
+        "TX.APMT",
+        "UO.ALSE",
+        "UU.MTPU",
+        "UW.EPH2"
+      ],
+      "validation_sites": [
+        "CM.URI",
+        "CN.KGNO",
+        "IC.WMQ",
+        "II.MSVF",
+        "IM.TKL",
+        "IU.MIDW",
+        "IU.XMAS",
+        "KS.NAWB",
+        "MM.TMU",
+        "US.AGMN"
+      ],
+      "metrics": {
+        "records": 18,
+        "stations": 10,
+        "residual_square": 2.392243333738973e-05,
+        "pooled_nrmse": 0.8845467855596071,
+        "equal_record_rms_nrmse": 1.3344539781420084,
+        "median_cc": 0.9194641199268498,
+        "mean_normalized_L1": 0.7787776930374523,
+        "per_record": [
+          {
+            "index": 0,
+            "nslc_id": "CM.URI.00.Z",
+            "station": "CM.URI",
+            "observed_square": 5.6721716299537815e-08,
+            "residual_square": 8.345342067699075e-09,
+            "nrmse": 0.3835724351166816,
+            "cc": 0.9249197199392934,
+            "normalized_L1": 0.4293595317822064,
+            "amplitude_ratio": 0.8975486708325511
+          },
+          {
+            "index": 1,
+            "nslc_id": "IC.WMQ.00.Z",
+            "station": "IC.WMQ",
+            "observed_square": 4.966280452895284e-07,
+            "residual_square": 3.801956763451566e-08,
+            "nrmse": 0.2766864978169448,
+            "cc": 0.9675639294370092,
+            "normalized_L1": 0.27766337938923813,
+            "amplitude_ratio": 0.8537436059458422
+          },
+          {
+            "index": 2,
+            "nslc_id": "IC.WMQ.00.R",
+            "station": "IC.WMQ",
+            "observed_square": 2.160426127932023e-06,
+            "residual_square": 5.978966746127527e-08,
+            "nrmse": 0.16635787282177292,
+            "cc": 0.9873680758341304,
+            "normalized_L1": 0.19054642694424248,
+            "amplitude_ratio": 0.9392346175301653
+          },
+          {
+            "index": 3,
+            "nslc_id": "II.MSVF.00.R",
+            "station": "II.MSVF",
+            "observed_square": 1.0174513047566068e-06,
+            "residual_square": 2.7616452759609842e-08,
+            "nrmse": 0.1647506476629011,
+            "cc": 0.9935173038999994,
+            "normalized_L1": 0.21516938515909503,
+            "amplitude_ratio": 0.8743146489964629
+          },
+          {
+            "index": 4,
+            "nslc_id": "IM.TKL..Z",
+            "station": "IM.TKL",
+            "observed_square": 8.393986688103808e-08,
+            "residual_square": 4.039093202279336e-09,
+            "nrmse": 0.2193601827502453,
+            "cc": 0.9767455053356937,
+            "normalized_L1": 0.2235339647544067,
+            "amplitude_ratio": 0.9194154855467042
+          },
+          {
+            "index": 5,
+            "nslc_id": "IM.TKL..R",
+            "station": "IM.TKL",
+            "observed_square": 1.0838456907398669e-07,
+            "residual_square": 2.4895228112904253e-08,
+            "nrmse": 0.47926346951271415,
+            "cc": 0.9140085199144063,
+            "normalized_L1": 0.46079112540660105,
+            "amplitude_ratio": 1.1716169119520532
+          },
+          {
+            "index": 6,
+            "nslc_id": "IU.MIDW.00.Z",
+            "station": "IU.MIDW",
+            "observed_square": 3.017216726943368e-06,
+            "residual_square": 1.9370060105393095e-06,
+            "nrmse": 0.801239277777986,
+            "cc": 0.8524494662651051,
+            "normalized_L1": 0.7927099316320669,
+            "amplitude_ratio": 0.2694232360897206
+          },
+          {
+            "index": 7,
+            "nslc_id": "IU.MIDW.00.R",
+            "station": "IU.MIDW",
+            "observed_square": 2.927260423417402e-06,
+            "residual_square": 2.2139594449928837e-06,
+            "nrmse": 0.8696693213520862,
+            "cc": 0.8140089416293729,
+            "normalized_L1": 0.8933294592740287,
+            "amplitude_ratio": 0.27207602915221385
+          },
+          {
+            "index": 8,
+            "nslc_id": "KS.NAWB..R",
+            "station": "KS.NAWB",
+            "observed_square": 1.008185797844327e-07,
+            "residual_square": 3.972332760447677e-07,
+            "nrmse": 1.9849634912444045,
+            "cc": 0.002825449136516234,
+            "normalized_L1": 2.3521778556819,
+            "amplitude_ratio": 1.7174751551508658
+          },
+          {
+            "index": 9,
+            "nslc_id": "MM.TMU..Z",
+            "station": "MM.TMU",
+            "observed_square": 1.5282685567733993e-07,
+            "residual_square": 1.6025396760113077e-08,
+            "nrmse": 0.3238206620877598,
+            "cc": 0.9468158681795901,
+            "normalized_L1": 0.3268888137906517,
+            "amplitude_ratio": 0.941544578747778
+          },
+          {
+            "index": 10,
+            "nslc_id": "US.AGMN.00.Z",
+            "station": "US.AGMN",
+            "observed_square": 1.0116709789878813e-07,
+            "residual_square": 1.1572021517401802e-08,
+            "nrmse": 0.33820885202243584,
+            "cc": 0.9385856239150178,
+            "normalized_L1": 0.32242092436320746,
+            "amplitude_ratio": 0.9266466892279909
+          },
+          {
+            "index": 11,
+            "nslc_id": "US.AGMN.00.R",
+            "station": "US.AGMN",
+            "observed_square": 1.648875090848847e-05,
+            "residual_square": 1.577572749222174e-05,
+            "nrmse": 0.9781395494113313,
+            "cc": 0.3306412540751037,
+            "normalized_L1": 0.9829169628192339,
+            "amplitude_ratio": 0.07630974968968832
+          },
+          {
+            "index": 12,
+            "nslc_id": "CN.KGNO..T",
+            "station": "CN.KGNO",
+            "observed_square": 5.025801234396936e-07,
+            "residual_square": 1.4762179769292774e-07,
+            "nrmse": 0.5419666843761805,
+            "cc": 0.8931076130395845,
+            "normalized_L1": 0.5340964938330406,
+            "amplitude_ratio": 0.5871976515408788
+          },
+          {
+            "index": 13,
+            "nslc_id": "IC.WMQ.00.T",
+            "station": "IC.WMQ",
+            "observed_square": 1.4646646818011665e-07,
+            "residual_square": 2.0603561944295844e-08,
+            "nrmse": 0.3750611226069292,
+            "cc": 0.931810927175701,
+            "normalized_L1": 0.40138102691351984,
+            "amplitude_ratio": 0.8216315859044668
+          },
+          {
+            "index": 14,
+            "nslc_id": "II.MSVF.00.T",
+            "station": "II.MSVF",
+            "observed_square": 9.500532317493691e-07,
+            "residual_square": 4.0420776301922863e-07,
+            "nrmse": 0.6522714281201112,
+            "cc": 0.7738190793630829,
+            "normalized_L1": 0.5756281999773663,
+            "amplitude_ratio": 0.6174112999405408
+          },
+          {
+            "index": 15,
+            "nslc_id": "IM.TKL..T",
+            "station": "IM.TKL",
+            "observed_square": 5.746777496764683e-07,
+            "residual_square": 2.384538880931507e-08,
+            "nrmse": 0.20369952338963893,
+            "cc": 0.9798676662066594,
+            "normalized_L1": 0.23630500547344102,
+            "amplitude_ratio": 1.021010604307865
+          },
+          {
+            "index": 16,
+            "nslc_id": "IU.XMAS.00.T",
+            "station": "IU.XMAS",
+            "observed_square": 1.601287562977183e-06,
+            "residual_square": 7.292530498432565e-07,
+            "nrmse": 0.6748456639297296,
+            "cc": 0.7589217194043955,
+            "normalized_L1": 0.8109361569593192,
+            "amplitude_ratio": 0.6147400201384239
+          },
+          {
+            "index": 17,
+            "nslc_id": "KS.NAWB..T",
+            "station": "KS.NAWB",
+            "observed_square": 8.815045389134477e-08,
+            "residual_square": 2.0826727827662067e-06,
+            "nrmse": 4.860693585532151,
+            "cc": -0.28826138816273267,
+            "normalized_L1": 3.9921438305205745,
+            "amplitude_ratio": 4.484892472156733
+          }
+        ],
+        "equal_site_mean_normalized_L1": 0.7761269580706105,
+        "equal_site_rms_nrmse": 1.2819297314170677
+      },
+      "source_nodes_evaluated": 2640,
+      "unresolved_nodes": 0,
+      "source_selection_mode": "nested_search_each_fold",
+      "numerical_convergence": {
+        "status": "passed",
+        "comparisons": [
+          {
+            "prefix_s": [
+              4000.0,
+              8000.0
+            ],
+            "relative_design_L2": 9.6945936562075e-08,
+            "relative_coefficient_L2": 1.408867515678664e-08,
+            "absolute_Mw_difference": 3.0623326097156678e-09,
+            "Kagan_change_deg": 0.0,
+            "passed": true
+          },
+          {
+            "prefix_s": [
+              8000.0,
+              16000.0
+            ],
+            "relative_design_L2": 3.055309854876888e-05,
+            "relative_coefficient_L2": 2.8055462574424787e-05,
+            "absolute_Mw_difference": 1.4211515360074145e-06,
+            "Kagan_change_deg": 0.0014025757497243567,
+            "passed": true
+          }
+        ],
+        "zero_prefix_physical_support_assumption_not_independently_calibrated": true
+      },
+      "exports": {
+        "<project>/handoff/three_layer_rupture_campaign_20261202/fm_t_weight_gate_runs_20261204/search/us7000asvb/w0.25_cap0.25/folds/legacy_fold0/records.json": "9a941ac12176fe646fd3c36b9e7cfca6d5d672272ef5c4a821c3f98bb0f2ad16",
+        "<project>/handoff/three_layer_rupture_campaign_20261202/fm_t_weight_gate_runs_20261204/search/us7000asvb/w0.25_cap0.25/folds/legacy_fold0/observations.npz": "2f74312e8c18ff86d91ab574a5c218689e9b178f54e420aba72157985d1cc27f",
+        "<project>/handoff/three_layer_rupture_campaign_20261202/fm_t_weight_gate_runs_20261204/search/us7000asvb/w0.25_cap0.25/folds/legacy_fold0/designs.npz": "4e55d0911029634ea27552c31ba1a39f0cddd2b7610d3b05dc68fc86287ab4cb",
+        "<project>/handoff/three_layer_rupture_campaign_20261202/fm_t_weight_gate_runs_20261204/search/us7000asvb/w0.25_cap0.25/folds/legacy_fold0/predictions.npz": "bef08c78136392898d066537c664eec9e54e233e1eedb94f92c03ee288ad3aeb"
+      }
+    },
+    {
+      "scheme": "legacy:fold1",
+      "mode": "legacy",
+      "fold": "1",
+      "selected": {
+        "source_parameters": {
+          "north_shift": -25000.0,
+          "east_shift": -25000.0,
+          "depth": 20000.0,
+          "duration": 60.0,
+          "time_shift": 40.0
+        },
+        "coefficients": [
+          -372.1360835335413,
+          -124.79591917660316,
+          180.35500618445468,
+          449.7498510581927,
+          -95.54972737771907
+        ],
+        "training_objective": 0.4319345624355069,
+        "M0_Nm": 6.666580517017574e+20,
+        "Mw": 7.815935419173649,
+        "tensor_USE_Nm": [
+          [
+            4.969320027101444e+20,
+            4.497498510581927e+20,
+            9.554972737771907e+19
+          ],
+          [
+            4.497498510581927e+20,
+            -3.721360835335413e+20,
+            -1.803550061844547e+20
+          ],
+          [
+            9.554972737771907e+19,
+            -1.803550061844547e+20,
+            -1.2479591917660316e+20
+          ]
+        ],
+        "design_rank": 5,
+        "design_condition": 8.276022261979033,
+        "fit_converged": true,
+        "algorithm": "historical_six_IRLS_not_a_convex_optimum_certificate",
+        "status": "completed"
+      },
+      "training_sites": [
+        "CM.URI",
+        "CN.DRLN",
+        "CN.KGNO",
+        "CN.RES",
+        "CN.SJNN",
+        "DK.NOR",
+        "DK.SOEG",
+        "DK.TULEG",
+        "G.IVI",
+        "G.PPTF",
+        "G.WUS",
+        "GB.CCA1",
+        "GB.LINV",
+        "HV.MLOD",
+        "IC.BJT",
+        "IC.ENH",
+        "IC.WMQ",
+        "II.MSVF",
+        "II.OBN",
+        "IM.TKL",
+        "IU.AFI",
+        "IU.GUMO",
+        "IU.HNR",
+        "IU.JOHN",
+        "IU.MA2",
+        "IU.MIDW",
+        "IU.RAR",
+        "IU.WAKE",
+        "IU.XMAS",
+        "JP.JCJ",
+        "JP.JTU",
+        "KS.NAWB",
+        "MM.TMU",
+        "N4.P38B",
+        "PS.PATS",
+        "PT.KHLU",
+        "TX.APMT",
+        "UO.ALSE",
+        "US.AGMN",
+        "UW.EPH2"
+      ],
+      "validation_sites": [
+        "AU.MANU",
+        "II.ALE",
+        "II.TLY",
+        "IU.DAV",
+        "IU.KEV",
+        "JP.JHJ2",
+        "PT.KEKH",
+        "RU.MAK",
+        "TD.TD006",
+        "UU.MTPU"
+      ],
+      "metrics": {
+        "records": 19,
+        "stations": 10,
+        "residual_square": 3.024076399706064e-06,
+        "pooled_nrmse": 0.4992676918860562,
+        "equal_record_rms_nrmse": 0.5705954319776274,
+        "median_cc": 0.9156348968987872,
+        "mean_normalized_L1": 0.5055908528849612,
+        "per_record": [
+          {
+            "index": 0,
+            "nslc_id": "AU.MANU.00.Z",
+            "station": "AU.MANU",
+            "observed_square": 1.7822465916118082e-07,
+            "residual_square": 7.868457164049389e-08,
+            "nrmse": 0.6644478431568104,
+            "cc": 0.9229944021273888,
+            "normalized_L1": 0.6524218178440857,
+            "amplitude_ratio": 0.3813217459867885
+          },
+          {
+            "index": 1,
+            "nslc_id": "II.ALE.00.Z",
+            "station": "II.ALE",
+            "observed_square": 3.539478060805998e-07,
+            "residual_square": 2.0137483080573677e-08,
+            "nrmse": 0.2385244932760174,
+            "cc": 0.9715571217698761,
+            "normalized_L1": 0.20441610662669124,
+            "amplitude_ratio": 1.0236923950368457
+          },
+          {
+            "index": 2,
+            "nslc_id": "II.ALE.00.R",
+            "station": "II.ALE",
+            "observed_square": 3.680016709116435e-07,
+            "residual_square": 1.1253078284040714e-07,
+            "nrmse": 0.5529817196993572,
+            "cc": 0.8348368103216779,
+            "normalized_L1": 0.5343725531700293,
+            "amplitude_ratio": 0.9006422294634254
+          },
+          {
+            "index": 3,
+            "nslc_id": "II.TLY.00.Z",
+            "station": "II.TLY",
+            "observed_square": 6.203465695711117e-07,
+            "residual_square": 5.806233520130733e-08,
+            "nrmse": 0.30593562854640793,
+            "cc": 0.9641888568145679,
+            "normalized_L1": 0.27283446029146713,
+            "amplitude_ratio": 0.8074953018405944
+          },
+          {
+            "index": 4,
+            "nslc_id": "II.TLY.00.R",
+            "station": "II.TLY",
+            "observed_square": 8.859121130316533e-07,
+            "residual_square": 9.900221837671436e-08,
+            "nrmse": 0.33429289258681605,
+            "cc": 0.9430190943461979,
+            "normalized_L1": 0.32924660684260987,
+            "amplitude_ratio": 0.9149534830315809
+          },
+          {
+            "index": 5,
+            "nslc_id": "IU.DAV.00.Z",
+            "station": "IU.DAV",
+            "observed_square": 5.220198644997802e-08,
+            "residual_square": 9.986315826773182e-09,
+            "nrmse": 0.43738021493196483,
+            "cc": 0.8998335164346237,
+            "normalized_L1": 0.42575260927315567,
+            "amplitude_ratio": 0.8875553149724114
+          },
+          {
+            "index": 6,
+            "nslc_id": "IU.KEV.00.Z",
+            "station": "IU.KEV",
+            "observed_square": 4.39685084811248e-07,
+            "residual_square": 2.271082860803817e-08,
+            "nrmse": 0.22727183743999965,
+            "cc": 0.9739759655953053,
+            "normalized_L1": 0.22907994734262166,
+            "amplitude_ratio": 0.9347075201202937
+          },
+          {
+            "index": 7,
+            "nslc_id": "IU.KEV.00.R",
+            "station": "IU.KEV",
+            "observed_square": 7.569787471890382e-07,
+            "residual_square": 1.0187399208163029e-07,
+            "nrmse": 0.36685109458725207,
+            "cc": 0.9366437538337881,
+            "normalized_L1": 0.350767632560179,
+            "amplitude_ratio": 1.0436451261442543
+          },
+          {
+            "index": 8,
+            "nslc_id": "JP.JHJ2..Z",
+            "station": "JP.JHJ2",
+            "observed_square": 1.2605191814092105e-07,
+            "residual_square": 4.9789411892377485e-08,
+            "nrmse": 0.6284833386562997,
+            "cc": 0.7818237440435418,
+            "normalized_L1": 0.7482558975040936,
+            "amplitude_ratio": 0.8894917849666202
+          },
+          {
+            "index": 9,
+            "nslc_id": "PT.KEKH..Z",
+            "station": "PT.KEKH",
+            "observed_square": 8.460875676400469e-07,
+            "residual_square": 1.4380630343036892e-07,
+            "nrmse": 0.4122695930624296,
+            "cc": 0.9156348968987872,
+            "normalized_L1": 0.35993381446874645,
+            "amplitude_ratio": 0.8258949715052146
+          },
+          {
+            "index": 10,
+            "nslc_id": "RU.MAK.00.Z",
+            "station": "RU.MAK",
+            "observed_square": 2.803802505334541e-07,
+            "residual_square": 1.1144374787308039e-07,
+            "nrmse": 0.6304550746547126,
+            "cc": 0.781543236319502,
+            "normalized_L1": 0.6106958617341518,
+            "amplitude_ratio": 0.8691296522636712
+          },
+          {
+            "index": 11,
+            "nslc_id": "TD.TD006..Z",
+            "station": "TD.TD006",
+            "observed_square": 1.887407993033893e-07,
+            "residual_square": 1.6716209103083857e-07,
+            "nrmse": 0.9411004966024418,
+            "cc": 0.9523093633579556,
+            "normalized_L1": 1.0619452412737291,
+            "amplitude_ratio": 0.949528966035634
+          },
+          {
+            "index": 12,
+            "nslc_id": "TD.TD006..R",
+            "station": "TD.TD006",
+            "observed_square": 4.211849012903153e-07,
+            "residual_square": 5.633287399484908e-07,
+            "nrmse": 1.1564971244653484,
+            "cc": 0.3433087345465381,
+            "normalized_L1": 1.1191490731892226,
+            "amplitude_ratio": 1.0383964104624557
+          },
+          {
+            "index": 13,
+            "nslc_id": "UU.MTPU.01.Z",
+            "station": "UU.MTPU",
+            "observed_square": 2.7375683175038916e-07,
+            "residual_square": 5.453616524055821e-08,
+            "nrmse": 0.44633384012823835,
+            "cc": 0.8947432364206211,
+            "normalized_L1": 0.3707881098612913,
+            "amplitude_ratio": 0.9204530580452246
+          },
+          {
+            "index": 14,
+            "nslc_id": "UU.MTPU.01.R",
+            "station": "UU.MTPU",
+            "observed_square": 2.9840556704088167e-07,
+            "residual_square": 1.8268744203017302e-07,
+            "nrmse": 0.7824397162652788,
+            "cc": 0.6277362841606969,
+            "normalized_L1": 0.726527273267694,
+            "amplitude_ratio": 0.7628080628610591
+          },
+          {
+            "index": 15,
+            "nslc_id": "II.ALE.00.T",
+            "station": "II.ALE",
+            "observed_square": 2.6432998606003732e-06,
+            "residual_square": 4.875158905282917e-07,
+            "nrmse": 0.42945846896593576,
+            "cc": 0.8983022653461297,
+            "normalized_L1": 0.4049120452937641,
+            "amplitude_ratio": 0.9411522101348091
+          },
+          {
+            "index": 16,
+            "nslc_id": "II.TLY.00.T",
+            "station": "II.TLY",
+            "observed_square": 5.014133359791813e-07,
+            "residual_square": 4.8033553097170056e-08,
+            "nrmse": 0.309509808275717,
+            "cc": 0.9655287436219986,
+            "normalized_L1": 0.25556077950175704,
+            "amplitude_ratio": 1.122255816828534
+          },
+          {
+            "index": 17,
+            "nslc_id": "IU.KEV.00.T",
+            "station": "IU.KEV",
+            "observed_square": 6.832764267401324e-07,
+            "residual_square": 1.9740962202894878e-07,
+            "nrmse": 0.5375092465660254,
+            "cc": 0.870889530675764,
+            "normalized_L1": 0.46304724743285297,
+            "amplitude_ratio": 0.6542629084101499
+          },
+          {
+            "index": 18,
+            "nslc_id": "TD.TD006..T",
+            "station": "TD.TD006",
+            "observed_square": 2.2139203892274396e-06,
+            "residual_square": 5.153749049498279e-07,
+            "nrmse": 0.4824814647020963,
+            "cc": 0.921056245522139,
+            "normalized_L1": 0.48651912733612174,
+            "amplitude_ratio": 0.9273590369988929
+          }
+        ],
+        "equal_site_mean_normalized_L1": 0.5249667966009074,
+        "equal_site_rms_nrmse": 0.5710272534201667
+      },
+      "source_nodes_evaluated": 2640,
+      "unresolved_nodes": 0,
+      "source_selection_mode": "nested_search_each_fold",
+      "numerical_convergence": {
+        "status": "passed",
+        "comparisons": [
+          {
+            "prefix_s": [
+              4000.0,
+              8000.0
+            ],
+            "relative_design_L2": 9.945012790068393e-08,
+            "relative_coefficient_L2": 5.96101721223692e-09,
+            "absolute_Mw_difference": 8.30159940790054e-10,
+            "Kagan_change_deg": 0.0,
+            "passed": true
+          },
+          {
+            "prefix_s": [
+              8000.0,
+              16000.0
+            ],
+            "relative_design_L2": 2.9333952042720425e-05,
+            "relative_coefficient_L2": 1.1356584677241022e-05,
+            "absolute_Mw_difference": 1.6130609470366153e-07,
+            "Kagan_change_deg": 0.0005499124176447187,
+            "passed": true
+          }
+        ],
+        "zero_prefix_physical_support_assumption_not_independently_calibrated": true
+      },
+      "exports": {
+        "<project>/handoff/three_layer_rupture_campaign_20261202/fm_t_weight_gate_runs_20261204/search/us7000asvb/w0.25_cap0.25/folds/legacy_fold1/records.json": "5f6cccce1b97269b66dd94b429871037d76b0482a657fb474b7cd18efc001c58",
+        "<project>/handoff/three_layer_rupture_campaign_20261202/fm_t_weight_gate_runs_20261204/search/us7000asvb/w0.25_cap0.25/folds/legacy_fold1/observations.npz": "8dcdaa5af57651ad5d4f2656e9f540c742ab9dd760fe55411f42973161bd0997",
+        "<project>/handoff/three_layer_rupture_campaign_20261202/fm_t_weight_gate_runs_20261204/search/us7000asvb/w0.25_cap0.25/folds/legacy_fold1/designs.npz": "df6afbd319c50fa3ae508c68ad3ae3e55ac3210c4b28e8fb4f4ad8e1589ae9cf",
+        "<project>/handoff/three_layer_rupture_campaign_20261202/fm_t_weight_gate_runs_20261204/search/us7000asvb/w0.25_cap0.25/folds/legacy_fold1/predictions.npz": "1f4e051e9e4cf03ab2a2e2abd011e7ca74c263987c5fdf344c887d76ce42ebd5"
+      }
+    },
+    {
+      "scheme": "legacy:fold2",
+      "mode": "legacy",
+      "fold": "2",
+      "selected": {
+        "source_parameters": {
+          "north_shift": -25000.0,
+          "east_shift": -25000.0,
+          "depth": 20000.0,
+          "duration": 60.0,
+          "time_shift": 40.0
+        },
+        "coefficients": [
+          -375.3228557929719,
+          -120.53554893787432,
+          183.80522487091096,
+          446.50944559844,
+          -89.8709239370923
+        ],
+        "training_objective": 0.47322312729360166,
+        "M0_Nm": 6.647312537846119e+20,
+        "Mw": 7.815097399035427,
+        "tensor_USE_Nm": [
+          [
+            4.958584047308462e+20,
+            4.4650944559844e+20,
+            8.98709239370923e+19
+          ],
+          [
+            4.4650944559844e+20,
+            -3.753228557929719e+20,
+            -1.8380522487091095e+20
+          ],
+          [
+            8.98709239370923e+19,
+            -1.8380522487091095e+20,
+            -1.2053554893787433e+20
+          ]
+        ],
+        "design_rank": 5,
+        "design_condition": 8.131784845202047,
+        "fit_converged": true,
+        "algorithm": "historical_six_IRLS_not_a_convex_optimum_certificate",
+        "status": "completed"
+      },
+      "training_sites": [
+        "AU.MANU",
+        "CM.URI",
+        "CN.DRLN",
+        "CN.KGNO",
+        "CN.RES",
+        "DK.NOR",
+        "DK.TULEG",
+        "G.IVI",
+        "G.PPTF",
+        "G.WUS",
+        "GB.CCA1",
+        "GB.LINV",
+        "IC.ENH",
+        "IC.WMQ",
+        "II.ALE",
+        "II.MSVF",
+        "II.TLY",
+        "IM.TKL",
+        "IU.DAV",
+        "IU.GUMO",
+        "IU.KEV",
+        "IU.MA2",
+        "IU.MIDW",
+        "IU.WAKE",
+        "IU.XMAS",
+        "JP.JCJ",
+        "JP.JHJ2",
+        "JP.JTU",
+        "KS.NAWB",
+        "MM.TMU",
+        "N4.P38B",
+        "PT.KEKH",
+        "PT.KHLU",
+        "RU.MAK",
+        "TD.TD006",
+        "TX.APMT",
+        "UO.ALSE",
+        "US.AGMN",
+        "UU.MTPU",
+        "UW.EPH2"
+      ],
+      "validation_sites": [
+        "CN.SJNN",
+        "DK.SOEG",
+        "HV.MLOD",
+        "IC.BJT",
+        "II.OBN",
+        "IU.AFI",
+        "IU.HNR",
+        "IU.JOHN",
+        "IU.RAR",
+        "PS.PATS"
+      ],
+      "metrics": {
+        "records": 19,
+        "stations": 10,
+        "residual_square": 3.5829017135584486e-06,
+        "pooled_nrmse": 0.46669118471281434,
+        "equal_record_rms_nrmse": 0.4292962763545628,
+        "median_cc": 0.9335907767960048,
+        "mean_normalized_L1": 0.4032741457390962,
+        "per_record": [
+          {
+            "index": 0,
+            "nslc_id": "CN.SJNN..Z",
+            "station": "CN.SJNN",
+            "observed_square": 5.983738195235275e-08,
+            "residual_square": 5.421857088916838e-09,
+            "nrmse": 0.30101472522754363,
+            "cc": 0.9553657367997538,
+            "normalized_L1": 0.30205395963233256,
+            "amplitude_ratio": 1.0176952259065517
+          },
+          {
+            "index": 1,
+            "nslc_id": "DK.SOEG.00.Z",
+            "station": "DK.SOEG",
+            "observed_square": 2.0398078174935377e-07,
+            "residual_square": 7.482762004612316e-09,
+            "nrmse": 0.1915297934180442,
+            "cc": 0.9835066054881756,
+            "normalized_L1": 0.18672620572725973,
+            "amplitude_ratio": 0.9131858104487308
+          },
+          {
+            "index": 2,
+            "nslc_id": "HV.MLOD..Z",
+            "station": "HV.MLOD",
+            "observed_square": 8.68789718493783e-07,
+            "residual_square": 1.5960773008912804e-07,
+            "nrmse": 0.42861722897486787,
+            "cc": 0.902255823469997,
+            "normalized_L1": 0.3736131016131467,
+            "amplitude_ratio": 0.8503227072880183
+          },
+          {
+            "index": 3,
+            "nslc_id": "HV.MLOD..R",
+            "station": "HV.MLOD",
+            "observed_square": 4.720750403673806e-07,
+            "residual_square": 1.240878942813006e-07,
+            "nrmse": 0.5126951250058326,
+            "cc": 0.8817363565872203,
+            "normalized_L1": 0.5153796519050521,
+            "amplitude_ratio": 1.0837915550751107
+          },
+          {
+            "index": 4,
+            "nslc_id": "IC.BJT.00.Z",
+            "station": "IC.BJT",
+            "observed_square": 2.9924371578699404e-07,
+            "residual_square": 1.0835172839620091e-08,
+            "nrmse": 0.19028537142603005,
+            "cc": 0.9830277190231577,
+            "normalized_L1": 0.19149872199660672,
+            "amplitude_ratio": 0.9261336412292565
+          },
+          {
+            "index": 5,
+            "nslc_id": "IC.BJT.00.R",
+            "station": "IC.BJT",
+            "observed_square": 5.481934136027535e-07,
+            "residual_square": 6.792503903766886e-08,
+            "nrmse": 0.3520043591226996,
+            "cc": 0.9400891765949705,
+            "normalized_L1": 0.3483957561984444,
+            "amplitude_ratio": 1.016259088637157
+          },
+          {
+            "index": 6,
+            "nslc_id": "II.OBN.00.Z",
+            "station": "II.OBN",
+            "observed_square": 4.4392186967544527e-07,
+            "residual_square": 4.7738641947802455e-08,
+            "nrmse": 0.32793046105893137,
+            "cc": 0.9529362766392074,
+            "normalized_L1": 0.31516094674022843,
+            "amplitude_ratio": 0.8284786939796821
+          },
+          {
+            "index": 7,
+            "nslc_id": "II.OBN.00.R",
+            "station": "II.OBN",
+            "observed_square": 1.7382646428716596e-06,
+            "residual_square": 9.706389727095742e-08,
+            "nrmse": 0.23630391352715768,
+            "cc": 0.9816906227219314,
+            "normalized_L1": 0.30392346496543576,
+            "amplitude_ratio": 1.1208573793888503
+          },
+          {
+            "index": 8,
+            "nslc_id": "IU.AFI.10.Z",
+            "station": "IU.AFI",
+            "observed_square": 2.2522730401127507e-07,
+            "residual_square": 3.55998249441728e-08,
+            "nrmse": 0.39756982263756985,
+            "cc": 0.923590861327457,
+            "normalized_L1": 0.3861962053853478,
+            "amplitude_ratio": 0.8182073390900372
+          },
+          {
+            "index": 9,
+            "nslc_id": "IU.HNR.00.Z",
+            "station": "IU.HNR",
+            "observed_square": 6.201793832180942e-08,
+            "residual_square": 9.854128633218481e-09,
+            "nrmse": 0.3986120756470188,
+            "cc": 0.9335907767960048,
+            "normalized_L1": 0.3945878688952482,
+            "amplitude_ratio": 0.7609256726543733
+          },
+          {
+            "index": 10,
+            "nslc_id": "IU.JOHN.00.Z",
+            "station": "IU.JOHN",
+            "observed_square": 5.610728841102552e-07,
+            "residual_square": 2.0264377196715494e-07,
+            "nrmse": 0.6009758082112784,
+            "cc": 0.8085347788574254,
+            "normalized_L1": 0.5569109425423723,
+            "amplitude_ratio": 0.7818518271338715
+          },
+          {
+            "index": 11,
+            "nslc_id": "IU.RAR.00.Z",
+            "station": "IU.RAR",
+            "observed_square": 2.623192076317889e-07,
+            "residual_square": 6.763134070787738e-08,
+            "nrmse": 0.5077605462490794,
+            "cc": 0.8628073765932944,
+            "normalized_L1": 0.4856503641366124,
+            "amplitude_ratio": 0.8163715900619568
+          },
+          {
+            "index": 12,
+            "nslc_id": "IU.RAR.00.R",
+            "station": "IU.RAR",
+            "observed_square": 1.538769311649422e-06,
+            "residual_square": 1.6367084028817792e-08,
+            "nrmse": 0.1031332960987699,
+            "cc": 0.994920467209351,
+            "normalized_L1": 0.1326571602268193,
+            "amplitude_ratio": 1.0073619257134965
+          },
+          {
+            "index": 13,
+            "nslc_id": "PS.PATS..Z",
+            "station": "PS.PATS",
+            "observed_square": 1.5639391687362084e-07,
+            "residual_square": 3.5339833105797724e-08,
+            "nrmse": 0.4753596544612868,
+            "cc": 0.9351297096526121,
+            "normalized_L1": 0.43991041685937854,
+            "amplitude_ratio": 0.6172506953494183
+          },
+          {
+            "index": 14,
+            "nslc_id": "HV.MLOD..T",
+            "station": "HV.MLOD",
+            "observed_square": 2.136087876884721e-06,
+            "residual_square": 7.422172179895462e-07,
+            "nrmse": 0.589462192113199,
+            "cc": 0.8183600048931371,
+            "normalized_L1": 0.6845354369446024,
+            "amplitude_ratio": 0.9114407814949981
+          },
+          {
+            "index": 15,
+            "nslc_id": "IC.BJT.00.T",
+            "station": "IC.BJT",
+            "observed_square": 6.832550316501818e-07,
+            "residual_square": 1.5756304663064713e-08,
+            "nrmse": 0.15185733203811758,
+            "cc": 0.9881298699940649,
+            "normalized_L1": 0.14953640521527076,
+            "amplitude_ratio": 0.9807698590527285
+          },
+          {
+            "index": 16,
+            "nslc_id": "II.OBN.00.T",
+            "station": "II.OBN",
+            "observed_square": 1.7492221778280877e-07,
+            "residual_square": 6.713609209049033e-08,
+            "nrmse": 0.6195202997970839,
+            "cc": 0.7840659491869585,
+            "normalized_L1": 0.7591600058545467,
+            "amplitude_ratio": 0.7336420336998799
+          },
+          {
+            "index": 17,
+            "nslc_id": "IU.AFI.10.T",
+            "station": "IU.AFI",
+            "observed_square": 1.5419539977689862e-06,
+            "residual_square": 6.102446595500257e-07,
+            "nrmse": 0.6290950747809136,
+            "cc": 0.8558127292258226,
+            "normalized_L1": 0.5719179983237597,
+            "amplitude_ratio": 0.5013018633573341
+          },
+          {
+            "index": 18,
+            "nslc_id": "IU.JOHN.00.T",
+            "station": "IU.JOHN",
+            "observed_square": 4.474044847275128e-06,
+            "residual_square": 1.2599484613182762e-06,
+            "nrmse": 0.5306720614269678,
+            "cc": 0.8574518739100289,
+            "normalized_L1": 0.5643941558803629,
+            "amplitude_ratio": 0.861540842492092
+          }
+        ],
+        "equal_site_mean_normalized_L1": 0.3885876361506301,
+        "equal_site_rms_nrmse": 0.41866639807947176
+      },
+      "source_nodes_evaluated": 2640,
+      "unresolved_nodes": 0,
+      "source_selection_mode": "nested_search_each_fold",
+      "numerical_convergence": {
+        "status": "passed",
+        "comparisons": [
+          {
+            "prefix_s": [
+              4000.0,
+              8000.0
+            ],
+            "relative_design_L2": 9.945012790068393e-08,
+            "relative_coefficient_L2": 2.1701389792131092e-08,
+            "absolute_Mw_difference": 2.5726603070097553e-09,
+            "Kagan_change_deg": 1.7075472925031877e-06,
+            "passed": true
+          },
+          {
+            "prefix_s": [
+              8000.0,
+              16000.0
+            ],
+            "relative_design_L2": 2.9333952042720425e-05,
+            "relative_coefficient_L2": 1.7037064816977814e-05,
+            "absolute_Mw_difference": 9.50527886622865e-07,
+            "Kagan_change_deg": 0.0008321740095260534,
+            "passed": true
+          }
+        ],
+        "zero_prefix_physical_support_assumption_not_independently_calibrated": true
+      },
+      "exports": {
+        "<project>/handoff/three_layer_rupture_campaign_20261202/fm_t_weight_gate_runs_20261204/search/us7000asvb/w0.25_cap0.25/folds/legacy_fold2/records.json": "29d032c24a0c60a456a877771439ed6ed5f87203fa6585067c924803f300098b",
+        "<project>/handoff/three_layer_rupture_campaign_20261202/fm_t_weight_gate_runs_20261204/search/us7000asvb/w0.25_cap0.25/folds/legacy_fold2/observations.npz": "c84b13b089a007d5816341ed659ea85b6adb0d2c74abd46937660e41c2e75ca4",
+        "<project>/handoff/three_layer_rupture_campaign_20261202/fm_t_weight_gate_runs_20261204/search/us7000asvb/w0.25_cap0.25/folds/legacy_fold2/designs.npz": "0a3075ee3fae249a5fb1702daa3794a855f1bed4efd9b17e7fc529a55c86f997",
+        "<project>/handoff/three_layer_rupture_campaign_20261202/fm_t_weight_gate_runs_20261204/search/us7000asvb/w0.25_cap0.25/folds/legacy_fold2/predictions.npz": "c283d7596acb9afdbd0fe2e8dd3d1025195a0ebf54f63478907cf918296451e5"
+      }
+    },
+    {
+      "scheme": "legacy:fold3",
+      "mode": "legacy",
+      "fold": "3",
+      "selected": {
+        "source_parameters": {
+          "north_shift": -25000.0,
+          "east_shift": -25000.0,
+          "depth": 20000.0,
+          "duration": 60.0,
+          "time_shift": 40.0
+        },
+        "coefficients": [
+          -376.0065876757409,
+          -120.0715917789341,
+          176.08004899488301,
+          463.6540063669321,
+          -109.06433396671638
+        ],
+        "training_objective": 0.4638313193115885,
+        "M0_Nm": 6.773626066201354e+20,
+        "Mw": 7.820547478676385,
+        "tensor_USE_Nm": [
+          [
+            4.96078179454675e+20,
+            4.636540063669321e+20,
+            1.0906433396671637e+20
+          ],
+          [
+            4.636540063669321e+20,
+            -3.7600658767574086e+20,
+            -1.76080048994883e+20
+          ],
+          [
+            1.0906433396671637e+20,
+            -1.76080048994883e+20,
+            -1.2007159177893411e+20
+          ]
+        ],
+        "design_rank": 5,
+        "design_condition": 8.44142072360445,
+        "fit_converged": true,
+        "algorithm": "historical_six_IRLS_not_a_convex_optimum_certificate",
+        "status": "completed"
+      },
+      "training_sites": [
+        "AU.MANU",
+        "CM.URI",
+        "CN.DRLN",
+        "CN.KGNO",
+        "CN.SJNN",
+        "DK.NOR",
+        "DK.SOEG",
+        "G.PPTF",
+        "GB.CCA1",
+        "GB.LINV",
+        "HV.MLOD",
+        "IC.BJT",
+        "IC.ENH",
+        "IC.WMQ",
+        "II.ALE",
+        "II.MSVF",
+        "II.OBN",
+        "II.TLY",
+        "IM.TKL",
+        "IU.AFI",
+        "IU.DAV",
+        "IU.GUMO",
+        "IU.HNR",
+        "IU.JOHN",
+        "IU.KEV",
+        "IU.MA2",
+        "IU.MIDW",
+        "IU.RAR",
+        "IU.XMAS",
+        "JP.JCJ",
+        "JP.JHJ2",
+        "KS.NAWB",
+        "MM.TMU",
+        "PS.PATS",
+        "PT.KEKH",
+        "PT.KHLU",
+        "RU.MAK",
+        "TD.TD006",
+        "US.AGMN",
+        "UU.MTPU"
+      ],
+      "validation_sites": [
+        "CN.RES",
+        "DK.TULEG",
+        "G.IVI",
+        "G.WUS",
+        "IU.WAKE",
+        "JP.JTU",
+        "N4.P38B",
+        "TX.APMT",
+        "UO.ALSE",
+        "UW.EPH2"
+      ],
+      "metrics": {
+        "records": 19,
+        "stations": 10,
+        "residual_square": 1.693723319789974e-05,
+        "pooled_nrmse": 0.6425535271724823,
+        "equal_record_rms_nrmse": 0.4646125290740635,
+        "median_cc": 0.949827400134102,
+        "mean_normalized_L1": 0.41116600117836266,
+        "per_record": [
+          {
+            "index": 0,
+            "nslc_id": "G.IVI.00.Z",
+            "station": "G.IVI",
+            "observed_square": 9.435828720320029e-08,
+            "residual_square": 1.4284408159205686e-08,
+            "nrmse": 0.3890819654833742,
+            "cc": 0.9262572643516885,
+            "normalized_L1": 0.3269388014605197,
+            "amplitude_ratio": 1.048867650657885
+          },
+          {
+            "index": 1,
+            "nslc_id": "G.IVI.00.R",
+            "station": "G.IVI",
+            "observed_square": 1.4808940563109165e-07,
+            "residual_square": 1.5692736587572778e-08,
+            "nrmse": 0.32552724854386733,
+            "cc": 0.9586809162689818,
+            "normalized_L1": 0.34429288235599886,
+            "amplitude_ratio": 1.1166253558170498
+          },
+          {
+            "index": 2,
+            "nslc_id": "G.WUS.00.Z",
+            "station": "G.WUS",
+            "observed_square": 3.4381331143278794e-07,
+            "residual_square": 2.6973107298778134e-08,
+            "nrmse": 0.28009421968724124,
+            "cc": 0.9646308629424734,
+            "normalized_L1": 0.28494783037786914,
+            "amplitude_ratio": 0.8704348294832148
+          },
+          {
+            "index": 3,
+            "nslc_id": "G.WUS.00.R",
+            "station": "G.WUS",
+            "observed_square": 2.5250567669877377e-06,
+            "residual_square": 7.30076298700994e-08,
+            "nrmse": 0.17003900373908393,
+            "cc": 0.9861697456454316,
+            "normalized_L1": 0.212955140579729,
+            "amplitude_ratio": 0.9480070242698846
+          },
+          {
+            "index": 4,
+            "nslc_id": "IU.WAKE.00.Z",
+            "station": "IU.WAKE",
+            "observed_square": 8.610712914978834e-08,
+            "residual_square": 6.022061870883948e-09,
+            "nrmse": 0.26445577277812277,
+            "cc": 0.9747470635386666,
+            "normalized_L1": 0.26307419412827115,
+            "amplitude_ratio": 0.8301013019900251
+          },
+          {
+            "index": 5,
+            "nslc_id": "JP.JTU..Z",
+            "station": "JP.JTU",
+            "observed_square": 1.7894847810087668e-07,
+            "residual_square": 1.4808491533690448e-08,
+            "nrmse": 0.28766790206484266,
+            "cc": 0.9595573307561681,
+            "normalized_L1": 0.3116266660421834,
+            "amplitude_ratio": 0.8929370973038504
+          },
+          {
+            "index": 6,
+            "nslc_id": "N4.P38B.00.Z",
+            "station": "N4.P38B",
+            "observed_square": 8.234108063984019e-08,
+            "residual_square": 3.92943399592449e-09,
+            "nrmse": 0.2184523484497384,
+            "cc": 0.976662542564004,
+            "normalized_L1": 0.19839230059790422,
+            "amplitude_ratio": 0.9280249011793118
+          },
+          {
+            "index": 7,
+            "nslc_id": "TX.APMT.00.Z",
+            "station": "TX.APMT",
+            "observed_square": 1.2648587713116892e-07,
+            "residual_square": 5.016815830181332e-09,
+            "nrmse": 0.1991558466998114,
+            "cc": 0.9803059621033526,
+            "normalized_L1": 0.17227115652947947,
+            "amplitude_ratio": 0.9421486795755591
+          },
+          {
+            "index": 8,
+            "nslc_id": "TX.APMT.00.R",
+            "station": "TX.APMT",
+            "observed_square": 2.6773126831359793e-07,
+            "residual_square": 4.7999993255486836e-08,
+            "nrmse": 0.4234196808710885,
+            "cc": 0.9128011038453127,
+            "normalized_L1": 0.40386997220553206,
+            "amplitude_ratio": 0.7943483864640986
+          },
+          {
+            "index": 9,
+            "nslc_id": "UO.ALSE..Z",
+            "station": "UO.ALSE",
+            "observed_square": 1.1998700642678254e-05,
+            "residual_square": 1.2202766603833628e-05,
+            "nrmse": 1.0084678171928665,
+            "cc": 0.016032911535632736,
+            "normalized_L1": 1.0094959185007675,
+            "amplitude_ratio": 0.17308646946008624
+          },
+          {
+            "index": 10,
+            "nslc_id": "UW.EPH2..R",
+            "station": "UW.EPH2",
+            "observed_square": 4.2447020107298536e-07,
+            "residual_square": 2.856866617993366e-07,
+            "nrmse": 0.8203919281645543,
+            "cc": 0.6566372002790268,
+            "normalized_L1": 0.8268061953096951,
+            "amplitude_ratio": 1.0264882705211449
+          },
+          {
+            "index": 11,
+            "nslc_id": "G.IVI.00.T",
+            "station": "G.IVI",
+            "observed_square": 1.4590141696034514e-06,
+            "residual_square": 4.0545287649821173e-07,
+            "nrmse": 0.5271575587342086,
+            "cc": 0.894258455107897,
+            "normalized_L1": 0.4240768454290171,
+            "amplitude_ratio": 0.6250165105564625
+          },
+          {
+            "index": 12,
+            "nslc_id": "G.WUS.00.T",
+            "station": "G.WUS",
+            "observed_square": 8.734306644960508e-08,
+            "residual_square": 1.1025891947199868e-08,
+            "nrmse": 0.35529790647762516,
+            "cc": 0.9366238953267687,
+            "normalized_L1": 0.4012363167786374,
+            "amplitude_ratio": 0.8734262857269088
+          },
+          {
+            "index": 13,
+            "nslc_id": "IU.WAKE.00.T",
+            "station": "IU.WAKE",
+            "observed_square": 2.2564470417612107e-06,
+            "residual_square": 1.4263277893952365e-06,
+            "nrmse": 0.7950548647453671,
+            "cc": 0.6144719288489018,
+            "normalized_L1": 0.813215306377508,
+            "amplitude_ratio": 0.592323781237401
+          },
+          {
+            "index": 14,
+            "nslc_id": "TX.APMT.00.T",
+            "station": "TX.APMT",
+            "observed_square": 1.3268537021880196e-06,
+            "residual_square": 1.4212823963368433e-07,
+            "nrmse": 0.32728693441126067,
+            "cc": 0.9550342678498097,
+            "normalized_L1": 0.3340379766195948,
+            "amplitude_ratio": 1.0949477867189807
+          },
+          {
+            "index": 15,
+            "nslc_id": "UO.ALSE..T",
+            "station": "UO.ALSE",
+            "observed_square": 1.0241493575267652e-05,
+            "residual_square": 1.1671995181332296e-06,
+            "nrmse": 0.33759103210800073,
+            "cc": 0.949827400134102,
+            "normalized_L1": 0.41887080667814386,
+            "amplitude_ratio": 0.818621283664883
+          },
+          {
+            "index": 16,
+            "nslc_id": "UW.EPH2..T",
+            "station": "UW.EPH2",
+            "observed_square": 4.7394811374601114e-06,
+            "residual_square": 1.8842548399856116e-07,
+            "nrmse": 0.19939048059826806,
+            "cc": 0.9816438089858147,
+            "normalized_L1": 0.24118398399288205,
+            "amplitude_ratio": 1.045713450302074
+          },
+          {
+            "index": 17,
+            "nslc_id": "CN.RES..T",
+            "station": "CN.RES",
+            "observed_square": 4.3824673302265295e-06,
+            "residual_square": 8.669269040948951e-07,
+            "nrmse": 0.44476632416478296,
+            "cc": 0.8879643532394017,
+            "normalized_L1": 0.5412701306242559,
+            "amplitude_ratio": 0.9290899437433032
+          },
+          {
+            "index": 18,
+            "nslc_id": "DK.TULEG..Z",
+            "station": "DK.TULEG",
+            "observed_square": 2.5345995812129406e-07,
+            "residual_square": 3.355855016393346e-08,
+            "nrmse": 0.36387055688770076,
+            "cc": 0.9331940927670953,
+            "normalized_L1": 0.2835915978009004,
+            "amplitude_ratio": 1.017316080854489
+          }
+        ],
+        "equal_site_mean_normalized_L1": 0.4089412871671003,
+        "equal_site_rms_nrmse": 0.45810221861326167
+      },
+      "source_nodes_evaluated": 2640,
+      "unresolved_nodes": 0,
+      "source_selection_mode": "nested_search_each_fold",
+      "numerical_convergence": {
+        "status": "passed",
+        "comparisons": [
+          {
+            "prefix_s": [
+              4000.0,
+              8000.0
+            ],
+            "relative_design_L2": 9.945012790068393e-08,
+            "relative_coefficient_L2": 2.6030307282011117e-08,
+            "absolute_Mw_difference": 1.8452270822422179e-09,
+            "Kagan_change_deg": 1.7075472925031877e-06,
+            "passed": true
+          },
+          {
+            "prefix_s": [
+              8000.0,
+              16000.0
+            ],
+            "relative_design_L2": 2.9333952042720425e-05,
+            "relative_coefficient_L2": 1.4325994662542563e-05,
+            "absolute_Mw_difference": 1.0603795441710417e-07,
+            "Kagan_change_deg": 0.0007164621011677882,
+            "passed": true
+          }
+        ],
+        "zero_prefix_physical_support_assumption_not_independently_calibrated": true
+      },
+      "exports": {
+        "<project>/handoff/three_layer_rupture_campaign_20261202/fm_t_weight_gate_runs_20261204/search/us7000asvb/w0.25_cap0.25/folds/legacy_fold3/records.json": "a499dd3ba4da6a8ca34adca63f01d7fc2efb56172580ca1b8680bab464a4bd70",
+        "<project>/handoff/three_layer_rupture_campaign_20261202/fm_t_weight_gate_runs_20261204/search/us7000asvb/w0.25_cap0.25/folds/legacy_fold3/observations.npz": "32dce319971ec93e44c834a4735c13487e79c10e2fdba39d379db8726476d066",
+        "<project>/handoff/three_layer_rupture_campaign_20261202/fm_t_weight_gate_runs_20261204/search/us7000asvb/w0.25_cap0.25/folds/legacy_fold3/designs.npz": "2040bdd82a7b4c36bdc8d99015ad4e2ac20582c6d4bd02daf5e40447977b71c3",
+        "<project>/handoff/three_layer_rupture_campaign_20261202/fm_t_weight_gate_runs_20261204/search/us7000asvb/w0.25_cap0.25/folds/legacy_fold3/predictions.npz": "8a53dbc8651cc4e163558d1e37b424cdfad91691b62c67604c9ae07dd52d8fed"
+      }
+    },
+    {
+      "scheme": "legacy:fold4",
+      "mode": "legacy",
+      "fold": "4",
+      "selected": {
+        "source_parameters": {
+          "north_shift": -25000.0,
+          "east_shift": -25000.0,
+          "depth": 20000.0,
+          "duration": 40.0,
+          "time_shift": 40.0
+        },
+        "coefficients": [
+          -359.4950531200255,
+          -122.03673155747956,
+          172.056309635254,
+          376.1451563288631,
+          -124.2761587896224
+        ],
+        "training_objective": 0.4787484944724487,
+        "M0_Nm": 6.11992135831273e+20,
+        "Mw": 7.791163894298536,
+        "tensor_USE_Nm": [
+          [
+            4.8153178467750504e+20,
+            3.761451563288631e+20,
+            1.242761587896224e+20
+          ],
+          [
+            3.761451563288631e+20,
+            -3.5949505312002546e+20,
+            -1.72056309635254e+20
+          ],
+          [
+            1.242761587896224e+20,
+            -1.72056309635254e+20,
+            -1.2203673155747956e+20
+          ]
+        ],
+        "design_rank": 5,
+        "design_condition": 8.153820410593818,
+        "fit_converged": true,
+        "algorithm": "historical_six_IRLS_not_a_convex_optimum_certificate",
+        "status": "completed"
+      },
+      "training_sites": [
+        "AU.MANU",
+        "CM.URI",
+        "CN.KGNO",
+        "CN.RES",
+        "CN.SJNN",
+        "DK.SOEG",
+        "DK.TULEG",
+        "G.IVI",
+        "G.WUS",
+        "HV.MLOD",
+        "IC.BJT",
+        "IC.WMQ",
+        "II.ALE",
+        "II.MSVF",
+        "II.OBN",
+        "II.TLY",
+        "IM.TKL",
+        "IU.AFI",
+        "IU.DAV",
+        "IU.HNR",
+        "IU.JOHN",
+        "IU.KEV",
+        "IU.MIDW",
+        "IU.RAR",
+        "IU.WAKE",
+        "IU.XMAS",
+        "JP.JHJ2",
+        "JP.JTU",
+        "KS.NAWB",
+        "MM.TMU",
+        "N4.P38B",
+        "PS.PATS",
+        "PT.KEKH",
+        "RU.MAK",
+        "TD.TD006",
+        "TX.APMT",
+        "UO.ALSE",
+        "US.AGMN",
+        "UU.MTPU",
+        "UW.EPH2"
+      ],
+      "validation_sites": [
+        "CN.DRLN",
+        "DK.NOR",
+        "G.PPTF",
+        "GB.CCA1",
+        "GB.LINV",
+        "IC.ENH",
+        "IU.GUMO",
+        "IU.MA2",
+        "JP.JCJ",
+        "PT.KHLU"
+      ],
+      "metrics": {
+        "records": 21,
+        "stations": 10,
+        "residual_square": 2.9082627439455363e-06,
+        "pooled_nrmse": 0.404147183398577,
+        "equal_record_rms_nrmse": 0.4452498424483453,
+        "median_cc": 0.9305462138109443,
+        "mean_normalized_L1": 0.39352089173077526,
+        "per_record": [
+          {
+            "index": 0,
+            "nslc_id": "CN.DRLN..Z",
+            "station": "CN.DRLN",
+            "observed_square": 7.741173620499525e-08,
+            "residual_square": 8.367300989161479e-09,
+            "nrmse": 0.32876781238064706,
+            "cc": 0.9454493251386202,
+            "normalized_L1": 0.2781638579438551,
+            "amplitude_ratio": 0.8958331442051448
+          },
+          {
+            "index": 1,
+            "nslc_id": "CN.DRLN..R",
+            "station": "CN.DRLN",
+            "observed_square": 1.1446887106449878e-07,
+            "residual_square": 2.947868016219104e-08,
+            "nrmse": 0.5074699351275963,
+            "cc": 0.9042616186060678,
+            "normalized_L1": 0.489704887790764,
+            "amplitude_ratio": 1.1769802903317952
+          },
+          {
+            "index": 2,
+            "nslc_id": "DK.NOR..Z",
+            "station": "DK.NOR",
+            "observed_square": 3.7983025158714555e-07,
+            "residual_square": 4.871198329013252e-08,
+            "nrmse": 0.35811550976503725,
+            "cc": 0.934233489933959,
+            "normalized_L1": 0.2836958305739534,
+            "amplitude_ratio": 1.020192470215759
+          },
+          {
+            "index": 3,
+            "nslc_id": "G.PPTF.00.Z",
+            "station": "G.PPTF",
+            "observed_square": 2.669906805063103e-07,
+            "residual_square": 2.8681719553693905e-08,
+            "nrmse": 0.32775893619850704,
+            "cc": 0.9468340498339145,
+            "normalized_L1": 0.3201647955607444,
+            "amplitude_ratio": 0.8849068923673052
+          },
+          {
+            "index": 4,
+            "nslc_id": "G.PPTF.00.R",
+            "station": "G.PPTF",
+            "observed_square": 2.0886684249237862e-06,
+            "residual_square": 1.070166560247902e-07,
+            "nrmse": 0.226355440577646,
+            "cc": 0.9748750062103374,
+            "normalized_L1": 0.2725392237028829,
+            "amplitude_ratio": 1.0112791110668256
+          },
+          {
+            "index": 5,
+            "nslc_id": "GB.CCA1..Z",
+            "station": "GB.CCA1",
+            "observed_square": 1.3495127044905452e-07,
+            "residual_square": 1.8168752390178004e-08,
+            "nrmse": 0.3669222638888107,
+            "cc": 0.9305462138109443,
+            "normalized_L1": 0.32122873257885043,
+            "amplitude_ratio": 0.9305060745471668
+          },
+          {
+            "index": 6,
+            "nslc_id": "GB.LINV..Z",
+            "station": "GB.LINV",
+            "observed_square": 2.4369343237557345e-07,
+            "residual_square": 4.0622977842536124e-08,
+            "nrmse": 0.4082855084450331,
+            "cc": 0.914414727565402,
+            "normalized_L1": 0.36468583176049335,
+            "amplitude_ratio": 0.9620736585458334
+          },
+          {
+            "index": 7,
+            "nslc_id": "IC.ENH.00.Z",
+            "station": "IC.ENH",
+            "observed_square": 2.2395980899703694e-07,
+            "residual_square": 1.3524501595062963e-08,
+            "nrmse": 0.24573985094158704,
+            "cc": 0.969641771248555,
+            "normalized_L1": 0.22194928228986976,
+            "amplitude_ratio": 0.9545435211066151
+          },
+          {
+            "index": 8,
+            "nslc_id": "IC.ENH.00.R",
+            "station": "IC.ENH",
+            "observed_square": 1.0318275028110563e-06,
+            "residual_square": 2.196969220882224e-08,
+            "nrmse": 0.1459178548726069,
+            "cc": 0.9901867750295508,
+            "normalized_L1": 0.18085763971737567,
+            "amplitude_ratio": 1.0278943248382777
+          },
+          {
+            "index": 9,
+            "nslc_id": "IU.GUMO.00.Z",
+            "station": "IU.GUMO",
+            "observed_square": 5.653094071663895e-08,
+            "residual_square": 2.123456021854677e-09,
+            "nrmse": 0.19381104767322427,
+            "cc": 0.9814352050635059,
+            "normalized_L1": 0.20667271953712557,
+            "amplitude_ratio": 1.009037273274744
+          },
+          {
+            "index": 10,
+            "nslc_id": "IU.GUMO.00.R",
+            "station": "IU.GUMO",
+            "observed_square": 1.875474581812262e-07,
+            "residual_square": 1.11976703523303e-08,
+            "nrmse": 0.2443476956996571,
+            "cc": 0.9695972644150911,
+            "normalized_L1": 0.2708269218908435,
+            "amplitude_ratio": 0.9669266358793719
+          },
+          {
+            "index": 11,
+            "nslc_id": "IU.MA2.00.Z",
+            "station": "IU.MA2",
+            "observed_square": 1.1606176612358948e-06,
+            "residual_square": 2.3556880924655176e-07,
+            "nrmse": 0.45052023901185806,
+            "cc": 0.8971866003763359,
+            "normalized_L1": 0.3907647937497626,
+            "amplitude_ratio": 0.8756215650225186
+          },
+          {
+            "index": 12,
+            "nslc_id": "IU.MA2.00.R",
+            "station": "IU.MA2",
+            "observed_square": 9.010711010952842e-07,
+            "residual_square": 2.42432261551183e-07,
+            "nrmse": 0.5186993165526388,
+            "cc": 0.8518045383470002,
+            "normalized_L1": 0.4800867017803852,
+            "amplitude_ratio": 0.9778831955807522
+          },
+          {
+            "index": 13,
+            "nslc_id": "JP.JCJ..Z",
+            "station": "JP.JCJ",
+            "observed_square": 5.8031468583227245e-08,
+            "residual_square": 2.673064850414414e-08,
+            "nrmse": 0.6786923702649402,
+            "cc": 0.810608964905623,
+            "normalized_L1": 0.7307644307991553,
+            "amplitude_ratio": 1.1406792576430707
+          },
+          {
+            "index": 14,
+            "nslc_id": "PT.KHLU..Z",
+            "station": "PT.KHLU",
+            "observed_square": 9.336297162757984e-07,
+            "residual_square": 1.617289810625536e-07,
+            "nrmse": 0.41620432801988405,
+            "cc": 0.914046775035953,
+            "normalized_L1": 0.3705829453551223,
+            "amplitude_ratio": 0.8031946307059592
+          },
+          {
+            "index": 15,
+            "nslc_id": "CN.DRLN..T",
+            "station": "CN.DRLN",
+            "observed_square": 3.3184770028389973e-07,
+            "residual_square": 1.3243926134042408e-07,
+            "nrmse": 0.6317408621798549,
+            "cc": 0.8065963094150574,
+            "normalized_L1": 0.5495791054894892,
+            "amplitude_ratio": 0.5587831034129921
+          },
+          {
+            "index": 16,
+            "nslc_id": "DK.NOR..T",
+            "station": "DK.NOR",
+            "observed_square": 2.796234300536211e-06,
+            "residual_square": 8.602414257207283e-07,
+            "nrmse": 0.554655593315779,
+            "cc": 0.8324764417755245,
+            "normalized_L1": 0.6499979104473045,
+            "amplitude_ratio": 0.8015498713585495
+          },
+          {
+            "index": 17,
+            "nslc_id": "G.PPTF.00.T",
+            "station": "G.PPTF",
+            "observed_square": 2.954695183543445e-07,
+            "residual_square": 1.241558839100319e-07,
+            "nrmse": 0.6482272905037988,
+            "cc": 0.8031797946248642,
+            "normalized_L1": 0.6278837041782754,
+            "amplitude_ratio": 0.5481411533079797
+          },
+          {
+            "index": 18,
+            "nslc_id": "IC.ENH.00.T",
+            "station": "IC.ENH",
+            "observed_square": 4.4275394082026026e-07,
+            "residual_square": 4.355812964661272e-08,
+            "nrmse": 0.3136558513855541,
+            "cc": 0.9532885966669469,
+            "normalized_L1": 0.27437653630589043,
+            "amplitude_ratio": 0.8681550393254218
+          },
+          {
+            "index": 19,
+            "nslc_id": "IU.GUMO.00.T",
+            "station": "IU.GUMO",
+            "observed_square": 1.8806335546831096e-07,
+            "residual_square": 1.1105199379379672e-07,
+            "nrmse": 0.7684419931096057,
+            "cc": 0.6471798505891279,
+            "normalized_L1": 0.6305328223880311,
+            "amplitude_ratio": 0.48406099641379874
+          },
+          {
+            "index": 20,
+            "nslc_id": "IU.MA2.00.T",
+            "station": "IU.MA2",
+            "observed_square": 5.891915342842251e-06,
+            "residual_square": 6.404919587387567e-07,
+            "nrmse": 0.32970732190695284,
+            "cc": 0.9545161353219929,
+            "normalized_L1": 0.3488800525061068,
+            "amplitude_ratio": 0.9838881871173971
+          }
+        ],
+        "equal_site_mean_normalized_L1": 0.41017698259480506,
+        "equal_site_rms_nrmse": 0.45649013861180865
+      },
+      "source_nodes_evaluated": 2640,
+      "unresolved_nodes": 0,
+      "source_selection_mode": "nested_search_each_fold",
+      "numerical_convergence": {
+        "status": "passed",
+        "comparisons": [
+          {
+            "prefix_s": [
+              4000.0,
+              8000.0
+            ],
+            "relative_design_L2": 9.287372110482347e-08,
+            "relative_coefficient_L2": 5.159148650813091e-09,
+            "absolute_Mw_difference": 2.978879365400644e-10,
+            "Kagan_change_deg": 0.0,
+            "passed": true
+          },
+          {
+            "prefix_s": [
+              8000.0,
+              16000.0
+            ],
+            "relative_design_L2": 3.344282527064013e-05,
+            "relative_coefficient_L2": 2.4253058361068785e-05,
+            "absolute_Mw_difference": 1.725415783582207e-07,
+            "Kagan_change_deg": 0.001207253445904253,
+            "passed": true
+          }
+        ],
+        "zero_prefix_physical_support_assumption_not_independently_calibrated": true
+      },
+      "exports": {
+        "<project>/handoff/three_layer_rupture_campaign_20261202/fm_t_weight_gate_runs_20261204/search/us7000asvb/w0.25_cap0.25/folds/legacy_fold4/records.json": "20d22ad1bc9955c8722efb492dc171267b7ae7cbc1113278699a13d130271bf1",
+        "<project>/handoff/three_layer_rupture_campaign_20261202/fm_t_weight_gate_runs_20261204/search/us7000asvb/w0.25_cap0.25/folds/legacy_fold4/observations.npz": "553125f514767d1f71f68dbc3fe7e90f8cccc071a9043d8495a133cbb39d6c2e",
+        "<project>/handoff/three_layer_rupture_campaign_20261202/fm_t_weight_gate_runs_20261204/search/us7000asvb/w0.25_cap0.25/folds/legacy_fold4/designs.npz": "dde746897a23353b397a59e658e1dc5d1d8d0b32ec5eead88b0f0af96fc8cff2",
+        "<project>/handoff/three_layer_rupture_campaign_20261202/fm_t_weight_gate_runs_20261204/search/us7000asvb/w0.25_cap0.25/folds/legacy_fold4/predictions.npz": "382144c7142cf7e57b9e781c026d9d56832e9a8db7eccad40b127682d8a26fcb"
+      }
+    }
+  ],
+  "input_sha256": {
+    "<project>/handoff/three_layer_rupture_campaign_20261202/data/us7000asvb/v3/prepared/records.json": "1a5bf7b0639e425beb495fc32a93a99622dd0c967ce916face4ca307f75ac40a",
+    "<project>/handoff/three_layer_rupture_campaign_20261202/data/us7000asvb/v3/prepared/observations.npz": "ef89ace4976c0cb2d766259d8502df03cee770ceb6d2dd101fd4d55d33b6548e",
+    "<project>/handoff/three_layer_rupture_campaign_20261202/data/us7000asvb/v3/prepared/PREP.json": "8b1377426ba43b8e846d93f61a127e4ec01473f932b8e545f62b17da3f382fc8",
+    "<project>/handoff/three_layer_rupture_campaign_20261202/data/us7000asvb/v3/prepared/SELECTION.json": "b7df82ee5aee2c6f7f8640f5c2f53d7962428bc72037a0213b703d68b648b1ed",
+    "<project>/handoff/three_layer_rupture_campaign_20261202/data/us7000asvb/v3/prepared/MEASURED_NOISE.json": "042ad8f7a0a86a594c05027df3e9004524b34fef99220dd7b3d2104de28430ea",
+    "<project>/handoff/three_layer_rupture_campaign_20261202/SOURCE_PLANS.json": "d7aae56b6fbfed56a18f1cbc06818cc673d99e7b28a8da5f6027447d1ae02562",
+    "<project>/handoff/three_layer_rupture_campaign_20261202/CAMPAIGN_DESIGN.json": "f45f2e053c686e2f97840916656bcbf51d6dd6f1d06696d36790d98eacc9b1f7",
+    "<project>/handoff/three_layer_rupture_campaign_20261202/FM_SELECTION_ADDENDUM.json": "cdfcacb6c0102bdae77987f887b436c181c523a226cc6b0da25fcb53e7827c55",
+    "<project>/handoff/three_layer_rupture_campaign_20261202/implementation/fm_source_cv_tweight.py": "15ae8c0ef3520be45b0cb6cb69c8134ef65f8fa7a3fff6763f31f86f796da3bc",
+    "<project>/handoff/three_layer_rupture_campaign_20261202/implementation/source_search.py": "c263e213e2d2381213405c52e2d63d093ee1baacfe25322fe55fee0b33f587a6",
+    "<project>/handoff/three_layer_rupture_campaign_20261202/implementation/private_operator.py": "3eceeaf637398fe9337106b483cf2f208606950f5f313d05fe68ee743dcb19f3",
+    "<project>/handoff/three_layer_rupture_campaign_20261202/implementation/noise_huber_newton.py": "6b479a200da99ce0fdcb954f0d55387b858a067326eb011d33347d8468c544b9",
+    "<project>/handoff/three_layer_rupture_campaign_20261202/implementation/supervised_fm_contract.py": "8dc2e87584606ee86940faea7d70d2e7a14bb839762d4a720cbef1c52c622620"
+  },
+  "source_nodes": 2745,
+  "model_fits": 15840,
+  "source_research_per_fold": true,
+  "no_reference_or_primary_selection": true,
+  "source_grid_resolution_is_not_confidence": true,
+  "validation_scope": "Source/tensor selection conditional on the frozen physically qualified and coverage-selected cohort. The upstream QC/cell-cap cohort is not rebuilt within folds; this is not a fully nested validation of the entire acquisition and processing pipeline.",
+  "GF_bindings": {
+    "20000.0": {
+      "store_path": "<project>/handoff/wphase_integration_campaign_20261201/gf/depth_20km/trapezoid20/store",
+      "source_depth_convention": "QSSP numerical source.depth equals actual GF depth; fixed research convention, physical convergence unresolved.",
+      "metadata_sha256": {
+        "<project>/handoff/wphase_corrected32_campaign_20261201/gf_active/depth_20km/trapezoid20/STORE_MANIFEST.json": "d6c1643e76a02619e0d2d8585eb7b37ec43598a4ada884b07de8e6e729d1665d",
+        "<project>/handoff/wphase_corrected32_campaign_20261201/gf_active/depth_20km/BUILD_CONTEXT.json": "11141138a6aecd6191e50a3be34bdf0558944ce79e3a1d10059bf793a00ff7dd",
+        "<project>/handoff/wphase_corrected32_campaign_20261201/gf_active/depth_20km/GF_CLOSURE.json": "cce185b2363d9008b147af568f875d962dcadf3acb387e3d88a4fa667d02f7b2",
+        "<project>/handoff/wphase_corrected32_campaign_20261201/gf_active/depth_20km/RAW_INTEGRATION_CLOSURE.json": "63c28df02e958498ff875d86f6f09923c5bbf373e0ddf4b116ee6858bc5c978d"
+      },
+      "qssp_input_sha256": {
+        "<project>/handoff/wphase_corrected32_campaign_20261201/gf_active/depth_20km/raw/basis0/input": "1fdc4158cd81f0e7fcf50e92772561364ce2e19db991a236c73e1c8ace11b2c0",
+        "<project>/handoff/wphase_corrected32_campaign_20261201/gf_active/depth_20km/raw/basis1/input": "98edd4bb50182fac8f65a5b7ca92c7ba0fa88a94f9da1069d06c03e1b201d513",
+        "<project>/handoff/wphase_corrected32_campaign_20261201/gf_active/depth_20km/raw/basis2/input": "65ef7379ae8eb1acc740ab4357eba91344a269b64984a8a569c7c72a8b849e92",
+        "<project>/handoff/wphase_corrected32_campaign_20261201/gf_active/depth_20km/raw/basis3/input": "8a618ba74a855003cd3ee53de91fffba2b8f5e3625989fd0997bc3e91a1175b6",
+        "<project>/handoff/wphase_corrected32_campaign_20261201/gf_active/depth_20km/velocity_basis0/input": "1711160e7c32774ee5bd354705d1adcfd5ad65661bd06b3087a7ca0e1b789d87",
+        "<project>/handoff/wphase_corrected32_campaign_20261201/gf_active/depth_20km/velocity_basis1/input": "ecefffec80acff54d316d87f694edda7c7b86dca3de6e06380fd27a1404cb3dc",
+        "<project>/handoff/wphase_corrected32_campaign_20261201/gf_active/depth_20km/velocity_basis2/input": "7eaaecf7c703a7d976e8e9db729c180c61444b368f53ba9b1cc43e1c807ad09f",
+        "<project>/handoff/wphase_corrected32_campaign_20261201/gf_active/depth_20km/velocity_basis3/input": "716097dfb5169f340899e88ebefa04d2a14b06f88a2e674b2e5d3813498650b6"
+      },
+      "store_files_sha256": {
+        "<project>/handoff/wphase_integration_campaign_20261201/gf/depth_20km/trapezoid20/store/config": "e6c64e500f46922ba82016e7ab929b56b8bf4c31b48f73979480916cbd33dea1",
+        "<project>/handoff/wphase_integration_campaign_20261201/gf/depth_20km/trapezoid20/store/extra/qssp": "fd2029a19f35ff08ba3ed33c5169d0253b41a6fa24664870a67e88438cf7b3b3",
+        "<project>/handoff/wphase_integration_campaign_20261201/gf/depth_20km/trapezoid20/store/index": "972f8ec7ae403116d64ea97fa30ddb9863d3bd1d0615797a9d5fb78497a8d947",
+        "<project>/handoff/wphase_integration_campaign_20261201/gf/depth_20km/trapezoid20/store/traces": "fa2eb65190c50cbd210c5837ea8e6caaebdadfe14d4ef7686bf3ce3931d25524"
+      },
+      "spectra_sha256": {
+        "<project>/handoff/wphase_integration_campaign_20261201/gf/depth_20km/raw/spectra/E_ak135_20": "29e1c4ae9b0cac0bd3df3be07e66ee7ec663ce868deacc5bbe31c5f6bf6ab42d",
+        "<project>/handoff/wphase_integration_campaign_20261201/gf/depth_20km/raw/spectra/F_ak135_20": "24563cda09e1d2266416172204e86ee34eadd022cc9daa690ad23212f4112549",
+        "<project>/handoff/wphase_integration_campaign_20261201/gf/depth_20km/raw/spectra/G_ak135_20": "2d51af53338e2a4c16277bc1f71ce5fae7aae82322823fc6d5211f4957d07e05",
+        "<project>/handoff/wphase_integration_campaign_20261201/gf/depth_20km/raw/spectra/P_ak135_20": "70dc2d509e3b3d9de7e294c8f69bf90b3ce3f8de3bbd797199af018fe6d68811",
+        "<project>/handoff/wphase_integration_campaign_20261201/gf/depth_20km/raw/spectra/Q_ak135_20": "ebb144781fd66e61a0041ffb98126c953d3c1cc048ae82b4087763178f995709",
+        "<project>/handoff/wphase_integration_campaign_20261201/gf/depth_20km/raw/spectra/U_ak135_20": "f81a7972acfd75fa50fb70996cf61590c09c33fb3b02929e677386962c28742b",
+        "<project>/handoff/wphase_integration_campaign_20261201/gf/depth_20km/raw/spectra/V_ak135_20": "33620ae6c52a6ccd499c7db5386b189383b1db20847f9674cbe6889f91f8d28d",
+        "<project>/handoff/wphase_integration_campaign_20261201/gf/depth_20km/raw/spectra/W_ak135_20": "dd909193d6ed2842a609a8360bc5a134c45bc24942961d031c4aef415f491c24"
+      }
+    }
+  },
+  "status": "completed_conditional_research",
+  "elapsed_s": 1555.4626930430532,
+  "search_sha256": "1e0f93c83b41690b831a360f4a9f3a29f194eca517874f4bab1164d4f86aabf6"
+}

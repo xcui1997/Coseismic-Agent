@@ -1,0 +1,148 @@
+{
+  "schema": "us6000f4ly.bp_guards.v1",
+  "origin": "us6000f4ly 2021-08-12T18:32:52.464Z (earliest event, W35)",
+  "inputs": {
+    "<project>/handoff/three_layer_rupture_campaign_20261202/remaining_actual_20261202/sandwich_bp_fullsequence_20261202/SA_v1/native/velocity/processed/ret_aligned.npz": "ef4d1f921fe7dcb5f4e4cd4859ce88c33d61ce5887c9c643e33a773c05a6daaf",
+    "<project>/handoff/three_layer_rupture_campaign_20261202/remaining_actual_20261202/sandwich_bp_fullsequence_20261202/SA_v1/native/velocity/results/result_bmfm.npz": "ca60ed8baf97dce9763dfca1d4b14561daa48da5a8a7ea83b393b4ccab894308",
+    "<project>/handoff/three_layer_rupture_campaign_20261202/remaining_actual_20261202/sandwich_bp_fullsequence_20261202/SA_v1/shared_tlib/SA/e6a8fb7bc5ed856b/tlib_full.npz": "ac6a590fa237bc442404d3a4e3e20086909a228f87d19c1a8a8bce4682ddb817",
+    "<project>/handoff/three_layer_rupture_campaign_20261202/remaining_actual_20261202/sandwich_bp_fullsequence_20261202/SA_v1/native/velocity/requested_config.yaml": "be43306929c250c6605fde56d229a75c2989b3fbbdc5b35514753003bb84fc97"
+  },
+  "operator": "installed run_bmfm_bp + validated packed helper (production run operator); KernelConfig of saved run; begin/end changed for noise frames",
+  "operator_closure_max_relative_difference": {
+    "0-20": 2.695895481378365e-16,
+    "245-255": 5.16757508475629e-16
+  },
+  "W46": {
+    "n": 39,
+    "min_deg": 40.12960730796212,
+    "max_deg": 84.606581689367,
+    "outside_40_90": 0,
+    "azimuth_range_deg": [
+      290.462715045665,
+      324.30273677657027
+    ]
+  },
+  "W40": {
+    "noise_frames": 99,
+    "noise_window_starts_rel_P_s": [
+      -118,
+      -20
+    ],
+    "noise_max": 1.5639925340163354,
+    "noise_median": 1.1107920599333143,
+    "event_frames": 379,
+    "frames_ge2": 379,
+    "frames_ge2_list_ranges": [
+      [
+        0.0,
+        378.0
+      ]
+    ],
+    "max_ratio": 2813.3172617516884,
+    "max_ratio_frame_s": 251.0,
+    "frames_second_peak_ge_0p8": 261,
+    "edge_frames_passing": 0,
+    "energy_fraction_gated": {
+      "before_f53e_P_0_149s": 0.25001982233351217,
+      "f53e_P_to_M67_P_149_250s": 0.3629863955698674,
+      "after_M67_P_250_379s": 0.3869937820966204
+    }
+  },
+  "W36": {
+    "stage1": {
+      "band_hz": [
+        0.1,
+        0.25
+      ],
+      "cc_window_start_rel_early_P_s": -7.0,
+      "cc_window_s": 30.0,
+      "early_reference": {
+        "median": 1.087809271800813,
+        "max": 2.03238626616736,
+        "n_ge2": 1,
+        "n": 39
+      },
+      "hypothetical_f53e_reference": {
+        "median": 19.838773966920908,
+        "min": 5.303248271706456,
+        "n_ge2": 39,
+        "n": 39
+      }
+    },
+    "stage2": {
+      "band_hz": [
+        0.25,
+        0.5
+      ],
+      "cc_window_start_rel_early_P_s": 0.0,
+      "cc_window_s": 15.0,
+      "early_reference": {
+        "median": 1.3019140779541538,
+        "max": 3.103778361250825,
+        "n_ge2": 5,
+        "n": 39
+      },
+      "hypothetical_f53e_reference": {
+        "median": 15.305400463930052,
+        "min": 4.038824389879898,
+        "n_ge2": 39,
+        "n": 39
+      }
+    },
+    "stage3": {
+      "band_hz": [
+        0.5,
+        1.0
+      ],
+      "cc_window_start_rel_early_P_s": 3.0,
+      "cc_window_s": 8.0,
+      "early_reference": {
+        "median": 1.0812507789962256,
+        "max": 4.101482038946121,
+        "n_ge2": 3,
+        "n": 39
+      },
+      "hypothetical_f53e_reference": {
+        "median": 23.10553118451089,
+        "min": 2.4262860985723353,
+        "n_ge2": 39,
+        "n": 39
+      }
+    },
+    "stage4": {
+      "band_hz": [
+        0.5,
+        1.0
+      ],
+      "cc_window_start_rel_early_P_s": 3.0,
+      "cc_window_s": 8.0,
+      "early_reference": {
+        "median": 1.0812507789962256,
+        "max": 4.101482038946121,
+        "n_ge2": 3,
+        "n": 39
+      },
+      "hypothetical_f53e_reference": {
+        "median": 23.10553118451089,
+        "min": 2.4262860985723353,
+        "n_ge2": 39,
+        "n": 39
+      }
+    }
+  },
+  "f53e_P_rel_early_P_s": {
+    "min": 149.076689173111,
+    "median": 149.8661288838722,
+    "max": 151.19415632470725
+  },
+  "W37": {
+    "recipe": "array response of the 39 retained sites at the epicentre, flat spectrum 0.5-2 Hz (61 freqs), iasp91 tlib of the run, 0.1 deg grid",
+    "half_power_area_km2": 862.037794680097,
+    "max_sidelobe_beyond_60km": 0.29332299085124913,
+    "half_power_extent": {
+      "lat_span_deg": 0.3999999999999986,
+      "lon_span_deg": 0.1999999999999993
+    },
+    "state": "pass"
+  }
+}

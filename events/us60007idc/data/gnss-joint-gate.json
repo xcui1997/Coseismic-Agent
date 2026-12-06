@@ -1,0 +1,182 @@
+{
+ "status": "observation_import_gates_not_scientific_release",
+ "created_utc": "2026-12-05T09:45Z",
+ "derived_from": {
+  "path": "<project>/handoff/three_layer_rupture_campaign_20261202/remaining_actual_20261202/nearfield_audit/us60007idc/CONDITIONAL_TRAINING_GATE.json",
+  "sha256": "8431148e39cfd40a0a5f0303e64fcb7196cf00d67578d6f7ee3a3ec0811f9670"
+ },
+ "cases": [
+  {
+   "event_id": "us60007idc",
+   "status": "ready_conditional_published_GNSS_offsets",
+   "ready_for_observation_import_with_stated_scope": true,
+   "scientific_release": false,
+   "multi_subevent_qualified": false,
+   "native_station_count": 77,
+   "native_directory": "<coseismic-agent-v6>/runs/20261128T081213Z_m75_32_remote_prefetch/benchmark/us60007idc/modeB_20261129/runs/B1_seed-7",
+   "static_json": {
+    "path": "<project>/handoff/codex_event_campaign_20261205/runs/us60007idc_zr/c_joint/training_plus_zero_weight_prediction_sites.json",
+    "sha256": "27fbbeedb2c093bbfaf0afb59b0a7a10be8d2d6e2b079e8d9aa448c3124c5031"
+   },
+   "native_identity_metadata": {
+    "path": "<coseismic-agent-v6>/runs/20261128T081213Z_m75_32_remote_prefetch/benchmark/us60007idc/modeB_20261129/runs/B1_seed-7/tensor_info.json",
+    "sha256": "11142f344b6a4d8a5bd4c5dfd4142bcf65f6a752be7e7e7e6a9e77c442deab8f",
+    "bytes": 540
+   },
+   "native_call_declaration": {
+    "path": "<coseismic-agent-v6>/runs/20261128T081213Z_m75_32_remote_prefetch/benchmark/us60007idc/modeB_20261129/runs/B1_seed-7/modeb_status.json",
+    "sha256": "0ab1d4f83f477b589b439cfc1a0558e86eb0e797abbfe9ecb661a14cb7a647fc",
+    "bytes": 222
+   },
+   "coordinate_system": "WGS84 latitude, longitude",
+   "observed_unit": "cm",
+   "component_order": [
+    "up",
+    "north",
+    "east"
+   ],
+   "observed_signs": "positive up, north, east",
+   "source_scope": "Calais et al. 2025 Seismica Supplementary Table 1, extracted event-specific GPS displacements in mm and converted \u00d70.1 to cm. Contains campaign and continuous stations; individual observation epochs and possible postseismic contributions need event-specific review.",
+   "raw_source_bindings": [
+    {
+     "path": "<coseismic-agent-v6>/runs/20261128T081213Z_m75_32_remote_prefetch/benchmark/us60007idc/external_20261129/published/raw/calais2025/g2333.pdf",
+     "sha256": "6be88c38db647c72e35909865d2fc9f0e53a3126e68f56323dde4b80c29d3b2e",
+     "bytes": 6918142
+    },
+    {
+     "path": "<project>/handoff/three_layer_rupture_campaign_20261202/remaining_actual_20261202/nearfield_audit/us60007idc/source_layout.txt",
+     "sha256": "075f516ae22f09632ced218cc6eb0fb4aaef939108e5d59488b97cee6d7e8cf0",
+     "bytes": 20323
+    },
+    {
+     "path": "<coseismic-agent-v6>/runs/20261128T081213Z_m75_32_remote_prefetch/benchmark/us60007idc/external_20261129/nearfield/scripts/calais_table1.py",
+     "sha256": "20ee01c992a6468823a9f8880318082b471e8fc43437ac1317c28ee3da982705",
+     "bytes": 698
+    },
+    {
+     "path": "<coseismic-agent-v6>/runs/20261128T081213Z_m75_32_remote_prefetch/benchmark/us60007idc/external_20261129/nearfield/prepared/gnss_calais2025_table1_us60007idc.csv",
+     "sha256": "9770b648f17f6bc149d475a6d2433e9ccfce6983f069f30480e51f61e55d6180",
+     "bytes": 9515
+    },
+    {
+     "path": "<project>/handoff/three_layer_rupture_campaign_20261202/remaining_actual_20261202/nearfield_audit/us60007idc/recomputed_offsets.csv",
+     "sha256": "9770b648f17f6bc149d475a6d2433e9ccfce6983f069f30480e51f61e55d6180",
+     "bytes": 9515
+    },
+    {
+     "path": "<coseismic-agent-v6>/runs/20261128T081213Z_m75_32_remote_prefetch/benchmark/us60007idc/external_20261129/nearfield/README.md",
+     "sha256": "aff39e889e873ccefe9c3290b015eeb02d8bb97d051716810bb7931ac052127b",
+     "bytes": 3356
+    },
+    {
+     "path": "<coseismic-agent-v6>/runs/20261128T081213Z_m75_32_remote_prefetch/benchmark/us60007idc/modeB_20261129/PREREG.md",
+     "sha256": "19f1158291a60919cf955949d2c255b6c267efe47226d94781754cc6edbec379",
+     "bytes": 1202
+    },
+    {
+     "path": "<project>/handoff/three_layer_rupture_campaign_20261202/remaining_actual_20261202/nearfield_audit/us60007idc/CONDITIONAL_OBSERVATION_GATE.json",
+     "sha256": "e0364b4f236fba09d9b461bad8be31287ff401a0913c61c746e16b56fdc126ea",
+     "bytes": 5131
+    }
+   ],
+   "raw_observation_numeric_match_count": 77,
+   "native_txt_observations_exact": true,
+   "weight_semantics": "Historical relative Z/N/E weights 0.5/1/1. Native data_error is not automatically inverse covariance; uncertainty-weight calibration remains outstanding.",
+   "validation_rule": "Four Cayman high-signal stations held out as in prior study, chosen before the new model but previously used and reviewed. Prediction is conditional and not blind; diagnose per-component residual relative to uncertainty, not VR alone.",
+   "extra_native_files": {},
+   "limitations": "Exact numerical re-extraction does not establish each campaign epoch or independent uncertainty covariance; Cayman strong-motion orientation/gain concern remains separate.",
+   "split": {
+    "training_stations": [
+     "CN05",
+     "CN06",
+     "CN12",
+     "CN13",
+     "CN14",
+     "CN23",
+     "CN27",
+     "CN35",
+     "CN37",
+     "CN53",
+     "CRLR",
+     "CRSE",
+     "JME2",
+     "MTNT",
+     "RDAZ",
+     "RDBA",
+     "RDF2",
+     "RDHI",
+     "RDLT",
+     "RDMA",
+     "RDMC",
+     "RDMS",
+     "RDNE",
+     "RDSD",
+     "RDSF",
+     "RDSJ",
+     "SAN0",
+     "SPED",
+     "SROD",
+     "TGMX",
+     "UNPM",
+     "VPOL",
+     "ZMA1",
+     "CN16",
+     "BYMO",
+     "LTUN",
+     "ISLA",
+     "CARD",
+     "HAVA",
+     "gpil",
+     "gmel",
+     "gmar",
+     "gcrz",
+     "glms",
+     "gslu",
+     "gyar",
+     "gpin",
+     "cn12",
+     "falm",
+     "junc",
+     "kngj",
+     "lins",
+     "lion",
+     "luce",
+     "marj",
+     "mora",
+     "negr",
+     "prtj",
+     "spau",
+     "stan",
+     "whtj",
+     "alex",
+     "btcc",
+     "cave",
+     "disc",
+     "hals",
+     "knox",
+     "mand",
+     "mnro",
+     "mvrn",
+     "nglf",
+     "plnd",
+     "warf"
+    ],
+    "heldout_stations": [
+     "CBMD",
+     "GCEA",
+     "GCFS",
+     "LCSB"
+    ],
+    "heldout_file": {
+     "path": "<project>/handoff/three_layer_rupture_campaign_20261202/remaining_actual_20261202/nearfield_audit/us60007idc/static_holdout.json",
+     "sha256": "96cde35dca2efe1b9d8e919672e9b3bd70ff53e172a98f5ec32769d67603252f",
+     "bytes": 1776
+    },
+    "rule": "Prior case predeclared Cayman regional block: CBMD, LCSB, GCEA, GCFS",
+    "frozen_utc": "2026-12-02T17:30:52.026324+00:00",
+    "all_offsets_seen_historically": true
+   },
+   "claude_20261205_note": "73 training rows copied unchanged from CONDITIONAL_TRAINING_GATE static_training.json (sha 9b7fdea7d1a70dd17e25f8dc0e7d94cf7fd523c911cef8ab5137034edd048225); 4 previously-seen holdout sites (CBMD, GCEA, GCFS, LCSB) appended with zero value and zero weight so the native static GF includes them; true values in frozen_holdout_observations.json (copy of static_holdout.json sha 96cde35dca2efe1b9d8e919672e9b3bd70ff53e172a98f5ec32769d67603252f)."
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+  "schema": "three_layer.real_noise_preprocessing.v1",
+  "created_utc": "2026-12-02T17:52:50.854373+00:00",
+  "acquisition_plan_sha256": "368c245b18dfbe24b8f14be29af72a654098c5d3d9e9c165b93e2a031f9f2b9e",
+  "implementation_sha256": "5d9d7a8772ccfbab9ef5bc8cb98c8dcaaffc05720fe49e7f95d7f7fefad01fa1",
+  "actual_raw_relative_P_s": [
+    -900,
+    650
+  ],
+  "canonical_relative_P_s": [
+    -720,
+    500
+  ],
+  "noise_scoring_relative_P_s": [
+    -600,
+    -200
+  ],
+  "response": {
+    "output": "VEL",
+    "prefilter_hz": [
+      0.025,
+      0.05,
+      3.0,
+      4.0
+    ],
+    "water_level": null,
+    "zero_mean": true,
+    "taper_fraction": 0.05
+  },
+  "native_processing": "Unmodified pipeline.run_preprocess, exact-P UTC canonicalization, 10Hz resample_poly, original 0.05–2.5Hz preprocess band/QC/progressive CC parameters. The longer common ret uses native std normalization over10s..end; this differs from old short-ret support. Noise and new event images must use this same new ret.",
+  "membership": "Start from exact frozen legacy velocity final-ret NSLC/order; no new stations or substitutes. Acquisition/response/native-QC/CC failures are explicit. No lowering native30 minimum. New surviving cohort is a conditional paired control, not equal to the historical full cohort.",
+  "alignment": "Native event-P-based CC on the long ret, then the same fixed shifts used for noise and event. No alignment to a noise peak and no noise-based station selection.",
+  "response_warning_policy": "Capture Python warnings and native stderr per channel. Require full-epoch equivalence, actual rates/dip/coordinates and finite nonzero full-band transfer; reject unresolved rate-chain integrity. Overall-sensitivity-header differences require transfer-invariance diagnostic, not silent metadata repair. FIR normalization warning is retained and does not independently calibrate the instrument.",
+  "expected_event_BP_scan_s": [
+    0,
+    480
+  ],
+  "event_imaging": "Not invoked by this preparer; needs root FM release and complete before-library preflight.",
+  "limits": "Preprocessing success is not a clean-noise certificate. Global catalogue and actual transient screen, fixed BMFM noise controls and spatial-fold checks remain required."
+}

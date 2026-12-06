@@ -1,0 +1,69 @@
+{
+ "schema": "us6000f53e.C_nearfield_search.v1",
+ "acquired_utc": "2026-12-05T08:37:55Z",
+ "source": "Nevada Geodetic Laboratory daily IGS20 tenv3 (https://geodesy.unr.edu/gps_timeseries/IGS20/tenv3/IGS20/<SITE>.tenv3); station list llh.out",
+ "event_epoch_decimal_year": 2021.6126488706366,
+ "nearest_stations_km": {
+  "SOG1": 764,
+  "KEPA": 827,
+  "SOG3": 841,
+  "SOG2": 926,
+  "BIOR": 1124
+ },
+ "method": "diagnostic only: per-component linear trend + Heaviside step fitted to daily positions in +-60 d (excluding +-0.5/1.5 d), no seasonal model, no common-mode filtering; sigma = residual RMS x sqrt(1/Nb+1/Na) (white noise, underestimates)",
+ "results": {
+  "KEPA": {
+   "n_before": 59,
+   "n_after": 58,
+   "E_mm": [
+    4.1,
+    0.6
+   ],
+   "N_mm": [
+    -5.7,
+    0.6
+   ],
+   "U_mm": [
+    -4.4,
+    1.3
+   ],
+   "rms_mm": [
+    3.1,
+    3.1,
+    7.1
+   ]
+  },
+  "BIOR": {
+   "n_before": 58,
+   "n_after": 56,
+   "E_mm": [
+    2.0,
+    0.3
+   ],
+   "N_mm": [
+    4.1,
+    0.8
+   ],
+   "U_mm": [
+    -26.0,
+    1.3
+   ],
+   "rms_mm": [
+    1.8,
+    4.1,
+    6.9
+   ]
+  },
+  "SOG1": "no data after 2019.88",
+  "SOG2": "no data after 2018.77",
+  "SOG3": "no data after 2019.32"
+ },
+ "sha256": {
+  "KEPA": "fe90ced0767b3b0893e256a0feffb62e2faadf1006049e05919e4dea2af2d5de",
+  "BIOR": "8ea62e39c917a228956160e4baa31b6abf8fc6eb20746b330b81539567358639",
+  "SOG1": "6fa1f8f11704408530864942276d97a28e712ddd8de573632c4368868463c971",
+  "SOG2": "b8d5c49701a131606f498a9ebe7b49e2dca0e1be57d371e5c09dc4f3321715cd",
+  "SOG3": "1d2b3cd130cdc4f415f46bb119de2d40679386329eeb9edd8c4f1874430cdc8c"
+ },
+ "conclusion": "No near-field (<~500 km) GNSS or InSAR exists for this offshore source; the nearest operating sites at 827-1124 km give mm-level candidate steps that are not separated from seasonal/colored noise (BIOR vertical -26 mm is implausible for a teleseismic-distance static offset). Not admitted as near-field joint-inversion data; C not run."
+}

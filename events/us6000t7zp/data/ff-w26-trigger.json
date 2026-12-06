@@ -1,0 +1,103 @@
+{
+ "rule": "W26 per single edge >= 10 % or peak slip on that edge (W31); surface top row excluded only if at the shallowest feasible row (W50)",
+ "baseline": {
+  "NP1_B_seed-7": {
+   "moment_fraction_first_strike_column": 0.014781672380724108,
+   "moment_fraction_last_strike_column": 0.05579000474646242,
+   "moment_fraction_top_row": 0.09763262542839266,
+   "moment_fraction_bottom_row": 0.09408990238312297,
+   "peak_slip_cell_dip_strike": [
+    2,
+    23
+   ],
+   "grid_shape_dip_strike": [
+    7,
+    29
+   ]
+  },
+  "NP1_B_v6_seed-7": {
+   "moment_fraction_first_strike_column": 0.05168698629184695,
+   "moment_fraction_last_strike_column": 0.02392935678980338,
+   "moment_fraction_top_row": 0.0903817672343335,
+   "moment_fraction_bottom_row": 0.09032798704842519,
+   "peak_slip_cell_dip_strike": [
+    4,
+    1
+   ],
+   "grid_shape_dip_strike": [
+    7,
+    29
+   ]
+  },
+  "NP2_B_seed-7": {
+   "moment_fraction_first_strike_column": 0.023798221613104624,
+   "moment_fraction_last_strike_column": 0.029961134665711795,
+   "moment_fraction_top_row": 0.09464708998204135,
+   "moment_fraction_bottom_row": 0.06232092330897744,
+   "peak_slip_cell_dip_strike": [
+    2,
+    5
+   ],
+   "grid_shape_dip_strike": [
+    7,
+    29
+   ]
+  },
+  "NP2_B_v6_seed-7": {
+   "moment_fraction_first_strike_column": 0.02323122495497686,
+   "moment_fraction_last_strike_column": 0.0272709852528766,
+   "moment_fraction_top_row": 0.0765299991847103,
+   "moment_fraction_bottom_row": 0.07594618733721858,
+   "peak_slip_cell_dip_strike": [
+    2,
+    23
+   ],
+   "grid_shape_dip_strike": [
+    7,
+    29
+   ]
+  },
+  "REF_NP1_B_seed-7": {
+   "moment_fraction_first_strike_column": 0.009661119039362768,
+   "moment_fraction_last_strike_column": 0.06544546609761072,
+   "moment_fraction_top_row": 0.09866193678368498,
+   "moment_fraction_bottom_row": 0.09383791614929655,
+   "peak_slip_cell_dip_strike": [
+    3,
+    26
+   ],
+   "grid_shape_dip_strike": [
+    7,
+    29
+   ]
+  },
+  "REF_NP2_B_seed-7": {
+   "moment_fraction_first_strike_column": 0.030016647249694113,
+   "moment_fraction_last_strike_column": 0.03018264671376729,
+   "moment_fraction_top_row": 0.06307772166733396,
+   "moment_fraction_bottom_row": 0.1185026131301283,
+   "peak_slip_cell_dip_strike": [
+    3,
+    25
+   ],
+   "grid_shape_dip_strike": [
+    7,
+    29
+   ]
+  }
+ },
+ "W26_triggered": false,
+ "W26_reason": "A baseline NP1/NP2 (3.125 and 6.0): every single edge < 10 % (max: NP1 3.125 top row 9.8 %, bottom row 9.4 %, last column 5.6 %); peak slip not on an edge cell",
+ "BP_trigger": {
+  "triggered": true,
+  "rule": "D-2026-12-04-01 (BP beyond the FF grid -> labelled expanded-grid candidate in B1) with a BP that passes the guards: NA W37 PSF pass (1095 km2, sidelobe 0.20), W36 first-P windows legal, W40 frames >= 2x noise (vacuous), W46 40-90 deg only",
+  "evidence": "NA gated single-peak frames reach 144 km (40-56 s median) and 187 km (last frames before 62 s) east along strike; the installed grid ends 70 km east of the t7zc hypocentre (29 x 4.83 km, hypocentre column 15); the t7zp epicentre itself (148 km) lies outside the grid"
+ },
+ "expansion": {
+  "add_columns_high_index": 29,
+  "add_columns_low_index": 0,
+  "new_length_km": 280.14,
+  "growth_factor": 2.0,
+  "W39_cap": "<= 2x single growth and <= 3x empirical length (~131 km Wells & Coppersmith 1994 strike-slip RLD -> 393 km)"
+ }
+}

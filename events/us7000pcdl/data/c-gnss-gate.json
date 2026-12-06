@@ -1,0 +1,59 @@
+{
+ "status": "observation_import_gates_not_scientific_release",
+ "created_utc": "2026-12-05T18:27:25Z",
+ "cases": [
+  {
+   "event_id": "us7000pcdl",
+   "status": "ready_conditional_daily_GNSS_offsets",
+   "ready_for_observation_import_with_stated_scope": true,
+   "scientific_release": false,
+   "native_station_count": 16,
+   "static_json": {
+    "path": "<project>/handoff/codex_event_campaign_20261205/runs/us7000pcdl_claude/c_joint/training_plus_zero_weight_prediction_sites.json",
+    "sha256": "dffd59700a585797ced26cf64ed9142b79792836a7dd6cc5e1cad8af1db0a6a0"
+   },
+   "coordinate_system": "WGS84 latitude, longitude",
+   "observed_unit": "cm",
+   "component_order": [
+    "up",
+    "north",
+    "east"
+   ],
+   "observed_signs": "positive up, north, east",
+   "source_scope": "NGL IGS20 daily positions: mean Feb 9-15 minus mean Jan 25-Feb 7 2025; event day excluded; post window includes up to 7 days of possible early postseismic deformation; not pure instantaneous coseismic offsets.",
+   "raw_source_bindings": {
+    "tenv3_dir": "<project>/handoff/codex_event_campaign_20261205/runs/us7000pcdl_claude/c_search/ngl_raw",
+    "sha256sums": "20fb6373d0298adbac75d5599d577c267df748c5d4e50b04bcae081b2b031e93",
+    "url": "https://geodesy.unr.edu/gps_timeseries/IGS20/tenv3/IGS20/<STA>.tenv3",
+    "retrieved_utc": "2026-12-05T18:27:25Z",
+    "offsets_json": {
+     "path": "<project>/handoff/codex_event_campaign_20261205/runs/us7000pcdl_claude/c_search/NGL_OFFSETS.json",
+     "sha256": "5293cc4162b9bde194fd9102638038cfa991261f975385396ce2552c85501840"
+    }
+   },
+   "native_txt_observations_exact": true,
+   "weight_semantics": "Relative trace weights Z/N/E=0.5/1/1; data_error not consumed as inverse covariance by the native static objective.",
+   "validation_rule": "Holdouts CN18 (signal stratum) and UNPM (low-signal stratum) frozen by stable SHA256 rank before any FF; values seen during offset computation -> not blind.",
+   "training": [
+    "GCEA",
+    "GCFS",
+    "CN29",
+    "ROA0",
+    "SAN0",
+    "PRCG",
+    "PRML",
+    "CN12",
+    "CHET",
+    "CN23",
+    "CN21",
+    "MANA",
+    "NKRG",
+    "SCUB"
+   ],
+   "holdout": [
+    "CN18",
+    "UNPM"
+   ]
+  }
+ ]
+}

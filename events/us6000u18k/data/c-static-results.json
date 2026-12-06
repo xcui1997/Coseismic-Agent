@@ -1,0 +1,261 @@
+{
+ "schema": "us6000u18k_C_static_v1",
+ "preregistration": "us6000u18k C (Claude, 2026-12-05; adapted from runs/us6000tkt2_nearfield_c_claude/c_static_joint.py): far-field control vs\nreal near-field data and a static joint (far-field-prior) slip inversion with a pre-registered geographic hold-out.\n\nPre-registration (written before any fit was computed):\n  * Observations: USGS finite-fault product us6000u18k_1 resampled NISAR range-offset LOS points (resampled_interferograms.zip,\n    retrieved 2026-12-05T08:14:30Z, sha256 5cbf7b44...451f): p141 descending 2026-09-27 -> 2026-10-09 (1375 pts; post-event\n    acquisition 23:53 UTC, after the Mw 6.6 us6000u19w at 20:25 UTC) and p040 2026-10-02 -> 2026-10-14 (3259 pts after dropping\n    one zero look vector; includes Mw 6.6, M6.0 10-10 and M6.1 10-12). Displacement in metres, positive AWAY from the satellite;\n    (los_x, los_y, los_z) is the unit satellite-to-ground look vector (E, N, Up), so LOS = u_ENU . s.\n  * Hold-out block: every observation with -80.85 <= lon < -80.70 (both tracks; the only longitude band both tracks cover).\n    Training excludes a 0.05 deg buffer on both sides. Nothing in the hold-out block is used for any fitted quantity.\n  * Far-field control: the A-baseline FF models (production ZR prior, teleseismic body+surface waves only), forward modelled with\n    Okada (1992) half-space, lambda = mu = 30 GPa. Per-track offset + linear ramp estimated from TRAINING residuals only.\n  * Joint: same fault grid and per-cell rake as each FF model; non-negative slip; minimise\n        |W (G s + R r - d)|^2 + alpha^2 |(s - s_FF)/s_scale|^2 ; alpha by 4-fold longitude-band CV inside training only.\n  * Uncertainty: none published -> ASSUMED sigma = 0.10 m for every range-offset point (declared; range offsets are noisier than phase).\nLimits: both pairs contain the Mw 6.6 aftershock (western end, ~3-5 % of the mainshock moment) and p040 also later M6 events and\n~5 days of early postseismic motion; the USGS FFM itself was fitted to these data (not independent of USGS, but independent of\nour teleseismic models). Static-only joint, not a waveform joint inversion.\n",
+ "hold_block_lon": [
+  -80.85,
+  -80.7
+ ],
+ "buffer_deg": 0.05,
+ "sigma_assumed_m": 0.1,
+ "counts": {
+  "train": 2450,
+  "hold": 1457,
+  "buffer": 727,
+  "hold_by": {
+   "p141": 456,
+   "p040": 1001
+  },
+  "train_by": {
+   "p141": 589,
+   "p040": 1861
+  }
+ },
+ "inputs": {
+  "<coseismic-agent-v6>/runs/us6000u18k/nearfield/USGS_us6000u18k_resampled_interferograms.zip": "5cbf7b44b57d3838a3ec0a8738dd4f1222c700664d52ea25aa5055283bd9451f",
+  "<project>/handoff/codex_event_campaign_20261205/runs/us6000u18k_claude/c_static/nisar-rngoff-p141-20260927-20261009_resampled_1000m.txt": "0b5223de407948cdd65e55e192139dad58d0712d74d7d8fd1560fede21acc331",
+  "<project>/handoff/codex_event_campaign_20261205/runs/us6000u18k_claude/c_static/nisar-rngoff-p040-20261002-20261014_resampled_1000m.txt": "5240026b94de58ca1a4aa4a3f371ab387a1cd9e4a4e53218e27e0da0606a627f"
+ },
+ "models": {
+  "NP1_3.125": {
+   "run": "<project>/handoff/codex_event_campaign_20261205/runs/us6000u18k_claude/zr_20261205/us6000u18k/ff/runs_consumer_v2/NP1/B_seed-7",
+   "solution_sha256": "1b8acc7d91e6896d3b3d77318d3f984db65c969761ce6cc5d2093966eb4ac4fb",
+   "far_field_control": {
+    "train": {
+     "p141": {
+      "n": 589,
+      "rms_cm": 117.99369055282042,
+      "wrms": 11.79936905528204,
+      "data_rms_cm": 193.43955135400935
+     },
+     "p040": {
+      "n": 1861,
+      "rms_cm": 86.117832656365,
+      "wrms": 8.611783265636499,
+      "data_rms_cm": 166.01891249793434
+     }
+    },
+    "hold": {
+     "p141": {
+      "n": 456,
+      "rms_cm": 140.5237799222962,
+      "wrms": 14.052377992229617,
+      "data_rms_cm": 233.5762783035646
+     },
+     "p040": {
+      "n": 1001,
+      "rms_cm": 111.86382638174406,
+      "wrms": 11.186382638174406,
+      "data_rms_cm": 178.68968145753075
+     }
+    }
+   },
+   "far_field_M0_Nm_static_mu30": 3.412204137877828e+20,
+   "joint": {
+    "alpha_cv_training_only": {
+     "0.3": 836.9307666938073,
+     "1.0": 291.5382445457096,
+     "3.0": 282.96416303238874,
+     "10.0": 181.9272481299314,
+     "30.0": 169.53247978870903
+    },
+    "alpha": 30.0,
+    "train": {
+     "p141": {
+      "n": 589,
+      "rms_cm": 110.23599065580412,
+      "wrms": 11.023599065580411,
+      "data_rms_cm": 193.43955135400935
+     },
+     "p040": {
+      "n": 1861,
+      "rms_cm": 79.54606097309927,
+      "wrms": 7.954606097309927,
+      "data_rms_cm": 166.01891249793434
+     }
+    },
+    "hold": {
+     "p141": {
+      "n": 456,
+      "rms_cm": 138.46963455203397,
+      "wrms": 13.846963455203396,
+      "data_rms_cm": 233.5762783035646
+     },
+     "p040": {
+      "n": 1001,
+      "rms_cm": 109.64989576345027,
+      "wrms": 10.964989576345028,
+      "data_rms_cm": 178.68968145753075
+     }
+    },
+    "M0_ratio_joint_over_ff": 0.9083652513031124,
+    "peak_slip_m": 13.86700840959352,
+    "ff_peak_slip_m": 9.38369507
+   }
+  },
+  "NP2_3.125": {
+   "run": "<project>/handoff/codex_event_campaign_20261205/runs/us6000u18k_claude/zr_20261205/us6000u18k/ff/runs_consumer_v2/NP2/B_seed-7",
+   "solution_sha256": "72ea4c49f3caa316df5a4ea0a6ea1d9d67ba843b583908102f3718d5718c17ad",
+   "far_field_control": {
+    "train": {
+     "p141": {
+      "n": 589,
+      "rms_cm": 113.80712749904545,
+      "wrms": 11.380712749904545,
+      "data_rms_cm": 193.43955135400935
+     },
+     "p040": {
+      "n": 1861,
+      "rms_cm": 77.88062685765371,
+      "wrms": 7.788062685765371,
+      "data_rms_cm": 166.01891249793434
+     }
+    },
+    "hold": {
+     "p141": {
+      "n": 456,
+      "rms_cm": 158.0743340055104,
+      "wrms": 15.807433400551039,
+      "data_rms_cm": 233.5762783035646
+     },
+     "p040": {
+      "n": 1001,
+      "rms_cm": 122.76245492113908,
+      "wrms": 12.276245492113908,
+      "data_rms_cm": 178.68968145753075
+     }
+    }
+   },
+   "far_field_M0_Nm_static_mu30": 3.7180219383063183e+20,
+   "joint": {
+    "alpha_cv_training_only": {
+     "0.3": 690.930017010416,
+     "1.0": 540.3180622977674,
+     "3.0": 458.03882856036404,
+     "10.0": 199.6663428712426,
+     "30.0": 177.60815043706395
+    },
+    "alpha": 30.0,
+    "train": {
+     "p141": {
+      "n": 589,
+      "rms_cm": 106.27245839790838,
+      "wrms": 10.627245839790838,
+      "data_rms_cm": 193.43955135400935
+     },
+     "p040": {
+      "n": 1861,
+      "rms_cm": 71.7432727491214,
+      "wrms": 7.17432727491214,
+      "data_rms_cm": 166.01891249793434
+     }
+    },
+    "hold": {
+     "p141": {
+      "n": 456,
+      "rms_cm": 191.4362853429617,
+      "wrms": 19.14362853429617,
+      "data_rms_cm": 233.5762783035646
+     },
+     "p040": {
+      "n": 1001,
+      "rms_cm": 178.65907294090633,
+      "wrms": 17.865907294090633,
+      "data_rms_cm": 178.68968145753075
+     }
+    },
+    "M0_ratio_joint_over_ff": 1.1083437329315393,
+    "peak_slip_m": 22.96146114424023,
+    "ff_peak_slip_m": 11.724772949999998
+   }
+  },
+  "NP1_6.0": {
+   "run": "<project>/handoff/codex_event_campaign_20261205/runs/us6000u18k_claude/zr_20261205/us6000u18k/ff/runs_consumer_v2/NP1/B_v6_seed-7",
+   "solution_sha256": "95329169244918e027c6492d9395c3290a5704beca2c730d4af712942586eeae",
+   "far_field_control": {
+    "train": {
+     "p141": {
+      "n": 589,
+      "rms_cm": 117.37125448824528,
+      "wrms": 11.737125448824527,
+      "data_rms_cm": 193.43955135400935
+     },
+     "p040": {
+      "n": 1861,
+      "rms_cm": 85.80812374133467,
+      "wrms": 8.580812374133467,
+      "data_rms_cm": 166.01891249793434
+     }
+    },
+    "hold": {
+     "p141": {
+      "n": 456,
+      "rms_cm": 141.907647876702,
+      "wrms": 14.190764787670197,
+      "data_rms_cm": 233.5762783035646
+     },
+     "p040": {
+      "n": 1001,
+      "rms_cm": 113.13547716838994,
+      "wrms": 11.313547716838993,
+      "data_rms_cm": 178.68968145753075
+     }
+    }
+   },
+   "far_field_M0_Nm_static_mu30": 3.4402288963795386e+20
+  },
+  "NP2_6.0": {
+   "run": "<project>/handoff/codex_event_campaign_20261205/runs/us6000u18k_claude/zr_20261205/us6000u18k/ff/runs_consumer_v2/NP2/B_v6_seed-7",
+   "solution_sha256": "b46d44d19d52bf64408a62b9d0949ea5b836a9e775dea325ebad7499a97968bf",
+   "far_field_control": {
+    "train": {
+     "p141": {
+      "n": 589,
+      "rms_cm": 114.99973362537625,
+      "wrms": 11.499973362537625,
+      "data_rms_cm": 193.43955135400935
+     },
+     "p040": {
+      "n": 1861,
+      "rms_cm": 79.04665969400271,
+      "wrms": 7.904665969400271,
+      "data_rms_cm": 166.01891249793434
+     }
+    },
+    "hold": {
+     "p141": {
+      "n": 456,
+      "rms_cm": 148.86907939240425,
+      "wrms": 14.886907939240423,
+      "data_rms_cm": 233.5762783035646
+     },
+     "p040": {
+      "n": 1001,
+      "rms_cm": 114.9722854180679,
+      "wrms": 11.49722854180679,
+      "data_rms_cm": 178.68968145753075
+     }
+    }
+   },
+   "far_field_M0_Nm_static_mu30": 3.73314503028072e+20
+  }
+ },
+ "ramp_only_hold_rms_cm": {
+  "p141": 136.0929012204902,
+  "p040": 111.36076310286604
+ },
+ "ramp_only_train_rms_cm": {
+  "p141": 113.74356489801359,
+  "p040": 81.24669402499993
+ },
+ "ramp_only_note": "per-track offset+linear ramp fitted on training rows only, no fault model (null reference added after the main run)"
+}

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="2023 年 5 月 10 日汤加北部 210 km 深 Mww 7.6 地震的远场机制、反投影、有限断层、文献对照、近场资料检索与科学问题。" name="description"/>
+<title>2023 年汤加中深源地震 | 地震破裂分析</title>
+<link href="../../assets/style.css?v=519446331a" rel="stylesheet"/>
+<script>document.documentElement.classList.add("js");</script>
+<script defer="" src="../../assets/tabs.js?v=519446331a"></script>
+<link href="../../assets/scientific-exploration.css?v=519446331a" rel="stylesheet"/><script defer="" src="scientific-exploration-data.js?v=519446331a"></script><script defer="" src="../../assets/scientific-exploration.js?v=519446331a"></script></head>
+<body>
+<header class="site-header"><div class="wrap header-inner"><a class="brand" href="../../index-zh.html?v=519446331a">EARTHQUAKE <span>RESEARCH</span></a><div class="header-actions"><span class="header-note">事件报告 · 研究结果</span><nav aria-label="选择语言" class="language-switch"><a aria-current="page" href="index-zh.html?v=519446331a" lang="zh-CN">中文</a><a href="index.html?v=519446331a" lang="en">English</a></nav></div></div></header>
+<main id="top">
+<section class="hero wrap">
+<div class="eyebrow">EVENT REPORT <span> / </span> US6000KAWN</div>
+<h1>2023 年汤加中深源地震</h1>
+<p class="subtitle">Northern Tonga (82 km WNW of Hihifo, Niuatoputapu)</p>
+<div aria-label="地震基本信息" class="event-meta">
+<div class="magnitude"><span>目录震级</span><strong>M<sub>w</sub> 7.6</strong></div>
+<div><span>发震时间</span><strong>2023-05-10<br/>16:02:00.334 UTC</strong></div>
+<div><span>震中位置</span><strong>15.628°S<br/>174.493°W</strong></div>
+<div><span>目录深度</span><strong>210 km</strong></div>
+</div>
+<p class="source-note">目录参数取自 <a href="https://earthquake.usgs.gov/earthquakes/eventpage/us6000kawn/executive">USGS 事件页面</a>（输入快照）。</p>
+</section>
+<nav aria-label="分析步骤" class="section-nav"><div class="wrap nav-inner">
+<div aria-label="选择分析步骤" class="version-tabs" role="tablist">
+<button aria-controls="panel-automatic" aria-selected="true" class="version-tab" id="tab-automatic" role="tab" tabindex="0" type="button"><span>A</span> 自动远场</button>
+<button aria-controls="panel-agent" aria-selected="false" class="version-tab" id="tab-agent" role="tab" tabindex="-1" type="button"><span>B</span> Agent 修正</button>
+<button aria-controls="panel-nearfield" aria-selected="false" class="version-tab" id="tab-nearfield" role="tab" tabindex="-1" type="button"><span>C</span> 联合反演</button>
+<button aria-controls="panel-science" aria-selected="false" class="version-tab" id="tab-science" role="tab" tabindex="-1" type="button"><span>D</span> 科学探索</button>
+</div><a class="references-link" href="#references">参考与数据</a>
+</div></nav>
+<div class="wrap content"><p class="source-note">报告草稿 · 事件科学复核及缺失结果的补算正在进行。</p>
+<section class="section overview" id="overview">
+<div class="section-head"><p class="kicker">OVERVIEW</p><h2>事件概览</h2></div>
+<div class="section-body">
+<p class="lead">俯冲太平洋板块内部、汤加板片北端附近 210 km 深的正断兼走滑破裂。G4 生产 W-phase 通过质量门；远场 FF 紧凑（约 3 m 滑动集中在约 25 km 内，主脉冲约 18 s），无法选定节面（目标函数差 4.3%）。356–430 km 外的区域 GNSS 记录到预测的 2–5 mm 位移，但不能选面；未找到震后破裂研究。</p>
+<div class="status-note"><strong>当前进展</strong><span>2026-12-05：复用生产 FM（G4，门通过）、T 权重选择器（multiweight）、两节面 FF 基线及 6.0 km/s、参考几何候选、三阵列 BP 复用并新增 W36/W37/W40/W44 守卫、C 区域 GNSS 留出检验（无近场资料，不做联合反演）、Slab2 背景检验。全部结果暂缓发布。</span></div>
+</div>
+</section>
+<div aria-labelledby="tab-automatic" id="panel-automatic" role="tabpanel" tabindex="0">
+<section aria-labelledby="automatic-title" class="stage-heading" id="automatic"><div class="stage-marker">A</div><div><p class="kicker">AUTOMATIC FAR-FIELD</p><h2 id="automatic-title">自动远场分析</h2><p>远震波形 → 规则 → 反演：W-phase 震源机制、反投影和有限断层。</p></div></section>
+<section class="section" id="mechanism">
+<div class="section-head"><p class="kicker">A · W-PHASE</p><h2>震源机制</h2></div>
+<div class="section-body">
+<p class="slot-summary">A 采用安装版生产 W-phase ZR 解（G4 深源配置，2026-11-29 运行 133420Z，即促成 G4 的那次运行）：Mw 7.58，质心 195 km、位于震中以西 100 km，+30 s，52 站/94 条记录，质量门通过（high），警告“参考临界”（与 USGS Kagan 28.6°、GCMT 19.9°）。节面 19/56/-147、269/63/-39。无需重解。T 权重选择器：w = 0.75（仅 B1 候选）。</p><figure><img alt="A、过时的 G4 前解、T 选择器候选、USGS 与 GCMT 的震源球" loading="lazy" src="figures/mechanisms_zr_tweight.png"/><figcaption>左：A 生产 W-phase ZR，G4 深源配置（门通过）。其后为 80 km 深度上限的过时 v0.3 解（未使用）、B1 T 选择器结果（w = 0.75，研究 ZRT），以及 USGS Mww 与 GCMT 张量（campaign 参考文件）。Kagan 角相对 A；参考解仅作描述。</figcaption></figure><div class="metrics"><div><span>台站（A）</span><b>52</b></div><div><span>记录（A）</span><b>94</b></div><div><span>最大方位空隙</span><b>51.76°</b></div><div><span>M0 / USGS</span><b>109%</b></div></div><details class="aux"><summary>辅助图与说明</summary><div class="details-body"><p>为何用 G4：最早的 v0.3 解（运行 102232Z）把质心搜索限制在 80 km，停在 72.5 km（58/10/-141 / 289/84/-82，与 A 的 Kagan 55.8°、与 USGS 68.0°），已过时。采用 G4（最大深度 700 km）后质心为 195 km。矩 2.93e+20 N m，为 USGS Mww 的 109%、GCMT 的 108%。ZR、USGS Mwc/Mwb 与 GCMT 张量都含约 35% CLVD（非双力偶）；USGS Mww 为 92% 双力偶。起时：生产 event.json 截断为 16:02:00；ComCat 与 Grond event.txt 为 16:02:00.334（2026-12-05T17:47Z 核对），FF 用精确值（W17）。G8/W35：ComCat 在 15:50–16:20 UTC、300 km 内无其他 M ≥ 5 地震（G8：−600 s 内无 M ≥ 7），非双震。</p><p>T 权重搜索（dispatch_fm_tweight.py --multiweight，4 个单线程 worker，246 s；v3 预处理输入，31 站/47 条 Z-R-T 记录）：留站 Z/R 平均归一化 L1 依次为 0.7058（w=0）、0.6900、0.6819、0.6788、0.6761（w=1）；取最优 0.5% 内最小 w → w = 0.75（改善 3.8%），无警报。候选：Mw 7.55，17/50/-133 / 253/56/-51，与 A 相差 16.4°、USGS 15.0°、GCMT 8.1°。质量报告：108 个覆盖格中 11 个完整（72 个空），NZ.BKZ 占最弱方向约束的 36%（其中 86% 来自 T），随机去 10% 台站 95 分位 2.6°，各折 ≤ 3.5°，无参数触界。</p><p class="figure-links"><a href="data/fm-production-gate.json">生产 FM 质量门（G4，通过）</a> · <a href="data/fm-production-binding.json">生产证据绑定</a> · <a href="data/fm-tweight-decision.json">T 权重决策</a> · <a href="data/fm-quality-report.md">FM 质量报告</a> · <a href="data/fm-mechanism-comparison.json">机制对照</a> · <a href="data/origin-precision-correction.json">起时精度核对（W17）</a></p></div></details>
+</div>
+</section>
+<section class="section" id="bp">
+<div class="section-head"><p class="kicker">A · BACK-PROJECTION</p><h2>高频辐射</h2></div>
+<div class="section-body">
+<p class="slot-summary">复用 2026-12-01 平衡选台 BP（75 km 格、40–90°、1 s / 0.1° / 10 s、±5°）：AU（89 站）、NA（215）、AK（121）速度阵列合格；EU 被拒（对齐台站 < 30）。QC 通过的峰在 5–25 s 内都位于震中 45 km 内，但 AU 向南—南南西、NA/AK 向北东，即沿各自 PSF 长轴。守卫（W37/W52 分档 1800–2200 km² / 旁瓣 0.45–0.55）：AU 2054 km²、旁瓣 0.45 → 临界（borderline）；NA 4197 km²、AK 4465 km² → 未分辨；无 PSF 合格阵列，不给方向；pP 在 P 后 48–51 s 到达。仅诊断。</p><figure><img alt="AU、NA、AK 的 BP 峰位图与时间—东/北偏移" loading="lazy" src="figures/bp_three_arrays_balanced.png"/><figcaption>平衡选台速度 BP（2026-12-01），每行一个阵列（AU、NA、AK）：左为峰位图（原生 BMFM 圆、MUSIC 方块，实心 = 通过基本 QC；三角 = 本次 pP 之前的守卫波束帧；虚线 = 震中 PSF 半功率等值线）；中、右为峰的东向、北向偏移随窗中心时间。黄/红带为预测 pP / sP；点线为 FF t95。窗中心不是校准源时间。</figcaption></figure><details class="aux"><summary>辅助图与说明</summary><div class="details-body"><p>原生结果（2026-12-01 campaign 报告）：AU BMFM 活跃帧 15/19 通过基本 QC（最强 9 s，位于震中），MUSIC 15/16；NA BMFM 0/15（竞争/宽峰），MUSIC 7/9；AK BMFM 10/14，MUSIC 12/21。时间为安装版参考窗计量的源窗中心（W19），非校准源时间；未使用多阵列 bp_peak_time 字段（W38）。参考走向轴未定，故时间—距离以东向与北向偏移显示。</p><p>本次在相同对齐道上运行的守卫（Bartlett 波束，0.5–2 Hz，10 s 窗，1 s 步长，±2°、0.05°，深度 210 km）。W36 RMS 比按最终检查窗（−10…−3 s 对 −100…−30 s，W49）：三个阵列均通过——AU 0%、NA 0.5%、AK 3.3% 的台站达到 2，−20…−10 s 为零。旧的 −10…−0.5 s 窗曾将 NA 62/215、AK 59/121 标为“对齐落在尾波”（bp-guards.json 的 status 字段仍保留该标签）；超出只集中在 P 前最后 3 s——是零相位滤波泄漏与极陡深源 P 的起跳抖动（P 窗为噪声的 130–350 倍），并非尾波对齐。W40：所有帧通过（深源 P 陡峭）；次峰 ≥ 0.8 的帧 AU 67、NA 30、AK 16。W44：pP−P 48–51 s、sP−P 71–73 s：约 40 s 后的帧不作解释；守卫波束峰在约 25 s 后跳动 50–100 km，视为不稳定。</p><p class="figure-links"><a href="data/bp-balanced-peaks.csv">原生峰位，全部帧（AU/NA/AK）</a> · <a href="data/bp-guards.json">W36/W37/W40/W44 守卫结果</a> · <a href="data/bp-guard-frames-na.csv">守卫波束逐帧表（NA）</a> · <a href="data/bp-guard-frames-au.csv">守卫波束逐帧表（AU）</a> · <a href="data/bp-guard-frames-ak.csv">守卫波束逐帧表（AK）</a></p></div></details>
+</div>
+</section>
+<section class="section" id="fault">
+<div class="section-head"><p class="kicker">A · FINITE FAULT</p><h2>有限断层模型</h2></div>
+<div class="section-body">
+<p class="slot-summary">两节面均完成且原生准入通过（科学模式，暂缓发布）：新取 FDSN 数据（2026-12-05 17:48–17:54 UTC；52 站，48 P + 29 SH，按 G3 仅体波，G5 低通 1.0 Hz），生产 ZR 先验，安装版 15 × 15 网格（170 × 140 km），3.125 km/s。目标函数差 4.3%（< 5%，误差 5.8%）→ 按 R1 本身即未分辨。源区紧凑：约 3 m 滑动集中在震源 25 km 内，主脉冲约 18–19 s 结束；t95 约 39 s 来自弱尾部（R2 标记）。Mw 7.58。</p><figure><img alt="NP2 基线滑动、地表投影与矩率" loading="lazy" src="figures/ffzr_np2_b_seedm7.png"/><figcaption>NP2（19°/56°）基线，生产 ZR 先验（G4），体波，3.125 km/s，种子 −7：地表投影、断层面滑动（统一 0–3 m 色标；星为 210 km 深的震源）和矩率（起时后秒）及 t95、主脉冲结束。</figcaption></figure><figure><img alt="NP1 基线滑动、地表投影与矩率" loading="lazy" src="figures/ffzr_np1_b_seedm7.png"/><figcaption>NP1（269°/63°）基线，输入与色标相同。</figcaption></figure><details class="aux"><summary>辅助图与说明 · 2</summary><div class="details-body"><p>NP1（269°/63°）：Mw 7.58、峰值滑动 3.03 m、t95 38.8 s、主脉冲结束 19.4 s、目标函数 0.1239、误差 0.1046、最大单边缘矩 0.9%；NP2（19°/56°）：Mw 7.58、峰值滑动 3.16 m、t95 39.3 s、主脉冲结束 17.8 s、目标函数 0.1189、误差 0.0988、最大单边缘矩 0.7%。</p><p>两节面矩率均在约 7–8 s 达峰、约 12–15 s 有次脉冲，约 18 s 降到峰值 10% 以下。R2：两节面 t95 均比主脉冲结束晚 50% 以上（标记；安装版深源网格约为预期 75 km 破裂的 2 倍，W44）。W26 单边缘矩：最大单边缘 0.9%（NP1）与 0.7%（NP2），峰值滑动在震源单元 → 未触发，不做扩网。R1 差距 = 反演目标函数（modelling_summary）的（较差 − 较好）/较好。深度震相（P 后约 50 s 的 pP、约 72 s 的 sP）位于体波窗内，合成记录对其有拟合。</p><p>P 与 SH（W34）：P 合成/观测 0.73 / 0.75，中位相关 0.81 / 0.85（NP1 / NP2）；SH 相关 0.57 / 0.65；观测 SH/P 2.15，合成 1.56 / 1.71。SH 绝对幅值不作验证目标（green_tele SH 偏低 ×1.6–1.8，W34），只报告 SH 相关与 SH/P。W47 触发：ZR NP1 倾角 63°，GCMT 52°（差 11°）、USGS 43°（差 20°）→ 在 B1 运行参考几何候选。W2：取得通道中 66/252 条（19 站）为多级响应；使用的道中受影响 28/77（17/52 站；P 15/48、SH 13/29）。</p><figure><img alt="NP2 观测与合成 P、SH" loading="lazy" src="figures/ffzr_np2_waveform_fits.png"/><figcaption>NP2 基线：P、SH 各三个方位的观测（深色）与合成（红色）（固定选台规则）；每幅按观测峰值归一；时间相对窗口起点；P 窗内约 50 s、75 s 处为 pP、sP。完整指标见 CSV。</figcaption></figure><figure><img alt="NP1 观测与合成 P、SH" loading="lazy" src="figures/ffzr_np1_waveform_fits.png"/><figcaption>NP1 基线，布局相同。</figcaption></figure><p class="figure-links"><a href="data/ffzr-summary.json">FF 指标（全部运行）</a> · <a href="data/ffzr-np1-model.txt">NP1 模型</a> · <a href="data/ffzr-np2-model.txt">NP2 模型</a> · <a href="data/ffzr_np2_waveform_metrics.csv">NP2 波形指标</a> · <a href="data/ffzr_np1_waveform_metrics.csv">NP1 波形指标</a> · <a href="data/ff-response-audit.json">响应审计（W2）</a> · <a href="data/ff-prepared-baseline.json">FF 准备清单</a></p></div></details>
+</div>
+</section>
+<section class="section" id="automatic-integrated">
+<div class="section-head"><p class="kicker">A · INTEGRATED RESULTS</p><h2>BP–FF 综合</h2></div>
+<div class="section-body">
+<p class="slot-summary">三个阵列 QC 通过的 BP 峰叠加于 NP1、NP2 基线滑动，并在同一时间轴上对照 BP 峰距离与 FF 矩率。5–25 s 的 BP QC 峰位于震中 45 km 内，与 FF 滑动区尺度相当，并与 FF 主脉冲（0–18 s）同时；各阵列方向不一致（受 PSF 控制）。FF 尾部延续到 t95 约 39 s，在 pP 之前没有对应的 BP 能量。仅作描述，未强加共同停止时刻。</p><figure><img alt="BP 峰叠加 FF 滑动及 BP 距离与 FF 矩率" loading="lazy" src="figures/automatic_integrated_zr.png"/><figcaption>左/中：NP1、NP2 基线滑动（灰，0–3 m）与 QC 通过的 BP 峰（三角 AU、圆 NA、方 AK；颜色 = 窗中心 0–40 s）。右：BP 峰距震中距离（符号）与 FF 矩率（线）随时间；阴影为 pP、sP 时段。BP 窗中心不是校准源时间。</figcaption></figure>
+</div>
+</section>
+</div>
+<div aria-labelledby="tab-agent" id="panel-agent" role="tabpanel" tabindex="0">
+<section class="section stage-section" id="agent">
+<div class="section-head"><div class="stage-marker small">B</div><p class="kicker">AGENT-GUIDED FAR-FIELD</p><h2>Agent 引导修正</h2></div>
+<div class="section-body">
+<p class="lead">第一层评价实际运行的候选；第二层用震后产品与研究对照第一层。</p>
+<div class="status-note"><strong>当前状态</strong><span>尚无人工反馈。候选均带标签，未采纳。</span></div>
+<div class="agent-tier" id="agent-basic">
+<div class="tier-label">01 · SELF-CHECK &amp; TECTONICS</div><h3>第一层：模块自检与区域背景</h3>
+<p class="slot-summary">实际运行的候选：参考几何（GCMT 节面，W47 倾角触发）——两节面差 2.5%，SH/P 几乎不变；6.0 km/s——差 2.9%，不具区分力。未运行（附理由）：T 选择器 FF（被 A 与 GCMT 几何覆盖）、扩网（无边缘触发）。均不改变 A。210 km 深处无独立节面证据，节面未分辨。Slab2 显示震源位于板片顶面以下约 77 km。</p><figure><img alt="参考几何（GCMT 250/52）滑动" loading="lazy" src="figures/ffzr_refgeom_np1_b_seedm7.png"/><figcaption>B1 诊断 FF，GCMT 250°/52° 节面，ZR 矩，3.125 km/s；色标同 A；准入未重新检查。</figcaption></figure><figure><img alt="参考几何（GCMT 12/56）滑动" loading="lazy" src="figures/ffzr_refgeom_np2_b_seedm7.png"/><figcaption>同上，GCMT 12°/56° 节面。</figcaption></figure><p class="figure-links"><a href="data/ffzr-summary.json">FF 指标（含候选）</a> · <a href="data/ffzr-refgeom-np1-model.txt">GCMT 250/52 模型</a> · <a href="data/ffzr-refgeom-np2-model.txt">GCMT 12/56 模型</a> · <a href="data/d-slab2-context.json">震源处 Slab2 背景</a></p><details class="aux"><summary>辅助图与说明 · 2</summary><div class="details-body"><p>参考几何候选（W47 触发：ZR NP1 倾角 63°，GCMT 52°（差 11°）、USGS 43°（差 20°））。GCMT 节面、ZR 矩，数据与网格尺寸相同，安装版程序绑核运行；诊断，准入未重新检查（继承的准入文件已改名标注）：GCMT 节面 250/52/−45：Mw 7.58、峰值滑动 2.78 m、t95 41.6 s、主脉冲结束 18.3 s、目标函数 0.1155、误差 0.0953、最大单边缘矩 1.8%；GCMT 节面 12/56/−132：Mw 7.58、峰值滑动 3.08 m、t95 35.8 s、主脉冲结束 16.9 s、目标函数 0.1183、误差 0.0962、最大单边缘矩 0.7%。两 GCMT 节面差 2.5%。相对 A：GCMT 250/52 对 NP1 目标函数 -6.8%；GCMT 12/56 对 NP2 -0.5%。合成 SH/P 1.52 / 1.43，观测 2.15。A 的 FF 以 ZR 几何为条件。W62：远场的微弱倾向在两种几何下变号——ZR 下南北向节面（NP2）目标函数较低，GCMT 几何下东西向节面（250/52）较低——进一步支持“未分辨”。</p><p>6.0 km/s 速度候选（Mw ≥ 7.5 规则）：NP1 6.0 km/s：Mw 7.58、峰值滑动 2.68 m、t95 33.9 s、主脉冲结束 18.8 s、目标函数 0.1174、误差 0.1024、最大单边缘矩 0.9%；NP2 6.0 km/s：Mw 7.58、峰值滑动 3.19 m、t95 36.6 s、主脉冲结束 17.7 s、目标函数 0.1141、误差 0.0982、最大单边缘矩 1.0%；目标函数差 2.9%。目标函数下降 5–4%，t95 略缩短；源区仍紧凑，节面差仍 < 5%。不具区分力，不采纳。</p><p>T 选择器候选（w = 0.75，研究 ZRT 17/50/-133 / 253/56/-51）：其节面介于 A 与 GCMT 之间（倾角 50–56°），GCMT 几何运行已覆盖；未单独做诊断 FF。嵌套扩网：未触发（W26 单边缘 ≤ 0.9%）；问题恰相反——网格约为破裂的 2 倍。BP：无超出 FF 网格的能量；BP 为诊断（AU PSF 临界，NA/AK 未分辨），不触发任何候选（D-2026-12-04-01）。</p><p>节面评估（W41）：远场目标函数本身低于 R1 阈值（4.3%，6.0 km/s 2.9%，GCMT 几何 2.5%）。210 km 深处没有独立的节面敏感证据：无地表迹线或近场大地测量（356–430 km 的区域 GNSS 对两节面拟合相同，见 C），一个月内仅 5 次 M ≥ 4.5 余震（ComCat），无 PSF 合格的 BP 阵列（AU 临界，NA/AK 未分辨）；且远场微弱倾向在 ZR 与 GCMT 几何间变号（W62）。震前构造也不能选面：两节面都不像 Warren 等（2007）所述汤加中深源那样近水平（与 Slab2 顶面夹角 85° 与 85°）。报告为未分辨。</p><p>震前背景：Slab2 给出震中下方板片顶面 97 km（倾角 47°），故 210 km 的震源在板片法向上位于顶面以下约 77 km——比 Wei 等（2017）约 30 km 的双层地震带更深入板片内部，或说明 Slab2 在板片北端附近约束不足（Millen & Hamburger 1998）。P 轴与下倾方向夹角 14–24°（下倾挤压），属上层型。</p><figure><img alt="NP1 6.0 km/s 滑动" loading="lazy" src="figures/ffzr_np1_b_v6_seedm7.png"/><figcaption>速度候选，NP1。</figcaption></figure><figure><img alt="NP2 6.0 km/s 滑动" loading="lazy" src="figures/ffzr_np2_b_v6_seedm7.png"/><figcaption>速度候选，NP2。</figcaption></figure></div></details>
+</div>
+<div class="agent-tier" id="agent-advanced">
+<div class="tier-label">02 · PUBLISHED STUDIES &amp; HUMAN FEEDBACK</div><h3>第二层：发表研究与人工反馈</h3>
+<p class="slot-summary">震后检索（2026-12-05：OpenAlex、Crossref、网络搜索；Semantic Scholar 限流）未找到本事件的破裂、有限断层、反投影或大地测量研究；USGS 无有限断层模型，Vera 等 2024 BP 目录截至 2022 年且限 200 km 以浅。因此对照只用 USGS 与 GCMT 产品。一致：Mw、约 205–220 km 质心、正断兼走滑机制、紧凑源区。未决：节面、非双力偶。尚无人工反馈。</p><p class="figure-links"><a href="https://earthquake.usgs.gov/earthquakes/eventpage/us6000kawn">USGS 事件页</a> · <a href="https://www.globalcmt.org/CMTsearch.html">Global CMT 检索</a> · <a href="https://doi.org/10.26443/seismica.v3i1.1157">Rösler 等 2024</a> · <a href="https://doi.org/10.5194/angeo-44-391-2026">Huang 等 2026</a></p><details class="aux"><summary>辅助图与说明</summary><div class="details-body"><p>一致：(1) USGS Mww 7.6（M0 2.68e20）/ GCMT M0 2.70e20（同一公式下均为 Mw 7.55）与本项目 FF Mw 7.58（矩与 ZR 先验挂钩，W30；ZR M0 为 USGS 的 109%）。(2) GCMT 半持续时间 14.6 s（总长约 29 s）与质心时移 10.3 s，与本项目矩率主脉冲（约 7–8 s 达峰、约 18 s 结束）吻合，优于 t95（约 39 s）。(3) USGS 典型破裂 75 × 30 km，本项目滑动区约 50 × 40 km，位于 170 × 140 km 网格内。</p><p>差异：(1) 机制：ZR 解（269/63/−39）与参考解 Kagan 角 20°（GCMT）至 29°（USGS）；机构之间也相差 16°，双力偶比例从 48%（Mwc）到 92%（Mww）。(2) 节面：USGS 列出两个中等倾角节面而不偏向；无研究选定节面。(3) Huang 等（2026）报告震前 20–4 天的电离层电场异常；这超出本流程的同震范围，未检验。</p><p>A 的修订：无（A 为自动结果）。经验：对 210 km 深事件，安装版网格约为破裂的 2 倍，t95 被拉长；在没有 USGS FFM 或 BP 目录时，GCMT 半持续时间是更好的持续时间参照。尚无人工反馈。</p></div></details>
+</div>
+</div>
+</section>
+</div>
+<div aria-labelledby="tab-nearfield" id="panel-nearfield" role="tabpanel" tabindex="0">
+<section class="section stage-section" id="nearfield">
+<div class="section-head"><div class="stage-marker small">C</div><p class="kicker">JOINT INVERSION</p><h2>近场联合反演</h2></div>
+<div class="section-body">
+<p class="slot-summary">这次 210 km 深的地震没有近场资料（300 km 内无 GNSS、无 InSAR 产品、无大地测量研究），因此不做联合反演。最近的连续 GNSS（NGL 日解：SAMO 356 km、FTNA 417 km、ASPA 430 km）用作留出检验：SAMO 东向 −4.8 mm、ASPA 东向 −3.0 mm 超过 98% 的伪事件阶跃，远场模型预测同号（2–4 mm）。水平 χ²（6 个数）：NP1 5.4、NP2 4.5、GCMT 几何 5.3/5.1、零模型 23.3。不能区分节面。</p><figure><img alt="SAMO、FTNA、ASPA 观测与预测水平静态位移" loading="lazy" src="figures/c_regional_gnss_vectors.png"/><figcaption>三个最近连续 GNSS 站（距震中 356–430 km）的观测水平阶跃（黑色，椭圆为 60 个伪事件日期得到的经验 1σ）与远场 FF 预测（彩色；Okada 半空间）。仅作留出检验；没有模型拟合 GNSS。</figcaption></figure><figure><img alt="主震前后 GNSS 东、北向日解序列" loading="lazy" src="figures/c_regional_gnss_series.png"/><figcaption>SAMO、FTNA、ASPA 的 NGL IGS20 东、北向日解坐标，已去除 2–5 月震前线性趋势；红线为主震。</figcaption></figure><p class="figure-links"><a href="data/c-regional-gnss.json">C 留出检验结果（JSON）</a> · <a href="data/c-regional-gnss-code.py.txt">C 代码（头部为预注册）</a> · <a href="https://geodesy.unr.edu/NGLStationPages/DataHoldings.txt">NGL 测站清单</a></p><details class="aux"><summary>辅助图与说明</summary><div class="details-body"><p>查找范围（2026-12-05）：NGL DataHoldings.txt（列出 600 km 内全部测站；300 km 内无）；SAMO、FTNA、ASPA 的 NGL IGS20 tenv3（2026-12-05T17:52Z 取得，sha256 见运行目录）；COMET LiCSAR 事件页 us6000kawn 与 EQ 产品目录（均 HTTP 404）；OpenAlex/Crossref/网络搜索震后大地测量或 InSAR 研究（无）。SAMO (356 km): step E/N/U -4.8 / -1.1 / -1.5 ± 0.8 / 0.8 / 3.4 mm; NP2 prediction -3.63 / -2.55 / -1.98 mm；FTNA (417 km): step E/N/U -2.5 / 3.0 / -0.8 ± 1.0 / 0.9 / 3.9 mm; NP2 prediction -1.89 / 1.16 / 0.82 mm；ASPA (430 km): step E/N/U -3.0 / 0.1 / -6.9 ± 1.4 / 0.8 / 3.8 mm; NP2 prediction -2.42 / -1.17 / -0.90 mm。</p><p>预注册设计（代码头部，预测之前）：阶跃 = 5 月 11–17 日均值减去 2 月 1 日至 5 月 9 日线性趋势在起时的值（5 月 10 日日解混有震前震后时段，剔除）；每个保存的 FF 模型用 Okada 半空间（λ = μ = 60 GPa）预测；只有某模型预测 > 2σ（形式 σ）才可用——SAMO 东向满足。事后（因预测超过先验预期的 < 1 mm 而追加声明）：同一估计器在 60 个伪事件日期上给出经验水平 σ 1.2–2.1 mm；观测 SAMO E、FTNA N、ASPA E 位于 98–100 百分位；垂直 σ 3–6 mm 太大不可用。所有模型都在经验噪声内（6 个数 χ² 约 4.5–5.4），相互差 ≤ 1 mm，因此 GNSS 在 350–430 km 处证实了矩与机制类型，但不能确定节面。半空间与早期震后变形（≤ 7 天）是局限。</p></div></details>
+</div>
+</section>
+</div>
+<div aria-labelledby="tab-science" id="panel-science" role="tabpanel" tabindex="0">
+<section class="section science-exploration" id="scientific-exploration"></section>
+</div>
+<section class="section" id="references">
+<div class="section-head"><p class="kicker">REFERENCES &amp; DATA</p><h2>参考与数据</h2></div>
+<div class="section-body">
+<div class="reference-grid"><div><h3>外部参考</h3><ul><li><a href="https://earthquake.usgs.gov/earthquakes/eventpage/us6000kawn/executive">USGS 事件</a></li><li><a href="https://www.globalcmt.org/CMTsearch.html">Global CMT</a></li><li><a href="https://doi.org/10.1126/sciadv.1601755">Wei 等 2017（震前）</a></li><li><a href="https://doi.org/10.1029/2006JB004677">Warren 等 2007（震前）</a></li><li><a href="https://doi.org/10.1029/2025JB033217">Williams 等 2026</a></li><li><a href="https://doi.org/10.26443/seismica.v3i1.1157">Rösler 等 2024</a></li></ul></div><div><h3>模型与数据下载</h3><ul><li><a href="data/ffzr-np1-model.txt">NP1 基线</a> / <a href="data/ffzr-np2-model.txt">NP2 基线</a> / <a href="data/bp-balanced-peaks.csv">BP 峰（AU/NA/AK）</a> / <a href="data/c-regional-gnss.json">C 留出检验</a> / <a href="data/fm-production-gate.json">FM 质量门</a></li></ul></div></div>
+<details><summary>数据说明</summary><div class="details-body"><p>本页早期草稿（2026-12-04）为手写 HTML，含条件 W-phase 与旧三阵列 BP；已被取代，其生成脚本保存在运行目录。旧草稿文件 bp-peaks.csv、bp_map.png、mechanisms.png 仍留在 public/ 中但未被引用（删除需批准）。</p></div></details>
+<p class="updated">结果快照: 2026-12-05 · 事件 ID: us6000kawn</p>
+</div>
+</section>
+</div>
+</main>
+<footer><div class="wrap">Earthquake research <span>·</span> Event report</div></footer>
+</body>
+</html>

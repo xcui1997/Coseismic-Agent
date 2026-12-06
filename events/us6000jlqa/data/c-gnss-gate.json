@@ -1,0 +1,93 @@
+{
+ "status": "observation_import_gates_not_scientific_release",
+ "created_utc": "2026-12-05T21:30:00Z",
+ "cases": [
+  {
+   "event_id": "us6000jlqa",
+   "status": "ready_conditional_event_separated_GNSS",
+   "ready_for_observation_import_with_stated_scope": true,
+   "scientific_release": false,
+   "native_station_count": 44,
+   "static_json": {
+    "path": "<project>/handoff/codex_event_campaign_20261205/runs/us6000jlqa_claude/c_joint/training_plus_zero_weight_prediction_sites.json",
+    "sha256": "1970f902577d0b50096475bcdf5df7f27375a1d283aaa018b6920dd2ae025be8"
+   },
+   "coordinate_system": "WGS84 latitude, longitude",
+   "observed_unit": "cm",
+   "component_order": [
+    "up",
+    "north",
+    "east"
+   ],
+   "observed_signs": "positive up, north, east",
+   "source_scope": "Event-2-separated GNSS: NGL 5-min kinematic Feb 6 window after minus before 10:24 UTC, and Dong et al. 2025 1-Hz windows (last 5 s minus pre-event mean). Pazarcik (01:17) and the 01:28 Mw 6.7 are outside the windows. 5-min late window may include minutes of postseismic motion; short 1-Hz windows may retain dynamic motion.",
+   "raw_source_bindings": {
+    "training_gate": "<project>/handoff/three_layer_rupture_campaign_20261202/remaining_actual_20261202/nearfield_audit/us6000jlqa/CONDITIONAL_TRAINING_GATE.json",
+    "training_gate_sha256": "6cafc475c3ab8342319e99d79ce6857e207dedc0242309af5f9f17d8b680d37b",
+    "static_training": {
+     "path": "<project>/handoff/three_layer_rupture_campaign_20261202/remaining_actual_20261202/nearfield_audit/us6000jlqa/static_training.json",
+     "sha256": "f9b8ade0d8c1f0307ebd7b89e906e40824cbf4d0c3374b8fdd269c33947c1ef9"
+    },
+    "static_holdout": {
+     "path": "<project>/handoff/three_layer_rupture_campaign_20261202/remaining_actual_20261202/nearfield_audit/us6000jlqa/static_holdout.json",
+     "sha256": "6c0b9051f925c401a1e0cbc6c039a730df9b0a9dab7da91d07e43c7f15965d31"
+    }
+   },
+   "native_txt_observations_exact": true,
+   "weight_semantics": "Historical relative GNSS component weights Z/N/E=0.5/1/1; data_error not consumed as inverse covariance.",
+   "validation_rule": "2026-12-02 frozen low-signal holdouts (8) + 2 signal-stratum holdouts frozen 2026-12-05 by SHA256 rank before any new FF; seen values -> not blind.",
+   "training": [
+    "ADN2",
+    "AKLE",
+    "ANTP",
+    "APK1",
+    "BOG1",
+    "DIV2",
+    "ELAZ",
+    "FEEK",
+    "GEM1",
+    "GURU",
+    "KAY1",
+    "KLS1",
+    "SIV1",
+    "TNC2",
+    "TUF1",
+    "AGRD",
+    "AKSR",
+    "ANTE",
+    "BASK",
+    "BTMN",
+    "CYL2",
+    "ERZR",
+    "HAK1",
+    "HALP",
+    "HINI",
+    "IGR1",
+    "MERS",
+    "MIDY",
+    "MRSI",
+    "MUR1",
+    "NIGD",
+    "NSYB",
+    "POZA",
+    "SEM1"
+   ],
+   "holdout": [
+    "DIY1",
+    "DLUC",
+    "EKZ1",
+    "ERGN",
+    "ERZ2",
+    "HORS",
+    "KIS1",
+    "MLY1",
+    "MLZ1",
+    "VIR4"
+   ],
+   "holdout_signal_stratum": [
+    "EKZ1",
+    "MLY1"
+   ]
+  }
+ ]
+}

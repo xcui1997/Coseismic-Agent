@@ -1,0 +1,274 @@
+{
+ "design": "Claude 2026-12-05 us6000kawn: C applicability check with the nearest continuous GNSS (NGL IGS20 daily tenv3, retrieved\n2026-12-05T17:52Z; SAMO 356 km, FTNA 416 km, ASPA 430 km from the epicentre). No GNSS within 300 km and no InSAR product exists, so\nthis is NOT a near-field joint inversion; it only tests whether the expected static signal is detectable at all.\nPRE-REGISTERED (before predictions): step = mean(2023-05-11..05-17) - linear pre-event trend (2023-02-01..2023-05-09) at the event\ntime (May 10 daily solution excluded: it mixes ~16 h pre / 8 h post). 1-sigma as in the iitd LAE1 estimator (pre residual scatter/sqrt(n)\nand post scatter/sqrt(n) in quadrature, floored at the median formal daily sigma). Predictions: Okada half-space (lambda = mu = 60 GPa)\nfrom each saved FF model (copied predict() from the iitd c_lae1.py). Decision: detectable only if |pred| > 2 sigma for some component.",
+ "stations": {
+  "SAMO": {
+   "lat": -13.8492118887,
+   "lon": -171.7384191393,
+   "n_pre": 71,
+   "n_post": 4,
+   "step_enu_mm": [
+    -4.813904552766043,
+    -1.0987536419544346,
+    -1.5262936536231433
+   ],
+   "sigma_enu_mm": [
+    0.8265,
+    0.833984827909284,
+    3.3994999999999997
+   ],
+   "dist_km": 355.89967338205975,
+   "models": {
+    "A_NP1_3.125": {
+     "pred_enu_mm": [
+      -3.8843375150910915,
+      -2.7120159619991733,
+      -2.1192519716499825
+     ],
+     "pred_over_2sigma": [
+      2.349871454985536,
+      1.6259384291186234,
+      0.31170054002794273
+     ]
+    },
+    "A_NP2_3.125": {
+     "pred_enu_mm": [
+      -3.632877785067256,
+      -2.551076204405417,
+      -1.978917953802339
+     ],
+     "pred_over_2sigma": [
+      2.197748206332278,
+      1.5294500085815161,
+      0.2910601491105073
+     ]
+    },
+    "B1_refgeom_GCMT_NP1": {
+     "pred_enu_mm": [
+      -3.2279323030366283,
+      -2.5147859171391267,
+      -1.956444504442809
+     ],
+     "pred_over_2sigma": [
+      1.9527721131498053,
+      1.5076928458299668,
+      0.2877547439980599
+     ]
+    },
+    "B1_refgeom_GCMT_NP2": {
+     "pred_enu_mm": [
+      -3.234522357853252,
+      -2.464777427070933,
+      -1.8304009099614518
+     ],
+     "pred_over_2sigma": [
+      1.956758837176801,
+      1.4777111912514536,
+      0.26921619502301103
+     ]
+    }
+   },
+   "posthoc_empirical": {
+    "n_pseudo_dates": 60,
+    "empirical_sigma_enu_mm": [
+     1.386322788578625,
+     1.2266049895047824,
+     3.127753719105422
+    ],
+    "observed_step_percentile_enu": [
+     100.0,
+     71.66666666666667,
+     35.0
+    ]
+   }
+  },
+  "FTNA": {
+   "lat": -14.3078068679,
+   "lon": -178.1209385232,
+   "n_pre": 98,
+   "n_post": 7,
+   "step_enu_mm": [
+    -2.514274498334804,
+    3.0331436732863732,
+    -0.8301971444001928
+   ],
+   "sigma_enu_mm": [
+    0.959,
+    0.864,
+    3.9230000000000005
+   ],
+   "dist_km": 416.7167732129014,
+   "models": {
+    "A_NP1_3.125": {
+     "pred_enu_mm": [
+      -1.2215519549852614,
+      0.9382064394619201,
+      0.5278237090087039
+     ],
+     "pred_over_2sigma": [
+      0.6368884019735461,
+      0.5429435413552778,
+      0.06727296826519294
+     ]
+    },
+    "A_NP2_3.125": {
+     "pred_enu_mm": [
+      -1.8881144755178503,
+      1.161333384969675,
+      0.8237466240274829
+     ],
+     "pred_over_2sigma": [
+      0.9844183918236967,
+      0.67206793111671,
+      0.10498937344219765
+     ]
+    },
+    "B1_refgeom_GCMT_NP1": {
+     "pred_enu_mm": [
+      -2.2262594842491206,
+      1.1344709941866142,
+      0.8796809161789919
+     ],
+     "pred_over_2sigma": [
+      1.1607192305782694,
+      0.6565225660802165,
+      0.11211839359915776
+     ]
+    },
+    "B1_refgeom_GCMT_NP2": {
+     "pred_enu_mm": [
+      -2.2516817891752425,
+      1.214261030281541,
+      0.8996452790558472
+     ],
+     "pred_over_2sigma": [
+      1.1739738212592505,
+      0.702697355487003,
+      0.11466292111341411
+     ]
+    }
+   },
+   "posthoc_empirical": {
+    "n_pseudo_dates": 60,
+    "empirical_sigma_enu_mm": [
+     1.7473662130709977,
+     1.3968680500019788,
+     5.0050627171264646
+    ],
+    "observed_step_percentile_enu": [
+     90.0,
+     98.33333333333333,
+     16.666666666666664
+    ]
+   }
+  },
+  "ASPA": {
+   "lat": -14.3260969083,
+   "lon": -170.7224321424,
+   "n_pre": 98,
+   "n_post": 7,
+   "step_enu_mm": [
+    -3.0122962708582546,
+    0.0879309724945845,
+    -6.857365939203096
+   ],
+   "sigma_enu_mm": [
+    1.3684603462146656,
+    0.791,
+    3.823
+   ],
+   "dist_km": 430.3197785186245,
+   "models": {
+    "A_NP1_3.125": {
+     "pred_enu_mm": [
+      -2.759450632204592,
+      -1.2628781200303985,
+      -0.9970872739366151
+     ],
+     "pred_over_2sigma": [
+      1.0082318570054227,
+      0.7982794690457639,
+      0.13040639209215474
+     ]
+    },
+    "A_NP2_3.125": {
+     "pred_enu_mm": [
+      -2.4221532851766456,
+      -1.1734023520420436,
+      -0.9014914322438792
+     ],
+     "pred_over_2sigma": [
+      0.884992134363494,
+      0.7417208293565383,
+      0.11790366626260518
+     ]
+    },
+    "B1_refgeom_GCMT_NP1": {
+     "pred_enu_mm": [
+      -1.8516278478855788,
+      -1.0505165014088178,
+      -0.7857616573925441
+     ],
+     "pred_over_2sigma": [
+      0.6765369025881589,
+      0.6640433005112628,
+      0.1027676768758232
+     ]
+    },
+    "B1_refgeom_GCMT_NP2": {
+     "pred_enu_mm": [
+      -1.889687234045748,
+      -1.0670314275556003,
+      -0.7509351923522304
+     ],
+     "pred_over_2sigma": [
+      0.6904428174600974,
+      0.6744825711476614,
+      0.09821281615906753
+     ]
+    }
+   },
+   "posthoc_empirical": {
+    "n_pseudo_dates": 60,
+    "empirical_sigma_enu_mm": [
+     1.5708534878033658,
+     2.1244711092999515,
+     5.63352750680929
+    ],
+    "observed_step_percentile_enu": [
+     98.33333333333333,
+     6.666666666666667,
+     80.0
+    ]
+   }
+  }
+ },
+ "decision": "detectable for A_NP1_3.125, A_NP2_3.125, B1_refgeom_GCMT_NP1, B1_refgeom_GCMT_NP2",
+ "posthoc_horizontal_summary": {
+  "A_NP1_3.125": {
+   "horizontal_chi2_empirical": 5.4061555326370545,
+   "n": 6,
+   "rms_horizontal_misfit_mm": 1.379324707963431
+  },
+  "A_NP2_3.125": {
+   "horizontal_chi2_empirical": 4.545316852319473,
+   "n": 6,
+   "rms_horizontal_misfit_mm": 1.2476007427714624
+  },
+  "B1_refgeom_GCMT_NP1": {
+   "horizontal_chi2_empirical": 5.349270836362644,
+   "n": 6,
+   "rms_horizontal_misfit_mm": 1.3448407471331605
+  },
+  "B1_refgeom_GCMT_NP2": {
+   "horizontal_chi2_empirical": 5.06251967202142,
+   "n": 6,
+   "rms_horizontal_misfit_mm": 1.3122466291378778
+  },
+  "null": {
+   "horizontal_chi2_empirical": 23.324464382102757,
+   "n": 6,
+   "rms_horizontal_misfit_mm": 2.8572753362826284
+  }
+ },
+ "posthoc_note": "Post-hoc. Predictions differ between planes/geometries by <= 1 mm, below the empirical sigma, so the regional GNSS cannot discriminate planes; it is an amplitude/sign hold-out only. Not a near-field data set: no joint inversion."
+}

@@ -1,0 +1,121 @@
+{
+  "schema": "us7000fxq2.bp_guards.v1",
+  "arrays": {
+    "NA": {
+      "source_run": "<project>/handoff/codex_event_campaign_20261205/runs/us7000fxq2_claude/bp_stage/us7000fxq2/bp_noise/prepared/us7000fxq2/NA/imaging/full",
+      "stations": 195,
+      "station_azimuth_range_deg": [
+        316.5,
+        334.8
+      ],
+      "station_distance_deg": [
+        49.98,
+        70.43
+      ],
+      "W46": {
+        "outside_40_90": 0,
+        "status": "pass"
+      },
+      "W37": {
+        "half_power_area_km2": 3082,
+        "sidelobe_beyond_60km": 0.349,
+        "status": "unresolved"
+      },
+      "W36": {
+        "statistic": "RMS(700-710 s)/RMS(600-690 s), stage-1 CC window starts 713 s (check window ends at -3 s, W49)",
+        "median": 0.98,
+        "max": 1.9,
+        "stations_ge2": 0,
+        "status": "pass"
+      },
+      "W40": {
+        "noise_max_statistic": 2.86,
+        "frames_total": 481,
+        "frames_pass": 172,
+        "frames_0_90s": 86,
+        "frames_0_90s_pass": 86,
+        "frames_0_90s_two_peaks": 30,
+        "frames_0_90s_edge": 0
+      }
+    },
+    "EU": {
+      "source_run": "<project>/handoff/codex_event_campaign_20261205/runs/us7000fxq2_claude/bp_stage/us7000fxq2/bp_noise/prepared/us7000fxq2/EU/imaging/full",
+      "stations": 207,
+      "station_azimuth_range_deg": [
+        30.2,
+        54.1
+      ],
+      "station_distance_deg": [
+        75.47,
+        89.99
+      ],
+      "W46": {
+        "outside_40_90": 0,
+        "status": "pass"
+      },
+      "W37": {
+        "half_power_area_km2": 3328,
+        "sidelobe_beyond_60km": 0.288,
+        "status": "unresolved"
+      },
+      "W36": {
+        "statistic": "RMS(700-710 s)/RMS(600-690 s), stage-1 CC window starts 713 s (check window ends at -3 s, W49)",
+        "median": 0.94,
+        "max": 1.87,
+        "stations_ge2": 0,
+        "status": "pass"
+      },
+      "W40": {
+        "noise_max_statistic": 3.172,
+        "frames_total": 481,
+        "frames_pass": 141,
+        "frames_0_90s": 86,
+        "frames_0_90s_pass": 86,
+        "frames_0_90s_two_peaks": 55,
+        "frames_0_90s_edge": 0
+      }
+    },
+    "AK": {
+      "source_run": "<project>/handoff/codex_event_campaign_20261205/runs/us7000fxq2_claude/bp_stage/us7000fxq2/bp_noise/prepared/us7000fxq2/AK/imaging/full",
+      "stations": 138,
+      "station_azimuth_range_deg": [
+        325.0,
+        341.8
+      ],
+      "station_distance_deg": [
+        73.29,
+        89.99
+      ],
+      "W46": {
+        "outside_40_90": 0,
+        "status": "pass"
+      },
+      "W37": {
+        "half_power_area_km2": 4561,
+        "sidelobe_beyond_60km": 0.317,
+        "status": "unresolved"
+      },
+      "W36": {
+        "statistic": "RMS(700-710 s)/RMS(600-690 s), stage-1 CC window starts 713 s (check window ends at -3 s, W49)",
+        "median": 0.97,
+        "max": 2.17,
+        "stations_ge2": 1,
+        "status": "alignment_on_coda_flag_for_1_stations"
+      },
+      "W40": {
+        "noise_max_statistic": 2.515,
+        "frames_total": 481,
+        "frames_pass": 189,
+        "frames_0_90s": 86,
+        "frames_0_90s_pass": 86,
+        "frames_0_90s_two_peaks": 22,
+        "frames_0_90s_edge": 0
+      }
+    }
+  },
+  "method": {
+    "W37": "linearised plane-wave response, 0.5-2 Hz, iasp91 P slowness, same grid",
+    "W40": "frame statistic / same-operator noise max",
+    "frame_window": "0-90 s summary (FF t95 + 10 s applied in interpretation)"
+  }
+}

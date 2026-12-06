@@ -1,0 +1,151 @@
+{
+ "schema": "coseismic.fm_t_weight_gate.v1",
+ "config": {
+  "weights": [
+   0.0,
+   0.25,
+   0.5,
+   0.75,
+   1.0
+  ],
+  "cv_tolerance": 0.005,
+  "leverage_cap": 0.25,
+  "stability_fraction": 0.1,
+  "stability_trials": 300,
+  "stability_ratio": 1.5,
+  "stability_margin_deg": 5.0,
+  "t_only_kagan_deg": 10.0,
+  "t_only_zr_fit_change": 0.01,
+  "seed": 20261204
+ },
+ "records": 96,
+ "stations": 50,
+ "T_records": 28,
+ "fixed_source": true,
+ "leverage": {
+  "n_T_stations": 28,
+  "cap": 0.25,
+  "raw_max_share": 0.2011586073563801,
+  "capped_max_share": 0.2011586073563801,
+  "capped_stations": []
+ },
+ "stability_p95_deg": {
+  "w0": 2.5719288788013737,
+  "w0.25": 2.1936057702610565,
+  "limit": 7.571928878801374
+ },
+ "status": "ok",
+ "flags": [],
+ "chosen_weight": 0.25,
+ "coefficients": [
+  -371.8007653967127,
+  -124.14792461216835,
+  180.27790886472502,
+  438.54404199136206,
+  -104.48402367786433
+ ],
+ "tensor_USE_Nm": [
+  [
+   4.9594869000888104e+20,
+   4.3854404199136205e+20,
+   1.0448402367786433e+20
+  ],
+  [
+   4.3854404199136205e+20,
+   -3.718007653967127e+20,
+   -1.8027790886472502e+20
+  ],
+  [
+   1.0448402367786433e+20,
+   -1.8027790886472502e+20,
+   -1.2414792461216835e+20
+  ]
+ ],
+ "Mw": 7.813010918460166,
+ "kagan_to_w0_deg": 0.7131812716353674,
+ "zr_training_fit_relative_change": 0.0003502528528296356,
+ "scan": [
+  {
+   "w": 0.0,
+   "cv_ZR_mean_normalized_L1": 0.42153374048388176,
+   "Mw": 7.811197663107645,
+   "zr_training_pooled_nrmse": 0.7528817557427226,
+   "dipslip_share": 0.7103045894161065,
+   "kagan_to_w0_deg": 1.7075472925031877e-06
+  },
+  {
+   "w": 0.25,
+   "cv_ZR_mean_normalized_L1": 0.4182643085346776,
+   "Mw": 7.813010918460166,
+   "zr_training_pooled_nrmse": 0.7531454547255149,
+   "dipslip_share": 0.7224567019597791,
+   "kagan_to_w0_deg": 0.7131812716353674
+  },
+  {
+   "w": 0.5,
+   "cv_ZR_mean_normalized_L1": 0.41743356116713654,
+   "Mw": 7.815300068156757,
+   "zr_training_pooled_nrmse": 0.753349082798723,
+   "dipslip_share": 0.7302951531855328,
+   "kagan_to_w0_deg": 1.3932667130756806
+  },
+  {
+   "w": 0.75,
+   "cv_ZR_mean_normalized_L1": 0.4170138605873812,
+   "Mw": 7.818188119299979,
+   "zr_training_pooled_nrmse": 0.7534871057447559,
+   "dipslip_share": 0.7378825684841687,
+   "kagan_to_w0_deg": 2.0511851471016227
+  },
+  {
+   "w": 1.0,
+   "cv_ZR_mean_normalized_L1": 0.4167780052141637,
+   "Mw": 7.820686627389898,
+   "zr_training_pooled_nrmse": 0.7535811225586542,
+   "dipslip_share": 0.744032759276901,
+   "kagan_to_w0_deg": 2.5641958572556267
+  }
+ ],
+ "station_multipliers": {
+  "CN.DRLN": 1.0,
+  "CN.KGNO": 1.0,
+  "DK.NOR": 1.0,
+  "G.IVI": 1.0,
+  "G.PPTF": 1.0,
+  "G.WUS": 1.0,
+  "HV.MLOD": 1.0,
+  "IC.BJT": 1.0,
+  "IC.ENH": 1.0,
+  "IC.WMQ": 1.0,
+  "II.ALE": 1.0,
+  "II.MSVF": 1.0,
+  "II.OBN": 1.0,
+  "II.TLY": 1.0,
+  "IM.TKL": 1.0,
+  "IU.AFI": 1.0,
+  "IU.GUMO": 1.0,
+  "IU.JOHN": 1.0,
+  "IU.KEV": 1.0,
+  "IU.MA2": 1.0,
+  "IU.WAKE": 1.0,
+  "IU.XMAS": 1.0,
+  "KS.NAWB": 1.0,
+  "TD.TD006": 1.0,
+  "TX.APMT": 1.0,
+  "UO.ALSE": 1.0,
+  "UW.EPH2": 1.0,
+  "CN.RES": 1.0
+ },
+ "input": {
+  "results": "fm/us7000asvb/ZRT_v3/prefix_8000s/RESULTS.json",
+  "results_sha256": "dcbec788a240df34e6e02f92f0a2bd10b0c2c09a541090da06279f7c6db07884",
+  "model": "legacy",
+  "components": [
+   "Z",
+   "R",
+   "T"
+  ],
+  "Nold": 52.0,
+  "gate_sha256": "b31af5b7170befa91e20817e36aa38ac6d56af6790ab78a17ece938d036b67db"
+ }
+}

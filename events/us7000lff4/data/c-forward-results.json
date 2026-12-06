@@ -1,0 +1,715 @@
+{
+ "schema": "us7000lff4.c_forward.v1",
+ "split": {
+  "written_utc": "2026-12-05T18:22:34Z",
+  "written_before": "any forward prediction of the 2026-12-05 FF models against these observations (FF runs still annealing at this time)",
+  "observations": {
+   "insar": "COMET LiCSAR Sentinel-1 163D pair 20231122_20231204, three frames, recomputed points (three_layer nearfield_audit/us7000lff4/recompute/insar_163D_*.csv; sha256 identical to the 2026-11-29 historical CSVs per RAW_REPRODUCTION_AND_GATE.json); LOS positive toward satellite; look vector ground->satellite",
+   "gnss": "NGL IGS20 daily DVAO offset (RAW_REPRODUCTION_AND_GATE.json); PGEN/PMIN offsets computed 2026-12-05 are below their pre-event scatter and are not used"
+  },
+  "training": [
+   "163D_08148 (epicentral coast)",
+   "163D_07930 (north)"
+  ],
+  "holdout": [
+   "163D_08317 (south frame, whole frame = geographic block)",
+   "DVAO (184 km SW)"
+  ],
+  "ramp_policy": "per-frame linear ramp (offset + east + north gradient) estimated on training frames only; the holdout frame gets NO ramp or offset fit (raw prediction RMS and correlation reported; an offset-only variant is labelled as using holdout data)",
+  "sequence_policy": "every observation spans the 2023-12-02 16:03 M6.4, 18:09 M6.3, 20:52 M6.0, 2023-12-03 10:35 M6.6, 14:35 M6.0, 19:49 M6.9 events and ~2 days of afterslip; a labelled variant adds fixed USGS-Mww aftershock sources; neither variant removes afterslip",
+  "role": "C far-field control only (forward prediction of teleseismic-only FF models). No near-field joint inversion is admitted for this event (sequence contamination, no independent ascending track, single GNSS station)."
+ },
+ "models": [
+  {
+   "label": "A_NP1",
+   "frames": {
+    "163D_08148": {
+     "n": 382,
+     "ramp": [
+      -0.006405256654442726,
+      0.009785051569560685,
+      0.01565356524457776
+     ],
+     "rms_cm": 2.3376528909570027,
+     "corr_raw": 0.10137178377166058,
+     "obs_rms_cm": 1.8235069012561604
+    },
+    "163D_07930": {
+     "n": 114,
+     "ramp": [
+      0.057760988106476896,
+      -0.024527138794006934,
+      -0.0023992988678256996
+     ],
+     "rms_cm": 1.6991894281583355,
+     "corr_raw": 0.2687187361304414,
+     "obs_rms_cm": 1.711006208486855
+    },
+    "163D_08317": {
+     "n": 599,
+     "rms_raw_cm": 1.9201867130651653,
+     "corr_raw": 0.050172514900178315,
+     "rms_offset_only_cm_uses_holdout": 1.915473364276059,
+     "obs_rms_raw_cm": 1.9115775971301163
+    }
+   },
+   "train_rms_cm": 2.2073151540993607,
+   "DVAO": {
+    "pred_enu_cm": [
+     0.287,
+     0.031,
+     -0.158
+    ],
+    "obs_enu_cm": [
+     0.719,
+     0.158,
+     -0.299
+    ],
+    "horiz_misfit_cm": 0.4506928483481896
+   },
+   "run_dir": "<project>/handoff/codex_event_campaign_20261205/runs/us7000lff4_claude/zr_20261205/us7000lff4/ff/runs_consumer_v2/NP1/B_seed-7"
+  },
+  {
+   "label": "A_NP1 + aftershocks",
+   "frames": {
+    "163D_08148": {
+     "n": 382,
+     "ramp": [
+      -0.012281316366332989,
+      0.008397587377587341,
+      0.013325280956332388
+     ],
+     "rms_cm": 2.2993713965284575,
+     "corr_raw": 0.1788393112589166,
+     "obs_rms_cm": 1.8235069012561604
+    },
+    "163D_07930": {
+     "n": 114,
+     "ramp": [
+      0.05101028345649585,
+      -0.022545880818343567,
+      -0.0037564607710886284
+     ],
+     "rms_cm": 1.6973341005046074,
+     "corr_raw": 0.6144866513127641,
+     "obs_rms_cm": 1.711006208486855
+    },
+    "163D_08317": {
+     "n": 599,
+     "rms_raw_cm": 1.929797435983041,
+     "corr_raw": 0.026502254680396117,
+     "rms_offset_only_cm_uses_holdout": 1.925578837331044,
+     "obs_rms_raw_cm": 1.9115775971301163
+    }
+   },
+   "train_rms_cm": 2.175793828290243,
+   "DVAO": {
+    "pred_enu_cm": [
+     0.254,
+     -0.101,
+     -0.199
+    ],
+    "obs_enu_cm": [
+     0.719,
+     0.158,
+     -0.299
+    ],
+    "horiz_misfit_cm": 0.5322937918277624
+   },
+   "run_dir": "<project>/handoff/codex_event_campaign_20261205/runs/us7000lff4_claude/zr_20261205/us7000lff4/ff/runs_consumer_v2/NP1/B_seed-7",
+   "sequence_variant": true
+  },
+  {
+   "label": "A_NP2",
+   "frames": {
+    "163D_08148": {
+     "n": 382,
+     "ramp": [
+      -0.008409285959950696,
+      0.007623624004581617,
+      0.014873150708108745
+     ],
+     "rms_cm": 1.795366012229961,
+     "corr_raw": 0.26644791309487126,
+     "obs_rms_cm": 1.8235069012561604
+    },
+    "163D_07930": {
+     "n": 114,
+     "ramp": [
+      0.05324523723174323,
+      -0.023283934622064784,
+      -0.0031483696500056377
+     ],
+     "rms_cm": 1.6974975880011154,
+     "corr_raw": 0.5943738957701031,
+     "obs_rms_cm": 1.711006208486855
+    },
+    "163D_08317": {
+     "n": 599,
+     "rms_raw_cm": 1.9042787959067078,
+     "corr_raw": 0.10582115871852205,
+     "rms_offset_only_cm_uses_holdout": 1.9008886783995544,
+     "obs_rms_raw_cm": 1.9115775971301163
+    }
+   },
+   "train_rms_cm": 1.773350165789767,
+   "DVAO": {
+    "pred_enu_cm": [
+     0.218,
+     -0.116,
+     -0.135
+    ],
+    "obs_enu_cm": [
+     0.719,
+     0.158,
+     -0.299
+    ],
+    "horiz_misfit_cm": 0.5705069433676363
+   },
+   "run_dir": "<project>/handoff/codex_event_campaign_20261205/runs/us7000lff4_claude/zr_20261205/us7000lff4/ff/runs_consumer_v2/NP2/B_seed-7"
+  },
+  {
+   "label": "A_NP2 + aftershocks",
+   "frames": {
+    "163D_08148": {
+     "n": 382,
+     "ramp": [
+      -0.014285345671840958,
+      0.006236159812608281,
+      0.012544866419863378
+     ],
+     "rms_cm": 1.7788890775191197,
+     "corr_raw": 0.3688848226835348,
+     "obs_rms_cm": 1.8235069012561604
+    },
+    "163D_07930": {
+     "n": 114,
+     "ramp": [
+      0.046494532581762206,
+      -0.021302676646401425,
+      -0.004505531553268587
+     ],
+     "rms_cm": 1.6964917462615388,
+     "corr_raw": 0.6139271092798363,
+     "obs_rms_cm": 1.711006208486855
+    },
+    "163D_08317": {
+     "n": 599,
+     "rms_raw_cm": 1.9135274535216857,
+     "corr_raw": 0.07398233694694377,
+     "rms_offset_only_cm_uses_holdout": 1.9105529696813575,
+     "obs_rms_raw_cm": 1.9115775971301163
+    }
+   },
+   "train_rms_cm": 1.7602923772507089,
+   "DVAO": {
+    "pred_enu_cm": [
+     0.186,
+     -0.247,
+     -0.176
+    ],
+    "obs_enu_cm": [
+     0.719,
+     0.158,
+     -0.299
+    ],
+    "horiz_misfit_cm": 0.6698222028300778
+   },
+   "run_dir": "<project>/handoff/codex_event_campaign_20261205/runs/us7000lff4_claude/zr_20261205/us7000lff4/ff/runs_consumer_v2/NP2/B_seed-7",
+   "sequence_variant": true
+  },
+  {
+   "label": "B1_NP1_v6",
+   "frames": {
+    "163D_08148": {
+     "n": 382,
+     "ramp": [
+      -0.004962783410992032,
+      0.009258953735911648,
+      0.016432681347916193
+     ],
+     "rms_cm": 2.1796764639985278,
+     "corr_raw": 0.0985626893770122,
+     "obs_rms_cm": 1.8235069012561604
+    },
+    "163D_07930": {
+     "n": 114,
+     "ramp": [
+      0.057524987856506865,
+      -0.024489892631919877,
+      -0.0025226396655049377
+     ],
+     "rms_cm": 1.699386906599206,
+     "corr_raw": 0.2963487800631772,
+     "obs_rms_cm": 1.711006208486855
+    },
+    "163D_08317": {
+     "n": 599,
+     "rms_raw_cm": 1.916339081347604,
+     "corr_raw": 0.06448495298636166,
+     "rms_offset_only_cm_uses_holdout": 1.9115286220818066,
+     "obs_rms_raw_cm": 1.9115775971301163
+    }
+   },
+   "train_rms_cm": 2.0791303587549512,
+   "DVAO": {
+    "pred_enu_cm": [
+     0.289,
+     0.033,
+     -0.155
+    ],
+    "obs_enu_cm": [
+     0.719,
+     0.158,
+     -0.299
+    ],
+    "horiz_misfit_cm": 0.44723838658574266
+   },
+   "run_dir": "<project>/handoff/codex_event_campaign_20261205/runs/us7000lff4_claude/zr_20261205/us7000lff4/ff/runs_consumer_v2/NP1/B_v6_seed-7"
+  },
+  {
+   "label": "B1_NP1_v6 + aftershocks",
+   "frames": {
+    "163D_08148": {
+     "n": 382,
+     "ramp": [
+      -0.010838843122882283,
+      0.007871489543938306,
+      0.014104397059670828
+     ],
+     "rms_cm": 2.1371552001257133,
+     "corr_raw": 0.1879883162404649,
+     "obs_rms_cm": 1.8235069012561604
+    },
+    "163D_07930": {
+     "n": 114,
+     "ramp": [
+      0.050774283206525835,
+      -0.0225086346562565,
+      -0.0038798015687678718
+     ],
+     "rms_cm": 1.6975639180107325,
+     "corr_raw": 0.6153307365716857,
+     "obs_rms_cm": 1.711006208486855
+    },
+    "163D_08317": {
+     "n": 599,
+     "rms_raw_cm": 1.9257975079743002,
+     "corr_raw": 0.038749312549657765,
+     "rms_offset_only_cm_uses_holdout": 1.921487427829601,
+     "obs_rms_raw_cm": 1.9115775971301163
+    }
+   },
+   "train_rms_cm": 2.044502664815729,
+   "DVAO": {
+    "pred_enu_cm": [
+     0.257,
+     -0.098,
+     -0.196
+    ],
+    "obs_enu_cm": [
+     0.719,
+     0.158,
+     -0.299
+    ],
+    "horiz_misfit_cm": 0.5285235526413556
+   },
+   "run_dir": "<project>/handoff/codex_event_campaign_20261205/runs/us7000lff4_claude/zr_20261205/us7000lff4/ff/runs_consumer_v2/NP1/B_v6_seed-7",
+   "sequence_variant": true
+  },
+  {
+   "label": "B1_NP2_v6",
+   "frames": {
+    "163D_08148": {
+     "n": 382,
+     "ramp": [
+      -0.00948594254216891,
+      0.007614043097380615,
+      0.014422657509745418
+     ],
+     "rms_cm": 1.7841333887681152,
+     "corr_raw": 0.28843689067383316,
+     "obs_rms_cm": 1.8235069012561604
+    },
+    "163D_07930": {
+     "n": 114,
+     "ramp": [
+      0.05278606621005482,
+      -0.023100857897292455,
+      -0.003061392228937282
+     ],
+     "rms_cm": 1.696524650702609,
+     "corr_raw": 0.6020303997269657,
+     "obs_rms_cm": 1.711006208486855
+    },
+    "163D_08317": {
+     "n": 599,
+     "rms_raw_cm": 1.9090632293878425,
+     "corr_raw": 0.08920667724261622,
+     "rms_offset_only_cm_uses_holdout": 1.905133216396179,
+     "obs_rms_raw_cm": 1.9115775971301163
+    }
+   },
+   "train_rms_cm": 1.7643825658578274,
+   "DVAO": {
+    "pred_enu_cm": [
+     0.264,
+     -0.07,
+     -0.146
+    ],
+    "obs_enu_cm": [
+     0.719,
+     0.158,
+     -0.299
+    ],
+    "horiz_misfit_cm": 0.50929214703949
+   },
+   "run_dir": "<project>/handoff/codex_event_campaign_20261205/runs/us7000lff4_claude/zr_20261205/us7000lff4/ff/runs_consumer_v2/NP2/B_v6_seed-7"
+  },
+  {
+   "label": "B1_NP2_v6 + aftershocks",
+   "frames": {
+    "163D_08148": {
+     "n": 382,
+     "ramp": [
+      -0.015362002254059162,
+      0.006226578905407275,
+      0.012094373221500056
+     ],
+     "rms_cm": 1.776478717400703,
+     "corr_raw": 0.3831517814834674,
+     "obs_rms_cm": 1.8235069012561604
+    },
+    "163D_07930": {
+     "n": 114,
+     "ramp": [
+      0.04603536156007379,
+      -0.021119599921629092,
+      -0.004418554132200221
+     ],
+     "rms_cm": 1.6956101607934684,
+     "corr_raw": 0.6153217294383849,
+     "obs_rms_cm": 1.711006208486855
+    },
+    "163D_08317": {
+     "n": 599,
+     "rms_raw_cm": 1.9184351865931006,
+     "corr_raw": 0.06008210597686327,
+     "rms_offset_only_cm_uses_holdout": 1.914954746539504,
+     "obs_rms_raw_cm": 1.9115775971301163
+    }
+   },
+   "train_rms_cm": 1.7582212242065975,
+   "DVAO": {
+    "pred_enu_cm": [
+     0.231,
+     -0.202,
+     -0.187
+    ],
+    "obs_enu_cm": [
+     0.719,
+     0.158,
+     -0.299
+    ],
+    "horiz_misfit_cm": 0.6063241721042895
+   },
+   "run_dir": "<project>/handoff/codex_event_campaign_20261205/runs/us7000lff4_claude/zr_20261205/us7000lff4/ff/runs_consumer_v2/NP2/B_v6_seed-7",
+   "sequence_variant": true
+  },
+  {
+   "label": "B1_GCMT_NP1",
+   "frames": {
+    "163D_08148": {
+     "n": 382,
+     "ramp": [
+      -0.026389319553124783,
+      0.014779764599698226,
+      0.003027876085758519
+     ],
+     "rms_cm": 3.9503441664390175,
+     "corr_raw": 0.1586931539348565,
+     "obs_rms_cm": 1.8235069012561604
+    },
+    "163D_07930": {
+     "n": 114,
+     "ramp": [
+      0.05647101735773337,
+      -0.024019659453028714,
+      -0.0021796019417054044
+     ],
+     "rms_cm": 1.6942078846888344,
+     "corr_raw": 0.4445442324687308,
+     "obs_rms_cm": 1.711006208486855
+    },
+    "163D_08317": {
+     "n": 599,
+     "rms_raw_cm": 1.9264714462309107,
+     "corr_raw": 0.03587122628183391,
+     "rms_offset_only_cm_uses_holdout": 1.9225731451459054,
+     "obs_rms_raw_cm": 1.9115775971301163
+    }
+   },
+   "train_rms_cm": 3.560653163444858,
+   "DVAO": {
+    "pred_enu_cm": [
+     0.302,
+     0.165,
+     -0.186
+    ],
+    "obs_enu_cm": [
+     0.719,
+     0.158,
+     -0.299
+    ],
+    "horiz_misfit_cm": 0.41709354758724326
+   },
+   "run_dir": "<project>/handoff/codex_event_campaign_20261205/runs/us7000lff4_claude/zr_20261205_refgeom/us7000lff4/ff/runs_consumer_v2/NP1/B_seed-7"
+  },
+  {
+   "label": "B1_GCMT_NP1 + aftershocks",
+   "frames": {
+    "163D_08148": {
+     "n": 382,
+     "ramp": [
+      -0.032265379265015035,
+      0.013392300407724881,
+      0.0006995917975131591
+     ],
+     "rms_cm": 3.9330933259574623,
+     "corr_raw": 0.19475845709131137,
+     "obs_rms_cm": 1.8235069012561604
+    },
+    "163D_07930": {
+     "n": 114,
+     "ramp": [
+      0.04972031270775235,
+      -0.022038401477365358,
+      -0.003536763844968333
+     ],
+     "rms_cm": 1.6926595534040558,
+     "corr_raw": 0.6250350783348531,
+     "obs_rms_cm": 1.711006208486855
+    },
+    "163D_08317": {
+     "n": 599,
+     "rms_raw_cm": 1.9368448671492202,
+     "corr_raw": 0.016129985320822823,
+     "rms_offset_only_cm_uses_holdout": 1.9333939341733997,
+     "obs_rms_raw_cm": 1.9115775971301163
+    }
+   },
+   "train_rms_cm": 3.5457448981221065,
+   "DVAO": {
+    "pred_enu_cm": [
+     0.269,
+     0.034,
+     -0.227
+    ],
+    "obs_enu_cm": [
+     0.719,
+     0.158,
+     -0.299
+    ],
+    "horiz_misfit_cm": 0.46659333389216795
+   },
+   "run_dir": "<project>/handoff/codex_event_campaign_20261205/runs/us7000lff4_claude/zr_20261205_refgeom/us7000lff4/ff/runs_consumer_v2/NP1/B_seed-7",
+   "sequence_variant": true
+  },
+  {
+   "label": "B1_GCMT_NP2",
+   "frames": {
+    "163D_08148": {
+     "n": 382,
+     "ramp": [
+      0.0013511428719033048,
+      0.004215309091512021,
+      0.02173264151102732
+     ],
+     "rms_cm": 1.6593604361871,
+     "corr_raw": 0.24880935525201775,
+     "obs_rms_cm": 1.8235069012561604
+    },
+    "163D_07930": {
+     "n": 114,
+     "ramp": [
+      0.052986138530554054,
+      -0.02324978391990042,
+      -0.0033975235001887597
+     ],
+     "rms_cm": 1.6951293299794328,
+     "corr_raw": 0.6162815997420681,
+     "obs_rms_cm": 1.711006208486855
+    },
+    "163D_08317": {
+     "n": 599,
+     "rms_raw_cm": 1.9117735359237276,
+     "corr_raw": 0.06790621713151196,
+     "rms_offset_only_cm_uses_holdout": 1.9085652680187262,
+     "obs_rms_raw_cm": 1.9115775971301163
+    }
+   },
+   "train_rms_cm": 1.6676494157405173,
+   "DVAO": {
+    "pred_enu_cm": [
+     0.307,
+     0.171,
+     -0.132
+    ],
+    "obs_enu_cm": [
+     0.719,
+     0.158,
+     -0.299
+    ],
+    "horiz_misfit_cm": 0.41186002029680774
+   },
+   "run_dir": "<project>/handoff/codex_event_campaign_20261205/runs/us7000lff4_claude/zr_20261205_refgeom/us7000lff4/ff/runs_consumer_v2/NP2/B_seed-7"
+  },
+  {
+   "label": "B1_GCMT_NP2 + aftershocks",
+   "frames": {
+    "163D_08148": {
+     "n": 382,
+     "ramp": [
+      -0.004524916839986954,
+      0.0028278448995386774,
+      0.019404357222781957
+     ],
+     "rms_cm": 1.629562340999001,
+     "corr_raw": 0.4066810577678572,
+     "obs_rms_cm": 1.8235069012561604
+    },
+    "163D_07930": {
+     "n": 114,
+     "ramp": [
+      0.04623543388057302,
+      -0.021268525944237057,
+      -0.004754685403451687
+     ],
+     "rms_cm": 1.6941595873112127,
+     "corr_raw": 0.6210262765289314,
+     "obs_rms_cm": 1.711006208486855
+    },
+    "163D_08317": {
+     "n": 599,
+     "rms_raw_cm": 1.9206718909847338,
+     "corr_raw": 0.037433718542192705,
+     "rms_offset_only_cm_uses_holdout": 1.9178658483975481,
+     "obs_rms_raw_cm": 1.9115775971301163
+    }
+   },
+   "train_rms_cm": 1.64463386471815,
+   "DVAO": {
+    "pred_enu_cm": [
+     0.275,
+     0.039,
+     -0.173
+    ],
+    "obs_enu_cm": [
+     0.719,
+     0.158,
+     -0.299
+    ],
+    "horiz_misfit_cm": 0.4600760867774935
+   },
+   "run_dir": "<project>/handoff/codex_event_campaign_20261205/runs/us7000lff4_claude/zr_20261205_refgeom/us7000lff4/ff/runs_consumer_v2/NP2/B_seed-7",
+   "sequence_variant": true
+  },
+  {
+   "label": "aftershocks only",
+   "frames": {
+    "163D_08148": {
+     "n": 382,
+     "ramp": [
+      0.004285172230685848,
+      0.0010275478991948785,
+      0.018051125563195845
+     ],
+     "rms_cm": 1.7688449603068825,
+     "corr_raw": 0.4808688977163383,
+     "obs_rms_cm": 1.8235069012561604
+    },
+    "163D_07930": {
+     "n": 114,
+     "ramp": [
+      0.0493074709095771,
+      -0.02336322205874875,
+      -0.007790076951723181
+     ],
+     "rms_cm": 1.7091229671971118,
+     "corr_raw": 0.5524825198917492,
+     "obs_rms_cm": 1.711006208486855
+    },
+    "163D_08317": {
+     "n": 599,
+     "rms_raw_cm": 1.9171785993732902,
+     "corr_raw": -0.13382527207574565,
+     "rms_offset_only_cm_uses_holdout": 1.9167328785462587,
+     "obs_rms_raw_cm": 1.9115775971301163
+    }
+   },
+   "train_rms_cm": 1.7552983862543665,
+   "DVAO": {
+    "pred_enu_cm": [
+     -0.033,
+     -0.131,
+     -0.041
+    ],
+    "obs_enu_cm": [
+     0.719,
+     0.158,
+     -0.299
+    ],
+    "horiz_misfit_cm": 0.8055935759975575
+   },
+   "sequence_variant": true
+  },
+  {
+   "label": "zero model",
+   "frames": {
+    "163D_08148": {
+     "n": 382,
+     "ramp": [
+      0.010161231942576118,
+      0.0024150120911682095,
+      0.02037940985144122
+     ],
+     "rms_cm": 1.8235069012561604,
+     "corr_raw": NaN,
+     "obs_rms_cm": 1.8235069012561604
+    },
+    "163D_07930": {
+     "n": 114,
+     "ramp": [
+      0.05605817555955813,
+      -0.025344480034412115,
+      -0.006432915048460244
+     ],
+     "rms_cm": 1.711006208486855,
+     "corr_raw": NaN,
+     "obs_rms_cm": 1.711006208486855
+    },
+    "163D_08317": {
+     "n": 599,
+     "rms_raw_cm": 1.9115775971301163,
+     "corr_raw": NaN,
+     "rms_offset_only_cm_uses_holdout": 1.9112678252268085,
+     "obs_rms_raw_cm": 1.9115775971301163
+    }
+   },
+   "train_rms_cm": 1.7982729113627705,
+   "DVAO": {
+    "pred_enu_cm": [
+     0.0,
+     0.0,
+     -0.0
+    ],
+    "obs_enu_cm": [
+     0.719,
+     0.158,
+     -0.299
+    ],
+    "horiz_misfit_cm": 0.7361448251889489
+   }
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "event_id": "us7000s789",
+ "created_by": "Claude subagent 2026-12-05",
+ "searched": [
+  {
+   "source": "NGL DataHoldings.txt (copy retrieved 2026-12-05T17:51Z by the kawn run, reused read-only)",
+   "result": "active-in-2026 stations within 800 km: TONG 291 km, FTNA 548, NIUM/NUE1 587, QSVP/USP1 641-643, SAMO 657, ASPA 690, LAUT 755; VAVS (158 km) ended 2017-10; no station within 280 km active in 2026"
+  },
+  {
+   "source": "NGL steps.txt (retrieved 2026-12-05T21:44:13Z)",
+   "result": "all nine stations carry a us7000s789 entry with code 2 at the fixed 912.011 km radius (W57: radius-based list, not detections)"
+  },
+  {
+   "source": "NGL IGS20 daily tenv3 for the nine stations",
+   "files": {
+    "ASPA.tenv3": "156ec33dd0dad4e20bdaa4fa6b1bcf8bebbce51e0cc661cfd585c8e7d44d5147",
+    "FTNA.tenv3": "c2ca4b2969a1f72cd5ca692b6688f607d1f77ee3acae707b3817d278ec39f3af",
+    "LAUT.tenv3": "6e9700f000a1e94625aa8a3c952033cb44d92dfbcc74017347f7fba10ac27ef5",
+    "NIUM.tenv3": "d7997030ea2e4b5647c2eda2d1b17cbfcfa67b548465021977ffc2cb278045ca",
+    "NUE1.tenv3": "45bb95e68f82ebcd919d732c54d9a3220e85eb243e94632fab18fc6b2df8168d",
+    "QSVP.tenv3": "b109ead4fa53c22a3fd364344c07680e51faacb49debe3f54f523229f7dcfee4",
+    "SAMO.tenv3": "db21442b95a6e238103ab43aa9dd6c082ba0799b0fb5ffb9a9e60164a34f9950",
+    "TONG.tenv3": "f645ea7b4fe748d42e23fdefd44ea14e2a67c1c692d3998014f6bb5b15d0a65f",
+    "USP1.tenv3": "de1b01d4f8385046435a59a6d16a5b9bc8014705cda3bac465b1f6d55d10cdeb"
+   }
+  },
+  {
+   "source": "COMET LiCSAR event page and EQ product directory",
+   "result": "https://comet.nerc.ac.uk/earthquakes/us7000s789 404\nhttps://gws-access.jasmin.ac.uk/public/nceo_geohazards/LiCSAR_products/EQ/us7000s789/ 404\nhttps://earthquake.usgs.gov/product/finite-fault/us7000s789/us/ 403\n2026-12-05T21:49:20Z"
+  },
+  {
+   "source": "USGS finite-fault product page",
+   "result": "403/none; ComCat products list has no finite-fault (ref/comcat_us7000s789.geojson)"
+  },
+  {
+   "source": "literature search (OpenAlex, Crossref, web) for post-event geodetic/InSAR studies",
+   "result": "none found (see B2)"
+  }
+ ],
+ "conclusion": "No near-field data (no GNSS within 280 km, no InSAR). Applicability decided by predicted static amplitude vs noise (W49) in c_gnss/C_REGIONAL_GNSS_CHECK.json; no joint inversion possible."
+}

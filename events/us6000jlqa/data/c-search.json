@@ -1,0 +1,29 @@
+{
+ "schema": "us6000jlqa.c_search.v1",
+ "checked_utc": "2026-12-05",
+ "admitted": {
+  "GNSS": "Event-2-separated static offsets at 44 sites: NGL IGS20 5-min kinematic (kenv, 19 sites, Feb 6 window after minus before 10:24 UTC) and Dong et al. 2025 GJI 1-Hz windows (Zenodo 10.5281/zenodo.11456454); downloaded 2026-11-29 (prefetch benchmark us6000jllz/external_20261129/nearfield, MANIFEST.json with hashes), audited 2026-12-02 (CONDITIONAL_TRAINING_GATE.json, 44/44 values match)."
+ },
+ "checked_not_admitted": [
+  {
+   "source": "NGL steps file (steps.txt, downloaded 2026-11-29)",
+   "result": "flags us6000jlqa at 205 stations (distance-based flags on the same day as us6000jllz, 306 flags); not offsets"
+  },
+  {
+   "source": "NGL IGS20 daily tenv3 (24 sites, 2026-11-29)",
+   "result": "daily solutions contain both mainshocks and the 01:28 Mw 6.7 -> not separable for event 2; used only as a combined-doublet check"
+  },
+  {
+   "source": "COMET LiCSAR (6 frames, 596 MB), Zheng et al. Zenodo 10.5281/zenodo.10242555, Sun 2025 Zenodo 10.5281/zenodo.17113589, Cheloni ALOS-2, Xu et al. S1 offsets",
+   "result": "every SAR/optical pair spans both events (first post-event acquisitions 2023-02-09/10) -> InSAR/offsets not admitted to a single-event joint inversion; would need a doublet model that fits both events together"
+  },
+  {
+   "source": "ESM / KOERI strong motion (16 ev2 stations)",
+   "result": "short, high-passed records -> no static offsets; native C has no strong-motion static type (W22)"
+  },
+  {
+   "source": "Surface-rupture maps (Reitman et al. 2023; Provost et al. 2024; Softa et al. 2024)",
+   "result": "used only as independent plane/extent evidence in B, not as inversion data"
+  }
+ ]
+}

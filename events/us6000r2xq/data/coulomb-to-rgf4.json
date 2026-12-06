@@ -1,0 +1,579 @@
+{
+ "design": "Claude 2026-12-05 us6000r2xq, D question 'triggering' (new): static Coulomb stress change imparted by each saved us6000r2xq FF model\n(A NP1/NP2 3.125 and 6.0 km/s, B GCMT reference geometry) at the hypocentre of the 10 Oct 2025 Mw 7.6 (us6000rgf4, ComCat 60.1875 S 61.8164 W,\n5.6 km; 15.7 km from the r2xq epicentre at azimuth 22 deg), resolved on the four candidate rgf4 receiver planes (rgf4 production ZR 284/81/-9 and\n15/81/-171; GCMT C202510102029A 106/66/11 and 12/80/156; values from results/us6000rgf4.md and the rgf4 reference file).\nOkada half-space (lambda = mu = 30 GPa, pyrocko okada_ext; derivative layout verified against finite differences: reshape(3,3)[a,b] = du_b/dx_a,\nNED coordinates), effective friction 0.4 (King et al. 1994 convention: dCFS = dtau + mu' dsigma_n, tension positive).\nBecause the hypocentre is within one rupture length of every model, the value is sampled at depths 5/10/15 km and on a +/-5 km horizontal grid\n(25 points per depth) and reported as median and 10-90 % range; a point within 2 km of a slipping cell is flagged (near-field singularity).\nDescriptive test only; no claim of causation.",
+ "receivers": {
+  "rgf4_ZR_NP1_WNW": [
+   284.1,
+   81.0,
+   -8.8
+  ],
+  "rgf4_ZR_NP2_NNE": [
+   15.0,
+   81.0,
+   -171.0
+  ],
+  "rgf4_GCMT_WNW": [
+   106.2,
+   66.5,
+   11.1
+  ],
+  "rgf4_GCMT_NNE": [
+   12.0,
+   80.0,
+   156.0
+  ]
+ },
+ "results": {
+  "A_NP1_3.125": {
+   "5km": {
+    "receivers": {
+     "rgf4_ZR_NP1_WNW": {
+      "centre_bar": -2.082132053698299,
+      "median_bar": -2.0419483065643402,
+      "p10_bar": -3.8197154148698416,
+      "p90_bar": -0.6066055089843976
+     },
+     "rgf4_ZR_NP2_NNE": {
+      "centre_bar": -4.444562065853805,
+      "median_bar": -4.288869842384565,
+      "p10_bar": -8.277598135043595,
+      "p90_bar": -2.1313838237542813
+     },
+     "rgf4_GCMT_WNW": {
+      "centre_bar": -1.8686877495503542,
+      "median_bar": -1.7283873212839878,
+      "p10_bar": -3.6080167552063505,
+      "p90_bar": -0.47896800855216837
+     },
+     "rgf4_GCMT_NNE": {
+      "centre_bar": -4.198729450593096,
+      "median_bar": -4.104281161716027,
+      "p10_bar": -6.588199633014708,
+      "p90_bar": -2.25018927955092
+     }
+    },
+    "nearest_slipping_cell_km_centre": 14.565867185281663,
+    "points_within_2km_of_slip": 0
+   },
+   "10km": {
+    "receivers": {
+     "rgf4_ZR_NP1_WNW": {
+      "centre_bar": -4.853061403615681,
+      "median_bar": -4.853061403615681,
+      "p10_bar": -9.844326852318384,
+      "p90_bar": -1.9882141346895814
+     },
+     "rgf4_ZR_NP2_NNE": {
+      "centre_bar": -4.610597137750235,
+      "median_bar": -4.610597137750235,
+      "p10_bar": -9.893971149071962,
+      "p90_bar": -1.8904667034389935
+     },
+     "rgf4_GCMT_WNW": {
+      "centre_bar": -3.929921683646829,
+      "median_bar": -3.846416019428187,
+      "p10_bar": -7.935322308848527,
+      "p90_bar": -1.4927214686017936
+     },
+     "rgf4_GCMT_NNE": {
+      "centre_bar": -4.745566219044213,
+      "median_bar": -4.745566219044213,
+      "p10_bar": -9.54892878256754,
+      "p90_bar": -2.206622945187444
+     }
+    },
+    "nearest_slipping_cell_km_centre": 15.561731165242032,
+    "points_within_2km_of_slip": 0
+   },
+   "15km": {
+    "receivers": {
+     "rgf4_ZR_NP1_WNW": {
+      "centre_bar": -6.164218872586738,
+      "median_bar": -5.932652916978269,
+      "p10_bar": -11.851180427787611,
+      "p90_bar": -2.609482098876568
+     },
+     "rgf4_ZR_NP2_NNE": {
+      "centre_bar": -3.903084652162697,
+      "median_bar": -3.903084652162697,
+      "p10_bar": -9.02740406736009,
+      "p90_bar": -1.288434478212079
+     },
+     "rgf4_GCMT_WNW": {
+      "centre_bar": -5.972541081695459,
+      "median_bar": -5.846274224399284,
+      "p10_bar": -12.2065491336328,
+      "p90_bar": -2.42635744211105
+     },
+     "rgf4_GCMT_NNE": {
+      "centre_bar": -4.512507398986619,
+      "median_bar": -4.454972761332341,
+      "p10_bar": -10.086399979119118,
+      "p90_bar": -1.8149179417490275
+     }
+    },
+    "nearest_slipping_cell_km_centre": 16.682076874221767,
+    "points_within_2km_of_slip": 0
+   }
+  },
+  "A_NP2_3.125": {
+   "5km": {
+    "receivers": {
+     "rgf4_ZR_NP1_WNW": {
+      "centre_bar": -19.294988166562202,
+      "median_bar": -19.686120072328436,
+      "p10_bar": -39.286687692811796,
+      "p90_bar": -6.948532385460807
+     },
+     "rgf4_ZR_NP2_NNE": {
+      "centre_bar": -29.946289950768886,
+      "median_bar": -29.63588696475798,
+      "p10_bar": -53.27137531574259,
+      "p90_bar": -14.447733255005382
+     },
+     "rgf4_GCMT_WNW": {
+      "centre_bar": -17.68708484169883,
+      "median_bar": -19.033261986551512,
+      "p10_bar": -41.21760777318219,
+      "p90_bar": -7.6630966156305655
+     },
+     "rgf4_GCMT_NNE": {
+      "centre_bar": -28.005056422553434,
+      "median_bar": -27.716049024977405,
+      "p10_bar": -49.42087771118082,
+      "p90_bar": -14.492701585807664
+     }
+    },
+    "nearest_slipping_cell_km_centre": 5.734450679401566,
+    "points_within_2km_of_slip": 2
+   },
+   "10km": {
+    "receivers": {
+     "rgf4_ZR_NP1_WNW": {
+      "centre_bar": -25.426741107485565,
+      "median_bar": -20.543794302308502,
+      "p10_bar": -54.38584035924178,
+      "p90_bar": -6.422385985877316
+     },
+     "rgf4_ZR_NP2_NNE": {
+      "centre_bar": -32.02683789991604,
+      "median_bar": -22.34344512208071,
+      "p10_bar": -47.51645673894547,
+      "p90_bar": -11.927261326135927
+     },
+     "rgf4_GCMT_WNW": {
+      "centre_bar": -13.267117340519173,
+      "median_bar": -16.928199109737115,
+      "p10_bar": -54.041402744010526,
+      "p90_bar": -8.407976759622203
+     },
+     "rgf4_GCMT_NNE": {
+      "centre_bar": -28.90157931349606,
+      "median_bar": -21.958109146731324,
+      "p10_bar": -39.50526140904755,
+      "p90_bar": -13.622129309690939
+     }
+    },
+    "nearest_slipping_cell_km_centre": 3.260268260280669,
+    "points_within_2km_of_slip": 3
+   },
+   "15km": {
+    "receivers": {
+     "rgf4_ZR_NP1_WNW": {
+      "centre_bar": 67.93399956580369,
+      "median_bar": -3.3419754463490956,
+      "p10_bar": -12.696147406350596,
+      "p90_bar": 32.075759341841994
+     },
+     "rgf4_ZR_NP2_NNE": {
+      "centre_bar": 59.64754447759935,
+      "median_bar": 0.7710976616420834,
+      "p10_bar": -8.389094055701925,
+      "p90_bar": 40.54947162162401
+     },
+     "rgf4_GCMT_WNW": {
+      "centre_bar": 49.37797847475715,
+      "median_bar": -4.938675607673831,
+      "p10_bar": -11.109220834215868,
+      "p90_bar": 37.66916248792458
+     },
+     "rgf4_GCMT_NNE": {
+      "centre_bar": 37.13059736330111,
+      "median_bar": 1.4178607959825533,
+      "p10_bar": -9.473569260240339,
+      "p90_bar": 31.40250609006182
+     }
+    },
+    "nearest_slipping_cell_km_centre": 2.1875586843748627,
+    "points_within_2km_of_slip": 4
+   }
+  },
+  "A_NP1_6.0": {
+   "5km": {
+    "receivers": {
+     "rgf4_ZR_NP1_WNW": {
+      "centre_bar": -3.318352923883655,
+      "median_bar": -3.0162705876782754,
+      "p10_bar": -4.92815513834056,
+      "p90_bar": -1.2987814651057885
+     },
+     "rgf4_ZR_NP2_NNE": {
+      "centre_bar": -4.523800625792731,
+      "median_bar": -4.523800625792731,
+      "p10_bar": -8.357471052578012,
+      "p90_bar": -2.0113444696236806
+     },
+     "rgf4_GCMT_WNW": {
+      "centre_bar": -2.8588287385715447,
+      "median_bar": -2.571928091170217,
+      "p10_bar": -4.338540726299367,
+      "p90_bar": -1.0554589164319925
+     },
+     "rgf4_GCMT_NNE": {
+      "centre_bar": -4.149207960250397,
+      "median_bar": -4.097766056788501,
+      "p10_bar": -6.642810087013818,
+      "p90_bar": -2.0894534737967323
+     }
+    },
+    "nearest_slipping_cell_km_centre": 14.565867185281663,
+    "points_within_2km_of_slip": 0
+   },
+   "10km": {
+    "receivers": {
+     "rgf4_ZR_NP1_WNW": {
+      "centre_bar": -5.890764053858092,
+      "median_bar": -5.803850638579207,
+      "p10_bar": -10.9468326519189,
+      "p90_bar": -2.5079682066454354
+     },
+     "rgf4_ZR_NP2_NNE": {
+      "centre_bar": -4.78718065642422,
+      "median_bar": -4.66648024985671,
+      "p10_bar": -10.1475965133147,
+      "p90_bar": -1.7849860660384596
+     },
+     "rgf4_GCMT_WNW": {
+      "centre_bar": -4.8667399398323266,
+      "median_bar": -4.8667399398323266,
+      "p10_bar": -8.914821207222841,
+      "p90_bar": -2.0620212939257776
+     },
+     "rgf4_GCMT_NNE": {
+      "centre_bar": -4.85544892327867,
+      "median_bar": -4.85544892327867,
+      "p10_bar": -9.746813342599948,
+      "p90_bar": -2.125389060299705
+     }
+    },
+    "nearest_slipping_cell_km_centre": 15.561731165242032,
+    "points_within_2km_of_slip": 0
+   },
+   "15km": {
+    "receivers": {
+     "rgf4_ZR_NP1_WNW": {
+      "centre_bar": -7.015734138990955,
+      "median_bar": -6.656436028653657,
+      "p10_bar": -12.672898892292313,
+      "p90_bar": -3.0729858554648115
+     },
+     "rgf4_ZR_NP2_NNE": {
+      "centre_bar": -4.146701216475969,
+      "median_bar": -4.146701216475969,
+      "p10_bar": -9.364538484156311,
+      "p90_bar": -1.1607903004474789
+     },
+     "rgf4_GCMT_WNW": {
+      "centre_bar": -6.871936828809559,
+      "median_bar": -6.38191874937173,
+      "p10_bar": -13.111636621367614,
+      "p90_bar": -2.917200039960069
+     },
+     "rgf4_GCMT_NNE": {
+      "centre_bar": -4.771335804623301,
+      "median_bar": -4.69940935129845,
+      "p10_bar": -10.353365787879076,
+      "p90_bar": -1.7723539067166627
+     }
+    },
+    "nearest_slipping_cell_km_centre": 16.682076874221767,
+    "points_within_2km_of_slip": 0
+   }
+  },
+  "A_NP2_6.0": {
+   "5km": {
+    "receivers": {
+     "rgf4_ZR_NP1_WNW": {
+      "centre_bar": -20.663856757012308,
+      "median_bar": -20.663856757012308,
+      "p10_bar": -36.46940251707434,
+      "p90_bar": -11.386892832300086
+     },
+     "rgf4_ZR_NP2_NNE": {
+      "centre_bar": -29.090362664817256,
+      "median_bar": -27.805970050922102,
+      "p10_bar": -54.770519500318855,
+      "p90_bar": -16.11540559058762
+     },
+     "rgf4_GCMT_WNW": {
+      "centre_bar": -19.32121894386915,
+      "median_bar": -19.32121894386915,
+      "p10_bar": -39.92978569944845,
+      "p90_bar": -11.587384324435666
+     },
+     "rgf4_GCMT_NNE": {
+      "centre_bar": -28.358311380288583,
+      "median_bar": -26.191911943131522,
+      "p10_bar": -52.53086325957357,
+      "p90_bar": -15.831065233568955
+     }
+    },
+    "nearest_slipping_cell_km_centre": 5.734450679401566,
+    "points_within_2km_of_slip": 2
+   },
+   "10km": {
+    "receivers": {
+     "rgf4_ZR_NP1_WNW": {
+      "centre_bar": -20.177816447605263,
+      "median_bar": -15.266653104466037,
+      "p10_bar": -40.914743660294214,
+      "p90_bar": -9.492465695929397
+     },
+     "rgf4_ZR_NP2_NNE": {
+      "centre_bar": -22.839740474113427,
+      "median_bar": -16.86134403822364,
+      "p10_bar": -42.944175239870184,
+      "p90_bar": -10.84663690969608
+     },
+     "rgf4_GCMT_WNW": {
+      "centre_bar": -6.210376575614154,
+      "median_bar": -9.709873619088075,
+      "p10_bar": -45.66705939833565,
+      "p90_bar": -5.799881973591914
+     },
+     "rgf4_GCMT_NNE": {
+      "centre_bar": -22.89284000972399,
+      "median_bar": -16.85334243916862,
+      "p10_bar": -35.36352186259213,
+      "p90_bar": -8.575811232885957
+     }
+    },
+    "nearest_slipping_cell_km_centre": 3.260268260280669,
+    "points_within_2km_of_slip": 3
+   },
+   "15km": {
+    "receivers": {
+     "rgf4_ZR_NP1_WNW": {
+      "centre_bar": 62.41113299302378,
+      "median_bar": 5.219569004607899,
+      "p10_bar": -3.490600340349464,
+      "p90_bar": 46.76743853616928
+     },
+     "rgf4_ZR_NP2_NNE": {
+      "centre_bar": 56.494770717321316,
+      "median_bar": 8.663584302276266,
+      "p10_bar": -1.8286346891662961,
+      "p90_bar": 46.741335641829245
+     },
+     "rgf4_GCMT_WNW": {
+      "centre_bar": 58.2386484052515,
+      "median_bar": 7.171029342043576,
+      "p10_bar": -6.413914913149011,
+      "p90_bar": 52.0677172705548
+     },
+     "rgf4_GCMT_NNE": {
+      "centre_bar": 46.202145467626366,
+      "median_bar": 8.705148545455831,
+      "p10_bar": -2.502642821079153,
+      "p90_bar": 42.233840593740574
+     }
+    },
+    "nearest_slipping_cell_km_centre": 2.1875586843748627,
+    "points_within_2km_of_slip": 4
+   }
+  },
+  "B_refgeom_GCMT_NP1": {
+   "5km": {
+    "receivers": {
+     "rgf4_ZR_NP1_WNW": {
+      "centre_bar": -8.992003196142665,
+      "median_bar": -8.422368069910648,
+      "p10_bar": -15.041506784369783,
+      "p90_bar": -4.466026708800379
+     },
+     "rgf4_ZR_NP2_NNE": {
+      "centre_bar": -11.235636478458568,
+      "median_bar": -9.86056586767747,
+      "p10_bar": -18.790387649292423,
+      "p90_bar": -5.935541980935972
+     },
+     "rgf4_GCMT_WNW": {
+      "centre_bar": -9.74122630300496,
+      "median_bar": -9.341878845292856,
+      "p10_bar": -16.042411844744006,
+      "p90_bar": -4.7195198272525225
+     },
+     "rgf4_GCMT_NNE": {
+      "centre_bar": -11.147104120529647,
+      "median_bar": -9.617061351513453,
+      "p10_bar": -18.25911048952101,
+      "p90_bar": -5.901841019012138
+     }
+    },
+    "nearest_slipping_cell_km_centre": 12.14726428988952,
+    "points_within_2km_of_slip": 0
+   },
+   "10km": {
+    "receivers": {
+     "rgf4_ZR_NP1_WNW": {
+      "centre_bar": -6.173210818055869,
+      "median_bar": -5.912219227767142,
+      "p10_bar": -9.843003486894903,
+      "p90_bar": -3.5378999474250725
+     },
+     "rgf4_ZR_NP2_NNE": {
+      "centre_bar": -7.880978670177711,
+      "median_bar": -7.015317114291485,
+      "p10_bar": -12.939868420287842,
+      "p90_bar": -4.233821707549352
+     },
+     "rgf4_GCMT_WNW": {
+      "centre_bar": -7.474184209723149,
+      "median_bar": -7.213359941424099,
+      "p10_bar": -12.257656886529446,
+      "p90_bar": -4.18368586287028
+     },
+     "rgf4_GCMT_NNE": {
+      "centre_bar": -9.078403959002733,
+      "median_bar": -8.300004514913802,
+      "p10_bar": -15.121033166282713,
+      "p90_bar": -4.862187953935602
+     }
+    },
+    "nearest_slipping_cell_km_centre": 14.31615255528421,
+    "points_within_2km_of_slip": 0
+   },
+   "15km": {
+    "receivers": {
+     "rgf4_ZR_NP1_WNW": {
+      "centre_bar": -3.782386071672525,
+      "median_bar": -3.6324892853098882,
+      "p10_bar": -5.321140624101265,
+      "p90_bar": -2.1993161335716356
+     },
+     "rgf4_ZR_NP2_NNE": {
+      "centre_bar": -4.342511640330653,
+      "median_bar": -4.342511640330653,
+      "p10_bar": -6.660576605726178,
+      "p90_bar": -2.375453986062645
+     },
+     "rgf4_GCMT_WNW": {
+      "centre_bar": -5.251129637847367,
+      "median_bar": -5.046395066211062,
+      "p10_bar": -8.284705536682173,
+      "p90_bar": -2.950098606035997
+     },
+     "rgf4_GCMT_NNE": {
+      "centre_bar": -5.969062225884882,
+      "median_bar": -5.800588292311515,
+      "p10_bar": -9.524034632360484,
+      "p90_bar": -3.266905355700747
+     }
+    },
+    "nearest_slipping_cell_km_centre": 16.50799964937835,
+    "points_within_2km_of_slip": 0
+   }
+  },
+  "B_refgeom_GCMT_NP2": {
+   "5km": {
+    "receivers": {
+     "rgf4_ZR_NP1_WNW": {
+      "centre_bar": 0.21842747379927197,
+      "median_bar": -2.9131705159506716,
+      "p10_bar": -44.01333982490252,
+      "p90_bar": 6.054381601148425
+     },
+     "rgf4_ZR_NP2_NNE": {
+      "centre_bar": -15.245387644935926,
+      "median_bar": -14.561712097573237,
+      "p10_bar": -42.44494709444677,
+      "p90_bar": -5.288972945433199
+     },
+     "rgf4_GCMT_WNW": {
+      "centre_bar": -8.667257054787271,
+      "median_bar": -9.983579331435084,
+      "p10_bar": -38.04972595180113,
+      "p90_bar": -1.2307389455610898
+     },
+     "rgf4_GCMT_NNE": {
+      "centre_bar": -15.324114405562778,
+      "median_bar": -13.825211787687273,
+      "p10_bar": -39.391691262163825,
+      "p90_bar": -5.280907408069018
+     }
+    },
+    "nearest_slipping_cell_km_centre": 5.032616889309907,
+    "points_within_2km_of_slip": 4
+   },
+   "10km": {
+    "receivers": {
+     "rgf4_ZR_NP1_WNW": {
+      "centre_bar": -14.403494555139083,
+      "median_bar": -14.403494555139083,
+      "p10_bar": -63.55063546570846,
+      "p90_bar": -1.3647758611735594
+     },
+     "rgf4_ZR_NP2_NNE": {
+      "centre_bar": -28.305633936837655,
+      "median_bar": -22.814897514550964,
+      "p10_bar": -54.19780106462079,
+      "p90_bar": -9.074415432470284
+     },
+     "rgf4_GCMT_WNW": {
+      "centre_bar": -17.51869107329297,
+      "median_bar": -19.38311987770659,
+      "p10_bar": -72.23445395183427,
+      "p90_bar": -6.853717257067501
+     },
+     "rgf4_GCMT_NNE": {
+      "centre_bar": -29.0112902318064,
+      "median_bar": -27.943640253548356,
+      "p10_bar": -59.198164827424236,
+      "p90_bar": -11.981073110024242
+     }
+    },
+    "nearest_slipping_cell_km_centre": 3.952807081102765,
+    "points_within_2km_of_slip": 2
+   },
+   "15km": {
+    "receivers": {
+     "rgf4_ZR_NP1_WNW": {
+      "centre_bar": -15.854289110943368,
+      "median_bar": -12.775376680597251,
+      "p10_bar": -27.102284248986326,
+      "p90_bar": 4.563700186968397
+     },
+     "rgf4_ZR_NP2_NNE": {
+      "centre_bar": -23.28498676218819,
+      "median_bar": -14.945384434403717,
+      "p10_bar": -25.619121572112178,
+      "p90_bar": -4.172825044109519
+     },
+     "rgf4_GCMT_WNW": {
+      "centre_bar": -8.498111656734824,
+      "median_bar": -8.766215151850371,
+      "p10_bar": -42.448857771082935,
+      "p90_bar": -2.6352606617603374
+     },
+     "rgf4_GCMT_NNE": {
+      "centre_bar": -26.093280314231333,
+      "median_bar": -18.356259664802444,
+      "p10_bar": -30.767387933778053,
+      "p90_bar": -10.805370962034711
+     }
+    },
+    "nearest_slipping_cell_km_centre": 2.723292410980198,
+    "points_within_2km_of_slip": 1
+   }
+  }
+ }
+}

@@ -1,0 +1,828 @@
+{
+ "design": "Claude 2026-12-05 us6000t7zp: C layer. (1) FAR-FIELD CONTROL: forward predictions (Okada half-space) of every saved teleseismic FF model\n(t7zc-origin A baseline NP1/NP2 x 3.125/6.0, B1 reference geometry, B1 expanded grid) at the 3,553 NISAR points (V4 archive, 4 tracks) and the 7\nNGL GNSS sequence steps (c_gnss/C_OBSERVED_STEPS.json); the V4 archive joint model and a null model are evaluated the same way. Per-track linear\nramps (3 params) are fitted to each model's residual (nuisance; the archive's own ramps are not in the archive). All data span BOTH events -> they\ntest the cumulative SEQUENCE slip, which is what the t7zc-origin FF represents; they cannot separate t7zc from t7zp (W58).\n(2) SYNTHETIC SEPARABILITY (W54): |pred(NP1) - pred(NP2)| vs noise (InSAR 8 cm = V4 joint residual scale; GNSS empirical sigma).\n(3) STATIC JOINT DIAGNOSTIC (not native C; W22 precedent): bounded (0-20 m) slip on the B1 expanded-grid NP1 geometry with the ZR rake, Laplacian\nsmoothing (two a-priori lambdas, 1.0 and 0.3 in data-normalised units, both reported; neither tuned on held-out data), per-track ramps; leave-one-track-out (train 3 tracks,\npredict the 4th) + all-track fit; GNSS never used in training (pure hold-out). Usage: c_predict.py",
+ "gnss_stations": [
+  "CCS1",
+  "CN40",
+  "BON3",
+  "BONK",
+  "AUA1",
+  "BRN5",
+  "CN19"
+ ],
+ "gnss_obs_enu_mm": {
+  "CCS1": [
+   -464.3470641463955,
+   -5.405325442838841,
+   34.001478271306055
+  ],
+  "CN40": [
+   9.916590791828956,
+   -7.0575293793895675,
+   8.780567253651622
+  ],
+  "BON3": [
+   11.336714841343044,
+   -6.192440430559427,
+   7.9214849914748635
+  ],
+  "BONK": [
+   10.999266291479904,
+   -6.924861652806022,
+   6.888263142514121
+  ],
+  "AUA1": [
+   5.782076098297487,
+   -3.8196373822721927,
+   1.1224734667160028
+  ],
+  "BRN5": [
+   -3.4555310520168265,
+   -3.0783309345958316,
+   3.884003356598519
+  ],
+  "CN19": [
+   5.2155402914007185,
+   -2.959635055559288,
+   1.7260616089088472
+  ]
+ },
+ "gnss_sigma_enu_mm": {
+  "CCS1": [
+   1.1534920317527935,
+   1.1153201326231734,
+   3.515227765328826
+  ],
+  "CN40": [
+   0.9171476299072898,
+   1.0866842628153461,
+   3.0835259149658962
+  ],
+  "BON3": [
+   0.9690157910815888,
+   0.9385074853170392,
+   3.0319567186881513
+  ],
+  "BONK": [
+   0.9261702426063111,
+   0.9880752854335795,
+   3.648947624042562
+  ],
+  "AUA1": [
+   1.268140873470669,
+   1.07093163039449,
+   3.595820088108004
+  ],
+  "BRN5": [
+   0.9709487651126321,
+   1.4670521283349343,
+   3.3888248721838874
+  ],
+  "CN19": [
+   0.8488241021504719,
+   0.8415379213595326,
+   2.8057036319618733
+  ]
+ },
+ "models": {
+  "NP1_B_seed-7": {
+   "insar_rms_raw_cm": 24.602780536186675,
+   "insar_rms_ramp_cm": 16.825983068625412,
+   "insar_track_rms_ramp_cm": {
+    "T162A": 16.142162078427514,
+    "T61A": 13.954769278277734,
+    "T126D": 13.395433002711348,
+    "T54D": 20.432415830165862
+   },
+   "gnss_horizontal_chi2": 155464.96608785854,
+   "gnss_horizontal_chi2_without_CCS1": 426.1823315111856,
+   "gnss_pred_enu_mm": {
+    "CCS1": [
+     -10.7,
+     16.2,
+     -0.2
+    ],
+    "CN40": [
+     11.8,
+     -7.8,
+     2.9
+    ],
+    "BON3": [
+     10.6,
+     5.1,
+     -1.7
+    ],
+    "BONK": [
+     10.6,
+     5.1,
+     -1.7
+    ],
+    "AUA1": [
+     8.7,
+     -7.8,
+     3.5
+    ],
+    "BRN5": [
+     -9.9,
+     -11.3,
+     -4.2
+    ],
+    "CN19": [
+     8.0,
+     -7.2,
+     3.2
+    ]
+   }
+  },
+  "NP1_B_v6_seed-7": {
+   "insar_rms_raw_cm": 24.305379923962413,
+   "insar_rms_ramp_cm": 15.69868695424628,
+   "insar_track_rms_ramp_cm": {
+    "T162A": 15.9110646411749,
+    "T61A": 13.92846437686412,
+    "T126D": 13.101011330866259,
+    "T54D": 17.584475320592606
+   },
+   "gnss_horizontal_chi2": 157568.5688504703,
+   "gnss_horizontal_chi2_without_CCS1": 629.5473931883778,
+   "gnss_pred_enu_mm": {
+    "CCS1": [
+     -7.8,
+     13.1,
+     -0.2
+    ],
+    "CN40": [
+     11.0,
+     -4.0,
+     1.4
+    ],
+    "BON3": [
+     10.8,
+     7.9,
+     -2.9
+    ],
+    "BONK": [
+     10.8,
+     7.9,
+     -2.9
+    ],
+    "AUA1": [
+     8.6,
+     -7.7,
+     3.2
+    ],
+    "BRN5": [
+     -11.4,
+     -13.6,
+     -4.8
+    ],
+    "CN19": [
+     7.9,
+     -7.1,
+     3.0
+    ]
+   }
+  },
+  "NP2_B_seed-7": {
+   "insar_rms_raw_cm": 23.61287868036996,
+   "insar_rms_ramp_cm": 15.7766384407564,
+   "insar_track_rms_ramp_cm": {
+    "T162A": 15.371006640194597,
+    "T61A": 13.894709779424021,
+    "T126D": 12.657602758431134,
+    "T54D": 18.59510445057118
+   },
+   "gnss_horizontal_chi2": 161126.5676218744,
+   "gnss_horizontal_chi2_without_CCS1": 1311.7479184239635,
+   "gnss_pred_enu_mm": {
+    "CCS1": [
+     -3.7,
+     13.9,
+     -0.0
+    ],
+    "CN40": [
+     13.6,
+     -9.1,
+     2.5
+    ],
+    "BON3": [
+     13.8,
+     14.9,
+     -4.7
+    ],
+    "BONK": [
+     13.8,
+     14.9,
+     -4.7
+    ],
+    "AUA1": [
+     11.0,
+     -10.6,
+     4.3
+    ],
+    "BRN5": [
+     -12.1,
+     -13.3,
+     -5.1
+    ],
+    "CN19": [
+     10.0,
+     -9.6,
+     3.9
+    ]
+   }
+  },
+  "NP2_B_v6_seed-7": {
+   "insar_rms_raw_cm": 23.22623590786005,
+   "insar_rms_ramp_cm": 15.291434281408796,
+   "insar_track_rms_ramp_cm": {
+    "T162A": 14.695971168078636,
+    "T61A": 13.896499998193294,
+    "T126D": 12.63146331625932,
+    "T54D": 17.916706771451523
+   },
+   "gnss_horizontal_chi2": 162520.08543908253,
+   "gnss_horizontal_chi2_without_CCS1": 1153.7887127699985,
+   "gnss_pred_enu_mm": {
+    "CCS1": [
+     -1.4,
+     13.8,
+     -0.6
+    ],
+    "CN40": [
+     12.6,
+     -8.3,
+     2.3
+    ],
+    "BON3": [
+     12.7,
+     13.6,
+     -4.3
+    ],
+    "BONK": [
+     12.7,
+     13.6,
+     -4.3
+    ],
+    "AUA1": [
+     10.3,
+     -10.0,
+     4.0
+    ],
+    "BRN5": [
+     -12.5,
+     -13.6,
+     -5.0
+    ],
+    "CN19": [
+     9.4,
+     -9.1,
+     3.7
+    ]
+   }
+  },
+  "REF_NP1_B_seed-7": {
+   "insar_rms_raw_cm": 25.995173922732615,
+   "insar_rms_ramp_cm": 17.705294216448294,
+   "insar_track_rms_ramp_cm": {
+    "T162A": 19.025695315779757,
+    "T61A": 13.969000486717825,
+    "T126D": 13.449728761668787,
+    "T54D": 19.79344775170272
+   },
+   "gnss_horizontal_chi2": 159552.431832099,
+   "gnss_horizontal_chi2_without_CCS1": 400.70839345778455,
+   "gnss_pred_enu_mm": {
+    "CCS1": [
+     -4.8,
+     17.5,
+     -0.8
+    ],
+    "CN40": [
+     12.0,
+     -8.3,
+     3.2
+    ],
+    "BON3": [
+     11.0,
+     4.2,
+     -1.1
+    ],
+    "BONK": [
+     11.0,
+     4.2,
+     -1.1
+    ],
+    "AUA1": [
+     8.6,
+     -8.0,
+     3.6
+    ],
+    "BRN5": [
+     -10.5,
+     -11.5,
+     -4.3
+    ],
+    "CN19": [
+     7.9,
+     -7.4,
+     3.4
+    ]
+   }
+  },
+  "REF_NP2_B_seed-7": {
+   "insar_rms_raw_cm": 23.55151115215179,
+   "insar_rms_ramp_cm": 15.62707793225997,
+   "insar_track_rms_ramp_cm": {
+    "T162A": 15.776670488934448,
+    "T61A": 13.894467477397706,
+    "T126D": 12.622705656183605,
+    "T54D": 17.745437213214988
+   },
+   "gnss_horizontal_chi2": 162016.8136945723,
+   "gnss_horizontal_chi2_without_CCS1": 1156.2365097626066,
+   "gnss_pred_enu_mm": {
+    "CCS1": [
+     -2.1,
+     13.0,
+     -0.3
+    ],
+    "CN40": [
+     11.7,
+     -6.8,
+     2.3
+    ],
+    "BON3": [
+     12.4,
+     14.4,
+     -3.8
+    ],
+    "BONK": [
+     12.4,
+     14.4,
+     -3.8
+    ],
+    "AUA1": [
+     9.4,
+     -9.0,
+     3.7
+    ],
+    "BRN5": [
+     -11.6,
+     -12.6,
+     -4.4
+    ],
+    "CN19": [
+     8.6,
+     -8.2,
+     3.4
+    ]
+   }
+  },
+  "XGRID_NP1_B_seed-7": {
+   "insar_rms_raw_cm": 18.96940988754361,
+   "insar_rms_ramp_cm": 14.91864803693735,
+   "insar_track_rms_ramp_cm": {
+    "T162A": 14.351048446066347,
+    "T61A": 13.951670143786343,
+    "T126D": 15.471080181453264,
+    "T54D": 15.714458369574903
+   },
+   "gnss_horizontal_chi2": 26123.93817286171,
+   "gnss_horizontal_chi2_without_CCS1": 126.3260635283064,
+   "gnss_pred_enu_mm": {
+    "CCS1": [
+     -281.4,
+     -37.8,
+     23.7
+    ],
+    "CN40": [
+     13.5,
+     -10.6,
+     4.4
+    ],
+    "BON3": [
+     13.7,
+     -4.6,
+     1.8
+    ],
+    "BONK": [
+     13.7,
+     -4.6,
+     1.8
+    ],
+    "AUA1": [
+     8.4,
+     -7.2,
+     3.5
+    ],
+    "BRN5": [
+     -7.7,
+     -8.7,
+     -3.5
+    ],
+    "CN19": [
+     7.8,
+     -6.7,
+     3.3
+    ]
+   }
+  },
+  "XGRID_NP1_B_v6_seed-7": {
+   "insar_rms_raw_cm": 18.836505441573397,
+   "insar_rms_ramp_cm": 15.035463158254098,
+   "insar_track_rms_ramp_cm": {
+    "T162A": 15.000999319292003,
+    "T61A": 15.204324104980724,
+    "T126D": 15.45892997874298,
+    "T54D": 14.732077550153244
+   },
+   "gnss_horizontal_chi2": 46071.77134111499,
+   "gnss_horizontal_chi2_without_CCS1": 122.57939727926181,
+   "gnss_pred_enu_mm": {
+    "CCS1": [
+     -246.7,
+     108.0,
+     -59.6
+    ],
+    "CN40": [
+     13.1,
+     -9.4,
+     4.0
+    ],
+    "BON3": [
+     13.5,
+     -3.8,
+     1.5
+    ],
+    "BONK": [
+     13.5,
+     -3.8,
+     1.5
+    ],
+    "AUA1": [
+     8.3,
+     -7.0,
+     3.4
+    ],
+    "BRN5": [
+     -7.9,
+     -9.1,
+     -3.6
+    ],
+    "CN19": [
+     7.7,
+     -6.6,
+     3.2
+    ]
+   }
+  },
+  "XGRID_NP2_B_seed-7": {
+   "insar_rms_raw_cm": 23.14200674024241,
+   "insar_rms_ramp_cm": 14.990389175734759,
+   "insar_track_rms_ramp_cm": {
+    "T162A": 14.663713269774677,
+    "T61A": 13.884402584643043,
+    "T126D": 12.570745161215795,
+    "T54D": 17.111556468305746
+   },
+   "gnss_horizontal_chi2": 163689.39904379414,
+   "gnss_horizontal_chi2_without_CCS1": 948.4173041435256,
+   "gnss_pred_enu_mm": {
+    "CCS1": [
+     0.5,
+     14.6,
+     -1.8
+    ],
+    "CN40": [
+     11.6,
+     -7.6,
+     2.1
+    ],
+    "BON3": [
+     11.8,
+     12.5,
+     -4.0
+    ],
+    "BONK": [
+     11.8,
+     12.5,
+     -4.0
+    ],
+    "AUA1": [
+     9.3,
+     -8.8,
+     3.6
+    ],
+    "BRN5": [
+     -9.3,
+     -13.1,
+     -4.1
+    ],
+    "CN19": [
+     8.5,
+     -8.0,
+     3.3
+    ]
+   }
+  },
+  "XGRID_NP2_B_v6_seed-7": {
+   "insar_rms_raw_cm": 23.097718657463165,
+   "insar_rms_ramp_cm": 14.914488069516963,
+   "insar_track_rms_ramp_cm": {
+    "T162A": 14.606832430253103,
+    "T61A": 13.884186272001244,
+    "T126D": 12.560388837699078,
+    "T54D": 16.954326727710637
+   },
+   "gnss_horizontal_chi2": 163309.63284818066,
+   "gnss_horizontal_chi2_without_CCS1": 1003.0809175180281,
+   "gnss_pred_enu_mm": {
+    "CCS1": [
+     -0.1,
+     14.1,
+     -1.5
+    ],
+    "CN40": [
+     11.9,
+     -8.0,
+     2.1
+    ],
+    "BON3": [
+     12.1,
+     13.1,
+     -4.1
+    ],
+    "BONK": [
+     12.1,
+     13.1,
+     -4.1
+    ],
+    "AUA1": [
+     9.3,
+     -8.9,
+     3.6
+    ],
+    "BRN5": [
+     -9.4,
+     -12.7,
+     -4.0
+    ],
+    "CN19": [
+     8.5,
+     -8.1,
+     3.3
+    ]
+   }
+  },
+  "V4_archive_joint_3.8": {
+   "insar_rms_raw_cm": 12.76688080195717,
+   "insar_rms_ramp_cm": 10.628935888047204,
+   "insar_track_rms_ramp_cm": {
+    "T162A": 9.718907362825881,
+    "T61A": 15.332171725044947,
+    "T126D": 9.187099298044862,
+    "T54D": 9.62799453904187
+   },
+   "gnss_horizontal_chi2": 7903.511347794028,
+   "gnss_horizontal_chi2_without_CCS1": 688.0292343859378,
+   "gnss_pred_enu_mm": {
+    "CCS1": [
+     -560.8,
+     -22.3,
+     24.8
+    ],
+    "CN40": [
+     18.7,
+     -16.5,
+     7.4
+    ],
+    "BON3": [
+     21.4,
+     -15.1,
+     6.4
+    ],
+    "BONK": [
+     21.4,
+     -15.1,
+     6.4
+    ],
+    "AUA1": [
+     10.1,
+     -8.6,
+     4.4
+    ],
+    "BRN5": [
+     -7.8,
+     -8.4,
+     -3.7
+    ],
+    "CN19": [
+     9.5,
+     -8.1,
+     4.1
+    ]
+   }
+  },
+  "null": {
+   "insar_rms_raw_cm": 22.40313064267665,
+   "insar_rms_ramp_cm": 13.600301388797284,
+   "insar_track_rms_ramp_cm": {
+    "T162A": 13.169114439019154,
+    "T61A": 13.874996005448303,
+    "T126D": 12.493642269761995,
+    "T54D": 14.594336698658608
+   },
+   "gnss_horizontal_chi2": 162706.52132283224,
+   "gnss_horizontal_chi2_without_CCS1": 630.3560868691343,
+   "gnss_pred_enu_mm": {
+    "CCS1": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "CN40": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "BON3": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "BONK": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "AUA1": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "BRN5": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "CN19": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  }
+ },
+ "separability_W54": {
+  "NP1_B_seed-7_vs_NP2_B_seed-7": {
+   "insar_rms_difference_cm": 19.262129384730382,
+   "insar_points_diff_gt_3x8cm": 754,
+   "gnss_components_diff_gt_3sigma": 5,
+   "verdict": "separable"
+  },
+  "XGRID_NP1_B_seed-7_vs_XGRID_NP2_B_seed-7": {
+   "insar_rms_difference_cm": 16.89639662895745,
+   "insar_points_diff_gt_3x8cm": 516,
+   "gnss_components_diff_gt_3sigma": 5,
+   "verdict": "separable"
+  }
+ },
+ "static_joint_diagnostic": {
+  "lambda_1.0": {
+   "holdout_T162A": {
+    "train_rms_ramp_cm": 12.195786532581675,
+    "holdout_rms_ramp_cm": 11.842382101001292,
+    "M0_Nm": 9.86257547646759e+19
+   },
+   "holdout_T61A": {
+    "train_rms_ramp_cm": 11.820968185712186,
+    "holdout_rms_ramp_cm": 12.840190230489663,
+    "M0_Nm": 1.1447636144376899e+20
+   },
+   "holdout_T126D": {
+    "train_rms_ramp_cm": 11.757244236454056,
+    "holdout_rms_ramp_cm": 13.287571427257577,
+    "M0_Nm": 1.2267406414268165e+20
+   },
+   "holdout_T54D": {
+    "train_rms_ramp_cm": 11.50969837574356,
+    "holdout_rms_ramp_cm": 14.257771921802833,
+    "M0_Nm": 1.487969469530535e+20
+   },
+   "all_tracks": {
+    "geometry": "XGRID_NP1_B_seed-7",
+    "insar_rms_ramp_cm": 11.885170239778162,
+    "M0_Nm": 1.1383813050109331e+20,
+    "Mw": 7.304191836642257,
+    "peak_slip_m": 2.5415735277707556,
+    "gnss_holdout_horizontal_chi2": 75849.29442922464,
+    "gnss_holdout_chi2_without_CCS1": 241.64659930974798,
+    "gnss_pred_enu_mm": {
+     "CCS1": [
+      -152.2,
+      -59.9,
+      27.0
+     ],
+     "CN40": [
+      6.4,
+      -3.5,
+      1.4
+     ],
+     "BON3": [
+      6.7,
+      1.9,
+      -0.3
+     ],
+     "BONK": [
+      6.7,
+      1.9,
+      -0.3
+     ],
+     "AUA1": [
+      4.8,
+      -4.4,
+      1.8
+     ],
+     "BRN5": [
+      -6.0,
+      -7.0,
+      -2.2
+     ],
+     "CN19": [
+      4.4,
+      -4.0,
+      1.7
+     ]
+    }
+   }
+  },
+  "lambda_0.3": {
+   "holdout_T162A": {
+    "train_rms_ramp_cm": 12.070643931136782,
+    "holdout_rms_ramp_cm": 11.81734002274887,
+    "M0_Nm": 9.678009459914454e+19
+   },
+   "holdout_T61A": {
+    "train_rms_ramp_cm": 11.726052194867556,
+    "holdout_rms_ramp_cm": 12.588149304228306,
+    "M0_Nm": 1.2000013814245134e+20
+   },
+   "holdout_T126D": {
+    "train_rms_ramp_cm": 11.625471021727751,
+    "holdout_rms_ramp_cm": 13.303605777049391,
+    "M0_Nm": 1.2739502422483845e+20
+   },
+   "holdout_T54D": {
+    "train_rms_ramp_cm": 11.426093461912851,
+    "holdout_rms_ramp_cm": 14.18729103460237,
+    "M0_Nm": 1.7082049679764403e+20
+   },
+   "all_tracks": {
+    "geometry": "XGRID_NP1_B_seed-7",
+    "insar_rms_ramp_cm": 11.79370005119852,
+    "M0_Nm": 1.1728263026144189e+20,
+    "Mw": 7.312822464796609,
+    "peak_slip_m": 3.75959100235832,
+    "gnss_holdout_horizontal_chi2": 76458.11749743007,
+    "gnss_holdout_chi2_without_CCS1": 261.4954910252744,
+    "gnss_pred_enu_mm": {
+     "CCS1": [
+      -151.7,
+      -63.9,
+      22.5
+     ],
+     "CN40": [
+      6.5,
+      -3.1,
+      1.4
+     ],
+     "BON3": [
+      6.9,
+      2.4,
+      -0.4
+     ],
+     "BONK": [
+      6.9,
+      2.4,
+      -0.4
+     ],
+     "AUA1": [
+      4.9,
+      -4.4,
+      1.8
+     ],
+     "BRN5": [
+      -6.3,
+      -7.5,
+      -2.3
+     ],
+     "CN19": [
+      4.5,
+      -4.1,
+      1.7
+     ]
+    }
+   }
+  }
+ }
+}

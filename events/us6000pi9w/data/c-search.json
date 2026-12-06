@@ -1,0 +1,46 @@
+{
+ "schema": "us6000pi9w.c_search.v1",
+ "compiled_utc": "2026-12-05",
+ "admitted_for_C": [
+  {
+   "type": "InSAR LOS (Sentinel-1, COMET LiCSAR, open, no account)",
+   "frames_pairs": [
+    "121D_06067_131313 20250101_20250113",
+    "012A_06041_131313 20241224_20250117",
+    "012A_06241_131313 20241224_20250117",
+    "048D_06252_131313 20241227_20250108",
+    "048D_06052_131313 20241227_20250108"
+   ],
+   "source": "https://gws-access.jasmin.ac.uk/public/nceo_geohazards/LiCSAR_products/EQ/us6000pi9w.html (file links to LiCSAR_products.public and data.ceda.ac.uk/neodc/comet)",
+   "retrieved_utc": "2026-12-05T22:55-23:02Z (c_insar/raw/DOWNLOAD_LOG.tsv, SHA256SUMS)",
+   "caveats": "each pair contains 1-10 days of postseismic deformation (afterslip Mw 6.2-6.5 over months per He 2025/Xu 2025); 012A_06041/06241 20241224_20250105 are pre-event (kept as a control, not used); near-fault decorrelation strip masked by coherence >= 0.3"
+  }
+ ],
+ "checked_not_admitted": [
+  {
+   "type": "GNSS daily (NGL IGS20 tenv3)",
+   "sites": "BUMT CHWN KAN4 KUGE NAGR NAST NMS2 RAJS SHIL SHLG THIM (NGL steps.txt lists them inside a 575 km influence radius; not detections)",
+   "result": "5 sites with data across the event at 196-554 km; common-mode-removed steps <= 3.6 mm with sigma 0.6-2.5 mm horizontal; used only as a forward-prediction check (C_OBSERVED_STEPS.json)"
+  },
+  {
+   "type": "GNSS CMONOC (e.g. XZSJ ~95 mm, Li et al. 2025 EQRA; max 0.21 m in Zhang et al. 2026 G&G)",
+   "result": "not public; offsets not tabulated in the abstracts read; needs a data request to the China Earthquake Administration (recorded for the researcher, not attempted)"
+  },
+  {
+   "type": "1 Hz GNSS + strong motion (Wei et al. 2026, Zenodo 10.5281/zenodo.15873406)",
+   "result": "Zenodo returns HTTP 403 to this host (automated access blocked); not obtained"
+  },
+  {
+   "type": "Published InSAR products (Xu et al. 2025 Zenodo 17394099 LuTan-1; Qiao figshare 31248460; Ma et al. figshare 30472607; Wei Zenodo 17790351)",
+   "result": "not downloaded: Zenodo blocked (403); the LiCSAR Sentinel-1 products already cover the near field; listed for future use"
+  },
+  {
+   "type": "LuTan-1 / ALOS-2 / Sentinel-1 raw SAR",
+   "result": "portals need accounts (China Centre for Resources Satellite Data; JAXA; ASF Earthdata) - recorded, not registered"
+  },
+  {
+   "type": "Relocated aftershocks (Yao et al. 2025, zenodo.org/records/14784279)",
+   "result": "HTTP 403; ComCat catalogue has fixed 10 km depths"
+  }
+ ]
+}

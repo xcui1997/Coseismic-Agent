@@ -1,0 +1,551 @@
+{
+ "schema": "us6000tkt2_C_static_v1",
+ "preregistration": "us6000tkt2 C (Claude, 2026-12-05): far-field control vs real near-field data, and a static joint (far-field-prior) slip\ninversion with a pre-registered geographic hold-out.\n\nPre-registration (written before any fit was computed):\n  * Observations: BMKG strong-motion static offsets (8 stations, Table 1 of the BMKG/STMKG report, U/N/E cm; transcription\n    hash-checked) and LiCSAR LOS points of 061D, 112A, 163D (recomputed 2026-12-02, sha256 identical to the historical CSV).\n  * Hold-out block: every observation with 121.15 <= lon < 121.55 (all tracks and BMKG NANFI). Training excludes a 0.05 deg\n    buffer on both sides (121.10-121.15, 121.55-121.60). Nothing in the hold-out block is used for any fitted quantity.\n  * Far-field control: the four A-baseline FF models (production ZR prior, teleseismic body+surface waves only), forward\n    modelled with Okada (1992) half-space, lambda = mu = 30 GPa. Per-track offset + linear ramp estimated from TRAINING\n    residuals only and then applied to hold-out points of the same track.\n  * Joint: same fault grid and per-cell rake as each FF model; non-negative slip; minimise\n        |W (G s + R r - d)|^2 + alpha^2 |(s - s_FF)/s_scale|^2\n    (far-field model as prior; r = per-track offset/ramp). alpha chosen by 4-fold longitude-band CV inside training only.\n  * Uncertainties: LiCSAR sigma_m from the CSV; BMKG has no published errors -> ASSUMED 5 cm per component (declared).\n  * Sign: LiCSAR los_m positive toward the satellite; e/n/u is the ground-to-satellite unit vector; LOS = d . (e, n, u).\nLimits: LiCSAR pairs span 12-18 days around the mainshock (aftershocks incl. an Mw 6.1 ~30 min later, early postseismic);\nBMKG offsets are double-integrated accelerograms (baseline-sensitive). Static-only joint, not a waveform joint inversion.\n",
+ "hold_block_lon": [
+  121.15,
+  121.55
+ ],
+ "buffer_deg": 0.05,
+ "sigma_bmkg_assumed_m": 0.05,
+ "counts": {
+  "train": 1363,
+  "hold": 387,
+  "buffer": 70,
+  "hold_by": {
+   "bmkg": 3,
+   "061D": 104,
+   "112A": 126,
+   "163D": 154
+  }
+ },
+ "inputs": {
+  "<coseismic-agent-v6>/runs/us6000tkt2/nearfield/bmkg_static_offsets_transcription.csv": "07765506615dd7a75db69894de93cd37ed863ad8d02fa77bf49495e9981240aa",
+  "<project>/handoff/three_layer_rupture_campaign_20261202/remaining_actual_20261202/nearfield_audit/us6000tkt2/recompute/insar_061D_09920.csv": "15af59acb2847deb1b61c3b646f8666242f07e5e35b19151be443de51a23e345",
+  "<project>/handoff/three_layer_rupture_campaign_20261202/remaining_actual_20261202/nearfield_audit/us6000tkt2/recompute/insar_163D_09852.csv": "ae73cf06d5d91b62fc3522bf5229567504590a37c065943d0ff6964e2b0216cd",
+  "<project>/handoff/three_layer_rupture_campaign_20261202/remaining_actual_20261202/nearfield_audit/us6000tkt2/recompute/insar_112A_09831.csv": "49dccdeebf33dbbb52adb46583121af90fe88d1b098d55844a60973311e11999"
+ },
+ "models": {
+  "NP1_3.125": {
+   "run": "<project>/handoff/codex_event_campaign_20261205/runs/us6000tkt2_ff_zr_claude/zr_20261205/us6000tkt2/ff/runs_consumer_v2/NP1/B_seed-7",
+   "solution_sha256": "615c58c9e30fb8ed3765a3a50f771b764b8853d8d29e97ea57ca29d42cb51954",
+   "far_field_control": {
+    "train": {
+     "bmkg": {
+      "n": 21,
+      "rms_cm": 8.02645561474708,
+      "wrms": 1.6052911229494158,
+      "data_rms_cm": 18.15033569150405
+     },
+     "061D": {
+      "n": 474,
+      "rms_cm": 3.440002421969071,
+      "wrms": 3.1403243081945362,
+      "data_rms_cm": 5.905957440324119
+     },
+     "112A": {
+      "n": 441,
+      "rms_cm": 29.69259556400455,
+      "wrms": 29.67863264895354,
+      "data_rms_cm": 3.3259920604146127
+     },
+     "163D": {
+      "n": 427,
+      "rms_cm": 14.320613022512896,
+      "wrms": 14.320613022512894,
+      "data_rms_cm": 4.607829432058163
+     }
+    },
+    "hold": {
+     "bmkg": {
+      "n": 3,
+      "rms_cm": 5.643412488302794,
+      "wrms": 1.128682497660559,
+      "data_rms_cm": 20.99813086919881
+     },
+     "061D": {
+      "n": 104,
+      "rms_cm": 5.904415693415455,
+      "wrms": 5.509209637952602,
+      "data_rms_cm": 10.7579188069855
+     },
+     "112A": {
+      "n": 126,
+      "rms_cm": 9.14475422417358,
+      "wrms": 9.143177739013993,
+      "data_rms_cm": 6.880743882242375
+     },
+     "163D": {
+      "n": 154,
+      "rms_cm": 14.86478525228773,
+      "wrms": 14.86478525228773,
+      "data_rms_cm": 15.269906598256602
+     }
+    }
+   },
+   "far_field_bmkg_prediction_cm": {
+    "RNFM:U": 2.38,
+    "RNFM:N": 63.66,
+    "RNFM:E": -24.07,
+    "BNTI:U": 0.3,
+    "BNTI:N": 35.63,
+    "BNTI:E": -1.9,
+    "NANFI:U": -0.82,
+    "NANFI:N": 38.21,
+    "NANFI:E": -11.41,
+    "KMBFM:U": -2.03,
+    "KMBFM:N": 8.69,
+    "KMBFM:E": -1.49,
+    "LRTI:U": -1.99,
+    "LRTI:N": -0.58,
+    "LRTI:E": 1.42,
+    "SBNI:U": 0.72,
+    "SBNI:N": 5.01,
+    "SBNI:E": -0.4,
+    "UMSSI:U": 0.9,
+    "UMSSI:N": 6.97,
+    "UMSSI:E": 0.94,
+    "WFTFM:U": -3.22,
+    "WFTFM:N": -0.11,
+    "WFTFM:E": 2.73
+   },
+   "far_field_M0_Nm_static_mu30": 5.3373247266466326e+20,
+   "joint": {
+    "alpha_cv_training_only": {
+     "0.3": 336.9780126672339,
+     "1.0": 206.14626348881305,
+     "3.0": 189.1097374607724,
+     "10.0": 351.08400581938434,
+     "30.0": 525.2861564361501
+    },
+    "alpha": 3.0,
+    "train": {
+     "bmkg": {
+      "n": 21,
+      "rms_cm": 12.424981712235228,
+      "wrms": 2.484996342447045,
+      "data_rms_cm": 18.15033569150405
+     },
+     "061D": {
+      "n": 474,
+      "rms_cm": 1.8739813321287733,
+      "wrms": 1.8281526904206107,
+      "data_rms_cm": 5.905957440324119
+     },
+     "112A": {
+      "n": 441,
+      "rms_cm": 1.8340885875717183,
+      "wrms": 1.8265576578315599,
+      "data_rms_cm": 3.3259920604146127
+     },
+     "163D": {
+      "n": 427,
+      "rms_cm": 1.7662259431089924,
+      "wrms": 1.7662259431089924,
+      "data_rms_cm": 4.607829432058163
+     }
+    },
+    "hold": {
+     "bmkg": {
+      "n": 3,
+      "rms_cm": 12.100696280956665,
+      "wrms": 2.420139256191333,
+      "data_rms_cm": 20.99813086919881
+     },
+     "061D": {
+      "n": 104,
+      "rms_cm": 2.5061894066935655,
+      "wrms": 2.1819523142415433,
+      "data_rms_cm": 10.7579188069855
+     },
+     "112A": {
+      "n": 126,
+      "rms_cm": 8.70370963590168,
+      "wrms": 8.69600014251383,
+      "data_rms_cm": 6.880743882242375
+     },
+     "163D": {
+      "n": 154,
+      "rms_cm": 6.78769028677787,
+      "wrms": 6.7876902867778695,
+      "data_rms_cm": 15.269906598256602
+     }
+    },
+    "M0_ratio_joint_over_ff": 0.39735973982740225,
+    "peak_slip_m": 12.709082025610556,
+    "ff_peak_slip_m": 9.89869568,
+    "bmkg_prediction_cm": {
+     "RNFM:U": -5.68,
+     "RNFM:N": 26.43,
+     "RNFM:E": -3.64,
+     "BNTI:U": -0.51,
+     "BNTI:N": 15.89,
+     "BNTI:E": -0.56,
+     "NANFI:U": -0.63,
+     "NANFI:N": 15.38,
+     "NANFI:E": -2.57,
+     "KMBFM:U": -0.86,
+     "KMBFM:N": 5.46,
+     "KMBFM:E": -0.21,
+     "LRTI:U": -0.59,
+     "LRTI:N": -0.05,
+     "LRTI:E": 0.48,
+     "SBNI:U": 0.2,
+     "SBNI:N": 1.53,
+     "SBNI:E": -0.23,
+     "UMSSI:U": 0.39,
+     "UMSSI:N": 3.11,
+     "UMSSI:E": 0.32,
+     "WFTFM:U": -0.78,
+     "WFTFM:N": 0.09,
+     "WFTFM:E": 0.62
+    }
+   }
+  },
+  "NP2_3.125": {
+   "run": "<project>/handoff/codex_event_campaign_20261205/runs/us6000tkt2_ff_zr_claude/zr_20261205/us6000tkt2/ff/runs_consumer_v2/NP2/B_seed-7",
+   "solution_sha256": "c4fe5f24f16f1b00e91490b7984eff64c5e63950c164392467458538a8716a23",
+   "far_field_control": {
+    "train": {
+     "bmkg": {
+      "n": 21,
+      "rms_cm": 48.216827844176954,
+      "wrms": 9.64336556883539,
+      "data_rms_cm": 18.15033569150405
+     },
+     "061D": {
+      "n": 474,
+      "rms_cm": 34.34074397546812,
+      "wrms": 33.55923807519216,
+      "data_rms_cm": 5.905957440324119
+     },
+     "112A": {
+      "n": 441,
+      "rms_cm": 68.13184077259136,
+      "wrms": 67.74928721600315,
+      "data_rms_cm": 3.3259920604146127
+     },
+     "163D": {
+      "n": 427,
+      "rms_cm": 2.059359761008813,
+      "wrms": 2.059359761008813,
+      "data_rms_cm": 4.607829432058163
+     }
+    },
+    "hold": {
+     "bmkg": {
+      "n": 3,
+      "rms_cm": 8.350161751034882,
+      "wrms": 1.6700323502069767,
+      "data_rms_cm": 20.99813086919881
+     },
+     "061D": {
+      "n": 104,
+      "rms_cm": 42.37421806230387,
+      "wrms": 38.42656825011042,
+      "data_rms_cm": 10.7579188069855
+     },
+     "112A": {
+      "n": 126,
+      "rms_cm": 60.08590041544242,
+      "wrms": 60.05678912024921,
+      "data_rms_cm": 6.880743882242375
+     },
+     "163D": {
+      "n": 154,
+      "rms_cm": 9.966062067479053,
+      "wrms": 9.96606206747905,
+      "data_rms_cm": 15.269906598256602
+     }
+    }
+   },
+   "far_field_bmkg_prediction_cm": {
+    "RNFM:U": 160.82,
+    "RNFM:N": -57.2,
+    "RNFM:E": -85.36,
+    "BNTI:U": -13.34,
+    "BNTI:N": 76.15,
+    "BNTI:E": -5.17,
+    "NANFI:U": -7.28,
+    "NANFI:N": 49.68,
+    "NANFI:E": -5.77,
+    "KMBFM:U": 4.96,
+    "KMBFM:N": -0.84,
+    "KMBFM:E": -41.07,
+    "LRTI:U": -1.83,
+    "LRTI:N": -0.13,
+    "LRTI:E": 1.43,
+    "SBNI:U": 0.58,
+    "SBNI:N": 4.52,
+    "SBNI:E": -0.74,
+    "UMSSI:U": 1.13,
+    "UMSSI:N": 10.14,
+    "UMSSI:E": 1.13,
+    "WFTFM:U": -2.3,
+    "WFTFM:N": 0.95,
+    "WFTFM:E": 1.3
+   },
+   "far_field_M0_Nm_static_mu30": 5.265114726246284e+20,
+   "joint": {
+    "alpha_cv_training_only": {
+     "0.3": 465.056865920165,
+     "1.0": 421.4479368649186,
+     "3.0": 373.00178165192017,
+     "10.0": 365.4401990456021,
+     "30.0": 431.1701571917389
+    },
+    "alpha": 10.0,
+    "train": {
+     "bmkg": {
+      "n": 21,
+      "rms_cm": 17.02863342100843,
+      "wrms": 3.405726684201686,
+      "data_rms_cm": 18.15033569150405
+     },
+     "061D": {
+      "n": 474,
+      "rms_cm": 2.777324898442347,
+      "wrms": 2.745107833549174,
+      "data_rms_cm": 5.905957440324119
+     },
+     "112A": {
+      "n": 441,
+      "rms_cm": 3.829269850722483,
+      "wrms": 3.7527205361708065,
+      "data_rms_cm": 3.3259920604146127
+     },
+     "163D": {
+      "n": 427,
+      "rms_cm": 1.7999614077440915,
+      "wrms": 1.7999614077440915,
+      "data_rms_cm": 4.607829432058163
+     }
+    },
+    "hold": {
+     "bmkg": {
+      "n": 3,
+      "rms_cm": 10.112749667177026,
+      "wrms": 2.0225499334354047,
+      "data_rms_cm": 20.99813086919881
+     },
+     "061D": {
+      "n": 104,
+      "rms_cm": 3.6518972445846667,
+      "wrms": 3.313347753433913,
+      "data_rms_cm": 10.7579188069855
+     },
+     "112A": {
+      "n": 126,
+      "rms_cm": 4.556540601146698,
+      "wrms": 4.5561739566824535,
+      "data_rms_cm": 6.880743882242375
+     },
+     "163D": {
+      "n": 154,
+      "rms_cm": 12.257627659648675,
+      "wrms": 12.257627659648675,
+      "data_rms_cm": 15.269906598256602
+     }
+    },
+    "M0_ratio_joint_over_ff": 0.31636457577157817,
+    "peak_slip_m": 7.955478847559616,
+    "ff_peak_slip_m": 10.37164307,
+    "bmkg_prediction_cm": {
+     "RNFM:U": 5.06,
+     "RNFM:N": -3.35,
+     "RNFM:E": -14.31,
+     "BNTI:U": -1.04,
+     "BNTI:N": 7.9,
+     "BNTI:E": 1.08,
+     "NANFI:U": -1.43,
+     "NANFI:N": 19.39,
+     "NANFI:E": 2.4,
+     "KMBFM:U": -0.2,
+     "KMBFM:N": -0.02,
+     "KMBFM:E": -3.1,
+     "LRTI:U": -0.66,
+     "LRTI:N": -0.05,
+     "LRTI:E": 0.55,
+     "SBNI:U": 0.2,
+     "SBNI:N": 1.53,
+     "SBNI:E": -0.14,
+     "UMSSI:U": 0.22,
+     "UMSSI:N": 2.12,
+     "UMSSI:E": 0.48,
+     "WFTFM:U": -0.86,
+     "WFTFM:N": 0.24,
+     "WFTFM:E": 0.6
+    }
+   }
+  },
+  "NP1_6.0": {
+   "run": "<project>/handoff/codex_event_campaign_20261205/runs/us6000tkt2_ff_zr_claude/zr_20261205/us6000tkt2/ff/runs_consumer_v2/NP1/B_v6_seed-7",
+   "solution_sha256": "e594e49e7353aa888c0ec68943b0de389cbff2351313a136416669195c0a6c04",
+   "far_field_control": {
+    "train": {
+     "bmkg": {
+      "n": 21,
+      "rms_cm": 7.746341223378674,
+      "wrms": 1.5492682446757344,
+      "data_rms_cm": 18.15033569150405
+     },
+     "061D": {
+      "n": 474,
+      "rms_cm": 3.401113785057641,
+      "wrms": 3.0648105884441756,
+      "data_rms_cm": 5.905957440324119
+     },
+     "112A": {
+      "n": 441,
+      "rms_cm": 32.287531441010096,
+      "wrms": 32.272538746361256,
+      "data_rms_cm": 3.3259920604146127
+     },
+     "163D": {
+      "n": 427,
+      "rms_cm": 15.474674656998486,
+      "wrms": 15.474674656998488,
+      "data_rms_cm": 4.607829432058163
+     }
+    },
+    "hold": {
+     "bmkg": {
+      "n": 3,
+      "rms_cm": 5.4051315314738195,
+      "wrms": 1.081026306294764,
+      "data_rms_cm": 20.99813086919881
+     },
+     "061D": {
+      "n": 104,
+      "rms_cm": 4.570821099772299,
+      "wrms": 4.1665917671759125,
+      "data_rms_cm": 10.7579188069855
+     },
+     "112A": {
+      "n": 126,
+      "rms_cm": 9.99752539012733,
+      "wrms": 9.99643994871559,
+      "data_rms_cm": 6.880743882242375
+     },
+     "163D": {
+      "n": 154,
+      "rms_cm": 15.82324383445195,
+      "wrms": 15.82324383445195,
+      "data_rms_cm": 15.269906598256602
+     }
+    }
+   },
+   "far_field_bmkg_prediction_cm": {
+    "RNFM:U": -2.46,
+    "RNFM:N": 63.48,
+    "RNFM:E": -22.56,
+    "BNTI:U": 0.05,
+    "BNTI:N": 34.39,
+    "BNTI:E": -2.5,
+    "NANFI:U": -0.67,
+    "NANFI:N": 37.2,
+    "NANFI:E": -11.1,
+    "KMBFM:U": -1.93,
+    "KMBFM:N": 9.21,
+    "KMBFM:E": -1.35,
+    "LRTI:U": -1.99,
+    "LRTI:N": -0.61,
+    "LRTI:E": 1.41,
+    "SBNI:U": 0.72,
+    "SBNI:N": 4.99,
+    "SBNI:E": -0.4,
+    "UMSSI:U": 0.87,
+    "UMSSI:N": 6.9,
+    "UMSSI:E": 0.88,
+    "WFTFM:U": -3.25,
+    "WFTFM:N": -0.14,
+    "WFTFM:E": 2.77
+   },
+   "far_field_M0_Nm_static_mu30": 5.306601241097796e+20
+  },
+  "NP2_6.0": {
+   "run": "<project>/handoff/codex_event_campaign_20261205/runs/us6000tkt2_ff_zr_claude/zr_20261205/us6000tkt2/ff/runs_consumer_v2/NP2/B_v6_seed-7",
+   "solution_sha256": "e18eef72a0c688052996d299ba9c38ffc84e1140a4bb56549d23a19eb71124f9",
+   "far_field_control": {
+    "train": {
+     "bmkg": {
+      "n": 21,
+      "rms_cm": 51.05776140734791,
+      "wrms": 10.211552281469581,
+      "data_rms_cm": 18.15033569150405
+     },
+     "061D": {
+      "n": 474,
+      "rms_cm": 35.245278548057726,
+      "wrms": 34.361279148957095,
+      "data_rms_cm": 5.905957440324119
+     },
+     "112A": {
+      "n": 441,
+      "rms_cm": 69.55725815551035,
+      "wrms": 69.16821816824083,
+      "data_rms_cm": 3.3259920604146127
+     },
+     "163D": {
+      "n": 427,
+      "rms_cm": 1.906603293655867,
+      "wrms": 1.906603293655867,
+      "data_rms_cm": 4.607829432058163
+     }
+    },
+    "hold": {
+     "bmkg": {
+      "n": 3,
+      "rms_cm": 8.470207906349065,
+      "wrms": 1.694041581269813,
+      "data_rms_cm": 20.99813086919881
+     },
+     "061D": {
+      "n": 104,
+      "rms_cm": 42.327169757961194,
+      "wrms": 38.37569668976022,
+      "data_rms_cm": 10.7579188069855
+     },
+     "112A": {
+      "n": 126,
+      "rms_cm": 59.38557624112497,
+      "wrms": 59.35616292651677,
+      "data_rms_cm": 6.880743882242375
+     },
+     "163D": {
+      "n": 154,
+      "rms_cm": 10.414440698777296,
+      "wrms": 10.414440698777296,
+      "data_rms_cm": 15.269906598256602
+     }
+    }
+   },
+   "far_field_bmkg_prediction_cm": {
+    "RNFM:U": 170.62,
+    "RNFM:N": -65.2,
+    "RNFM:E": -90.21,
+    "BNTI:U": -12.98,
+    "BNTI:N": 80.42,
+    "BNTI:E": -5.28,
+    "NANFI:U": -7.26,
+    "NANFI:N": 49.85,
+    "NANFI:E": -5.99,
+    "KMBFM:U": 4.33,
+    "KMBFM:N": -0.38,
+    "KMBFM:E": -39.45,
+    "LRTI:U": -1.83,
+    "LRTI:N": -0.07,
+    "LRTI:E": 1.3,
+    "SBNI:U": 0.58,
+    "SBNI:N": 4.53,
+    "SBNI:E": -0.72,
+    "UMSSI:U": 1.13,
+    "UMSSI:N": 9.99,
+    "UMSSI:E": 1.18,
+    "WFTFM:U": -2.34,
+    "WFTFM:N": 1.06,
+    "WFTFM:E": 1.16
+   },
+   "far_field_M0_Nm_static_mu30": 5.269016442251131e+20
+  }
+ }
+}

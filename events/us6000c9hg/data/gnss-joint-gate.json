@@ -1,0 +1,61 @@
+{
+ "status": "observation_import_gates_not_scientific_release",
+ "created_utc": "2026-12-05T17:11:31Z",
+ "cases": [
+  {
+   "event_id": "us6000c9hg",
+   "status": "ready_conditional_published_GNSS_offsets",
+   "ready_for_observation_import_with_stated_scope": true,
+   "scientific_release": false,
+   "multi_subevent_qualified": false,
+   "native_station_count": 14,
+   "static_json": {
+    "path": "<project>/handoff/codex_event_campaign_20261205/runs/us6000c9hg_claude/c_joint/training_plus_zero_weight_prediction_sites.json",
+    "sha256": "546fda11013b185ee348b2d80474a639b52745faf082f970a5f0bb90bb15e13f"
+   },
+   "coordinate_system": "WGS84 latitude, longitude",
+   "observed_unit": "cm",
+   "component_order": [
+    "up",
+    "north",
+    "east"
+   ],
+   "observed_signs": "positive up, north, east",
+   "source_scope": "Santellanes et al. 2025 (Seismica 4(1)) data release DOI 10.5066/P9G8ODEH, file gps_data (static GNSS coseismic offsets, m, converted x100 to cm). Offset estimation window and Simeonof postseismic separation not stated in the release README (Grapenthin et al. 2026 used log postseismic terms).",
+   "raw_source_bindings": {
+    "path": "<project>/handoff/codex_event_campaign_20261205/runs/us6000c9hg_claude/c_joint/download/gps_data",
+    "sha256": "8c556bd07bb83a0525d6524fda533ae6b31884a33632059f40a4da289cd732ee",
+    "url": "https://www.sciencebase.gov/catalog/item/64c4162cd34e70357a33d4ab",
+    "retrieved_utc": "2026-12-05T17:11:31Z"
+   },
+   "native_txt_observations_exact": true,
+   "weight_semantics": "Relative Z/N/E weights 0.5/1/1; data_error is published 1-sigma in cm, not inverse covariance.",
+   "validation_rule": "Codex frozen longitude-block split (AB07, AC28 held out) created before any fit; values were visible, so the test is not blind.",
+   "split": {
+    "train": [
+     "AB13",
+     "AC02",
+     "AC10",
+     "AC12",
+     "AC13",
+     "AC25",
+     "AC34",
+     "AC38",
+     "AC40",
+     "AC42",
+     "AC45",
+     "AC67"
+    ],
+    "heldout": [
+     "AB07",
+     "AC28"
+    ],
+    "source": {
+     "path": "<project>/handoff/codex_event_campaign_20261205/runs/us6000c9hg_nearfield/FROZEN_SPLIT.json",
+     "sha256": "6f0d8b31c4c6bc1b8d28445b47c2f40bba1e6e64eef7773232957d4d683a56d3"
+    }
+   },
+   "limitations": "Only 2 holdouts; AC12 (Chernabura, ~25 km from epicentre) dominates the near-field signal; 14 stations total."
+  }
+ ]
+}

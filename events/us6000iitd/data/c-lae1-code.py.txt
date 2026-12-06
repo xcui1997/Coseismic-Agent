@@ -1,0 +1,92 @@
+"""Claude 2026-12-05 us6000iitd: C-layer test with the only real, event-matched near-field observation obtained: the NGL IGS20 daily
+GNSS series of continuous station LAE1 (Lae, PNG; 69 km from the epicentre). Source: https://geodesy.unr.edu/gps_timeseries/IGS20/tenv3/IGS20/LAE1.tenv3
+retrieved 2026-12-05T17:20:11Z, sha256 ba5f1f11...4fd4 (input/LAE1.tenv3).
+
+PRE-REGISTERED DESIGN (written before any model prediction was computed):
+ * Observation: coseismic step = mean(2022-09-11..09-17 daily positions) - linear pre-event trend (2022-06-01..2022-09-10) evaluated at
+   2022-09-10.99 (the Sep 10 solution is pre-event: origin 23:47 UTC). 1-sigma = quadrature of the pre-fit residual scatter/sqrt(n) and the
+   post-window scatter/sqrt(n), floored at the formal daily sigma. Early postseismic (first ~week) is inside this step and is reported separately
+   (mean Oct 12-25 minus mean Sep 11-17).
+ * With one 3-component station there is no admissible training/hold-out split and a joint slip inversion (225 cells) is unidentifiable,
+   so NO joint inversion is run. LAE1 is used purely as an independent hold-out of the far-field models (FF models never saw it).
+ * Forward model: Okada (1992) rectangular dislocations in a homogeneous half-space (pyrocko okada_ext; lambda = mu = 60 GPa, a mantle-like value
+   chosen a priori for 60-190 km depth; Poisson 0.25), one rectangle per saved subfault (Solucion.txt lat/lon/depth/slip/rake, segment strike/dip
+   and cell size). Metric: vector misfit |pred - obs| and angle between horizontal vectors; chi2 with the step sigmas. Null model: zero displacement.
+ * Limitations declared: half-space vs layered Earth, 3 numbers only, early postseismic included, sigma underestimates coloured noise.
+"""
+import os, sys, json, math
+for k in ('OMP_NUM_THREADS', 'OPENBLAS_NUM_THREADS', 'MKL_NUM_THREADS'):
+    os.environ[k] = '1'
+import numpy as np, importlib.util
+from pathlib import Path
+from pyrocko.modelling import okada_ext
+from pyrocko import orthodrome as od
+B = Path('<project>/handoff/codex_event_campaign_20261205/runs/us6000iitd_claude'); OUT = B / 'c_lae1'
+spec = importlib.util.spec_from_file_location('g', '<project>/handoff/three_layer_rupture_campaign_20261202/implementation/bpff_plot_overlay.py')
+G = importlib.util.module_from_spec(spec); spec.loader.exec_module(G)
+# ---- observation
+rows = [l.split() for l in (OUT / 'input/LAE1.tenv3').read_text().splitlines()[1:]]
+t = np.array([float(r[2]) for r in rows]); E = np.array([float(r[8]) for r in rows]); N = np.array([float(r[10]) for r in rows]); U = np.array([float(r[12]) for r in rows])
+sig = np.array([[float(r[14]), float(r[15]), float(r[16])] for r in rows]); X = np.vstack([E, N, U]).T
+lat_s, lon_s = float(rows[0][20]), float(rows[0][21]) % 360
+def yr(y, mo, d):
+    import datetime as dt
+    a = dt.datetime(y, mo, d); b = dt.datetime(y, 1, 1); return y + (a - b).total_seconds() / (365.25 * 86400)
+tq = 2022 + (253 - 1 + 23.78 / 24) / 365.0   # 2022-09-10 23:47 UTC as decimal year (NGL uses 365.25-day years; difference < 1 day)
+pre = (t >= yr(2022, 6, 1)) & (t < tq); post = (t > tq) & (t <= yr(2022, 9, 17) + 0.003); late = (t >= yr(2022, 10, 12)) & (t <= yr(2022, 10, 25) + 0.003)
+step, ss, early_post = [], [], []
+for c in range(3):
+    p = np.polyfit(t[pre] - tq, X[pre, c], 1); res = X[pre, c] - np.polyval(p, t[pre] - tq)
+    s = X[post, c].mean() - p[1]
+    e = math.sqrt((res.std(ddof=2) / math.sqrt(pre.sum())) ** 2 + (X[post, c].std(ddof=1) / math.sqrt(post.sum())) ** 2)
+    step.append(s); ss.append(max(e, float(np.median(sig[post, c])))); early_post.append(X[late, c].mean() - X[post, c].mean() - p[0] * (t[late].mean() - t[post].mean()))
+step = np.array(step); ss = np.array(ss)
+obs = dict(station='LAE1', lat=lat_s, lon=lon_s, epicentral_distance_km=float(od.distance_accurate50m(-6.2944, 146.5038, lat_s, lon_s) / 1000),
+           step_enu_m=step.tolist(), sigma_enu_m=ss.tolist(), n_pre=int(pre.sum()), n_post=int(post.sum()), n_late=int(late.sum()),
+           early_postseismic_oct12_25_minus_sep11_17_enu_m=early_post, post_dates=[r[1] for r, m in zip(rows, post) if m])
+# ---- forward model
+LAM = MU = 60e9
+def predict(run):
+    models, _ = G.ff_model(run); src, dis = [], []
+    for m in models:
+        seg = m['seg']; L, W = seg['delta_strike'] * 1e3, seg['delta_dip'] * 1e3
+        for r in m['rows']:
+            la, lo, dep, slip, rake = r[0], r[1], r[2], r[3] / 100, r[4]
+            n, e = od.latlon_to_ne_numpy(np.array([lat_s]), np.array([lon_s]), np.array([la]), np.array([lo]))
+            src.append([n[0], e[0], dep * 1e3, seg['strike'], seg['dip'], -L / 2, L / 2, -W / 2, W / 2])
+            dis.append([math.cos(math.radians(rake)) * slip, math.sin(math.radians(rake)) * slip, 0.0])
+    res = okada_ext.okada(np.array(src), np.array(dis), np.zeros((1, 3)), LAM, MU, nthreads=1, rotate_sdn=0, stack_sources=1)
+    d = np.asarray(res)[0, :3] if np.asarray(res).ndim == 2 else np.asarray(res).sum(0)[0, :3]
+    return np.array([d[1], d[0], -d[2]])  # NED -> ENU
+# sanity: a shallow 45-deg thrust striking north must uplift a receiver above its hanging wall (east side)
+chk = okada_ext.okada(np.array([[0, 0, 5e3, 0, 45, -5e3, 5e3, -5e3, 5e3]]), np.array([[0, 1.0, 0]]), np.array([[0, 5e3, 0]]), 30e9, 30e9, nthreads=1, rotate_sdn=0, stack_sources=1)
+chk = np.asarray(chk); up_hw = float(-(chk[0, 2] if chk.ndim == 2 else chk[0, 0, 2])); assert up_hw > 0, up_hw
+runs = {'A_NP1_3.125': B / 'zr_20261205/us6000iitd/ff/runs_consumer_v2/NP1/B_seed-7', 'A_NP2_3.125': B / 'zr_20261205/us6000iitd/ff/runs_consumer_v2/NP2/B_seed-7',
+        'A_NP1_6.0': B / 'zr_20261205/us6000iitd/ff/runs_consumer_v2/NP1/B_v6_seed-7', 'A_NP2_6.0': B / 'zr_20261205/us6000iitd/ff/runs_consumer_v2/NP2/B_v6_seed-7',
+        'B1_refgeom_GCMT_steep': B / 'zr_20261205_refgeom/us6000iitd/runs/NP1/B_seed-7', 'B1_refgeom_GCMT_shallow': B / 'zr_20261205_refgeom/us6000iitd/runs/NP2/B_seed-7'}
+for k in ('xgrid_NP1', 'xgrid_NP2'):
+    p = B / f'zr_20261205_xgrid/us6000iitd/ff/runs_consumer_v2/{k[-3:]}/B_seed-7'
+    if (p / 'Solucion.txt').exists(): runs['B1_' + k] = p
+out = {}
+hz = lambda v: math.degrees(math.atan2(v[0], v[1])) % 360
+for k, run in runs.items():
+    if not (run / 'Solucion.txt').exists():
+        out[k] = dict(status='missing'); continue
+    p = predict(run); r = p - step
+    out[k] = dict(pred_enu_m=p.tolist(), resid_enu_m=r.tolist(), vector_misfit_m=float(np.linalg.norm(r)), chi2=float(((r / ss) ** 2).sum()),
+                  pred_horizontal_m=float(np.hypot(p[0], p[1])), pred_az_deg=hz(p), obs_az_deg=hz(step),
+                  horizontal_angle_deg=float(abs((hz(p) - hz(step) + 180) % 360 - 180)), up_ratio_pred_over_obs=float(p[2] / step[2]))
+# POST-HOC (declared after seeing the first predictions): best single amplitude scale per model and the residual after scaling, to separate
+# shape (plane/direction) information from amplitude (moment, half-space, M0 prior) information.
+w = 1 / ss ** 2
+for k, d in out.items():
+    if 'pred_enu_m' in d:
+        p = np.array(d['pred_enu_m']); a = float((w * p * step).sum() / (w * p * p).sum()); r = a * p - step
+        d['posthoc_best_scale'] = a; d['posthoc_chi2_after_scale'] = float(((r / ss) ** 2).sum())
+null = dict(vector_misfit_m=float(np.linalg.norm(step)), chi2=float(((step / ss) ** 2).sum()))
+res = dict(design='pre-registered in header; hold-out only, no joint inversion', observation=obs, null_zero_model=null, models=out,
+           elastic=dict(lambda_Pa=LAM, mu_Pa=MU), sanity_hanging_wall_uplift_m=up_hw, source=dict(url='https://geodesy.unr.edu/gps_timeseries/IGS20/tenv3/IGS20/LAE1.tenv3',
+           retrieved_utc='2026-12-05T17:20:11Z', sha256='ba5f1f11d3ec2f233e3ba6b06f05d2e394d6cb337c25dd7a152ca357497b4fd4'))
+(OUT / 'C_LAE1_RESULTS.json').write_text(json.dumps(res, indent=1) + '\n')
+print(json.dumps(dict(obs={k: obs[k] for k in ('step_enu_m', 'sigma_enu_m', 'early_postseismic_oct12_25_minus_sep11_17_enu_m', 'epicentral_distance_km', 'n_pre', 'n_post')}, null=null,
+                      models={k: {kk: (np.round(v, 4).tolist() if isinstance(v, list) else (round(v, 4) if isinstance(v, float) else v)) for kk, v in d.items()} for k, d in out.items()}), indent=1))

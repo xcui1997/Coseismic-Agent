@@ -1,0 +1,196 @@
+{
+ "production": {
+  "tag": "production 2026-11-29 (90-station pool)",
+  "planes": [
+   {
+    "strike": 157.3546123343783,
+    "dip": 24.866437686904206,
+    "rake": -108.67515680676223
+   },
+   {
+    "strike": 357.7867723321703,
+    "dip": 66.52402306862557,
+    "rake": -81.55862994323411
+   }
+  ],
+  "M0": 3.1591206584768096e+20,
+  "Mw": 7.6,
+  "tensor_USE": [
+   -2.2243222759507057e+20,
+   -8.140864674190413e+18,
+   2.30573092269261e+20,
+   -7.77347510628041e+18,
+   -2.1350292153637093e+20,
+   -5.294665913706837e+19
+  ],
+  "centroid_time": "2021-08-12T18:31:52",
+  "time_shift_s": -60.0,
+  "depth_km": 32.23,
+  "duration_s": 40.0,
+  "north_shift_km": 100.0,
+  "east_shift_km": 50.0,
+  "fit_metric": 0.937156,
+  "median_target_misfit": 0.9658855,
+  "median_cc": 0.285619,
+  "stations": 52,
+  "records": 98,
+  "gap_deg": 42.64,
+  "gate": "failed",
+  "tier": "low",
+  "kagan_usgs": 87.97,
+  "blocking": [
+   "local_wphase_reference_disagreement"
+  ],
+  "recommendations": [
+   "attempt_more_wphase_station_data_or_relaxed_station_pool_before_using_local_fm",
+   "prefer_public_reference_mechanism_for_fm_context_until_local_wphase_qc_passes"
+  ],
+  "search_time_shift_bounds_s": [
+   -90,
+   90
+  ],
+  "search_horizontal_bounds_km": 150
+ },
+ "w32_retry": {
+  "tag": "W32 retry 2026-12-05 (150 requested, 99 complete)",
+  "planes": [
+   {
+    "strike": 83.64824595588306,
+    "dip": 68.55009798267615,
+    "rake": 38.20380069304442
+   },
+   {
+    "strike": 337.5920565689924,
+    "dip": 54.85662141142279,
+    "rake": 153.43536641860686
+   }
+  ],
+  "M0": 5.010217541580694e+20,
+  "Mw": 7.73,
+  "tensor_USE": [
+   2.092067168713435e+20,
+   -2.8648576407191405e+20,
+   7.727904720057054e+19,
+   2.11005325043397e+20,
+   1.7221081321170937e+20,
+   3.3307084755023154e+20
+  ],
+  "centroid_time": "2021-08-12T18:34:22.464Z",
+  "time_shift_s": 90.0,
+  "depth_km": 54.73,
+  "duration_s": 125.0,
+  "north_shift_km": 100.0,
+  "east_shift_km": 150.0,
+  "fit_metric": 0.941053,
+  "median_target_misfit": 0.9836905,
+  "median_cc": 0.31760049999999995,
+  "stations": 53,
+  "records": 100,
+  "gap_deg": 45.7,
+  "gate": "failed",
+  "tier": "low",
+  "kagan_usgs": 44.781,
+  "blocking": [
+   "local_wphase_reference_disagreement"
+  ],
+  "recommendations": [
+   "attempt_more_wphase_station_data_or_relaxed_station_pool_before_using_local_fm",
+   "prefer_public_reference_mechanism_for_fm_context_until_local_wphase_qc_passes"
+  ],
+  "search_time_shift_bounds_s": [
+   -90,
+   90
+  ],
+  "search_horizontal_bounds_km": 150,
+  "acquisition": {
+   "requested": 150,
+   "candidates": 180,
+   "complete": 99,
+   "utc": [
+    "2026-12-05T19:22:46.670945Z",
+    "2026-12-05T19:26:51.242219Z"
+   ],
+   "window": {
+    "start": "2021-08-12T16:32:52.464000Z",
+    "end": "2021-08-12T20:32:52.464000Z",
+    "requested_pre_event_seconds": 7200.0,
+    "effective_pre_event_seconds": 7200.0,
+    "requested_post_event_seconds": 7200.0,
+    "effective_post_event_seconds": 7200.0,
+    "max_pre_event_seconds": 7200.0,
+    "pre_event_policy": {
+     "version": "wphase_pre_event_window_policy.v2",
+     "mode": "explicit",
+     "default_seconds": 5400.0,
+     "minimum_seconds": 3600.0,
+     "hard_max_seconds": 7200.0,
+     "fallback_rule": "if observation collection reports waveform_missing_or_incomplete, retry with hard_max_seconds",
+     "requested_seconds": 7200.0
+    },
+    "post_event_policy": {
+     "version": "wphase_post_event_window_policy.v1",
+     "default_seconds": 7200.0,
+     "minimum_seconds": 7200.0,
+     "reason": "long-period teleseismic W-phase target windows can require more than 3600 s after origin",
+     "mode": "explicit",
+     "requested_seconds": 7200.0
+    }
+   }
+  }
+ },
+ "production_f53e_for_comparison": {
+  "planes": [
+   {
+    "strike": 224.9599400664615,
+    "dip": 44.81549817851079,
+    "rake": 113.90716266592638
+   },
+   {
+    "strike": 12.95885484662257,
+    "dip": 49.88271483622292,
+    "rake": 68.06760878948563
+   }
+  ],
+  "M0": 6.273904164742167e+20,
+  "centroid_time": "2021-08-12T18:36:17"
+ },
+ "gcmt": {
+  "product": "M202108121832A",
+  "Mw": 8.259436418783215,
+  "planes": [
+   {
+    "strike_deg": 203.91170124087998,
+    "dip_deg": 14.218174671900305,
+    "rake_deg": 118.48207984935767
+   },
+   {
+    "strike_deg": 354.67615008610704,
+    "dip_deg": 77.53241669286822,
+    "rake_deg": 83.11028634264801
+   }
+  ],
+  "centroid_time_shift_s": 150.6,
+  "half_duration_s": 150.0,
+  "centroid": [
+   -59.48,
+   -24.34,
+   20.0
+  ]
+ },
+ "usgs_f4ly": {
+  "Mw": 7.496188506162914,
+  "planes": [
+   {
+    "strike_deg": 105.98844146676262,
+    "dip_deg": 26.37612592337689,
+    "rake_deg": 56.0263791886025
+   },
+   {
+    "strike_deg": 322.93668673770594,
+    "dip_deg": 68.38153624045881,
+    "rake_deg": 105.48837734944075
+   }
+  ]
+ },
+ "note": "Reference solutions descriptive only. Times relative to 2021-08-12T18:32:52.464Z (us6000f4ly)."
+}

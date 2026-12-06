@@ -1,0 +1,335 @@
+{
+ "schema": "us7000asvb_A_ff_zr_baseline_v1",
+ "generated_utc": "2026-12-05",
+ "mechanism": {
+  "source": "installed production W-phase ZR (Mode A v0p3 run 20261129T100032Z), fm_wphase_quality_gate passed tier medium, 51 stations/99 observations, azimuth gap 61.9 deg",
+  "M0_Nm": 4.6295839647576346e+20,
+  "Mw": 7.71,
+  "planes": [
+   [
+    64.06,
+    56.7,
+    94.46
+   ],
+   [
+    235.97,
+    33.57,
+    83.25
+   ]
+  ],
+  "binding": "<handoff>/codex_event_campaign_20261205/runs/us7000asvb/zr_20261205/us7000asvb/ZR_PRODUCTION_BINDING.json"
+ },
+ "data": "FDSN re-acquisition 2026-12-05 (source ledger pass); 59 stations/87 body + 56 stations/83 surface records; multi-stage PZ simplification affects up to 29/87 body and 27/83 surface records (station-level upper bound)",
+ "settings": {
+  "seed": -7,
+  "iterations": 250,
+  "slip_bound_multiplier": 2.0,
+  "min_source_duration_s": 180,
+  "execution_mode": "scientific"
+ },
+ "runs": {
+  "NP2_B_v6_seed-7": {
+   "status": "completed_conditional_native",
+   "seconds": 611.0720057487488,
+   "native_admission": "pass",
+   "native_admission_post": "pass",
+   "scientific_release": "HELD_pending_full_validation",
+   "shared_gf": "reused"
+  },
+  "NP2_B_seed-7": {
+   "status": "completed_conditional_native",
+   "seconds": 602.6412146091461,
+   "native_admission": "pass",
+   "native_admission_post": "pass",
+   "scientific_release": "HELD_pending_full_validation",
+   "shared_gf": "reused"
+  },
+  "NP1_B_v6_seed-7": {
+   "status": "completed_conditional_native",
+   "seconds": 564.319705247879,
+   "native_admission": "pass",
+   "native_admission_post": "pass",
+   "scientific_release": "HELD_pending_full_validation",
+   "shared_gf": "reused"
+  },
+  "NP1_B_seed-7": {
+   "status": "completed_conditional_native",
+   "seconds": 557.6203351020813,
+   "native_admission": "pass",
+   "native_admission_post": "pass",
+   "scientific_release": "HELD_pending_full_validation",
+   "shared_gf": "reused"
+  }
+ },
+ "metrics": [
+  {
+   "moment_Nm": 4.670392483900001e+20,
+   "integrated_Nm": 4.6703924838999995e+20,
+   "t05_s": 10.268574856128252,
+   "t50_s": 30.163508501373535,
+   "t95_s": 61.955032497939335,
+   "t95_minus_t05_s": 51.68645764181108,
+   "definition": "Native asymmetric-cosine rise/fall and subfault/vrupture boxcar; cumulative model moment quantiles, not BP significant duration.",
+   "Mw_sum_scalar": 7.712902252487279,
+   "peak_slip_m": 2.89227692,
+   "moment_fraction_outermost_cells": 0.15170949656640698,
+   "max_slip_fraction_of_center_bound": 0.10329560428571428,
+   "max_rup_onset_s": 64.000771,
+   "max_source_duration_s": 180,
+   "objective": 0.172358871,
+   "average_misfit": 0.1547979294096801,
+   "strike": 64.0621235395903,
+   "dip": 56.69597995290329,
+   "max_vel": 3.125,
+   "status": "completed_conditional_native",
+   "scientific_release": "HELD_pending_full_validation",
+   "native_admission": "pass",
+   "moment_rate_csv": "<handoff>/codex_event_campaign_20261205/runs/us7000asvb/ZR_NP1_B_seed-7_moment_rate.csv",
+   "source_files": {
+    "<handoff>/codex_event_campaign_20261205/runs/us7000asvb/zr_20261205/us7000asvb/ff/runs_consumer_v2/NP1/B_seed-7/Solucion.txt": "ec258d1427053ce6c7b03a9318dbacca66e0e12f2b7ade1a2868769ad315929d",
+    "<handoff>/codex_event_campaign_20261205/runs/us7000asvb/zr_20261205/us7000asvb/ff/runs_consumer_v2/NP1/B_seed-7/point_sources.txt": "d2ea2fc9f372a4f1e41511ce793f8a63565162b0e8ad9817b872f83bb28a7f4f",
+    "<handoff>/codex_event_campaign_20261205/runs/us7000asvb/zr_20261205/us7000asvb/ff/runs_consumer_v2/NP1/B_seed-7/segments_data.json": "2d96e3cd502e7c7cc431214043904b4f901d88e1e111fa5f07dd2fb37c0b6074",
+    "<handoff>/codex_event_campaign_20261205/runs/us7000asvb/zr_20261205/us7000asvb/ff/runs_consumer_v2/NP1/B_seed-7/RUN_STATUS.json": "f8d197e4ec4e383391bd90b5fb6fa6997fde712d49f10f5363c06f1fbc9411d1",
+    "<handoff>/codex_event_campaign_20261205/runs/us7000asvb/zr_20261205/us7000asvb/ff/runs_consumer_v2/NP1/B_seed-7/annealing_prop.json": "178f4f78fd7bdf5cb1a1655fd95e149c5f526b36726ffe348df9a67ec8792da7",
+    "<handoff>/codex_event_campaign_20261205/runs/us7000asvb/zr_20261205/us7000asvb/ff/runs_consumer_v2/NP1/B_seed-7/model_space.json": "bcb72664c79a9b9bd9b22dcbbceadc756e76cabd16378a421ebb30fff7fef56b",
+    "<handoff>/codex_event_campaign_20261205/runs/us7000asvb/zr_20261205/us7000asvb/ff/runs_consumer_v2/NP1/B_seed-7/modelling_summary.txt": "5fab3855477090cbb4cbebb8247c26358e2de2d6103bdf5e30e81f7f13762821",
+    "<handoff>/codex_event_campaign_20261205/runs/us7000asvb/zr_20261205/us7000asvb/ff/runs_consumer_v2/NP1/B_seed-7/native_admission.json": "f37ed29bda9a84efc6ab2a31990e82ebcd29eb9b9080d058f5fcf5f808a513a4"
+   },
+   "method_code": {
+    "path": "<handoff>/three_layer_rupture_campaign_20261202/implementation/bpff_plot_overlay.py",
+    "sha256": "79e16b3140e2dbd27e1943e2bc18a0b29f93c174d23add13bbb3dd954991c0cf"
+   },
+   "note": "Per saved model; 0.01s sampled cosine plus native boxcar. Edge moment fraction measures model boundary occupancy, not a calibrated uncertainty. Native objective includes penalties. Native admission must be assessed with response audit separately."
+  },
+  {
+   "moment_Nm": 4.6255425969999997e+20,
+   "integrated_Nm": 4.6255425969999997e+20,
+   "t05_s": 10.402516531000531,
+   "t50_s": 30.054858844741094,
+   "t95_s": 61.80170510596588,
+   "t95_minus_t05_s": 51.39918857496535,
+   "definition": "Native asymmetric-cosine rise/fall and subfault/vrupture boxcar; cumulative model moment quantiles, not BP significant duration.",
+   "Mw_sum_scalar": 7.710108456509311,
+   "peak_slip_m": 2.81938782,
+   "moment_fraction_outermost_cells": 0.15487243417985538,
+   "max_slip_fraction_of_center_bound": 0.10069242214285715,
+   "max_rup_onset_s": 65.000771,
+   "max_source_duration_s": 180,
+   "objective": 0.169949502,
+   "average_misfit": 0.15341893375151305,
+   "strike": 64.0621235395903,
+   "dip": 56.69597995290329,
+   "max_vel": 6.0,
+   "status": "completed_conditional_native",
+   "scientific_release": "HELD_pending_full_validation",
+   "native_admission": "pass",
+   "moment_rate_csv": "<handoff>/codex_event_campaign_20261205/runs/us7000asvb/ZR_NP1_B_v6_seed-7_moment_rate.csv",
+   "source_files": {
+    "<handoff>/codex_event_campaign_20261205/runs/us7000asvb/zr_20261205/us7000asvb/ff/runs_consumer_v2/NP1/B_v6_seed-7/Solucion.txt": "483ea5a10fa65aa1d74bbaff644a17fa99c60b4fbef3889e0e16016cb6abe595",
+    "<handoff>/codex_event_campaign_20261205/runs/us7000asvb/zr_20261205/us7000asvb/ff/runs_consumer_v2/NP1/B_v6_seed-7/point_sources.txt": "d2ea2fc9f372a4f1e41511ce793f8a63565162b0e8ad9817b872f83bb28a7f4f",
+    "<handoff>/codex_event_campaign_20261205/runs/us7000asvb/zr_20261205/us7000asvb/ff/runs_consumer_v2/NP1/B_v6_seed-7/segments_data.json": "fb3761a7c4e645934fa290b318e215af96d3522c874845dff1370f7a19aeacf9",
+    "<handoff>/codex_event_campaign_20261205/runs/us7000asvb/zr_20261205/us7000asvb/ff/runs_consumer_v2/NP1/B_v6_seed-7/RUN_STATUS.json": "7998e14daa7e2f647aa18c3a7d90bb082b2902475de522c34f1f145403d0e703",
+    "<handoff>/codex_event_campaign_20261205/runs/us7000asvb/zr_20261205/us7000asvb/ff/runs_consumer_v2/NP1/B_v6_seed-7/annealing_prop.json": "178f4f78fd7bdf5cb1a1655fd95e149c5f526b36726ffe348df9a67ec8792da7",
+    "<handoff>/codex_event_campaign_20261205/runs/us7000asvb/zr_20261205/us7000asvb/ff/runs_consumer_v2/NP1/B_v6_seed-7/model_space.json": "bcb72664c79a9b9bd9b22dcbbceadc756e76cabd16378a421ebb30fff7fef56b",
+    "<handoff>/codex_event_campaign_20261205/runs/us7000asvb/zr_20261205/us7000asvb/ff/runs_consumer_v2/NP1/B_v6_seed-7/modelling_summary.txt": "6c35691f454d969614667867b9568f7c8ac45e3835b93fda6b7e3ab7b1004846",
+    "<handoff>/codex_event_campaign_20261205/runs/us7000asvb/zr_20261205/us7000asvb/ff/runs_consumer_v2/NP1/B_v6_seed-7/native_admission.json": "7449923d1d0253b44af3729d24bade9875ec07e10120c01d0f2bffe40b3e8775"
+   },
+   "method_code": {
+    "path": "<handoff>/three_layer_rupture_campaign_20261202/implementation/bpff_plot_overlay.py",
+    "sha256": "79e16b3140e2dbd27e1943e2bc18a0b29f93c174d23add13bbb3dd954991c0cf"
+   },
+   "note": "Per saved model; 0.01s sampled cosine plus native boxcar. Edge moment fraction measures model boundary occupancy, not a calibrated uncertainty. Native objective includes penalties. Native admission must be assessed with response audit separately."
+  },
+  {
+   "moment_Nm": 4.5988240392999993e+20,
+   "integrated_Nm": 4.5988240392999993e+20,
+   "t05_s": 11.739829207733598,
+   "t50_s": 31.336076550632455,
+   "t95_s": 60.10264907205931,
+   "t95_minus_t05_s": 48.36281986432571,
+   "definition": "Native asymmetric-cosine rise/fall and subfault/vrupture boxcar; cumulative model moment quantiles, not BP significant duration.",
+   "Mw_sum_scalar": 7.7084311952465026,
+   "peak_slip_m": 2.0970010400000003,
+   "moment_fraction_outermost_cells": 0.15560356136368345,
+   "max_slip_fraction_of_center_bound": 0.07489289428571429,
+   "max_rup_onset_s": 61.429054,
+   "max_source_duration_s": 180,
+   "objective": 0.174077049,
+   "average_misfit": 0.15598649108054893,
+   "strike": 235.97180958475315,
+   "dip": 33.567535471436585,
+   "max_vel": 3.125,
+   "status": "completed_conditional_native",
+   "scientific_release": "HELD_pending_full_validation",
+   "native_admission": "pass",
+   "moment_rate_csv": "<handoff>/codex_event_campaign_20261205/runs/us7000asvb/ZR_NP2_B_seed-7_moment_rate.csv",
+   "source_files": {
+    "<handoff>/codex_event_campaign_20261205/runs/us7000asvb/zr_20261205/us7000asvb/ff/runs_consumer_v2/NP2/B_seed-7/Solucion.txt": "63096da4400d23bcd05ec589a1a474b0ed5e50ba24122cc6a85835edf7bb86f3",
+    "<handoff>/codex_event_campaign_20261205/runs/us7000asvb/zr_20261205/us7000asvb/ff/runs_consumer_v2/NP2/B_seed-7/point_sources.txt": "5286bd2d98ba058b4d9110ae1fd827e32bccb7489d51d9332210735b7a3afd13",
+    "<handoff>/codex_event_campaign_20261205/runs/us7000asvb/zr_20261205/us7000asvb/ff/runs_consumer_v2/NP2/B_seed-7/segments_data.json": "dac832da09a5b855df487f01cbe6b71dd393c80320d847beb81818051315c590",
+    "<handoff>/codex_event_campaign_20261205/runs/us7000asvb/zr_20261205/us7000asvb/ff/runs_consumer_v2/NP2/B_seed-7/RUN_STATUS.json": "e629689073da62db1ffe68f68601d9bde68dbf9de120efa9eeadd847f32da51e",
+    "<handoff>/codex_event_campaign_20261205/runs/us7000asvb/zr_20261205/us7000asvb/ff/runs_consumer_v2/NP2/B_seed-7/annealing_prop.json": "178f4f78fd7bdf5cb1a1655fd95e149c5f526b36726ffe348df9a67ec8792da7",
+    "<handoff>/codex_event_campaign_20261205/runs/us7000asvb/zr_20261205/us7000asvb/ff/runs_consumer_v2/NP2/B_seed-7/model_space.json": "ea396e362d7a2b7a5234b92ea1013df28ad9fcd6b53cfdaaaa8525c807177672",
+    "<handoff>/codex_event_campaign_20261205/runs/us7000asvb/zr_20261205/us7000asvb/ff/runs_consumer_v2/NP2/B_seed-7/modelling_summary.txt": "39c2c4a7b82d5cebcdf5c8cef0c444212c8a689a0f282d3b605e3b154de737ec",
+    "<handoff>/codex_event_campaign_20261205/runs/us7000asvb/zr_20261205/us7000asvb/ff/runs_consumer_v2/NP2/B_seed-7/native_admission.json": "7eb587078d602e1385fc308659927017571a15fac5e4bb929957ed6a452da89d"
+   },
+   "method_code": {
+    "path": "<handoff>/three_layer_rupture_campaign_20261202/implementation/bpff_plot_overlay.py",
+    "sha256": "79e16b3140e2dbd27e1943e2bc18a0b29f93c174d23add13bbb3dd954991c0cf"
+   },
+   "note": "Per saved model; 0.01s sampled cosine plus native boxcar. Edge moment fraction measures model boundary occupancy, not a calibrated uncertainty. Native objective includes penalties. Native admission must be assessed with response audit separately."
+  },
+  {
+   "moment_Nm": 4.5932835671999965e+20,
+   "integrated_Nm": 4.5932835672000004e+20,
+   "t05_s": 11.034357042512143,
+   "t50_s": 30.688758315543243,
+   "t95_s": 56.51627327899748,
+   "t95_minus_t05_s": 45.48191623648534,
+   "definition": "Native asymmetric-cosine rise/fall and subfault/vrupture boxcar; cumulative model moment quantiles, not BP significant duration.",
+   "Mw_sum_scalar": 7.708082171663147,
+   "peak_slip_m": 2.15377594,
+   "moment_fraction_outermost_cells": 0.15335635361815858,
+   "max_slip_fraction_of_center_bound": 0.07692056928571428,
+   "max_rup_onset_s": 55.629051,
+   "max_source_duration_s": 180,
+   "objective": 0.171248272,
+   "average_misfit": 0.1551861798503675,
+   "strike": 235.97180958475315,
+   "dip": 33.567535471436585,
+   "max_vel": 6.0,
+   "status": "completed_conditional_native",
+   "scientific_release": "HELD_pending_full_validation",
+   "native_admission": "pass",
+   "moment_rate_csv": "<handoff>/codex_event_campaign_20261205/runs/us7000asvb/ZR_NP2_B_v6_seed-7_moment_rate.csv",
+   "source_files": {
+    "<handoff>/codex_event_campaign_20261205/runs/us7000asvb/zr_20261205/us7000asvb/ff/runs_consumer_v2/NP2/B_v6_seed-7/Solucion.txt": "ed8a2b92afdc4cecf6d1edb13433da538379dd73ac4958e7f070d0695772690c",
+    "<handoff>/codex_event_campaign_20261205/runs/us7000asvb/zr_20261205/us7000asvb/ff/runs_consumer_v2/NP2/B_v6_seed-7/point_sources.txt": "5286bd2d98ba058b4d9110ae1fd827e32bccb7489d51d9332210735b7a3afd13",
+    "<handoff>/codex_event_campaign_20261205/runs/us7000asvb/zr_20261205/us7000asvb/ff/runs_consumer_v2/NP2/B_v6_seed-7/segments_data.json": "4072715b1e87dfbad4f532242b0002b8ce2b444b6bce18827ab64a041a03cf13",
+    "<handoff>/codex_event_campaign_20261205/runs/us7000asvb/zr_20261205/us7000asvb/ff/runs_consumer_v2/NP2/B_v6_seed-7/RUN_STATUS.json": "8c75bc0593665fd7b56d733e0bd63689ca949c3c48ac9cdb1a1bf772a5d4f591",
+    "<handoff>/codex_event_campaign_20261205/runs/us7000asvb/zr_20261205/us7000asvb/ff/runs_consumer_v2/NP2/B_v6_seed-7/annealing_prop.json": "178f4f78fd7bdf5cb1a1655fd95e149c5f526b36726ffe348df9a67ec8792da7",
+    "<handoff>/codex_event_campaign_20261205/runs/us7000asvb/zr_20261205/us7000asvb/ff/runs_consumer_v2/NP2/B_v6_seed-7/model_space.json": "ea396e362d7a2b7a5234b92ea1013df28ad9fcd6b53cfdaaaa8525c807177672",
+    "<handoff>/codex_event_campaign_20261205/runs/us7000asvb/zr_20261205/us7000asvb/ff/runs_consumer_v2/NP2/B_v6_seed-7/modelling_summary.txt": "12291b45099998e355cbc447d8335428ba2bd6f4de0c48cea0b9792ee2834968",
+    "<handoff>/codex_event_campaign_20261205/runs/us7000asvb/zr_20261205/us7000asvb/ff/runs_consumer_v2/NP2/B_v6_seed-7/native_admission.json": "70a989452fe3670897fcd5ac55b049fbc5d7720473a5404a6c5a771c38deb1c1"
+   },
+   "method_code": {
+    "path": "<handoff>/three_layer_rupture_campaign_20261202/implementation/bpff_plot_overlay.py",
+    "sha256": "79e16b3140e2dbd27e1943e2bc18a0b29f93c174d23add13bbb3dd954991c0cf"
+   },
+   "note": "Per saved model; 0.01s sampled cosine plus native boxcar. Edge moment fraction measures model boundary occupancy, not a calibrated uncertainty. Native objective includes penalties. Native admission must be assessed with response audit separately."
+  }
+ ],
+ "waveform_fit_groups": {
+  "NP2_B_seed-7": {
+   "Love": {
+    "records": 27,
+    "median_CC": 0.8673097452754889,
+    "median_nrmse": 0.5104455421710794,
+    "median_amplitude_ratio_syn_obs_L2": 0.9379171947764767
+   },
+   "P": {
+    "records": 57,
+    "median_CC": 0.870558363785829,
+    "median_nrmse": 0.5198844309167956,
+    "median_amplitude_ratio_syn_obs_L2": 0.751484801073752
+   },
+   "Rayleigh": {
+    "records": 56,
+    "median_CC": 0.9396080251121126,
+    "median_nrmse": 0.3982852185471605,
+    "median_amplitude_ratio_syn_obs_L2": 1.0149598907993929
+   },
+   "SH": {
+    "records": 30,
+    "median_CC": 0.7042861892957833,
+    "median_nrmse": 0.8312373428109443,
+    "median_amplitude_ratio_syn_obs_L2": 0.2803812829673275
+   }
+  },
+  "NP1_B_v6_seed-7": {
+   "Love": {
+    "records": 27,
+    "median_CC": 0.8745226749467915,
+    "median_nrmse": 0.5150565503850922,
+    "median_amplitude_ratio_syn_obs_L2": 0.8958994276307634
+   },
+   "P": {
+    "records": 57,
+    "median_CC": 0.8837156683021495,
+    "median_nrmse": 0.5033278552115543,
+    "median_amplitude_ratio_syn_obs_L2": 0.7470044896167525
+   },
+   "Rayleigh": {
+    "records": 56,
+    "median_CC": 0.9319627804233419,
+    "median_nrmse": 0.3960333730686568,
+    "median_amplitude_ratio_syn_obs_L2": 0.9864245096505945
+   },
+   "SH": {
+    "records": 30,
+    "median_CC": 0.704531245768517,
+    "median_nrmse": 0.8303801190675424,
+    "median_amplitude_ratio_syn_obs_L2": 0.2731249506125901
+   }
+  },
+  "NP2_B_v6_seed-7": {
+   "Love": {
+    "records": 27,
+    "median_CC": 0.8637048765588764,
+    "median_nrmse": 0.5119415609732968,
+    "median_amplitude_ratio_syn_obs_L2": 0.9434618606778565
+   },
+   "P": {
+    "records": 57,
+    "median_CC": 0.8849914257481775,
+    "median_nrmse": 0.5018863560511233,
+    "median_amplitude_ratio_syn_obs_L2": 0.7746497960582154
+   },
+   "Rayleigh": {
+    "records": 56,
+    "median_CC": 0.9358661101869409,
+    "median_nrmse": 0.4089512797702403,
+    "median_amplitude_ratio_syn_obs_L2": 1.0518500412310743
+   },
+   "SH": {
+    "records": 30,
+    "median_CC": 0.7498947106714462,
+    "median_nrmse": 0.8221918197823064,
+    "median_amplitude_ratio_syn_obs_L2": 0.28968564454420903
+   }
+  },
+  "NP1_B_seed-7": {
+   "Love": {
+    "records": 27,
+    "median_CC": 0.8709471951842919,
+    "median_nrmse": 0.5230219495388712,
+    "median_amplitude_ratio_syn_obs_L2": 0.9221849866453181
+   },
+   "P": {
+    "records": 57,
+    "median_CC": 0.8808705551898001,
+    "median_nrmse": 0.5091303210237051,
+    "median_amplitude_ratio_syn_obs_L2": 0.7293347905253759
+   },
+   "Rayleigh": {
+    "records": 56,
+    "median_CC": 0.9318697116364021,
+    "median_nrmse": 0.39769912302567256,
+    "median_amplitude_ratio_syn_obs_L2": 0.9913639147391976
+   },
+   "SH": {
+    "records": 30,
+    "median_CC": 0.6747061001165534,
+    "median_nrmse": 0.8398397976108232,
+    "median_amplitude_ratio_syn_obs_L2": 0.26523130423749897
+   }
+  }
+ },
+ "notes": [
+  "FF moment is regularized toward the FM M0 (moment_weight 0.1), so FF Mw is not independent of W-phase.",
+  "Plane objectives differ by <1%: plane unresolved (R1).",
+  "Edge-cell moment ~15% in all runs: boundary occupancy, not calibrated uncertainty.",
+  "SH synthetic/observed L2 amplitude median ~0.27-0.29 and P ~0.73-0.78: amplitude deficit unresolved (moment target Mw 7.71 vs USGS 7.8; response simplification).",
+  "In-sample fits only; no holdout. Scientific release HELD."
+ ]
+}

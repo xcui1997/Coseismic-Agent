@@ -1,0 +1,49 @@
+{
+  "event_id": "us6000tkt2",
+  "source_url": "https://content.bmkg.go.id/wp-content/uploads/BC_Gempa_NTT_rev20260901-1.pdf",
+  "source_type": "BMKG/STMKG report; permanently displaced strong-motion double-integrated accelerograms, not GNSS",
+  "retrieved_utc": "2026-12-05T08:08:58Z",
+  "source_sha256": "db9c0f19dbeefe8a26ce902af33ce8258ea0d75b37c68316358445da163a944d",
+  "source_location": "Table 1, printed p. 6; Figure 4 p. 5; Table 1 units cm",
+  "station_count": 8,
+  "unit": "cm",
+  "order": [
+    "up",
+    "north",
+    "east"
+  ],
+  "transcription_path": "<coseismic-agent-v6>/runs/us6000tkt2/nearfield/bmkg_static_offsets_transcription.csv",
+  "transcription_sha256": "07765506615dd7a75db69894de93cd37ed863ad8d02fa77bf49495e9981240aa",
+  "status": "preflight_only_no_conditional_import_or_C_inversion",
+  "proposed_split": {
+    "heldout_eastern_block": [
+      "LRTI",
+      "WFTFM"
+    ],
+    "training": [
+      "RNFM",
+      "BNTI",
+      "NANFI",
+      "KMBFM",
+      "SBNI",
+      "UMSSI"
+    ],
+    "rule": "Two eastern Flores stations held as one spatial block; no tuning of holdout; data seen and block defined after results existed, so not prospective blind validation of earlier work."
+  },
+  "limits": [
+    "The report does not supply station displacement covariance or component error estimates; offsets depend on baseline correction and low-frequency drift.",
+    "Production same-source farfield baseline not yet admitted; no valid current same-input farfield control available.",
+    "Native v4 curated branch is a GNSS contract. Treating these strong-motion static offsets as GNSS without a declared supported contract would misstate provenance.",
+    "No error-based relative weights are supplied. No native weights or uncertainty are invented.",
+    "Prior historical models and these data were viewed; conditional holdout cannot validate earlier model selection."
+  ],
+  "checks": {
+    "pdf_hash_matches": true,
+    "unique_finite_coordinates": true,
+    "table_transcribed": true,
+    "offset_covariance_available": false,
+    "same_source_control_available": false,
+    "native_static_strong_motion_contract_available": false
+  },
+  "checked_utc": "2026-12-05T08:10:11.887852+00:00"
+}

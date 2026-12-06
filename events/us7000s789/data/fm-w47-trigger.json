@@ -1,0 +1,150 @@
+{
+ "rows": [
+  {
+   "key": "A_production_ZR",
+   "M0": 3.1609001593227156e+20,
+   "Mw": 7.6,
+   "planes": [
+    [
+     258.0,
+     33.9,
+     -34.3
+    ],
+    [
+     17.5,
+     71.7,
+     -119.0
+    ]
+   ],
+   "kagan_to_A_deg": 0.0
+  },
+  {
+   "key": "B1_selector_chosen",
+   "M0": 2.9252776817367554e+20,
+   "Mw": 7.577,
+   "planes": [
+    [
+     24.4,
+     81.8,
+     -100.4
+    ],
+    [
+     256.4,
+     13.2,
+     -38.8
+    ]
+   ],
+   "kagan_to_A_deg": 20.9,
+   "t_weight": 1.0
+  },
+  {
+   "key": "usgs_mww",
+   "M0": 2.6599999999999993e+20,
+   "Mw": 7.55,
+   "planes": [
+    [
+     24.8,
+     80.4,
+     -102.3
+    ],
+    [
+     257.5,
+     15.5,
+     -38.4
+    ]
+   ],
+   "kagan_to_A_deg": 18.7,
+   "note": "double couple from nodal plane + M0"
+  },
+  {
+   "key": "gcmt",
+   "M0": 2.5667204756264357e+20,
+   "Mw": 7.54,
+   "planes": [
+    [
+     22.9,
+     81.3,
+     -102.3
+    ],
+    [
+     258.4,
+     15.0,
+     -35.5
+    ]
+   ],
+   "kagan_to_A_deg": 18.9
+  }
+ ],
+ "W47_trigger": {
+  "pairs": [
+   {
+    "zr_plane": [
+     258.0,
+     33.9,
+     -34.3
+    ],
+    "ref": "gcmt",
+    "ref_plane": [
+     258.4,
+     15.0,
+     -35.5
+    ],
+    "strike_diff": 0.4,
+    "dip_diff": 18.9
+   },
+   {
+    "zr_plane": [
+     258.0,
+     33.9,
+     -34.3
+    ],
+    "ref": "usgs_mww",
+    "ref_plane": [
+     257.5,
+     15.5,
+     -38.4
+    ],
+    "strike_diff": 0.5,
+    "dip_diff": 18.4
+   },
+   {
+    "zr_plane": [
+     17.5,
+     71.7,
+     -119.0
+    ],
+    "ref": "gcmt",
+    "ref_plane": [
+     22.9,
+     81.3,
+     -102.3
+    ],
+    "strike_diff": 5.4,
+    "dip_diff": -9.6
+   },
+   {
+    "zr_plane": [
+     17.5,
+     71.7,
+     -119.0
+    ],
+    "ref": "usgs_mww",
+    "ref_plane": [
+     24.8,
+     80.4,
+     -102.3
+    ],
+    "strike_diff": 7.3,
+    "dip_diff": -8.7
+   }
+  ],
+  "max_abs_dip_diff": 18.9,
+  "M0_ratio_vs_gcmt": 1.231,
+  "M0_ratio_vs_usgs": 1.188,
+  "refgeom_triggered": true
+ },
+ "sources": {
+  "gcmt": "globalcmt.org 202603240437A read 2026-12-05",
+  "usgs": "ComCat moment-tensor us_7000s789_mww read 2026-12-05"
+ }
+}

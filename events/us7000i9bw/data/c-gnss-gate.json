@@ -1,0 +1,211 @@
+{
+ "status": "observation_import_gates_not_scientific_release",
+ "created_utc": "2026-12-05T17:20:16Z",
+ "cases": [
+  {
+   "event_id": "us7000i9bw",
+   "status": "ready_conditional_daily_GNSS_offsets",
+   "ready_for_observation_import_with_stated_scope": true,
+   "scientific_release": false,
+   "multi_subevent_qualified": false,
+   "native_station_count": 9,
+   "native_directory": "<coseismic-agent-v6>/runs/20261128T081213Z_m75_32_remote_prefetch/benchmark/us7000i9bw/modeB_W1/runs/B1_seed-29",
+   "static_json": {
+    "path": "<project>/handoff/codex_event_campaign_20261205/runs/us7000i9bw_claude/c_joint/training_plus_zero_weight_prediction_sites.json",
+    "sha256": "fe7c51d7060936942bb946f738663ef402dee4f413fc881a74a093bb5e95ffe3"
+   },
+   "static_txt": {
+    "path": "<project>/handoff/three_layer_rupture_campaign_20261202/remaining_actual_20261202/nearfield_audit/us7000i9bw/static_training.txt",
+    "sha256": "ab50e50bcec8483513e0297da43c88b2e444fe540f252e1a1081b5f0c072d385",
+    "bytes": 680
+   },
+   "native_identity_metadata": {
+    "path": "<coseismic-agent-v6>/runs/20261128T081213Z_m75_32_remote_prefetch/benchmark/us7000i9bw/modeB_W1/runs/B1_seed-29/tensor_info.json",
+    "sha256": "e8dfb517fb0539f50b775703b200e6a930d69a7400a071dc2c89d1e3f5c8605e",
+    "bytes": 542
+   },
+   "native_call_declaration": {
+    "path": "<coseismic-agent-v6>/runs/20261128T081213Z_m75_32_remote_prefetch/benchmark/us7000i9bw/modeB_W1/runs/B1_seed-29/modeb_status.json",
+    "sha256": "73c808f0ff527391cd216703928255573e841f8be31bb4e5428418f6e943f21c",
+    "bytes": 349
+   },
+   "coordinate_system": "WGS84 latitude, longitude",
+   "observed_unit": "cm",
+   "component_order": [
+    "up",
+    "north",
+    "east"
+   ],
+   "observed_signs": "positive up, north, east",
+   "source_scope": "NGL IGS20 daily positions: mean Sep 20\u201321 minus mean Sep 9\u201318 2022; event day excluded; intervals include possible early postseismic and other deformation; not pure instantaneous coseismic offsets.",
+   "raw_source_bindings": {
+    "tenv3_dir": "<project>/handoff/codex_event_campaign_20261205/runs/us7000i9bw_claude/c_check/ngl_raw",
+    "sha256sums": "8a994687e3a6b2fa130a394b3cfed9f1f6242ca44948b9b5b5c44796f4af2d0d",
+    "url": "https://geodesy.unr.edu/gps_timeseries/IGS20/tenv3/IGS20/<STA>.tenv3",
+    "retrieved_utc": "2026-12-05T17:20:16Z",
+    "recomputed_csv": "<project>/handoff/codex_event_campaign_20261205/runs/us7000i9bw_claude/c_check/out/ngl_offsets_recomputed_20261205.csv",
+    "original_gate": "<project>/handoff/three_layer_rupture_campaign_20261202/remaining_actual_20261202/nearfield_audit/us7000i9bw/CONDITIONAL_TRAINING_GATE_7_OF_9.json"
+   },
+   "raw_observation_numeric_match_count": 9,
+   "native_txt_observations_exact": true,
+   "weight_semantics": "Historical relative trace weights Z/N/E=0.5/1/1; data_error is not consumed as inverse covariance by the old static objective. This audit does not validate uncertainties or current relative seismic/GNSS weights.",
+   "validation_rule": "Two stations frozen by stable SHA256 rank prior to new FF runs; data and previous models were seen historically, so not blind validation of old geometry or regional station selection. Do not refit lag/gain or geometry on holdout.",
+   "extra_native_files": {},
+   "station_checks": [
+    {
+     "name": "TNCC",
+     "location": [
+      18.7910797979,
+      -103.1729576403
+     ],
+     "observed_UNE_cm": [
+      -5.0621199999999975,
+      -18.87704,
+      -13.32795
+     ],
+     "pre_days": 10,
+     "post_days": 2
+    },
+    {
+     "name": "TNCN",
+     "location": [
+      18.5537533445,
+      -101.9708201911
+     ],
+     "observed_UNE_cm": [
+      -0.5716899999999914,
+      -0.5619600000000002,
+      -1.1600100000000113
+     ],
+     "pre_days": 10,
+     "post_days": 2
+    },
+    {
+     "name": "TECO",
+     "location": [
+      18.984553077,
+      -103.8610213695
+     ],
+     "observed_UNE_cm": [
+      -2.430940000000001,
+      -8.87823000000001,
+      0.947199999999998
+     ],
+     "pre_days": 10,
+     "post_days": 2
+    },
+    {
+     "name": "TNIF",
+     "location": [
+      18.2715049425,
+      -101.8956091002
+     ],
+     "observed_UNE_cm": [
+      -0.1409699999999986,
+      -0.20564000000000693,
+      -0.6354400000000038
+     ],
+     "pre_days": 10,
+     "post_days": 2
+    },
+    {
+     "name": "COL2",
+     "location": [
+      19.2444419186,
+      -103.7018845976
+     ],
+     "observed_UNE_cm": [
+      -1.2843099999999774,
+      -8.066629999999996,
+      -0.07840000000000069
+     ],
+     "pre_days": 10,
+     "post_days": 2
+    },
+    {
+     "name": "PEN4",
+     "location": [
+      19.3905337979,
+      -104.1014762732
+     ],
+     "observed_UNE_cm": [
+      -0.8503499999999886,
+      -2.4235999999999702,
+      0.3683699999998957
+     ],
+     "pre_days": 10,
+     "post_days": 2
+    },
+    {
+     "name": "TNMT",
+     "location": [
+      19.5857187071,
+      -104.2741195742
+     ],
+     "observed_UNE_cm": [
+      1.72369,
+      -1.2753000000000125,
+      -0.1659799999999989
+     ],
+     "pre_days": 10,
+     "post_days": 2
+    },
+    {
+     "name": "UCOE",
+     "location": [
+      19.8131797151,
+      -101.694423078
+     ],
+     "observed_UNE_cm": [
+      0.2028599999999936,
+      -0.8727499999999999,
+      -0.8044599999999957
+     ],
+     "pre_days": 10,
+     "post_days": 2
+    },
+    {
+     "name": "TNLC",
+     "location": [
+      19.5061115136,
+      -104.5492303424
+     ],
+     "observed_UNE_cm": [
+      -0.19729000000001662,
+      -0.7057999999999981,
+      0.10468000000001254
+     ],
+     "pre_days": 10,
+     "post_days": 2
+    }
+   ],
+   "recomputed_csv_max_abs_difference": 0.0,
+   "provenance_limits": "IGS20 series source provenance previously archived; raw time series numerical reproduction does not independently establish NGL download authenticity or isolate postseismic deformation.",
+   "split": {
+    "training_stations": [
+     "TNCC",
+     "TNCN",
+     "TECO",
+     "COL2",
+     "TNMT",
+     "UCOE",
+     "TNLC"
+    ],
+    "heldout_stations": [
+     "PEN4",
+     "TNIF"
+    ],
+    "heldout_file": {
+     "path": "<project>/handoff/three_layer_rupture_campaign_20261202/remaining_actual_20261202/nearfield_audit/us7000i9bw/static_holdout.json",
+     "sha256": "d4c15b1abe49aa5065a28df4840638024c773e14ce071e6177da7aa60448fc5e",
+     "bytes": 963
+    },
+    "rule": "two smallest SHA256(us7000i9bw|GNSS_holdout_v1|station)",
+    "frozen_utc": "2026-12-02T17:03:27.730749+00:00",
+    "spatial_balance_not_guaranteed": true,
+    "all_offsets_seen_historically": true
+   },
+   "holdout_handling": "PEN4, TNIF appended with zero value and zero weight (prediction only); true values in frozen_holdout_observations.json"
+  }
+ ]
+}

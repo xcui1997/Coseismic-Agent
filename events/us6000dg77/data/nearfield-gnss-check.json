@@ -1,0 +1,56 @@
+{
+ "schema": "claude.nearfield_gnss_check.v1",
+ "purpose": "C-applicability diagnostic only: is there a detectable coseismic step at the nearest NGL daily stations? Not a joint-inversion input.",
+ "fetched_utc": "2026-12-05T10:09:02Z",
+ "method": "median of 10 daily NGL IGS20 tenv3 solutions after (MJD 59256-59265) minus 10 before (59245-59254); event day 59255 excluded; scatter = std of day-to-day differences / sqrt(2) before the event",
+ "stations": [
+  {
+   "station": "MRTG",
+   "distance_km": 423.3493714916146,
+   "dE_mm": -0.9520000000000639,
+   "dN_mm": 1.3479999999999048,
+   "dU_mm": 3.426499999999999,
+   "scatter_mm": [
+    1.2442697992530893,
+    0.774481459341795,
+    6.521636545727451
+   ],
+   "n_pre": 10,
+   "n_post": 10,
+   "file_sha256": "683b1686d28e3732caf4d5ca41d2d26f463a1e60c0f287feb84559a2e27e537b",
+   "url": "https://geodesy.unr.edu/gps_timeseries/IGS20/tenv3/IGS20/MRTG.tenv3"
+  },
+  {
+   "station": "YATE",
+   "distance_km": 493.7482972072608,
+   "dE_mm": 0.1794999999999991,
+   "dN_mm": 0.46850000000000364,
+   "dU_mm": -11.240999999999946,
+   "scatter_mm": [
+    1.742425098023506,
+    1.3704959406932926,
+    9.257517701846417
+   ],
+   "n_pre": 10,
+   "n_post": 10,
+   "file_sha256": "21daf367319eab2dec1402232718145f4e88be43f29025b23499dbf0ed14925e",
+   "url": "https://geodesy.unr.edu/gps_timeseries/IGS20/tenv3/IGS20/YATE.tenv3"
+  },
+  {
+   "station": "NRMD",
+   "distance_km": 538.5500283393833,
+   "dE_mm": 0.03349999999999881,
+   "dN_mm": 1.3775000000000315,
+   "dU_mm": -10.186499999999988,
+   "scatter_mm": [
+    1.76486282123506,
+    1.5585279894269277,
+    6.922556054907274
+   ],
+   "n_pre": 10,
+   "n_post": 10,
+   "file_sha256": "fb59f033312ea699f77e22a055c2eb0a74fae397311f66d513f9bfe8eb8036cc",
+   "url": "https://geodesy.unr.edu/gps_timeseries/IGS20/tenv3/IGS20/NRMD.tenv3"
+  }
+ ]
+}

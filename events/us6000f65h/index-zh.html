@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="2021 年 8 月 14 日海地尼普斯 Mww 7.2 地震的远场机制、反投影与有限断层尝试、InSAR/GNSS 联合检验、文献对照与科学问题。" name="description"/>
+<title>2021 年海地尼普斯地震 | 地震破裂分析</title>
+<link href="../../assets/style.css?v=519446331a" rel="stylesheet"/>
+<script>document.documentElement.classList.add("js");</script>
+<script defer="" src="../../assets/tabs.js?v=519446331a"></script>
+<link href="../../assets/scientific-exploration.css?v=519446331a" rel="stylesheet"/><script defer="" src="scientific-exploration-data.js?v=519446331a"></script><script defer="" src="../../assets/scientific-exploration.js?v=519446331a"></script></head>
+<body>
+<header class="site-header"><div class="wrap header-inner"><a class="brand" href="../../index-zh.html?v=519446331a">EARTHQUAKE <span>RESEARCH</span></a><div class="header-actions"><span class="header-note">事件报告 · 研究结果</span><nav aria-label="选择语言" class="language-switch"><a aria-current="page" href="index-zh.html?v=519446331a" lang="zh-CN">中文</a><a href="index.html?v=519446331a" lang="en">English</a></nav></div></div></header>
+<main id="top">
+<section class="hero wrap">
+<div class="eyebrow">EVENT REPORT <span> / </span> US6000F65H</div>
+<h1>2021 年海地尼普斯地震</h1>
+<p class="subtitle">Enriquillo–Plantain Garden fault zone, southern Haiti</p>
+<div aria-label="地震基本信息" class="event-meta">
+<div class="magnitude"><span>目录震级</span><strong>M<sub>w</sub> 7.2</strong></div>
+<div><span>发震时间</span><strong>2021-08-14<br/>12:29:08.454 UTC</strong></div>
+<div><span>震中位置</span><strong>18.434°N<br/>73.482°W</strong></div>
+<div><span>目录深度</span><strong>10 km</strong></div>
+</div>
+<p class="source-note">目录参数取自 <a href="https://earthquake.usgs.gov/earthquakes/eventpage/us6000f65h/executive">USGS 事件页面</a>（输入快照）。</p>
+</section>
+<nav aria-label="分析步骤" class="section-nav"><div class="wrap nav-inner">
+<div aria-label="选择分析步骤" class="version-tabs" role="tablist">
+<button aria-controls="panel-automatic" aria-selected="true" class="version-tab" id="tab-automatic" role="tab" tabindex="0" type="button"><span>A</span> 自动远场</button>
+<button aria-controls="panel-agent" aria-selected="false" class="version-tab" id="tab-agent" role="tab" tabindex="-1" type="button"><span>B</span> Agent 修正</button>
+<button aria-controls="panel-nearfield" aria-selected="false" class="version-tab" id="tab-nearfield" role="tab" tabindex="-1" type="button"><span>C</span> 联合反演</button>
+<button aria-controls="panel-science" aria-selected="false" class="version-tab" id="tab-science" role="tab" tabindex="-1" type="button"><span>D</span> 科学探索</button>
+</div><a class="references-link" href="#references">参考与数据</a>
+</div></nav>
+<div class="wrap content"><p class="source-note">报告草稿 · 事件科学复核及缺失结果的补算正在进行。</p>
+<section class="section overview" id="overview">
+<div class="section-head"><p class="kicker">OVERVIEW</p><h2>事件概览</h2></div>
+<div class="section-body">
+<p class="lead">恩里基约–普兰坦花园断裂带上的一次斜向逆冲/左旋地震，位于 2010 年 Léogâne 破裂以西约 75 km。本轮两次生产配置 W-phase 解均未通过质量门（质心在 11 km 深度边界，地震矩约为 USGS 的两倍）。因此 A 没有有限断层（失败/等待）；使用外部机制的 FF（B 层 A_ref_input 分支）同样失败（Mw 7.77）。反投影（EU 阵列）显示约 10 s 停在震中，随后向西迁移约 33 km。InSAR 与 GNSS 证实震源规模接近 USGS，余震偏好东西向北倾节面。</p>
+<div class="status-note"><strong>当前进展</strong><span>2026-12-05：在此取数并求解生产 W-phase（M7.2 无 Mode A 运行）；质量门失败，W32 重解失败（深度边界类）。T 候选质量不合格（W60）。A 的 FF 失败/等待（无可接受机制；D-04）。外部机制 FF（A_ref_input，B2：USGS 与 GCMT；两节面、6.0 km/s、仅体波）运行完成但失败。BP 复用并做守卫检查（EU 通过）。B2 与 C（InSAR + GNSS）已触发；均未采纳；D 有 5 个问题（2 个来自后续文献）。</span></div>
+</div>
+</section>
+<div aria-labelledby="tab-automatic" id="panel-automatic" role="tabpanel" tabindex="0">
+<section aria-labelledby="automatic-title" class="stage-heading" id="automatic"><div class="stage-marker">A</div><div><p class="kicker">AUTOMATIC FAR-FIELD</p><h2 id="automatic-title">自动远场分析</h2><p>远震波形 → 规则 → 反演：W-phase 震源机制、反投影和有限断层。</p></div></section>
+<section class="section" id="mechanism">
+<div class="section-head"><p class="kicker">A · W-PHASE</p><h2>震源机制</h2></div>
+<div class="section-body">
+<p class="slot-summary">M7.2 不在预取范围内，无生产 Mode A 运行，故在此按生产配置取数并求解 W-phase。质量门失败（44 站，方位空隙 96.42°）；W32 扩大台站池重解仍失败（与 USGS Kagan 角 46.8°，QC 失败，象限不稳定）。两解均停在 11 km 最小深度边界，Mw 7.38–7.43（地震矩为 USGS 的 196–232%）。A 无可接受的生产机制，A 的有限断层处于失败/等待状态；A 中不以外部机制替代（D-2026-12-04-04）。</p><figure><img alt="两次失败的生产解、T 选择器候选、USGS 与 GCMT 的震源球" loading="lazy" src="figures/mechanisms_zr_tweight.png"/><figcaption>灰：两次生产配置 W-phase ZR 解（质量门失败，质心在 11 km 深度边界）。橙：T 选择器候选（w = 0.25；质量不合格）。蓝：USGS Mww；深色：GCMT。二者仅为描述性参考及 B 层 A_ref_input 分支的输入。Kagan 角由 plot_mechanisms.py 计算。</figcaption></figure><div class="metrics"><div><span>质量门（首解/W32）</span><b>failed / failed</b></div><div><span>台站/记录（W32）</span><b>50 / 98</b></div><div><span>Mw（首解/W32/USGS）</span><b>7.38 / 7.43 / 7.19</b></div><div><span>质心深度</span><b>11 km (bound)</b></div></div><details class="aux"><summary>辅助图与说明</summary><div class="details-body"><p>起时 2021-08-14 12:29:08.454 UTC（ComCat = Grond event.txt；此处写出的 event.json 为精确值，不存在 W17 截断）。序列检查（W35）：ComCat 在 ±2 分钟 / 200 km 内无 M ≥ 4 事件。</p><p>W32 诊断：两次解的质心时移（+30 s）和水平偏移（50 km）都在搜索域内（±90 s、±150 km），首个阻断原因为覆盖类，因此允许一次更大台站池重解（360 个候选、180 个完整台站、设置不变）。机制改变了 23.7°，但仍未通过。两次解的共同点是深度停在 11 km 最小边界，且 Mrφ 占主导（−1.2e20 和 −1.6e20 N m，USGS 为 −4.3e19）。这是长周期 W-phase 对浅源倾滑分量的不确定性，增加台站无法解决。我们把它记为“搜索域”“覆盖”之外的第三类失败。</p><p>T 权重选择器（--multiweight，研究版 ZRT 数据，26 站/41 条记录）：留出 Z/R L1 依次为 0.7094（w0）、0.6970（w0.25）、0.7322、0.7289、0.7289，选 w = 0.25（改善 1.7%）。候选 Mw 7.20，266/49/33 / 153/66/134，与 USGS 相差 2.1°。质量报告显示深度在最浅 10 km 节点、持续时间触界、各折相差 40.7°，弱方向约束的 40% 来自 IU.SSPA。深度触界按严重处理（W60），因此列为 B1 质量不合格候选，不运行其 FF。</p><p>参考解（仅作描述）：USGS Mww 266/51/34 / 153/65/135，M0 7.6e19 N m；GCMT 202108141229A 267/63/44 / 154/52/145，M0 6.34e+19 N m（Mw 7.13）；USGS 与 GCMT 的 Kagan 角 16.0°。</p><p class="figure-links"><a href="data/fm-production-gate-first.json">首次生产质量门（失败）</a> · <a href="data/fm-production-gate-w32.json">W32 重解质量门（失败）</a> · <a href="data/fm-mechanism-comparison.json">机制对比</a> · <a href="data/fm-tweight-decision.json">T 权重决策</a> · <a href="data/fm-tweight-quality-report.json">T 候选质量报告</a></p></div></details>
+</div>
+</section>
+<section class="section" id="bp">
+<div class="section-head"><p class="kicker">A · BACK-PROJECTION</p><h2>高频辐射</h2></div>
+<div class="section-body">
+<p class="slot-summary">复用 2026-12-02 已完成的平衡选台 BMFM（75 km 等面积格、40–90°、1 s/0.1°/10 s、同算子噪声；W53/W57 已核实完成）。EU（456 条）通过 PSF 门（1290 km²）；NA（157 条）未分辨（2698 km²），且每帧双峰。EU 峰 10 s 前在震中，19–27 s 向西约 33 km（最远 44 km；视速度约 1.7 km/s）。仅单阵列（W54），作条件性结论；约 30 s 后移向东北的峰不作解释。</p><figure><img alt="EU 与 NA 的 BMFM 峰位图与时间—沿走向距离图" loading="lazy" src="figures/bp_balanced_guarded.png"/><figcaption>左：通过 W40 的 BMFM 峰，颜色为理论 P 后 0–49 s 的窗中心；星为震中。右：时间与沿 266°（USGS 东西向节面走向，向西为正）的有符号距离。圆 = EU（PSF 通过），三角 = NA（PSF 未分辨，全部双峰）。大的描边点 = 单峰帧；小的浅色点 = 双峰帧。</figcaption></figure><p class="figure-links"><a href="data/bp-frames-guarded-eu.csv">EU 帧及守卫标志</a> · <a href="data/bp-frames-guarded-na.csv">NA 帧</a> · <a href="data/bp-guards.json">BP 守卫（W36/W37/W40/W46）</a> · <a href="data/bp-direction-text.json">峰值表方向文字（W56）</a></p><details class="aux"><summary>辅助图与说明</summary><div class="details-body"><p>守卫：W46：全部台站在 40–90°（EU [58.77, 88.12]，NA [40.0, 53.74]）。W36 RMS 比中位数 0.99（EU）和 0.93（NA）：通过。W40：EU 在 0–60 s 内 51/51 帧通过（2 帧双峰）；NA 47/47 帧双峰。与其他事件一样，逐帧噪声门对这些尖锐帧不起筛选作用。W44/W57：深度 10 km 时 pP 比 P 晚 3–4 s，落在首个窗内；截止时间（pP 减半窗长）小于零，因此不排除更晚的窗。</p><p>峰值表文字（W56，由 bp_direction_text.py 生成；解释窗 0–49 s = 被拒 A_ref_input FF 的 t95 + 10 s）：EU：W40 通过的能量持续到 P 后 48 s；峰在 10 s 前位于震中 5 km 内，之后最远 98.5 km、方位 25°（NNE），在 48 s；10 s 后各帧平均位置 20.1 km、方位 343°（NNW）。投影到 266° 走向（向西为正）：最西 44 km（24 s），最东 48 km（48 s）。 NA：W37 unresolved → 不解释方向（0–49.3 s 内 38 帧通过 W40，其中 38 帧次峰 ≥ 0.8）。</p><p>由于 A 没有 FF，49 s 时窗借自被拒的 A_ref_input 拟合，30–49 s 的帧不用于持续时间或方向判断。已发表的持续时间约 25–30 s（Okuwaki & Fan 2022；Calais 等 2022）。NA（未分辨）帧在 21–30 s 同样位于以西约 30 km，与 EU 一致，但不计为第二个阵列。</p></div></details>
+</div>
+</section>
+<section class="section" id="fault">
+<div class="section-head"><p class="kicker">A · FINITE FAULT</p><h2>有限断层模型</h2></div>
+<div class="section-body">
+<div class="empty-state"><span aria-hidden="true" class="empty-mark">—</span><div><h3>尚未生成</h3><p>失败/等待：无可接受的生产机制。两次生产配置 W-phase ZR 解均未通过质量门（质心在 11 km 最小深度边界，浅源不确定性；W32 扩大台站池重解亦失败），A_auto 没有可用于启动有限断层的机制。按活动决定 D-2026-12-04-04，即使安装版 FF 策略提供参考机制后备，A_auto 也不使用外部（USGS/GCMT）机制。使用外部机制的 FF 运行放在 B 第二层的 A_ref_input 条件分支中，它们同样失败。</p></div></div>
+</div>
+</section>
+<section class="section" id="automatic-integrated">
+<div class="section-head"><p class="kicker">A · INTEGRATED RESULTS</p><h2>BP–FF 综合</h2></div>
+<div class="section-body">
+<div class="empty-state"><span aria-hidden="true" class="empty-mark">—</span><div><h3>尚未生成</h3><p>无结果：A 没有有限断层（无可接受的生产机制），因此没有 BP–FF 综合。A 层可用的时空结果是上方的 EU 反投影（约 10 s 在震中，19–27 s 向西约 33 km；单阵列，条件性）。</p></div></div>
+</div>
+</section>
+</div>
+<div aria-labelledby="tab-agent" id="panel-agent" role="tabpanel" tabindex="0">
+<section class="section stage-section" id="agent">
+<div class="section-head"><div class="stage-marker small">B</div><p class="kicker">AGENT-GUIDED FAR-FIELD</p><h2>Agent 引导修正</h2></div>
+<div class="section-body">
+<p class="lead">第一层评价实际运行的候选与独立节面证据；第二层用震后研究对照第一层，并收录外部机制输入分支（A_ref_input）。</p>
+<div class="status-note"><strong>当前状态</strong><span>尚无人工反馈。候选均带标签，未采纳。外部机制 FF 运行（A_ref_input）为第二层的条件诊断分支，且失败。</span></div>
+<div class="agent-tier" id="agent-basic">
+<div class="tier-label">01 · SELF-CHECK &amp; TECTONICS</div><h3>第一层：模块自检与区域背景</h3>
+<p class="slot-summary">第一层没有可接受的 FF 候选：所有 FF 运行都需要外部机制（USGS 后备、GCMT 参考几何），因此全部放在第二层的 A_ref_input 条件分支，且均失败。T 权重候选质量不合格（W60），未运行。独立节面证据：ComCat 余震（40 个，可分离）沿 89.1° 拉长，与东西向节面差 3.1°，与北北西向节面差 63.9°。页面结论：远场未分辨；独立证据条件性偏好东西向北倾节面（W51）。尚无人工反馈。</p><p class="figure-links"><a href="data/aftershock-plane-test.json">余震面检验（W60）</a> · <a href="data/fm-w47-trigger.json">W47 触发评估</a> · <a href="data/fm-tweight-quality-report.json">T 候选质量报告</a></p><details class="aux"><summary>辅助图与说明</summary><div class="details-body"><p>余震面检验（W60；ComCat M ≥ 2.5、≤ 100 km、60 天；40 个中有 24 个深度固定为 10 km，因此只用平面长轴）。拉长比 2.65。自助法走向差 p5–p95：东西向节面 [0.3, 3.3, 9.6]°，北北西向节面 [57.4, 63.9, 69.2]°。可分性：按目录误差生成的合成云在 1000 次中 100% 能在 20° 内恢复真实节面走向，对另一节面为 0%。这与后来发表的重定位目录一致（两个东西向丛集；Calais 等 2022；Douilly 等 2023），这些目录并非本项目输入。</p><p>节面评估（W41/W51/W54，按几何配对）：远场未分辨（A 无 FF；A_ref_input 的 FF 拟合被拒）。独立、对节面敏感的证据：余震拉长方向；震前断层图中 EPGF 东西向迹线穿过震中（Prentice 等 2010）；BP 单阵列沿约 266° 向西迁移。三者都指向东西向节面。C 的 InSAR 留出看似偏向 NP2，但该块在 NP2 网格之外，不是节面检验（见 C）。页面措辞：“远场未分辨；独立证据条件性偏好东西向北倾节面”；单一平面本身可能不够（双断层模型，见 B2）。</p><p>震前：海地南部为压扭板块边界。GPS 给出 EPGF 带左旋约 6.8 mm/yr、断层法向约 5.7 mm/yr（Benford 等 2012）。2010 年 Mw 7.0 地震主要破裂北倾隐伏逆冲（Léogâne），而非 EPGF（Calais 等 2010；Hayes 等 2010），并可能与在深部连接 EPGF 的 Lamentin 逆冲一同破裂（Saint Fleur 等 2015）。</p></div></details>
+</div>
+<div class="agent-tier" id="agent-advanced">
+<div class="tier-label">02 · PUBLISHED STUDIES &amp; HUMAN FEEDBACK</div><h3>第二层：发表研究与人工反馈</h3>
+<p class="slot-summary">震后研究一致认为这是一次 Mw 7.2–7.3 的斜滑地震，约 25–30 s 内主要向西破裂约 60–90 km：先在北倾断层上发生逆冲子事件，随后向西转为走滑。外部机制输入（A_ref_input，条件分支，诊断）：以 USGS Mww 与 GCMT 机制运行的 FF 均已完成，但所有变体都失败（Mw 7.77–7.79，误差 0.78–1.61，棋盘状滑动触及 14 m 上限）。它不提供滑动或节面结果。尚无人工反馈。</p><figure><img alt="A_ref_input：USGS NP1 节面 FF" loading="lazy" src="figures/ffzr_np1_b_seedm7.png"/><figcaption>A_ref_input 条件分支（诊断）：USGS 机制，NP1 266°/51°，滑动色标 0–14 m（模型上限）。棋盘状滑动和 Mw 7.77 标志着拟合失败。</figcaption></figure><figure><img alt="A_ref_input：GCMT 东西向节面 FF" loading="lazy" src="figures/ref_ffzr_np1_b_seedm7.png"/><figcaption>A_ref_input / W47 参考几何：GCMT 东西向节面 267°/63°；同样的失败形态。</figcaption></figure><details class="aux"><summary>辅助图与说明 · 2</summary><div class="details-body"><p>与第一层一致：东西向北倾节面（余震：Calais 等 2022；Douilly 等 2023；Neves 等 2026）。向西传播（Okuwaki & Fan 2022 BP 向西约 90 km；Calais 等 2022 运动学模型；Yin 等 2022 向西约 80 km）。地震矩接近 USGS（Raimbault 等 2023 合计约 1.0e20 N m；Calais 等 2022 Mw 7.24–7.25），与本项目 GNSS 缩放检验（Mw 6.9–7.2）一致，而与本项目 FF 不一致。</p><p>差异及第一层没有的新结果：（1）双断层：66° 北倾逆冲（EPGF 或平行断层）加近直立的 Ravine du Sud 断层，逆冲/走滑分配为 40/60%（Raimbault 等 2023；Maurer 等 2022；Wen 等 2023）。本项目单一平面模型无法表达。（2）无主地表破裂，只有小裂缝（Saint Fleur 等 2024）。（3）前几天的浅部余滑，以及持续数周滑动的弱次级断层（Maurer 等 2022；Yin 等 2022；Raimbault 等 2025），这对本项目约 22 小时的 InSAR 时窗很重要。（4）约 7,000 处滑坡集中在西段（Havenith 等 2022）。</p><p>外部机制输入（A_ref_input，条件分支，诊断）。D-2026-12-04-04 规定该分支不进入 A_auto；此处运行它，是因为两次生产 W-phase 解均失败，且安装版 FF 策略把 USGS 列为首选参考。机制：USGS Mww 全矩张量作为冻结先验（两节面，3.125 与 6.0 km/s，仅体波，及与 InSAR 联合）；GCMT 202108141229A（W47 参考几何，倾角 63° 对 51°；两节面，单独与联合）。由于不存在可接受的 ZR 机制，这一“参考几何”是第二个 A_ref_input 机制，而不是 W47 的 B1 候选（W47 是相对已准入 ZR 基线比较参考几何）。独立工作区与注册表；诊断执行模式。</p><p>输入：2026-12-05 23:03–23:12 UTC 新取 FDSN 数据（160 个候选；体波 30 站/33 道，面波 30 站/41 道），23 × 9 网格（90 × 30 km），种子 −7，原生准入通过。所有拟合均被拒：误差 > 0.78，Mw 为目标地震矩的 7–8 倍，P 波相关约 0。</p><p>NP1（266°/51°，东西向北倾）：Mw 7.77、峰值滑动 13.6 m、t95 39.3 s、目标函数 11.243、误差 1.331、P 相关 -0.05、SH 相关 -0.09；NP2（153°/65°，北北西向）：Mw 7.77、峰值滑动 13.2 m、t95 41.1 s、目标函数 10.573、误差 1.171、P 相关 -0.03、SH 相关 0.06。</p><p>诊断：面波波形形状吻合（多数台站垂向相关约 0.9），但合成振幅是观测的 4–6 倍。仅体波重跑（诊断）表现相同：误差 0.87 / 0.78，Mw 7.79。GCMT 几何的运行也一样（Mw 7.76、7.74）。独立检验把真实规模放在 USGS 附近：NGL GNSS 阶跃把 FF 预测缩放到 Mw 6.9–7.2（见 C）。2026-12-02 三层海地试算（不同 FM、未用共享 GF）已出现 0.6–2.1 的误差和偏大的地震矩。因此问题在本次取数的 FF 输入/反演链，而不在机制或节面。记录为未解决的流程问题；未修改运行时。</p><p>以下数值仅为完整列出：目标函数差距 6.3%（NP2 较低），误差差距 13.6%。6.0 km/s 变体：目标函数 +4.5%（NP1）、+3.5%（NP2）。逐单边边缘占比（W26）：NP1 首列 6.4%、末列 4.1%、顶行 5.8%、底行 16.7%；NP2 首列 5.7%、末列 5.1%、顶行 7.3%、底行 12.8%。底行超过 10%，峰值滑动（13.6 m）> 文献约 3 m 的 1.5 倍（W58）。未运行扩网与低平滑候选，因为这些边缘与峰值来自振幅失败，而非网格截断或过度平滑（已记录为流程偏离）。SH/P（W34；仅 3 对）：观测 2.46，合成 3.28（NP1）。W2：319 个通道中有 79 个（24 站）只取首级 PZ（振幅误差 ≤ 0.7%）。</p><p>GCMT 东西向节面 267°/63°：Mw 7.76、峰值滑动 13.6 m、t95 39.3 s、目标函数 11.607、误差 1.128、P 相关 -0.08、SH 相关 0.06；GCMT 北北西向节面 154°/52°：Mw 7.74、峰值滑动 13.6 m、t95 40.9 s、目标函数 10.921、误差 0.890、P 相关 0.00、SH 相关 0.21。相对 USGS 节面，目标函数变化 +3.2% 与 +3.3%。数据为相同的 30/30 站；SH/P 合成 1.97，观测 2.46。不采纳：同样的振幅失败。</p><p>未引用（未读）：Panuntun 2023（J. Geodynamics，未取得摘要）、Symithe & Calais 2016（403）、USGS 有限断层页面、Mann 等 1995/2002。</p><figure><img alt="EU BP 叠加失败的 A_ref_input 滑动模型" loading="lazy" src="figures/automatic_integrated_zr.png"/><figcaption>EU 单峰 W40 帧叠加 USGS 机制 NP1/NP2 滑动（0–14 m）及其矩率；仅用于说明失败。</figcaption></figure><figure><img alt="仅体波诊断，NP2" loading="lazy" src="figures/ffzr_np2_b_bodyonly_seedm7.png"/><figcaption>A_ref_input 诊断：NP2 仅体波；Mw 仍为 7.79。</figcaption></figure><p class="figure-links"><a href="https://doi.org/10.1029/2022GC010752">Raimbault 等 2023（G-cubed）</a> · <a href="https://doi.org/10.1029/2021GL096373">Okuwaki & Fan 2022（GRL）</a> · <a href="https://doi.org/10.1126/science.abn1045">Calais 等 2022（Science）</a> · <a href="https://doi.org/10.1029/2022GL098573">Maurer 等 2022（GRL）</a> · <a href="data/ffzr-summary.json">A_ref_input FF 指标</a> · <a href="data/ffa-np1_b_seed-7-model.txt">A_ref_input NP1 模型（失败）</a></p></div></details>
+</div>
+</div>
+</section>
+</div>
+<div aria-labelledby="tab-nearfield" id="panel-nearfield" role="tabpanel" tabindex="0">
+<section class="section stage-section" id="nearfield">
+<div class="section-head"><div class="stage-marker small">C</div><p class="kicker">JOINT INVERSION</p><h2>近场联合反演</h2></div>
+<div class="section-body">
+<p class="slot-summary">已触发，使用真实事件数据。InSAR：USGS 发布的 Sentinel-1 142 降轨 LOS（08-03 → 08-15，含震后约 22 小时，已审计），956 个训练点、69 个留出点。联合 C 训练 RMS 3.6 / 5.7 cm（远场对照 27–30 cm），但 Mw 仍为 7.67–7.69，**不予采纳**。GNSS（NGL 日解，102–301 km 的 11 站）：观测阶跃为毫米级，FF 模型预测 5–65 mm；缩放后对应 Mw 6.9–7.2。</p><figure><img alt="S1 D142 LOS 观测与预测" loading="lazy" src="figures/c_insar_142d.png"/><figcaption>S1 D142 LOS 观测（训练点 + 虚线框内留出块）以及远场对照与联合 C 模型的预测（弹性 + 训练确定的 ramp）；子图标题给出训练/留出 RMS。</figcaption></figure><figure><img alt="GNSS 阶跃与 FF 预测" loading="lazy" src="figures/c_gnss_check.png"/><figcaption>NGL 日解 GNSS：观测的原始 7 天阶跃 ±1σ（黑）与已保存 FF 模型的 Okada 预测（方块），东向与北向。</figcaption></figure><p class="figure-links"><a href="data/c-insar-forward.json">InSAR 正演/留出/可分性</a> · <a href="data/c-gnss-check.json">GNSS 阶跃、预测、χ²</a> · <a href="data/c-imagery-gate.json">C 影像门</a> · <a href="data/ffa-np1_c_seed-7-model.txt">NP1 联合模型</a></p><details class="aux"><summary>辅助图与说明</summary><div class="details-body"><p>检索（W52 清单）：NGL steps 文件（645 km 内 35 站标记了 us6000f65h；为半径条目，不是检测结果）；最近 12 站的 NGL IGS20 日解 tenv3（11 站可用；CN09 在时窗内无数据）；USGS 有限断层 InSAR（S1 D142、A004）；UCSD topex 海地页面（ALOS-2 A043 LOS 链接返回 HTML）；LiCSAR 004A/142D（产品目录 404）；Raimbault 等 2023 的 GNSS+InSAR 数据包（Zenodo 10.5281/zenodo.7591249：2026-12-05 返回 HTTP 403“异常流量”，因此无法使用约 2 周的流动 GNSS 位移）；Calais 等 2022（补充材料无 GNSS）。使用 D142 是因为其几何与转换已审计；A004 文件头存在年份冲突。</p><p>InSAR（原生静态 GF；远场对照的线性 ramp 只用训练残差拟合，C 模型用其原生 ramp；留出数据从不参与拟合）。训练 / 留出 RMS（cm）：NP1 对照 27.2 / 38.8；NP2 对照 29.6 / 4.0；NP1 联合 3.6 / 20.6；NP2 联合 5.7 / 4.3；GCMT 几何联合 5.0 / 31.7（东西向）、4.5 / 5.1（北北西向）。留出块（73.90–73.75°W）在 NP2 网格以西，NP2 在该处预测约为 0，靠几何而非节面“胜出”。因此留出不是节面检验。</p><p>合成可分性（W54）：两个远场对照在相同点上相差 44.8 cm RMS（77.5% 的点超过 4.1 cm 噪声代理的 3 倍），因此 InSAR 原则上能区分节面。两个联合模型只差 7.8 cm，因为 InSAR 把两者都拉向数据。有意义的节面检验需要地震矩正确的远场模型，以及两个网格都覆盖的留出区。</p><p>GNSS（预先登记的估计方法：8 月 15–21 日均值减去 2021-04-15..08-13 线性趋势；σ = max(形式误差, 由 ≥ 30 个伪事件日期得到的经验误差)；去掉全网共模）。JME2（102 km，震后仅 2 天）原始东向 0.9 ± 0.9 mm、北向 -4.4 ± 1.4 mm。共模（≥ 240 km 的 10 站中位数）东 -1.2、北 -2.8 mm（W60）。所有已保存模型都被 χ² 拒绝（例如 NP2 对照 χ² 1573，零模型为 54，22 个值，原始数据）。事后单一缩放因子由原始阶跃得到 Mw 6.90（NP1）/ 7.21（NP2），去共模后为 6.8–6.9。这里去共模有歧义，因为 USGS 规模的震源在 200–300 km 处预测 1–3 mm。</p><p>此处所有 C 运行及远场对照都属于外部机制分支（A_ref_input：以 USGS 或 GCMT 矩张量为冻结先验），因为 A 没有可接受的生产机制。</p><p>不予采纳的原因：联合模型仍带有远场振幅失败（Mw 7.67–7.70）；留出只是 NP2 网格外的一块，而 W63 要求留出块位于所有候选网格之内，因此它只是规模检验，不是节面检验；D142 时窗含约 22 小时余滑；GNSS 拒绝所有模型。C 中可用的结果是独立的规模检验：InSAR 与 GNSS 都要求比 FF 小得多的震源。</p></div></details>
+</div>
+</section>
+</div>
+<div aria-labelledby="tab-science" id="panel-science" role="tabpanel" tabindex="0">
+<section class="section science-exploration" id="scientific-exploration"></section>
+</div>
+<section class="section" id="references">
+<div class="section-head"><p class="kicker">REFERENCES &amp; DATA</p><h2>参考与数据</h2></div>
+<div class="section-body">
+<div class="reference-grid"><div><h3>外部参考</h3><ul><li><a href="https://earthquake.usgs.gov/earthquakes/eventpage/us6000f65h">USGS 事件</a></li><li><a href="https://doi.org/10.1029/2022GC010752">Raimbault 等 2023</a></li><li><a href="https://doi.org/10.1029/2021GL096373">Okuwaki & Fan 2022</a></li><li><a href="https://doi.org/10.1126/science.abn1045">Calais 等 2022</a></li><li><a href="https://doi.org/10.1038/ngeo992">Calais 等 2010（震前）</a></li><li><a href="https://geodesy.unr.edu/">Nevada 大地测量实验室（GNSS）</a></li></ul></div><div><h3>模型与数据下载</h3><ul><li><a href="data/ffa-np1_b_seed-7-model.txt">A_ref_input NP1（失败）</a> / <a href="data/ffa-np2_b_seed-7-model.txt">A_ref_input NP2（失败）</a> / <a href="data/bp-frames-guarded-eu.csv">BP 帧（EU，含守卫）</a> / <a href="data/c-insar-forward.json">InSAR 正演</a> / <a href="data/c-gnss-check.json">GNSS 检验</a></li></ul></div></div>
+<details><summary>数据说明</summary><div class="details-body"><p>早期手写页面草稿（2026-12-04）已被取代并移至运行目录，未删除。所有 FF 运行采用 USGS 震源与精确起时 12:29:08.454。A 没有 FF（无可接受的生产机制；D-2026-12-04-04）。外部机制 FF 运行（A_ref_input，B 第二层）以诊断模式使用 USGS Mww 与 GCMT 矩张量作为冻结先验。其拟合失败；模型仅作为该失败的证据提供。</p></div></details>
+<p class="updated">结果快照: 2026-12-05 · 事件 ID: us6000f65h</p>
+</div>
+</section>
+</div>
+</main>
+<footer><div class="wrap">Earthquake research <span>·</span> Event report</div></footer>
+</body>
+</html>

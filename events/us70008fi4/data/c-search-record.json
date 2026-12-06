@@ -1,0 +1,15 @@
+{
+ "event_id": "us70008fi4",
+ "written_utc": "2026-12-05T19:20Z",
+ "rule": "W49: C applicability by predicted static amplitude vs observed noise, not distance",
+ "searched": [
+  {"source": "NGL DataHoldings.txt (geodesy.unr.edu, retrieved 2026-12-05T18:55Z)", "result": "within 500 km: SKUR 221 km (data from 2021-10-20, after the event), PETS 456 km (2004-2023, spans event), PETT 462 km (listed 2017-2026 but no daily solutions within +-60 d of the event), PETP/PETR (end 2010/1998), KAMC/PPKK (start 2021). Only PETS usable."},
+  {"source": "Prytkov & Vasilenko 2021/2022 (abstracts)", "result": "used the coseismic offset of the nearest continuous GNSS station (Paramushir area, Russian network); values not in the abstract and the data are not openly distributed; not obtained (no request form submitted)."},
+  {"source": "COMET LiCSAR event page (listed in the 2026-11-29 dossier: frames 038A_03576_131307, 060D_03564_141313, 060D_03718_021307, 111A_03775_131006)", "result": "not downloaded: the source is 150-200 km offshore at 30-70 km depth; predicted static at the nearest land (SKUR location) is ~6-9 mm horizontal / <= 1.5 mm vertical from our FF models, i.e. a few mm LOS, at or below typical Sentinel-1 single-pair noise over vegetated/snow-covered islands in March; not a usable test."},
+  {"source": "GEONET Hokkaido (GSI)", "result": "not attempted: > 900 km, predicted static << 0.1 mm."},
+  {"source": "Strong motion", "result": "no open near-field records (Russian regional network)."}
+ ],
+ "observation": "PETS step (pre-registered estimator, c_gnss/C_REGIONAL_GNSS_CHECK.json): E -1.7 +- 1.2, N -0.3 +- 1.1, U 1.0 +- 5.2 mm (empirical sigma).",
+ "prediction": "A and B1 FF models at PETS: E 0.2-0.3, N 0.0 to -0.1, U -0.4 to -0.5 mm (< 0.3 sigma_emp); at the SKUR location (no data) 5.7-8.6 mm horizontal.",
+ "decision": "C not applicable: no open geodetic observation where the predicted signal exceeds 2 sigma. No joint inversion run."
+}

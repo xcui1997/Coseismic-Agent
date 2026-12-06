@@ -1,0 +1,2947 @@
+{
+  "schema": "three_layer.managed_FF_preparation.v1",
+  "acquisition_mode": "new_managed_online",
+  "acquisition_started_utc": "2026-12-05T16:41:23.251400+00:00",
+  "stages": [],
+  "ff_source_ledger": {
+    "status": "pass",
+    "issues": []
+  },
+  "data_preparation": {
+    "mode": "online_curated",
+    "candidate_count": 163,
+    "target_station_count": 80,
+    "acquisition": {
+      "enable_backfill": true,
+      "initial_attempt_stations": 80,
+      "stop_when_downloaded_stations": 80,
+      "max_attempted_stations": 160,
+      "processed_min_stations": 30,
+      "processed_station_count_after_acquisition": 47,
+      "backfill_candidate_count": 80,
+      "backfill_attempted_station_count": 39,
+      "attempted_station_count": 119,
+      "candidate_exhausted": false
+    },
+    "selected_station_count": 80,
+    "selected_stations": [
+      {
+        "network": "II",
+        "station": "ALE",
+        "location": "00",
+        "latitude": 82.5033,
+        "longitude": -62.35,
+        "azimuth": 2.4505654346917654,
+        "distance_deg": 75.28867863751816,
+        "channels": [
+          "BHZ"
+        ],
+        "requested_channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "channel_failures": [
+          {
+            "channel": "BH1",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          },
+          {
+            "channel": "BH2",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          }
+        ],
+        "partial_success": true
+      },
+      {
+        "network": "IU",
+        "station": "SSPA",
+        "location": "00",
+        "latitude": 40.6358,
+        "longitude": -77.8876,
+        "azimuth": 4.00912834671016,
+        "distance_deg": 33.12787393291594,
+        "channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "requested_channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "channel_failures": [],
+        "partial_success": false
+      },
+      {
+        "network": "US",
+        "station": "CBN",
+        "location": "00",
+        "latitude": 38.2046,
+        "longitude": -77.3732,
+        "azimuth": 5.235411647518066,
+        "distance_deg": 30.750177493869103,
+        "channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "requested_channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "channel_failures": [],
+        "partial_success": false
+      },
+      {
+        "network": "GE",
+        "station": "DAG",
+        "location": "",
+        "latitude": 76.771301,
+        "longitude": -18.655001,
+        "azimuth": 12.053183247159842,
+        "distance_deg": 76.40864237598646,
+        "channels": [
+          "BHZ",
+          "BHE",
+          "BHN"
+        ],
+        "requested_channels": [
+          "BHZ",
+          "BHE",
+          "BHN"
+        ],
+        "channel_failures": [],
+        "partial_success": false
+      },
+      {
+        "network": "GE",
+        "station": "SUMG",
+        "location": "10",
+        "latitude": 72.5742,
+        "longitude": -38.4626,
+        "azimuth": 12.453572852323475,
+        "distance_deg": 69.76510180679276,
+        "channels": [
+          "BHZ",
+          "BHE",
+          "BHN"
+        ],
+        "requested_channels": [
+          "BHZ",
+          "BHE",
+          "BHN"
+        ],
+        "channel_failures": [],
+        "partial_success": false
+      },
+      {
+        "network": "US",
+        "station": "PKME",
+        "location": "00",
+        "latitude": 45.2644,
+        "longitude": -69.2917,
+        "azimuth": 12.93193782984085,
+        "distance_deg": 38.9443690002621,
+        "channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "requested_channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "channel_failures": [],
+        "partial_success": false
+      },
+      {
+        "network": "G",
+        "station": "IVI",
+        "location": "00",
+        "latitude": 61.205808,
+        "longitude": -48.171178,
+        "azimuth": 17.738167224988857,
+        "distance_deg": 58.78289548791372,
+        "channels": [
+          "BHZ",
+          "BHE",
+          "BHN"
+        ],
+        "requested_channels": [
+          "BHZ",
+          "BHE",
+          "BHN"
+        ],
+        "channel_failures": [],
+        "partial_success": false
+      },
+      {
+        "network": "IU",
+        "station": "KEV",
+        "location": "00",
+        "latitude": 69.7565,
+        "longitude": 27.0035,
+        "azimuth": 19.29123113857886,
+        "distance_deg": 88.8778795065943,
+        "channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "requested_channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "channel_failures": [],
+        "partial_success": false
+      },
+      {
+        "network": "II",
+        "station": "BORG",
+        "location": "00",
+        "latitude": 64.7474,
+        "longitude": -21.3268,
+        "azimuth": 23.02809319899389,
+        "distance_deg": 70.44041533123912,
+        "channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "requested_channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "channel_failures": [],
+        "partial_success": false
+      },
+      {
+        "network": "IU",
+        "station": "KONO",
+        "location": "00",
+        "latitude": 59.6521,
+        "longitude": 9.5946,
+        "azimuth": 30.634232424215227,
+        "distance_deg": 83.61740380699412,
+        "channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "requested_channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "channel_failures": [],
+        "partial_success": false
+      },
+      {
+        "network": "II",
+        "station": "ESK",
+        "location": "00",
+        "latitude": 55.3167,
+        "longitude": -3.205,
+        "azimuth": 34.91948438865255,
+        "distance_deg": 76.67720947533586,
+        "channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "requested_channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "channel_failures": [],
+        "partial_success": false
+      },
+      {
+        "network": "G",
+        "station": "ECH",
+        "location": "00",
+        "latitude": 48.216313,
+        "longitude": 7.158961,
+        "azimuth": 42.226787108471584,
+        "distance_deg": 82.95029291148813,
+        "channels": [
+          "BHZ",
+          "BHE",
+          "BHN"
+        ],
+        "requested_channels": [
+          "BHZ",
+          "BHE",
+          "BHN"
+        ],
+        "channel_failures": [],
+        "partial_success": false
+      },
+      {
+        "network": "G",
+        "station": "SSB",
+        "location": "00",
+        "latitude": 45.279,
+        "longitude": 4.542,
+        "azimuth": 45.279376830259956,
+        "distance_deg": 81.30210363092766,
+        "channels": [
+          "BHZ",
+          "BHE",
+          "BHN"
+        ],
+        "requested_channels": [
+          "BHZ",
+          "BHE",
+          "BHN"
+        ],
+        "channel_failures": [],
+        "partial_success": false
+      },
+      {
+        "network": "MN",
+        "station": "VLC",
+        "location": "",
+        "latitude": 44.1594,
+        "longitude": 10.3864,
+        "azimuth": 46.08774767968489,
+        "distance_deg": 85.5243279423591,
+        "channels": [
+          "BHZ",
+          "BHE",
+          "BHN"
+        ],
+        "requested_channels": [
+          "BHZ",
+          "BHE",
+          "BHN"
+        ],
+        "channel_failures": [],
+        "partial_success": false
+      },
+      {
+        "network": "II",
+        "station": "CMLA",
+        "location": "00",
+        "latitude": 37.7637,
+        "longitude": -25.5243,
+        "azimuth": 50.00699570085811,
+        "distance_deg": 58.135774420842345,
+        "channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "requested_channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "channel_failures": [],
+        "partial_success": false
+      },
+      {
+        "network": "MN",
+        "station": "WDD",
+        "location": "",
+        "latitude": 35.8373,
+        "longitude": 14.5242,
+        "azimuth": 53.88617323983821,
+        "distance_deg": 89.79671572422062,
+        "channels": [
+          "BHZ",
+          "BHE",
+          "BHN"
+        ],
+        "requested_channels": [
+          "BHZ",
+          "BHE",
+          "BHN"
+        ],
+        "channel_failures": [],
+        "partial_success": false
+      },
+      {
+        "network": "G",
+        "station": "TAM",
+        "location": "00",
+        "latitude": 22.79149,
+        "longitude": 5.52838,
+        "azimuth": 67.80929000157735,
+        "distance_deg": 83.65651231873231,
+        "channels": [
+          "BHZ",
+          "BHE",
+          "BHN"
+        ],
+        "requested_channels": [
+          "BHZ",
+          "BHE",
+          "BHN"
+        ],
+        "channel_failures": [],
+        "partial_success": false
+      },
+      {
+        "network": "II",
+        "station": "SACV",
+        "location": "00",
+        "latitude": 14.9702,
+        "longitude": -23.6085,
+        "azimuth": 77.09044172257153,
+        "distance_deg": 56.38283247590957,
+        "channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "requested_channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "channel_failures": [],
+        "partial_success": false
+      },
+      {
+        "network": "G",
+        "station": "SOK",
+        "location": "00",
+        "latitude": 14.494418,
+        "longitude": -16.456223,
+        "azimuth": 77.59094684954543,
+        "distance_deg": 63.30200348004829,
+        "channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "requested_channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "channel_failures": [],
+        "partial_success": false
+      },
+      {
+        "network": "GT",
+        "station": "DBIC",
+        "location": "00",
+        "latitude": 6.67015,
+        "longitude": -4.85653,
+        "azimuth": 85.05828182949887,
+        "distance_deg": 75.21388969683032,
+        "channels": [
+          "BHZ"
+        ],
+        "requested_channels": [
+          "BHZ",
+          "BHE",
+          "BHN"
+        ],
+        "channel_failures": [
+          {
+            "channel": "BHE",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          },
+          {
+            "channel": "BHN",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          }
+        ],
+        "partial_success": true
+      },
+      {
+        "network": "II",
+        "station": "ASCN",
+        "location": "00",
+        "latitude": -7.9327,
+        "longitude": -14.3601,
+        "azimuth": 101.6963048925165,
+        "distance_deg": 67.98716295384206,
+        "channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "requested_channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "channel_failures": [],
+        "partial_success": false
+      },
+      {
+        "network": "IU",
+        "station": "RCBR",
+        "location": "00",
+        "latitude": -5.8274,
+        "longitude": -35.9014,
+        "azimuth": 105.34930011010988,
+        "distance_deg": 46.71864269696727,
+        "channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "requested_channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "channel_failures": [],
+        "partial_success": false
+      },
+      {
+        "network": "II",
+        "station": "SHEL",
+        "location": "00",
+        "latitude": -15.9594,
+        "longitude": -5.7455,
+        "azimuth": 108.10065837238109,
+        "distance_deg": 77.87310376318254,
+        "channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "requested_channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "channel_failures": [],
+        "partial_success": false
+      },
+      {
+        "network": "IU",
+        "station": "TRIS",
+        "location": "00",
+        "latitude": -37.0681,
+        "longitude": -12.3152,
+        "azimuth": 130.46292342617164,
+        "distance_deg": 77.82923184760594,
+        "channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "requested_channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "channel_failures": [],
+        "partial_success": false
+      },
+      {
+        "network": "G",
+        "station": "SPB",
+        "location": "00",
+        "latitude": -23.592691,
+        "longitude": -47.426979,
+        "azimuth": 134.5048773468124,
+        "distance_deg": 45.09237616103408,
+        "channels": [
+          "BHZ",
+          "BHE",
+          "BHN"
+        ],
+        "requested_channels": [
+          "BHZ",
+          "BHE",
+          "BHN"
+        ],
+        "channel_failures": [],
+        "partial_success": false
+      },
+      {
+        "network": "GT",
+        "station": "CPUP",
+        "location": "00",
+        "latitude": -26.33064,
+        "longitude": -57.33087,
+        "azimuth": 146.8245739093709,
+        "distance_deg": 40.8500054957158,
+        "channels": [
+          "BHZ",
+          "BHE",
+          "BHN"
+        ],
+        "requested_channels": [
+          "BHZ",
+          "BHE",
+          "BHN"
+        ],
+        "channel_failures": [],
+        "partial_success": false
+      },
+      {
+        "network": "II",
+        "station": "HOPE",
+        "location": "00",
+        "latitude": -54.2836,
+        "longitude": -36.4879,
+        "azimuth": 154.53343856926256,
+        "distance_deg": 72.1293950635657,
+        "channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "requested_channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "channel_failures": [],
+        "partial_success": false
+      },
+      {
+        "network": "II",
+        "station": "EFI",
+        "location": "00",
+        "latitude": -51.6753,
+        "longitude": -58.0637,
+        "azimuth": 164.25423741097075,
+        "distance_deg": 62.40448439878579,
+        "channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "requested_channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "channel_failures": [],
+        "partial_success": false
+      },
+      {
+        "network": "IU",
+        "station": "LCO",
+        "location": "00",
+        "latitude": -29.011,
+        "longitude": -70.7005,
+        "azimuth": 165.51036109186558,
+        "distance_deg": 37.87852458485771,
+        "channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "requested_channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "channel_failures": [],
+        "partial_success": false
+      },
+      {
+        "network": "G",
+        "station": "PEL",
+        "location": "00",
+        "latitude": -33.143607,
+        "longitude": -70.67494,
+        "azimuth": 167.23477354897648,
+        "distance_deg": 41.86284945114231,
+        "channels": [
+          "BHZ",
+          "BHE",
+          "BHN"
+        ],
+        "requested_channels": [
+          "BHZ",
+          "BHE",
+          "BHN"
+        ],
+        "channel_failures": [],
+        "partial_success": false
+      },
+      {
+        "network": "GT",
+        "station": "PLCA",
+        "location": "00",
+        "latitude": -40.732739,
+        "longitude": -70.550804,
+        "azimuth": 169.72926635390937,
+        "distance_deg": 49.24471552035809,
+        "channels": [
+          "BHZ",
+          "BHE",
+          "BHN"
+        ],
+        "requested_channels": [
+          "BHZ",
+          "BHE",
+          "BHN"
+        ],
+        "channel_failures": [],
+        "partial_success": false
+      },
+      {
+        "network": "IU",
+        "station": "PMSA",
+        "location": "00",
+        "latitude": -64.7744,
+        "longitude": -64.0489,
+        "azimuth": 172.6191239775113,
+        "distance_deg": 73.45026753534805,
+        "channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "requested_channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "channel_failures": [],
+        "partial_success": false
+      },
+      {
+        "network": "II",
+        "station": "RPN",
+        "location": "00",
+        "latitude": -27.1267,
+        "longitude": -109.3344,
+        "azimuth": 217.64656673439603,
+        "distance_deg": 44.411347514863046,
+        "channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "requested_channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "channel_failures": [],
+        "partial_success": false
+      },
+      {
+        "network": "IU",
+        "station": "PTCN",
+        "location": "00",
+        "latitude": -25.0713,
+        "longitude": -130.0953,
+        "azimuth": 234.22530148488352,
+        "distance_deg": 58.06837309822588,
+        "channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "requested_channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "channel_failures": [],
+        "partial_success": false
+      },
+      {
+        "network": "IU",
+        "station": "RAR",
+        "location": "00",
+        "latitude": -21.2125,
+        "longitude": -159.7733,
+        "azimuth": 247.44863320398062,
+        "distance_deg": 82.63708824652072,
+        "channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "requested_channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "channel_failures": [],
+        "partial_success": false
+      },
+      {
+        "network": "G",
+        "station": "PPTF",
+        "location": "00",
+        "latitude": -17.5896,
+        "longitude": -149.56525,
+        "azimuth": 248.89553147405593,
+        "distance_deg": 72.44946722168204,
+        "channels": [
+          "BHZ",
+          "BHE",
+          "BHN"
+        ],
+        "requested_channels": [
+          "BHZ",
+          "BHE",
+          "BHN"
+        ],
+        "channel_failures": [],
+        "partial_success": false
+      },
+      {
+        "network": "IU",
+        "station": "XMAS",
+        "location": "00",
+        "latitude": 2.0448,
+        "longitude": -157.4457,
+        "azimuth": 270.32160064969213,
+        "distance_deg": 76.53880864829647,
+        "channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "requested_channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "channel_failures": [],
+        "partial_success": false
+      },
+      {
+        "network": "IU",
+        "station": "POHA",
+        "location": "00",
+        "latitude": 19.7573,
+        "longitude": -155.5326,
+        "azimuth": 288.36703564534264,
+        "distance_deg": 73.15950971492957,
+        "channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "requested_channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "channel_failures": [],
+        "partial_success": false
+      },
+      {
+        "network": "II",
+        "station": "PFO",
+        "location": "00",
+        "latitude": 33.6107,
+        "longitude": -116.4544,
+        "azimuth": 313.2171978249519,
+        "distance_deg": 41.95582267579064,
+        "channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "requested_channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "channel_failures": [],
+        "partial_success": false
+      },
+      {
+        "network": "IU",
+        "station": "TUC",
+        "location": "00",
+        "latitude": 32.3098,
+        "longitude": -110.7847,
+        "azimuth": 315.5046030238428,
+        "distance_deg": 37.245775875804235,
+        "channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "requested_channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "channel_failures": [],
+        "partial_success": false
+      },
+      {
+        "network": "US",
+        "station": "TPNV",
+        "location": "00",
+        "latitude": 36.9488,
+        "longitude": -116.2495,
+        "azimuth": 317.52936595406646,
+        "distance_deg": 43.57093218348553,
+        "channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "requested_channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "channel_failures": [],
+        "partial_success": false
+      },
+      {
+        "network": "US",
+        "station": "WUAZ",
+        "location": "00",
+        "latitude": 35.5169,
+        "longitude": -111.3739,
+        "azimuth": 319.2075099531353,
+        "distance_deg": 39.53740129468031,
+        "channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "requested_channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "channel_failures": [],
+        "partial_success": false
+      },
+      {
+        "network": "IU",
+        "station": "ADK",
+        "location": "00",
+        "latitude": 51.8823,
+        "longitude": -176.6842,
+        "azimuth": 322.0112879826863,
+        "distance_deg": 87.65253974929654,
+        "channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "requested_channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "channel_failures": [],
+        "partial_success": false
+      },
+      {
+        "network": "IU",
+        "station": "ANMO",
+        "location": "00",
+        "latitude": 34.94591,
+        "longitude": -106.4572,
+        "azimuth": 322.73795197504217,
+        "distance_deg": 36.106001080254934,
+        "channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "requested_channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "channel_failures": [],
+        "partial_success": false
+      },
+      {
+        "network": "US",
+        "station": "NLWA",
+        "location": "00",
+        "latitude": 47.3917,
+        "longitude": -123.8691,
+        "azimuth": 324.999620869985,
+        "distance_deg": 54.035389121371566,
+        "channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "requested_channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "channel_failures": [],
+        "partial_success": false
+      },
+      {
+        "network": "US",
+        "station": "HLID",
+        "location": "00",
+        "latitude": 43.5625,
+        "longitude": -114.4138,
+        "azimuth": 326.2032600822954,
+        "distance_deg": 46.44334740310159,
+        "channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "requested_channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "channel_failures": [],
+        "partial_success": false
+      },
+      {
+        "network": "US",
+        "station": "SDCO",
+        "location": "00",
+        "latitude": 37.7456,
+        "longitude": -105.5012,
+        "azimuth": 326.953454535427,
+        "distance_deg": 37.5475302046735,
+        "channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "requested_channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "channel_failures": [],
+        "partial_success": false
+      },
+      {
+        "network": "US",
+        "station": "AMTX",
+        "location": "00",
+        "latitude": 34.8837,
+        "longitude": -101.6808,
+        "azimuth": 327.6601507937838,
+        "distance_deg": 33.365180316216566,
+        "channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "requested_channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "channel_failures": [],
+        "partial_success": false
+      },
+      {
+        "network": "II",
+        "station": "KDAK",
+        "location": "00",
+        "latitude": 57.7828,
+        "longitude": -152.5835,
+        "azimuth": 328.0889110735861,
+        "distance_deg": 73.9301892208911,
+        "channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "requested_channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "channel_failures": [],
+        "partial_success": false
+      },
+      {
+        "network": "US",
+        "station": "BW06",
+        "location": "00",
+        "latitude": 42.7667,
+        "longitude": -109.5583,
+        "azimuth": 328.82682154058165,
+        "distance_deg": 43.32014741700002,
+        "channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "requested_channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "channel_failures": [],
+        "partial_success": false
+      },
+      {
+        "network": "US",
+        "station": "NEW",
+        "location": "00",
+        "latitude": 48.2642,
+        "longitude": -117.1227,
+        "azimuth": 329.3161119693304,
+        "distance_deg": 50.94153038226233,
+        "channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "requested_channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "channel_failures": [],
+        "partial_success": false
+      },
+      {
+        "network": "US",
+        "station": "BOZ",
+        "location": "00",
+        "latitude": 45.59697,
+        "longitude": -111.62967,
+        "azimuth": 330.13353614017853,
+        "distance_deg": 46.382031182721256,
+        "channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "requested_channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "channel_failures": [],
+        "partial_success": false
+      },
+      {
+        "network": "US",
+        "station": "RLMT",
+        "location": "00",
+        "latitude": 45.1221,
+        "longitude": -109.2673,
+        "azimuth": 331.36736883307276,
+        "distance_deg": 44.89710258556039,
+        "channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "requested_channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "channel_failures": [],
+        "partial_success": false
+      },
+      {
+        "network": "US",
+        "station": "OGNE",
+        "location": "00",
+        "latitude": 40.9451,
+        "longitude": -102.033,
+        "azimuth": 333.64339107829034,
+        "distance_deg": 38.333767953591504,
+        "channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "requested_channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "channel_failures": [],
+        "partial_success": false
+      },
+      {
+        "network": "IU",
+        "station": "RSSD",
+        "location": "00",
+        "latitude": 44.1212,
+        "longitude": -104.0359,
+        "azimuth": 334.6695028409738,
+        "distance_deg": 41.773823158124024,
+        "channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "requested_channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "channel_failures": [],
+        "partial_success": false
+      },
+      {
+        "network": "IU",
+        "station": "COLA",
+        "location": "00",
+        "latitude": 64.873566,
+        "longitude": -147.861772,
+        "azimuth": 335.8422201719119,
+        "distance_deg": 73.52547092288654,
+        "channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "requested_channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "channel_failures": [],
+        "partial_success": false
+      },
+      {
+        "network": "US",
+        "station": "ECSD",
+        "location": "00",
+        "latitude": 43.7337,
+        "longitude": -96.6141,
+        "azimuth": 341.49198261791116,
+        "distance_deg": 38.69741571576008,
+        "channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "requested_channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "channel_failures": [],
+        "partial_success": false
+      },
+      {
+        "network": "IU",
+        "station": "CCM",
+        "location": "00",
+        "latitude": 38.0557,
+        "longitude": -91.2446,
+        "azimuth": 344.168625393173,
+        "distance_deg": 31.89228012053269,
+        "channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "requested_channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "channel_failures": [],
+        "partial_success": false
+      },
+      {
+        "network": "US",
+        "station": "EYMN",
+        "location": "10",
+        "latitude": 47.9462,
+        "longitude": -91.4953,
+        "azimuth": 349.05158152583556,
+        "distance_deg": 41.35786839839628,
+        "channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "requested_channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "channel_failures": [],
+        "partial_success": false
+      },
+      {
+        "network": "IU",
+        "station": "WCI",
+        "location": "00",
+        "latitude": 38.2289,
+        "longitude": -86.2939,
+        "azimuth": 351.49340480502474,
+        "distance_deg": 31.02826808025261,
+        "channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "requested_channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "channel_failures": [],
+        "partial_success": false
+      },
+      {
+        "network": "IU",
+        "station": "SSPA",
+        "location": "10",
+        "latitude": 40.6358,
+        "longitude": -77.8876,
+        "azimuth": 4.00912834671016,
+        "distance_deg": 33.12787393291594,
+        "channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "requested_channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "channel_failures": [],
+        "partial_success": false
+      },
+      {
+        "network": "IU",
+        "station": "KBS",
+        "location": "00",
+        "latitude": 78.9154,
+        "longitude": 11.9385,
+        "azimuth": 11.190301634875718,
+        "distance_deg": 83.05332184524248,
+        "channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "requested_channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "channel_failures": [],
+        "partial_success": false
+      },
+      {
+        "network": "IU",
+        "station": "HRV",
+        "location": "00",
+        "latitude": 42.5064,
+        "longitude": -71.5583,
+        "azimuth": 11.680233255580433,
+        "distance_deg": 35.82968715385682,
+        "channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "requested_channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "channel_failures": [],
+        "partial_success": false
+      },
+      {
+        "network": "IU",
+        "station": "HRV",
+        "location": "10",
+        "latitude": 42.5064,
+        "longitude": -71.5583,
+        "azimuth": 11.680233255580433,
+        "distance_deg": 35.82968715385682,
+        "channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "requested_channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "channel_failures": [],
+        "partial_success": false
+      },
+      {
+        "network": "IU",
+        "station": "HRV",
+        "location": "60",
+        "latitude": 42.5064,
+        "longitude": -71.5583,
+        "azimuth": 11.680233255580433,
+        "distance_deg": 35.82968715385682,
+        "channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "requested_channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "channel_failures": [],
+        "partial_success": false
+      },
+      {
+        "network": "IU",
+        "station": "HRV",
+        "location": "70",
+        "latitude": 42.5064,
+        "longitude": -71.5583,
+        "azimuth": 11.680233255580433,
+        "distance_deg": 35.82968715385682,
+        "channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "requested_channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "channel_failures": [],
+        "partial_success": false
+      },
+      {
+        "network": "IU",
+        "station": "SFJD",
+        "location": "00",
+        "latitude": 66.9961,
+        "longitude": -50.62076,
+        "azimuth": 12.799576685058867,
+        "distance_deg": 62.816108853186655,
+        "channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "requested_channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "channel_failures": [],
+        "partial_success": false
+      },
+      {
+        "network": "IU",
+        "station": "SFJD",
+        "location": "10",
+        "latitude": 66.9961,
+        "longitude": -50.62076,
+        "azimuth": 12.799576685058867,
+        "distance_deg": 62.816108853186655,
+        "channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "requested_channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "channel_failures": [],
+        "partial_success": false
+      },
+      {
+        "network": "IU",
+        "station": "KEV",
+        "location": "10",
+        "latitude": 69.7565,
+        "longitude": 27.0035,
+        "azimuth": 19.29123113857886,
+        "distance_deg": 88.8778795065943,
+        "channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "requested_channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "channel_failures": [],
+        "partial_success": false
+      },
+      {
+        "network": "II",
+        "station": "BORG",
+        "location": "10",
+        "latitude": 64.7474,
+        "longitude": -21.3268,
+        "azimuth": 23.02809319899389,
+        "distance_deg": 70.44041533123912,
+        "channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "requested_channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "channel_failures": [],
+        "partial_success": false
+      },
+      {
+        "network": "II",
+        "station": "ESK",
+        "location": "10",
+        "latitude": 55.3167,
+        "longitude": -3.205,
+        "azimuth": 34.91948438865255,
+        "distance_deg": 76.67720947533586,
+        "channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "requested_channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "channel_failures": [],
+        "partial_success": false
+      },
+      {
+        "network": "IU",
+        "station": "GRFO",
+        "location": "00",
+        "latitude": 49.6909,
+        "longitude": 11.2203,
+        "azimuth": 40.51167485493183,
+        "distance_deg": 85.47894799528848,
+        "channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "requested_channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "channel_failures": [],
+        "partial_success": false
+      },
+      {
+        "network": "II",
+        "station": "BFO",
+        "location": "00",
+        "latitude": 48.3301,
+        "longitude": 8.3296,
+        "azimuth": 42.05627168950946,
+        "distance_deg": 83.71969337436965,
+        "channels": [
+          "BHZ",
+          "BHE",
+          "BHN"
+        ],
+        "requested_channels": [
+          "BHZ",
+          "BHE",
+          "BHN"
+        ],
+        "channel_failures": [],
+        "partial_success": false
+      },
+      {
+        "network": "II",
+        "station": "BFO",
+        "location": "10",
+        "latitude": 48.3301,
+        "longitude": 8.3296,
+        "azimuth": 42.05627168950946,
+        "distance_deg": 83.71969337436965,
+        "channels": [
+          "BHZ",
+          "BHE",
+          "BHN"
+        ],
+        "requested_channels": [
+          "BHZ",
+          "BHE",
+          "BHN"
+        ],
+        "channel_failures": [],
+        "partial_success": false
+      },
+      {
+        "network": "II",
+        "station": "XBFO",
+        "location": "55",
+        "latitude": 48.3301,
+        "longitude": 8.3296,
+        "azimuth": 42.05627168950946,
+        "distance_deg": 83.71969337436965,
+        "channels": [
+          "BHZ",
+          "BHE",
+          "BHN"
+        ],
+        "requested_channels": [
+          "BHZ",
+          "BHE",
+          "BHN"
+        ],
+        "channel_failures": [],
+        "partial_success": false
+      },
+      {
+        "network": "II",
+        "station": "XBFO",
+        "location": "60",
+        "latitude": 48.3301,
+        "longitude": 8.3296,
+        "azimuth": 42.05627168950946,
+        "distance_deg": 83.71969337436965,
+        "channels": [
+          "BHZ",
+          "BHE",
+          "BHN"
+        ],
+        "requested_channels": [
+          "BHZ",
+          "BHE",
+          "BHN"
+        ],
+        "channel_failures": [],
+        "partial_success": false
+      },
+      {
+        "network": "II",
+        "station": "XBFO",
+        "location": "65",
+        "latitude": 48.3301,
+        "longitude": 8.3296,
+        "azimuth": 42.05627168950946,
+        "distance_deg": 83.71969337436965,
+        "channels": [
+          "BHZ",
+          "BHE",
+          "BHN"
+        ],
+        "requested_channels": [
+          "BHZ",
+          "BHE",
+          "BHN"
+        ],
+        "channel_failures": [],
+        "partial_success": false
+      },
+      {
+        "network": "G",
+        "station": "ECH",
+        "location": "10",
+        "latitude": 48.216313,
+        "longitude": 7.158961,
+        "azimuth": 42.226787108471584,
+        "distance_deg": 82.95029291148813,
+        "channels": [
+          "BHZ",
+          "BHE",
+          "BHN"
+        ],
+        "requested_channels": [
+          "BHZ",
+          "BHE",
+          "BHN"
+        ],
+        "channel_failures": [],
+        "partial_success": false
+      },
+      {
+        "network": "G",
+        "station": "SSB",
+        "location": "10",
+        "latitude": 45.279,
+        "longitude": 4.542,
+        "azimuth": 45.279376830259956,
+        "distance_deg": 81.30210363092766,
+        "channels": [
+          "BHZ",
+          "BHE",
+          "BHN"
+        ],
+        "requested_channels": [
+          "BHZ",
+          "BHE",
+          "BHN"
+        ],
+        "channel_failures": [],
+        "partial_success": false
+      },
+      {
+        "network": "II",
+        "station": "CMLA",
+        "location": "10",
+        "latitude": 37.7637,
+        "longitude": -25.5243,
+        "azimuth": 50.00699570085811,
+        "distance_deg": 58.135774420842345,
+        "channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "requested_channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "channel_failures": [],
+        "partial_success": false
+      },
+      {
+        "network": "IU",
+        "station": "PAB",
+        "location": "00",
+        "latitude": 39.5446,
+        "longitude": -4.3499,
+        "azimuth": 51.09377842798637,
+        "distance_deg": 74.69702281046804,
+        "channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "requested_channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "channel_failures": [],
+        "partial_success": false
+      },
+      {
+        "network": "IU",
+        "station": "PAB",
+        "location": "10",
+        "latitude": 39.5446,
+        "longitude": -4.3499,
+        "azimuth": 51.09377842798637,
+        "distance_deg": 74.69702281046804,
+        "channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "requested_channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "channel_failures": [],
+        "partial_success": false
+      },
+      {
+        "network": "G",
+        "station": "TAM",
+        "location": "10",
+        "latitude": 22.79149,
+        "longitude": 5.52838,
+        "azimuth": 67.80929000157735,
+        "distance_deg": 83.65651231873231,
+        "channels": [
+          "BHZ",
+          "BHE",
+          "BHN"
+        ],
+        "requested_channels": [
+          "BHZ",
+          "BHE",
+          "BHN"
+        ],
+        "channel_failures": [],
+        "partial_success": false
+      },
+      {
+        "network": "II",
+        "station": "SACV",
+        "location": "10",
+        "latitude": 14.9702,
+        "longitude": -23.6085,
+        "azimuth": 77.09044172257153,
+        "distance_deg": 56.38283247590957,
+        "channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "requested_channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "channel_failures": [],
+        "partial_success": false
+      },
+      {
+        "network": "II",
+        "station": "ASCN",
+        "location": "10",
+        "latitude": -7.9327,
+        "longitude": -14.3601,
+        "azimuth": 101.6963048925165,
+        "distance_deg": 67.98716295384206,
+        "channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "requested_channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "channel_failures": [],
+        "partial_success": false
+      },
+      {
+        "network": "IU",
+        "station": "RCBR",
+        "location": "10",
+        "latitude": -5.8274,
+        "longitude": -35.9014,
+        "azimuth": 105.34930011010988,
+        "distance_deg": 46.71864269696727,
+        "channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "requested_channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "channel_failures": [],
+        "partial_success": false
+      },
+      {
+        "network": "II",
+        "station": "SHEL",
+        "location": "10",
+        "latitude": -15.9594,
+        "longitude": -5.7455,
+        "azimuth": 108.10065837238109,
+        "distance_deg": 77.87310376318254,
+        "channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "requested_channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "channel_failures": [],
+        "partial_success": false
+      },
+      {
+        "network": "G",
+        "station": "TRIS",
+        "location": "00",
+        "latitude": -37.0681,
+        "longitude": -12.3152,
+        "azimuth": 130.46292342617164,
+        "distance_deg": 77.82923184760594,
+        "channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "requested_channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "channel_failures": [],
+        "partial_success": false
+      }
+    ],
+    "failed_stations": [
+      {
+        "network": "GE",
+        "station": "KBS",
+        "location": "00",
+        "requested_channels": [
+          "BHZ",
+          "BHE",
+          "BHN"
+        ],
+        "channel_failures": [
+          {
+            "channel": "BHZ",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          },
+          {
+            "channel": "BHE",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          },
+          {
+            "channel": "BHN",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          }
+        ]
+      },
+      {
+        "network": "GE",
+        "station": "RGN",
+        "location": "",
+        "requested_channels": [
+          "BHZ",
+          "BHE",
+          "BHN"
+        ],
+        "channel_failures": [
+          {
+            "channel": "BHZ",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          },
+          {
+            "channel": "BHE",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          },
+          {
+            "channel": "BHN",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          }
+        ]
+      },
+      {
+        "network": "GE",
+        "station": "HLG",
+        "location": "",
+        "requested_channels": [
+          "BHZ",
+          "BHE",
+          "BHN"
+        ],
+        "channel_failures": [
+          {
+            "channel": "BHZ",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          },
+          {
+            "channel": "BHE",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          },
+          {
+            "channel": "BHN",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          }
+        ]
+      },
+      {
+        "network": "GE",
+        "station": "DSB",
+        "location": "",
+        "requested_channels": [
+          "BHZ",
+          "BHE",
+          "BHN"
+        ],
+        "channel_failures": [
+          {
+            "channel": "BHZ",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          },
+          {
+            "channel": "BHE",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          },
+          {
+            "channel": "BHN",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          }
+        ]
+      },
+      {
+        "network": "GE",
+        "station": "VAL",
+        "location": "",
+        "requested_channels": [
+          "BHZ",
+          "BHE",
+          "BHN"
+        ],
+        "channel_failures": [
+          {
+            "channel": "BHZ",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          },
+          {
+            "channel": "BHE",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          },
+          {
+            "channel": "BHN",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          }
+        ]
+      },
+      {
+        "network": "MN",
+        "station": "DPC",
+        "location": "",
+        "requested_channels": [
+          "BHZ",
+          "BHE",
+          "BHN"
+        ],
+        "channel_failures": [
+          {
+            "channel": "BHZ",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          },
+          {
+            "channel": "BHE",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          },
+          {
+            "channel": "BHN",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          }
+        ]
+      },
+      {
+        "network": "GE",
+        "station": "MORC",
+        "location": "",
+        "requested_channels": [
+          "BHZ",
+          "BHE",
+          "BHN"
+        ],
+        "channel_failures": [
+          {
+            "channel": "BHZ",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          },
+          {
+            "channel": "BHE",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          },
+          {
+            "channel": "BHN",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          }
+        ]
+      },
+      {
+        "network": "GE",
+        "station": "WLF",
+        "location": "",
+        "requested_channels": [
+          "BHZ",
+          "BHE",
+          "BHN"
+        ],
+        "channel_failures": [
+          {
+            "channel": "BHZ",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          },
+          {
+            "channel": "BHE",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          },
+          {
+            "channel": "BHN",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          }
+        ]
+      },
+      {
+        "network": "GE",
+        "station": "STU",
+        "location": "",
+        "requested_channels": [
+          "BHZ",
+          "BHE",
+          "BHN"
+        ],
+        "channel_failures": [
+          {
+            "channel": "BHZ",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          },
+          {
+            "channel": "BHE",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          },
+          {
+            "channel": "BHN",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          }
+        ]
+      },
+      {
+        "network": "MN",
+        "station": "TUE",
+        "location": "",
+        "requested_channels": [
+          "BHZ",
+          "BHE",
+          "BHN"
+        ],
+        "channel_failures": [
+          {
+            "channel": "BHZ",
+            "stage": "acquisition_capture",
+            "http_status": null,
+            "error": "RuntimeError: FF acquisition rejected: RAW_RESPONSE_SAMPLING_MISMATCH:MN.TUE..BHZ"
+          },
+          {
+            "channel": "BHE",
+            "stage": "acquisition_capture",
+            "http_status": null,
+            "error": "RuntimeError: FF acquisition rejected: RAW_RESPONSE_SAMPLING_MISMATCH:MN.TUE..BHE"
+          },
+          {
+            "channel": "BHN",
+            "stage": "acquisition_capture",
+            "http_status": null,
+            "error": "RuntimeError: FF acquisition rejected: RAW_RESPONSE_SAMPLING_MISMATCH:MN.TUE..BHN"
+          }
+        ]
+      },
+      {
+        "network": "MN",
+        "station": "AQU",
+        "location": "",
+        "requested_channels": [
+          "BHZ",
+          "BHE",
+          "BHN"
+        ],
+        "channel_failures": [
+          {
+            "channel": "BHZ",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          },
+          {
+            "channel": "BHE",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          },
+          {
+            "channel": "BHN",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          }
+        ]
+      },
+      {
+        "network": "MN",
+        "station": "VSL",
+        "location": "",
+        "requested_channels": [
+          "BHZ",
+          "BHE",
+          "BHN"
+        ],
+        "channel_failures": [
+          {
+            "channel": "BHZ",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          },
+          {
+            "channel": "BHE",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          },
+          {
+            "channel": "BHN",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          }
+        ]
+      },
+      {
+        "network": "MN",
+        "station": "CLTB",
+        "location": "",
+        "requested_channels": [
+          "BHZ",
+          "BHE",
+          "BHN"
+        ],
+        "channel_failures": [
+          {
+            "channel": "BHZ",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          },
+          {
+            "channel": "BHE",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          },
+          {
+            "channel": "BHN",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          }
+        ]
+      },
+      {
+        "network": "MN",
+        "station": "RTC",
+        "location": "",
+        "requested_channels": [
+          "BHZ",
+          "BHE",
+          "BHN"
+        ],
+        "channel_failures": [
+          {
+            "channel": "BHZ",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          },
+          {
+            "channel": "BHE",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          },
+          {
+            "channel": "BHN",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          }
+        ]
+      },
+      {
+        "network": "IU",
+        "station": "MACI",
+        "location": "00",
+        "requested_channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "channel_failures": [
+          {
+            "channel": "BHZ",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          },
+          {
+            "channel": "BH1",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          },
+          {
+            "channel": "BH2",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          }
+        ]
+      },
+      {
+        "network": "GE",
+        "station": "LVC",
+        "location": "00",
+        "requested_channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "channel_failures": [
+          {
+            "channel": "BHZ",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          },
+          {
+            "channel": "BH1",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          },
+          {
+            "channel": "BH2",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          }
+        ]
+      },
+      {
+        "network": "IU",
+        "station": "TRQA",
+        "location": "00",
+        "requested_channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "channel_failures": [
+          {
+            "channel": "BHZ",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          },
+          {
+            "channel": "BH1",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          },
+          {
+            "channel": "BH2",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          }
+        ]
+      },
+      {
+        "network": "IU",
+        "station": "JOHN",
+        "location": "00",
+        "requested_channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "channel_failures": [
+          {
+            "channel": "BHZ",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          },
+          {
+            "channel": "BH1",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          },
+          {
+            "channel": "BH2",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          }
+        ]
+      },
+      {
+        "network": "IU",
+        "station": "KIP",
+        "location": "00",
+        "requested_channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "channel_failures": [
+          {
+            "channel": "BHZ",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          },
+          {
+            "channel": "BH1",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          },
+          {
+            "channel": "BH2",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          }
+        ]
+      },
+      {
+        "network": "IU",
+        "station": "SLBS",
+        "location": "00",
+        "requested_channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "channel_failures": [
+          {
+            "channel": "BHZ",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          },
+          {
+            "channel": "BH1",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          },
+          {
+            "channel": "BH2",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          }
+        ]
+      },
+      {
+        "network": "II",
+        "station": "ALE",
+        "location": "10",
+        "requested_channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "channel_failures": [
+          {
+            "channel": "BHZ",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          },
+          {
+            "channel": "BH1",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          },
+          {
+            "channel": "BH2",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          }
+        ]
+      },
+      {
+        "network": "GE",
+        "station": "KBS",
+        "location": "10",
+        "requested_channels": [
+          "BHZ",
+          "BHE",
+          "BHN"
+        ],
+        "channel_failures": [
+          {
+            "channel": "BHZ",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          },
+          {
+            "channel": "BHE",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          },
+          {
+            "channel": "BHN",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          }
+        ]
+      },
+      {
+        "network": "GE",
+        "station": "RUE",
+        "location": "",
+        "requested_channels": [
+          "BHZ",
+          "BHE",
+          "BHN"
+        ],
+        "channel_failures": [
+          {
+            "channel": "BHZ",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          },
+          {
+            "channel": "BHE",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          },
+          {
+            "channel": "BHN",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          }
+        ]
+      },
+      {
+        "network": "GE",
+        "station": "BRNL",
+        "location": "",
+        "requested_channels": [
+          "BHZ",
+          "BHE",
+          "BHN"
+        ],
+        "channel_failures": [
+          {
+            "channel": "BHZ",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          },
+          {
+            "channel": "BHE",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          },
+          {
+            "channel": "BHN",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          }
+        ]
+      },
+      {
+        "network": "GE",
+        "station": "FLT1",
+        "location": "",
+        "requested_channels": [
+          "BHZ",
+          "BHE",
+          "BHN"
+        ],
+        "channel_failures": [
+          {
+            "channel": "BHZ",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          },
+          {
+            "channel": "BHE",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          },
+          {
+            "channel": "BHN",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          }
+        ]
+      },
+      {
+        "network": "GE",
+        "station": "IBBN",
+        "location": "",
+        "requested_channels": [
+          "BHZ",
+          "BHE",
+          "BHN"
+        ],
+        "channel_failures": [
+          {
+            "channel": "BHZ",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          },
+          {
+            "channel": "BHE",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          },
+          {
+            "channel": "BHN",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          }
+        ]
+      },
+      {
+        "network": "II",
+        "station": "IBFO",
+        "location": "00",
+        "requested_channels": [
+          "BHZ"
+        ],
+        "channel_failures": [
+          {
+            "channel": "BHZ",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          }
+        ]
+      },
+      {
+        "network": "MN",
+        "station": "TRI",
+        "location": "",
+        "requested_channels": [
+          "BHZ",
+          "BHE",
+          "BHN"
+        ],
+        "channel_failures": [
+          {
+            "channel": "BHZ",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          },
+          {
+            "channel": "BHE",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          },
+          {
+            "channel": "BHN",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          }
+        ]
+      },
+      {
+        "network": "MN",
+        "station": "BNI",
+        "location": "",
+        "requested_channels": [
+          "BHZ",
+          "BHE",
+          "BHN"
+        ],
+        "channel_failures": [
+          {
+            "channel": "BHZ",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          },
+          {
+            "channel": "BHE",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          },
+          {
+            "channel": "BHN",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          }
+        ]
+      },
+      {
+        "network": "GE",
+        "station": "MTE",
+        "location": "",
+        "requested_channels": [
+          "BHZ",
+          "BHE",
+          "BHN"
+        ],
+        "channel_failures": [
+          {
+            "channel": "BHZ",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          },
+          {
+            "channel": "BHE",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          },
+          {
+            "channel": "BHN",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          }
+        ]
+      },
+      {
+        "network": "IU",
+        "station": "MACI",
+        "location": "10",
+        "requested_channels": [
+          "BHZ",
+          "BH1",
+          "BH2"
+        ],
+        "channel_failures": [
+          {
+            "channel": "BHZ",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          },
+          {
+            "channel": "BH1",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          },
+          {
+            "channel": "BH2",
+            "stage": "waveform",
+            "http_status": null,
+            "error": "FDSNNoDataException: No data available for request.\nHTTP Status code: 204\nDetailed response of server:\n\n"
+          }
+        ]
+      }
+    ],
+    "downloaded_station_count": 88,
+    "raw_file_count": 260,
+    "trace_count": 71,
+    "surf_trace_count": 68
+  },
+  "acquisition_finished_utc": "2026-12-05T16:47:01.035514+00:00",
+  "acquisition_seconds": 337.782258272171,
+  "status": "prepared_not_solved",
+  "plan": {
+    "path": "<project>/handoff/codex_event_campaign_20261205/runs/us6000u18k_claude/PLAN_ZR.json",
+    "sha256": "7598d24bf8937b30de8950978f4db9eb18babbee57e09f659a6d7237541c863a"
+  },
+  "producer_project": "<project>/handoff/codex_event_campaign_20261205/runs/us6000u18k_claude/zr_20261205/us6000u18k/ff/artifacts/project",
+  "workspace": "<project>/handoff/codex_event_campaign_20261205/runs/us6000u18k_claude/zr_20261205/us6000u18k",
+  "event_id": "us6000u18k",
+  "types": [
+    "body",
+    "surf"
+  ],
+  "grids": [
+    {
+      "plane": 1,
+      "directory": "<project>/handoff/codex_event_campaign_20261205/runs/us6000u18k_claude/zr_20261205/us6000u18k/ff/grids/NP1",
+      "segments": {
+        "path": "<project>/handoff/codex_event_campaign_20261205/runs/us6000u18k_claude/zr_20261205/us6000u18k/ff/grids/NP1/segments_data.json",
+        "sha256": "66c96655fa104cd5a1b999a5a35f6bd7aa508e02a2e81ac94aa4b211d8f86853"
+      },
+      "surface_safety": {
+        "path": "<project>/handoff/codex_event_campaign_20261205/runs/us6000u18k_claude/zr_20261205/us6000u18k/ff/grids/NP1/ff_surface_geometry_qc.json",
+        "sha256": "dcba837d7630a227662c66ebe7fa1256d4e057166c1f6ca5dc0915f9a0d69b9e"
+      }
+    },
+    {
+      "plane": 2,
+      "directory": "<project>/handoff/codex_event_campaign_20261205/runs/us6000u18k_claude/zr_20261205/us6000u18k/ff/grids/NP2",
+      "segments": {
+        "path": "<project>/handoff/codex_event_campaign_20261205/runs/us6000u18k_claude/zr_20261205/us6000u18k/ff/grids/NP2/segments_data.json",
+        "sha256": "c7b648a3dd8e916d0f258159674191f31ee17ef502a69417668bfabb6b0bc1b3"
+      },
+      "surface_safety": {
+        "path": "<project>/handoff/codex_event_campaign_20261205/runs/us6000u18k_claude/zr_20261205/us6000u18k/ff/grids/NP2/ff_surface_geometry_qc.json",
+        "sha256": "0355b913c8dba67f69f7ac0971e677a883cd2efda3634754c72ad3f7155eaedd"
+      }
+    }
+  ],
+  "source_ledger_status": "pass",
+  "trace_count": 71,
+  "immutable_inputs": {
+    "<project>/handoff/codex_event_campaign_20261205/runs/us6000u18k_claude/zr_20261205/us6000u18k/ff/artifacts/project/tensor_info.json": "62bf079dcc3980ad5d6e008a96773462d8a010115ab86723230705776ee4d2e6",
+    "<project>/handoff/codex_event_campaign_20261205/runs/us6000u18k_claude/zr_20261205/us6000u18k/ff/artifacts/project/sampling_filter.json": "eb928793c23b52120157a5d3828701ca903722ba4bcbc50a4c2a911268361fd3",
+    "<project>/handoff/codex_event_campaign_20261205/runs/us6000u18k_claude/zr_20261205/us6000u18k/ff/artifacts/project/ff_producer_run_record.json": "b5e530674c4920a5c15c8fec9f1b12d8db5310a14c90bde553208a67b1d00275",
+    "<project>/handoff/codex_event_campaign_20261205/runs/us6000u18k_claude/zr_20261205/us6000u18k/ff/artifacts/project/temporal_source_ledger.json": "07bd3757ae429f51ae00eb8d7d15043c1ae823b89c0e86a523947c547dce742e",
+    "<project>/handoff/codex_event_campaign_20261205/runs/us6000u18k_claude/zr_20261205/us6000u18k/ff/artifacts/project/tele_waves.json": "45fddff4ff3f1f9ad546732c97b8fba589bff82b7fc6376622dfb4091ceeb3ad",
+    "<project>/handoff/codex_event_campaign_20261205/runs/us6000u18k_claude/zr_20261205/us6000u18k/ff/artifacts/project/surf_waves.json": "0deaf8eb8d3002957b69dd61adf2f461e615bdd90d5a3f08bbca37ffe557fd16"
+  },
+  "station_gate": {
+    "stations": 53,
+    "station_names": [
+      "ADK",
+      "ALE",
+      "ANMO",
+      "ASCN",
+      "BORG",
+      "BOZ",
+      "CMLA",
+      "COLA",
+      "CPUP",
+      "DBIC",
+      "ECH",
+      "ECSD",
+      "EFI",
+      "ESK",
+      "GRFO",
+      "HLID",
+      "HOPE",
+      "HRV",
+      "IVI",
+      "KBS",
+      "KEV",
+      "KONO",
+      "NEW",
+      "NLWA",
+      "OGNE",
+      "PAB",
+      "PEL",
+      "PFO",
+      "PKME",
+      "PLCA",
+      "PMSA",
+      "POHA",
+      "PPTF",
+      "PTCN",
+      "RAR",
+      "RCBR",
+      "RPN",
+      "SACV",
+      "SDCO",
+      "SFJD",
+      "SHEL",
+      "SOK",
+      "SPB",
+      "SSB",
+      "SSPA",
+      "TAM",
+      "TPNV",
+      "TRIS",
+      "TUC",
+      "VLC",
+      "WCI",
+      "WUAZ",
+      "XMAS"
+    ],
+    "by_type": {
+      "body": {
+        "stations": 47,
+        "traces": 71,
+        "source_file": "<project>/handoff/codex_event_campaign_20261205/runs/us6000u18k_claude/zr_20261205/us6000u18k/ff/artifacts/project/tele_waves.json"
+      },
+      "surf": {
+        "stations": 47,
+        "traces": 68,
+        "source_file": "<project>/handoff/codex_event_campaign_20261205/runs/us6000u18k_claude/zr_20261205/us6000u18k/ff/artifacts/project/surf_waves.json"
+      }
+    }
+  },
+  "source_code": {
+    "path": "<project>/handoff/codex_event_campaign_20261205/runs/us6000u18k_claude/implementation/prepare_zr_online.py",
+    "sha256": "2097fd98d439d89be3da6429c288adb881f25ffe0a464a49a58e87fdb8ce3c8e"
+  },
+  "created_utc": "2026-12-05T16:47:02.220143+00:00"
+}

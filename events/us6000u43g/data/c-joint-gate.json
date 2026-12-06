@@ -1,0 +1,54 @@
+{
+  "schema": "us6000u43g.c_imagery_gate.v1",
+  "event_id": "us6000u43g",
+  "status": "accepted_for_conditional_training",
+  "checks": {
+    "event_scope": true,
+    "units": true,
+    "coordinates": true,
+    "time_or_offset_interval": true,
+    "weight_semantics": true
+  },
+  "check_notes": {
+    "event_scope": "NISAR p112 2026-10-19..2026-10-31 contains the 2026-10-22 mainshock and ~9 days of post-event deformation incl. aftershocks (largest M5.7); not an instantaneous coseismic offset",
+    "units": "metres in the track files (native writer converts to cm)",
+    "coordinates": "lon/lat WGS84 from the USGS product",
+    "time_or_offset_interval": "single interval 20261019-20261031",
+    "weight_semantics": "inverse-variance ratio between the two tracks; static ramp (constant offset) per track estimated in the inversion from training points only"
+  },
+  "datasets": {
+    "imagery": {
+      "files": [
+        {
+          "path": "<project>/handoff/codex_event_campaign_20261205/runs/us6000u43g_claude/c_joint/imagery_data.json",
+          "sha256": "2affdb383cb72fd743df94fce6db43fb525bd6361da4c16f2903c60f5556dbbe",
+          "native_name": "imagery_data.json"
+        }
+      ]
+    }
+  },
+  "split": {
+    "rngoff": {
+      "source": "<project>/handoff/codex_event_campaign_20261205/runs/us6000u43g_claude/c_insar/usgs_ffm/ifg/nisar-rngoff-p112-20261019-20261031_resampled_2000m.txt",
+      "source_sha256": "b70d399ace880ab8cf28e516f1afca13af53aa15a7e6ded77679138b6a282fbf",
+      "N": 568,
+      "train": 454,
+      "held": 114,
+      "held_inside_all_grids": 31,
+      "train_sha256": "3a0c7f9243afd1c1210205eb0a524b938490f35f1981940053dcf750d0a531f6",
+      "held_sha256": "2c1d75ca6d485d5e91d0fb61099f3803e71d6e5ec099fd6d86a6dea579f6e03c"
+    },
+    "azoff": {
+      "source": "<project>/handoff/codex_event_campaign_20261205/runs/us6000u43g_claude/c_insar/usgs_ffm/ifg/nisar-azoff-p112-20261019-20261031_resampled_2000m.txt",
+      "source_sha256": "8d4082574ecd98b4ba422573c5cab5a73ac26e552791d286fdd13648d5d4a385",
+      "N": 779,
+      "train": 623,
+      "held": 156,
+      "held_inside_all_grids": 24,
+      "train_sha256": "fde41e8327b295c282457dc513d06b379b21ca55ff21674081aa00bc839b9d58",
+      "held_sha256": "850e165c09535289c1bb4929dce51fc929d89730fee99e464d22bd9beb1db0b2"
+    }
+  },
+  "group": "descending",
+  "limitations": "NISAR offsets were also used by the USGS FFM (independent of our models, not of USGS). Hold-out is a hash-random 20 % (spatially interleaved, so nearby training points correlate with it); Sentinel-1 LiCSAR is the fully independent check."
+}

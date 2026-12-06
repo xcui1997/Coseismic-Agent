@@ -1,0 +1,162 @@
+{
+ "mechanism": {
+  "source": "wphase",
+  "planes": [
+   {
+    "strike": 348.0800414005363,
+    "dip": 43.87329585382533,
+    "rake": 88.16429762348045
+   },
+   {
+    "strike": 170.62573135181523,
+    "dip": 46.154967706118676,
+    "rake": 91.76402919695697
+   }
+  ],
+  "preferred_plane": 1,
+  "moment_tensor": {
+   "mrr": 5.34761261465851e+20,
+   "mtt": 5.897590516963155e+19,
+   "mpp": -5.937371666354826e+20,
+   "mrt": -5.64583866310573e+18,
+   "mrp": -2.4422160939151155e+19,
+   "mtp": 1.2708561127766324e+20
+  },
+  "centroid_time": "2026-06-07T23:38:11",
+  "scalar_moment": 5.8117541554395886e+20,
+  "moment_unit": "N_m",
+  "magnitude_type": "Mw",
+  "notes": "local W-phase style inversion using shared Grond-prepared waveforms and global GF store; fit_metric=0.7952; targets=97"
+ },
+ "quality_gate": {
+  "schema": "coseismic_agent.fm.wphase_quality_gate.v1",
+  "status": "passed",
+  "tier": "high",
+  "local_wphase_preferred_allowed": true,
+  "preferred_fm_source": "local_wphase",
+  "station_count": 50,
+  "observation_count": 97,
+  "azimuth_gap_deg": 31.91,
+  "occupied_quadrants": 4,
+  "quadrant_station_counts": [
+   15,
+   16,
+   11,
+   8
+  ],
+  "max_quadrant_fraction": 0.32,
+  "existing_solver_qc_status": "passed",
+  "existing_solver_qc_flags": [],
+  "reference_consistency": {
+   "status": "consistent",
+   "local_vs_usgs_kagan_deg": 10.775,
+   "local_vs_public_cmt_kagan_deg": null,
+   "usgs_vs_public_cmt_kagan_deg": null,
+   "consistent_limit_deg": 25.0,
+   "borderline_limit_deg": 35.0
+  },
+  "blocking_reasons": [],
+  "warnings": [],
+  "recommendations": [],
+  "thresholds": {
+   "medium_min_stations": 12,
+   "medium_min_observations": 24,
+   "target_max_azimuth_gap_deg": 60.0,
+   "medium_max_azimuth_gap_deg": 90.0,
+   "medium_min_occupied_quadrants": 3,
+   "medium_max_quadrant_fraction": 0.6,
+   "high_min_stations": 20,
+   "high_min_observations": 40,
+   "high_max_azimuth_gap_deg": 60.0
+  }
+ },
+ "binding": {
+  "production_workspace": "<coseismic-agent-v6>/runs/20261129T095950Z_us7000srb1_modeA_v0p3/events/us7000srb1",
+  "evidence": "<coseismic-agent-v6>/runs/20261129T095950Z_us7000srb1_modeA_v0p3/events/us7000srb1/meta/mechanism.wphase.evidence.json",
+  "evidence_sha256": "3e97b15558389dcf56d9d2e12a5368fa2d8c1643e976fae1353a0cd980d18ac3",
+  "manifest": "<coseismic-agent-v6>/runs/20261129T095950Z_us7000srb1_modeA_v0p3/events/us7000srb1/mechanism/wphase/solver_runs/20261129T100116834390Z_4ade259e/manifest.json",
+  "manifest_sha256": "976ed5c57b8547ba39ce7f60df7b6744aeafcb64af24048a3d462ad80369d0cb",
+  "mechanism_sha256": "f0e8df029e84a15026d8f0a6db773edc3a5689c4064da2c857498be247574777",
+  "gate_sha256": "914c76b0644cd61929fbb965d3eef9a5e3321c8ee0bdc1bd8068d911421066ee",
+  "event_txt_sha256": "0dcfab8ee016042c94855c738e31c67a8c050f340b9e42a0ff505c72aac46e07",
+  "note": "Exact existing installed W-phase ZR production solve; production evidence remains authoritative. FF data newly acquired online. USGS reference descriptive only."
+ },
+ "ff_data": {
+  "acquisition_started_utc": "2026-12-05T09:43:50.777285+00:00",
+  "acquisition_finished_utc": "2026-12-05T09:50:09.721708+00:00",
+  "source_ledger": "pass",
+  "station_gate": {
+   "stations": 55,
+   "station_names": [
+    "ABPO",
+    "AFI",
+    "ANTO",
+    "ARTI",
+    "BILL",
+    "BJT",
+    "CAN",
+    "CASY",
+    "CCD",
+    "COCO",
+    "COLA",
+    "CRZF",
+    "DGAR",
+    "DZM",
+    "ERM",
+    "FOMA",
+    "FURI",
+    "HIA",
+    "HNR",
+    "INU",
+    "JZAX",
+    "KDAK",
+    "KEV",
+    "KIV",
+    "KMBO",
+    "LSA",
+    "LVZ",
+    "MA2",
+    "MDJ",
+    "MIDW",
+    "MSVF",
+    "NOUC",
+    "NWAO",
+    "PAF",
+    "PALK",
+    "PET",
+    "POHA",
+    "PPTF",
+    "RAO",
+    "RAR",
+    "RAYN",
+    "RER",
+    "SANVU",
+    "SBA",
+    "SNZO",
+    "TARA",
+    "TAU",
+    "TIXI",
+    "ULN",
+    "UOSS",
+    "VNDA",
+    "WAKE",
+    "XAN",
+    "XMAS",
+    "YAK"
+   ],
+   "by_type": {
+    "body": {
+     "stations": 50,
+     "traces": 81,
+     "source_file": "<project>/handoff/codex_event_campaign_20261205/runs/us7000srb1_claude/zr_20261205b/us7000srb1/ff/artifacts/project/tele_waves.json"
+    },
+    "surf": {
+     "stations": 54,
+     "traces": 81,
+     "source_file": "<project>/handoff/codex_event_campaign_20261205/runs/us7000srb1_claude/zr_20261205b/us7000srb1/ff/artifacts/project/surf_waves.json"
+    }
+   }
+  }
+ },
+ "origin_fix": "production meta/event.json origin truncated to 23:37:41; restored ComCat 23:37:41.970 for FF (A9)"
+}

@@ -1,0 +1,74 @@
+{
+  "schema": "us6000jlqa.bp_guards.v1",
+  "arrays": {
+    "NA": {
+      "source_run": "<project>/handoff/three_layer_rupture_campaign_20261202/remaining_actual_20261202/bp_stage/us6000jlqa/bp_noise/prepared/us6000jlqa/NA/imaging/full",
+      "stations": 211,
+      "station_distance_deg": [
+        66.83,
+        89.89
+      ],
+      "W46": {
+        "outside_40_90": 0,
+        "status": "pass"
+      },
+      "W37": {
+        "half_power_area_km2": 3604,
+        "sidelobe_beyond_60km": 0.238,
+        "status": "unresolved"
+      },
+      "W36": {
+        "statistic": "RMS(703-713 s)/RMS(pre-noise)",
+        "median": 0.98,
+        "max": 2.26,
+        "stations_ge2": 1,
+        "status": "pass"
+      },
+      "W40": {
+        "noise_max_statistic": 3.0090998021199313,
+        "frames_total": 481,
+        "frames_0_60s": 54,
+        "frames_0_60s_pass": 54,
+        "frames_0_60s_two_peaks": 28,
+        "frames_0_60s_edge": 0,
+        "status": "computed"
+      }
+    },
+    "AK": {
+      "source_run": "<coseismic-agent-v6>/runs/20261129T113929Z_us6000jlqa_modeA_v0p3/events/us6000jlqa/bp/artifacts/networks/AK",
+      "stations": 109,
+      "station_distance_deg": [
+        71.65,
+        85.52
+      ],
+      "W46": {
+        "outside_40_90": 0,
+        "status": "pass"
+      },
+      "W37": {
+        "half_power_area_km2": 8670,
+        "sidelobe_beyond_60km": 0.513,
+        "status": "unresolved"
+      },
+      "W36": {
+        "statistic": "RMS(103-113 s)/RMS(pre-noise)",
+        "median": 0.95,
+        "max": 1.81,
+        "stations_ge2": 0,
+        "status": "pass"
+      },
+      "W40": {
+        "noise_max_statistic": null,
+        "frames_total": 85,
+        "frames_0_60s": 56,
+        "frames_0_60s_pass": null,
+        "frames_0_60s_two_peaks": 9,
+        "frames_0_60s_edge": 0,
+        "status": "not_computable_no_same_operator_noise_run"
+      }
+    }
+  },
+  "code": "<project>/handoff/codex_event_campaign_20261205/runs/us6000jlqa_claude/implementation/bp_guards.py",
+  "W35": "ComCat: no M>=7.0 event within +-60 s / 200 km; Pazarcik (us6000jllz) 9 h earlier, its aftershock coda is the noise background",
+  "W44_W53": "hypocentre 7.4 km: pP/sP arrive ~2-4 s after P, inside the first 10 s window; no later depth-phase exclusion window applies"
+}

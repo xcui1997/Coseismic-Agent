@@ -1,0 +1,74 @@
+{
+ "array": "NA",
+ "n_pool": 541,
+ "n_40_90": 284,
+ "n_removed_outside_40_90": 257,
+ "n_selected_75km": 205,
+ "laea_centre_deg": [
+  42.551250915492965,
+  -114.30615000704226
+ ],
+ "distance_range_selected": [
+  40.13559803541212,
+  62.06997455669188
+ ],
+ "azimuth_range_selected": [
+  5.720403942508115,
+  335.9486417015269
+ ],
+ "W36_t7zc_firstP": {
+  "median": 0.956206157136835,
+  "p90": 1.238902769202759,
+  "max": 2.524844534048404,
+  "n_ge_2": 1,
+  "n": 203,
+  "stations_without_finite_noise": 2,
+  "verdict": "legal"
+ },
+ "W36_hypothetical_t7zp_P": {
+  "median": 69.89393511486809,
+  "min": 2.6513868431918097,
+  "n_ge_2": 203,
+  "n": 203,
+  "t7zp_P_minus_t7zc_P_s": [
+   29.434973315229897,
+   37.53646513520668,
+   39.87998811780203
+  ],
+  "verdict": "alignment_on_coda"
+ },
+ "W37": {
+  "half_power_area_km2": 1094.5078514543418,
+  "max_sidelobe_beyond_60km": 0.20189064507491172,
+  "status": "pass",
+  "recipe": "theoretical ARF at t7zc epicentre, 0.5-2 Hz (0.05 Hz steps) mean |beam|^2, 0.1 deg grid, connected >=0.5 region"
+ },
+ "W40": {
+  "noise_frames": "-75..-50 s frame time",
+  "noise_max": 1.8270402506459504e-05,
+  "event_max": 0.7711929082870483,
+  "frames_ge2": 126,
+  "frames": 126,
+  "frames_second_peak_ge_0p8": 43,
+  "edge_frames": 0
+ },
+ "grid": {
+  "lat": [
+   5.3713,
+   15.3713
+  ],
+  "lon": [
+   -73.5564,
+   -63.5564
+  ],
+  "step": 0.1
+ },
+ "times": [
+  -75.0,
+  120.0
+ ],
+ "operator": "archop.bp (frequency-domain Bartlett, 10 s Tukey 0.2, nfft 512, 0.5-2 Hz), cor=False",
+ "inputs": {},
+ "archop_sha256": "c9f0cd878ac00a9b2f7e1a3f398bf400f30c8b26ef71f3df588b91cbaf2a8459",
+ "seconds": 65.55156874656677
+}
