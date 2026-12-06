@@ -1,0 +1,701 @@
+{
+ "schema": "us6000tkt2_ngl_offsets_v1",
+ "declaration": "Claude 2026-12-06 G2, us6000tkt2 W52/W49/W60: coseismic offsets from NGL IGS20 daily tenv3 series for every station that the\nNGL steps file flags for us6000tkt2 (steps.txt and tenv3 retrieved 2026-12-06, see c_w52_ngl/RETRIEVED_UTC).\n\nDeclared before any comparison with a model:\n  * Origin 2026-08-14 21:58:21 UTC (MJD 61266.915); the 2026-08-14 daily solution is ~91 % pre-event and is excluded from both windows.\n  * Per component: linear trend + annual + semi-annual fitted to the 730 days before the event (>= 200 daily solutions required);\n    offset = median(residual, days +1..+10) - median(residual, days -30..-1). Days +1..+10 limit early postseismic and aftershock\n    contamination (an Mw 6.1 aftershock ~30 min after the mainshock is included; it cannot be separated with daily solutions).\n  * Empirical sigma (W60): the same statistic evaluated on every pre-event window position in the fitted year (10-day window vs\n    the preceding 30 days, residuals of the same fit); sigma = 1.4826 * MAD of those pseudo-offsets (not the formal tenv3 sigma).\n  * Equipment/antenna steps (steps.txt code 1) within [-40, +12] days -> station flagged and excluded.\n  * Declared secondary sensitivity (reported, not used for the primary comparison): post window days +1..+20 (helps stations with\n    gaps such as QMKP, whose primary window has only 3 days).\n  * Network common mode (W60/W64) is estimated only from stations whose predicted horizontal displacement is below the noise\n    (decided later from the FF predictions, in c_planes_test.py), never from stations inside the predicted field.\nOutput: c_w52_ngl/GNSS_OFFSETS.json",
+ "origin_mjd": 61266.91552083333,
+ "stations": {
+  "QMKP": {
+   "ngl_distance_km": 407.371,
+   "lat": -5.232518761,
+   "lon": 119.38345500499997,
+   "equipment_steps_near_event": [],
+   "n_fit": 595,
+   "n_pre": 30,
+   "n_post": 3,
+   "n_post20": 13,
+   "east": {
+    "offset_mm": null,
+    "offset_post20_mm": 2.706781551637505,
+    "sigma_emp_mm": 1.1349311173091223,
+    "n_pseudo": 290,
+    "daily_scatter_mm": 1.4609104726376243
+   },
+   "north": {
+    "offset_mm": null,
+    "offset_post20_mm": -11.700007831677794,
+    "sigma_emp_mm": 0.8247083116555586,
+    "n_pseudo": 290,
+    "daily_scatter_mm": 1.3236826081294566
+   },
+   "up": {
+    "offset_mm": null,
+    "offset_post20_mm": 4.5532237651073615,
+    "sigma_emp_mm": 3.3829951280992843,
+    "n_pseudo": 290,
+    "daily_scatter_mm": 5.299235603187249
+   },
+   "status": "secondary_window_only"
+  },
+  "CMAK": {
+   "ngl_distance_km": 415.222,
+   "lat": -5.134802501,
+   "lon": 119.40801583999996,
+   "equipment_steps_near_event": [],
+   "n_fit": 690,
+   "n_pre": 30,
+   "n_post": 10,
+   "n_post20": 20,
+   "east": {
+    "offset_mm": 5.7520461840567805,
+    "offset_post20_mm": 5.1572307173728404,
+    "sigma_emp_mm": 2.1074215933998177,
+    "n_pseudo": 325,
+    "daily_scatter_mm": 5.1924096693023785
+   },
+   "north": {
+    "offset_mm": -10.752077912911773,
+    "offset_post20_mm": -12.144404405262321,
+    "sigma_emp_mm": 2.713752372935414,
+    "n_pseudo": 325,
+    "daily_scatter_mm": 4.400008521135896
+   },
+   "up": {
+    "offset_mm": -5.611197438888382,
+    "offset_post20_mm": -4.188433896210597,
+    "sigma_emp_mm": 10.450404312566528,
+    "n_pseudo": 325,
+    "daily_scatter_mm": 19.297323856766603
+   },
+   "status": "ok"
+  },
+  "AMBN": {
+   "ngl_distance_km": 915.458,
+   "lat": -3.695562043,
+   "lon": 128.18489518800004,
+   "equipment_steps_near_event": [],
+   "n_fit": 696,
+   "n_pre": 24,
+   "n_post": 5,
+   "n_post20": 15,
+   "east": {
+    "offset_mm": 0.6123960972672648,
+    "offset_post20_mm": 0.3423689252031181,
+    "sigma_emp_mm": 1.0811882134597908,
+    "n_pseudo": 325,
+    "daily_scatter_mm": 1.9441854004013064
+   },
+   "north": {
+    "offset_mm": -0.2693175047170371,
+    "offset_post20_mm": -0.32899455982260406,
+    "sigma_emp_mm": 1.3059819725691342,
+    "n_pseudo": 325,
+    "daily_scatter_mm": 2.0676885383902115
+   },
+   "up": {
+    "offset_mm": -3.0837724023626834,
+    "offset_post20_mm": 0.7304021358720547,
+    "sigma_emp_mm": 4.506573857737481,
+    "n_pseudo": 325,
+    "daily_scatter_mm": 7.81651660257611
+   },
+   "status": "ok"
+  },
+  "OAPT": {
+   "ngl_distance_km": 925.6,
+   "lat": -16.516411592,
+   "lon": 122.92209016800001,
+   "equipment_steps_near_event": [],
+   "n_fit": 484,
+   "n_pre": 30,
+   "n_post": 10,
+   "n_post20": 20,
+   "east": {
+    "offset_mm": -0.09300268197875994,
+    "offset_post20_mm": -0.06368756794472574,
+    "sigma_emp_mm": 0.5514902760889299,
+    "n_pseudo": 144,
+    "daily_scatter_mm": 1.1284841476798193
+   },
+   "north": {
+    "offset_mm": 2.7963502798229456,
+    "offset_post20_mm": 2.8445235220715404,
+    "sigma_emp_mm": 0.623361413902603,
+    "n_pseudo": 144,
+    "daily_scatter_mm": 1.0420244345907121
+   },
+   "up": {
+    "offset_mm": -3.207547986562531,
+    "offset_post20_mm": -0.04995583403655246,
+    "sigma_emp_mm": 1.7051633412542515,
+    "n_pseudo": 144,
+    "daily_scatter_mm": 3.8863237181296952
+   },
+   "status": "ok"
+  },
+  "CSBY": {
+   "ngl_distance_km": 956.056,
+   "lat": -7.334334734,
+   "lon": 112.72436553099999,
+   "equipment_steps_near_event": [],
+   "n_fit": 724,
+   "n_pre": 30,
+   "n_post": 10,
+   "n_post20": 20,
+   "east": {
+    "offset_mm": -0.05160236605661339,
+    "offset_post20_mm": -0.03431702452871832,
+    "sigma_emp_mm": 0.6263020558533298,
+    "n_pseudo": 325,
+    "daily_scatter_mm": 1.600371329262134
+   },
+   "north": {
+    "offset_mm": 0.6489484221674502,
+    "offset_post20_mm": 0.01609342871233821,
+    "sigma_emp_mm": 0.8250270989723503,
+    "n_pseudo": 325,
+    "daily_scatter_mm": 1.6640825658570975
+   },
+   "up": {
+    "offset_mm": -3.487713255935887,
+    "offset_post20_mm": -2.8926693731996522,
+    "sigma_emp_mm": 4.104569082623259,
+    "n_pseudo": 325,
+    "daily_scatter_mm": 6.949951346261016
+   },
+   "status": "ok"
+  },
+  "GBRV": {
+   "ngl_distance_km": 1055.432,
+   "lat": -16.420164782,
+   "lon": 126.44140901399999,
+   "equipment_steps_near_event": [],
+   "n_fit": 601,
+   "n_pre": 24,
+   "n_post": 10,
+   "n_post20": 20,
+   "east": {
+    "offset_mm": 0.22209345752344234,
+    "offset_post20_mm": -0.12851717156081577,
+    "sigma_emp_mm": 0.6807100542599073,
+    "n_pseudo": 305,
+    "daily_scatter_mm": 1.2178801496929734
+   },
+   "north": {
+    "offset_mm": 1.7514871433377266,
+    "offset_post20_mm": 1.3771118829026818,
+    "sigma_emp_mm": 1.0667422745609656,
+    "n_pseudo": 305,
+    "daily_scatter_mm": 1.4160059695132077
+   },
+   "up": {
+    "offset_mm": -3.0548590631838124,
+    "offset_post20_mm": -1.4095865597596458,
+    "sigma_emp_mm": 2.708462531883276,
+    "n_pseudo": 305,
+    "daily_scatter_mm": 3.8149355535541414
+   },
+   "status": "ok"
+  },
+  "BRO1": {
+   "ngl_distance_km": 1079.107,
+   "lat": -18.003972865,
+   "lon": 122.209086851,
+   "equipment_steps_near_event": [],
+   "n_fit": 696,
+   "n_pre": 29,
+   "n_post": 10,
+   "n_post20": 20,
+   "east": {
+    "offset_mm": 0.005209990376897622,
+    "offset_post20_mm": -0.22538689682960467,
+    "sigma_emp_mm": 0.7145144368592923,
+    "n_pseudo": 315,
+    "daily_scatter_mm": 1.0528151572468232
+   },
+   "north": {
+    "offset_mm": 2.2685363655909896,
+    "offset_post20_mm": 2.2621091920882463,
+    "sigma_emp_mm": 0.6565349709475413,
+    "n_pseudo": 315,
+    "daily_scatter_mm": 0.8831977585097774
+   },
+   "up": {
+    "offset_mm": -1.7062267929439656,
+    "offset_post20_mm": 0.04234545284376168,
+    "sigma_emp_mm": 2.7234245462263367,
+    "n_pseudo": 315,
+    "daily_scatter_mm": 3.366779973335631
+   },
+   "status": "ok"
+  },
+  "TIWI": {
+   "ngl_distance_km": 1079.687,
+   "lat": -11.775390011,
+   "lon": 130.56831567200004,
+   "equipment_steps_near_event": [],
+   "n_fit": 690,
+   "n_pre": 11,
+   "n_post": 10,
+   "n_post20": 20,
+   "east": {
+    "offset_mm": 1.4299490485427668,
+    "offset_post20_mm": 0.37652494233952893,
+    "sigma_emp_mm": 0.9091708250568672,
+    "n_pseudo": 306,
+    "daily_scatter_mm": 2.125801924596362
+   },
+   "north": {
+    "offset_mm": 1.468986039981246,
+    "offset_post20_mm": 1.307639293372631,
+    "sigma_emp_mm": 1.0260204310412517,
+    "n_pseudo": 306,
+    "daily_scatter_mm": 3.5264435936696827
+   },
+   "up": {
+    "offset_mm": 2.236788288058733,
+    "offset_post20_mm": 0.4362601333269822,
+    "sigma_emp_mm": 5.643031412042883,
+    "n_pseudo": 306,
+    "daily_scatter_mm": 7.198522041877973
+   },
+   "status": "ok"
+  },
+  "MDRH": {
+   "ngl_distance_km": 1124.542,
+   "lat": -12.447148165,
+   "lon": 130.74108073599996,
+   "equipment_steps_near_event": [],
+   "n_fit": 468,
+   "n_pre": 0,
+   "n_post": 0,
+   "n_post20": 0,
+   "status": "insufficient_data"
+  },
+  "LKYA": {
+   "ngl_distance_km": 1133.264,
+   "lat": -12.455466366,
+   "lon": 130.82472885200002,
+   "equipment_steps_near_event": [],
+   "n_fit": 683,
+   "n_pre": 30,
+   "n_post": 10,
+   "n_post20": 20,
+   "east": {
+    "offset_mm": 1.1541767748894927,
+    "offset_post20_mm": 0.8845412151003984,
+    "sigma_emp_mm": 0.6652197213427826,
+    "n_pseudo": 325,
+    "daily_scatter_mm": 1.2647757258047023
+   },
+   "north": {
+    "offset_mm": 1.1547052999958396,
+    "offset_post20_mm": 1.101343659684062,
+    "sigma_emp_mm": 0.5773448875872418,
+    "n_pseudo": 325,
+    "daily_scatter_mm": 1.1518353600986302
+   },
+   "up": {
+    "offset_mm": 0.28803687563794256,
+    "offset_post20_mm": 1.819359703475243,
+    "sigma_emp_mm": 3.2557054934653133,
+    "n_pseudo": 325,
+    "daily_scatter_mm": 4.796935794791429
+   },
+   "status": "ok"
+  },
+  "DARH": {
+   "ngl_distance_km": 1134.724,
+   "lat": -12.355916884,
+   "lon": 130.88173253499997,
+   "equipment_steps_near_event": [],
+   "n_fit": 581,
+   "n_pre": 30,
+   "n_post": 10,
+   "n_post20": 20,
+   "east": {
+    "offset_mm": 0.3945982227833156,
+    "offset_post20_mm": -0.00021821858808834804,
+    "sigma_emp_mm": 0.7948792450466499,
+    "n_pseudo": 301,
+    "daily_scatter_mm": 1.1885160745198846
+   },
+   "north": {
+    "offset_mm": 1.7411434091627598,
+    "offset_post20_mm": 1.2710819719359279,
+    "sigma_emp_mm": 0.5287233493756504,
+    "n_pseudo": 301,
+    "daily_scatter_mm": 1.2588091302663087
+   },
+   "up": {
+    "offset_mm": 0.5136807431540547,
+    "offset_post20_mm": 3.766275475769021,
+    "sigma_emp_mm": 3.4810866792170727,
+    "n_pseudo": 301,
+    "daily_scatter_mm": 4.27421605377456
+   },
+   "status": "ok"
+  },
+  "QDRP": {
+   "ngl_distance_km": 1137.948,
+   "lat": -12.429209854,
+   "lon": 130.88281745899997,
+   "equipment_steps_near_event": [],
+   "n_fit": 724,
+   "n_pre": 30,
+   "n_post": 3,
+   "n_post20": 13,
+   "east": {
+    "offset_mm": null,
+    "offset_post20_mm": 0.33217272698493616,
+    "sigma_emp_mm": 0.773757266537882,
+    "n_pseudo": 325,
+    "daily_scatter_mm": 1.361272578401372
+   },
+   "north": {
+    "offset_mm": null,
+    "offset_post20_mm": 0.6422558799386024,
+    "sigma_emp_mm": 0.6265088992891833,
+    "n_pseudo": 325,
+    "daily_scatter_mm": 1.1564825439127162
+   },
+   "up": {
+    "offset_mm": null,
+    "offset_post20_mm": 2.0206586617561584,
+    "sigma_emp_mm": 2.512499900336938,
+    "n_pseudo": 325,
+    "daily_scatter_mm": 4.405959387950124
+   },
+   "status": "secondary_window_only"
+  },
+  "DWNI": {
+   "ngl_distance_km": 1145.88,
+   "lat": -12.443302478,
+   "lon": 130.955936872,
+   "equipment_steps_near_event": [],
+   "n_fit": 673,
+   "n_pre": 30,
+   "n_post": 10,
+   "n_post20": 20,
+   "east": {
+    "offset_mm": 1.9556506122171413,
+    "offset_post20_mm": 0.9340387109659787,
+    "sigma_emp_mm": 2.278146039838202,
+    "n_pseudo": 278,
+    "daily_scatter_mm": 4.183560159725493
+   },
+   "north": {
+    "offset_mm": -0.13264245353639126,
+    "offset_post20_mm": -0.38694438990205526,
+    "sigma_emp_mm": 1.0999957441817967,
+    "n_pseudo": 278,
+    "daily_scatter_mm": 2.680917797097936
+   },
+   "up": {
+    "offset_mm": 4.0081417490682725,
+    "offset_post20_mm": 3.410743096878832,
+    "sigma_emp_mm": 7.363348716447779,
+    "n_pseudo": 278,
+    "daily_scatter_mm": 13.995071169572192
+   },
+   "status": "ok"
+  },
+  "KUNU": {
+   "ngl_distance_km": 1147.268,
+   "lat": -15.676961747,
+   "lon": 128.762623721,
+   "equipment_steps_near_event": [],
+   "n_fit": 627,
+   "n_pre": 30,
+   "n_post": 10,
+   "n_post20": 20,
+   "east": {
+    "offset_mm": -0.6669758620319044,
+    "offset_post20_mm": -1.0249963477235724,
+    "sigma_emp_mm": 0.911131447252228,
+    "n_pseudo": 315,
+    "daily_scatter_mm": 1.2315748491602787
+   },
+   "north": {
+    "offset_mm": 2.1241423673927784,
+    "offset_post20_mm": 1.414815429598093,
+    "sigma_emp_mm": 0.66509873396717,
+    "n_pseudo": 315,
+    "daily_scatter_mm": 1.3619301822502166
+   },
+   "up": {
+    "offset_mm": -0.9392522819950955,
+    "offset_post20_mm": 1.3469381672379654,
+    "sigma_emp_mm": 2.4380649900284195,
+    "n_pseudo": 315,
+    "daily_scatter_mm": 3.5554404984123065
+   },
+   "status": "ok"
+  },
+  "PLMC": {
+   "ngl_distance_km": 1149.99,
+   "lat": -12.478216809,
+   "lon": 130.98205104800002,
+   "equipment_steps_near_event": [],
+   "n_fit": 724,
+   "n_pre": 30,
+   "n_post": 10,
+   "n_post20": 20,
+   "east": {
+    "offset_mm": 0.8372257786959381,
+    "offset_post20_mm": 0.5077183212733871,
+    "sigma_emp_mm": 0.7450820897774292,
+    "n_pseudo": 325,
+    "daily_scatter_mm": 1.2854094051553828
+   },
+   "north": {
+    "offset_mm": 1.9483166979625821,
+    "offset_post20_mm": 0.9898318676277995,
+    "sigma_emp_mm": 0.8072633790783583,
+    "n_pseudo": 325,
+    "daily_scatter_mm": 1.2374890418490394
+   },
+   "up": {
+    "offset_mm": 0.09284271001774869,
+    "offset_post20_mm": 1.657225348346003,
+    "sigma_emp_mm": 2.6389735920704904,
+    "n_pseudo": 325,
+    "daily_scatter_mm": 4.677008004071667
+   },
+   "status": "ok"
+  },
+  "HWSP": {
+   "ngl_distance_km": 1161.404,
+   "lat": -12.509905623,
+   "lon": 131.08242691700002,
+   "equipment_steps_near_event": [],
+   "n_fit": 524,
+   "n_pre": 29,
+   "n_post": 8,
+   "n_post20": 18,
+   "east": {
+    "offset_mm": 0.9646073575595437,
+    "offset_post20_mm": 0.9646073575595437,
+    "sigma_emp_mm": 1.1128023917376026,
+    "n_pseudo": 268,
+    "daily_scatter_mm": 1.682502764346077
+   },
+   "north": {
+    "offset_mm": 1.4429136645048857,
+    "offset_post20_mm": 0.4336838610470295,
+    "sigma_emp_mm": 0.9679494464769959,
+    "n_pseudo": 268,
+    "daily_scatter_mm": 1.801621084031649
+   },
+   "up": {
+    "offset_mm": -3.2747940242714435,
+    "offset_post20_mm": -2.0354805496580752,
+    "sigma_emp_mm": 4.090442719728131,
+    "n_pseudo": 268,
+    "daily_scatter_mm": 6.993011819311435
+   },
+   "status": "ok"
+  },
+  "BEGS": {
+   "ngl_distance_km": 1163.88,
+   "lat": -12.795615029,
+   "lon": 130.98034486699999,
+   "equipment_steps_near_event": [],
+   "n_fit": 492,
+   "n_pre": 16,
+   "n_post": 8,
+   "n_post20": 18,
+   "east": {
+    "offset_mm": 0.40230260697171616,
+    "offset_post20_mm": -0.06390588168869726,
+    "sigma_emp_mm": 1.1671506607558966,
+    "n_pseudo": 255,
+    "daily_scatter_mm": 2.211891559288733
+   },
+   "north": {
+    "offset_mm": 1.139831612817943,
+    "offset_post20_mm": 0.3771781921386719,
+    "sigma_emp_mm": 1.1370548129081726,
+    "n_pseudo": 255,
+    "daily_scatter_mm": 2.512373026879504
+   },
+   "up": {
+    "offset_mm": 1.0603513492029037,
+    "offset_post20_mm": 2.7928010272759707,
+    "sigma_emp_mm": 5.281552277959775,
+    "n_pseudo": 255,
+    "daily_scatter_mm": 5.91834001622002
+   },
+   "status": "ok"
+  },
+  "DARW": {
+   "ngl_distance_km": 1181.143,
+   "lat": -12.843705899,
+   "lon": 131.132738705,
+   "equipment_steps_near_event": [],
+   "n_fit": 721,
+   "n_pre": 30,
+   "n_post": 10,
+   "n_post20": 20,
+   "east": {
+    "offset_mm": 0.1776358769802755,
+    "offset_post20_mm": 0.21807087023262284,
+    "sigma_emp_mm": 0.9951764511886267,
+    "n_pseudo": 325,
+    "daily_scatter_mm": 1.637606711918579
+   },
+   "north": {
+    "offset_mm": 0.8934724610298872,
+    "offset_post20_mm": 0.8934724610298872,
+    "sigma_emp_mm": 0.8849237320711836,
+    "n_pseudo": 325,
+    "daily_scatter_mm": 1.4745799890719353
+   },
+   "up": {
+    "offset_mm": 2.6167237916823183,
+    "offset_post20_mm": 2.6167237916823183,
+    "sigma_emp_mm": 2.838537776134815,
+    "n_pseudo": 325,
+    "daily_scatter_mm": 6.751411832642637
+   },
+   "status": "ok"
+  },
+  "LOON": {
+   "ngl_distance_km": 1182.485,
+   "lat": -12.573050043,
+   "lon": 131.26587269200002,
+   "equipment_steps_near_event": [],
+   "n_fit": 682,
+   "n_pre": 29,
+   "n_post": 9,
+   "n_post20": 19,
+   "east": {
+    "offset_mm": 1.1601892279031745,
+    "offset_post20_mm": 0.8454589269604185,
+    "sigma_emp_mm": 0.7904101102380081,
+    "n_pseudo": 325,
+    "daily_scatter_mm": 1.352549137375945
+   },
+   "north": {
+    "offset_mm": 1.549652311950922,
+    "offset_post20_mm": 0.8409013971686363,
+    "sigma_emp_mm": 0.7766011135652661,
+    "n_pseudo": 325,
+    "daily_scatter_mm": 1.1233838941203431
+   },
+   "up": {
+    "offset_mm": 1.5812409467628186,
+    "offset_post20_mm": 1.852192062216318,
+    "sigma_emp_mm": 2.9736539880708093,
+    "n_pseudo": 325,
+    "daily_scatter_mm": 4.8673791797168375
+   },
+   "status": "ok"
+  },
+  "FROY": {
+   "ngl_distance_km": 1190.397,
+   "lat": -18.125955752,
+   "lon": 125.80045159400004,
+   "equipment_steps_near_event": [],
+   "n_fit": 356,
+   "n_pre": 30,
+   "n_post": 10,
+   "n_post20": 20,
+   "east": {
+    "offset_mm": -0.02403335313871935,
+    "offset_post20_mm": -0.14505956974986134,
+    "sigma_emp_mm": 0.8331381558977569,
+    "n_pseudo": 239,
+    "daily_scatter_mm": 1.154834395862359
+   },
+   "north": {
+    "offset_mm": 2.0136251114308834,
+    "offset_post20_mm": 1.5271524898707867,
+    "sigma_emp_mm": 1.06938197852578,
+    "n_pseudo": 239,
+    "daily_scatter_mm": 1.1867851165356114
+   },
+   "up": {
+    "offset_mm": -3.6714314774570767,
+    "offset_post20_mm": -0.7534455296678289,
+    "sigma_emp_mm": 2.801785078155285,
+    "n_pseudo": 239,
+    "daily_scatter_mm": 4.07559026418524
+   },
+   "status": "ok"
+  },
+  "JOG2": {
+   "ngl_distance_km": 1209.656,
+   "lat": -7.763813694,
+   "lon": 110.37246160699999,
+   "equipment_steps_near_event": [],
+   "n_fit": 727,
+   "n_pre": 28,
+   "n_post": 10,
+   "n_post20": 20,
+   "east": {
+    "offset_mm": -0.39187451852740196,
+    "offset_post20_mm": -0.3229001254112518,
+    "sigma_emp_mm": 0.946235143338572,
+    "n_pseudo": 325,
+    "daily_scatter_mm": 1.5717665634582771
+   },
+   "north": {
+    "offset_mm": 0.3698048531077802,
+    "offset_post20_mm": 0.018152582924813032,
+    "sigma_emp_mm": 0.721885766799096,
+    "n_pseudo": 325,
+    "daily_scatter_mm": 1.3583667372353374
+   },
+   "up": {
+    "offset_mm": -2.085294759893941,
+    "offset_post20_mm": -1.4371726526150042,
+    "sigma_emp_mm": 2.0331220843161018,
+    "n_pseudo": 325,
+    "daily_scatter_mm": 4.86164577730176
+   },
+   "status": "ok"
+  },
+  "DODA": {
+   "ngl_distance_km": 1235.398,
+   "lat": -13.834576662,
+   "lon": 131.186827961,
+   "equipment_steps_near_event": [],
+   "n_fit": 425,
+   "n_pre": 5,
+   "n_post": 10,
+   "n_post20": 20,
+   "status": "insufficient_data"
+  },
+  "WLAL": {
+   "ngl_distance_km": 1274.618,
+   "lat": -19.778607653,
+   "lon": 120.64349735500002,
+   "equipment_steps_near_event": [],
+   "n_fit": 725,
+   "n_pre": 29,
+   "n_post": 10,
+   "n_post20": 20,
+   "east": {
+    "offset_mm": 0.15499839219046407,
+    "offset_post20_mm": -0.1560864875500556,
+    "sigma_emp_mm": 0.5435406045178751,
+    "n_pseudo": 325,
+    "daily_scatter_mm": 0.982195772488194
+   },
+   "north": {
+    "offset_mm": 2.1661114878952503,
+    "offset_post20_mm": 2.0456346683204174,
+    "sigma_emp_mm": 0.5324262530542909,
+    "n_pseudo": 325,
+    "daily_scatter_mm": 1.0139977307058872
+   },
+   "up": {
+    "offset_mm": -0.2899065034114301,
+    "offset_post20_mm": -0.058909614160995716,
+    "sigma_emp_mm": 1.8843657914220016,
+    "n_pseudo": 325,
+    "daily_scatter_mm": 3.1701411812437863
+   },
+   "status": "ok"
+  }
+ }
+}

@@ -392,8 +392,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "为何远场 FF 把 15–16 m 的滑动集中在 ±20 km 内，而测绘显示 130–175 km 破裂、错距 ≤ 8.7 m？"
       },
       "finding": {
-        "en": "Our NP1 peak slip is 15.5 m in row 2 (1.5–10 km depth) within ±20 km of the hypocentre; end columns hold ≤ 2% of the moment. Adding 34 GNSS sites does not spread the slip, and EKZ1 (4.4 m at 7 km) is under-predicted (−295 vs −441 cm east).",
-        "zh": "本项目 NP1 峰值滑动 15.5 m，位于第 2 行（1.5–10 km 深），在震源 ±20 km 内；端列只占 ≤ 2% 的矩。加入 34 个 GNSS 站后滑动没有展开，EKZ1（7 km 处 4.4 m）被低估（东向 −295 对 −441 cm）。"
+        "en": "Our NP1 peak slip is 15.5 m in row 2 (1.5–10 km depth) within ±20 km of the hypocentre; end columns hold ≤ 2% of the moment. Adding 34 GNSS sites does not spread the slip, and EKZ1 (4.4 m at 7 km) is under-predicted (−295 vs −441 cm east). 2026-12-06 W58 runs (patched GF): low smoothing and a 212 km grid keep the ≥ half-peak slip within 24–33 km, while a synthetic 140 km source is recovered 80–95 km long, so the data, not the regularisation, favour the compact image (B1); H1 in its regularisation form is not supported.",
+        "zh": "本项目 NP1 峰值滑动 15.5 m，位于第 2 行（1.5–10 km 深），在震源 ±20 km 内；端列只占 ≤ 2% 的矩。加入 34 个 GNSS 站后滑动没有展开，EKZ1（7 km 处 4.4 m）被低估（东向 −295 对 −441 cm）。2026-12-06 的 W58 运行（修复后 GF）：低平滑与 212 km 网格使 ≥ 半峰值滑动仍在 24–33 km 内，而合成的 140 km 源被恢复为 80–95 km 长，因此偏好紧凑图像的是资料而非正则化（见 B1）；正则化形式的 H1 不受支持。"
       },
       "approach": {
         "en": "Joint inversion with EKZ1 and the near-fault strong-motion statics; multi-segment geometry from the mapped trace (Çardak + Doğanşehir); smoothing and slip-bound sensitivity; compare moment budget with off-fault damage estimates.",
@@ -404,8 +404,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "H1：远场分辨率加单一平直面，用幅值换取长度。H2：弯曲迹线与向 Doğanşehir 的分叉无法用单一平面拟合。H3：部分矩位于断层外或深部，在地表错距中不可见。"
       },
       "test": {
-        "en": "Multi-segment FF with the near-fault GNSS; not yet run.",
-        "zh": "含近断层 GNSS 的多段 FF；尚未运行。"
+        "en": "Smoothing / long-grid sensitivity and synthetic recovery done 2026-12-06 (compact favoured by the far field); multi-segment FF with the near-fault GNSS not yet run.",
+        "zh": "平滑/长网格敏感性与合成恢复已于 2026-12-06 完成（远场偏好紧凑）；含近断层 GNSS 的多段 FF 尚未运行。"
       },
       "preSources": [
         "dumanemre2013",

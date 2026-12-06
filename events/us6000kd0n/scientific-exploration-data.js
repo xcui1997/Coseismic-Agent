@@ -158,8 +158,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "2023 年外隆起地震破裂的是哪个节面、倾角多大？"
       },
       "finding": {
-        "en": "Far-field preference only: objective margin 5.4% for NP1 (96/54, south-dipping; 4.6% at 6.0 km/s), while misfit differs by 4.7% and body-wave CC favours NP2 (258/38). Plane unresolved: post-event studies split (Robert 2025 south-dipping vs GCMT/tsunami north-dipping) and there is no C. Both put slip at the hypocentre plus a patch 45–65 km ESE.",
-        "zh": "仅为远场偏好：目标函数差距 5.4% 偏向 NP1（96/54，南倾；6.0 km/s 为 4.6%），波形误差仅差 4.7%，体波互相关偏向 NP2（258/38）。断层面未分辨：震后研究分歧（Robert 2025 南倾，GCMT/海啸研究北倾），且无 C。两者都把滑动置于震源处及东南东 45–65 km 的块体。"
+        "en": "Far-field preference only: patched-GF objective margin 5.1% for NP1 (96/54, south-dipping; 4.6% at 6.0 km/s; old GF 5.4%); misfit (5.7%) also favours NP1, body-wave CC is split (P NP2 258/38, SH NP1). Plane unresolved: post-event studies split (Robert 2025 south-dipping vs GCMT/tsunami north-dipping) and there is no C. Both put slip at the hypocentre plus a patch 45–65 km ESE.",
+        "zh": "仅为远场偏好：修正 GF 下目标函数差距 5.1% 偏向 NP1（96/54，南倾；6.0 km/s 为 4.6%；旧 GF 为 5.4%）；波形误差（5.7%）也偏向 NP1，体波互相关不一致（P 偏 NP2 258/38，SH 偏 NP1）。断层面未分辨：震后研究分歧（Robert 2025 南倾，GCMT/海啸研究北倾），且无 C。两者都把滑动置于震源处及东南东 45–65 km 的块体。"
       },
       "approach": {
         "en": "Run a dip scan (30–55°) on both planes with physical-station held-out scoring, and forward-model tsunami arrivals at the DARTs for each FF; compare with the USGS 105/66 geometry.",
@@ -425,8 +425,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "新问题（来自后续文章）：二维 SWOT 海啸波场与 DART 记录能否在远震拟合几乎相同的模型之间作出选择？"
       },
       "finding": {
-        "en": "Our NP1 and NP2 baselines differ by 5.4% in objective and 4.7% in misfit yet imply opposite dip directions, i.e. different seafloor subsidence patterns; the 6.0 km/s variants differ by only 4.6% in objective (far field unresolved at that speed).",
-        "zh": "本项目 NP1 与 NP2 基线的目标函数相差 5.4%、波形误差相差 4.7%，但倾向相反，意味着不同的海底沉降分布；6.0 km/s 变体目标函数仅差 4.6%（该速度下远场未分辨）。"
+        "en": "Our NP1 and NP2 baselines (patched GF) differ by 5.1% in objective and 5.7% in misfit yet imply opposite dip directions, i.e. different seafloor subsidence patterns; the 6.0 km/s variants differ by only 4.6% in objective (far field unresolved at that speed).",
+        "zh": "本项目 NP1 与 NP2 基线（修正 GF）的目标函数相差 5.1%、波形误差相差 5.7%，但倾向相反，意味着不同的海底沉降分布；6.0 km/s 变体目标函数仅差 4.6%（该速度下远场未分辨）。"
       },
       "approach": {
         "en": "Forward-model seafloor deformation and tsunami from each FF model (both planes, both speeds) and score them against DARTs, tide gauges and the SWOT swath, treated as an independent hold-out.",

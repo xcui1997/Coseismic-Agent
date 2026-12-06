@@ -132,8 +132,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "主震破裂的是浅倾北倾俯冲界面，还是陡倾南倾构造？"
       },
       "finding": {
-        "en": "Our far-field baseline gives a far-field preference for NP2: NP1 (73°) and NP2 (19°) objectives differ by 5.79% (misfit 6.83%), above the 5% R1 line; page plane unresolved pending W47/W62. Production and research W-phase both give a ~19–20° plane striking 274–283°.",
-        "zh": "本项目远场基线给出远场偏好 NP2：NP1（73°）与 NP2（19°）目标函数相差 5.79%（misfit 6.83%），高于 R1 的 5% 线；页面节面待 W47/W62，未分辨。生产与研究 W-phase 都给出走向 274–283°、倾角约 19–20° 的节面。"
+        "en": "With the patched green_tele (2026-12-06) the far field cannot tell: NP1 (73°) and NP2 (19°) objectives differ by 3.18% (6.0 km/s 3.64%, GCMT geometry 1.18%), below 5% (R1). The published old-GF 5.79% did not survive the SH fix. NP2 is lower in every pair (W62 same sign); with Slab2 and the literature this gives a B-layer conditional NP2 preference. Production and research W-phase both give a ~19–20° plane striking 274–283°.",
+        "zh": "使用修补版 green_tele（2026-12-06）后远场无法区分：NP1（73°）与 NP2（19°）目标函数相差 3.18%（6.0 km/s 为 3.64%，GCMT 几何 1.18%），低于 5%（R1）。已发布的旧格林函数 5.79% 在 SH 修复后不成立。各组 NP2 均更低（W62 同号），结合 Slab2 与文献，B 层条件性偏好 NP2。生产与研究 W-phase 都给出走向 274–283°、倾角约 19–20° 的节面。"
       },
       "approach": {
         "en": "Score both planes with plane-sensitive data under identical inputs: depth phases (pP, pwP), finite-source surface-wave radiation, tsunami polarity and arrival times at New Caledonia/Vanuatu gauges.",

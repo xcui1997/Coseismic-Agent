@@ -214,20 +214,20 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "2026 年破裂是紧凑的，还是向南延伸约 100 km 至 Sangihe 交汇区？"
       },
       "finding": {
-        "en": "Our FF main pulse is compact (ends at 18–20 s, slip within about 50 km of the hypocentre) with a low-rate tail to 65–71 s; BP gives no direction: the EU NNW and noise-only AU SSE (100–200 km) tracks lie after the pP cutoff (≈10–11 s), without PSF, and disagree (W54/W57).",
-        "zh": "本项目 FF 主脉冲紧凑（18–20 秒结束，滑动在震源约 50 km 内），低矩率尾延续至 65–71 秒；BP 不给方向：EU 的 NNW 与只过噪声门的 AU 的 SSE（100–200 km）轨迹都在 pP 截止（约 10–11 秒）之后，无 PSF，且互不一致（W54/W57）。"
+        "en": "Our FF main pulse is compact (ends at 18–20 s, slip within about 50 km), but a synthetic test shows a 130 km rupture would also be recovered as about 60 km, so the FF cannot answer this; the main-pulse duration only weakly favours compact; BP gives no direction: the EU NNW and noise-only AU SSE (100–200 km) tracks lie after the pP cutoff (≈10–11 s), without PSF, and disagree (W54/W57).",
+        "zh": "本项目 FF 主脉冲紧凑（18–20 秒结束，滑动约 50 km 内），但合成检验显示 130 km 破裂也会被恢复为约 60 km，FF 无法回答此问题；主脉冲持续时间只弱偏向紧凑；BP 不给方向：EU 的 NNW 与只过噪声门的 AU 的 SSE（100–200 km）轨迹都在 pP 截止（约 10–11 秒）之后，无 PSF，且互不一致（W54/W57）。"
       },
       "approach": {
-        "en": "Test the southern AU track against array response, depth phases and aftershock timing; run an expanded southern FF grid as a candidate.",
-        "zh": "用阵列响应、深度震相和余震时间检验 AU 南向轨迹；以扩展的南向 FF 网格作为候选运行。"
+        "en": "Test the southern AU track against array response, depth phases and aftershock timing; teleseismic FF alone cannot resolve length (6 December synthetic test), so length needs near-field or aftershock evidence.",
+        "zh": "用阵列响应、深度震相和余震时间检验 AU 南向轨迹；远场 FF 单独无法分辨长度（12 月 6 日合成检验），长度需近场或余震证据。"
       },
       "hypotheses": {
         "en": "Real southward rupture growth after the main pulse; early large aftershocks; or AU artefacts from depth phases (pP/sP at 57 km depth) and coda.",
         "zh": "主脉冲后真实的向南扩展；早期大余震；或深度震相（57 km 深的 pP/sP）与尾波造成的 AU 假象。"
       },
       "test": {
-        "en": "Image with a depth-phase-aware stack and compare an expanded-grid FF on held-out stations; evaluate only after BP passes both gates. Proposed, not run.",
-        "zh": "用考虑深度震相的叠加成像，并在留出台站上比较扩网 FF；只在 BP 通过双门后评价。已提出，尚未运行。"
+        "en": "Image with a depth-phase-aware stack and compare an expanded-grid FF on held-out stations; evaluate only after BP passes both gates. The FF low-smoothing and synthetic recovery parts were run on 6 December (B1); the BP part is proposed, not run.",
+        "zh": "用考虑深度震相的叠加成像，并在留出台站上比较扩网 FF；只在 BP 通过双门后评价。FF 低平滑与合成恢复部分已于 12 月 6 日运行（B1）；BP 部分已提出，尚未运行。"
       },
       "preSources": [
         "stewart",

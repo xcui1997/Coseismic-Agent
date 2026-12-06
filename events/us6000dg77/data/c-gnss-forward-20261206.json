@@ -1,0 +1,380 @@
+{
+ "design": "Claude 2026-12-06 us6000dg77, C layer W56/W49: forward-predict the three nearest NGL daily stations (MRTG 423 km, YATE 494 km,\nNRMD 539 km; steps and scatter from runs/us6000dg77_claude/nearfield_check/NEARFIELD_GNSS_CHECK.json, fetched 2026-12-05T10:09Z)\nfrom every saved FF model (published 2026-12-05 old-GF runs, paired patched-GF replays and candidates). Okada (1992) half-space,\nrectangular cells from Solucion.txt (pyrocko okada_ext via runs/us6000t7zp_claude/implementation/c_insar_lib.py, unchanged).\nReports predicted ENU (mm), predicted amplitude vs scatter (the W49 applicability test), chi2 vs observed and vs the null model,\nand NP1-vs-NP2 separability (|difference| / scatter). Usage: predict_gnss.py",
+ "stations": {
+  "MRTG": {
+   "lat": -21.5475594071,
+   "lon": 167.8757948876,
+   "obs_enu_mm": [
+    -0.9520000000000639,
+    1.3479999999999048,
+    3.426499999999999
+   ],
+   "scatter_enu_mm": [
+    1.2442697992530893,
+    0.774481459341795,
+    6.521636545727451
+   ]
+  },
+  "YATE": {
+   "lat": -22.1595497802,
+   "lon": 166.9443720344,
+   "obs_enu_mm": [
+    0.1794999999999991,
+    0.46850000000000364,
+    -11.240999999999946
+   ],
+   "scatter_enu_mm": [
+    1.742425098023506,
+    1.3704959406932926,
+    9.257517701846417
+   ]
+  },
+  "NRMD": {
+   "lat": -22.2283263955,
+   "lon": 166.4848844401,
+   "obs_enu_mm": [
+    0.03349999999999881,
+    1.3775000000000315,
+    -10.186499999999988
+   ],
+   "scatter_enu_mm": [
+    1.76486282123506,
+    1.5585279894269277,
+    6.922556054907274
+   ]
+  }
+ },
+ "models": {
+  "published_oldGF_NP1_B_seed-7": {
+   "solucion": "<project>/handoff/codex_event_campaign_20261205/runs/us6000dg77_claude/zr_20261205/us6000dg77/ff/runs_consumer_v2/NP1/B_seed-7/Solucion.txt",
+   "pred_enu_mm": {
+    "MRTG": [
+     0.19,
+     -0.55,
+     -0.47
+    ],
+    "YATE": [
+     -0.19,
+     0.04,
+     -0.71
+    ],
+    "NRMD": [
+     -0.17,
+     0.12,
+     -0.62
+    ]
+   },
+   "max_pred_horizontal_over_scatter": 0.712930991708311,
+   "max_pred_vertical_over_scatter": 0.08969471509132848,
+   "chi2_horizontal": 7.667458590560539,
+   "chi2_3d": 11.227370200678662
+  },
+  "published_oldGF_NP1_B_v6_seed-7": {
+   "solucion": "<project>/handoff/codex_event_campaign_20261205/runs/us6000dg77_claude/zr_20261205/us6000dg77/ff/runs_consumer_v2/NP1/B_v6_seed-7/Solucion.txt",
+   "pred_enu_mm": {
+    "MRTG": [
+     0.16,
+     -0.53,
+     -0.48
+    ],
+    "YATE": [
+     -0.21,
+     0.06,
+     -0.72
+    ],
+    "NRMD": [
+     -0.18,
+     0.13,
+     -0.62
+    ]
+   },
+   "max_pred_horizontal_over_scatter": 0.6872759350190325,
+   "max_pred_vertical_over_scatter": 0.08992399452709829,
+   "chi2_horizontal": 7.48656794862452,
+   "chi2_3d": 11.046656146787159
+  },
+  "published_oldGF_NP2_B_seed-7": {
+   "solucion": "<project>/handoff/codex_event_campaign_20261205/runs/us6000dg77_claude/zr_20261205/us6000dg77/ff/runs_consumer_v2/NP2/B_seed-7/Solucion.txt",
+   "pred_enu_mm": {
+    "MRTG": [
+     0.18,
+     -0.49,
+     -0.54
+    ],
+    "YATE": [
+     -0.06,
+     0.14,
+     -0.67
+    ],
+    "NRMD": [
+     -0.02,
+     0.21,
+     -0.56
+    ]
+   },
+   "max_pred_horizontal_over_scatter": 0.6282468663190336,
+   "max_pred_vertical_over_scatter": 0.08251017961224062,
+   "chi2_horizontal": 7.076045084964758,
+   "chi2_3d": 10.682178367219327
+  },
+  "published_oldGF_NP2_B_v6_seed-7": {
+   "solucion": "<project>/handoff/codex_event_campaign_20261205/runs/us6000dg77_claude/zr_20261205/us6000dg77/ff/runs_consumer_v2/NP2/B_v6_seed-7/Solucion.txt",
+   "pred_enu_mm": {
+    "MRTG": [
+     0.18,
+     -0.48,
+     -0.54
+    ],
+    "YATE": [
+     -0.06,
+     0.14,
+     -0.67
+    ],
+    "NRMD": [
+     -0.02,
+     0.21,
+     -0.57
+    ]
+   },
+   "max_pred_horizontal_over_scatter": 0.6219321907911257,
+   "max_pred_vertical_over_scatter": 0.08280072047970694,
+   "chi2_horizontal": 7.041370093221003,
+   "chi2_3d": 10.646370328861984
+  },
+  "patched_PB6_NP1": {
+   "solucion": "<project>/handoff/codex_event_campaign_20261205/runs/us6000dg77_claude/candidates_20261206/runs/PB6_NP1/Solucion.txt",
+   "pred_enu_mm": {
+    "MRTG": [
+     0.16,
+     -0.54,
+     -0.49
+    ],
+    "YATE": [
+     -0.23,
+     0.06,
+     -0.74
+    ],
+    "NRMD": [
+     -0.2,
+     0.14,
+     -0.64
+    ]
+   },
+   "max_pred_horizontal_over_scatter": 0.7030450071214388,
+   "max_pred_vertical_over_scatter": 0.09281530673051878,
+   "chi2_horizontal": 7.568377890864726,
+   "chi2_3d": 11.116283463890989
+  },
+  "patched_PB6_NP2": {
+   "solucion": "<project>/handoff/codex_event_campaign_20261205/runs/us6000dg77_claude/candidates_20261206/runs/PB6_NP2/Solucion.txt",
+   "pred_enu_mm": {
+    "MRTG": [
+     0.19,
+     -0.5,
+     -0.54
+    ],
+    "YATE": [
+     -0.06,
+     0.14,
+     -0.68
+    ],
+    "NRMD": [
+     -0.02,
+     0.21,
+     -0.57
+    ]
+   },
+   "max_pred_horizontal_over_scatter": 0.649671146401269,
+   "max_pred_vertical_over_scatter": 0.08279421674397854,
+   "chi2_horizontal": 7.191861888243757,
+   "chi2_3d": 10.792061799307852
+  },
+  "patched_PB_NP1": {
+   "solucion": "<project>/handoff/codex_event_campaign_20261205/runs/us6000dg77_claude/candidates_20261206/runs/PB_NP1/Solucion.txt",
+   "pred_enu_mm": {
+    "MRTG": [
+     0.17,
+     -0.53,
+     -0.48
+    ],
+    "YATE": [
+     -0.2,
+     0.06,
+     -0.71
+    ],
+    "NRMD": [
+     -0.18,
+     0.13,
+     -0.62
+    ]
+   },
+   "max_pred_horizontal_over_scatter": 0.689349497328581,
+   "max_pred_vertical_over_scatter": 0.08936245837837449,
+   "chi2_horizontal": 7.51418874731594,
+   "chi2_3d": 11.076365327171684
+  },
+  "patched_PB_NP2": {
+   "solucion": "<project>/handoff/codex_event_campaign_20261205/runs/us6000dg77_claude/candidates_20261206/runs/PB_NP2/Solucion.txt",
+   "pred_enu_mm": {
+    "MRTG": [
+     0.16,
+     -0.45,
+     -0.53
+    ],
+    "YATE": [
+     -0.05,
+     0.14,
+     -0.65
+    ],
+    "NRMD": [
+     -0.02,
+     0.21,
+     -0.54
+    ]
+   },
+   "max_pred_horizontal_over_scatter": 0.5843293693487179,
+   "max_pred_vertical_over_scatter": 0.08153275466897986,
+   "chi2_horizontal": 6.8428310323551775,
+   "chi2_3d": 10.461001535083746
+  },
+  "patched_REFM0_NP1": {
+   "solucion": "<project>/handoff/codex_event_campaign_20261205/runs/us6000dg77_claude/candidates_20261206/runs/REFM0_NP1/Solucion.txt",
+   "pred_enu_mm": {
+    "MRTG": [
+     0.19,
+     -0.48,
+     -0.42
+    ],
+    "YATE": [
+     -0.07,
+     0.04,
+     -0.6
+    ],
+    "NRMD": [
+     -0.04,
+     0.11,
+     -0.52
+    ]
+   },
+   "max_pred_horizontal_over_scatter": 0.6186817121257832,
+   "max_pred_vertical_over_scatter": 0.0754171120141587,
+   "chi2_horizontal": 7.182948956403205,
+   "chi2_3d": 10.79956640083283
+  },
+  "patched_REFM0_NP2": {
+   "solucion": "<project>/handoff/codex_event_campaign_20261205/runs/us6000dg77_claude/candidates_20261206/runs/REFM0_NP2/Solucion.txt",
+   "pred_enu_mm": {
+    "MRTG": [
+     0.18,
+     -0.46,
+     -0.47
+    ],
+    "YATE": [
+     -0.02,
+     0.1,
+     -0.61
+    ],
+    "NRMD": [
+     0.01,
+     0.17,
+     -0.52
+    ]
+   },
+   "max_pred_horizontal_over_scatter": 0.6000082746177773,
+   "max_pred_vertical_over_scatter": 0.07463356241222024,
+   "chi2_horizontal": 6.991843814928196,
+   "chi2_3d": 10.618405638715783
+  },
+  "patched_REF_NP1": {
+   "solucion": "<project>/handoff/codex_event_campaign_20261205/runs/us6000dg77_claude/candidates_20261206/runs/REF_NP1/Solucion.txt",
+   "pred_enu_mm": {
+    "MRTG": [
+     0.25,
+     -0.61,
+     -0.52
+    ],
+    "YATE": [
+     -0.08,
+     0.05,
+     -0.76
+    ],
+    "NRMD": [
+     -0.06,
+     0.14,
+     -0.66
+    ]
+   },
+   "max_pred_horizontal_over_scatter": 0.7912789020506069,
+   "max_pred_vertical_over_scatter": 0.0947849067239385,
+   "chi2_horizontal": 8.103629210303634,
+   "chi2_3d": 11.64798791981755
+  },
+  "patched_REF_NP2": {
+   "solucion": "<project>/handoff/codex_event_campaign_20261205/runs/us6000dg77_claude/candidates_20261206/runs/REF_NP2/Solucion.txt",
+   "pred_enu_mm": {
+    "MRTG": [
+     0.26,
+     -0.6,
+     -0.59
+    ],
+    "YATE": [
+     -0.04,
+     0.12,
+     -0.76
+    ],
+    "NRMD": [
+     -0.0,
+     0.21,
+     -0.64
+    ]
+   },
+   "max_pred_horizontal_over_scatter": 0.7701085304066565,
+   "max_pred_vertical_over_scatter": 0.09316166492307901,
+   "chi2_horizontal": 7.894437051759455,
+   "chi2_3d": 11.454047016142136
+  },
+  "patched_XGRID_NP2": {
+   "solucion": "<project>/handoff/codex_event_campaign_20261205/runs/us6000dg77_claude/candidates_20261206/runs/XGRID_NP2/Solucion.txt",
+   "pred_enu_mm": {
+    "MRTG": [
+     0.17,
+     -0.43,
+     -0.59
+    ],
+    "YATE": [
+     -0.05,
+     0.21,
+     -0.64
+    ],
+    "NRMD": [
+     -0.0,
+     0.27,
+     -0.53
+    ]
+   },
+   "max_pred_horizontal_over_scatter": 0.5525110864118732,
+   "max_pred_vertical_over_scatter": 0.09082700646858582,
+   "chi2_horizontal": 6.630789011885032,
+   "chi2_3d": 10.265367730935136
+  }
+ },
+ "null_model": {
+  "chi2_horizontal": 4.523814531700411,
+  "chi2_3d": 8.439578167230911
+ },
+ "separability": {
+  "published_oldGF_NP1_B_seed-7_vs_published_oldGF_NP2_B_seed-7": {
+   "max_diff_over_scatter": 0.08468412538927736,
+   "verdict": "not separable (W54)"
+  },
+  "patched_PB_NP1_vs_patched_PB_NP2": {
+   "max_diff_over_scatter": 0.10502012797986311,
+   "verdict": "not separable (W54)"
+  },
+  "patched_REF_NP1_vs_patched_REF_NP2": {
+   "max_diff_over_scatter": 0.05557521786521713,
+   "verdict": "not separable (W54)"
+  }
+ },
+ "verdict": "predicted horizontal steps reach at most 0.79 x scatter at MRTG/YATE/NRMD; below noise -> C not applicable on evidence (W49), dismissal no longer provisional"
+}

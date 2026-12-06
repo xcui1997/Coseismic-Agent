@@ -339,8 +339,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "H1：强洋壳岩石圈中紧凑的高应力降破裂。H2：BP 无法分辨长度（PSF 约 30 km）的双侧破裂。H3：弱尾部为真实的晚期滑动（或较小子事件）。"
       },
       "test": {
-        "en": "Stress-drop estimate and small-grid test; not yet run.",
-        "zh": "应力降估计与小网格检验；尚未运行。"
+        "en": "W58 candidates run 2026-12-06 (B1): low smoothing and a 201 km grid do not lengthen the slip; a synthetic test separates a 25 km patch (recovered 30–37 km) from a ~130 km rupture (recovered 70–82 km), and the real models (64–82 km) look like the elongated case, which favours H2 over H1 for length. Stress drop and small-grid test not run.",
+        "zh": "W58 候选于 2026-12-06 运行（B1）：低平滑与 201 km 网格都未使滑动变长；合成检验能区分 25 km 滑动区（恢复为 30–37 km）与约 130 km 破裂（恢复为 70–82 km），真实模型（64–82 km）与拉长情形相似，就长度而言支持 H2 而非 H1。应力降与小网格检验未运行。"
       },
       "preSources": [
         "thomas2003"

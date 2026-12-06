@@ -516,8 +516,8 @@ window.SCIENTIFIC_EXPLORATION = {
             "zh": "矩形 Mw 7.41、滑动分布 Mw 7.53，均取 μ = 40 GPa。"
           },
           "learning": {
-            "en": "Learn: the same data give 0.1 magnitude units depending on parametrisation. Test: compute our C model moment with μ = 40 GPa; not done.",
-            "zh": "学习：同一资料随参数化不同相差 0.1 震级单位。检验：以 μ = 40 GPa 计算本项目 C 模型的矩；未做。"
+            "en": "Learn: the same data give 0.1 magnitude units depending on parametrisation. Test done 2026-12-06: our patched-GF C models (common mode removed) give Mw 7.36 (NP2) / 7.38 (NP1) with μ = 40 GPa vs 7.51 with the layered model, so rigidity alone accounts for ~0.13 units.",
+            "zh": "学习：同一资料随参数化不同相差 0.1 震级单位。检验（2026-12-06 已做）：本项目修正 GF 的 C 模型（已去共模）取 μ = 40 GPa 时 Mw 为 7.36（NP2）/ 7.38（NP1），分层模型为 7.51，刚度本身即可解释约 0.13 个震级单位。"
           }
         },
         {

@@ -132,8 +132,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "2021 年破裂是沿走向向 SSE 传播约 50–60 km（BP），还是矩释放集中在震源附近（本项目 FF）？"
       },
       "finding": {
-        "en": "BP peaks on three PSF-unresolved northern arrays (diagnostic) drift 40–57 km SSE by 18–24 s, before the pP cutoff — a consistent drift that a common aperture bias could produce, not a result; FF centroids are only 5–12 km S–SE of the hypocentre at 3.125 km/s and 8–15 km at 6.0 km/s, with a single moment-rate peak at ~14 s.",
-        "zh": "三个 PSF 未分辨的北侧阵列（诊断）上 BP 峰位在 pP 截止前 18–24 s 向 SSE 漂移 40–57 km——共同孔径偏差也可造成这种一致漂移，不是结论；FF 矩心在 3.125 km/s 时只在震源 S–SE 5–12 km，6.0 km/s 时 8–15 km，矩率单峰约在 14 s。"
+        "en": "BP peaks on three PSF-unresolved northern arrays (diagnostic) drift 40–57 km SSE by 18–24 s, before the pP cutoff — a consistent drift that a common aperture bias could produce, not a result; FF centroids are only 5–12 km S–SE of the hypocentre at 3.125 km/s and 8–15 km at 6.0 km/s, with a single moment-rate peak at ~14 s. 2026-12-06 W58 runs (patched GF): low smoothing and a 21-column grid elongated SSE keep the centroid 11–17 km SSE, but a synthetic 60 km SSE source is recovered at 8–17 km too, so the compact FF cannot discriminate (B1).",
+        "zh": "三个 PSF 未分辨的北侧阵列（诊断）上 BP 峰位在 pP 截止前 18–24 s 向 SSE 漂移 40–57 km——共同孔径偏差也可造成这种一致漂移，不是结论；FF 矩心在 3.125 km/s 时只在震源 S–SE 5–12 km，6.0 km/s 时 8–15 km，矩率单峰约在 14 s。2026-12-06 的 W58 运行（修复后 GF）：低平滑与向 SSE 延长的 21 列网格使矩心保持在 SSE 11–17 km，但合成的 SSE 60 km 源也被恢复在 8–17 km，因此紧凑 FF 无法区分（见 B1）。"
       },
       "approach": {
         "en": "Run an FF with the hypocentre near the NNW end of a grid elongated SSE and a relaxed smoothing weight; add pP/sP-weighted windows; image BP with a southern array (e.g. Chilean/Argentine stations at 40–90° are unavailable, so use Antarctic/SA stations) or a P+pP BP; compare frequency-dependent locations (0.05–0.6 Hz FF vs 0.5–2 Hz BP).",
@@ -144,8 +144,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "H1：真实的向 SSE 单侧破裂；FF 紧凑是正则化/速度上限的假象。H2：高频辐射来自 SSE 破裂前缘，而低频矩留在震源附近（频率相关破裂）。H3：所有 BP 阵列北向孔径的共同偏差。"
       },
       "test": {
-        "en": "Elongated-grid FF, southern-array BP and band comparison; not yet run (A BP, A FF and 6.0 km/s variants done).",
-        "zh": "延长网格 FF、南侧阵列 BP 与频带对比；尚未运行（已完成 A 的 BP、FF 与 6.0 km/s 变体）。"
+        "en": "Elongated-grid and low-smoothing FF with synthetic recovery done 2026-12-06 (FF cannot resolve the extent); southern-array BP and band comparison not yet run.",
+        "zh": "延长网格与低平滑 FF 及合成恢复检验已于 2026-12-06 完成（FF 无法分辨范围）；南侧阵列 BP 与频带对比尚未运行。"
       },
       "preSources": [
         "ye2020",
@@ -196,8 +196,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "本事件破裂的是向 ENE 倾（约 338°/37°）还是向 WSW 倾（约 157°/53°）的节面？"
       },
       "finding": {
-        "en": "Far-field FF objective margin 2.6% (NP1 lower) at 3.125 km/s, flipping to NP2 (0.3%) at 6.0 km/s; no surface trace, no near-field geodesy, along-strike directivity cannot separate the planes → unresolved.",
-        "zh": "远场 FF 目标函数差距 2.6%（3.125 km/s 时 NP1 较低），6.0 km/s 时翻转为 NP2（0.3%）；无地表迹线、无近场大地测量，沿走向方向性无法区分节面 → 未分辨。"
+        "en": "Far-field FF objective margin 2.6% (NP1 lower) at 3.125 km/s, flipping to NP2 (0.3%) at 6.0 km/s (with the patched GF: 3.3% and NP1 lower at 6.0 km/s too, no flip); no surface trace, no near-field geodesy, along-strike directivity cannot separate the planes → unresolved.",
+        "zh": "远场 FF 目标函数差距 2.6%（3.125 km/s 时 NP1 较低），6.0 km/s 时翻转为 NP2（0.3%）（修复后 GF：3.3%，6.0 km/s 时也是 NP1 较低，不再翻转）；无地表迹线、无近场大地测量，沿走向方向性无法区分节面 → 未分辨。"
       },
       "approach": {
         "en": "Fit pP/sP waveforms at azimuths where the two planes predict different depth-phase timing; relocate the 4 aftershocks and the 1997 event relative to the mainshock; test the 2019/1997/2021 family for a common plane orientation; stacked InSAR (C) if signal is recoverable.",
@@ -354,8 +354,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "Zeng 等报告破裂速度 3.5–4.2 km/s、高频富集与辐射效率 > 0.5；campaign FF 基线（3.125 km/s 上限与平滑）是否会系统性缩小此类破裂？"
       },
       "finding": {
-        "en": "Raising the cap to 6.0 km/s lowered the objective by 2.0–4.8% but kept the moment within ~15 km of the hypocentre; BP speed ~2.5–3.5 km/s.",
-        "zh": "把上限提高到 6.0 km/s 使目标函数降低 2.0–4.8%，但矩仍在震源约 15 km 内；BP 速度约 2.5–3.5 km/s。"
+        "en": "Raising the cap to 6.0 km/s lowered the objective by 2.0–4.8% but kept the moment within ~15 km of the hypocentre; BP speed ~2.5–3.5 km/s. Synthetic test (2026-12-06, patched GF): a 60 km SSE source at 3.5 or 3.0 km/s is recovered with its centroid 8–14 km SSE (target 28 km), 14–17 km without noise; a compact source is recovered in place → H1/H3 supported for this FF, H2 cannot be shown by it.",
+        "zh": "把上限提高到 6.0 km/s 使目标函数降低 2.0–4.8%，但矩仍在震源约 15 km 内；BP 速度约 2.5–3.5 km/s。合成检验（2026-12-06，修复后 GF）：3.5 或 3.0 km/s 的 SSE 60 km 源被恢复为矩心在 SSE 8–14 km（目标 28 km），无噪声时 14–17 km；紧凑源在原位恢复 → 本 FF 支持 H1/H3，无法用它证明 H2。"
       },
       "approach": {
         "en": "Synthetic test: forward-model a 60 km SSE unilateral source at 3.5 km/s with our GFs/stations and invert with the baseline settings; estimate radiated energy from our moment-rate spectra.",
@@ -366,8 +366,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "H1：基线正则化把快速单侧破裂压缩到震源。H2：资料确实偏好紧凑的低频震源。H3：台站几何（47 个体波台）在 0.6 Hz 下无法分辨 60 km。"
       },
       "test": {
-        "en": "Synthetic recovery test and energy estimate; not yet run (6.0 km/s variant done).",
-        "zh": "合成恢复检验与能量估算；尚未运行（6.0 km/s 变体已完成）。"
+        "en": "Synthetic recovery test done 2026-12-06 (long source collapses); energy estimate not yet run.",
+        "zh": "合成恢复检验已于 2026-12-06 完成（长源被压缩）；能量估算尚未运行。"
       },
       "preSources": [
         "ye2020"
@@ -383,8 +383,8 @@ window.SCIENTIFIC_EXPLORATION = {
             "zh": "秘鲁平板事件破裂速度约 3.0–4.2 km/s，应力降 2.0–4.5 MPa，矩归一化辐射能 2.2–4.7 × 10^-5，辐射效率 > 0.5。"
           },
           "learning": {
-            "en": "Learn: intermediate-depth flat-slab events can be fast; a 3.125 km/s cap is not neutral for them. Test: the synthetic recovery test above; not done.",
-            "zh": "学习：中深源平板事件可能很快；3.125 km/s 上限对它们并非中性。检验：上述合成恢复检验；未做。"
+            "en": "Learn: intermediate-depth flat-slab events can be fast; a 3.125 km/s cap is not neutral for them. Test: the synthetic recovery test above; done 2026-12-06 — our FF collapses such a rupture to 8–17 km.",
+            "zh": "学习：中深源平板事件可能很快；3.125 km/s 上限对它们并非中性。检验：上述合成恢复检验；已于 2026-12-06 完成——本项目 FF 把此类破裂压缩到 8–17 km。"
           }
         }
       ]

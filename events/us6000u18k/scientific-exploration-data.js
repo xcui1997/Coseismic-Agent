@@ -205,8 +205,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "在相同数据下，以北东倾 50–70°、顶边到地表、断迹位于 NISAR 阶跃的西北西节面重跑，并与 86° 的 NP1 和 NP2 比较远场目标函数。"
       },
       "hypotheses": {
-        "en": "H1: the oblique production rake (−30°) and near-vertical NP1 bias the plane choice. H2: a multi-segment rupture is fitted better by a single plane at the conjugate orientation. H3: the reference geometry (USGS/GCMT dips, W47) reverses or removes the far-field preference (the T geometry already reduces it to 1.7%). SH absolute amplitude is not used (W34).",
-        "zh": "H1：生产机制倾斜滑动角（−30°）和近直立 NP1 使节面选择偏差。H2：多段破裂被共轭方向的单一平面拟合得更好。H3：参考几何（USGS/GCMT 倾角，W47）使远场偏好反转或消失（T 几何已降至 1.7%）。不使用 SH 绝对振幅（W34）。"
+        "en": "H1: the oblique production rake (−30°) and near-vertical NP1 bias the plane choice. H2: a multi-segment rupture is fitted better by a single plane at the conjugate orientation. H3: the reference geometry (USGS/GCMT dips, W47) reverses or removes the far-field preference (T geometry 1.7%; GCMT-geometry run 2026-12-06: reversed, 1.2% toward WNW). SH absolute amplitude is not used (W34).",
+        "zh": "H1：生产机制倾斜滑动角（−30°）和近直立 NP1 使节面选择偏差。H2：多段破裂被共轭方向的单一平面拟合得更好。H3：参考几何（USGS/GCMT 倾角，W47）使远场偏好反转或消失（T 几何 1.7%；2026-12-06 GCMT 几何运行：反转，1.2% 偏向西北西）。不使用 SH 绝对振幅（W34）。"
       },
       "test": {
         "en": "Trace-located WNW grid with 60° dip; not yet run.",

@@ -1,0 +1,115 @@
+{
+ "event": "us7000i9bw",
+ "created": "2026-12-06 Claude subagent (green_tele recheck)",
+ "method": "native replay of the admitted 2026-12-05 inputs (copied byte-for-byte from the admitted run folders; every copied file matches the sha256 recorded in that run's native_admission.json inputs, segments/annealing match RUN_STATUS.json); patched installed green_tele through the shared GF cache (key includes binary hash); run_modelling pinned single-thread on cores 64-79; native admission not re-run (processed SAC cleaned 2026-12-05, W69). Control: NP1 3.125 replay with the pre-fix green_tele backup reproduces the published Solucion.txt byte-for-byte. Old-binary and patched numbers are never compared with each other.",
+ "green_tele_patched_sha256": "2143b2408d4cf4b9ec8bac8874fdc3672aa9aec8967b4cef853cba555b0990e2",
+ "control_byte_identical": {
+  "CTRL_NP1": true
+ },
+ "inputs_identical_to_recorded": {
+  "CTRL_NP1": true,
+  "PB_NP1": true,
+  "PB_NP2": true
+ },
+ "runs": {
+  "CTRL_NP1": {
+   "objective": 0.1705091,
+   "avg_misfit": 0.15065082179419478,
+   "Mw": 7.518930919599532,
+   "t95_s": 62.3134264745349,
+   "main_pulse_end_s": 52.03,
+   "peak_slip_m": 3.98468353,
+   "P_cc": 0.8649931792542909,
+   "SH_cc": 0.7111907076806001,
+   "syn_SH_over_P": 2.2145083091971234,
+   "obs_SH_over_P": 3.258087578900944,
+   "n_P": 46,
+   "n_SH": 26,
+   "edge_fractions": {
+    "strike_start_col": 0.031343811486355844,
+    "strike_end_col": 0.02200575743166901,
+    "down_dip_row": 0.03868877961268028,
+    "up_dip_row": 0.08795727468458846
+   },
+   "solution_sha256": "05ffe55065a66e4f1e5d9c087f65c13c3f5ffb5de848308241d7a370269189cc",
+   "max_vel": 3.125,
+   "strike": 140.58976008328466,
+   "dip": 71.50246641062222,
+   "src": "<project>/handoff/codex_event_campaign_20261205/runs/us7000i9bw_claude/zr_20261205/us7000i9bw/ff/runs_consumer_v2/NP1/B_seed-7",
+   "green_tele": "<coseismic-agent-v6>/runtime/neic-finitefault/fortran_code/bin_inversion_gfortran_f95/green_tele.pre_shfix_20261205",
+   "run_modelling_seconds": 412.4243905544281
+  },
+  "PB_NP1": {
+   "objective": 0.174711853,
+   "avg_misfit": 0.15926416929484968,
+   "Mw": 7.5192073311530585,
+   "t95_s": 49.03697373148161,
+   "main_pulse_end_s": 52.88,
+   "peak_slip_m": 4.03817657,
+   "P_cc": 0.8676317683530708,
+   "SH_cc": 0.6464039842640086,
+   "syn_SH_over_P": 3.5916583706653205,
+   "obs_SH_over_P": 3.258087578900944,
+   "n_P": 46,
+   "n_SH": 26,
+   "edge_fractions": {
+    "strike_start_col": 0.007059435593857469,
+    "strike_end_col": 0.022842479739554614,
+    "down_dip_row": 0.024605297191621148,
+    "up_dip_row": 0.0929492486397802
+   },
+   "solution_sha256": "d84e3e42294146301ada06377120caa8038f9058a04fbe7779313c5c82e315db",
+   "max_vel": 3.125,
+   "strike": 140.58976008328466,
+   "dip": 71.50246641062222,
+   "src": "<project>/handoff/codex_event_campaign_20261205/runs/us7000i9bw_claude/zr_20261205/us7000i9bw/ff/runs_consumer_v2/NP1/B_seed-7",
+   "green_tele": "patched_installed_via_shared_cache",
+   "run_modelling_seconds": 407.6779954433441
+  },
+  "PB_NP2": {
+   "objective": 0.165587753,
+   "avg_misfit": 0.13878106054371528,
+   "Mw": 7.518939578237238,
+   "t95_s": 40.81046389373856,
+   "main_pulse_end_s": 37.87,
+   "peak_slip_m": 2.41146683,
+   "P_cc": 0.8912841765696903,
+   "SH_cc": 0.6690888023747235,
+   "syn_SH_over_P": 3.9848830722632833,
+   "obs_SH_over_P": 3.258087578900944,
+   "n_P": 46,
+   "n_SH": 26,
+   "edge_fractions": {
+    "strike_start_col": 0.010117502075365244,
+    "strike_end_col": 0.02598025170738369,
+    "down_dip_row": 0.006948440722125675,
+    "up_dip_row": 0.015258656544067054
+   },
+   "solution_sha256": "6bea3685f4bc75683b27ae5a5e81db4b5033970ccfbd0cd400cc7bcbf2375e2c",
+   "max_vel": 3.125,
+   "strike": 288.3464335169041,
+   "dip": 21.580995020433967,
+   "src": "<project>/handoff/codex_event_campaign_20261205/runs/us7000i9bw_claude/zr_20261205/us7000i9bw/ff/runs_consumer_v2/NP2/B_seed-7",
+   "green_tele": "patched_installed_via_shared_cache",
+   "run_modelling_seconds": 489.04993891716003
+  }
+ },
+ "R1": {
+  "patched_3.125": {
+   "objective_NP1": 0.174711853,
+   "objective_NP2": 0.165587753,
+   "lower": "NP2",
+   "margin_pct": 5.51012972559631,
+   "misfit_lower": "NP2",
+   "misfit_margin_pct": 14.75929688884481,
+   "resolved_R1": true
+  },
+  "published_oldGF_3.125": {
+   "objective_NP1": 0.1705091,
+   "objective_NP2": 0.161465198,
+   "lower": "NP2",
+   "margin_pct": 5.601146322565431,
+   "misfit_margin_pct": 10.004906429953843
+  }
+ }
+}

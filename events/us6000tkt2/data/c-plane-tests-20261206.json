@@ -1,0 +1,1786 @@
+{
+ "schema": "us6000tkt2_C_plane_tests_v1",
+ "declaration": "Claude 2026-12-06 G2, us6000tkt2: near-field plane tests required by the final rules for the page's \"NP1 forward test\" claim.\n\n  (1) Paired far-field control: the 2026-12-05 pre-registered test (runs/us6000tkt2_nearfield_c_claude/c_static_joint.py: same\n      observations, hold-out block 121.15-121.55 E with 0.05 deg buffer, Okada half-space mu = 30 GPa, per-track offset+ramp from\n      training rows only, BMKG sigma 5 cm assumed) repeated for the patched-GF baseline, reference-geometry and expanded-grid models.\n  (2) W54 synthetic separability (declared before looking at the patched results): forward both plane models to the same\n      observation set; for each data set report the noise-normalised RMS of the prediction difference after removing a training-only\n      ramp from the difference, and a Monte-Carlo recovery test: synthetic data = model X prediction + Gaussian noise\n      (sigma = max(stated sigma, empirical noise)), both models fitted with training-only ramps, fraction of 500 realisations in\n      which the true plane has the lower training wRMS. Empirical LOS noise = training RMS of the better far-field control\n      (declared conservative: it includes model error). Separable = recovery >= 95 % for both truths.\n  (3) W62 sign test: the plane lean (lower training RMS) must be the same under ZR and reference (USGS) geometry.\n  (4) W52/W49 NGL GNSS (c_w52_ngl/GNSS_OFFSETS.json): predicted horizontal displacement of each model at the flagged stations vs\n      the empirical offset sigma; chi2 per model on stations with predicted signal > 2 sigma (primary window) and on all usable;\n      W54 recovery as above with the empirical GNSS sigma; W60/W64 common mode estimated only from stations whose predicted\n      horizontal displacement is < 0.5 sigma under every model (else not removed, stated).\nOkada half-space with a local flat projection is approximate at 400-1300 km (no sphericity/layering): GNSS amplitudes are\nindicative only; this is stated on the page.",
+ "runs": {
+  "published_NP1": {
+   "run": "<project>/handoff/codex_event_campaign_20261205/runs/us6000tkt2_ff_zr_claude/zr_20261205/us6000tkt2/ff/runs_consumer_v2/NP1/B_seed-7",
+   "solution_sha256": "615c58c9e30fb8ed3765a3a50f771b764b8853d8d29e97ea57ca29d42cb51954",
+   "far_field_control": {
+    "train": {
+     "bmkg": {
+      "n": 21,
+      "rms_cm": 8.026455614747064
+     },
+     "061D": {
+      "n": 474,
+      "rms_cm": 3.4400024219690564
+     },
+     "112A": {
+      "n": 441,
+      "rms_cm": 29.692595564004538
+     },
+     "163D": {
+      "n": 427,
+      "rms_cm": 14.320613022512852
+     }
+    },
+    "hold": {
+     "bmkg": {
+      "n": 3,
+      "rms_cm": 5.643412488303127
+     },
+     "061D": {
+      "n": 104,
+      "rms_cm": 5.904415693415504
+     },
+     "112A": {
+      "n": 126,
+      "rms_cm": 9.144754224173582
+     },
+     "163D": {
+      "n": 154,
+      "rms_cm": 14.86478525228768
+     }
+    }
+   },
+   "bmkg_prediction_cm": {
+    "RNFM:U": 2.38,
+    "RNFM:N": 63.66,
+    "RNFM:E": -24.07,
+    "BNTI:U": 0.3,
+    "BNTI:N": 35.63,
+    "BNTI:E": -1.9,
+    "NANFI:U": -0.82,
+    "NANFI:N": 38.21,
+    "NANFI:E": -11.41,
+    "KMBFM:U": -2.03,
+    "KMBFM:N": 8.69,
+    "KMBFM:E": -1.49,
+    "LRTI:U": -1.99,
+    "LRTI:N": -0.58,
+    "LRTI:E": 1.42,
+    "SBNI:U": 0.72,
+    "SBNI:N": 5.01,
+    "SBNI:E": -0.4,
+    "UMSSI:U": 0.9,
+    "UMSSI:N": 6.97,
+    "UMSSI:E": 0.94,
+    "WFTFM:U": -3.22,
+    "WFTFM:N": -0.11,
+    "WFTFM:E": 2.73
+   },
+   "gnss_prediction_mm": {
+    "QMKP": [
+     3.34,
+     -15.3,
+     1.83
+    ],
+    "CMAK": [
+     3.21,
+     -15.08,
+     1.92
+    ],
+    "AMBN": [
+     -0.23,
+     -1.25,
+     -0.31
+    ],
+    "OAPT": [
+     -0.32,
+     3.73,
+     0.78
+    ],
+    "CSBY": [
+     -0.85,
+     -0.05,
+     -0.89
+    ],
+    "GBRV": [
+     -0.45,
+     1.96,
+     0.25
+    ],
+    "BRO1": [
+     -0.1,
+     2.87,
+     0.63
+    ],
+    "TIWI": [
+     0.35,
+     0.31,
+     -0.54
+    ],
+    "LKYA": [
+     0.25,
+     0.35,
+     -0.45
+    ],
+    "DARH": [
+     0.27,
+     0.34,
+     -0.45
+    ],
+    "QDRP": [
+     0.26,
+     0.35,
+     -0.45
+    ],
+    "DWNI": [
+     0.26,
+     0.34,
+     -0.44
+    ],
+    "KUNU": [
+     -0.23,
+     1.08,
+     -0.05
+    ],
+    "PLMC": [
+     0.25,
+     0.34,
+     -0.44
+    ],
+    "HWSP": [
+     0.25,
+     0.33,
+     -0.43
+    ],
+    "BEGS": [
+     0.21,
+     0.37,
+     -0.4
+    ],
+    "DARW": [
+     0.21,
+     0.36,
+     -0.39
+    ],
+    "LOON": [
+     0.24,
+     0.32,
+     -0.41
+    ],
+    "FROY": [
+     -0.35,
+     1.85,
+     0.32
+    ],
+    "JOG2": [
+     -0.53,
+     0.01,
+     -0.56
+    ],
+    "WLAL": [
+     0.09,
+     2.1,
+     0.47
+    ]
+   }
+  },
+  "published_NP2": {
+   "run": "<project>/handoff/codex_event_campaign_20261205/runs/us6000tkt2_ff_zr_claude/zr_20261205/us6000tkt2/ff/runs_consumer_v2/NP2/B_seed-7",
+   "solution_sha256": "c4fe5f24f16f1b00e91490b7984eff64c5e63950c164392467458538a8716a23",
+   "far_field_control": {
+    "train": {
+     "bmkg": {
+      "n": 21,
+      "rms_cm": 48.216827844176926
+     },
+     "061D": {
+      "n": 474,
+      "rms_cm": 34.34074397546812
+     },
+     "112A": {
+      "n": 441,
+      "rms_cm": 68.13184077259135
+     },
+     "163D": {
+      "n": 427,
+      "rms_cm": 2.0593597610088077
+     }
+    },
+    "hold": {
+     "bmkg": {
+      "n": 3,
+      "rms_cm": 8.350161751035543
+     },
+     "061D": {
+      "n": 104,
+      "rms_cm": 42.37421806230394
+     },
+     "112A": {
+      "n": 126,
+      "rms_cm": 60.08590041544242
+     },
+     "163D": {
+      "n": 154,
+      "rms_cm": 9.966062067479085
+     }
+    }
+   },
+   "bmkg_prediction_cm": {
+    "RNFM:U": 160.82,
+    "RNFM:N": -57.2,
+    "RNFM:E": -85.36,
+    "BNTI:U": -13.34,
+    "BNTI:N": 76.15,
+    "BNTI:E": -5.17,
+    "NANFI:U": -7.28,
+    "NANFI:N": 49.68,
+    "NANFI:E": -5.77,
+    "KMBFM:U": 4.96,
+    "KMBFM:N": -0.84,
+    "KMBFM:E": -41.07,
+    "LRTI:U": -1.83,
+    "LRTI:N": -0.13,
+    "LRTI:E": 1.43,
+    "SBNI:U": 0.58,
+    "SBNI:N": 4.52,
+    "SBNI:E": -0.74,
+    "UMSSI:U": 1.13,
+    "UMSSI:N": 10.14,
+    "UMSSI:E": 1.13,
+    "WFTFM:U": -2.3,
+    "WFTFM:N": 0.95,
+    "WFTFM:E": 1.3
+   },
+   "gnss_prediction_mm": {
+    "QMKP": [
+     3.29,
+     -14.84,
+     1.72
+    ],
+    "CMAK": [
+     3.14,
+     -14.57,
+     1.78
+    ],
+    "AMBN": [
+     -0.29,
+     -1.21,
+     -0.3
+    ],
+    "OAPT": [
+     -0.39,
+     3.7,
+     0.74
+    ],
+    "CSBY": [
+     -0.68,
+     -0.11,
+     -0.85
+    ],
+    "GBRV": [
+     -0.49,
+     1.91,
+     0.22
+    ],
+    "BRO1": [
+     -0.15,
+     2.87,
+     0.61
+    ],
+    "TIWI": [
+     0.25,
+     0.32,
+     -0.5
+    ],
+    "LKYA": [
+     0.17,
+     0.36,
+     -0.42
+    ],
+    "DARH": [
+     0.18,
+     0.34,
+     -0.43
+    ],
+    "QDRP": [
+     0.17,
+     0.35,
+     -0.42
+    ],
+    "DWNI": [
+     0.17,
+     0.34,
+     -0.42
+    ],
+    "KUNU": [
+     -0.27,
+     1.05,
+     -0.05
+    ],
+    "PLMC": [
+     0.17,
+     0.34,
+     -0.41
+    ],
+    "HWSP": [
+     0.17,
+     0.34,
+     -0.4
+    ],
+    "BEGS": [
+     0.13,
+     0.37,
+     -0.38
+    ],
+    "DARW": [
+     0.13,
+     0.36,
+     -0.37
+    ],
+    "LOON": [
+     0.16,
+     0.32,
+     -0.39
+    ],
+    "FROY": [
+     -0.39,
+     1.82,
+     0.3
+    ],
+    "JOG2": [
+     -0.43,
+     -0.02,
+     -0.54
+    ],
+    "WLAL": [
+     0.07,
+     2.1,
+     0.46
+    ]
+   }
+  },
+  "patched_NP1": {
+   "run": "<project>/handoff/codex_event_campaign_20261205/runs/us6000tkt2_cand_20261206/ws_base/us6000tkt2/ff/runs_consumer_v2/NP1/B_seed-7",
+   "solution_sha256": "1efaba32775717f40024c84e4f002edcfbd0e11682e5d13ab6dbba64e53c64a6",
+   "far_field_control": {
+    "train": {
+     "bmkg": {
+      "n": 21,
+      "rms_cm": 8.14559933025101
+     },
+     "061D": {
+      "n": 474,
+      "rms_cm": 3.3872436375837007
+     },
+     "112A": {
+      "n": 441,
+      "rms_cm": 26.590430218683736
+     },
+     "163D": {
+      "n": 427,
+      "rms_cm": 15.027668804085659
+     }
+    },
+    "hold": {
+     "bmkg": {
+      "n": 3,
+      "rms_cm": 5.703744738265533
+     },
+     "061D": {
+      "n": 104,
+      "rms_cm": 6.684685282606101
+     },
+     "112A": {
+      "n": 126,
+      "rms_cm": 8.832871363994242
+     },
+     "163D": {
+      "n": 154,
+      "rms_cm": 21.29811919524233
+     }
+    }
+   },
+   "bmkg_prediction_cm": {
+    "RNFM:U": 2.87,
+    "RNFM:N": 67.88,
+    "RNFM:E": -26.55,
+    "BNTI:U": -0.17,
+    "BNTI:N": 37.2,
+    "BNTI:E": -1.48,
+    "NANFI:U": -1.46,
+    "NANFI:N": 38.22,
+    "NANFI:E": -11.69,
+    "KMBFM:U": -1.73,
+    "KMBFM:N": 9.07,
+    "KMBFM:E": -1.84,
+    "LRTI:U": -1.86,
+    "LRTI:N": -0.53,
+    "LRTI:E": 1.28,
+    "SBNI:U": 0.67,
+    "SBNI:N": 4.79,
+    "SBNI:E": -0.42,
+    "UMSSI:U": 0.91,
+    "UMSSI:N": 7.05,
+    "UMSSI:E": 0.97,
+    "WFTFM:U": -2.91,
+    "WFTFM:N": -0.07,
+    "WFTFM:E": 2.39
+   },
+   "gnss_prediction_mm": {
+    "QMKP": [
+     3.28,
+     -15.3,
+     1.76
+    ],
+    "CMAK": [
+     3.15,
+     -15.08,
+     1.85
+    ],
+    "AMBN": [
+     -0.25,
+     -1.24,
+     -0.29
+    ],
+    "OAPT": [
+     -0.31,
+     3.64,
+     0.75
+    ],
+    "CSBY": [
+     -0.82,
+     -0.03,
+     -0.88
+    ],
+    "GBRV": [
+     -0.44,
+     1.9,
+     0.23
+    ],
+    "BRO1": [
+     -0.1,
+     2.81,
+     0.61
+    ],
+    "TIWI": [
+     0.34,
+     0.3,
+     -0.53
+    ],
+    "LKYA": [
+     0.24,
+     0.34,
+     -0.44
+    ],
+    "DARH": [
+     0.26,
+     0.32,
+     -0.45
+    ],
+    "QDRP": [
+     0.25,
+     0.33,
+     -0.44
+    ],
+    "DWNI": [
+     0.25,
+     0.32,
+     -0.43
+    ],
+    "KUNU": [
+     -0.22,
+     1.04,
+     -0.06
+    ],
+    "PLMC": [
+     0.24,
+     0.32,
+     -0.43
+    ],
+    "HWSP": [
+     0.24,
+     0.32,
+     -0.42
+    ],
+    "BEGS": [
+     0.2,
+     0.35,
+     -0.4
+    ],
+    "DARW": [
+     0.2,
+     0.34,
+     -0.39
+    ],
+    "LOON": [
+     0.23,
+     0.3,
+     -0.41
+    ],
+    "FROY": [
+     -0.34,
+     1.8,
+     0.31
+    ],
+    "JOG2": [
+     -0.5,
+     0.02,
+     -0.55
+    ],
+    "WLAL": [
+     0.09,
+     2.06,
+     0.46
+    ]
+   }
+  },
+  "patched_NP2": {
+   "run": "<project>/handoff/codex_event_campaign_20261205/runs/us6000tkt2_cand_20261206/ws_base/us6000tkt2/ff/runs_consumer_v2/NP2/B_seed-7",
+   "solution_sha256": "790ef82143b40b60db019b31e2d24d70311d870078804a2e735c49cbf5255629",
+   "far_field_control": {
+    "train": {
+     "bmkg": {
+      "n": 21,
+      "rms_cm": 53.21006765982608
+     },
+     "061D": {
+      "n": 474,
+      "rms_cm": 28.184486292571037
+     },
+     "112A": {
+      "n": 441,
+      "rms_cm": 62.27092685776208
+     },
+     "163D": {
+      "n": 427,
+      "rms_cm": 2.0175782873088868
+     }
+    },
+    "hold": {
+     "bmkg": {
+      "n": 3,
+      "rms_cm": 8.774983579174046
+     },
+     "061D": {
+      "n": 104,
+      "rms_cm": 48.69835896388312
+     },
+     "112A": {
+      "n": 126,
+      "rms_cm": 59.2960578724953
+     },
+     "163D": {
+      "n": 154,
+      "rms_cm": 12.832740209968648
+     }
+    }
+   },
+   "bmkg_prediction_cm": {
+    "RNFM:U": 174.99,
+    "RNFM:N": -63.12,
+    "RNFM:E": -121.96,
+    "BNTI:U": -12.63,
+    "BNTI:N": 70.03,
+    "BNTI:E": -1.49,
+    "NANFI:U": -8.22,
+    "NANFI:N": 50.15,
+    "NANFI:E": -5.94,
+    "KMBFM:U": 4.11,
+    "KMBFM:N": -0.03,
+    "KMBFM:E": -39.25,
+    "LRTI:U": -1.78,
+    "LRTI:N": 0.06,
+    "LRTI:E": 1.05,
+    "SBNI:U": 0.54,
+    "SBNI:N": 4.46,
+    "SBNI:E": -0.7,
+    "UMSSI:U": 1.05,
+    "UMSSI:N": 9.64,
+    "UMSSI:E": 1.19,
+    "WFTFM:U": -2.26,
+    "WFTFM:N": 1.35,
+    "WFTFM:E": 0.69
+   },
+   "gnss_prediction_mm": {
+    "QMKP": [
+     3.58,
+     -14.81,
+     1.72
+    ],
+    "CMAK": [
+     3.43,
+     -14.56,
+     1.78
+    ],
+    "AMBN": [
+     -0.27,
+     -1.17,
+     -0.32
+    ],
+    "OAPT": [
+     -0.39,
+     3.67,
+     0.73
+    ],
+    "CSBY": [
+     -0.66,
+     -0.11,
+     -0.84
+    ],
+    "GBRV": [
+     -0.51,
+     1.93,
+     0.23
+    ],
+    "BRO1": [
+     -0.15,
+     2.83,
+     0.59
+    ],
+    "TIWI": [
+     0.2,
+     0.35,
+     -0.48
+    ],
+    "LKYA": [
+     0.12,
+     0.39,
+     -0.4
+    ],
+    "DARH": [
+     0.13,
+     0.37,
+     -0.41
+    ],
+    "QDRP": [
+     0.13,
+     0.38,
+     -0.4
+    ],
+    "DWNI": [
+     0.13,
+     0.37,
+     -0.4
+    ],
+    "KUNU": [
+     -0.3,
+     1.08,
+     -0.04
+    ],
+    "PLMC": [
+     0.12,
+     0.37,
+     -0.39
+    ],
+    "HWSP": [
+     0.12,
+     0.36,
+     -0.39
+    ],
+    "BEGS": [
+     0.09,
+     0.4,
+     -0.36
+    ],
+    "DARW": [
+     0.09,
+     0.39,
+     -0.35
+    ],
+    "LOON": [
+     0.12,
+     0.35,
+     -0.37
+    ],
+    "FROY": [
+     -0.39,
+     1.82,
+     0.3
+    ],
+    "JOG2": [
+     -0.42,
+     -0.02,
+     -0.53
+    ],
+    "WLAL": [
+     0.06,
+     2.07,
+     0.45
+    ]
+   }
+  },
+  "refgeom_NP1": {
+   "run": "<project>/handoff/codex_event_campaign_20261205/runs/us6000tkt2_cand_20261206/ws_refgeom/us6000tkt2/ff/runs_consumer_v2/NP1/B_seed-7",
+   "solution_sha256": "7493cfbdefa0c1f91c6c05fdcc83e42c192f1492e3c3a0fdb8c26b4ed857efdf",
+   "far_field_control": {
+    "train": {
+     "bmkg": {
+      "n": 21,
+      "rms_cm": 25.318330338244223
+     },
+     "061D": {
+      "n": 474,
+      "rms_cm": 21.83624998014204
+     },
+     "112A": {
+      "n": 441,
+      "rms_cm": 22.691434838259955
+     },
+     "163D": {
+      "n": 427,
+      "rms_cm": 7.708398588498971
+     }
+    },
+    "hold": {
+     "bmkg": {
+      "n": 3,
+      "rms_cm": 13.630220573210238
+     },
+     "061D": {
+      "n": 104,
+      "rms_cm": 25.06797744879634
+     },
+     "112A": {
+      "n": 126,
+      "rms_cm": 14.724376923319696
+     },
+     "163D": {
+      "n": 154,
+      "rms_cm": 15.063417575770966
+     }
+    }
+   },
+   "bmkg_prediction_cm": {
+    "RNFM:U": 92.45,
+    "RNFM:N": 31.39,
+    "RNFM:E": -2.97,
+    "BNTI:U": -16.45,
+    "BNTI:N": 58.08,
+    "BNTI:E": 4.84,
+    "NANFI:U": -16.5,
+    "NANFI:N": 55.92,
+    "NANFI:E": -1.41,
+    "KMBFM:U": -6.32,
+    "KMBFM:N": 8.65,
+    "KMBFM:E": 4.28,
+    "LRTI:U": -1.77,
+    "LRTI:N": -0.16,
+    "LRTI:E": 0.48,
+    "SBNI:U": 0.41,
+    "SBNI:N": 4.76,
+    "SBNI:E": -0.66,
+    "UMSSI:U": 0.38,
+    "UMSSI:N": 8.38,
+    "UMSSI:E": 1.54,
+    "WFTFM:U": -2.68,
+    "WFTFM:N": 1.17,
+    "WFTFM:E": -0.26
+   },
+   "gnss_prediction_mm": {
+    "QMKP": [
+     3.78,
+     -12.82,
+     1.25
+    ],
+    "CMAK": [
+     3.6,
+     -12.6,
+     1.3
+    ],
+    "AMBN": [
+     -0.55,
+     -1.18,
+     -0.26
+    ],
+    "OAPT": [
+     -0.41,
+     3.47,
+     0.57
+    ],
+    "CSBY": [
+     0.0,
+     -0.16,
+     -0.64
+    ],
+    "GBRV": [
+     -0.64,
+     1.92,
+     0.2
+    ],
+    "BRO1": [
+     -0.15,
+     2.64,
+     0.46
+    ],
+    "TIWI": [
+     -0.18,
+     0.42,
+     -0.38
+    ],
+    "LKYA": [
+     -0.21,
+     0.45,
+     -0.32
+    ],
+    "DARH": [
+     -0.2,
+     0.44,
+     -0.32
+    ],
+    "QDRP": [
+     -0.2,
+     0.44,
+     -0.32
+    ],
+    "DWNI": [
+     -0.2,
+     0.43,
+     -0.31
+    ],
+    "KUNU": [
+     -0.5,
+     1.12,
+     -0.02
+    ],
+    "PLMC": [
+     -0.2,
+     0.43,
+     -0.31
+    ],
+    "HWSP": [
+     -0.19,
+     0.42,
+     -0.3
+    ],
+    "BEGS": [
+     -0.22,
+     0.46,
+     -0.28
+    ],
+    "DARW": [
+     -0.21,
+     0.45,
+     -0.28
+    ],
+    "LOON": [
+     -0.19,
+     0.41,
+     -0.29
+    ],
+    "FROY": [
+     -0.45,
+     1.76,
+     0.25
+    ],
+    "JOG2": [
+     -0.01,
+     -0.04,
+     -0.41
+    ],
+    "WLAL": [
+     0.07,
+     1.91,
+     0.34
+    ]
+   }
+  },
+  "refgeom_NP2": {
+   "run": "<project>/handoff/codex_event_campaign_20261205/runs/us6000tkt2_cand_20261206/ws_refgeom/us6000tkt2/ff/runs_consumer_v2/NP2/B_seed-7",
+   "solution_sha256": "ee2f24384797edfa2dc04cdddcd02d53bbbae7d76e5752f0ada0a6da4f6cd8e1",
+   "far_field_control": {
+    "train": {
+     "bmkg": {
+      "n": 21,
+      "rms_cm": 13.269107333875443
+     },
+     "061D": {
+      "n": 474,
+      "rms_cm": 18.967581377912705
+     },
+     "112A": {
+      "n": 441,
+      "rms_cm": 27.680184230544906
+     },
+     "163D": {
+      "n": 427,
+      "rms_cm": 4.376479551343671
+     }
+    },
+    "hold": {
+     "bmkg": {
+      "n": 3,
+      "rms_cm": 7.033072919274655
+     },
+     "061D": {
+      "n": 104,
+      "rms_cm": 11.686972363404562
+     },
+     "112A": {
+      "n": 126,
+      "rms_cm": 10.1213135894021
+     },
+     "163D": {
+      "n": 154,
+      "rms_cm": 4.920033200482453
+     }
+    }
+   },
+   "bmkg_prediction_cm": {
+    "RNFM:U": -39.17,
+    "RNFM:N": 51.98,
+    "RNFM:E": 6.23,
+    "BNTI:U": -10.06,
+    "BNTI:N": 54.0,
+    "BNTI:E": 1.47,
+    "NANFI:U": -10.45,
+    "NANFI:N": 45.99,
+    "NANFI:E": -4.51,
+    "KMBFM:U": -7.49,
+    "KMBFM:N": 11.78,
+    "KMBFM:E": 7.33,
+    "LRTI:U": -1.3,
+    "LRTI:N": -0.02,
+    "LRTI:E": 0.45,
+    "SBNI:U": 0.28,
+    "SBNI:N": 3.88,
+    "SBNI:E": -0.66,
+    "UMSSI:U": 0.42,
+    "UMSSI:N": 7.86,
+    "UMSSI:E": 1.21,
+    "WFTFM:U": -1.8,
+    "WFTFM:N": 0.92,
+    "WFTFM:E": -0.26
+   },
+   "gnss_prediction_mm": {
+    "QMKP": [
+     3.51,
+     -12.72,
+     1.09
+    ],
+    "CMAK": [
+     3.33,
+     -12.49,
+     1.15
+    ],
+    "AMBN": [
+     -0.52,
+     -1.06,
+     -0.24
+    ],
+    "OAPT": [
+     -0.37,
+     3.1,
+     0.49
+    ],
+    "CSBY": [
+     -0.03,
+     -0.11,
+     -0.62
+    ],
+    "GBRV": [
+     -0.55,
+     1.68,
+     0.15
+    ],
+    "BRO1": [
+     -0.14,
+     2.39,
+     0.41
+    ],
+    "TIWI": [
+     -0.14,
+     0.35,
+     -0.35
+    ],
+    "LKYA": [
+     -0.17,
+     0.39,
+     -0.29
+    ],
+    "DARH": [
+     -0.16,
+     0.37,
+     -0.3
+    ],
+    "QDRP": [
+     -0.16,
+     0.38,
+     -0.29
+    ],
+    "DWNI": [
+     -0.16,
+     0.37,
+     -0.29
+    ],
+    "KUNU": [
+     -0.42,
+     0.97,
+     -0.04
+    ],
+    "PLMC": [
+     -0.16,
+     0.37,
+     -0.29
+    ],
+    "HWSP": [
+     -0.16,
+     0.36,
+     -0.28
+    ],
+    "BEGS": [
+     -0.18,
+     0.4,
+     -0.27
+    ],
+    "DARW": [
+     -0.17,
+     0.38,
+     -0.26
+    ],
+    "LOON": [
+     -0.15,
+     0.35,
+     -0.27
+    ],
+    "FROY": [
+     -0.39,
+     1.56,
+     0.2
+    ],
+    "JOG2": [
+     -0.02,
+     -0.02,
+     -0.39
+    ],
+    "WLAL": [
+     0.06,
+     1.75,
+     0.31
+    ]
+   }
+  },
+  "xgrid_NP2": {
+   "run": "<project>/handoff/codex_event_campaign_20261205/runs/us6000tkt2_cand_20261206/ws_xgrid/us6000tkt2/ff/runs_consumer_v2/NP2/B_seed-7",
+   "solution_sha256": "dc62d4305694530ab6fb6278c89835389cbf319ccb1f5860ba49a2bf06b5921c",
+   "far_field_control": {
+    "train": {
+     "bmkg": {
+      "n": 21,
+      "rms_cm": 32.34566101520894
+     },
+     "061D": {
+      "n": 474,
+      "rms_cm": 18.174464112149053
+     },
+     "112A": {
+      "n": 441,
+      "rms_cm": 28.577052257974202
+     },
+     "163D": {
+      "n": 427,
+      "rms_cm": 1.8726436102636963
+     }
+    },
+    "hold": {
+     "bmkg": {
+      "n": 3,
+      "rms_cm": 1.491271428104899
+     },
+     "061D": {
+      "n": 104,
+      "rms_cm": 30.1270428252771
+     },
+     "112A": {
+      "n": 126,
+      "rms_cm": 30.46157439485525
+     },
+     "163D": {
+      "n": 154,
+      "rms_cm": 8.187204373063038
+     }
+    }
+   },
+   "bmkg_prediction_cm": {
+    "RNFM:U": 89.39,
+    "RNFM:N": -42.52,
+    "RNFM:E": -56.4,
+    "BNTI:U": -7.42,
+    "BNTI:N": 39.72,
+    "BNTI:E": -0.18,
+    "NANFI:U": -5.9,
+    "NANFI:N": 35.8,
+    "NANFI:E": -3.58,
+    "KMBFM:U": 8.95,
+    "KMBFM:N": -4.44,
+    "KMBFM:E": -26.4,
+    "LRTI:U": -1.41,
+    "LRTI:N": 0.1,
+    "LRTI:E": 0.82,
+    "SBNI:U": 0.36,
+    "SBNI:N": 3.66,
+    "SBNI:E": -0.57,
+    "UMSSI:U": 0.48,
+    "UMSSI:N": 7.17,
+    "UMSSI:E": 0.91,
+    "WFTFM:U": -1.79,
+    "WFTFM:N": 1.12,
+    "WFTFM:E": 0.48
+   },
+   "gnss_prediction_mm": {
+    "QMKP": [
+     3.19,
+     -12.59,
+     1.13
+    ],
+    "CMAK": [
+     3.06,
+     -12.4,
+     1.2
+    ],
+    "AMBN": [
+     -0.24,
+     -0.99,
+     -0.29
+    ],
+    "OAPT": [
+     -0.33,
+     3.08,
+     0.58
+    ],
+    "CSBY": [
+     -0.59,
+     -0.08,
+     -0.7
+    ],
+    "GBRV": [
+     -0.45,
+     1.64,
+     0.18
+    ],
+    "BRO1": [
+     -0.13,
+     2.38,
+     0.48
+    ],
+    "TIWI": [
+     0.15,
+     0.3,
+     -0.4
+    ],
+    "LKYA": [
+     0.09,
+     0.34,
+     -0.33
+    ],
+    "DARH": [
+     0.1,
+     0.32,
+     -0.34
+    ],
+    "QDRP": [
+     0.09,
+     0.33,
+     -0.33
+    ],
+    "DWNI": [
+     0.09,
+     0.32,
+     -0.33
+    ],
+    "KUNU": [
+     -0.27,
+     0.92,
+     -0.03
+    ],
+    "PLMC": [
+     0.09,
+     0.32,
+     -0.32
+    ],
+    "HWSP": [
+     0.09,
+     0.31,
+     -0.32
+    ],
+    "BEGS": [
+     0.06,
+     0.35,
+     -0.3
+    ],
+    "DARW": [
+     0.06,
+     0.33,
+     -0.29
+    ],
+    "LOON": [
+     0.09,
+     0.3,
+     -0.31
+    ],
+    "FROY": [
+     -0.34,
+     1.54,
+     0.25
+    ],
+    "JOG2": [
+     -0.37,
+     -0.02,
+     -0.44
+    ],
+    "WLAL": [
+     0.05,
+     1.74,
+     0.36
+    ]
+   }
+  }
+ },
+ "pairs": {
+  "published_NP1__vs__published_NP2": {
+   "bmkg": {
+    "sep_rms_noise_units": 5.895758793908319,
+    "recovery_fraction": {
+     "published_NP1": 1.0,
+     "published_NP2": 1.0
+    },
+    "separable": true,
+    "train_rms_cm": {
+     "published_NP1": 8.026455614747064,
+     "published_NP2": 48.216827844176926
+    },
+    "lean": "published_NP1",
+    "n": 21,
+    "sigma_eff_cm": 8.026455614747064
+   },
+   "061D": {
+    "sep_rms_noise_units": 10.09044132237924,
+    "recovery_fraction": {
+     "published_NP1": 1.0,
+     "published_NP2": 1.0
+    },
+    "separable": true,
+    "train_rms_cm": {
+     "published_NP1": 3.4400024219690564,
+     "published_NP2": 34.34074397546812
+    },
+    "lean": "published_NP1",
+    "n": 474,
+    "sigma_eff_cm": 3.4400024219690564
+   },
+   "112A": {
+    "sep_rms_noise_units": 2.5013646005159704,
+    "recovery_fraction": {
+     "published_NP1": 1.0,
+     "published_NP2": 1.0
+    },
+    "separable": true,
+    "train_rms_cm": {
+     "published_NP1": 29.692595564004538,
+     "published_NP2": 68.13184077259135
+    },
+    "lean": "published_NP1",
+    "n": 441,
+    "sigma_eff_cm": 29.692595564004538
+   },
+   "163D": {
+    "sep_rms_noise_units": 6.928944225549115,
+    "recovery_fraction": {
+     "published_NP1": 1.0,
+     "published_NP2": 1.0
+    },
+    "separable": true,
+    "train_rms_cm": {
+     "published_NP1": 14.320613022512852,
+     "published_NP2": 2.0593597610088077
+    },
+    "lean": "published_NP2",
+    "n": 427,
+    "sigma_eff_cm": 2.0593597610088077
+   },
+   "gnss": {
+    "stations": [
+     "QMKP",
+     "CMAK",
+     "AMBN",
+     "OAPT",
+     "CSBY",
+     "GBRV",
+     "BRO1",
+     "TIWI",
+     "LKYA",
+     "DARH",
+     "QDRP",
+     "DWNI",
+     "KUNU",
+     "PLMC",
+     "HWSP",
+     "BEGS",
+     "DARW",
+     "LOON",
+     "FROY",
+     "JOG2",
+     "WLAL"
+    ],
+    "strong_signal_stations": [
+     "QMKP",
+     "CMAK",
+     "OAPT",
+     "BRO1",
+     "WLAL"
+    ],
+    "common_mode_stations": [
+     "TIWI",
+     "LKYA",
+     "DARH",
+     "QDRP",
+     "DWNI",
+     "PLMC",
+     "HWSP",
+     "BEGS",
+     "DARW",
+     "LOON",
+     "JOG2"
+    ],
+    "common_mode_mm": [
+     0.8372257786959381,
+     1.1547052999958396
+    ],
+    "chi2_strong": {
+     "published_NP1": 26.709386293456753,
+     "published_NP2": 21.561839294332025
+    },
+    "chi2_strong_cm_removed": {
+     "published_NP1": 39.3511404943702,
+     "published_NP2": 35.06221141267209
+    },
+    "chi2_all": {
+     "published_NP1": 59.913759911391644,
+     "published_NP2": 55.71773217234581
+    },
+    "chi2_all_cm_removed": {
+     "published_NP1": 55.14348509496625,
+     "published_NP2": 50.13520783991327
+    },
+    "n_strong": 5,
+    "recovery_fraction": {
+     "published_NP1": 0.6175,
+     "published_NP2": 0.6165
+    },
+    "separable": false,
+    "pred_hz_mm_max": {
+     "published_NP1": 15.662968202990537,
+     "published_NP2": 15.195148042143611
+    }
+   }
+  },
+  "patched_NP1__vs__patched_NP2": {
+   "bmkg": {
+    "sep_rms_noise_units": 6.584161872793855,
+    "recovery_fraction": {
+     "patched_NP1": 1.0,
+     "patched_NP2": 1.0
+    },
+    "separable": true,
+    "train_rms_cm": {
+     "patched_NP1": 8.14559933025101,
+     "patched_NP2": 53.21006765982608
+    },
+    "lean": "patched_NP1",
+    "n": 21,
+    "sigma_eff_cm": 8.026455614747064
+   },
+   "061D": {
+    "sep_rms_noise_units": 8.393187000957994,
+    "recovery_fraction": {
+     "patched_NP1": 1.0,
+     "patched_NP2": 1.0
+    },
+    "separable": true,
+    "train_rms_cm": {
+     "patched_NP1": 3.3872436375837007,
+     "patched_NP2": 28.184486292571037
+    },
+    "lean": "patched_NP1",
+    "n": 474,
+    "sigma_eff_cm": 3.4400024219690564
+   },
+   "112A": {
+    "sep_rms_noise_units": 2.2650106190865498,
+    "recovery_fraction": {
+     "patched_NP1": 1.0,
+     "patched_NP2": 1.0
+    },
+    "separable": true,
+    "train_rms_cm": {
+     "patched_NP1": 26.590430218683736,
+     "patched_NP2": 62.27092685776208
+    },
+    "lean": "patched_NP1",
+    "n": 441,
+    "sigma_eff_cm": 29.692595564004538
+   },
+   "163D": {
+    "sep_rms_noise_units": 7.174918616363413,
+    "recovery_fraction": {
+     "patched_NP1": 1.0,
+     "patched_NP2": 1.0
+    },
+    "separable": true,
+    "train_rms_cm": {
+     "patched_NP1": 15.027668804085659,
+     "patched_NP2": 2.0175782873088868
+    },
+    "lean": "patched_NP2",
+    "n": 427,
+    "sigma_eff_cm": 2.0593597610088077
+   },
+   "gnss": {
+    "stations": [
+     "QMKP",
+     "CMAK",
+     "AMBN",
+     "OAPT",
+     "CSBY",
+     "GBRV",
+     "BRO1",
+     "TIWI",
+     "LKYA",
+     "DARH",
+     "QDRP",
+     "DWNI",
+     "KUNU",
+     "PLMC",
+     "HWSP",
+     "BEGS",
+     "DARW",
+     "LOON",
+     "FROY",
+     "JOG2",
+     "WLAL"
+    ],
+    "strong_signal_stations": [
+     "QMKP",
+     "CMAK",
+     "OAPT",
+     "BRO1",
+     "WLAL"
+    ],
+    "common_mode_stations": [
+     "TIWI",
+     "LKYA",
+     "DARH",
+     "QDRP",
+     "DWNI",
+     "PLMC",
+     "HWSP",
+     "BEGS",
+     "DARW",
+     "LOON",
+     "JOG2"
+    ],
+    "common_mode_mm": [
+     0.8372257786959381,
+     1.1547052999958396
+    ],
+    "chi2_strong": {
+     "patched_NP1": 26.08224998495817,
+     "patched_NP2": 21.05517954752529
+    },
+    "chi2_strong_cm_removed": {
+     "patched_NP1": 37.589719927943776,
+     "patched_NP2": 34.48584225289005
+    },
+    "chi2_all": {
+     "patched_NP1": 59.868315811642525,
+     "patched_NP2": 54.956514547581556
+    },
+    "chi2_all_cm_removed": {
+     "patched_NP1": 53.112470268075214,
+     "patched_NP2": 49.588067046161314
+    },
+    "n_strong": 5,
+    "recovery_fraction": {
+     "patched_NP1": 0.6405,
+     "patched_NP2": 0.6525
+    },
+    "separable": false,
+    "pred_hz_mm_max": {
+     "patched_NP1": 15.643744418073014,
+     "patched_NP2": 15.232454204620284
+    }
+   }
+  },
+  "refgeom_NP1__vs__refgeom_NP2": {
+   "bmkg": {
+    "sep_rms_noise_units": 3.639817439131877,
+    "recovery_fraction": {
+     "refgeom_NP1": 1.0,
+     "refgeom_NP2": 1.0
+    },
+    "separable": true,
+    "train_rms_cm": {
+     "refgeom_NP1": 25.318330338244223,
+     "refgeom_NP2": 13.269107333875443
+    },
+    "lean": "refgeom_NP2",
+    "n": 21,
+    "sigma_eff_cm": 8.026455614747064
+   },
+   "061D": {
+    "sep_rms_noise_units": 5.228751790155029,
+    "recovery_fraction": {
+     "refgeom_NP1": 1.0,
+     "refgeom_NP2": 1.0
+    },
+    "separable": true,
+    "train_rms_cm": {
+     "refgeom_NP1": 21.83624998014204,
+     "refgeom_NP2": 18.967581377912705
+    },
+    "lean": "refgeom_NP2",
+    "n": 474,
+    "sigma_eff_cm": 3.4400024219690564
+   },
+   "112A": {
+    "sep_rms_noise_units": 0.7686721203051582,
+    "recovery_fraction": {
+     "refgeom_NP1": 1.0,
+     "refgeom_NP2": 1.0
+    },
+    "separable": true,
+    "train_rms_cm": {
+     "refgeom_NP1": 22.691434838259955,
+     "refgeom_NP2": 27.680184230544906
+    },
+    "lean": "refgeom_NP1",
+    "n": 441,
+    "sigma_eff_cm": 29.692595564004538
+   },
+   "163D": {
+    "sep_rms_noise_units": 3.1801121402812944,
+    "recovery_fraction": {
+     "refgeom_NP1": 1.0,
+     "refgeom_NP2": 1.0
+    },
+    "separable": true,
+    "train_rms_cm": {
+     "refgeom_NP1": 7.708398588498971,
+     "refgeom_NP2": 4.376479551343671
+    },
+    "lean": "refgeom_NP2",
+    "n": 427,
+    "sigma_eff_cm": 2.0593597610088077
+   },
+   "gnss": {
+    "stations": [
+     "QMKP",
+     "CMAK",
+     "AMBN",
+     "OAPT",
+     "CSBY",
+     "GBRV",
+     "BRO1",
+     "TIWI",
+     "LKYA",
+     "DARH",
+     "QDRP",
+     "DWNI",
+     "KUNU",
+     "PLMC",
+     "HWSP",
+     "BEGS",
+     "DARW",
+     "LOON",
+     "FROY",
+     "JOG2",
+     "WLAL"
+    ],
+    "strong_signal_stations": [
+     "QMKP",
+     "CMAK",
+     "OAPT",
+     "BRO1",
+     "WLAL"
+    ],
+    "common_mode_stations": [
+     "CSBY",
+     "TIWI",
+     "QDRP",
+     "DWNI",
+     "PLMC",
+     "HWSP",
+     "BEGS",
+     "DARW",
+     "LOON",
+     "JOG2"
+    ],
+    "common_mode_mm": [
+     0.6197641928338271,
+     1.0166520369239151
+    ],
+    "chi2_strong": {
+     "refgeom_NP1": 6.377429927961848,
+     "refgeom_NP2": 4.946434230429506
+    },
+    "chi2_strong_cm_removed": {
+     "refgeom_NP1": 18.371713405366997,
+     "refgeom_NP2": 12.884968743092118
+    },
+    "chi2_all": {
+     "refgeom_NP1": 45.735670400427395,
+     "refgeom_NP2": 45.33940394309492
+    },
+    "chi2_all_cm_removed": {
+     "refgeom_NP1": 33.97716995642751,
+     "refgeom_NP2": 27.193918574466966
+    },
+    "n_strong": 5,
+    "recovery_fraction": {
+     "refgeom_NP1": 0.6605,
+     "refgeom_NP2": 0.671
+    },
+    "separable": false,
+    "pred_hz_mm_max": {
+     "refgeom_NP1": 13.367499153967906,
+     "refgeom_NP2": 13.192101770554535
+    }
+   }
+  },
+  "patched_NP1__vs__xgrid_NP2": {
+   "bmkg": {
+    "sep_rms_noise_units": 3.989520253418775,
+    "recovery_fraction": {
+     "patched_NP1": 1.0,
+     "xgrid_NP2": 1.0
+    },
+    "separable": true,
+    "train_rms_cm": {
+     "patched_NP1": 8.14559933025101,
+     "xgrid_NP2": 32.34566101520894
+    },
+    "lean": "patched_NP1",
+    "n": 21,
+    "sigma_eff_cm": 8.026455614747064
+   },
+   "061D": {
+    "sep_rms_noise_units": 5.650529740850827,
+    "recovery_fraction": {
+     "patched_NP1": 1.0,
+     "xgrid_NP2": 1.0
+    },
+    "separable": true,
+    "train_rms_cm": {
+     "patched_NP1": 3.3872436375837007,
+     "xgrid_NP2": 18.174464112149053
+    },
+    "lean": "patched_NP1",
+    "n": 474,
+    "sigma_eff_cm": 3.4400024219690564
+   },
+   "112A": {
+    "sep_rms_noise_units": 1.2908338270892667,
+    "recovery_fraction": {
+     "patched_NP1": 1.0,
+     "xgrid_NP2": 1.0
+    },
+    "separable": true,
+    "train_rms_cm": {
+     "patched_NP1": 26.590430218683736,
+     "xgrid_NP2": 28.577052257974202
+    },
+    "lean": "patched_NP1",
+    "n": 441,
+    "sigma_eff_cm": 29.692595564004538
+   },
+   "163D": {
+    "sep_rms_noise_units": 7.236206702902522,
+    "recovery_fraction": {
+     "patched_NP1": 1.0,
+     "xgrid_NP2": 1.0
+    },
+    "separable": true,
+    "train_rms_cm": {
+     "patched_NP1": 15.027668804085659,
+     "xgrid_NP2": 1.8726436102636963
+    },
+    "lean": "xgrid_NP2",
+    "n": 427,
+    "sigma_eff_cm": 2.0593597610088077
+   },
+   "gnss": {
+    "stations": [
+     "QMKP",
+     "CMAK",
+     "AMBN",
+     "OAPT",
+     "CSBY",
+     "GBRV",
+     "BRO1",
+     "TIWI",
+     "LKYA",
+     "DARH",
+     "QDRP",
+     "DWNI",
+     "KUNU",
+     "PLMC",
+     "HWSP",
+     "BEGS",
+     "DARW",
+     "LOON",
+     "FROY",
+     "JOG2",
+     "WLAL"
+    ],
+    "strong_signal_stations": [
+     "QMKP",
+     "CMAK",
+     "OAPT",
+     "BRO1",
+     "WLAL"
+    ],
+    "common_mode_stations": [
+     "TIWI",
+     "LKYA",
+     "DARH",
+     "QDRP",
+     "DWNI",
+     "PLMC",
+     "HWSP",
+     "BEGS",
+     "DARW",
+     "LOON",
+     "JOG2"
+    ],
+    "common_mode_mm": [
+     0.8372257786959381,
+     1.1547052999958396
+    ],
+    "chi2_strong": {
+     "patched_NP1": 26.08224998495817,
+     "xgrid_NP2": 4.482481614105677
+    },
+    "chi2_strong_cm_removed": {
+     "patched_NP1": 37.589719927943776,
+     "xgrid_NP2": 17.13927638153034
+    },
+    "chi2_all": {
+     "patched_NP1": 59.868315811642525,
+     "xgrid_NP2": 40.80517699597472
+    },
+    "chi2_all_cm_removed": {
+     "patched_NP1": 53.112470268075214,
+     "xgrid_NP2": 31.221583101540837
+    },
+    "n_strong": 5,
+    "recovery_fraction": {
+     "patched_NP1": 0.9645,
+     "xgrid_NP2": 0.9755
+    },
+    "separable": true,
+    "pred_hz_mm_max": {
+     "patched_NP1": 15.643744418073014,
+     "xgrid_NP2": 12.983883463685581
+    }
+   }
+  }
+ },
+ "empirical_noise_m": {
+  "bmkg": 0.08026455614747065,
+  "061D": 0.034400024219690566,
+  "112A": 0.29692595564004537,
+  "163D": 0.020593597610088075
+ }
+}

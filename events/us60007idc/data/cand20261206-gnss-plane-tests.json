@@ -1,0 +1,46 @@
+{
+ "training_horizontal_rms_cm": {
+  "ZR_NP1": 0.6019963264469301,
+  "ZR_NP2": 0.9829706112599852,
+  "REF_NP1": 0.4779479063122027,
+  "REF_NP2": 0.9401568506561995
+ },
+ "training_scaled_rms": {
+  "ZR_NP1": 2.444585273533876,
+  "ZR_NP2": 4.740528714101226,
+  "REF_NP1": 2.0487056494471596,
+  "REF_NP2": 4.513512907776493
+ },
+ "old_GF_training_horizontal_rms_cm": {
+  "NP1": 0.5088784629212074,
+  "NP2": 1.2120107235478914
+ },
+ "LCSB_pred_E_cm": {
+  "ZR_NP1": -12.63711060804237,
+  "ZR_NP2": -4.212108895894674,
+  "REF_NP1": -12.745244889573932,
+  "REF_NP2": -3.3851651565978287
+ },
+ "W54_ZR": {
+  "plane_difference_over_sigma_rms": 4.518079786919835,
+  "true_plane_wins_fraction": {
+   "NP1_true": 1.0,
+   "NP2_true": 1.0
+  },
+  "separable": true,
+  "observed_preference": "NP1",
+  "observed_rms_ratio": 1.632851511007751
+ },
+ "W54_REF": {
+  "plane_difference_over_sigma_rms": 4.036940576331669,
+  "true_plane_wins_fraction": {
+   "NP1_true": 1.0,
+   "NP2_true": 1.0
+  },
+  "separable": true,
+  "observed_preference": "NP1",
+  "observed_rms_ratio": 1.9670697124930494
+ },
+ "W62_same_sign": true,
+ "method": "Claude 2026-12-06 us60007idc W54 synthetic separability + W62 sign test for the GNSS plane evidence (page: 'pending').\nSites: the 73 Calais et al. 2025 training offsets + 4 seen hold-outs of the 2026-12-05 C gate (runs/us60007idc_zr/c_joint). Models: paired\nPATCHED far-field baselines (ZR geometry, NP1 257/78 and NP2 349/80) and the patched reference-geometry runs (GCMT 257/87 and 347/85),\nnone of which saw GNSS. Static GFs: installed gf_static_f95 on each grid with the C-run static_data.txt site list.\nW54 (synthetic): truth = one plane's prediction + Gaussian noise with the gate's per-component errors (data_error, 1000 realisations, seed 0);\ncount how often the true plane fits better (horizontal weighted RMS) than the other; separable if >= 95 % both ways AND the RMS plane\ndifference exceeds the noise (difference/sigma RMS > 1). W62: the observed preference (training horizontal RMS) must have the same sign under\nZR and reference geometry."
+}

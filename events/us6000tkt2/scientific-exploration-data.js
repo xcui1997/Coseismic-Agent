@@ -154,8 +154,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "哪一个节面发生滑动？倾角多大？仅靠远震数据能否判定？真实近场数据增加了什么？"
       },
       "finding": {
-        "en": "Teleseismic FF gives a far-field preference for the south-dipping NP1 (5.1%, W41); body-wave CC favours NP1 (P 0.77 vs 0.64). Page plane unresolved pending W47/W54/W62. The far-field NP1 model predicts the BMKG static offsets within ~8 cm RMS, NP2 misfits by ~48 cm (1.6 m spurious uplift at Riung). Dip differs among our ZR solutions: 54° (production) vs 18° (research), USGS 32°.",
-        "zh": "远震 FF 给出远场偏好南倾 NP1（5.1%，W41）；体波 CC 偏向 NP1（P 0.77 对 0.64）。页面节面待 W47/W54/W62，未分辨。远场 NP1 模型对 BMKG 静态位移的预测 RMS 约 8 cm，NP2 约 48 cm（Riung 出现 1.6 m 虚假抬升）。倾角在我们的 ZR 解之间不同：54°（生产）对 18°（研究），USGS 为 32°。"
+        "en": "Plane unresolved. Teleseismic R1 lean for the south-dipping NP1 was 5.1% with the old green_tele, 3.8% with the patched one, and reverses under the USGS geometry (W47/W62); body-wave CC favours NP1 (P 0.76 vs 0.67, patched). The near-field BMKG lean for NP1 is separable (W54) but reverses under USGS geometry (W62); NGL GNSS steps (~11 mm at 410 km) fit both planes. The far-field NP1 model predicts the BMKG static offsets within ~8 cm RMS, NP2 misfits by ~48 cm (1.6 m spurious uplift at Riung). Dip differs among our ZR solutions: 54° (production) vs 18° (research), USGS 32°.",
+        "zh": "节面未分辨。远震 R1 对南倾 NP1 的偏向在旧 green_tele 下为 5.1%，修正后为 3.8%，并在 USGS 几何下反向（W47/W62）；体波 CC 偏向 NP1（修正后 P 0.76 对 0.67）。近场 BMKG 对 NP1 的偏向可分（W54），但在 USGS 几何下反向（W62）；NGL GNSS 阶跃（410 km 处约 11 mm）两节面都能拟合。远场 NP1 模型对 BMKG 静态位移的预测 RMS 约 8 cm，NP2 约 48 cm（Riung 出现 1.6 m 虚假抬升）。倾角在我们的 ZR 解之间不同：54°（生产）对 18°（研究），USGS 为 32°。"
       },
       "approach": {
         "en": "Rerun the A FF on a south-dipping plane with dips 18°, 32°, 54° (same data and prior moment), and score each by the pre-registered near-field hold-out and teleseismic objective.",

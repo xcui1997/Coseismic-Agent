@@ -184,8 +184,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "破裂沿北倾约 55–63° 的东西向节面，还是东南东倾约 56° 的北北东向节面？为什么两者都不近水平？"
       },
       "finding": {
-        "en": "Far-field objective margin 4.3% (6.0 km/s 2.9%, GCMT geometry 2.5%) — below R1; BP arrays PSF-unresolved; no geodesy. Unresolved. Both planes make 57–88° with the Slab2 surface, unlike the subhorizontal planes found for Tonga intermediate-depth events.",
-        "zh": "远场目标函数差 4.3%（6.0 km/s 2.9%，GCMT 几何 2.5%）——低于 R1；BP 阵列 PSF 未分辨；无大地测量。未分辨。两节面与 Slab2 顶面夹角 57–88°，不同于汤加中深源常见的近水平断层面。"
+        "en": "Far-field objective margin 5.4% with the SH-fixed GF (old GF 4.3%), but 3.8% at 6.0 km/s and the old-GF GCMT geometry flips sign (2.5%) — a far-field lean only; BP arrays PSF-unresolved; no geodesy. Unresolved. Both planes make 57–88° with the Slab2 surface, unlike the subhorizontal planes found for Tonga intermediate-depth events.",
+        "zh": "远场目标函数差 SH 修正 GF 下 5.4%（旧 GF 4.3%），但 6.0 km/s 为 3.8%，旧 GF 的 GCMT 几何变号（2.5%）——仅为远场倾向；BP 阵列 PSF 未分辨；无大地测量。未分辨。两节面与 Slab2 顶面夹角 57–88°，不同于汤加中深源常见的近水平断层面。"
       },
       "approach": {
         "en": "Directivity from P and pP/sP pulse widths at many azimuths (Warren-style), multi-array BP with a resolved combined PSF, and relocation of the five aftershocks relative to the mainshock.",
