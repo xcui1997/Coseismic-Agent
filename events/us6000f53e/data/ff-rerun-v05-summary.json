@@ -1,0 +1,323 @@
+{
+ "event_id": "us6000f53e",
+ "nn": 4,
+ "fm": {
+  "planes": [
+   [
+    228.4,
+    64.3,
+    110.7
+   ],
+   [
+    7.4,
+    32.6,
+    53.8
+   ]
+  ],
+  "mw": 7.892,
+  "m0_nm": 8.675599878825861e+20,
+  "depth_km": 38.0,
+  "centroid": {
+   "time_shift": 60.0,
+   "north_shift": -136420.6194901876,
+   "east_shift": 0.0,
+   "depth": 38000.0,
+   "duration": 20.0
+  },
+  "indeterminate": false,
+  "indeterminacy": {
+   "status": "determinate",
+   "rule": "R-IND2",
+   "reasons": [],
+   "family_kagan_spread_deg": 1.9,
+   "quadrant_max_kagan_deg": 13.786
+  },
+  "damping": 0.0,
+  "kagan_to_sandbox_deg": 0.0,
+  "sandbox_reference": "Aspect/handoff/method_repair_20261206/fm_wphase_v05_20261206/results/V8_shallow_cv/us6000f53e/SUMMARY.json",
+  "temporal_guard": "bypassed_no_ledger (as solve_v05.py)",
+  "label": null
+ },
+ "ff": {
+  "computed": true,
+  "mode": "scientific",
+  "r1_pct": 1.83,
+  "lower_objective_plane": "NP2",
+  "preferred_plane_reported": false,
+  "flips_with_vmax": false,
+  "edge_max_pct": 13.8,
+  "edge_trigger": true,
+  "mw": 7.89,
+  "prior_mw": 7.892,
+  "fit_rejected": false,
+  "r1_v6_pct": 1.73,
+  "lower_objective_plane_v6": "NP2",
+  "edge_max_by_plane_pct": {
+   "NP1": 12.1,
+   "NP2": 13.8
+  },
+  "W26_triggered_edges": {
+   "NP1": [
+    "down_dip_row"
+   ],
+   "NP2": [
+    "down_dip_row"
+   ],
+   "NP1_v6": [],
+   "NP2_v6": [
+    "down_dip_row",
+    "strike_start_col"
+   ]
+  }
+ },
+ "old_ff": {
+  "computed": true,
+  "mode": "scientific",
+  "r1_pct": 5.2,
+  "lower_objective_plane": "NP2",
+  "preferred_plane_reported": true,
+  "flips_with_vmax": false,
+  "flips_with_ref_geometry": false,
+  "edge_max_pct": 11.9,
+  "edge_trigger": true,
+  "mw": 7.79,
+  "prior_mw": 7.8,
+  "fit_rejected": false
+ },
+ "old_fm": {
+  "planes": [
+   [
+    225,
+    45,
+    114
+   ],
+   [
+    13,
+    50,
+    68
+   ]
+  ],
+  "mw": 7.8
+ },
+ "changed_conclusions": [
+  "far-field plane preference reported True -> False (R1 5.2 -> 1.83 %)",
+  "R1 5.2 -> 1.83 %: NP2 (shallow 7/33) still lower but preference lost."
+ ],
+ "metrics": {
+  "NP1": {
+   "strike": 228.39823532999097,
+   "dip": 64.26542307083034,
+   "max_vel": 3.125,
+   "grid": "27x9 cells 7.53x5.57 km",
+   "stk_subfaults": 27,
+   "dip_subfaults": 9,
+   "hyp_stk": 14,
+   "hyp_dip": 4,
+   "Mw": 7.888456654270275,
+   "M0_Nm": 8.564164121349996e+20,
+   "t05_s": 12.052864864791657,
+   "t50_s": 56.73610763353332,
+   "t95_s": 94.59376284462053,
+   "main_pulse_end_s": 97.68,
+   "peak_slip_m": 4.97324097,
+   "peak_cell_row_col": [
+    6,
+    25
+   ],
+   "centroid_depth_km": 29.79065974043166,
+   "objective": 0.193807065,
+   "avg_misfit": 0.1776819930561306,
+   "slip_smoothness_coef": 0.000171563574,
+   "P_cc": 0.8194792513238398,
+   "SH_cc": 0.309962821904965,
+   "P_syn_over_obs": 0.4007765107025546,
+   "SH_syn_over_obs": 0.2833701619418753,
+   "SH_gain_needed": 0.8055520680752032,
+   "syn_SH_over_P": 3.9077341149041818,
+   "obs_SH_over_P": 3.8320401708776712,
+   "n_P": 6,
+   "n_SH": 9,
+   "edge_fractions": {
+    "strike_start_col": 0.019751636891019237,
+    "strike_end_col": 0.0758531703497525,
+    "down_dip_row": 0.1211842472066499,
+    "up_dip_row": 0.05334993479526844
+   },
+   "up_dip_row_counted": true,
+   "top_edge_depth_km": 5.241699999999998,
+   "W26_triggered_edges": [
+    "down_dip_row"
+   ],
+   "along_strike_L90_km": 189.26780609698707,
+   "along_strike_L_slip30_km": 203.42377025854657,
+   "down_dip_W90_km": 47.79618958041691,
+   "solution_sha256": "854c450453c0f5d1715e9d03b8e7cf2ed4828f235a6fc65d761f5bc9e514a430"
+  },
+  "NP2": {
+   "strike": 7.393188532454454,
+   "dip": 32.56717316984803,
+   "max_vel": 3.125,
+   "grid": "21x11 cells 9.69x7.62 km",
+   "stk_subfaults": 21,
+   "dip_subfaults": 11,
+   "hyp_stk": 11,
+   "hyp_dip": 5,
+   "Mw": 7.8894690359129065,
+   "M0_Nm": 8.594162356020001e+20,
+   "t05_s": 19.409887651404876,
+   "t50_s": 57.74504996239102,
+   "t95_s": 89.5627865049158,
+   "main_pulse_end_s": 93.09,
+   "peak_slip_m": 3.6334903,
+   "peak_cell_row_col": [
+    8,
+    1
+   ],
+   "centroid_depth_km": 33.40194987716681,
+   "objective": 0.190320313,
+   "avg_misfit": 0.17222140713790396,
+   "slip_smoothness_coef": 0.000261056528,
+   "P_cc": 0.7853302878633407,
+   "SH_cc": 0.5090733309233759,
+   "P_syn_over_obs": 0.4359969841933884,
+   "SH_syn_over_obs": 0.26551487314501854,
+   "SH_gain_needed": 1.2997905081411867,
+   "syn_SH_over_P": 2.6018746784651636,
+   "obs_SH_over_P": 3.8320401708776712,
+   "n_P": 6,
+   "n_SH": 9,
+   "edge_fractions": {
+    "strike_start_col": 0.09900487269756904,
+    "strike_end_col": 0.027241992913480766,
+    "down_dip_row": 0.13813529356568713,
+    "up_dip_row": 0.028491435913877237
+   },
+   "up_dip_row_counted": true,
+   "top_edge_depth_km": 4.330099999999999,
+   "W26_triggered_edges": [
+    "down_dip_row"
+   ],
+   "along_strike_L90_km": 188.76375849314428,
+   "along_strike_L_slip30_km": 203.42377025854657,
+   "down_dip_W90_km": 76.76423031984255,
+   "solution_sha256": "e1e46e1e0dc9d114a19f38e9a42375e6054012ad601e9f018c53d87e11c14ead"
+  },
+  "NP1_v6": {
+   "strike": 228.39823532999097,
+   "dip": 64.26542307083034,
+   "max_vel": 6.0,
+   "grid": "27x9 cells 7.53x5.57 km",
+   "stk_subfaults": 27,
+   "dip_subfaults": 9,
+   "hyp_stk": 14,
+   "hyp_dip": 4,
+   "Mw": 7.889089896030985,
+   "M0_Nm": 8.582915642099997e+20,
+   "t05_s": 11.500837077372541,
+   "t50_s": 58.098520085739494,
+   "t95_s": 93.39047869572065,
+   "main_pulse_end_s": null,
+   "peak_slip_m": 5.615468140000001,
+   "peak_cell_row_col": [
+    2,
+    25
+   ],
+   "centroid_depth_km": 25.533877539014284,
+   "objective": 0.191183314,
+   "avg_misfit": 0.17679315791532002,
+   "slip_smoothness_coef": 0.000182383825,
+   "P_cc": 0.8026946247990635,
+   "SH_cc": 0.21740411992900469,
+   "P_syn_over_obs": 0.4274571031543888,
+   "SH_syn_over_obs": 0.2567688694176752,
+   "SH_gain_needed": 0.8379876891444799,
+   "syn_SH_over_P": 3.3469420573837887,
+   "obs_SH_over_P": 3.8320401708776712,
+   "n_P": 6,
+   "n_SH": 9,
+   "edge_fractions": {
+    "strike_start_col": 0.024509258714854446,
+    "strike_end_col": 0.08639340416709185,
+    "down_dip_row": 0.07778382014210895,
+    "up_dip_row": 0.07662826671323086
+   },
+   "up_dip_row_counted": true,
+   "top_edge_depth_km": 5.241699999999998,
+   "W26_triggered_edges": [],
+   "along_strike_L90_km": 194.46863284694624,
+   "along_strike_L_slip30_km": 203.42377025854657,
+   "down_dip_W90_km": 46.51486283057197,
+   "solution_sha256": "32fb4a403ce00392445bf3200bb861b0857d731012d130bfdc6913a8438a7a46"
+  },
+  "NP2_v6": {
+   "strike": 7.393188532454454,
+   "dip": 32.56717316984803,
+   "max_vel": 6.0,
+   "grid": "21x11 cells 9.69x7.62 km",
+   "stk_subfaults": 21,
+   "dip_subfaults": 11,
+   "hyp_stk": 11,
+   "hyp_dip": 5,
+   "Mw": 7.888822840517175,
+   "M0_Nm": 8.5750026075e+20,
+   "t05_s": 19.07249298006418,
+   "t50_s": 50.830918506287475,
+   "t95_s": 79.82337727874294,
+   "main_pulse_end_s": 70.03,
+   "peak_slip_m": 4.05482941,
+   "peak_cell_row_col": [
+    9,
+    1
+   ],
+   "centroid_depth_km": 32.25105238178735,
+   "objective": 0.187934369,
+   "avg_misfit": 0.17398994105440577,
+   "slip_smoothness_coef": 0.000272048754,
+   "P_cc": 0.8202509692502652,
+   "SH_cc": 0.20232538781281434,
+   "P_syn_over_obs": 0.5302325697759664,
+   "SH_syn_over_obs": 0.22130940749511954,
+   "SH_gain_needed": 0.44553317249090624,
+   "syn_SH_over_P": 1.9207463851565527,
+   "obs_SH_over_P": 3.8320401708776712,
+   "n_P": 6,
+   "n_SH": 9,
+   "edge_fractions": {
+    "strike_start_col": 0.10167742680770958,
+    "strike_end_col": 0.04330693330346023,
+    "down_dip_row": 0.1244329458356961,
+    "up_dip_row": 0.03010789620917325
+   },
+   "up_dip_row_counted": true,
+   "top_edge_depth_km": 4.330099999999999,
+   "W26_triggered_edges": [
+    "down_dip_row",
+    "strike_start_col"
+   ],
+   "along_strike_L90_km": 192.14372604991962,
+   "along_strike_L_slip30_km": 203.42377025854657,
+   "down_dip_W90_km": 77.31133619474542,
+   "solution_sha256": "45700218491d5473e87a745b6ca51f2ef2368b764f59abaa1ce9e28a71f54595"
+  }
+ },
+ "paths": {
+  "event_dir": "Aspect/handoff/ff_rerun_v05_20261206/us6000f53e",
+  "fm_result": "Aspect/handoff/ff_rerun_v05_20261206/us6000f53e/FM_V05_RESULT.json",
+  "runs": {
+   "NP1": "Aspect/handoff/ff_rerun_v05_20261206/us6000f53e/zr_v05/us6000f53e/ff/runs_consumer_v2/NP1/B_seed-7",
+   "NP2": "Aspect/handoff/ff_rerun_v05_20261206/us6000f53e/zr_v05/us6000f53e/ff/runs_consumer_v2/NP2/B_seed-7",
+   "NP1_v6": "Aspect/handoff/ff_rerun_v05_20261206/us6000f53e/zr_v05/us6000f53e/ff/runs_consumer_v2/NP1/B_v6_seed-7",
+   "NP2_v6": "Aspect/handoff/ff_rerun_v05_20261206/us6000f53e/zr_v05/us6000f53e/ff/runs_consumer_v2/NP2/B_v6_seed-7"
+  }
+ },
+ "deviations": [
+  "FM: installed solve_mechanism_from_local_wphase(profile v05, save_outputs=True) with guard_fm_solver_inputs bypassed because the copied workspace has no meta/temporal_source_ledger.json (same as sandbox solve_v05.py).",
+  "FM prior file: the installed solver writes meta/mechanism.wphase.json (no meta/mechanism.json); that file is used as the FF mechanism.json.",
+  "GF: installed (SH-fixed) green_tele, as in the published patched values; routed through ff_shared_gf with a cache root local to this event dir (gf_cache_local/) instead of the campaign-wide ff_gf_cache, so no entries are written outside the event dir. GF numerics identical (new FM geometry means no reusable shared entries anyway).",
+  "FM centroid: recorded as context (binding/bridge, mechanism centroid_time) but not imposed, exactly as in the original recipe (FF origin = catalogue hypocentre/OT; tensor_info uses event lat/lon/depth).",
+  "No reference mechanism used in FM or FF setup (D-04); references appear only in old_ff.",
+  "FM evidence/gate assertions of the original prepare_zr.py (Mode A production evidence manifest, gate status == passed) replaced by recording the v05 FM binding (V05_FM_BINDING.json); under D-2026-12-06-01 gates do not block A.",
+  "Data: original raw FDSN capture reused byte-verified (receipt sha256), SAC staging and processing redone with the installed managed producer at the new M0 (same recipe); station selection reproduced exactly (see logs/prepare_v05.log).",
+  "Runs scheduled on 1-2 assigned cores (sequential where needed) instead of 4 parallel cores; no numerical effect."
+ ]
+}

@@ -193,16 +193,16 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "断层几何"
       },
       "title": {
-        "en": "Which fault broke, and why does the far-field objective prefer the wrong plane?",
-        "zh": "哪条断层破裂？为什么远场目标函数偏好错误的节面？"
+        "en": "Which fault broke, and why did the pre-v0.5 far-field objective prefer the other plane?",
+        "zh": "哪条断层破裂？为什么 v0.5 之前的远场目标函数偏好另一节面？"
       },
       "finding": {
-        "en": "Far-field preference only: our FF objective favours the NNE plane by 8.4% (T-candidate prior 1.7%, expanded grid 9.7%), but the NISAR step strikes 112°, ~15 km SSW of the epicentre, and the pre-event fault map and all post-event models favour a WNW left-lateral fault → plane unresolved (W41).",
-        "zh": "仅为远场偏好：本项目 FF 目标函数以 8.4% 偏好北北东节面（T 候选先验 1.7%，扩网 9.7%），但 NISAR 阶跃走向 112°、位于震中以南南西约 15 km，震前断层图与所有震后模型都支持西北西向左旋断层 → 断层面未分辨（W41）。"
+        "en": "Updated 2026-12-07: on the v0.5 FM the FF rerun leans to the WNW NP1 285/63 by only 3.7% (no preferred plane, W41). On the superseded ZR FM the FF objective had favoured the NNE plane by 8.4% (T-candidate prior 1.7%, expanded grid 9.7%); the NISAR step strikes 112°, ~15 km SSW of the epicentre, and the pre-event fault map and all post-event models favour a WNW left-lateral fault → plane unresolved by A (W41), now without a sign conflict.",
+        "zh": "2026-12-07 更新：在 v0.5 FM 上 FF 重跑仅以 3.7% 倾向西北西 NP1 285/63（不报告优选节面，W41）。在被取代的 ZR FM 上 FF 目标函数曾以 8.4% 偏好北北东节面（T 候选先验 1.7%，扩网 9.7%）；NISAR 阶跃走向 112°、位于震中以南南西约 15 km，震前断层图与所有震后模型都支持西北西向左旋断层 → A 的断层面未分辨（W41），但已无符号冲突。"
       },
       "approach": {
-        "en": "Re-run the WNW plane with a NE dip of 50–70°, its top at the surface and its trace on the NISAR step; compare the teleseismic objective with the 86° NP1 and with NP2 under identical data.",
-        "zh": "在相同数据下，以北东倾 50–70°、顶边到地表、断迹位于 NISAR 阶跃的西北西节面重跑，并与 86° 的 NP1 和 NP2 比较远场目标函数。"
+        "en": "Re-run the WNW plane with a NE dip of 50–70°, its top at the surface and its trace on the NISAR step; compare the teleseismic objective with the v0.5 NP1 (63°) and NP2 under identical data.",
+        "zh": "在相同数据下，以北东倾 50–70°、顶边到地表、断迹位于 NISAR 阶跃的西北西节面重跑，并与 v0.5 的 NP1（63°）和 NP2 比较远场目标函数。"
       },
       "hypotheses": {
         "en": "H1: the oblique production rake (−30°) and near-vertical NP1 bias the plane choice. H2: a multi-segment rupture is fitted better by a single plane at the conjugate orientation. H3: the reference geometry (USGS/GCMT dips, W47) reverses or removes the far-field preference (T geometry 1.7%; GCMT-geometry run 2026-12-06: reversed, 1.2% toward WNW). SH absolute amplitude is not used (W34).",
@@ -262,8 +262,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "破裂是否以约 35–43 s 的独立东段结束？"
       },
       "finding": {
-        "en": "BP QC peaks lie 35–80 km ESE at 28–43 s on two arrays (EU, AK; diagnostic positions: no PSF-pass array, W37); NP1 slip concentrates 20–60 km ESE; our t95 is 52 s (NP1).",
-        "zh": "两个阵列（EU、AK；仅为诊断峰位：无 PSF 通过阵列，W37）的 BP QC 峰在 28–43 s 位于东南东 35–80 km；NP1 滑动集中于东南东 20–60 km；NP1 t95 为 52 s。"
+        "en": "BP QC peaks lie 35–80 km ESE at 28–43 s on two arrays (EU, AK; diagnostic positions: no PSF-pass array, W37); v0.5-rerun NP1 slip concentrates 25–65 km ESE; its t95 is 49 s.",
+        "zh": "两个阵列（EU、AK；仅为诊断峰位：无 PSF 通过阵列，W37）的 BP QC 峰在 28–43 s 位于东南东 35–80 km；v0.5 重跑 NP1 滑动集中于东南东 25–65 km；其 t95 为 49 s。"
       },
       "approach": {
         "en": "Calibrate BP time with the USGS moment-rate function and the aftershock extent; image with a same-operator noise gate; compare segment times.",
@@ -327,8 +327,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "速率 ≤ 9 mm/yr 的断层如何产生 ≥ 10 m 的滑动？滑动是否从成熟断层跳到不成熟断层？"
       },
       "finding": {
-        "en": "Not addressed before this round. Our NP1 peak slip is 9.38 m (USGS 11.06 m); at ≤ 9 mm/yr this needs > 1,000 years of loading, or slip shared with structures not in the fault database.",
-        "zh": "本轮之前未涉及。本项目 NP1 峰值滑动 9.38 m（USGS 11.06 m）；按 ≤ 9 mm/yr 需要 > 1,000 年加载，或滑动分配到断层库未收录的构造上。"
+        "en": "Not addressed before this round. Our v0.5-rerun NP1 peak slip is 9.11 m (USGS 11.06 m); at ≤ 9 mm/yr this needs > 1,000 years of loading, or slip shared with structures not in the fault database.",
+        "zh": "本轮之前未涉及。本项目 v0.5 重跑 NP1 峰值滑动 9.11 m（USGS 11.06 m）；按 ≤ 9 mm/yr 需要 > 1,000 年加载，或滑动分配到断层库未收录的构造上。"
       },
       "approach": {
         "en": "Compare peak and average slip of all models with geologic rates and the 1913 Tonosí event; test whether slip extends onto mapped secondary faults using the NISAR step geometry.",

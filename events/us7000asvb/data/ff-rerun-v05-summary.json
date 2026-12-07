@@ -1,0 +1,317 @@
+{
+ "event_id": "us7000asvb",
+ "nn": 5,
+ "fm": {
+  "planes": [
+   [
+    65.4,
+    69.6,
+    93.8
+   ],
+   [
+    234.6,
+    20.8,
+    79.9
+   ]
+  ],
+  "mw": 7.852,
+  "m0_nm": 7.5406241650842e+20,
+  "depth_km": 38.0,
+  "centroid": {
+   "time_shift": 45.0,
+   "north_shift": -18151.395219846756,
+   "east_shift": -54454.185659540264,
+   "depth": 38000.0,
+   "duration": 70.0
+  },
+  "indeterminate": false,
+  "indeterminacy": {
+   "status": "determinate",
+   "rule": "R-IND2",
+   "reasons": [],
+   "family_kagan_spread_deg": 1.8,
+   "quadrant_max_kagan_deg": 5.776
+  },
+  "damping": 0.0,
+  "kagan_to_sandbox_deg": 0.0,
+  "sandbox_reference": "Aspect/handoff/method_repair_20261206/fm_wphase_v05_20261206/results/V8_shallow_cv/us7000asvb/SUMMARY.json",
+  "temporal_guard": "bypassed_no_ledger (as solve_v05.py)",
+  "label": null
+ },
+ "ff": {
+  "computed": true,
+  "mode": "scientific",
+  "r1_pct": 4.66,
+  "lower_objective_plane": "NP1",
+  "preferred_plane_reported": false,
+  "flips_with_vmax": false,
+  "edge_max_pct": 11.5,
+  "edge_trigger": true,
+  "mw": 7.85,
+  "prior_mw": 7.852,
+  "fit_rejected": false,
+  "r1_v6_pct": 5.14,
+  "lower_objective_plane_v6": "NP1",
+  "edge_max_by_plane_pct": {
+   "NP1": 11.5,
+   "NP2": 4.0
+  },
+  "W26_triggered_edges": {
+   "NP1": [
+    "down_dip_row"
+   ],
+   "NP2": [],
+   "NP1_v6": [
+    "down_dip_row"
+   ],
+   "NP2_v6": []
+  }
+ },
+ "old_ff": {
+  "computed": true,
+  "mode": "scientific",
+  "r1_pct": 3.64,
+  "lower_objective_plane": "NP1",
+  "preferred_plane_reported": false,
+  "flips_with_vmax": false,
+  "flips_with_ref_geometry": true,
+  "edge_max_pct": 11.4,
+  "edge_trigger": true,
+  "mw": 7.71,
+  "prior_mw": 7.71,
+  "fit_rejected": false
+ },
+ "old_fm": {
+  "planes": [
+   [
+    64.1,
+    56.7,
+    94.5
+   ],
+   [
+    236.0,
+    33.6,
+    83.2
+   ]
+  ],
+  "mw": 7.71
+ },
+ "changed_conclusions": [
+  "FF Mw 7.71 -> 7.85",
+  "R1 3.64 -> 4.66 % (< 5 %, still unresolved), same lower plane NP1 (steep). FF Mw follows the new FM M0 prior (7.71 -> 7.85)."
+ ],
+ "metrics": {
+  "NP1": {
+   "strike": 65.42813414819828,
+   "dip": 69.57142481790505,
+   "max_vel": 3.125,
+   "grid": "25x9 cells 7.77x6.57 km",
+   "stk_subfaults": 25,
+   "dip_subfaults": 9,
+   "hyp_stk": 13,
+   "hyp_dip": 4,
+   "Mw": 7.849336526262531,
+   "M0_Nm": 7.481777513599992e+20,
+   "t05_s": 9.10899578629566,
+   "t50_s": 31.833555504615678,
+   "t95_s": 75.8618685015228,
+   "main_pulse_end_s": 82.33,
+   "peak_slip_m": 4.12767273,
+   "peak_cell_row_col": [
+    2,
+    6
+   ],
+   "centroid_depth_km": 34.780329690245026,
+   "objective": 0.172935188,
+   "avg_misfit": 0.15221783627303603,
+   "slip_smoothness_coef": 0.000301500055,
+   "P_cc": 0.9092509885312463,
+   "SH_cc": 0.7039750207973912,
+   "P_syn_over_obs": 0.7064469976286721,
+   "SH_syn_over_obs": 0.648600314635249,
+   "SH_gain_needed": 1.0728089134127239,
+   "syn_SH_over_P": 3.5997199671651723,
+   "obs_SH_over_P": 3.771412429357593,
+   "n_P": 57,
+   "n_SH": 30,
+   "edge_fractions": {
+    "strike_start_col": 0.03980798138659048,
+    "strike_end_col": 0.010817174107741969,
+    "down_dip_row": 0.11536938226657723,
+    "up_dip_row": 0.04470591973525001
+   },
+   "up_dip_row_counted": true,
+   "top_edge_depth_km": 6.439999999999997,
+   "W26_triggered_edges": [
+    "down_dip_row"
+   ],
+   "along_strike_L90_km": 162.27687681637022,
+   "along_strike_L_slip30_km": 147.54275391089482,
+   "down_dip_W90_km": 55.958901334465246,
+   "solution_sha256": "2bd433199a9eabeddc6996b6fa1e1cf4fded28c5d1fa17ee511fc21ed0d35bef"
+  },
+  "NP2": {
+   "strike": 234.61286223582178,
+   "dip": 20.766732905292205,
+   "max_vel": 3.125,
+   "grid": "15x15 cells 12.94x10.42 km",
+   "stk_subfaults": 15,
+   "dip_subfaults": 15,
+   "hyp_stk": 8,
+   "hyp_dip": 7,
+   "Mw": 7.850339737477944,
+   "M0_Nm": 7.507746604199998e+20,
+   "t05_s": 11.145051846304039,
+   "t50_s": 33.54560735749648,
+   "t95_s": 76.40297990382024,
+   "main_pulse_end_s": 79.95,
+   "peak_slip_m": 2.52117447,
+   "peak_cell_row_col": [
+    8,
+    10
+   ],
+   "centroid_depth_km": 30.118632417325216,
+   "objective": 0.180987388,
+   "avg_misfit": 0.14775066742835172,
+   "slip_smoothness_coef": 0.000658732606,
+   "P_cc": 0.9088105983206599,
+   "SH_cc": 0.758500002941257,
+   "P_syn_over_obs": 0.7093814063658349,
+   "SH_syn_over_obs": 0.5676134156034554,
+   "SH_gain_needed": 1.2583949617916472,
+   "syn_SH_over_P": 3.2227078908810043,
+   "obs_SH_over_P": 3.771412429357593,
+   "n_P": 57,
+   "n_SH": 30,
+   "edge_fractions": {
+    "strike_start_col": 0.004764874733516915,
+    "strike_end_col": 0.03979070042572815,
+    "down_dip_row": 0.026190711856204498,
+    "up_dip_row": 0.03888018141644568
+   },
+   "up_dip_row_counted": true,
+   "top_edge_depth_km": 3.9760000000000115,
+   "W26_triggered_edges": [],
+   "along_strike_L90_km": 151.52063564616572,
+   "along_strike_L_slip30_km": 103.53877467431215,
+   "down_dip_W90_km": 135.17849884264456,
+   "solution_sha256": "e0b00571698c1a598258f27b110a74814be1f177f593223f06fe31ce561d34c6"
+  },
+  "NP1_v6": {
+   "strike": 65.42813414819828,
+   "dip": 69.57142481790505,
+   "max_vel": 6.0,
+   "grid": "25x9 cells 7.77x6.57 km",
+   "stk_subfaults": 25,
+   "dip_subfaults": 9,
+   "hyp_stk": 13,
+   "hyp_dip": 4,
+   "Mw": 7.8485170183504716,
+   "M0_Nm": 7.4606304339e+20,
+   "t05_s": 8.841736624272064,
+   "t50_s": 31.06377045897357,
+   "t95_s": 75.9355857046048,
+   "main_pulse_end_s": 50.370000000000005,
+   "peak_slip_m": 3.5070291099999995,
+   "peak_cell_row_col": [
+    3,
+    5
+   ],
+   "centroid_depth_km": 35.32623874814232,
+   "objective": 0.16619949,
+   "avg_misfit": 0.15230564369785232,
+   "slip_smoothness_coef": 0.000297151768,
+   "P_cc": 0.9126754387971722,
+   "SH_cc": 0.7245751150778754,
+   "P_syn_over_obs": 0.7421876366923735,
+   "SH_syn_over_obs": 0.7092424193685232,
+   "SH_gain_needed": 1.0448783887406732,
+   "syn_SH_over_P": 3.7245001455855418,
+   "obs_SH_over_P": 3.771412429357593,
+   "n_P": 57,
+   "n_SH": 30,
+   "edge_fractions": {
+    "strike_start_col": 0.02193314646125163,
+    "strike_end_col": 0.021769124799698787,
+    "down_dip_row": 0.10360258356825616,
+    "up_dip_row": 0.042185093295859476
+   },
+   "up_dip_row_counted": true,
+   "top_edge_depth_km": 6.439999999999997,
+   "W26_triggered_edges": [
+    "down_dip_row"
+   ],
+   "along_strike_L90_km": 172.41179651434797,
+   "along_strike_L_slip30_km": 178.60438631318846,
+   "down_dip_W90_km": 55.36933990887823,
+   "solution_sha256": "1718c87fc129af32333a91f8b3f7f325927f94de5cb379cf1a2ce495d1b7d8d3"
+  },
+  "NP2_v6": {
+   "strike": 234.61286223582178,
+   "dip": 20.766732905292205,
+   "max_vel": 6.0,
+   "grid": "15x15 cells 12.94x10.42 km",
+   "stk_subfaults": 15,
+   "dip_subfaults": 15,
+   "hyp_stk": 8,
+   "hyp_dip": 7,
+   "Mw": 7.851381866961841,
+   "M0_Nm": 7.534818587199996e+20,
+   "t05_s": 10.499356488017069,
+   "t50_s": 34.02224717559393,
+   "t95_s": 75.6443680023633,
+   "main_pulse_end_s": 82.24,
+   "peak_slip_m": 2.31279739,
+   "peak_cell_row_col": [
+    10,
+    9
+   ],
+   "centroid_depth_km": 33.972332305944825,
+   "objective": 0.174748674,
+   "avg_misfit": 0.14854766581365933,
+   "slip_smoothness_coef": 0.000641002553,
+   "P_cc": 0.9036597145320928,
+   "SH_cc": 0.7550354733296321,
+   "P_syn_over_obs": 0.7219502013145714,
+   "SH_syn_over_obs": 0.5860270693529404,
+   "SH_gain_needed": 1.1482551472303577,
+   "syn_SH_over_P": 3.334666655522592,
+   "obs_SH_over_P": 3.771412429357593,
+   "n_P": 57,
+   "n_SH": 30,
+   "edge_fractions": {
+    "strike_start_col": 0.012218250238485317,
+    "strike_end_col": 0.05223346779291919,
+    "down_dip_row": 0.030923603840419218,
+    "up_dip_row": 0.042711197924088486
+   },
+   "up_dip_row_counted": true,
+   "top_edge_depth_km": 3.9760000000000115,
+   "W26_triggered_edges": [],
+   "along_strike_L90_km": 159.71410216384902,
+   "along_strike_L_slip30_km": 142.3658151771792,
+   "down_dip_W90_km": 141.7470955619312,
+   "solution_sha256": "ff0fd9b3abd36b3d805bf5f93caea21cc4cf62b208356ffeeb7587314bf3cf02"
+  }
+ },
+ "paths": {
+  "event_dir": "Aspect/handoff/ff_rerun_v05_20261206/us7000asvb",
+  "fm_result": "Aspect/handoff/ff_rerun_v05_20261206/us7000asvb/FM_V05_RESULT.json",
+  "runs": {
+   "NP1": "Aspect/handoff/ff_rerun_v05_20261206/us7000asvb/zr_v05/us7000asvb/ff/runs_consumer_v2/NP1/B_seed-7",
+   "NP2": "Aspect/handoff/ff_rerun_v05_20261206/us7000asvb/zr_v05/us7000asvb/ff/runs_consumer_v2/NP2/B_seed-7",
+   "NP1_v6": "Aspect/handoff/ff_rerun_v05_20261206/us7000asvb/zr_v05/us7000asvb/ff/runs_consumer_v2/NP1/B_v6_seed-7",
+   "NP2_v6": "Aspect/handoff/ff_rerun_v05_20261206/us7000asvb/zr_v05/us7000asvb/ff/runs_consumer_v2/NP2/B_v6_seed-7"
+  }
+ },
+ "deviations": [
+  "FM: installed solve_mechanism_from_local_wphase(profile v05, save_outputs=True) with guard_fm_solver_inputs bypassed because the copied workspace has no meta/temporal_source_ledger.json (same as sandbox solve_v05.py).",
+  "FM prior file: the installed solver writes meta/mechanism.wphase.json (no meta/mechanism.json); that file is used as the FF mechanism.json.",
+  "GF: installed (SH-fixed) green_tele, as in the published patched values; routed through ff_shared_gf with a cache root local to this event dir (gf_cache_local/) instead of the campaign-wide ff_gf_cache, so no entries are written outside the event dir. GF numerics identical (new FM geometry means no reusable shared entries anyway).",
+  "FM centroid: recorded as context (binding/bridge, mechanism centroid_time) but not imposed, exactly as in the original recipe (FF origin = catalogue hypocentre/OT; tensor_info uses event lat/lon/depth).",
+  "No reference mechanism used in FM or FF setup (D-04); references appear only in old_ff.",
+  "FM evidence/gate assertions of the original prepare_zr.py (Mode A production evidence manifest, gate status == passed) replaced by recording the v05 FM binding (V05_FM_BINDING.json); under D-2026-12-06-01 gates do not block A.",
+  "Data: original raw FDSN capture reused byte-verified (receipt sha256), SAC staging and processing redone with the installed managed producer at the new M0 (same recipe); station selection reproduced exactly (see logs/prepare_v05.log).",
+  "Runs scheduled on 1-2 assigned cores (sequential where needed) instead of 4 parallel cores; no numerical effect."
+ ]
+}

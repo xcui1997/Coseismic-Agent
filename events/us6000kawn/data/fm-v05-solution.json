@@ -1,0 +1,216 @@
+{
+ "schema": "page_update_v05_fm.v1",
+ "event_id": "us6000kawn",
+ "nn": 19,
+ "written_utc": "2026-12-07T08:53:53+00:00",
+ "change_record": "handoff/changes/CHG-20261206-05_wphase_v05.md",
+ "profile": "v05_standard",
+ "branch": "standard, deep depth range (catalogue depth >= 70 km)",
+ "dc_fraction": 0.448,
+ "clvd_fraction": 0.552,
+ "planes": [
+  [
+   256.4,
+   57.2,
+   -44.6
+  ],
+  [
+   14.5,
+   53.8,
+   -137.8
+  ]
+ ],
+ "Mw": 7.593,
+ "M0_Nm": 3.090970044429139e+20,
+ "moment_tensor_rtp_Nm": [
+  -1.8689567298530365e+20,
+  9.234005046143322e+19,
+  9.45556225238704e+19,
+  1.5723111624223136e+20,
+  -1.4203865422291329e+20,
+  1.5635099399103673e+20
+ ],
+ "centroid": {
+  "time_shift_s": 30.0,
+  "depth_km": 190.0,
+  "north_shift_km": 0.0,
+  "east_shift_km": -50.0,
+  "lat": -15.628,
+  "lon": -174.959,
+  "duration_s": 75.0,
+  "centroid_time": "2023-05-10T16:02:30.000Z"
+ },
+ "band_hz": [
+  0.0013333333333333333,
+  0.002,
+  0.005,
+  0.0075
+ ],
+ "band_s": [
+  750,
+  500,
+  200,
+  133
+ ],
+ "r_weight_factor": 0.5,
+ "gf_store": "global_20s (source config store)",
+ "mrtp_damping": 0.0,
+ "fit_metric_l1": 0.542821,
+ "cc_median": {
+  "Z": 0.948,
+  "R": 0.75
+ },
+ "stations": 51,
+ "records": 87,
+ "max_azimuth_gap_deg": 51.76,
+ "quadrant_max_kagan_deg": 6.27,
+ "gate": {
+  "status": "passed",
+  "tier": "high",
+  "blocking_reasons": []
+ },
+ "qc_status": "passed",
+ "r_ind2": {
+  "indeterminate": null,
+  "reasons": null,
+  "family_kagan_spread_deg": null,
+  "applies": false,
+  "product": null
+ },
+ "installed_resolve": {
+  "kagan_to_sandbox_deg": 0.0,
+  "m0_ratio_to_sandbox": 1.0,
+  "sandbox_summary": "<project>/handoff/method_repair_20261206/fm_wphase_v05_20261206/results/V6_band_rweight/us6000kawn/SUMMARY.json",
+  "temporal_guard": "bypassed_no_ledger (as solve_v05.py)",
+  "workspace": "<project>/handoff/page_update_v05_20261207/us6000kawn/fm/events/us6000kawn",
+  "diagnostics": "<project>/handoff/page_update_v05_20261207/us6000kawn/fm/events/us6000kawn/mechanism/wphase/solver_runs/20261207T082426535788Z_680a3f5c/diagnostics.json"
+ },
+ "synthetics": {
+  "status": "reconstructed from the final tensor and the final solve basis (capture of _quadrant_stability inputs)",
+  "reproduction": "passed",
+  "max_abs_dmisfit": 4.924580280230018e-07,
+  "max_abs_dcc": 4.906147170746777e-07,
+  "records_checked": 87
+ },
+ "compared": [
+  {
+   "key": "A_production_ZR_G4",
+   "label": "A: production W-phase ZR\n(G4 deep profile, 52 sta / 94 obs)",
+   "planes": [
+    [
+     18.8,
+     55.7,
+     -147.3
+    ],
+    [
+     268.9,
+     63.4,
+     -39.0
+    ]
+   ],
+   "Mw": 7.578062136094067,
+   "M0": 2.9315223131150477e+20,
+   "depth_km": 195.0,
+   "kagan_to_v05_deg": 12.6,
+   "dMw_minus_v05": -0.015
+  },
+  {
+   "key": "pre_G4_v0p3_stale",
+   "label": "pre-G4 v0.3 solve\n(80 km cap; stale)",
+   "planes": [
+    [
+     58.0,
+     10.2,
+     -140.6
+    ],
+    [
+     289.0,
+     83.5,
+     -82.1
+    ]
+   ],
+   "Mw": 7.675810570758895,
+   "M0": 4.108808080393647e+20,
+   "depth_km": 72.5,
+   "kagan_to_v05_deg": 62.6,
+   "dMw_minus_v05": 0.082
+  },
+  {
+   "key": "B1_selector_w0p75",
+   "label": "B1: T selector choice\nw=0.75 (research ZRT, 31 sta)",
+   "planes": [
+    [
+     17.1,
+     50.1,
+     -133.0
+    ],
+    [
+     252.6,
+     55.8,
+     -50.8
+    ]
+   ],
+   "Mw": 7.547816064777605,
+   "M0": 2.6407305952345224e+20,
+   "depth_km": 210.0,
+   "kagan_to_v05_deg": 5.3,
+   "dMw_minus_v05": -0.046
+  },
+  {
+   "key": "usgs_mww",
+   "label": "USGS Mww (reference)",
+   "planes": [
+    [
+     245.6,
+     43.3,
+     -61.7
+    ],
+    [
+     29.1,
+     52.9,
+     -114.0
+    ]
+   ],
+   "Mw": 7.552174130853443,
+   "M0": 2.6807801327225625e+20,
+   "depth_km": null,
+   "kagan_to_v05_deg": 19.1,
+   "dMw_minus_v05": -0.041
+  },
+  {
+   "key": "gcmt",
+   "label": "GCMT (reference)",
+   "planes": [
+    [
+     250.0,
+     52.1,
+     -45.4
+    ],
+    [
+     11.9,
+     55.8,
+     -132.0
+    ]
+   ],
+   "Mw": 7.554510830154769,
+   "M0": 2.7025033765011282e+20,
+   "depth_km": null,
+   "kagan_to_v05_deg": 7.8,
+   "dMw_minus_v05": -0.039
+  }
+ ],
+ "offline_reference_note": "USGS/GCMT values are offline references only (D-04); Kagan and dMw recomputed against the v0.5 FM.",
+ "inputs": {
+  "<project>/handoff/page_update_v05_20261207/us6000kawn/FM_V05_PAGE_RESULT.json": "e4d801420efd656694cc60a2b67fa9a7e71c8b27062499a6257c1ca6909625b3",
+  "<project>/handoff/method_repair_20261206/fm_wphase_v05_20261206/results/V6_band_rweight/us6000kawn/SUMMARY.json": "6bb7f5aa7bd22cacc377075832b93364ddb3ef83a0cfd0c4cdd28fdbe70d485b",
+  "<project>/handoff/regression_benchmark_v0/candidates/v05_installed_ff/19_us6000kawn.json": "b7502a721eb6fc77ced881e76beec1fcabb72266b258def540c94daefee7bfec",
+  "<project>/handoff/page_update_v05_20261207/us6000kawn/fm/events/us6000kawn/mechanism/wphase/solver_runs/20261207T082426535788Z_680a3f5c/diagnostics.json": "60aa3eaad6a4e2e0edaa68564c5ac073baa54872ce5006562ee2428495f5a8a3",
+  "<project>/handoff/page_update_v05_20261207/us6000kawn/capture/wphase_final_records.json": "aaaee51493045f0ab03beded973fe996bc83cd65e2e62f96ff04559d21388057",
+  "<project>/handoff/page_update_v05_20261207/us6000kawn/capture/wphase_final_pairs.npz": "c5bf418509685c9cc4b49cf7ae0792bae56b0ca59dd4c8731bd9bcc78b2ae644",
+  "<project>/handoff/event_review_magnitude_20261203/19_us6000kawn/public/data/fm-mechanism-comparison.json": "c3407b7fc8255e2b5a14570107a729250e8a1c53772d056fd56baa1b8e89f113"
+ },
+ "script": {
+  "path": "<project>/handoff/event_review_magnitude_20261203/19_us6000kawn/plot_fm_v05.py",
+  "sha256": "4ae8ba74383c07e87aeee0acb2cb21621335cebc1c01d5c51a7b2a41f3bb168c"
+ }
+}

@@ -1,0 +1,41 @@
+{
+  "event": "us7000pn9s",
+  "model": "NP1 and NP2 seed \u22127 rerun on the installed W-phase v0.5 FM (2026-12-07), diagnostic mode; plotted from saved rerun outputs",
+  "map": "Native cell slip, coordinates from saved central point-source positions interpolated only to cell corners; common 0\u201315 m scale. USGS FFM GeoJSON polygons merged with 0.005-degree buffering to close source-rounding gaps; red boundary is model footprint, not independently mapped surface rupture.",
+  "stations": "Positive-weight records from saved NP1/NP2 historical input lists, identical station/component/location lists checked, duplicate name/location collapsed; inset is global equirectangular approximation.",
+  "station_count": 57,
+  "rate": "Saved asymmetric-cosine rupture rise/fall convolved with subfault rupture boxcar; model origin t=0. Trapezoidal integration, each plane t95 is 95% cumulative model moment, not observed rupture ending.",
+  "summary": {
+    "NP1": {
+      "integrated_moment_Nm": 5.828680941599981e+20,
+      "t05_s": 14.772724999352866,
+      "t50_s": 40.93978524673852,
+      "t95_s": 80.70664086113274,
+      "duration_t95_minus_t05_s": 65.93391586177988,
+      "source_rate_sha256": "cce9e80071a45c99e4aa41d5dd41cf1acb8bfd833550d9892216095b85154578"
+    },
+    "NP2": {
+      "integrated_moment_Nm": 5.8384262176999886e+20,
+      "t05_s": 16.75001513938739,
+      "t50_s": 35.45771575227479,
+      "t95_s": 75.62495864694249,
+      "duration_t95_minus_t05_s": 58.8749435075551,
+      "source_rate_sha256": "c4bc09e6bebc5a7c8870a6074afdd15b5b95cb9c2d024fb2216945ff96ce805c"
+    }
+  },
+  "inputs_sha256": {
+    "00 FFM.geojson": "fc0cffed3188d4c86be427c2c046ca793df4ae2803ad088a6d153ef50cc58dcf",
+    "01 Solucion.txt": "122920e0b76d6c961c0e7a93874b0023aca5a5d03c3e76091287418754f6bf1f",
+    "02 segments_data.json": "986b4d0c0cbeb34a0e9bf5968dcb2cd63fa8049b9800bc8e33aa1910f6355da9",
+    "03 point_sources.txt": "961dd9360bcdb8e5ec73ffea4060976ae7bdddfe3daa45074a2e87af11e9a8a9",
+    "04 Solucion.txt": "6981fb39d3db60ea2f50724714ee5136f3caa52b5cd8f15deaa3732145603740",
+    "05 segments_data.json": "fadaad4ed319ba191973d0c90e1b99e9e3647626bb3c0c3ba7c57e25227a0ce6",
+    "06 point_sources.txt": "42ebae1a82fc51ae84946513732c09a2ae15123b6d38ba83b850ed0c72fcf895",
+    "07 tele_waves.json": "ddde2485689dbc0abd94f216a6ba4961d158d7621b692240e9be7a13500ec77d",
+    "08 tele_waves.json": "ddde2485689dbc0abd94f216a6ba4961d158d7621b692240e9be7a13500ec77d",
+    "09 surf_waves.json": "f3c3a39fb6e7aadbdd4770a7559e391becb2a9eb6c61900bcbb366e757af7969",
+    "10 surf_waves.json": "f3c3a39fb6e7aadbdd4770a7559e391becb2a9eb6c61900bcbb366e757af7969",
+    "11 ff-v05-np1-moment-rate.npz": "cce9e80071a45c99e4aa41d5dd41cf1acb8bfd833550d9892216095b85154578",
+    "12 ff-v05-np2-moment-rate.npz": "c4bc09e6bebc5a7c8870a6074afdd15b5b95cb9c2d024fb2216945ff96ce805c"
+  }
+}

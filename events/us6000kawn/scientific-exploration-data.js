@@ -379,8 +379,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "ZR、GCMT 与 USGS Mwc/Mwb 张量中约 35% 的 CLVD 是震源属性（两子事件/弯曲断层），还是三维板片结构造成的反演假象？"
       },
       "finding": {
-        "en": "Not addressed before this round. The CLVD fraction is similar across ZR (35%) and GCMT (34%), but USGS Mww is 92% DC; agency mechanisms differ by 16°. The FF moment rate has two pulses (~7 and ~13 s); BP is unresolved.",
-        "zh": "本轮之前未涉及。ZR（35%）与 GCMT（34%）的 CLVD 比例相近，但 USGS Mww 为 92% 双力偶；机构机制之间相差 16°。FF 矩率有两个脉冲（约 7 s、13 s）；BP 未分辨。"
+        "en": "Not addressed before this round. The CLVD fraction is similar across the pre-v0.5 ZR (35%) and GCMT (34%) (v0.5 A: CLVD 55%), but USGS Mww is 92% DC; agency mechanisms differ by 16°. The FF moment rate has two pulses (~7 and ~13 s); BP is unresolved.",
+        "zh": "本轮之前未涉及。v0.5 前 ZR（35%）与 GCMT（34%）的 CLVD 比例相近（v0.5 A：CLVD 55%），但 USGS Mww 为 92% 双力偶；机构机制之间相差 16°。FF 矩率有两个脉冲（约 7 s、13 s）；BP 未分辨。"
       },
       "approach": {
         "en": "Invert synthetic DC seismograms computed in a 3-D slab model with the 1-D W-phase setup (Rösler-style); run a two-segment FF (both nodal planes) and compare with single planes.",

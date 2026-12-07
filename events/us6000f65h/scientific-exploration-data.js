@@ -486,8 +486,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "为何本项目自动远场估计的规模严重不一致（W-phase 在深度边界上 Mw 7.38–7.43；FF Mw 7.77），而 USGS、GCMT、大地测量与本项目 GNSS 检验给出 Mw 7.1–7.3？"
       },
       "finding": {
-        "en": "Both production W-phase solves sit on the 11 km depth bound with inflated Mrφ. The FF inflates the moment 7–8× with or without surface waves and on both reference geometries. NGL GNSS steps imply Mw 6.9–7.2 for the same geometries, and the T-selector research solve on independently processed data gives Mw 7.20.",
-        "zh": "两次生产 W-phase 解都在 11 km 深度边界上且 Mrφ 偏大。FF 无论是否含面波、在两种参考几何上都使地震矩偏大 7–8 倍。NGL GNSS 阶跃对相同几何给出 Mw 6.9–7.2，独立处理数据上的 T 选择器研究解给出 Mw 7.20。"
+        "en": "Both production W-phase solves sit on the 11 km depth bound with inflated Mrφ. The FF inflates the moment 7–8× with or without surface waves and on both reference geometries. NGL GNSS steps imply Mw 6.9–7.2 for the same geometries, and the T-selector research solve on independently processed data gives Mw 7.20. Update 2026-12-07: the installed W-phase FM v0.5 removes the depth-bound inflation (Mw 7.15 at 10 km, within 0.05 of USGS/GCMT) but is shallow-indeterminate in geometry (R-IND2); this supports H1 for the W-phase part. The FF part (H2/H3) is not re-evaluated.",
+        "zh": "两次生产 W-phase 解都在 11 km 深度边界上且 Mrφ 偏大。FF 无论是否含面波、在两种参考几何上都使地震矩偏大 7–8 倍。NGL GNSS 阶跃对相同几何给出 Mw 6.9–7.2，独立处理数据上的 T 选择器研究解给出 Mw 7.20。 2026-12-07 更新：安装版 W-phase FM v0.5 消除了深度边界导致的偏大（10 km 处 Mw 7.15，与 USGS/GCMT 相差 ≤ 0.05），但几何为浅源不确定（R-IND2）；这支持 W-phase 部分的 H1。FF 部分（H2/H3）未重新评估。"
       },
       "approach": {
         "en": "Re-run the W-phase with depth fixed at 10–15 km or a deviatoric/dip-slip constraint and compare held-out fits; audit the FF input amplitudes station by station against the W-phase and GNSS-scaled synthetics; repeat the FF with the three-layer research data.",

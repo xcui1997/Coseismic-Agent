@@ -236,8 +236,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "破裂的是哪个节面？倾角多大？"
       },
       "finding": {
-        "en": "Far-field preference for the NNW plane NP2: 9.9% in objective (R1; 5.2% under GCMT geometry, same sign) and every waveform metric; conditional preference NNW from GNSS control and literature, W54 separability pending. Its ZR dip (71°) is 22° steeper than GCMT/USGS; with the GCMT plane (350/49) the objective changes by -2.9%. Untouched GNSS prediction (training horizontal RMS): GCMT NP2 1.64 cm, ZR NP2 1.56 cm, ZR NP1 2.42 cm.",
-        "zh": "远场偏好 NNW 向节面 NP2：目标函数差距 9.9%（R1；GCMT 几何下 5.2%，同号），所有波形指标一致；GNSS 控制与文献给出条件性偏好 NNW，W54 可分性待做。其 ZR 倾角（71°）比 GCMT/USGS 陡 22°；换用 GCMT 节面（350/49）后目标函数变化 -2.9%。未参与训练的 GNSS 预测（训练站水平 RMS）：GCMT NP2 1.64 cm，ZR NP2 1.56 cm，ZR NP1 2.42 cm。"
+        "en": "v0.5 rerun: the NNW plane NP2 351/42 has the lower objective but R1 is only 2.8% (4.5% at 6.0 km/s), so A no longer reports a preference (pre-v0.5: 9.9% with NP2 355/71). The v0.5 dip (42°) is near GCMT/USGS (49°). Built on the pre-v0.5 FF and not yet re-evaluated: the GCMT plane (350/49) changed the objective by -2.9% (5.2% R1); conditional preference NNW from GNSS control and literature, W54 separability pending. Untouched GNSS prediction (training horizontal RMS): GCMT NP2 1.64 cm, ZR NP2 1.56 cm, ZR NP1 2.42 cm.",
+        "zh": "v0.5 重跑：NNW 节面 NP2 351/42 目标函数较低，但 R1 仅 2.8%（6.0 km/s 下 4.5%），A 不再报告偏好（v0.5 前：NP2 355/71 为 9.9%）。v0.5 倾角（42°）接近 GCMT/USGS（49°）。以下基于 v0.5 前的 FF，尚未重新评估：换用 GCMT 节面（350/49）目标函数变化 -2.9%（R1 5.2%）；GNSS 控制与文献给出条件性偏好 NNW，W54 可分性待做。未参与训练的 GNSS 预测（训练站水平 RMS）：GCMT NP2 1.64 cm，ZR NP2 1.56 cm，ZR NP1 2.42 cm。"
       },
       "approach": {
         "en": "Scan dip 45–85° on the NNW plane with fixed data, scoring held-out stations and the untouched GNSS prediction; add the relocation-based geometry (1/58, Grapenthin; 1/70, Jie) as labelled candidates.",
@@ -313,8 +313,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "Sand Point 破裂为何起始缓慢，并在震源以南约 20 km 释放主要矩？"
       },
       "finding": {
-        "en": "Little moment in the first ~15 s; NP2 moment rate peaks at ~23 s with slip 20–50 km SSE; EU BMFM peaks sit ~23 km south at 22–29 s, but after the pP cutoff (3.5 s; pP at 8.5 s); both arrays pass the PSF test yet move < 100 km and disagree after ~33 s (W54), so under the refined pP rule (W79) BP gives no direction or duration. The 3.125 km/s cap and 6.0 km/s variant give the same timing.",
-        "zh": "前约 15 s 矩很少；NP2 矩率约 23 s 达峰，滑动在东南偏南 20–50 km；EU BMFM 峰在 22–29 s 位于以南约 23 km，但在 pP 截止（3.5 s；pP 在 8.5 s）之后；两阵列 PSF 均通过，但移动不足 100 km 且约 33 s 后不一致（W54），按细化 pP 规则（W79）BP 不给出方向或时长。3.125 km/s 上限与 6.0 km/s 变体时间相同。"
+        "en": "Little moment in the first ~15 s; NP2 moment rate peaks at ~23–24 s (pre-v0.5 and v0.5 rerun) with the main slip SSE of the hypocentre; EU BMFM peaks sit ~23 km south at 22–29 s, but after the pP cutoff (3.5 s; pP at 8.5 s); both arrays pass the PSF test yet move < 100 km and disagree after ~33 s (W54), so under the refined pP rule (W79) BP gives no direction or duration. The 3.125 km/s cap and 6.0 km/s variant give the same timing.",
+        "zh": "前约 15 s 矩很少；NP2 矩率约 23–24 s 达峰（v0.5 前与 v0.5 重跑），主要滑动在震源东南偏南；EU BMFM 峰在 22–29 s 位于以南约 23 km，但在 pP 截止（3.5 s；pP 在 8.5 s）之后；两阵列 PSF 均通过，但移动不足 100 km 且约 33 s 后不一致（W54），按细化 pP 规则（W79）BP 不给出方向或时长。3.125 km/s 上限与 6.0 km/s 变体时间相同。"
       },
       "approach": {
         "en": "The same-operator BP noise gate is done (2026-12-06, noise-gated sibling runs); P-wave BP cannot test the early timing here (pP at 8.5 s, and post-pP direction needs a ≥ 100 km migration, W79). Fit FF with a variable rupture-speed prior (slow nucleation) and compare onset misfit.",
@@ -476,8 +476,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "新问题（来自后续文章）：Simeonof 地震及其余滑是否触发了 Sand Point？发生在什么板片构造上？"
       },
       "finding": {
-        "en": "Not addressed by A (events are handled singly). Relevant output: our favoured NNW plane and its two dips (71° ZR, 49° GCMT) bracket the dip threshold (~65°) at which Herman & Furlong find the sign of the Simeonof Coulomb change flips.",
-        "zh": "A 未涉及（逐事件处理）。相关输出：本项目偏好的 NNW 节面及其两种倾角（ZR 71°、GCMT 49°）恰好跨过 Herman 与 Furlong 发现的库仑应力符号翻转倾角（约 65°）。"
+        "en": "Not addressed by A (events are handled singly). Relevant output: our NNW plane and its dips (42° v0.5 FM, 49° GCMT, 71° superseded ZR) bracket the dip threshold (~65°) at which Herman & Furlong find the sign of the Simeonof Coulomb change flips.",
+        "zh": "A 未涉及（逐事件处理）。相关输出：本项目的 NNW 节面及其倾角（v0.5 FM 42°、GCMT 49°、被取代的 ZR 71°）跨过 Herman 与 Furlong 发现的库仑应力符号翻转倾角（约 65°）。"
       },
       "approach": {
         "en": "Compute ΔCFS from published Simeonof slip and afterslip models on our NP2 at 71° and 49°, and compare with incoming-plate fabric and fracture-zone azimuths.",
@@ -532,8 +532,8 @@ window.SCIENTIFIC_EXPLORATION = {
             "zh": "InSAR + GNSS 将破裂限于 19–39 km，切穿整个孕震板片；可能重新激活俯冲的 Kula–Resurrection 洋脊构造。"
           },
           "learning": {
-            "en": "Learn: depth extent is a structural constraint. Test: compare our NP2 slip depth range (about 10–45 km) and the 50.9 km W-phase centroid with 19–39 km; not done.",
-            "zh": "学习：深度范围是构造约束。检验：将本项目 NP2 滑动深度范围（约 10–45 km）与 50.9 km 的 W-phase 质心同 19–39 km 比较；尚未进行。"
+            "en": "Learn: depth extent is a structural constraint. Test: compare our NP2 slip depth range and the 38 km v0.5 W-phase centroid (superseded 50.9 km) with 19–39 km; not done.",
+            "zh": "学习：深度范围是构造约束。检验：将本项目 NP2 滑动深度范围与 v0.5 W-phase 质心 38 km（被取代值 50.9 km）同 19–39 km 比较；尚未进行。"
           }
         },
         {

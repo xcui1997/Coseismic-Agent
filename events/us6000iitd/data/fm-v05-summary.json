@@ -1,0 +1,146 @@
+{
+ "eid": "us6000iitd",
+ "variant": "V6_band_rweight",
+ "base_config": "<coseismic-agent-v6>/runs/20261130T005023Z_us6000iitd_G4_origin_precision_check/events/us6000iitd/mechanism/wphase/solver_runs/20261130T005439912029Z_3ac94ebf/config.json",
+ "config": {
+  "profile": "current_v0",
+  "target_delta": 10.0,
+  "max_targets": 100,
+  "invert_components": [
+   "Z",
+   "R"
+  ],
+  "freqlimits": [
+   0.0006666666666666666,
+   0.001,
+   0.005,
+   0.0075
+  ],
+  "coarse_time_shifts": [
+   -60.0,
+   0.0,
+   60.0
+  ],
+  "fine_time_offsets": [
+   -30.0,
+   0.0,
+   30.0
+  ],
+  "coarse_depth_offsets_m": [
+   -30000.0,
+   0.0,
+   30000.0
+  ],
+  "fine_depth_offsets_m": [
+   -15000.0,
+   0.0,
+   15000.0
+  ],
+  "coarse_horizontal_shifts_m": [
+   -100000.0,
+   0.0,
+   100000.0
+  ],
+  "fine_horizontal_offsets_m": [
+   -50000.0,
+   0.0,
+   50000.0
+  ],
+  "coarse_durations": [
+   75.0,
+   150.0
+  ],
+  "fine_duration_offsets": [
+   -50.0,
+   0.0,
+   50.0
+  ],
+  "max_duration": 220.0,
+  "min_depth_m": 11000.0,
+  "max_depth_m": 700000.0,
+  "azimuth_sector_width_deg": null,
+  "max_stations_per_azimuth_sector": null,
+  "min_balanced_station_count": 30,
+  "relax_balanced_station_floor": true,
+  "synthesis_store_id": null,
+  "gf_interpolation": "multilinear",
+  "min_duration": 40.0,
+  "coarse_depths_m": null,
+  "mrtp_damping": 0.0,
+  "rank_exclude_ill_conditioned": false,
+  "band_policy": "magnitude_v05",
+  "r_weight_factor": 0.5,
+  "noise_mode": "placeholder",
+  "depth_grid": "node_aligned"
+ },
+ "effective_freqlimits": [
+  0.0013333333333333333,
+  0.002,
+  0.005,
+  0.0075
+ ],
+ "seconds": 434.1,
+ "temporal_guard": "bypassed_no_ledger",
+ "params": {
+  "time_shift": 30.0,
+  "north_shift": 0.0,
+  "east_shift": -50000.0,
+  "depth": 100000.0,
+  "duration": 40.0
+ },
+ "fit_metric": 0.739826,
+ "qc_status": "passed",
+ "qc_flags": [],
+ "quadrant_max_kagan": 2.69,
+ "quadrant_status": "ok",
+ "stations": 48,
+ "observations": 91,
+ "cc_median": {
+  "Z": 0.867,
+  "R": 0.27
+ },
+ "snr_median": {
+  "Z": 4.0,
+  "R": 3.97
+ },
+ "noise_pre_event_fraction": 0.0,
+ "mechanism": {
+  "source": "wphase",
+  "planes": [
+   {
+    "strike": 74.85155864121873,
+    "dip": 83.49799128482553,
+    "rake": -135.71770438545167
+   },
+   {
+    "strike": 338.54957391806033,
+    "dip": 46.07602799010046,
+    "rake": -9.045460798611769
+   }
+  ],
+  "preferred_plane": 1,
+  "moment_tensor": {
+   "mrr": -6.704465788769109e+19,
+   "mtt": 1.8533711180961232e+20,
+   "mpp": -1.1829245392192122e+20,
+   "mrt": -1.899948944982296e+20,
+   "mrp": -8.342504210262163e+18,
+   "mtp": -1.5363550015447774e+20
+  },
+  "centroid_time": "2022-09-10T23:47:30.233Z",
+  "scalar_moment": 2.9358217270407653e+20,
+  "moment_unit": "N_m",
+  "magnitude_type": "Mw",
+  "notes": "local W-phase style inversion using shared Grond-prepared waveforms and global GF store; fit_metric=0.7398; targets=91"
+ },
+ "kagan_to_source_run_deg": 15.39,
+ "gate": {
+  "status": "passed",
+  "tier": "high",
+  "blocking_reasons": []
+ },
+ "offline_reference": {
+  "kagan_usgs_deg": 19.1,
+  "m0_ratio_usgs": 0.975
+ }
+}

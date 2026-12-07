@@ -1,0 +1,376 @@
+{
+ "event_id": "us6000jlqa",
+ "nn": 27,
+ "fm": {
+  "profile": "v05 (installed, CHG-20261206-05)",
+  "planes": [
+   [
+    269,
+    53,
+    -8
+   ],
+   [
+    4,
+    84,
+    -143
+   ]
+  ],
+  "mw": 7.697,
+  "scalar_moment_nm": 4.414564455780539e+20,
+  "centroid": {
+   "time_shift": 22.5,
+   "north_shift": 12500.0,
+   "east_shift": -12500.0,
+   "depth": 6000.0,
+   "duration": 50.0
+  },
+  "depth_km": 6.0,
+  "indeterminate": true,
+  "indeterminacy": {
+   "status": "indeterminate",
+   "rule": "R-IND2",
+   "reasons": [
+    "cv_family_spread_37.2deg>20",
+    "quadrant_loo_37.4deg>30"
+   ],
+   "family_kagan_spread_deg": 37.2,
+   "quadrant_max_kagan_deg": 37.406
+  },
+  "damping": 0.0,
+  "shallow_branch": true,
+  "kagan_to_sandbox_deg": 0.0,
+  "m0_ratio_to_sandbox": 1.0,
+  "sandbox_reference": "<project>/handoff/method_repair_20261206/fm_wphase_v05_20261206/results/V8_shallow_cv/us6000jlqa/SUMMARY.json",
+  "temporal_guard": "bypassed_no_ledger (as solve_v05.py)"
+ },
+ "ff": {
+  "computed": true,
+  "mode": "scientific",
+  "r1_pct": 2.19,
+  "lower_objective_plane": "NP1",
+  "lower_objective_plane_geometry": [
+   269,
+   53,
+   -8
+  ],
+  "preferred_plane_reported": false,
+  "flips_with_vmax": false,
+  "r1_v6_pct": 2.44,
+  "lower_objective_plane_v6": "NP1",
+  "flips_with_ref_geometry": null,
+  "edge_max_pct": 9.9,
+  "edge_trigger": false,
+  "mw": 7.693,
+  "mw_per_plane": [
+   7.692,
+   7.694
+  ],
+  "prior_mw": 7.697,
+  "fit_rejected": false,
+  "native_admission": [
+   "pass",
+   "pass"
+  ],
+  "label": "FM shallow-indeterminate"
+ },
+ "runs": {
+  "NP1_B_seed-7": {
+   "status": "completed_conditional_native",
+   "objective": 0.158548102,
+   "average_misfit": 0.14486048859494513,
+   "Mw": 7.692326398627044,
+   "moment_Nm": 4.3500034153999965e+20,
+   "peak_slip_m": 20.03814453,
+   "t95_s": 49.54917991241269,
+   "t05_s": 3.7379519584298353,
+   "strike": 269.0837202412255,
+   "dip": 53.43051431127919,
+   "max_vel": 3.125,
+   "grid": "31x7 cells of 5.24x4.24 km",
+   "edge_fractions": {
+    "first_strike_column": 0.009075243449290463,
+    "last_strike_column": 0.018415771747763945,
+    "top_row": 0.21450822330312966,
+    "bottom_row": 0.09856418031353988
+   },
+   "top_row_at_surface_limit": true,
+   "top_depth_km": 2.3206200553506067,
+   "edge_max_counted": 0.09856418031353988,
+   "edge_max_counted_name": "bottom_row",
+   "peak_slip_cell_dip_strike": [
+    1,
+    15
+   ],
+   "peak_on_counted_edge": false,
+   "native_admission": "pass",
+   "native_admission_issues": [],
+   "types": [
+    "body",
+    "surf"
+   ],
+   "seconds": 337.58852458000183,
+   "solution_sha256": "bcc195a96d0317aa348f6789ed73a294a308510ad43ce561844123e24bd21e16"
+  },
+  "NP1_B_v6_seed-7": {
+   "status": "completed_conditional_native",
+   "objective": 0.158643723,
+   "average_misfit": 0.14450725998535308,
+   "Mw": 7.693136188823663,
+   "moment_Nm": 4.362187040999997e+20,
+   "peak_slip_m": 17.8805127,
+   "t95_s": 53.452294475074495,
+   "t05_s": 3.458626402884667,
+   "strike": 269.0837202412255,
+   "dip": 53.43051431127919,
+   "max_vel": 6.0,
+   "grid": "31x7 cells of 5.24x4.24 km",
+   "edge_fractions": {
+    "first_strike_column": 0.01966835195134862,
+    "last_strike_column": 0.018658707028147353,
+    "top_row": 0.17859286630254328,
+    "bottom_row": 0.08257487932416238
+   },
+   "top_row_at_surface_limit": true,
+   "top_depth_km": 2.3206200553506067,
+   "edge_max_counted": 0.08257487932416238,
+   "edge_max_counted_name": "bottom_row",
+   "peak_slip_cell_dip_strike": [
+    1,
+    15
+   ],
+   "peak_on_counted_edge": false,
+   "native_admission": "pass",
+   "native_admission_issues": [],
+   "types": [
+    "body",
+    "surf"
+   ],
+   "seconds": 334.73670625686646,
+   "solution_sha256": "c29c8aa41c1163802ceccb93b050fde58b9e730e3b17cb4beceb42970d6d34c2"
+  },
+  "NP2_B_seed-7": {
+   "status": "completed_conditional_native",
+   "objective": 0.162016138,
+   "average_misfit": 0.15041325161782507,
+   "Mw": 7.6936647069059,
+   "moment_Nm": 4.370157209999998e+20,
+   "peak_slip_m": 17.65819214,
+   "t95_s": 66.93183213100863,
+   "t05_s": 3.9574625487574724,
+   "strike": 3.790349799144789,
+   "dip": 83.6882510343314,
+   "max_vel": 3.125,
+   "grid": "31x7 cells of 5.24x4.24 km",
+   "edge_fractions": {
+    "first_strike_column": 0.02024029474216558,
+    "last_strike_column": 0.011663534639752698,
+    "top_row": 0.18083808110875715,
+    "bottom_row": 0.06575696140688725
+   },
+   "top_row_at_surface_limit": true,
+   "top_depth_km": 1.1062918322394886,
+   "edge_max_counted": 0.06575696140688725,
+   "edge_max_counted_name": "bottom_row",
+   "peak_slip_cell_dip_strike": [
+    1,
+    16
+   ],
+   "peak_on_counted_edge": false,
+   "native_admission": "pass",
+   "native_admission_issues": [],
+   "types": [
+    "body",
+    "surf"
+   ],
+   "seconds": 327.18504095077515,
+   "solution_sha256": "bd2b516da653605fc9c7adcef7a093d94b6c1ee885ce32f53617c737c65aad27"
+  },
+  "NP2_B_v6_seed-7": {
+   "status": "completed_conditional_native",
+   "objective": 0.162512928,
+   "average_misfit": 0.15087200967275816,
+   "Mw": 7.691937395980565,
+   "moment_Nm": 4.344162816499998e+20,
+   "peak_slip_m": 18.32271484,
+   "t95_s": 50.23355818859554,
+   "t05_s": 3.6453310819161144,
+   "strike": 3.790349799144789,
+   "dip": 83.6882510343314,
+   "max_vel": 6.0,
+   "grid": "31x7 cells of 5.24x4.24 km",
+   "edge_fractions": {
+    "first_strike_column": 0.006467581485041238,
+    "last_strike_column": 0.009059130990791676,
+    "top_row": 0.1754387239136759,
+    "bottom_row": 0.05628235941602857
+   },
+   "top_row_at_surface_limit": true,
+   "top_depth_km": 1.1062918322394886,
+   "edge_max_counted": 0.05628235941602857,
+   "edge_max_counted_name": "bottom_row",
+   "peak_slip_cell_dip_strike": [
+    1,
+    16
+   ],
+   "peak_on_counted_edge": false,
+   "native_admission": "pass",
+   "native_admission_issues": [],
+   "types": [
+    "body",
+    "surf"
+   ],
+   "seconds": 326.78462862968445,
+   "solution_sha256": "5b972db49fcff6ca96c13e37c9e1f036b439bc86d913d8b0ab5b82adfd7350ea"
+  }
+ },
+ "plane_pairing": {
+  "old_lower": [
+   268,
+   70,
+   -13
+  ],
+  "new_lower": [
+   269,
+   53,
+   -8
+  ],
+  "normal_angle_old_lower_vs_new_lower_deg": 17.0,
+  "normal_angle_old_lower_vs_new_other_deg": 86.4,
+  "same_physical_plane_preferred": true
+ },
+ "control_old_fm_patched_green_tele": {
+  "label": "native replay of published (old-FM) inputs with installed patched green_tele; no native admission re-run",
+  "objective": [
+   0.156936198,
+   0.16531302
+  ],
+  "r1_pct": 5.34,
+  "lower_objective_plane": "NP1",
+  "mw": [
+   7.612,
+   7.612
+  ],
+  "W26_triggered_edges": [
+   [],
+   []
+  ],
+  "edge_fractions": [
+   {
+    "strike_start_col": 0.016123159935122876,
+    "strike_end_col": 0.016410179724221752,
+    "down_dip_row": 0.08377933738066189,
+    "up_dip_row": 0.17143318929384158
+   },
+   {
+    "strike_start_col": 0.0017783578764513355,
+    "strike_end_col": 0.010279678681519093,
+    "down_dip_row": 0.054370056569402275,
+    "up_dip_row": 0.1915913806748872
+   }
+  ],
+  "planes": [
+   [
+    268,
+    70
+   ],
+   [
+    3,
+    78
+   ]
+  ]
+ },
+ "old_ff": {
+  "computed": true,
+  "mode": "scientific",
+  "r1_pct": 5.34,
+  "lower_objective_plane": "NP1",
+  "preferred_plane_reported": false,
+  "flips_with_vmax": false,
+  "flips_with_ref_geometry": true,
+  "edge_max_pct": 8.4,
+  "edge_trigger": false,
+  "mw": 7.612,
+  "prior_mw": 7.607,
+  "fit_rejected": false,
+  "fm_planes": [
+   [
+    268,
+    70,
+    -13
+   ],
+   [
+    3,
+    78,
+    -159
+   ]
+  ],
+  "fm_mw": 7.607,
+  "source": "regression_benchmark_v0/baseline_v0.1/27_us6000jlqa.json"
+ },
+ "changed_conclusions": [
+  "R1 crosses the 5 % threshold: 5.34 -> 2.19 %",
+  "FM is shallow-indeterminate (R-IND2): FF carries the label \"FM shallow-indeterminate\"",
+  "attribution: R1 threshold crossing: control (old FM, patched green_tele) R1 = 5.34 % -> attributable to the FM change"
+ ],
+ "paths": {
+  "root": "<project>/handoff/ff_rerun_v05_20261206/us6000jlqa",
+  "fm_workspace": "<project>/handoff/ff_rerun_v05_20261206/us6000jlqa/fm/events/us6000jlqa",
+  "fm_result": "<project>/handoff/ff_rerun_v05_20261206/us6000jlqa/fm/FM_V05_RESULT.json",
+  "ff_workspace": "<project>/handoff/ff_rerun_v05_20261206/us6000jlqa/ff_ws/us6000jlqa",
+  "plan": "<project>/handoff/ff_rerun_v05_20261206/us6000jlqa/PLAN_ZR.json",
+  "implementation": "<project>/handoff/ff_rerun_v05_20261206/us6000jlqa/implementation",
+  "scripts": "<project>/handoff/ff_rerun_v05_20261206/us6000jlqa/scripts",
+  "logs": "<project>/handoff/ff_rerun_v05_20261206/us6000jlqa/logs"
+ },
+ "deviations": [
+  {
+   "item": "FM temporal guard",
+   "what": "guard_fm_solver_inputs bypassed (copied FM workspace has no meta/temporal_source_ledger.json), exactly as sandbox solve_v05.py",
+   "reason": "brief step 1"
+  },
+  {
+   "item": "FM output file",
+   "what": "installed v05 save_outputs wrote meta/mechanism.wphase.json (not promoted to meta/mechanism.json); FF used that file (moment tensor identical to FM_V05_RESULT.json)",
+   "reason": "installed behaviour"
+  },
+  {
+   "item": "FF input data",
+   "what": "processed SAC of the published run had been cleaned (W69); the published 2026-12-05 raw FDSN captures (returned.mseed + StationXML per channel) were replayed through the unchanged installed managed producer by substituting only the FDSN client object with a read-only archive client (scripts/prepare_ff_v05.py); candidate list = published teleseismic_candidates.json. New capture receipts carry the original dataselect URL; bytes are those captured 2026-12-05. Channel sets identical to published: {'body': {'new': 79, 'old': 79, 'same_channel_set': True, 'only_new': [], 'only_old': []}, 'surf': {'new': 65, 'old': 65, 'same_channel_set': True, 'only_new': [], 'only_old': []}}; sampling_filter.json identical: True. No new download.",
+   "reason": "brief: reprocess cleaned data with the same recipe; no new download when raw is kept"
+  },
+  {
+   "item": "processing tensor",
+   "what": "processing ran with the NEW tensor (new M0 -> new time_shift/half_duration -> slightly different window lengths), as the recipe prescribes for a new FM",
+   "reason": "only the FM changes"
+  },
+  {
+   "item": "centroid",
+   "what": "the installed FF recipe places the grid at the catalogue hypocentre (tensor lat/lon/depth = event), not at the W-phase centroid; the new FM centroid therefore does not enter the FF, exactly as in the published run (new centroid recorded in fm.centroid)",
+   "reason": "recipe identical"
+  },
+  {
+   "item": "green_tele binary",
+   "what": "installed green_tele is the SH-patched binary (2026-12-06); the published 2026-12-05 runs of 21/27/30 used the pre-fix binary (22 rgf4 baseline values are already the patched-binary recheck; its 6.0 km/s pair was old binary). For 21/27/30 an old-FM + patched-binary native replay control (control/) separates the binary effect from the FM effect.",
+   "reason": "installed runtime fix; old binary not reinstated"
+  },
+  {
+   "item": "GF cache",
+   "what": "ff_shared_gf (unchanged) pointed at an event-local cache cache/ff_gf_cache_local instead of the campaign ff_gf_cache",
+   "reason": "write only under the event directory"
+  },
+  {
+   "item": "branch C / B-layer candidates",
+   "what": "not rerun (near-field GNSS C runs, reference-geometry, expanded-grid, T-selector candidates); only the A baseline (B branch base 3.125 + 6.0 km/s, both planes) was rerun",
+   "reason": "brief scope: published A FF; flips_with_ref_geometry left null"
+  },
+  {
+   "item": "W26/W50 edge rule",
+   "what": "up-dip row counted only if one more row fits above (top edge depth >= delta_dip*sin(dip)), as in the 12-06 replay_lib.metrics; edge_trigger also fires if peak slip lies on a counted edge",
+   "reason": "latest campaign rule"
+  }
+ ],
+ "method_code": {
+  "path": "<project>/handoff/three_layer_rupture_campaign_20261202/implementation/bpff_plot_overlay.py",
+  "sha256": "79e16b3140e2dbd27e1943e2bc18a0b29f93c174d23add13bbb3dd954991c0cf"
+ }
+}

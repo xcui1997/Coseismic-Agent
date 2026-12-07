@@ -218,8 +218,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "在固定走向、地震矩自由的条件下扫描 FF 倾角（15–45°）；与震源处 Slab2 倾角对比；把 W-phase 质心深度固定在 30–40 km 附近（而非 11 km 节点）重解；获取 PHIVOLCS GPS，用近场数据检验倾角。"
       },
       "hypotheses": {
-        "en": "H1: interface rupture at ~20° (references; better teleseismic fit). H2: a steeper (~40°) splay or intraslab thrust (A). H3: the W-phase dip is a long-period artefact of the shallow centroid node, and moment is under-estimated accordingly.",
-        "zh": "H1：约 20° 的界面破裂（参考解；远震拟合更好）。H2：更陡（约 40°）的分支或板内逆冲（A）。H3：W-phase 倾角是浅质心节点造成的长周期假象，地震矩相应被低估。"
+        "en": "H1: interface rupture at ~20° (references; better teleseismic fit). H2: a steeper (~40°) splay or intraslab thrust (A). H3: the W-phase dip is a long-period artefact of the shallow centroid node, and moment is under-estimated accordingly. (v0.5 note: without the 11 km floor the v0.5 centroid is at 30 km and the shallow-plane dip stays 39°; H1–H3 built on the pre-v0.5 FM, not yet re-evaluated.)",
+        "zh": "H1：约 20° 的界面破裂（参考解；远震拟合更好）。H2：更陡（约 40°）的分支或板内逆冲（A）。H3：W-phase 倾角是浅质心节点造成的长周期假象，地震矩相应被低估。（v0.5 注：去掉 11 km 下限后 v0.5 质心深 30 km，缓倾节面倾角仍为 39°；H1–H3 基于 v0.5 前的 FM，尚未重新评估。）"
       },
       "test": {
         "en": "Reference-geometry FF done (B1); dip scan, Slab2 comparison and W-phase depth-fixed re-solve not yet run.",
@@ -302,8 +302,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "本项目 FF 在 0–25 s 内于震源周围约 60 km 区域释放大部分地震矩（质心水平距离 6 km 以内，深 38–45 km）；参考几何运行一致（t95 36–40 s）。BP 只能在深度震相截止（约 6–7 s；pP − P 11–12 s）之前解读：EU、AU 峰在震中，NA 偏西 11 km，因此 BP 无法检验 GCMT 质心（ESE 约 61 km、30 km 深）。"
       },
       "approach": {
-        "en": "Re-run the FF with the hypocentre cell moved up-dip and with a grid extended to the trench; compare the W-phase centroid scan (11 km node, 50 km E) with GCMT; use the tsunami arrival times to bound up-dip slip.",
-        "zh": "把震源单元向上倾方向移动、并把网格延伸到海沟后重跑 FF；把 W-phase 质心扫描（11 km 节点、偏东 50 km）与 GCMT 对比；用海啸到时约束上倾滑动。"
+        "en": "Re-run the FF with the hypocentre cell moved up-dip and with a grid extended to the trench; compare the W-phase centroid scan (pre-v0.5: 11 km node, 50 km E; v0.5: 30 km) with GCMT; use the tsunami arrival times to bound up-dip slip.",
+        "zh": "把震源单元向上倾方向移动、并把网格延伸到海沟后重跑 FF；把 W-phase 质心扫描（v0.5 前：11 km 节点、偏东 50 km；v0.5：30 km）与 GCMT 对比；用海啸到时约束上倾滑动。"
       },
       "hypotheses": {
         "en": "H1: compact deep-interface rupture around the hypocentre (our FF, PHIVOLCS 16–40 km). H2: significant up-dip slip toward the trench (GCMT centroid; BP cannot test it before the depth-phase cutoff). H3: the centroid offset is a trade-off with the 3-D structure of the trench, not real slip.",

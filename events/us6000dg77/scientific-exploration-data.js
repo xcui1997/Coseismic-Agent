@@ -363,7 +363,7 @@ window.SCIENTIFIC_EXPLORATION = {
     }
   ],
   "methodNote": {
-    "en": "Published results are external comparisons, not inputs to A.",
-    "zh": "发表结果是外部对照，不是 A 的输入。"
+    "en": "Published results are external comparisons, not inputs to A. Plane and magnitude statements in the questions refer to the pre-v0.5 FF (NP2 283°/19°, M<sub>w</sub> 7.76); not yet re-evaluated against the v0.5 rerun (planes tied, M<sub>w</sub> 7.65).",
+    "zh": "发表结果是外部对照，不是 A 的输入。问题中的节面与震级表述指 v0.5 之前的 FF（NP2 283°/19°，M<sub>w</sub> 7.76）；尚未按 v0.5 重算（两面持平，M<sub>w</sub> 7.65）重新评估。"
   }
 };

@@ -1,0 +1,52 @@
+[
+ {
+  "item": "FM temporal guard",
+  "what": "guard_fm_solver_inputs bypassed (copied FM workspace has no meta/temporal_source_ledger.json), exactly as sandbox solve_v05.py",
+  "reason": "brief step 1"
+ },
+ {
+  "item": "FM output file",
+  "what": "installed v05 save_outputs wrote meta/mechanism.wphase.json (not promoted to meta/mechanism.json); FF used that file (moment tensor identical to FM_V05_RESULT.json)",
+  "reason": "installed behaviour"
+ },
+ {
+  "item": "FF input data",
+  "what": "processed SAC of the published run had been cleaned (W69); the published 2026-12-05 raw FDSN captures (returned.mseed + StationXML per channel) were replayed through the unchanged installed managed producer by substituting only the FDSN client object with a read-only archive client (scripts/prepare_ff_v05.py); candidate list = published teleseismic_candidates.json. New capture receipts carry the original dataselect URL; bytes are those captured 2026-12-05. Channel sets identical to published: {'body': {'new': 81, 'old': 81, 'same_channel_set': True, 'only_new': [], 'only_old': []}}; sampling_filter.json identical: True. No new download.",
+  "reason": "brief: reprocess cleaned data with the same recipe; no new download when raw is kept"
+ },
+ {
+  "item": "processing tensor",
+  "what": "processing ran with the NEW tensor (new M0 -> new time_shift/half_duration -> slightly different window lengths), as the recipe prescribes for a new FM",
+  "reason": "only the FM changes"
+ },
+ {
+  "item": "centroid",
+  "what": "the installed FF recipe places the grid at the catalogue hypocentre (tensor lat/lon/depth = event), not at the W-phase centroid; the new FM centroid therefore does not enter the FF, exactly as in the published run (new centroid recorded in fm.centroid)",
+  "reason": "recipe identical"
+ },
+ {
+  "item": "green_tele binary",
+  "what": "installed green_tele is the SH-patched binary (2026-12-06); the published 2026-12-05 runs of 21/27/30 used the pre-fix binary (22 rgf4 baseline values are already the patched-binary recheck; its 6.0 km/s pair was old binary). For 21/27/30 an old-FM + patched-binary native replay control (control/) separates the binary effect from the FM effect.",
+  "reason": "installed runtime fix; old binary not reinstated"
+ },
+ {
+  "item": "GF cache",
+  "what": "ff_shared_gf (unchanged) pointed at an event-local cache cache/ff_gf_cache_local instead of the campaign ff_gf_cache",
+  "reason": "write only under the event directory"
+ },
+ {
+  "item": "branch C / B-layer candidates",
+  "what": "not rerun (near-field GNSS C runs, reference-geometry, expanded-grid, T-selector candidates); only the A baseline (B branch base 3.125 + 6.0 km/s, both planes) was rerun",
+  "reason": "brief scope: published A FF; flips_with_ref_geometry left null"
+ },
+ {
+  "item": "body high frequency",
+  "what": "COSEISMIC_AGENT_FF_BODY_HIGH_FREQ_HZ=1.0 kept (G5) in prepare and runs, body only (G3)",
+  "reason": "identical to published"
+ },
+ {
+  "item": "W26/W50 edge rule",
+  "what": "up-dip row counted only if one more row fits above (top edge depth >= delta_dip*sin(dip)), as in the 12-06 replay_lib.metrics; edge_trigger also fires if peak slip lies on a counted edge",
+  "reason": "latest campaign rule"
+ }
+]

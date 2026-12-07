@@ -662,7 +662,7 @@ window.SCIENTIFIC_EXPLORATION = {
     }
   ],
   "methodNote": {
-    "en": "Published results are external comparisons, not inputs to A. Sources were read on 2026-12-05 (abstract at least; read level stated per source). Zhang et al. 2023 (Nature Geoscience) and the USGS finite-fault page could not be read and are not cited.",
-    "zh": "发表结果是外部对照，不是 A 的输入。来源于 2026-12-05 阅读（至少摘要；逐条注明阅读程度）。Zhang 等 2023（Nature Geoscience）与 USGS 有限断层页面未能读取，不予引用。"
+    "en": "D is built on the pre-v0.5 FF (NP1 268/70); not yet re-evaluated on the v0.5 FM (shallow-indeterminate) and FF rerun (no preferred plane). Published results are external comparisons, not inputs to A. Sources were read on 2026-12-05 (abstract at least; read level stated per source). Zhang et al. 2023 (Nature Geoscience) and the USGS finite-fault page could not be read and are not cited.",
+    "zh": "D 基于 v0.5 前 FF（NP1 268/70）；尚未按 v0.5 FM（浅源不确定）与 FF 重跑（无优选节面）重新评价。发表结果是外部对照，不是 A 的输入。来源于 2026-12-05 阅读（至少摘要；逐条注明阅读程度）。Zhang 等 2023（Nature Geoscience）与 USGS 有限断层页面未能读取，不予引用。"
   }
 };

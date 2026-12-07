@@ -1,0 +1,62 @@
+[
+ {
+  "item": "FM temporal guard",
+  "what": "guard_fm_solver_inputs bypassed (copied FM workspace has no meta/temporal_source_ledger.json), exactly as solve_v05.py / verify_install.py do",
+  "reason": "brief step 1"
+ },
+ {
+  "item": "FM centroid",
+  "what": "new W-phase centroid recorded only (binding/bridge file and summary); FF origin stays the catalogue hypocentre/OT",
+  "reason": "the published recipe (installed _build_tensor_info; bridge policy \"catalogue hypocentre/OT retained for FF; centroid not applied\") never fed the FM centroid into the FF, so feeding it now would change the recipe beyond the FM"
+ },
+ {
+  "item": "FM gate",
+  "what": "fm_wphase_quality_gate status not asserted (published prepare asserted status==passed on the production gate); new FM accepted on the sandbox-equality check (<=1 deg) instead",
+  "reason": "D-2026-12-06-01 (A best effort, gates do not block); no workflow gate file exists for the new solve"
+ },
+ {
+  "item": "published run source",
+  "what": "no codex_event_campaign_20261205/results/us7000pn9s.md exists; the published A pair is three_layer_rupture_campaign_20261202/ff_work/round01_managed_v2 NP1/NP2 B_seed-7 (bpff_ff_runner_v2.py, PLAN round01_managed_v2), whose benchmark values come from the patched-green_tele replay PB_NP1/PB_NP2 in runs/us7000pn9s_early_recheck_20261206",
+  "reason": "baseline_v0.1 sources + early-recheck jobs.json"
+ },
+ {
+  "item": "FM bridge/release",
+  "what": "new bridge_v05/ (event.json, event.txt byte copies; mechanism.json = new FM) and a local RELEASE_V05.json (scope ff_diagnostic) replace fm_release/us7000pn9s/rev01",
+  "reason": "the old release binds the old FM; brief: repoint FM bridge/release"
+ },
+ {
+  "item": "seeds",
+  "what": "seed -7 only (published plan lists -7 and -29)",
+  "reason": "the published A pair (benchmark values) is seed -7"
+ },
+ {
+  "item": "green_tele",
+  "what": "installed (patched, sha256 2143b240...) green_tele used directly",
+  "reason": "the benchmark A-pair values are the patched replay; the original round01 run used the pre-fix binary"
+ },
+ {
+  "item": "6.0 km/s variant",
+  "what": "not run",
+  "reason": "not run for the published 35x7 pair either (early recheck gaps) -> flips_with_vmax stays null"
+ },
+ {
+  "item": "shared GF",
+  "what": "none (as the published round01 run)",
+  "reason": "identical"
+ },
+ {
+  "item": "raw data",
+  "what": "same frozen raw pool directory as published (modeA_v0p2 project/data), copied by the runner prepare",
+  "reason": "identical"
+ },
+ {
+  "item": "cores/scheduling",
+  "what": "sequential on one core (published schedule used 4 workers)",
+  "reason": "brief"
+ },
+ {
+  "item": "fit_rejected rule",
+  "what": "native admission status \"fail\" with only FF_SOURCE_DAG issues (483, unknown legacy raw history; identical code set to the published run) is not counted as fit rejection",
+  "reason": "published round01 run has the same FF_SOURCE_DAG-only fail in diagnostic mode and baseline fit_rejected=false"
+ }
+]

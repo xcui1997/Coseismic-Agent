@@ -1,0 +1,113 @@
+{
+ "planes": [
+  [
+   317.2,
+   82.7,
+   -135.4
+  ],
+  [
+   220.0,
+   45.9,
+   -10.2
+  ]
+ ],
+ "m0_nm": 9.822063938969507e+20,
+ "mw": 7.928,
+ "centroid_depth_km": 6.0,
+ "centroid_time_shift_s": 45.0,
+ "centroid_north_km": 54.5,
+ "centroid_east_km": 0.0,
+ "duration_s": 80.0,
+ "centroid_time": "2023-02-06T01:18:19.000Z",
+ "fit_metric_l1": 0.396807,
+ "profile": "v05_shallow",
+ "mrtp_damping": 0.0,
+ "store_id": "global_20s_shallow_ak135_2km_qssp2010",
+ "band_hz": [
+  0.0013333333333333333,
+  0.002,
+  0.005,
+  0.0075
+ ],
+ "used_stations": 39,
+ "used_records": 76,
+ "cc_median_used": {
+  "Z": 0.968,
+  "R": 0.897
+ },
+ "quadrant_max_kagan_deg": 52.544,
+ "qc_status": "passed",
+ "r_ind2": {
+  "status": "indeterminate",
+  "rule": "R-IND2",
+  "reasons": [
+   "cv_family_spread_45.3deg>20",
+   "quadrant_loo_52.5deg>30"
+  ],
+  "family_kagan_spread_deg": 45.3,
+  "quadrant_max_kagan_deg": 52.544
+ },
+ "selected_damping": 0.0,
+ "kagan": {
+  "superseded_fm": 52.2,
+  "usgs_mww": 44.2,
+  "gcmt": 65.5
+ },
+ "delta_mw_vs_superseded": 0.102,
+ "delta_mw_vs_usgs_mww": 0.174,
+ "usgs_mww_mw": 7.754,
+ "delta_mw_vs_gcmt": 0.153,
+ "gcmt_mw": 7.776,
+ "station_figure": {
+  "station_count": 39,
+  "record_count": 76,
+  "selected": [
+   "AK.F15K.",
+   "IU.YAK.00",
+   "IC.QIZ.00",
+   "TM.CHBT.00",
+   "II.UOSS.00",
+   "II.MSEY.10",
+   "IU.TSUM.00",
+   "GT.DBIC.00",
+   "CA.CBUD.",
+   "BE.MEM.",
+   "CN.KUKN."
+  ]
+ },
+ "inputs": {
+  "workspace": "Aspect/handoff/ff_rerun_v05_20261206/us6000jllz/fm_work/events/us6000jllz",
+  "export": "Aspect/handoff/page_update_v05_20261207/us6000jllz/wphase_export",
+  "old": "Aspect/handoff/event_review_magnitude_20261203/06_us6000jllz/figure_sources/fm_pre_v05.json",
+  "reference": "Aspect/handoff/three_layer_rupture_campaign_20261202/references/us6000jllz.json"
+ },
+ "mechanism": {
+  "source": "wphase",
+  "planes": [
+   {
+    "strike": 317.15096282492016,
+    "dip": 82.69652993554752,
+    "rake": -135.42944243388874
+   },
+   {
+    "strike": 220.01279231254526,
+    "dip": 45.88559708196321,
+    "rake": -10.198901717098424
+   }
+  ],
+  "preferred_plane": 1,
+  "moment_tensor": {
+   "mrr": -6.667159823894213e+19,
+   "mtt": -5.7555926298042447e+20,
+   "mpp": 6.422308612193666e+20,
+   "mrt": 7.245686735408604e+20,
+   "mrp": -2.3355170679174968e+20,
+   "mtp": 1.0533857143285152e+20
+  },
+  "centroid_time": "2023-02-06T01:18:19.000Z",
+  "scalar_moment": 9.822063938969507e+20,
+  "moment_unit": "N_m",
+  "magnitude_type": "Mw",
+  "notes": "local W-phase style inversion using shared Grond-prepared waveforms and global GF store; fit_metric=0.3968; targets=76"
+ }
+}

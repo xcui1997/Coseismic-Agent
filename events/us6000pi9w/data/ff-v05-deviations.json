@@ -1,0 +1,15 @@
+{
+ "deviations": [
+  "FM: shallow branch (catalogue depth 10 km <= 30 km), CV damping selected 0.0; R-IND2 says INDETERMINATE (quadrant leave-out Kagan 32.1 deg > 30). FF is computed and carries the label 'FM shallow-indeterminate'.",
+  "FF data: the published recheck acquisition (recheck_20261206/zr_patched/.../data/raw_acquisition) was replayed offline through a substitute FDSN client (implementation/replay_fdsn.py) with the published teleseismic_candidates.json; the installed managed producer re-captured and re-processed at the new source context (producer context includes time_shift/half_duration, which follow the new M0). Requests served 246 channel returns from kept data; channels that failed originally failed again. Body 47 sta/69 traces, surface 42/59 = published counts. No new download.",
+  "Prepare script prepare_v05.py = published prepare_recheck.py with 10 recorded string replacements (PREPARE_DERIVATION.json): SRC -> v05 FM workspace, new workspace/plan/registry, replay hook, mechanism.usgs.json not copied (D-04), FM gate assert replaced by recording a reference-free installed gate (passed, high; D-2026-12-06-01).",
+  "Centroid: the published recipe builds tensor_info from the catalogue hypocentre and the FM moment tensor; the FM centroid (+22.5 s, 37.5 km N, 12.5 km E, 6 km, 20 s) is recorded but not consumed by the recipe (kept identical).",
+  "Runner ff_runner_zr.py and run_v05.py (= published run_recheck.py) copied unchanged; seed -7, 250 iterations, slip x2, min duration 180 s, branch B, scientific mode, patched green_tele via shared GF cache, base 3.125 and 6.0 km/s as published.",
+  "Evaluation eval_v05.py = published eval_recheck.py metric code without SH/P and old-vs-new input identity blocks (W34; inputs new by design). Top row excluded from the edge metric when it is the shallowest feasible row (W50), as on the published page."
+ ],
+ "conclusion_notes": [
+  "FM moved (published 165/59/-101 & 5/33/-73 Mw 7.18 -> v05 161/33/-113 & 8/60/-76 Mw 7.15; centroid 11 km -> 6 km); the dips swapped between the W- and E-dipping planes. FM is now shallow-INDETERMINATE (R-IND2) -> FF labelled 'FM shallow-indeterminate'.",
+  "Far field still unresolved (R1 3.35 % at 3.125 km/s, 4.17 % at 6.0 km/s, same side), but the weak lean moved from the E-dipping plane (published 3.08 %) to the W-dipping plane, i.e. it now agrees in sign with the page's conditional W-dipping preference from C InSAR and with the USGS-geometry B1 run; it is still below 5 % and the lean is not stable across FM versions.",
+  "Edge: NP1/NP2 top rows (9.3 % / 17.4 %) are the shallowest feasible rows (top edge 1.9 / 2.85 km, one more row would start above 0.5 km), excluded as on the published page (W50); the largest counted edge is NP2 bottom row 5.9 % -> no W26 trigger."
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "deviations": [
+  "FM: the copied sandbox workspace has no meta/temporal_source_ledger.json, so guard_fm_solver_inputs was bypassed exactly as in fm_wphase_v05_20261206/scripts/solve_v05.py (recorded in fm/FM_V05.json temporal_guard). Shallow branch (catalogue depth 10 km), CV damping 0.05, R-IND2 determinate (quadrant leave-out 10.2 deg).",
+  "FM gate recomputed without references: passed, medium (warning azimuth_gap_gt_target_60); recorded, not blocking (D-2026-12-06-01).",
+  "Recipe = published A baseline (W35 t7zc earliest-origin frozen prior, DIAGNOSTIC mode, installed 29 x 7 source-scaled grid). prepare_t7zc_v05.py = published prepare_t7zc.py with 8 recorded replacements (PREPARE_DERIVATION.json): SRC -> v05 FM workspace (same t7zp catalogue event), new workspace/plan, gate assert -> record, replay hook. Runner ff_runner_zr.py and run_t7zc.py copied unchanged.",
+  "FF data: the published zr_t7zc_20261205 raw acquisition (raw_acquisition/ receipts, returned.mseed, StationXML; converted SAC/processed files had been cleaned) was replayed offline through a substitute FDSN client (replay_fdsn.py) with the published teleseismic_candidates.json; the installed producer re-staged and re-processed at the new source context. Body 45 sta/63 traces, surface 46/67 = published trace counts. No new download.",
+  "Velocity: base 3.125 and 6.0 km/s on the installed grid as in the original 2026-12-05 A run (np1/np2 base + v6). The published benchmark values (R1 2.65 %) come from the 2026-12-06 green_tele recheck, which re-ran only 3.125 km/s on this grid; green_tele here = the same patched binary.",
+  "Centroid: the recipe uses the t7zc hypocentre (W35) and the FM moment tensor/M0/planes; the v05 centroid (+15 s, 12.5 km S, 12.5 km W of t7zp, 8 km) is recorded but not consumed (recipe kept identical). The G8 sequence-moment note of the published FM no longer holds in the same form: v05 M0 2.52e20 vs published 2.835e20.",
+  "Expanded-grid (B1) runs not repeated: out of scope (A baseline only).",
+  "Evaluation eval_v05.py = published eval_recheck.py metric code without SH/P and input-identity blocks."
+ ],
+ "conclusion_notes": [
+  "FM moved (published 84/67/173 & 176/84/23 Mw 7.57 -> v05 85/84/176 & 176/86/6 Mw 7.53, near-vertical; centroid depth 11 km floor -> 8 km).",
+  "A FF (installed 29 x 7 grid, t7zc origin, diagnostic): R1 2.65 % -> 5.31 % at 3.125 km/s, same E-W plane (NP1); 6.0 km/s 3.57 % same side (no flip). By the published rule (>= 5 %, sign stable with vmax) A would now state E-W as the automatic preference, but the 6.0 km/s margin is < 5 %, the mode is diagnostic and an edge trigger fires -> borderline, class III at best.",
+  "NEW W26 edge trigger: NP1 bottom row 11.2 % (published A grid had no edge >= 10 %); NP1 top row 7.1 % is the shallowest feasible row (excluded, W50). No down-dip candidate was run (out of scope).",
+  "The page's B-layer conclusion (expanded grid, E-W conditionally preferred) is consistent in sign; expanded-grid runs were not repeated."
+ ]
+}

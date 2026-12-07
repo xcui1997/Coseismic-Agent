@@ -1,0 +1,356 @@
+{
+ "event_id": "us6000tkt2",
+ "nn": 9,
+ "fm": {
+  "planes": [
+   [
+    265.4,
+    54.7,
+    83.0
+   ],
+   [
+    97.3,
+    35.9,
+    99.7
+   ]
+  ],
+  "mw": 7.799,
+  "scalar_moment_Nm": 6.290257231340206e+20,
+  "depth_km": 20.0,
+  "centroid_parameters": {
+   "time_shift": 30.0,
+   "north_shift": 18151.395219846756,
+   "east_shift": -36302.79043969351,
+   "depth": 20000.0,
+   "duration": 80.0
+  },
+  "indeterminate": false,
+  "label": null,
+  "damping": 0.0,
+  "shallow_indeterminacy": {
+   "status": "determinate",
+   "rule": "R-IND2",
+   "reasons": [],
+   "family_kagan_spread_deg": 10.9,
+   "quadrant_max_kagan_deg": 17.416
+  },
+  "kagan_to_sandbox_deg": 0.0,
+  "m0_ratio_to_sandbox": 1.0,
+  "sandbox_reference": "<project>/handoff/method_repair_20261206/fm_wphase_v05_20261206/results/V8_shallow_cv/us6000tkt2/SUMMARY.json",
+  "temporal_guard": "bypassed_no_ledger (as solve_v05.py)"
+ },
+ "ff": {
+  "computed": true,
+  "mode": "scientific",
+  "r1_pct": 0.93,
+  "lower_objective_plane": "NP1",
+  "lower_objective_plane_geometry": [
+   265.4,
+   54.7,
+   83.0
+  ],
+  "preferred_plane_reported": false,
+  "flips_with_vmax": false,
+  "edge_max_pct": 25.5,
+  "edge_definition": "max over planes of side+bottom combined moment fraction (ZR evaluate_and_plot.py; top row excluded)",
+  "mw": 7.792,
+  "prior_mw": 7.799,
+  "fit_rejected": false,
+  "native_admission": {
+   "NP1_B_seed-7": "pass",
+   "NP1_B_v6_seed-7": "pass",
+   "NP2_B_seed-7": "pass",
+   "NP2_B_v6_seed-7": "pass"
+  },
+  "v6_pair": {
+   "lower": "NP1",
+   "r1_pct": 2.08
+  },
+  "c_pair": null,
+  "edge_trigger": true,
+  "edge_both_definitions_pct": {
+   "NP1": {
+    "combined": 25.5,
+    "per_edge": {
+     "strike_start_col": 0.028601745820319,
+     "strike_end_col": 0.03164517027909974,
+     "down_dip_row": 0.20602874951574396,
+     "up_dip_row": 0.025063938963262745
+    },
+    "W26_triggered": [
+     "down_dip_row"
+    ]
+   },
+   "NP2": {
+    "combined": 18.2,
+    "per_edge": {
+     "strike_start_col": 0.026071710577268828,
+     "strike_end_col": 0.027810868180030594,
+     "down_dip_row": 0.1355424109984556,
+     "up_dip_row": 0.047820573503452354
+    },
+    "W26_triggered": [
+     "down_dip_row"
+    ]
+   }
+  },
+  "lower_plane_vs_old_lower_plane_angle_deg": 76.8
+ },
+ "ff_label": null,
+ "runs": {
+  "NP1_B_seed-7": {
+   "status": "completed_conditional_native",
+   "error": null,
+   "seconds": 348.0483877658844,
+   "types": [
+    "body",
+    "surf"
+   ],
+   "strike": 265.36534345306995,
+   "dip": 54.669510884041436,
+   "max_vel": 3.125,
+   "grid": "33x7 cells 5.54x4.24 km",
+   "Mw": 7.791711510849712,
+   "M0_Nm": 6.131507534599996e+20,
+   "objective": 0.167406395,
+   "avg_misfit": 0.1546140250010402,
+   "peak_slip_m": 9.039440919999999,
+   "t05_s": 8.672126731823944,
+   "t50_s": 34.20405117231108,
+   "t95_s": 68.1084566674207,
+   "main_pulse_end_s": 77.08,
+   "centroid_depth_km": 15.711639735867738,
+   "edge_fractions": {
+    "strike_start_col": 0.028601745820319,
+    "strike_end_col": 0.03164517027909974,
+    "down_dip_row": 0.20602874951574396,
+    "up_dip_row": 0.025063938963262745
+   },
+   "up_dip_row_counted": false,
+   "W26_triggered_edges": [
+    "down_dip_row"
+   ],
+   "along_strike_L90_km": 171.6286021362317,
+   "P_cc": 0.742845759489291,
+   "SH_cc": 0.6098861442754512,
+   "P_syn_over_obs": 0.8545462647325943,
+   "SH_syn_over_obs": 0.5655501008638043,
+   "edge_side_bottom_combined": 0.25539876468604217,
+   "top_row_fraction": 0.025063938963262745,
+   "native_admission": "pass",
+   "native_admission_issue_codes": [],
+   "solution_sha256": "72b97298c10da6867d33a0a7f4d722c4a2488d71b26236e38d7d7f89790ff84a",
+   "edge_metric": 0.25539876468604217
+  },
+  "NP1_B_v6_seed-7": {
+   "status": "completed_conditional_native",
+   "error": null,
+   "seconds": 350.4466395378113,
+   "types": [
+    "body",
+    "surf"
+   ],
+   "strike": 265.36534345306995,
+   "dip": 54.669510884041436,
+   "max_vel": 6.0,
+   "grid": "33x7 cells 5.54x4.24 km",
+   "Mw": 7.792428738812884,
+   "M0_Nm": 6.146715441999998e+20,
+   "objective": 0.166769072,
+   "avg_misfit": 0.1535494732718884,
+   "peak_slip_m": 9.63512268,
+   "t05_s": 9.143217486743545,
+   "t50_s": 34.58987133198389,
+   "t95_s": 71.39171147853409,
+   "main_pulse_end_s": 77.4,
+   "centroid_depth_km": 15.694531744101434,
+   "edge_fractions": {
+    "strike_start_col": 0.021117416484431425,
+    "strike_end_col": 0.03186869505321733,
+    "down_dip_row": 0.20725628378617236,
+    "up_dip_row": 0.027358382470570854
+   },
+   "up_dip_row_counted": false,
+   "W26_triggered_edges": [
+    "down_dip_row"
+   ],
+   "along_strike_L90_km": 169.42953543217837,
+   "P_cc": 0.7412044425896172,
+   "SH_cc": 0.6448034474700624,
+   "P_syn_over_obs": 0.8435063210065059,
+   "SH_syn_over_obs": 0.5675285659671399,
+   "edge_side_bottom_combined": 0.24961118901264406,
+   "top_row_fraction": 0.027358382470570854,
+   "native_admission": "pass",
+   "native_admission_issue_codes": [],
+   "solution_sha256": "be58d0b0047114ab86397765fbc1fbf1e5c0b8f312a355b07f79a1bc02bf3a8f",
+   "edge_metric": 0.24961118901264406
+  },
+  "NP2_B_seed-7": {
+   "status": "completed_conditional_native",
+   "error": null,
+   "seconds": 343.90916109085083,
+   "types": [
+    "body",
+    "surf"
+   ],
+   "strike": 97.30541498827934,
+   "dip": 35.923850800963756,
+   "max_vel": 3.125,
+   "grid": "31x7 cells 5.90x4.82 km",
+   "Mw": 7.792526850011826,
+   "M0_Nm": 6.148798695999996e+20,
+   "objective": 0.168962121,
+   "avg_misfit": 0.15494151777000886,
+   "peak_slip_m": 6.146895140000001,
+   "t05_s": 9.399404102174163,
+   "t50_s": 36.45611528322789,
+   "t95_s": 82.08904874500362,
+   "main_pulse_end_s": 91.66,
+   "centroid_depth_km": 13.452897512155456,
+   "edge_fractions": {
+    "strike_start_col": 0.026071710577268828,
+    "strike_end_col": 0.027810868180030594,
+    "down_dip_row": 0.1355424109984556,
+    "up_dip_row": 0.047820573503452354
+   },
+   "up_dip_row_counted": true,
+   "W26_triggered_edges": [
+    "down_dip_row"
+   ],
+   "along_strike_L90_km": 169.50871013721064,
+   "P_cc": 0.732970427359771,
+   "SH_cc": 0.5906893668156027,
+   "P_syn_over_obs": 0.8207350772930201,
+   "SH_syn_over_obs": 0.5749241417126404,
+   "edge_side_bottom_combined": 0.18155338712360405,
+   "top_row_fraction": 0.047820573503452354,
+   "native_admission": "pass",
+   "native_admission_issue_codes": [],
+   "solution_sha256": "0a9fbae116138b2e4d54f050da8af03e1ab408cd1ba6dc6916f9b8d45c165767",
+   "edge_metric": 0.18155338712360405
+  },
+  "NP2_B_v6_seed-7": {
+   "status": "completed_conditional_native",
+   "error": null,
+   "seconds": 345.8157682418823,
+   "types": [
+    "body",
+    "surf"
+   ],
+   "strike": 97.30541498827934,
+   "dip": 35.923850800963756,
+   "max_vel": 6.0,
+   "grid": "31x7 cells 5.90x4.82 km",
+   "Mw": 7.792310002757606,
+   "M0_Nm": 6.144195192e+20,
+   "objective": 0.170233592,
+   "avg_misfit": 0.15633466271274576,
+   "peak_slip_m": 8.6699762,
+   "t05_s": 9.087901437273677,
+   "t50_s": 36.26744968642325,
+   "t95_s": 77.25476890425308,
+   "main_pulse_end_s": 87.44,
+   "centroid_depth_km": 13.6758815517871,
+   "edge_fractions": {
+    "strike_start_col": 0.01267342517070216,
+    "strike_end_col": 0.018354246972302243,
+    "down_dip_row": 0.13952400163266165,
+    "up_dip_row": 0.041808233946484294
+   },
+   "up_dip_row_counted": true,
+   "W26_triggered_edges": [
+    "down_dip_row"
+   ],
+   "along_strike_L90_km": 161.1552541856056,
+   "P_cc": 0.7227548252179674,
+   "SH_cc": 0.5655903570857437,
+   "P_syn_over_obs": 0.7886213797642438,
+   "SH_syn_over_obs": 0.571932347594649,
+   "edge_side_bottom_combined": 0.1644587521105563,
+   "top_row_fraction": 0.041808233946484294,
+   "native_admission": "pass",
+   "native_admission_issue_codes": [],
+   "solution_sha256": "8112259372d01dcdab70a108b2126f8f6db7076bf1600e2595ab526d541fa6d5",
+   "edge_metric": 0.1644587521105563
+  }
+ },
+ "old_ff": {
+  "computed": true,
+  "mode": "scientific",
+  "r1_pct": 3.75,
+  "lower_objective_plane": "NP1",
+  "preferred_plane_reported": false,
+  "flips_with_vmax": false,
+  "flips_with_ref_geometry": true,
+  "edge_max_pct": 13.8,
+  "edge_trigger": true,
+  "mw": 7.79,
+  "prior_mw": 7.79,
+  "fit_rejected": false
+ },
+ "old_fm": {
+  "planes": [
+   [
+    116,
+    54,
+    122
+   ],
+   [
+    249,
+    47,
+    53
+   ]
+  ],
+  "mw": 7.79
+ },
+ "changed_conclusions": [
+  "lower-objective plane changed geometry: old NP1 [116, 54, 122] -> new NP1 [265.4, 54.7, 83.0] (new lower plane is closer to the OLD higher-objective plane; normal angle 77 vs 22 deg)"
+ ],
+ "paths": {
+  "event_dir": "<project>/handoff/ff_rerun_v05_20261206/us6000tkt2",
+  "fm_workspace": "<project>/handoff/ff_rerun_v05_20261206/us6000tkt2/fm/events/us6000tkt2",
+  "fm_result": "<project>/handoff/ff_rerun_v05_20261206/us6000tkt2/fm/FM_V05_RESULT.json",
+  "ff_workspace": "<project>/handoff/ff_rerun_v05_20261206/us6000tkt2/ff_v05/us6000tkt2",
+  "plan": "<project>/handoff/ff_rerun_v05_20261206/us6000tkt2/PLAN_V05.json",
+  "implementation": "<project>/handoff/ff_rerun_v05_20261206/us6000tkt2/implementation",
+  "logs": "<project>/handoff/ff_rerun_v05_20261206/us6000tkt2/logs"
+ },
+ "deviations": [
+  {
+   "item": "FM temporal guard",
+   "what": "guard_fm_solver_inputs bypassed (copied FM workspace has no meta/temporal_source_ledger.json), exactly as solve_v05.py / verify_install.py do",
+   "reason": "brief step 1"
+  },
+  {
+   "item": "FM centroid",
+   "what": "new W-phase centroid recorded only (binding/bridge file and summary); FF origin stays the catalogue hypocentre/OT",
+   "reason": "the published recipe (installed _build_tensor_info; bridge policy \"catalogue hypocentre/OT retained for FF; centroid not applied\") never fed the FM centroid into the FF, so feeding it now would change the recipe beyond the FM"
+  },
+  {
+   "item": "FM gate",
+   "what": "fm_wphase_quality_gate status not asserted (published prepare asserted status==passed on the production gate); new FM accepted on the sandbox-equality check (<=1 deg) instead",
+   "reason": "D-2026-12-06-01 (A best effort, gates do not block); no workflow gate file exists for the new solve"
+  },
+  {
+   "item": "raw data",
+   "what": "published run raw FDSN acquisition (receipts, MSEED, StationXML, SACPZ) restaged byte-identically from the published workspace; SAC conversion + managed processing repeated at the new source tensor; online discovery disabled",
+   "reason": "processed SAC had been cleaned; brief: reuse raw, reprocess with same recipe, no new downloads"
+  },
+  {
+   "item": "shared body-GF cache",
+   "what": "ff_shared_gf helper installed with cache root <eid>/gf_cache instead of codex_event_campaign_20261205/ff_gf_cache",
+   "reason": "new geometry => new GF keys; writing them into the campaign cache would modify files outside <eid>/ (brief hard rule). Cache only avoids recomputation (identical GF bytes)"
+  },
+  {
+   "item": "cores/scheduling",
+   "what": "jobs run sequentially on one assigned core instead of 4-6 parallel cores",
+   "reason": "brief: one process per assigned core"
+  },
+  {
+   "item": "acquisition step",
+   "what": "same as published (offline restage, enable_backfill False)",
+   "reason": "identical"
+  }
+ ]
+}

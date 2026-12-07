@@ -1,0 +1,95 @@
+{
+ "schema": "a_summary.v1",
+ "event_id": "us6000c9hg",
+ "nn": 15,
+ "label": "Sand Point / Shumagin 2020",
+ "a_version": "v0.5 installed (FM) + FF rerun 20261206",
+ "sources": [
+  "<project>/handoff/codex_event_campaign_20261205/CAMPAIGN_SUMMARY.md",
+  "<project>/handoff/codex_event_campaign_20261205/results/us6000c9hg.md"
+ ],
+ "event": {
+  "mw_catalog": 7.6,
+  "depth_km": 28.4,
+  "mechanism_class": "strike-slip"
+ },
+ "sequence": {
+  "flag": false,
+  "members": [],
+  "kind": "none"
+ },
+ "fm": {
+  "computed": true,
+  "attempts": 1,
+  "gate": "pass",
+  "gate_tier": "high",
+  "gate_reasons": [],
+  "mw": 7.627,
+  "planes": [
+   [
+    83,
+    88,
+    49
+   ],
+   [
+    351,
+    42,
+    177
+   ]
+  ],
+  "centroid": {
+   "time_s": 30.0,
+   "north_km": -13.8,
+   "east_km": -13.8,
+   "depth_km": 38.0,
+   "duration_s": 20.0
+  },
+  "on_boundary": [],
+  "depth_floor": false,
+  "duration_clamped": true,
+  "fit_median_cc": 0.843,
+  "fit_cc_by_component": {
+   "Z": 0.948,
+   "R": 0.738
+  },
+  "fit_cc_source": "V8_shallow_cv",
+  "fit_metric_l1": 0.549876,
+  "stability_max_kagan_deg": 8.851,
+  "stability_source": "quadrant_stability.max_kagan_to_full_deg",
+  "search_depth_range_km": [
+   4.0,
+   56.0
+  ],
+  "shallow_indeterminate": false,
+  "shallow_indeterminate_reasons": [],
+  "shallow_family_kagan_spread_deg": 8.0,
+  "mrtp_damping": 0.0
+ },
+ "bp": {
+  "computed": true,
+  "arrays_psf_pass": 2,
+  "direction": null,
+  "duration_available": false
+ },
+ "ff": {
+  "computed": true,
+  "mode": "scientific",
+  "r1_pct": 2.78,
+  "lower_objective_plane": "NP2",
+  "preferred_plane_reported": false,
+  "flips_with_vmax": false,
+  "edge_max_pct": 6.3,
+  "edge_trigger": false,
+  "mw": 7.63,
+  "prior_mw": 7.63,
+  "fit_rejected": false,
+  "flips_with_ref_geometry": null,
+  "fm_shallow_indeterminate_label": false
+ },
+ "reference_offline": {
+  "fm_m0_ratio_usgs": 0.87,
+  "kagan_usgs_deg": 25.9,
+  "dip_diff_ref_deg": 22
+ },
+ "extraction_notes": "FM as v05_V6_V8; FF from <project>/handoff/ff_rerun_v05_20261206/us6000c9hg/FF_RERUN_SUMMARY.json"
+}

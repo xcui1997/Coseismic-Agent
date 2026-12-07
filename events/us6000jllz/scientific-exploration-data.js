@@ -87,8 +87,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "破裂如何穿越已知断层分段？"
       },
       "finding": {
-        "en": "The automatic NP1 uses one planar fault; the new supervised solution uses three published USGS segments. NA and AK back-projection provide complementary time-dependent peaks.",
-        "zh": "自动 NP1 使用单一平面；新的人工监督解采用 USGS 发表的三段几何。NA 和 AK 反投影给出互补的时间变化峰。"
+        "en": "The pre-v0.5 automatic NP1 uses one planar fault (the v0.5 rerun keeps the NE–SW plane, now NP2, FM shallow-indeterminate); the new supervised solution uses three published USGS segments. NA and AK back-projection provide complementary time-dependent peaks.",
+        "zh": "v0.5 前自动 NP1 使用单一平面（v0.5 重跑仍为 NE–SW 向节面，现为 NP2，FM 浅源不确定）；新的人工监督解采用 USGS 发表的三段几何。NA 和 AK 反投影给出互补的时间变化峰。"
       },
       "approach": {
         "en": "Connect rupture propagation with the mapped segmented fault system; compare single-plane and three-segment solutions with additional observations.",
@@ -239,8 +239,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "破裂几何和方向性如何影响强地面运动？"
       },
       "finding": {
-        "en": "The NP1 finite-fault model gives an extended far-field rupture scenario; near-field ground-motion predictions and station-by-station validation are not yet included in this report.",
-        "zh": "NP1 有限断层给出远场破裂情景；本报告尚无近场地震动预测及逐站验证。"
+        "en": "The pre-v0.5 NP1 finite-fault model (built on the pre-v0.5 FF; not yet re-evaluated against the v0.5 rerun) gives an extended far-field rupture scenario; near-field ground-motion predictions and station-by-station validation are not yet included in this report.",
+        "zh": "v0.5 前 NP1 有限断层（基于 v0.5 前 FF，尚未依 v0.5 重跑重新评估）给出远场破裂情景；本报告尚无近场地震动预测及逐站验证。"
       },
       "approach": {
         "en": "Hazard priority: use a realistic rupture ensemble to separate source effects from path and site amplification.",

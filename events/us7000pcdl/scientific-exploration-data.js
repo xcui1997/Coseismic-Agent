@@ -561,7 +561,7 @@ window.SCIENTIFIC_EXPLORATION = {
     }
   ],
   "methodNote": {
-    "en": "Published results are external comparisons, not inputs to A. Sources were read on 2026-12-05 (abstract at least; read level stated per source).",
-    "zh": "发表结果是外部对照，不是 A 的输入。来源于 2026-12-05 阅读（至少摘要；逐条注明阅读程度）。"
+    "en": "Published results are external comparisons, not inputs to A. Sources were read on 2026-12-05 (abstract at least; read level stated per source). The questions were built on the pre-v0.5 FF (old FM planes 257/78/−22 and 352/68/−167; lower objective NP2 352/68, R1 2.3%); not yet re-evaluated against the v0.5 FF rerun (lower objective now NP1 80/54, R1 1.67%).",
+    "zh": "发表结果是外部对照，不是 A 的输入。来源于 2026-12-05 阅读（至少摘要；逐条注明阅读程度）。问题基于 v0.5 前的 FF（旧 FM 节面 257/78/−22 与 352/68/−167；目标函数较低者 NP2 352/68，R1 2.3%）；尚未针对 v0.5 FF 重跑结果重新评估（现目标函数较低者为 NP1 80/54，R1 1.67%）。"
   }
 };

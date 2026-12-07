@@ -621,7 +621,7 @@ window.SCIENTIFIC_EXPLORATION = {
     }
   ],
   "methodNote": {
-    "en": "Published results are external comparisons, not inputs to A. No dedicated rupture, finite-fault, BP or geodetic study of this event was found by 2026-12-05; ComCat queries are catalogue data, not studies.",
-    "zh": "发表结果是外部对照，不是 A 的输入。截至 2026-12-05 未找到本事件专门的破裂、有限断层、BP 或大地测量研究；ComCat 查询为目录数据而非研究。"
+    "en": "D is built on the pre-v0.5 FF (NP2 18/72 lower, unresolved); not yet re-evaluated on the v0.5 FM and FF rerun (steep NNE plane preferred, R1 5.54%). Published results are external comparisons, not inputs to A. No dedicated rupture, finite-fault, BP or geodetic study of this event was found by 2026-12-05; ComCat queries are catalogue data, not studies.",
+    "zh": "D 基于 v0.5 前 FF（NP2 18/72 较低，未分辨）；尚未按 v0.5 FM 与 FF 重跑（偏好北北东陡面，R1 5.54%）重新评价。发表结果是外部对照，不是 A 的输入。截至 2026-12-05 未找到本事件专门的破裂、有限断层、BP 或大地测量研究；ComCat 查询为目录数据而非研究。"
   }
 };

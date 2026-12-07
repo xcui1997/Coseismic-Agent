@@ -436,7 +436,7 @@ window.SCIENTIFIC_EXPLORATION = {
     }
   ],
   "methodNote": {
-    "en": "Questions 4–5 were raised by later papers and had not been addressed by the project. The near-field comparison in question 1 was run (C); all other tests are proposals.",
-    "zh": "问题 4–5 由后续论文提出，项目此前未涉及。问题 1 中的近场对比已运行（C）；其余检验均为建议。"
+    "en": "Questions 4–5 were raised by later papers and had not been addressed by the project. The near-field comparison in question 1 was run (C); all other tests are proposals. Plane-related statements in the questions refer to the pre-v0.5 FF (NP1 116°/54°); not yet re-evaluated against the v0.5 FF rerun (R1 0.93%, no preferred plane).",
+    "zh": "问题 4–5 由后续论文提出，项目此前未涉及。问题 1 中的近场对比已运行（C）；其余检验均为建议。问题中涉及节面的表述指 v0.5 之前的 FF（NP1 116°/54°）；尚未按 v0.5 FF 重算（R1 0.93%，无优选节面）重新评估。"
   }
 };

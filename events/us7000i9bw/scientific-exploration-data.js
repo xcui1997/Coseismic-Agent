@@ -197,8 +197,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "2022 年界面破裂的倾角与矩是多少？为何 W-phase 矩比 GCMT 低 38%？"
       },
       "finding": {
-        "en": "Under the ZR geometry our far-field objective prefers the shallow NNE plane by 5.5% (SH-fixed GF; old GF 5.6%), but under the GCMT geometry (same SH-fixed GF) the steep plane is better by 3.7% (old GF 2.8%; W62 → far-field unresolved); the GNSS control test favours the shallow plane under ZR (NP2 4.0 vs NP1 11.3 cm), a conditional preference pending W54. The ZR plane dips 22° (GCMT 12°, USGS 18°, Liu et al. 11–37° segments), and its moment is 62% of GCMT; all our FF moments follow the prior (Mw 7.52).",
-        "zh": "ZR 几何下本项目远场目标函数以 5.5%（SH 修正 GF；旧 GF 5.6%）偏好北北东浅倾节面，但 GCMT 几何下（同一修正 GF）陡倾节面好 3.7%（旧 GF 2.8%；W62 → 远场未分辨）；ZR 下 GNSS 控制检验偏好浅倾节面（NP2 4.0 对 NP1 11.3 cm），为待 W54 检验的条件性偏好。ZR 节面倾角 22°（GCMT 12°、USGS 18°、Liu 等分段 11–37°），矩为 GCMT 的 62%；所有 FF 矩都跟随先验（Mw 7.52）。"
+        "en": "Under the ZR geometry our far-field objective prefers the shallow NNE plane by 5.5% (SH-fixed GF; old GF 5.6%), but under the GCMT geometry (same SH-fixed GF) the steep plane is better by 3.7% (old GF 2.8%; W62 → far-field unresolved); the GNSS control test favours the shallow plane under ZR (NP2 4.0 vs NP1 11.3 cm), a conditional preference pending W54 (built on the pre-v0.5 FF (NP2); not yet re-evaluated). Update 2026-12-07: the v0.5 W-phase FM gives NP2 291/36/76 (dip 36°; GCMT 12°, USGS 18°, Liu et al. 11–37° segments) and Mw 7.46, 51% of GCMT (published ZR: 22°, 62%); the FF rerun on it reduces the far-field margin to R1 0.69% (NP2 lower), and its moment again follows the prior (Mw 7.46).",
+        "zh": "ZR 几何下本项目远场目标函数以 5.5%（SH 修正 GF；旧 GF 5.6%）偏好北北东浅倾节面，但 GCMT 几何下（同一修正 GF）陡倾节面好 3.7%（旧 GF 2.8%；W62 → 远场未分辨）；ZR 下 GNSS 控制检验偏好浅倾节面（NP2 4.0 对 NP1 11.3 cm），为待 W54 检验的条件性偏好（基于 v0.5 之前的 FF（NP2）；尚未重新评估）。2026-12-07 更新：v0.5 W-phase FM 给出 NP2 291/36/76（倾角 36°；GCMT 12°、USGS 18°、Liu 等分段 11–37°）与 Mw 7.46，为 GCMT 的 51%（已发布 ZR：22°、62%）；在其上重跑的 FF 使远场差距降至 R1 0.69%（NP2 较低），矩仍跟随先验（Mw 7.46）。"
       },
       "approach": {
         "en": "Re-run the FF on a Slab2-following multi-segment fault with the moment free, compare the teleseismic objective, GNSS fit and SH/P with the 22° and 12° planes, and repeat the W-phase with a depth/dip grid.",
@@ -262,8 +262,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "2022 年是否重新破裂了 1973 年的凹凸体？复发间隔多长？"
       },
       "finding": {
-        "en": "Our NP2 slip (peak 2.40 m, 0–40 km WNW of the USGS epicentre) lies within the 1973 fault area of Santoyo et al.; our moment-rate has two pulses (~8 s and ~20 s), echoing the two 1973 slip zones, but our resolution is not tested.",
-        "zh": "本项目 NP2 滑动（峰值 2.40 m，USGS 震中西北西 0–40 km）位于 Santoyo 等的 1973 年断层范围内；矩率有两个脉冲（约 8 s 与约 20 s），与 1973 年两个滑动区呼应，但本项目分辨率未经检验。"
+        "en": "Our NP2 slip (peak 2.40 m, 0–40 km WNW of the USGS epicentre) lies within the 1973 fault area of Santoyo et al.; our moment-rate has two pulses (~8 s and ~20 s), echoing the two 1973 slip zones, but our resolution is not tested. Built on the pre-v0.5 FF (NP2 288°/22°); not yet re-evaluated.",
+        "zh": "本项目 NP2 滑动（峰值 2.40 m，USGS 震中西北西 0–40 km）位于 Santoyo 等的 1973 年断层范围内；矩率有两个脉冲（约 8 s 与约 20 s），与 1973 年两个滑动区呼应，但本项目分辨率未经检验。基于 v0.5 之前的 FF（NP2 288°/22°）；尚未重新评估。"
       },
       "approach": {
         "en": "Compare 2022 and 1973 on a common grid and resolution (checkerboard on our station set), and cross-correlate long-period teleseismic records of both events at shared stations.",
@@ -327,8 +327,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "破裂是否向西北扩展并止于 2003 年 Tecomán 破裂边缘？"
       },
       "finding": {
-        "en": "NA BP (the only array not PSF-unresolved; borderline under W52) peaks lie ~33 km WNW at 28–42 s and 45–75 km at 47–58 s, all after pP (~8 s), so BP direction is not available (W79); NP2 slip lies 0–40 km WNW; the NP2 joint model puts 16.0% of moment in the WNW end column, suggesting slip beyond our grid; a nested grid extended by 35 km at each end lowers the teleseismic objective by 4.9% and improves the untouched GNSS prediction (0.96 vs 1.14 cm hold-out).",
-        "zh": "NA BP（唯一非 PSF 未分辨的阵列；W52 下为临界）峰在 28–42 s 位于西北西约 33 km，47–58 s 为 45–75 km，均在 pP（约 8 s）之后，BP 方向不可得（W79）；NP2 滑动在西北西 0–40 km；NP2 联合模型将 16.0% 的矩放在西北西端列，提示滑动超出网格；两端各扩 35 km 的嵌套网格使远场目标函数降低 4.9%，并改善未用 GNSS 的预测（留出 0.96 对 1.14 cm）。"
+        "en": "NA BP (the only array not PSF-unresolved; borderline under W52) peaks lie ~33 km WNW at 28–42 s and 45–75 km at 47–58 s, all after pP (~8 s), so BP direction is not available (W79); NP2 slip lies 0–40 km WNW; the NP2 joint model puts 16.0% of moment in the WNW end column, suggesting slip beyond our grid; a nested grid extended by 35 km at each end lowers the teleseismic objective by 4.9% and improves the untouched GNSS prediction (0.96 vs 1.14 cm hold-out). Built on the pre-v0.5 FF (NP2 288°/22°); not yet re-evaluated.",
+        "zh": "NA BP（唯一非 PSF 未分辨的阵列；W52 下为临界）峰在 28–42 s 位于西北西约 33 km，47–58 s 为 45–75 km，均在 pP（约 8 s）之后，BP 方向不可得（W79）；NP2 滑动在西北西 0–40 km；NP2 联合模型将 16.0% 的矩放在西北西端列，提示滑动超出网格；两端各扩 35 km 的嵌套网格使远场目标函数降低 4.9%，并改善未用 GNSS 的预测（留出 0.96 对 1.14 cm）。基于 v0.5 之前的 FF（NP2 288°/22°）；尚未重新评估。"
       },
       "approach": {
         "en": "Locate the 2003 rupture edge on the same map; run a NW-extended grid with the SSN hypocentre; calibrate BP time with an aftershock; test whether the latest BP peaks are coda.",
@@ -392,8 +392,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "大地测量“同震”位移中包含多少早期余滑？它是否使联合模型产生偏差？"
       },
       "finding": {
-        "en": "Not addressed before this round. Our NGL offsets average 6–54 h after the event; the NP2 joint model needs 3.09 m peak slip and a WNW end-column concentration that the teleseismic data alone do not require (+5.7% objective).",
-        "zh": "本轮之前未涉及。本项目 NGL 位移为震后 6–54 小时的平均；NP2 联合模型需要 3.09 m 峰值滑动和西北西端列集中，而单靠远场资料并不需要（目标函数 +5.7%）。"
+        "en": "Not addressed before this round. Our NGL offsets average 6–54 h after the event; the NP2 joint model needs 3.09 m peak slip and a WNW end-column concentration that the teleseismic data alone do not require (+5.7% objective). Built on the pre-v0.5 FF (NP2 288°/22°); not yet re-evaluated.",
+        "zh": "本轮之前未涉及。本项目 NGL 位移为震后 6–54 小时的平均；NP2 联合模型需要 3.09 m 峰值滑动和西北西端列集中，而单靠远场资料并不需要（目标函数 +5.7%）。基于 v0.5 之前的 FF（NP2 288°/22°）；尚未重新评估。"
       },
       "approach": {
         "en": "Estimate offsets from 5-min NGL or 1 Hz GNSS within minutes of the event and compare with the daily offsets; fit a logarithmic postseismic term; rerun C with each.",
@@ -458,8 +458,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "9 月 22 日 Mw 6.8 是否为主震加载的独立东南凹凸体？上倾界面是弱闭锁还是未分辨？"
       },
       "finding": {
-        "en": "Not addressed before this round. Our NP2 top-row moment is 3.1% (no shallow slip) and our grid barely reaches the aftershock ~20 km S of the USGS epicentre; no SE BP energy passes our guards.",
-        "zh": "本轮之前未涉及。本项目 NP2 顶行矩为 3.1%（无浅部滑动），网格仅勉强覆盖 USGS 震中以南约 20 km 的余震；东南方向无通过守卫的 BP 能量。"
+        "en": "Not addressed before this round. Our NP2 top-row moment is 3.1% (no shallow slip) and our grid barely reaches the aftershock ~20 km S of the USGS epicentre; no SE BP energy passes our guards. Built on the pre-v0.5 FF (NP2 288°/22°); not yet re-evaluated.",
+        "zh": "本轮之前未涉及。本项目 NP2 顶行矩为 3.1%（无浅部滑动），网格仅勉强覆盖 USGS 震中以南约 20 km 的余震；东南方向无通过守卫的 BP 能量。基于 v0.5 之前的 FF（NP2 288°/22°）；尚未重新评估。"
       },
       "approach": {
         "en": "Compute Coulomb stress change from our NP2 and joint models at the aftershock hypocentre (SSN and USGS locations); compare with locking models and aftershock density.",

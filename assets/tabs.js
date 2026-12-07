@@ -2,7 +2,7 @@
   const tabs = [...document.querySelectorAll('[role="tab"]')];
   const panels = tabs.map(tab => document.getElementById(tab.getAttribute('aria-controls')));
   // Fourth step (D) uses the exploration section id, so pages with three tabs (English) still resolve it by element.
-  const versions = ['automatic', 'agent', 'nearfield', 'scientific-exploration'];
+  const versions = ['automatic', 'agent', 'agent-review', 'nearfield', 'scientific-exploration'];
 
   function updateLanguageLinks(index) {
     // Keep the current section when it belongs to the selected version. A tab

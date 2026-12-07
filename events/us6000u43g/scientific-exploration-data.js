@@ -463,8 +463,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "为何覆盖良好时生产 W 震相仍给出 2 倍的矩、19° 或 73° 的倾角和卡在深度下界的质心？"
       },
       "finding": {
-        "en": "The ZR weak direction is the Mrθ/Mrφ dip-slip pair (singular-value ratio 0.097); every solve stops at the shallowest depth. This is the classical shallow-source trade-off between dip and moment (Kanamori & Given 1981), made worse by the installed 11 km floor (Duputel et al. 2012 use 12 km).",
-        "zh": "ZR 最弱方向是 Mrθ/Mrφ 倾滑对（奇异值比 0.097）；每次求解都停在最浅深度。这是经典的浅源倾角与矩的折中（Kanamori & Given 1981），安装版的 11 km 下限使其更严重（Duputel 等 2012 用 12 km）。"
+        "en": "The ZR weak direction is the Mrθ/Mrφ dip-slip pair (singular-value ratio 0.097); every solve stops at the shallowest depth. This is the classical shallow-source trade-off between dip and moment (Kanamori & Given 1981), made worse by the installed 11 km floor (Duputel et al. 2012 use 12 km). Update 2026-12-07: the installed W-phase FM v0.5 (2 km store, interpolated depth) no longer sticks at 11 km; it gives Mw 7.04 at 6 km, but R-IND2 flags it shallow-indeterminate (quadrant leave-out 38°).",
+        "zh": "ZR 最弱方向是 Mrθ/Mrφ 倾滑对（奇异值比 0.097）；每次求解都停在最浅深度。这是经典的浅源倾角与矩的折中（Kanamori & Given 1981），安装版的 11 km 下限使其更严重（Duputel 等 2012 用 12 km）。 2026-12-07 更新：安装版 W-phase FM v0.5（2 km 库、深度插值）不再卡在 11 km；得 6 km 处 Mw 7.04，但 R-IND2 判为浅源不确定（留一象限 38°）。"
       },
       "approach": {
         "en": "Re-solve with the depth fixed at 12–15 km and a duration from GCMT; compare M0 and dip with GCMT; add a depth-floor check to the gate.",

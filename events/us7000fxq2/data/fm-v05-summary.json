@@ -1,0 +1,141 @@
+{
+ "schema": "page_update_v05.fm_summary.v1",
+ "event_id": "us7000fxq2",
+ "solver": "installed coseismic_agent local_wphase_solver, profile v05",
+ "effective_profile": "v05_standard",
+ "solver_run": "<project>/handoff/page_update_v05_20261207/us7000fxq2/fm/events/us7000fxq2/mechanism/wphase/solver_runs/20261207T082140540647Z_47720320",
+ "band_hz": [
+  0.0013333333333333333,
+  0.002,
+  0.005,
+  0.0075
+ ],
+ "gf_store": "global_20s_deep_ak135_700km_pilot",
+ "interpolation": "multilinear",
+ "r_weight_factor": 0.5,
+ "mrtp_damping": 0.0,
+ "depth_search_km": [
+  11.0,
+  700.0
+ ],
+ "planes": [
+  [
+   154,
+   54,
+   -92
+  ],
+  [
+   338,
+   37,
+   -87
+  ]
+ ],
+ "planes_exact": [
+  {
+   "strike": 154.20982369411212,
+   "dip": 53.511765097831784,
+   "rake": -92.34494114267268
+  },
+  {
+   "strike": 338.14915392641933,
+   "dip": 36.5530530141722,
+   "rake": -86.83374465358897
+  }
+ ],
+ "scalar_moment_Nm": 2.3204624147708156e+20,
+ "Mw": 7.51,
+ "moment_tensor_use_Nm": {
+  "mrr": -2.161597763047588e+20,
+  "mtt": 2.7974168443433554e+19,
+  "mpp": 1.8818560786132523e+20,
+  "mrt": -3.4105182111512805e+19,
+  "mrp": 5.883219687776381e+19,
+  "mtp": -8.80928734242216e+19
+ },
+ "centroid": {
+  "time_shift_s": 30.0,
+  "north_km": 0.0,
+  "east_km": 50.0,
+  "depth_km": 110.0,
+  "duration_s": 40.0,
+  "centroid_time": "2021-11-28T10:52:44.000Z"
+ },
+ "fit_metric_l1": 0.581287,
+ "stations": 41,
+ "records": 78,
+ "cc_median_saved": {
+  "Z": 0.92149,
+  "R": 0.610663
+ },
+ "azimuth_gap_deg": 57.036,
+ "quadrant_max_kagan_deg": 2.684,
+ "quadrant_median_kagan_deg": 1.289,
+ "qc_status": "passed",
+ "qc_flags": [],
+ "shallow_product": null,
+ "r_ind2": null,
+ "kagan_to_sandbox_deg": 0.0,
+ "m0_ratio_to_sandbox": 1.0,
+ "sandbox_reference": "<project>/handoff/method_repair_20261206/fm_wphase_v05_20261206/results/V6_band_rweight/us7000fxq2/SUMMARY.json",
+ "temporal_guard": "bypassed_no_ledger (as solve_v05.py)",
+ "offline_reference_comparison": {
+  "USGS Mww": {
+   "kagan_deg": 4.4,
+   "mw": 7.481,
+   "dmw": 0.03,
+   "m0_ratio_v05_over_ref": 1.108,
+   "tensor_use_Nm": {
+    "mrr": -1.9608e+20,
+    "mtt": 1.954e+19,
+    "mpp": 1.7654e+20,
+    "mrt": -2.166e+19,
+    "mrp": 6.033e+19,
+    "mtp": -6.912e+19
+   }
+  },
+  "GCMT": {
+   "kagan_deg": 2.4,
+   "mw": 7.474,
+   "dmw": 0.037,
+   "m0_ratio_v05_over_ref": 1.135,
+   "tensor_use_Nm": {
+    "mrr": -1.9e+20,
+    "mtt": 1.89e+19,
+    "mpp": 1.71e+20,
+    "mrt": -2.07e+19,
+    "mrp": 4.73e+19,
+    "mtp": -7.93e+19
+   }
+  }
+ },
+ "superseded_fm": {
+  "planes": [
+   [
+    156,
+    54,
+    -92
+   ],
+   [
+    339,
+    36,
+    -88
+   ]
+  ],
+  "mw": 7.52,
+  "label": "superseded A (pre-v0.5)"
+ },
+ "kagan_to_superseded_deg": 1.7,
+ "dmw_to_superseded": -0.01,
+ "waveform_forward": {
+  "method": "installed _synthesize_basis at saved centroid params x saved moment tensor; observed = installed _collect_wphase_observations",
+  "records": 78,
+  "max_abs_cc_diff_to_saved_diagnostics": 4.966609143952638e-07
+ },
+ "inputs": {
+  "<project>/handoff/page_update_v05_20261207/us7000fxq2/fm/events/us7000fxq2/mechanism/wphase/solver_runs/20261207T082140540647Z_47720320/config.json": "59361df12c902ac55f5582f0c424e3b495f2ac0114ab97cfda0cf743a91c78bd",
+  "<project>/handoff/page_update_v05_20261207/us7000fxq2/fm/events/us7000fxq2/mechanism/wphase/solver_runs/20261207T082140540647Z_47720320/mechanism.json": "8b98cf8124ab81c09b3e2343e91adb48963ec3a6cee9a2761f80cb45e6cd4a20",
+  "<project>/handoff/page_update_v05_20261207/us7000fxq2/fm/events/us7000fxq2/mechanism/wphase/solver_runs/20261207T082140540647Z_47720320/diagnostics.json": "e9f503abc666472c2abdbcd4689118bd05924f22bec6169f092aea073edb005c"
+ },
+ "script": "<project>/handoff/page_update_v05_20261207/_batch25_30/scripts/fm_v05_figures.py",
+ "script_sha256": "e56c12b011614374ad21e75e616704887af8fe1ed9b94bacfb666a19fa8945df"
+}

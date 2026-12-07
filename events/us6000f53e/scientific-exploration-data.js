@@ -100,8 +100,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "远场产品能否分离 2021-08-12 序列的各阶段？各自动产品看到的是哪个阶段？"
       },
       "finding": {
-        "en": "Production W-phase on the later origin: M<sub>w</sub> 7.80, 32% of USGS M0, centroid 150 km S, +60 s; historical long-window ZR: M<sub>w</sub> 8.31 with a different geometry; SA BP (PSF pass, frames post-pP → diagnostic) shows radiation from ~120 s before the later origin to ~110 s after, with peaks moving ~300 km south (direction not available: post-pP, W44/W57; refined rule W79: single array without two-plane FF support). The FF moment follows its FM prior (7.8 vs 8.3).",
-        "zh": "较晚起点的生产 W-phase：M<sub>w</sub> 7.80，为 USGS 标量矩的 32%，质心南移 150 km、+60 秒；历史长窗 ZR：M<sub>w</sub> 8.31，几何不同；SA BP（PSF 通过，帧在 pP 之后→仅诊断）显示从较晚起点前约 120 秒到其后约 110 秒的辐射，峰值向南移动约 300 km（方向不可得：pP 之后，W44/W57；细化规则 W79：单阵列且 FF 未在两节面支持）。FF 标量矩随 FM 先验而变（7.8 对 8.3）。"
+        "en": "W-phase FM v0.5 on the later origin: M<sub>w</sub> 7.89 (pre-v0.5 production ZR 7.80), 44% of USGS M0, centroid 136 km S, 38 km, +60 s; historical long-window ZR: M<sub>w</sub> 8.31 with a different geometry; SA BP (PSF pass, frames post-pP → diagnostic) shows radiation from ~120 s before the later origin to ~110 s after, with peaks moving ~300 km south (direction not available: post-pP, W44/W57; refined rule W79: single array without two-plane FF support). The FF moment follows its FM prior (7.8 vs 8.3).",
+        "zh": "较晚起点的 W-phase FM v0.5：M<sub>w</sub> 7.89（v0.5 前生产 ZR 为 7.80），为 USGS 标量矩的 44%，质心南移 136 km、深 38 km、+60 秒；历史长窗 ZR：M<sub>w</sub> 8.31，几何不同；SA BP（PSF 通过，帧在 pP 之后→仅诊断）显示从较晚起点前约 120 秒到其后约 110 秒的辐射，峰值向南移动约 300 km（方向不可得：pP 之后，W44/W57；细化规则 W79：单阵列且 FF 未在两节面支持）。FF 标量矩随 FM 先验而变（7.8 对 8.3）。"
       },
       "approach": {
         "en": "Run a combined-sequence Mode A (origin at us6000f4ly, window ≥ sequence length; playbook S8) and a multi-point-source W-phase, then compare with the single-origin results on identical data.",
@@ -290,8 +290,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "我们的远场 FF 模型能否预测观测到的海啸（爱德华国王角、DART NZC）？能否区分 7.8 级与 8.2 级浅部滑动？"
       },
       "finding": {
-        "en": "Not addressed by the project before: no tsunami data were used. Our FF models with production (7.8) and historical (8.3) priors fit the seismic training data comparably but differ by a factor ~3 in moment.",
-        "zh": "项目此前未涉及：未使用海啸数据。以生产（7.8）与历史（8.3）先验得到的 FF 模型对地震训练数据拟合相近，但标量矩相差约 3 倍。"
+        "en": "Not addressed by the project before: no tsunami data were used. Our FF models with production (7.8; v0.5 rerun 7.89) and historical (8.3) priors fit the seismic training data comparably but differ by a factor ~3 in moment.",
+        "zh": "项目此前未涉及：未使用海啸数据。以生产（7.8；v0.5 重跑为 7.89）与历史（8.3）先验得到的 FF 模型对地震训练数据拟合相近，但标量矩相差约 3 倍。"
       },
       "approach": {
         "en": "Forward-model seafloor deformation of each FF model and propagate to the tide gauges and DART records as held-out data.",

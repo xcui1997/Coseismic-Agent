@@ -1,0 +1,37 @@
+[
+ {
+  "item": "FM temporal guard",
+  "what": "guard_fm_solver_inputs bypassed (copied FM workspace has no meta/temporal_source_ledger.json), exactly as solve_v05.py / verify_install.py do",
+  "reason": "brief step 1"
+ },
+ {
+  "item": "FM centroid",
+  "what": "new W-phase centroid recorded only (binding/bridge file and summary); FF origin stays the catalogue hypocentre/OT",
+  "reason": "the published recipe (installed _build_tensor_info; bridge policy \"catalogue hypocentre/OT retained for FF; centroid not applied\") never fed the FM centroid into the FF, so feeding it now would change the recipe beyond the FM"
+ },
+ {
+  "item": "FM gate",
+  "what": "fm_wphase_quality_gate status not asserted (published prepare asserted status==passed on the production gate); new FM accepted on the sandbox-equality check (<=1 deg) instead",
+  "reason": "D-2026-12-06-01 (A best effort, gates do not block); no workflow gate file exists for the new solve"
+ },
+ {
+  "item": "raw data",
+  "what": "published run raw FDSN acquisition (receipts, MSEED, StationXML, SACPZ) restaged byte-identically from the published workspace; SAC conversion + managed processing repeated at the new source tensor; online discovery disabled",
+  "reason": "processed SAC had been cleaned; brief: reuse raw, reprocess with same recipe, no new downloads"
+ },
+ {
+  "item": "shared body-GF cache",
+  "what": "ff_shared_gf helper installed with cache root <eid>/gf_cache instead of codex_event_campaign_20261205/ff_gf_cache",
+  "reason": "new geometry => new GF keys; writing them into the campaign cache would modify files outside <eid>/ (brief hard rule). Cache only avoids recomputation (identical GF bytes)"
+ },
+ {
+  "item": "cores/scheduling",
+  "what": "jobs run sequentially on one assigned core instead of 4-6 parallel cores",
+  "reason": "brief: one process per assigned core"
+ },
+ {
+  "item": "acquisition step",
+  "what": "published run used a fresh online acquisition; the rerun restages that acquisition offline (same acquisition dict, query disabled)",
+  "reason": "no new downloads"
+ }
+]

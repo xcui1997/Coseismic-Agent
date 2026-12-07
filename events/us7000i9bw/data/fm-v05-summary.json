@@ -1,0 +1,100 @@
+{
+ "source_sandbox_summary": "<project>/handoff/method_repair_20261206/fm_wphase_v05_20261206/results/V8_shallow_cv/us7000i9bw/SUMMARY.json",
+ "source_benchmark_candidate": "<project>/handoff/regression_benchmark_v0/candidates/v05_installed_ff/17_us7000i9bw.json",
+ "installed_check": "<project>/handoff/ff_rerun_v05_20261206/us7000i9bw/FM_V05_CHECK.json (Kagan to sandbox 0.0 deg, M0 ratio 1.0)",
+ "summary": {
+  "fit_metric": 0.588279,
+  "stations": 53,
+  "observations": 98,
+  "cc_median": {
+   "Z": 0.947,
+   "R": 0.523
+  },
+  "params": {
+   "time_shift": 30.0,
+   "north_shift": 27665.59459944166,
+   "east_shift": -41498.391899162496,
+   "depth": 12000.0,
+   "duration": 60.0
+  },
+  "quadrant_max_kagan": 21.261,
+  "selected_damping": 0.05,
+  "shallow_indeterminacy": {
+   "status": "determinate",
+   "rule": "CV-admissible damping family (paired one-SE) spans > 20 deg Kagan",
+   "admissible_dampings": [
+    0.0,
+    0.025,
+    0.05,
+    0.1
+   ],
+   "family_kagan_spread_deg": 18.1,
+   "family_min_dip_range_deg": [
+    29,
+    41
+   ],
+   "family_m0_range_nm": [
+    1.8433867054216004e+20,
+    2.3006001439826543e+20
+   ]
+  },
+  "gate": {
+   "status": "passed",
+   "tier": "high",
+   "blocking_reasons": []
+  },
+  "effective_freqlimits": [
+   0.0013333333333333333,
+   0.002,
+   0.005,
+   0.0075
+  ]
+ },
+ "benchmark_fm": {
+  "computed": true,
+  "attempts": 1,
+  "gate": "pass",
+  "gate_tier": "high",
+  "gate_reasons": [],
+  "mw": 7.462,
+  "planes": [
+   [
+    128,
+    55,
+    100
+   ],
+   [
+    291,
+    36,
+    76
+   ]
+  ],
+  "centroid": {
+   "time_s": 30.0,
+   "north_km": 27.7,
+   "east_km": -41.5,
+   "depth_km": 12.0,
+   "duration_s": 60.0
+  },
+  "on_boundary": [],
+  "depth_floor": false,
+  "duration_clamped": false,
+  "fit_median_cc": 0.735,
+  "fit_cc_by_component": {
+   "Z": 0.947,
+   "R": 0.523
+  },
+  "fit_cc_source": "V8_shallow_cv",
+  "fit_metric_l1": 0.588279,
+  "stability_max_kagan_deg": 21.261,
+  "stability_source": "quadrant_stability.max_kagan_to_full_deg",
+  "search_depth_range_km": [
+   4.0,
+   56.0
+  ],
+  "shallow_indeterminate": false,
+  "shallow_indeterminate_reasons": [],
+  "shallow_family_kagan_spread_deg": 18.1,
+  "mrtp_damping": 0.05
+ }
+}

@@ -145,8 +145,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "破裂沿北西走向中等倾角节面还是东西走向近直立节面？"
       },
       "finding": {
-        "en": "Far-field objective favours NW NP2 by 8.2% (6.0 km/s: 8.7%), but with GCMT geometry the margin is 1.7%; the BP array is PSF-unresolved and LAE1 does not discriminate. Unresolved.",
-        "zh": "远场目标函数以 8.2% 偏好北西 NP2（6.0 km/s：8.7%），但采用 GCMT 几何时差距仅 1.7%；BP 阵列 PSF 未分辨，LAE1 不能区分。未分辨。"
+        "en": "v0.5-FM FF rerun: NW NP2 has the lower objective by only 2.2% (6.0 km/s: 2.7%; < 5%, no preference; published pre-v0.5 FF 8.2%); with GCMT geometry 1.7%; the BP array is PSF-unresolved and LAE1 (pre-v0.5 FF) does not discriminate. Unresolved.",
+        "zh": "v0.5-FM FF 重算：北西 NP2 目标函数仅低 2.2%（6.0 km/s：2.7%；< 5%，无偏好；v0.5 之前的 FF 为 8.2%）；采用 GCMT 几何时 1.7%；BP 阵列 PSF 未分辨，LAE1（v0.5 之前的 FF）不能区分。未分辨。"
       },
       "approach": {
         "en": "Relocate the sparse aftershocks with a 3-D slab model; add AU/SE Asian BP arrays with a resolved PSF; test both planes with depth phases (pP/sP directivity).",
@@ -187,8 +187,8 @@ window.SCIENTIFIC_EXPLORATION = {
             "zh": "USGS 列出东西走向陡节面与北西走向缓节面，未选。"
           },
           "learning": {
-            "en": "Learn: agencies leave the plane open. Test: our labelled NP2 preference must not be reported as a conclusion; done (reported unresolved).",
-            "zh": "学习：机构未确定节面。检验：本项目带标签的 NP2 偏好不能写成结论；已做到（报告为未分辨）。"
+            "en": "Learn: agencies leave the plane open. Test: our far-field lean must not be reported as a conclusion; done (reported unresolved; since the v0.5 rerun R1 2.2% gives no preference at all).",
+            "zh": "学习：机构未确定节面。检验：本项目的远场倾向不能写成结论；已做到（报告为未分辨；v0.5 重算 R1 2.2%，已无偏好）。"
           }
         }
       ]
@@ -205,12 +205,12 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "持续时间与 FF 尾部偏长"
       },
       "title": {
-        "en": "Is the rupture really ~13–20 s long, and what produces the 57–61 s FF t95?",
-        "zh": "破裂是否确实只有约 13–20 s？57–61 s 的 FF t95 从何而来？"
+        "en": "Is the rupture really ~13–20 s long, and what produces the 62–64 s FF t95?",
+        "zh": "破裂是否确实只有约 13–20 s？62–64 s 的 FF t95 从何而来？"
       },
       "finding": {
-        "en": "FF main pulse ends at ~20 s, t95 57–61 s (6.0 km/s NP1: 48 s); BP QC peaks span 6–20 s; Vera et al. give 13 s.",
-        "zh": "FF 主脉冲约 20 s 结束，t95 57–61 s（6.0 km/s NP1：48 s）；BP QC 峰为 6–20 s；Vera 等为 13 s。"
+        "en": "FF (v0.5 rerun) main pulse ends at ~20–22 s, t95 62–64 s (6.0 km/s NP1: 63 s); BP QC peaks span 6–20 s; Vera et al. give 13 s.",
+        "zh": "FF（v0.5 重算）主脉冲约 20–22 s 结束，t95 62–64 s（6.0 km/s NP1：63 s）；BP QC 峰为 6–20 s；Vera 等为 13 s。"
       },
       "approach": {
         "en": "Run a grid trimmed to ~3× the BP/empirical length (W39 cap) and a shorter source-duration window; compare objective and t95.",
@@ -272,8 +272,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "本事件是否反映所罗门海褶曲板片的弯曲/反弯曲？是否为约 25 km 外 1989 年 M 7.1 的重复？"
       },
       "finding": {
-        "en": "Our slip lies at ~100–135 km, where Abers & Roecker place the transition from a subhorizontal to a near-vertical slab; the W-phase centroid is 100–116 km.",
-        "zh": "本项目滑动位于约 100–135 km，正是 Abers & Roecker 给出的板片由近水平转为近直立的深度；W-phase 质心 100–116 km。"
+        "en": "Our slip lies at ~100–135 km, where Abers & Roecker place the transition from a subhorizontal to a near-vertical slab; the W-phase v0.5 centroid is at 100 km (superseded G4 solve 116 km).",
+        "zh": "本项目滑动位于约 100–135 km，正是 Abers & Roecker 给出的板片由近水平转为近直立的深度；W-phase v0.5 质心 100 km（被取代的 G4 解为 116 km）。"
       },
       "approach": {
         "en": "Compare the T/P axes with slab-dip models (Slab2) and the 1971/1989/2019 intermediate-depth mechanisms; compute bending stress orientation.",
@@ -401,16 +401,16 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "为何远场模型对 LAE1 位移低估 1.3–1.7 倍？震后变形记录了什么？"
       },
       "finding": {
-        "en": "Not addressed before this round. LAE1 step -22 / 16 / -38 mm (E/N/U); every model gets the direction within 5° but needs ×1.4–1.6 amplitude; Cummins et al. report up to 8 cm vertical elsewhere.",
-        "zh": "本轮之前未涉及。LAE1 阶跃 -22 / 16 / -38 mm（E/N/U）；所有模型方向误差 < 5°，但幅值需乘 1.4–1.6；Cummins 等报告其他测站垂直位移最高 8 cm。"
+        "en": "Built on the pre-v0.5 FF (NP1/NP2); not yet re-evaluated. LAE1 step -22 / 16 / -38 mm (E/N/U); every model gets the direction within 5° but needs ×1.4–1.6 amplitude; Cummins et al. report up to 8 cm vertical elsewhere.",
+        "zh": "建立在 v0.5 之前的 FF（NP1/NP2）上；尚未重新评估。LAE1 阶跃 -22 / 16 / -38 mm（E/N/U）；所有模型方向误差 < 5°，但幅值需乘 1.4–1.6；Cummins 等报告其他测站垂直位移最高 8 cm。"
       },
       "approach": {
         "en": "Repeat the forward model with a layered (CRUST1/PREM) Green function and the USGS/GCMT moment; obtain the 2023 campaign offsets; model postseismic LAE1 motion.",
         "zh": "用分层（CRUST1/PREM）格林函数与 USGS/GCMT 矩重做正演；获取 2023 年测量位移；模拟 LAE1 震后变形。"
       },
       "hypotheses": {
-        "en": "H1: half-space and the ZR moment (88% of USGS) cause the deficit. H2: slip is shallower or closer to Lae than modelled. H3: the 6-day window includes rapid afterslip.",
-        "zh": "H1：半空间与 ZR 矩（USGS 的 88%）造成亏损。H2：滑动比模型更浅或更靠近莱城。H3：6 天时窗包含快速余滑。"
+        "en": "H1: half-space and the pre-v0.5 ZR moment (88% of USGS; v0.5 FM 98%) cause the deficit. H2: slip is shallower or closer to Lae than modelled. H3: the 6-day window includes rapid afterslip.",
+        "zh": "H1：半空间与 v0.5 之前的 ZR 矩（USGS 的 88%；v0.5 FM 为 98%）造成亏损。H2：滑动比模型更浅或更靠近莱城。H3：6 天时窗包含快速余滑。"
       },
       "test": {
         "en": "Layered-earth forward model; not yet run.",
@@ -438,12 +438,12 @@ window.SCIENTIFIC_EXPLORATION = {
         {
           "sourceId": "usgs_event",
           "finding": {
-            "en": "Mww M0 3.01e20 N m (our ZR 2.66e20).",
-            "zh": "Mww M0 3.01e20 N m（本项目 ZR 2.66e20）。"
+            "en": "Mww M0 3.01e20 N m (our superseded ZR 2.66e20; v0.5 FM 2.94e20).",
+            "zh": "Mww M0 3.01e20 N m（本项目被取代的 ZR 2.66e20；v0.5 FM 2.94e20）。"
           },
           "learning": {
-            "en": "Learn: part of the amplitude deficit is the moment. Test: rescale to USGS M0 (×1.13) — not enough for ×1.4; layered model needed; not done.",
-            "zh": "学习：部分幅值亏损来自矩。检验：按 USGS M0 缩放（×1.13）不足以达到 ×1.4；需分层模型；未做。"
+            "en": "Learn: part of the amplitude deficit is the moment. Test: rescale to USGS M0 (×1.13 from the pre-v0.5 FF; the v0.5 FM is only ×1.02 lower) — not enough for ×1.4; layered model needed; not done.",
+            "zh": "学习：部分幅值亏损来自矩。检验：按 USGS M0 缩放（相对 v0.5 之前的 FF ×1.13；v0.5 FM 仅低 ×1.02）不足以达到 ×1.4；需分层模型；未做。"
           }
         }
       ]

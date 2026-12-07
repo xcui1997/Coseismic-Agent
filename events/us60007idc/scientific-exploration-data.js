@@ -501,7 +501,7 @@ window.SCIENTIFIC_EXPLORATION = {
     }
   ],
   "methodNote": {
-    "en": "Published results are external comparisons, not inputs to A.",
-    "zh": "发表结果是外部对照，不是 A 的输入。"
+    "en": "Published results are external comparisons, not inputs to A. Plane statements in the questions refer to the pre-v0.5 FF (NP1 257°/78°, margin 3.3–4.6%); not yet re-evaluated against the v0.5 rerun (NP1 77°/84° reported, R1 5.49%).",
+    "zh": "发表结果是外部对照，不是 A 的输入。问题中的节面表述指 v0.5 之前的 FF（NP1 257°/78°，差 3.3–4.6%）；尚未按 v0.5 重算（报告 NP1 77°/84°，R1 5.49%）重新评估。"
   }
 };

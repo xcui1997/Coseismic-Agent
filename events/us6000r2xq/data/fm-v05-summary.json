@@ -1,0 +1,158 @@
+{
+ "schema": "page_update_v05.fm_summary.v1",
+ "event_id": "us6000r2xq",
+ "solver": "installed coseismic_agent local_wphase_solver, profile v05",
+ "effective_profile": "v05_shallow",
+ "solver_run": "<project>/handoff/page_update_v05_20261207/us6000r2xq/fm/events/us6000r2xq/mechanism/wphase/solver_runs/20261207T090737896467Z_07175213",
+ "band_hz": [
+  0.0013333333333333333,
+  0.002,
+  0.005,
+  0.0075
+ ],
+ "gf_store": "global_20s_shallow_ak135_2km_qssp2010",
+ "interpolation": "multilinear",
+ "r_weight_factor": 0.5,
+ "mrtp_damping": 0.0,
+ "depth_search_km": [
+  4.0,
+  56.0
+ ],
+ "planes": [
+  [
+   111,
+   70,
+   24
+  ],
+  [
+   12,
+   68,
+   159
+  ]
+ ],
+ "planes_exact": [
+  {
+   "strike": 110.61724644544884,
+   "dip": 70.41753620743985,
+   "rake": 23.686645652727115
+  },
+  {
+   "strike": 12.252797004626961,
+   "dip": 67.7593198174412,
+   "rake": 158.77059973837487
+  }
+ ],
+ "scalar_moment_Nm": 2.6019087094967425e+20,
+ "Mw": 7.544,
+ "moment_tensor_use_Nm": {
+  "mrr": 7.459398729483611e+19,
+  "mtt": 8.689596794142106e+19,
+  "mpp": -1.6148995523625717e+20,
+  "mrt": 9.6075344413911e+19,
+  "mrp": 4.129242121676421e+19,
+  "mtp": 1.9278657774270035e+20
+ },
+ "centroid": {
+  "time_shift_s": 22.5,
+  "north_km": 12.5,
+  "east_km": 12.5,
+  "depth_km": 16.0,
+  "duration_s": 50.0,
+  "centroid_time": "2025-08-22T02:16:40.500Z"
+ },
+ "fit_metric_l1": 0.591988,
+ "stations": 54,
+ "records": 100,
+ "cc_median_saved": {
+  "Z": 0.9397545,
+  "R": 0.7106725
+ },
+ "azimuth_gap_deg": 41.84,
+ "quadrant_max_kagan_deg": 16.497,
+ "quadrant_median_kagan_deg": 9.745,
+ "qc_status": "passed",
+ "qc_flags": [],
+ "shallow_product": {
+  "schema": "coseismic_agent.wphase_shallow_product.v1",
+  "selected_damping": 0.0,
+  "shallow_indeterminacy": {
+   "status": "determinate",
+   "rule": "R-IND2",
+   "reasons": [],
+   "family_kagan_spread_deg": 15.1,
+   "quadrant_max_kagan_deg": 16.497
+  },
+  "cv_product": "<project>/handoff/page_update_v05_20261207/us6000r2xq/fm/events/us6000r2xq/mechanism/wphase/v05_shallow/SHALLOW_CV_PRODUCT.json"
+ },
+ "r_ind2": {
+  "status": "determinate",
+  "rule": "R-IND2",
+  "reasons": [],
+  "family_kagan_spread_deg": 15.1,
+  "quadrant_max_kagan_deg": 16.497
+ },
+ "kagan_to_sandbox_deg": 0.0,
+ "m0_ratio_to_sandbox": 1.0,
+ "sandbox_reference": "<project>/handoff/method_repair_20261206/fm_wphase_v05_20261206/results/V8_shallow_cv/us6000r2xq/SUMMARY.json",
+ "temporal_guard": "bypassed_no_ledger (as solve_v05.py)",
+ "offline_reference_comparison": {
+  "USGS Mww": {
+   "kagan_deg": 4.2,
+   "mw": 7.511,
+   "dmw": 0.033,
+   "m0_ratio_v05_over_ref": 1.12,
+   "tensor_use_Nm": {
+    "mrr": 6.162e+19,
+    "mtt": 7.677e+19,
+    "mpp": -1.3839e+20,
+    "mrt": 7.683e+19,
+    "mrp": 2.479e+19,
+    "mtp": 1.8184e+20
+   }
+  },
+  "GCMT": {
+   "kagan_deg": 8.5,
+   "mw": 7.558,
+   "dmw": -0.015,
+   "m0_ratio_v05_over_ref": 0.95,
+   "tensor_use_Nm": {
+    "mrr": 6.03e+19,
+    "mtt": 8.32e+19,
+    "mpp": -1.43e+20,
+    "mrt": 9.75e+19,
+    "mrp": 9.62e+19,
+    "mtp": 2.02e+20
+   }
+  }
+ },
+ "superseded_fm": {
+  "planes": [
+   [
+    110,
+    76,
+    36
+   ],
+   [
+    11,
+    55,
+    163
+   ]
+  ],
+  "mw": 7.54,
+  "label": "superseded A (pre-v0.5)"
+ },
+ "kagan_to_superseded_deg": 13.7,
+ "dmw_to_superseded": 0.004,
+ "waveform_forward": {
+  "method": "installed _synthesize_basis at saved centroid params x saved moment tensor; observed = installed _collect_wphase_observations",
+  "records": 100,
+  "max_abs_cc_diff_to_saved_diagnostics": 4.948175496566343e-07
+ },
+ "inputs": {
+  "<project>/handoff/page_update_v05_20261207/us6000r2xq/fm/events/us6000r2xq/mechanism/wphase/solver_runs/20261207T090737896467Z_07175213/config.json": "317f210fee5ce8b2b9ddb1e9d9f55f74b1838ad56e340de122d7b021f3622dae",
+  "<project>/handoff/page_update_v05_20261207/us6000r2xq/fm/events/us6000r2xq/mechanism/wphase/solver_runs/20261207T090737896467Z_07175213/mechanism.json": "7de7fa0b5cc42fb46609ff2474fe740ce0e9bdf4a0ff2d1ebc255c4dd43ee84a",
+  "<project>/handoff/page_update_v05_20261207/us6000r2xq/fm/events/us6000r2xq/mechanism/wphase/solver_runs/20261207T090737896467Z_07175213/diagnostics.json": "456ade2f59638f90a367d78ecbddf6ce72c253c377ed6b1a700b1cb322c5b437"
+ },
+ "script": "<project>/handoff/page_update_v05_20261207/_batch25_30/scripts/fm_v05_figures.py",
+ "script_sha256": "e56c12b011614374ad21e75e616704887af8fe1ed9b94bacfb666a19fa8945df"
+}

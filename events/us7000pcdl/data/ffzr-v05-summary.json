@@ -1,0 +1,447 @@
+{
+ "schema": "page_update_v05_ff.v1",
+ "event_id": "us7000pcdl",
+ "source": "<project>/handoff/ff_rerun_v05_20261206/us7000pcdl/FF_RERUN_SUMMARY.json",
+ "fm": {
+  "profile": "v05 (installed, CHG-20261206-05)",
+  "planes": [
+   [
+    80,
+    54,
+    1
+   ],
+   [
+    349,
+    89,
+    144
+   ]
+  ],
+  "mw": 7.665,
+  "scalar_moment_nm": 3.959233109084802e+20,
+  "centroid": {
+   "time_shift": 30.0,
+   "north_shift": 27665.59459944166,
+   "east_shift": 0.0,
+   "depth": 14000.0,
+   "duration": 60.0
+  },
+  "depth_km": 14.0,
+  "indeterminate": false,
+  "indeterminacy": {
+   "status": "determinate",
+   "rule": "R-IND2",
+   "reasons": [],
+   "family_kagan_spread_deg": 9.6,
+   "quadrant_max_kagan_deg": 21.797
+  },
+  "damping": 0.0,
+  "shallow_branch": true,
+  "kagan_to_sandbox_deg": 0.0,
+  "m0_ratio_to_sandbox": 1.0,
+  "sandbox_reference": "<project>/handoff/method_repair_20261206/fm_wphase_v05_20261206/results/V8_shallow_cv/us7000pcdl/SUMMARY.json",
+  "temporal_guard": "installed_guard"
+ },
+ "ff": {
+  "computed": true,
+  "mode": "scientific",
+  "r1_pct": 1.67,
+  "lower_objective_plane": "NP1",
+  "lower_objective_plane_geometry": [
+   80,
+   54,
+   1
+  ],
+  "preferred_plane_reported": false,
+  "flips_with_vmax": false,
+  "r1_v6_pct": 1.24,
+  "lower_objective_plane_v6": "NP1",
+  "flips_with_ref_geometry": null,
+  "edge_max_pct": 9.5,
+  "edge_trigger": false,
+  "mw": 7.661,
+  "mw_per_plane": [
+   7.661,
+   7.66
+  ],
+  "prior_mw": 7.665,
+  "fit_rejected": false,
+  "native_admission": [
+   "pass",
+   "pass"
+  ]
+ },
+ "old_ff": {
+  "computed": true,
+  "mode": "scientific",
+  "r1_pct": 2.3,
+  "lower_objective_plane": "NP2",
+  "preferred_plane_reported": false,
+  "flips_with_vmax": false,
+  "flips_with_ref_geometry": true,
+  "edge_max_pct": 13.8,
+  "edge_trigger": true,
+  "mw": 7.67,
+  "prior_mw": 7.67,
+  "fit_rejected": false,
+  "fm_planes": [
+   [
+    257,
+    78,
+    -22
+   ],
+   [
+    352,
+    68,
+    -167
+   ]
+  ],
+  "fm_mw": 7.67,
+  "source": "regression_benchmark_v0/baseline_v0.1/21_us7000pcdl.json"
+ },
+ "changed_conclusions": [
+  "lower-objective plane switched to the other physical plane (geometric pairing)",
+  "W26 edge trigger changed: True -> False",
+  "attribution: plane switch: control lower plane NP2 (old numbering) -> switch attributable to the FM change"
+ ],
+ "plane_pairing": {
+  "old_lower": [
+   352,
+   68,
+   -167
+  ],
+  "new_lower": [
+   80,
+   54,
+   1
+  ],
+  "normal_angle_old_lower_vs_new_lower_deg": 75.7,
+  "normal_angle_old_lower_vs_new_other_deg": 21.2,
+  "same_physical_plane_preferred": false
+ },
+ "control_old_fm_patched_green_tele": {
+  "label": "native replay of published (old-FM) inputs with installed patched green_tele; no native admission re-run",
+  "objective": [
+   0.18290557,
+   0.178853586
+  ],
+  "r1_pct": 2.27,
+  "lower_objective_plane": "NP2",
+  "mw": [
+   7.667,
+   7.667
+  ],
+  "W26_triggered_edges": [
+   [],
+   [
+    "down_dip_row"
+   ]
+  ],
+  "edge_fractions": [
+   {
+    "strike_start_col": 0.008777221988407441,
+    "strike_end_col": 0.02543159348041081,
+    "down_dip_row": 0.08071600524661558,
+    "up_dip_row": 0.10143158595936014
+   },
+   {
+    "strike_start_col": 0.013194385046500121,
+    "strike_end_col": 0.01165520471394019,
+    "down_dip_row": 0.11867077230312584,
+    "up_dip_row": 0.09383871559309459
+   }
+  ],
+  "planes": [
+   [
+    257,
+    78
+   ],
+   [
+    352,
+    68
+   ]
+  ]
+ },
+ "deviations": [
+  {
+   "item": "FM output file",
+   "what": "installed v05 save_outputs wrote meta/mechanism.wphase.json (not promoted to meta/mechanism.json); FF used that file (moment tensor identical to FM_V05_RESULT.json)",
+   "reason": "installed behaviour"
+  },
+  {
+   "item": "FF input data",
+   "what": "processed SAC of the published run had been cleaned (W69); the published 2026-12-05 raw FDSN captures (returned.mseed + StationXML per channel) were replayed through the unchanged installed managed producer by substituting only the FDSN client object with a read-only archive client (scripts/prepare_ff_v05.py); candidate list = published teleseismic_candidates.json. New capture receipts carry the original dataselect URL; bytes are those captured 2026-12-05. Channel sets identical to published: {'body': {'new': 67, 'old': 67, 'same_channel_set': True, 'only_new': [], 'only_old': []}, 'surf': {'new': 72, 'old': 72, 'same_channel_set': True, 'only_new': [], 'only_old': []}}; sampling_filter.json identical: True. No new download.",
+   "reason": "brief: reprocess cleaned data with the same recipe; no new download when raw is kept"
+  },
+  {
+   "item": "processing tensor",
+   "what": "processing ran with the NEW tensor (new M0 -> new time_shift/half_duration -> slightly different window lengths), as the recipe prescribes for a new FM",
+   "reason": "only the FM changes"
+  },
+  {
+   "item": "centroid",
+   "what": "the installed FF recipe places the grid at the catalogue hypocentre (tensor lat/lon/depth = event), not at the W-phase centroid; the new FM centroid therefore does not enter the FF, exactly as in the published run (new centroid recorded in fm.centroid)",
+   "reason": "recipe identical"
+  },
+  {
+   "item": "green_tele binary",
+   "what": "installed green_tele is the SH-patched binary (2026-12-06); the published 2026-12-05 runs of 21/27/30 used the pre-fix binary (22 rgf4 baseline values are already the patched-binary recheck; its 6.0 km/s pair was old binary). For 21/27/30 an old-FM + patched-binary native replay control (control/) separates the binary effect from the FM effect.",
+   "reason": "installed runtime fix; old binary not reinstated"
+  },
+  {
+   "item": "GF cache",
+   "what": "ff_shared_gf (unchanged) pointed at an event-local cache cache/ff_gf_cache_local instead of the campaign ff_gf_cache",
+   "reason": "write only under the event directory"
+  },
+  {
+   "item": "branch C / B-layer candidates",
+   "what": "not rerun (near-field GNSS C runs, reference-geometry, expanded-grid, T-selector candidates); only the A baseline (B branch base 3.125 + 6.0 km/s, both planes) was rerun",
+   "reason": "brief scope: published A FF; flips_with_ref_geometry left null"
+  },
+  {
+   "item": "W26/W50 edge rule",
+   "what": "up-dip row counted only if one more row fits above (top edge depth >= delta_dip*sin(dip)), as in the 12-06 replay_lib.metrics; edge_trigger also fires if peak slip lies on a counted edge",
+   "reason": "latest campaign rule"
+  }
+ ],
+ "runs": {
+  "NP1_B_seed-7": {
+   "moment_Nm": 3.9087473298e+20,
+   "integrated_Nm": 3.908747329799999e+20,
+   "t05_s": 6.271090034086209,
+   "t50_s": 17.89850461459927,
+   "t95_s": 50.707898165075065,
+   "t95_minus_t05_s": 44.43680813098886,
+   "definition": "Native asymmetric-cosine rise/fall and subfault/vrupture boxcar; cumulative model moment quantiles, not BP significant duration.",
+   "Mw": 7.6613583983797096,
+   "peak_slip_m": 5.41045471,
+   "t90_s": 45.54,
+   "main_pulse_end_s": 56.300000000000004,
+   "objective": 0.169197276,
+   "average_misfit": 0.15968882016898517,
+   "moment_fraction_first_strike_column": 0.011141561816488229,
+   "moment_fraction_last_strike_column": 0.013227549810093638,
+   "moment_fraction_top_row": 0.09505715940431776,
+   "moment_fraction_bottom_row": 0.05700313762962025,
+   "top_row_at_surface_limit": false,
+   "edge_max_counted": 0.09505715940431776,
+   "edge_max_counted_name": "top_row",
+   "peak_slip_cell_dip_strike": [
+    2,
+    10
+   ],
+   "grid_shape_dip_strike": [
+    7,
+    29
+   ],
+   "strike": 79.57958975527279,
+   "dip": 53.65299942560785,
+   "max_vel": 3.125,
+   "grid": "29x7 cells of 5.40x5.03 km",
+   "types": [
+    "body",
+    "surf"
+   ],
+   "native_admission": "pass",
+   "native_admission_issues": [],
+   "solution_sha256": "22395b58ca436a63e66cf860d90e829cfe277a14eb013ed1fac85b9efc818484",
+   "sh_p": {
+    "obs_SH_over_P": 7.922553987569893,
+    "syn_SH_over_P": 8.542673630228819,
+    "pairs": 20,
+    "P_syn_over_obs_median": 0.4958732179311366,
+    "SH_cc_median": 0.8027477449359484,
+    "P_cc_median": 0.7378945764420406
+   },
+   "moment_rate_csv": "ffzr-np1_b_seed-7-moment-rate.csv",
+   "model_txt": "ffzr-np1-model.txt",
+   "figure": "ffzr_np1_b_seedm7.png"
+  },
+  "NP1_B_v6_seed-7": {
+   "moment_Nm": 3.911379634999997e+20,
+   "integrated_Nm": 3.911379635e+20,
+   "t05_s": 6.269063731413183,
+   "t50_s": 17.777298038661637,
+   "t95_s": 50.594406060879145,
+   "t95_minus_t05_s": 44.32534232946596,
+   "definition": "Native asymmetric-cosine rise/fall and subfault/vrupture boxcar; cumulative model moment quantiles, not BP significant duration.",
+   "Mw": 7.661553313487245,
+   "peak_slip_m": 5.5995752,
+   "t90_s": 45.39,
+   "main_pulse_end_s": 54.96,
+   "objective": 0.169896603,
+   "average_misfit": 0.15950277838791974,
+   "moment_fraction_first_strike_column": 0.014241504327922393,
+   "moment_fraction_last_strike_column": 0.005748590548153222,
+   "moment_fraction_top_row": 0.10014379056815845,
+   "moment_fraction_bottom_row": 0.06174194645772349,
+   "top_row_at_surface_limit": false,
+   "edge_max_counted": 0.10014379056815845,
+   "edge_max_counted_name": "top_row",
+   "peak_slip_cell_dip_strike": [
+    1,
+    12
+   ],
+   "grid_shape_dip_strike": [
+    7,
+    29
+   ],
+   "strike": 79.57958975527279,
+   "dip": 53.65299942560785,
+   "max_vel": 6.0,
+   "grid": "29x7 cells of 5.40x5.03 km",
+   "types": [
+    "body",
+    "surf"
+   ],
+   "native_admission": "pass",
+   "native_admission_issues": [],
+   "solution_sha256": "2ae066e1594de5b3268c9772f0458ccb2a8374fb4619ce2c13abcbd44e86a3cf",
+   "sh_p": {
+    "obs_SH_over_P": 7.922553987569893,
+    "syn_SH_over_P": 8.65262138019293,
+    "pairs": 20,
+    "P_syn_over_obs_median": 0.4924566151464417,
+    "SH_cc_median": 0.7730608839896931,
+    "P_cc_median": 0.7700768396539542
+   },
+   "moment_rate_csv": "ffzr-np1_b_v6_seed-7-moment-rate.csv",
+   "model_txt": "ffzr-np1-v6-model.txt",
+   "figure": "ffzr_np1_b_v6_seedm7.png"
+  },
+  "NP2_B_seed-7": {
+   "moment_Nm": 3.8964726012999985e+20,
+   "integrated_Nm": 3.8964726013e+20,
+   "t05_s": 5.809584344624865,
+   "t50_s": 17.736263563707457,
+   "t95_s": 51.5333383352096,
+   "t95_minus_t05_s": 45.72375399058473,
+   "definition": "Native asymmetric-cosine rise/fall and subfault/vrupture boxcar; cumulative model moment quantiles, not BP significant duration.",
+   "Mw": 7.660447751181011,
+   "peak_slip_m": 7.20275696,
+   "t90_s": 45.11,
+   "main_pulse_end_s": 54.65,
+   "objective": 0.172014505,
+   "average_misfit": 0.16361834438050557,
+   "moment_fraction_first_strike_column": 0.009846022781528137,
+   "moment_fraction_last_strike_column": 0.01738432062306825,
+   "moment_fraction_top_row": 0.11072437418296187,
+   "moment_fraction_bottom_row": 0.06331068154250491,
+   "top_row_at_surface_limit": true,
+   "edge_max_counted": 0.06331068154250491,
+   "edge_max_counted_name": "bottom_row",
+   "peak_slip_cell_dip_strike": [
+    1,
+    14
+   ],
+   "grid_shape_dip_strike": [
+    7,
+    31
+   ],
+   "strike": 348.80565625816513,
+   "dip": 88.94837671377701,
+   "max_vel": 3.125,
+   "grid": "31x7 cells of 5.05x4.24 km",
+   "types": [
+    "body",
+    "surf"
+   ],
+   "native_admission": "pass",
+   "native_admission_issues": [],
+   "solution_sha256": "293419116d5c89a9a0d313905d6e302921b7c1b528a28e05becdc3d26765b616",
+   "sh_p": {
+    "obs_SH_over_P": 7.922553987569893,
+    "syn_SH_over_P": 9.364292322824802,
+    "pairs": 20,
+    "P_syn_over_obs_median": 0.39531227446500844,
+    "SH_cc_median": 0.8189990968624113,
+    "P_cc_median": 0.7634494789660218
+   },
+   "moment_rate_csv": "ffzr-np2_b_seed-7-moment-rate.csv",
+   "model_txt": "ffzr-np2-model.txt",
+   "figure": "ffzr_np2_b_seedm7.png"
+  },
+  "NP2_B_v6_seed-7": {
+   "moment_Nm": 3.895786302999999e+20,
+   "integrated_Nm": 3.895786302999999e+20,
+   "t05_s": 5.888055798664812,
+   "t50_s": 16.994498024377542,
+   "t95_s": 48.931379685189455,
+   "t95_minus_t05_s": 43.04332388652465,
+   "definition": "Native asymmetric-cosine rise/fall and subfault/vrupture boxcar; cumulative model moment quantiles, not BP significant duration.",
+   "Mw": 7.660396750896572,
+   "peak_slip_m": 5.935091549999999,
+   "t90_s": 43.910000000000004,
+   "main_pulse_end_s": 55.67,
+   "objective": 0.17200987,
+   "average_misfit": 0.16376585612857353,
+   "moment_fraction_first_strike_column": 0.01722122821478589,
+   "moment_fraction_last_strike_column": 0.011507289289835567,
+   "moment_fraction_top_row": 0.09486889327461145,
+   "moment_fraction_bottom_row": 0.07070904397088539,
+   "top_row_at_surface_limit": true,
+   "edge_max_counted": 0.07070904397088539,
+   "edge_max_counted_name": "bottom_row",
+   "peak_slip_cell_dip_strike": [
+    2,
+    14
+   ],
+   "grid_shape_dip_strike": [
+    7,
+    31
+   ],
+   "strike": 348.80565625816513,
+   "dip": 88.94837671377701,
+   "max_vel": 6.0,
+   "grid": "31x7 cells of 5.05x4.24 km",
+   "types": [
+    "body",
+    "surf"
+   ],
+   "native_admission": "pass",
+   "native_admission_issues": [],
+   "solution_sha256": "62f47aa01941963b6ea746b34bdecc5ade46157fb2c6e2d27e1fa438ef246a35",
+   "sh_p": {
+    "obs_SH_over_P": 7.922553987569893,
+    "syn_SH_over_P": 9.588705735413889,
+    "pairs": 20,
+    "P_syn_over_obs_median": 0.40464084928613847,
+    "SH_cc_median": 0.8268694746964962,
+    "P_cc_median": 0.7595248251188305
+   },
+   "moment_rate_csv": "ffzr-np2_b_v6_seed-7-moment-rate.csv",
+   "model_txt": "ffzr-np2-v6-model.txt",
+   "figure": "ffzr_np2_b_v6_seedm7.png"
+  }
+ },
+ "method_code": {
+  "path": "<project>/handoff/three_layer_rupture_campaign_20261202/implementation/bpff_plot_overlay.py",
+  "sha256": "79e16b3140e2dbd27e1943e2bc18a0b29f93c174d23add13bbb3dd954991c0cf"
+ },
+ "script": {
+  "path": "<project>/handoff/event_review_magnitude_20261203/21_us7000pcdl/plot_ff_v05.py",
+  "sha256": "277694188fccb6dbaffd8abf80f42320d0a6c2eb76e0f8a56cd5dd2a4fefd194"
+ },
+ "outputs": {
+  "<project>/handoff/event_review_magnitude_20261203/21_us7000pcdl/public/data/ffzr-np1_b_seed-7-moment-rate.csv": "7297ae256ba68a49f1b67477a6fa3d0c298b0376e27e8e69c806cd10cbcbfeac",
+  "<project>/handoff/event_review_magnitude_20261203/21_us7000pcdl/public/data/ffzr-np1-model.txt": "22395b58ca436a63e66cf860d90e829cfe277a14eb013ed1fac85b9efc818484",
+  "<project>/handoff/event_review_magnitude_20261203/21_us7000pcdl/public/figures/ffzr_np1_b_seedm7.png": "1efde6c6d7df175082f8acc4a8c70c5007819bc7b62c8dcd72e2ca797b5d05eb",
+  "<project>/handoff/event_review_magnitude_20261203/21_us7000pcdl/public/data/ffzr-np1_b_v6_seed-7-moment-rate.csv": "b0e43bb8362ce1288fcbf5493b24122b9715553e6f015c2d251cf941c8c27bbd",
+  "<project>/handoff/event_review_magnitude_20261203/21_us7000pcdl/public/data/ffzr-np1-v6-model.txt": "2ae066e1594de5b3268c9772f0458ccb2a8374fb4619ce2c13abcbd44e86a3cf",
+  "<project>/handoff/event_review_magnitude_20261203/21_us7000pcdl/public/figures/ffzr_np1_b_v6_seedm7.png": "8867fd1d9d7525966070cec720f42e7340e07fba4319c62b86cb96f4b7162682",
+  "<project>/handoff/event_review_magnitude_20261203/21_us7000pcdl/public/data/ffzr-np2_b_seed-7-moment-rate.csv": "106b75b86f28987c853ea1d7df3e6c8a19e661e6f1d212048cc7fef10563f3bf",
+  "<project>/handoff/event_review_magnitude_20261203/21_us7000pcdl/public/data/ffzr-np2-model.txt": "293419116d5c89a9a0d313905d6e302921b7c1b528a28e05becdc3d26765b616",
+  "<project>/handoff/event_review_magnitude_20261203/21_us7000pcdl/public/figures/ffzr_np2_b_seedm7.png": "6c2ffc99f32f154b558f171cd640d9e660ee7a98562b9c4f4ec482478223a549",
+  "<project>/handoff/event_review_magnitude_20261203/21_us7000pcdl/public/data/ffzr-np2_b_v6_seed-7-moment-rate.csv": "d2063d8ca2a8894620310bdd9cdb800b9b895d4aa99a3db8c32faa259b15b3fb",
+  "<project>/handoff/event_review_magnitude_20261203/21_us7000pcdl/public/data/ffzr-np2-v6-model.txt": "62f47aa01941963b6ea746b34bdecc5ade46157fb2c6e2d27e1fa438ef246a35",
+  "<project>/handoff/event_review_magnitude_20261203/21_us7000pcdl/public/figures/ffzr_np2_b_v6_seedm7.png": "b002857d838c8c1debef3445b392478c5b69754934c1d7089a3a392a9e53010f",
+  "<project>/handoff/event_review_magnitude_20261203/21_us7000pcdl/public/figures/ffzr_np1_waveform_fits.png": "33745f30ef18bb349344d08d67bfd66f963536995a2da4bc8a828bec7acefab6",
+  "<project>/handoff/event_review_magnitude_20261203/21_us7000pcdl/public/data/ffzr_np1_waveforms.npz": "a4f387de6979a96106c9657ee14a4d2770394a45ed3eee3258e7a9b9a2488aab",
+  "<project>/handoff/event_review_magnitude_20261203/21_us7000pcdl/public/data/ffzr_np1_waveform_metrics.csv": "ce61ed491729a64861e8d33312822992ecb8bb4c11a5a832a4f4762b0616fce4",
+  "<project>/handoff/event_review_magnitude_20261203/21_us7000pcdl/public/data/ffzr_np1_waveform_receipt.json": "c807b0976293524b9bdd23b6fdbccb8799e245b4645cab6caba91661d4d6c9a4",
+  "<project>/handoff/event_review_magnitude_20261203/21_us7000pcdl/public/figures/ffzr_np2_waveform_fits.png": "1bc1eed769c8ea19703f4f1e8fecf09a33ba929abc97f37a70d58f3e34dcebb0",
+  "<project>/handoff/event_review_magnitude_20261203/21_us7000pcdl/public/data/ffzr_np2_waveforms.npz": "755c76a58e20c6ceb6acbcd926f46d015ece5e26463df3b10384dd608d8fc2e9",
+  "<project>/handoff/event_review_magnitude_20261203/21_us7000pcdl/public/data/ffzr_np2_waveform_metrics.csv": "2fec8c7eae1474737826ad9d9e910e47501734f31a9167c546d51c4abcc61c33",
+  "<project>/handoff/event_review_magnitude_20261203/21_us7000pcdl/public/data/ffzr_np2_waveform_receipt.json": "6f1aa9acdf1e10296921c7b224d43d668f4c6015e3778adbea9e994c8e17a25b",
+  "<project>/handoff/event_review_magnitude_20261203/21_us7000pcdl/public/figures/automatic_integrated_zr.png": "712f14835ffab292b38d428725936d57e2b877bad29b372fa6b2826451de42cf"
+ }
+}

@@ -1,0 +1,280 @@
+{
+ "event_id": "us6000t7zp",
+ "nn": 31,
+ "fm": {
+  "planes": [
+   [
+    85.4,
+    83.8,
+    176.2
+   ],
+   [
+    175.8,
+    86.3,
+    6.2
+   ]
+  ],
+  "mw": 7.53,
+  "scalar_moment_Nm": 2.5192460150160445e+20,
+  "depth_km": 8.0,
+  "centroid": {
+   "time_s": 15.0,
+   "north_km": -12.5,
+   "east_km": -12.5,
+   "depth_km": 8.0,
+   "duration_s": 40.0
+  },
+  "indeterminate": false,
+  "shallow_indeterminacy_status": "determinate",
+  "damping": 0.05,
+  "profile": "v05",
+  "kagan_to_sandbox_deg": 0.0,
+  "m0_ratio_to_sandbox": 1.0,
+  "sandbox_reference": "handoff/method_repair_20261206/fm_wphase_v05_20261206/results/V8_shallow_cv/us6000t7zp/SUMMARY.json",
+  "temporal_guard": "bypassed_no_ledger (as solve_v05.py)",
+  "gate_noref": {
+   "status": "passed",
+   "tier": "medium",
+   "blocking": []
+  },
+  "kagan_to_published_fm_deg_from_rounded_planes": 17.1,
+  "published_fm": {
+   "planes": [
+    [
+     84,
+     67,
+     173
+    ],
+    [
+     176,
+     84,
+     23
+    ]
+   ],
+   "mw": 7.57
+  }
+ },
+ "ff": {
+  "computed": true,
+  "mode": "diagnostic",
+  "r1_pct": 5.31,
+  "lower_objective_plane": "NP1",
+  "preferred_plane_reported": true,
+  "flips_with_vmax": false,
+  "edge_max_pct": 11.2,
+  "edge_trigger": true,
+  "mw": 7.53,
+  "prior_mw": 7.53,
+  "fit_rejected": false
+ },
+ "old_ff": {
+  "computed": true,
+  "mode": "diagnostic",
+  "r1_pct": 2.65,
+  "lower_objective_plane": "NP1",
+  "preferred_plane_reported": false,
+  "flips_with_vmax": false,
+  "flips_with_ref_geometry": false,
+  "edge_max_pct": null,
+  "edge_trigger": false,
+  "mw": 7.56,
+  "prior_mw": 7.57,
+  "fit_rejected": false
+ },
+ "old_ff_source": "regression_benchmark_v0/baseline_v0.1/31_us6000t7zp.json",
+ "plane_geometry": {
+  "rule": "near-vertical strike-slip: planes paired by strike family",
+  "old": {
+   "NP1": "E-W",
+   "NP2": "N-S"
+  },
+  "new": {
+   "NP1": "E-W",
+   "NP2": "N-S"
+  },
+  "detail": {
+   "old": {
+    "NP1": "84/67/173 (published A grid 83.5/66.8)",
+    "NP2": "176/84/23"
+   },
+   "new": {
+    "NP1": "85.4/83.8/176.2",
+    "NP2": "175.8/86.3/6.2"
+   }
+  }
+ },
+ "changed_conclusions": [
+  "lower-objective plane: old NP1 (E-W) -> new NP1 (E-W); same fault geometry",
+  "r1_pct: 2.65 -> 5.31",
+  "mw: 7.56 -> 7.53",
+  "prior_mw: 7.57 -> 7.53",
+  "edge_max_pct: None -> 11.2",
+  "far-field plane: R1>=5 % old False -> new True (RESOLUTION CHANGED)",
+  "edge trigger False -> True",
+  "flips_with_vmax False -> False",
+  "FM moved (published 84/67/173 & 176/84/23 Mw 7.57 -> v05 85/84/176 & 176/86/6 Mw 7.53, near-vertical; centroid depth 11 km floor -> 8 km).",
+  "A FF (installed 29 x 7 grid, t7zc origin, diagnostic): R1 2.65 % -> 5.31 % at 3.125 km/s, same E-W plane (NP1); 6.0 km/s 3.57 % same side (no flip). By the published rule (>= 5 %, sign stable with vmax) A would now state E-W as the automatic preference, but the 6.0 km/s margin is < 5 %, the mode is diagnostic and an edge trigger fires -> borderline, class III at best.",
+  "NEW W26 edge trigger: NP1 bottom row 11.2 % (published A grid had no edge >= 10 %); NP1 top row 7.1 % is the shallowest feasible row (excluded, W50). No down-dip candidate was run (out of scope).",
+  "The page's B-layer conclusion (expanded grid, E-W conditionally preferred) is consistent in sign; expanded-grid runs were not repeated."
+ ],
+ "runs": {
+  "NP1_B_seed-7": {
+   "moment_Nm": 2.485814045599999e+20,
+   "integrated_Nm": 2.4858140456000002e+20,
+   "t05_s": 16.276403150335174,
+   "t50_s": 38.197830860992006,
+   "t95_s": 57.69736093075527,
+   "t95_minus_t05_s": 41.420957780420096,
+   "definition": "Native asymmetric-cosine rise/fall and subfault/vrupture boxcar; cumulative model moment quantiles, not BP significant duration.",
+   "run": "zr_t7zc_v05/us6000t7zp/ff/runs_consumer_v2/NP1/B_seed-7",
+   "status": "completed_conditional_native",
+   "Mw": 7.53031242505589,
+   "peak_slip_m": 4.38436829,
+   "main_pulse_end_s": 61.46,
+   "objective": 0.191605359,
+   "average_misfit": 0.17632231974026735,
+   "edge_first_col": 0.021164254057186103,
+   "edge_last_col": 0.05200419565929257,
+   "edge_bottom_row": 0.11232581419122384,
+   "top_row": 0.07110923856628805,
+   "top_edge_depth_km": 3.672653724245481,
+   "top_row_is_shallowest_feasible": true,
+   "grid": "29x7",
+   "strike": 85.40033738491009,
+   "dip": 83.82384445448496,
+   "rake": 176.23884557401558,
+   "max_vel": 3.125,
+   "seconds": 361.32953667640686,
+   "solution_sha256": "bc275101a9b1d93dd988241e98dd3c950a93e6eec56a7df732378b954df5e3c9",
+   "native_admission": "pass"
+  },
+  "NP2_B_seed-7": {
+   "moment_Nm": 2.488076256e+20,
+   "integrated_Nm": 2.4880762560000003e+20,
+   "t05_s": 15.941652148324497,
+   "t50_s": 37.21973560324725,
+   "t95_s": 55.66751415913562,
+   "t95_minus_t05_s": 39.72586201081113,
+   "definition": "Native asymmetric-cosine rise/fall and subfault/vrupture boxcar; cumulative model moment quantiles, not BP significant duration.",
+   "run": "zr_t7zc_v05/us6000t7zp/ff/runs_consumer_v2/NP2/B_seed-7",
+   "status": "completed_conditional_native",
+   "Mw": 7.530575791154136,
+   "peak_slip_m": 5.0172317500000005,
+   "main_pulse_end_s": 58.22,
+   "objective": 0.201774448,
+   "average_misfit": 0.18802037825467624,
+   "edge_first_col": 0.02426394683620179,
+   "edge_last_col": 0.01830267456239894,
+   "edge_bottom_row": 0.06699322000201588,
+   "top_row": 0.09346912356049587,
+   "top_edge_depth_km": 3.6492630354495956,
+   "top_row_is_shallowest_feasible": true,
+   "grid": "29x7",
+   "strike": 175.80555898315575,
+   "dip": 86.260707116429,
+   "rake": 6.18938327894635,
+   "max_vel": 3.125,
+   "seconds": 345.102525472641,
+   "solution_sha256": "8fff30f8f22448b641f9b505752a2d1e3487146cc640c19f7058493c3808c721",
+   "native_admission": "pass"
+  },
+  "NP1_B_v6_seed-7": {
+   "moment_Nm": 2.4832495514999993e+20,
+   "integrated_Nm": 2.4832495515e+20,
+   "t05_s": 16.549676631675332,
+   "t50_s": 37.54166590076475,
+   "t95_s": 57.10223224172557,
+   "t95_minus_t05_s": 40.552555610050234,
+   "definition": "Native asymmetric-cosine rise/fall and subfault/vrupture boxcar; cumulative model moment quantiles, not BP significant duration.",
+   "run": "zr_t7zc_v05/us6000t7zp/ff/runs_consumer_v2/NP1/B_v6_seed-7",
+   "status": "completed_conditional_native",
+   "Mw": 7.530013577137198,
+   "peak_slip_m": 4.82543182,
+   "main_pulse_end_s": null,
+   "objective": 0.193228841,
+   "average_misfit": 0.17733034462801067,
+   "edge_first_col": 0.02791749220617951,
+   "edge_last_col": 0.04562738768302966,
+   "edge_bottom_row": 0.09443514199301771,
+   "top_row": 0.07588593054861165,
+   "top_edge_depth_km": 3.672653724245481,
+   "top_row_is_shallowest_feasible": true,
+   "grid": "29x7",
+   "strike": 85.40033738491009,
+   "dip": 83.82384445448496,
+   "rake": 176.23884557401558,
+   "max_vel": 6.0,
+   "seconds": 361.81806993484497,
+   "solution_sha256": "f13f95d59b6697a002964061318f970cac69798e88888078bf2b05d87dca52b0",
+   "native_admission": "pass"
+  },
+  "NP2_B_v6_seed-7": {
+   "moment_Nm": 2.4866570208999988e+20,
+   "integrated_Nm": 2.4866570209000004e+20,
+   "t05_s": 15.61637950992734,
+   "t50_s": 37.749549064589594,
+   "t95_s": 55.512366709758666,
+   "t95_minus_t05_s": 39.895987199831325,
+   "definition": "Native asymmetric-cosine rise/fall and subfault/vrupture boxcar; cumulative model moment quantiles, not BP significant duration.",
+   "run": "zr_t7zc_v05/us6000t7zp/ff/runs_consumer_v2/NP2/B_v6_seed-7",
+   "status": "completed_conditional_native",
+   "Mw": 7.530410592082514,
+   "peak_slip_m": 4.59250488,
+   "main_pulse_end_s": 59.44,
+   "objective": 0.20012185,
+   "average_misfit": 0.1863610085655928,
+   "edge_first_col": 0.027064637155164183,
+   "edge_last_col": 0.03334412800121115,
+   "edge_bottom_row": 0.0704339454246929,
+   "top_row": 0.09698191747920117,
+   "top_edge_depth_km": 3.6492630354495956,
+   "top_row_is_shallowest_feasible": true,
+   "grid": "29x7",
+   "strike": 175.80555898315575,
+   "dip": 86.260707116429,
+   "rake": 6.18938327894635,
+   "max_vel": 6.0,
+   "seconds": 353.4787209033966,
+   "solution_sha256": "19d896c1cb274bdca56b619791d1436c2498e7d1cc6b72455f78084ec92e5ed1",
+   "native_admission": "pass"
+  }
+ },
+ "comparisons": {
+  "B_seed-7": {
+   "margin_pct": 5.307309280425708,
+   "better": "NP1",
+   "misfit_margin_pct": 6.6344740312178185
+  },
+  "B_v6_seed-7": {
+   "margin_pct": 3.567277516299949,
+   "better": "NP1",
+   "misfit_margin_pct": 5.092565492119196
+  }
+ },
+ "eval_rules": {
+  "r1": "(worse-better)/better objective, base 3.125 km/s; <5 % = far field unresolved",
+  "preferred_plane_reported": "R1 >= 5 % and no flip with vmax (as published)",
+  "edge": "max single-edge moment fraction over both planes (first/last column, bottom row; top row only if not the shallowest feasible row, W50); trigger >= 10 % (W26)",
+  "fit_rejected": "no automatic fit-rejection rule fired (both runs completed with native admission)"
+ },
+ "paths": {
+  "event_dir": "handoff/ff_rerun_v05_20261206/us6000t7zp",
+  "fm_workspace": "handoff/ff_rerun_v05_20261206/us6000t7zp/fm_ws/events/us6000t7zp",
+  "fm_result": "handoff/ff_rerun_v05_20261206/us6000t7zp/fm/FM_V05.json",
+  "ff_workspace": "handoff/ff_rerun_v05_20261206/us6000t7zp/zr_t7zc_v05/us6000t7zp",
+  "ff_eval": "handoff/ff_rerun_v05_20261206/us6000t7zp/FF_EVAL_V05.json",
+  "implementation": "handoff/ff_rerun_v05_20261206/us6000t7zp/implementation",
+  "logs": "handoff/ff_rerun_v05_20261206/us6000t7zp/logs"
+ },
+ "deviations": [
+  "FM: the copied sandbox workspace has no meta/temporal_source_ledger.json, so guard_fm_solver_inputs was bypassed exactly as in fm_wphase_v05_20261206/scripts/solve_v05.py (recorded in fm/FM_V05.json temporal_guard). Shallow branch (catalogue depth 10 km), CV damping 0.05, R-IND2 determinate (quadrant leave-out 10.2 deg).",
+  "FM gate recomputed without references: passed, medium (warning azimuth_gap_gt_target_60); recorded, not blocking (D-2026-12-06-01).",
+  "Recipe = published A baseline (W35 t7zc earliest-origin frozen prior, DIAGNOSTIC mode, installed 29 x 7 source-scaled grid). prepare_t7zc_v05.py = published prepare_t7zc.py with 8 recorded replacements (PREPARE_DERIVATION.json): SRC -> v05 FM workspace (same t7zp catalogue event), new workspace/plan, gate assert -> record, replay hook. Runner ff_runner_zr.py and run_t7zc.py copied unchanged.",
+  "FF data: the published zr_t7zc_20261205 raw acquisition (raw_acquisition/ receipts, returned.mseed, StationXML; converted SAC/processed files had been cleaned) was replayed offline through a substitute FDSN client (replay_fdsn.py) with the published teleseismic_candidates.json; the installed producer re-staged and re-processed at the new source context. Body 45 sta/63 traces, surface 46/67 = published trace counts. No new download.",
+  "Velocity: base 3.125 and 6.0 km/s on the installed grid as in the original 2026-12-05 A run (np1/np2 base + v6). The published benchmark values (R1 2.65 %) come from the 2026-12-06 green_tele recheck, which re-ran only 3.125 km/s on this grid; green_tele here = the same patched binary.",
+  "Centroid: the recipe uses the t7zc hypocentre (W35) and the FM moment tensor/M0/planes; the v05 centroid (+15 s, 12.5 km S, 12.5 km W of t7zp, 8 km) is recorded but not consumed (recipe kept identical). The G8 sequence-moment note of the published FM no longer holds in the same form: v05 M0 2.52e20 vs published 2.835e20.",
+  "Expanded-grid (B1) runs not repeated: out of scope (A baseline only).",
+  "Evaluation eval_v05.py = published eval_recheck.py metric code without SH/P and input-identity blocks."
+ ],
+ "green_tele_sha256": "2143b2408d4cf4b9ec8bac8874fdc3672aa9aec8967b4cef853cba555b0990e2"
+}

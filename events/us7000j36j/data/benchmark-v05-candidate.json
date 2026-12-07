@@ -1,0 +1,90 @@
+{
+ "schema": "a_summary.v1",
+ "event_id": "us7000j36j",
+ "nn": 18,
+ "label": "Tanimbar 2023 (~105 km)",
+ "a_version": "v0.5 installed (FM); FF unchanged (FM moved <15 deg and dMw<=0.1)",
+ "sources": [
+  "<project>/handoff/codex_event_campaign_20261205/CAMPAIGN_SUMMARY.md",
+  "<project>/handoff/codex_event_campaign_20261205/results/us7000j36j.md"
+ ],
+ "event": {
+  "mw_catalog": 7.6,
+  "depth_km": 104.95,
+  "mechanism_class": "oblique"
+ },
+ "sequence": {
+  "flag": false,
+  "members": [],
+  "kind": "none"
+ },
+ "fm": {
+  "computed": true,
+  "attempts": 1,
+  "gate": "pass",
+  "gate_tier": "high",
+  "gate_reasons": [],
+  "mw": 7.661,
+  "planes": [
+   [
+    94,
+    42,
+    49
+   ],
+   [
+    324,
+    59,
+    121
+   ]
+  ],
+  "centroid": {
+   "time_s": 30.0,
+   "north_km": 0.0,
+   "east_km": 0.0,
+   "depth_km": 90.0,
+   "duration_s": 40.0
+  },
+  "on_boundary": [],
+  "depth_floor": false,
+  "duration_clamped": true,
+  "fit_median_cc": 0.707,
+  "fit_cc_by_component": {
+   "Z": 0.875,
+   "R": 0.539
+  },
+  "fit_cc_source": "V6_band_rweight",
+  "fit_metric_l1": 0.693955,
+  "stability_max_kagan_deg": 1.455,
+  "stability_source": "quadrant_stability.max_kagan_to_full_deg",
+  "search_depth_range_km": [
+   11.0,
+   700.0
+  ]
+ },
+ "bp": {
+  "computed": true,
+  "arrays_psf_pass": 0,
+  "direction": null,
+  "duration_available": false
+ },
+ "ff": {
+  "computed": true,
+  "mode": "scientific",
+  "r1_pct": 0.78,
+  "lower_objective_plane": "NP2",
+  "preferred_plane_reported": false,
+  "flips_with_vmax": true,
+  "flips_with_ref_geometry": null,
+  "edge_max_pct": 2.2,
+  "edge_trigger": false,
+  "mw": 7.63,
+  "prior_mw": 7.63,
+  "fit_rejected": false
+ },
+ "reference_offline": {
+  "fm_m0_ratio_usgs": 1.11,
+  "kagan_usgs_deg": 6.7,
+  "dip_diff_ref_deg": 3
+ },
+ "extraction_notes": "FM from <project>/handoff/method_repair_20261206/fm_wphase_v05_20261206/results/V6_band_rweight/us7000j36j/SUMMARY.json; FF/BP/sequence copied from baseline_v0.1 (FF not rerun with this FM)"
+}

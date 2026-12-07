@@ -482,8 +482,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "为什么大地测量矩（Mw 7.41–7.53）低于长周期地震学矩（7.56–7.6）？日解 GNSS 位移中含多少余滑？"
       },
       "finding": {
-        "en": "Our production ZR moment (Mw 7.50) is the lowest seismic estimate, yet the far-field FF built on it predicts the GNSS hold-out with VR 0.97; the research-ZR prior (Mw 7.57) gives Mw 7.57 but was not tested against GNSS.",
-        "zh": "本项目生产 ZR 矩（Mw 7.50）是地震学估计中最小的，但基于它的远场 FF 对 GNSS 留出的 VR 达 0.97；研究 ZR 先验（Mw 7.57）给出 Mw 7.57，尚未用 GNSS 检验。"
+        "en": "Built on the pre-v0.5 FF (FM Mw 7.50); not yet re-evaluated: the v0.5 A now gives Mw 7.56. Our superseded production ZR moment (Mw 7.50) was the lowest seismic estimate, yet the far-field FF built on it predicts the GNSS hold-out with VR 0.97; the research-ZR prior (Mw 7.57) gives Mw 7.57 but was not tested against GNSS.",
+        "zh": "基于 v0.5 前的 FF（FM Mw 7.50），尚未重新评估：v0.5 A 现为 Mw 7.56。本项目被取代的生产 ZR 矩（Mw 7.50）曾是地震学估计中最小的，但基于它的远场 FF 对 GNSS 留出的 VR 达 0.97；研究 ZR 先验（Mw 7.57）给出 Mw 7.57，尚未用 GNSS 检验。"
       },
       "approach": {
         "en": "Predict GNSS from the research-ZR FF and from FF scaled to Mw 7.56; repeat the offsets with 1-day and 5-day post windows and with 30 s kinematic solutions if available; compare rigidity assumptions (μ = 40 GPa in GSI vs layered).",

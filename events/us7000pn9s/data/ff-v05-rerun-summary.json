@@ -1,0 +1,290 @@
+{
+ "event_id": "us7000pn9s",
+ "nn": 13,
+ "fm": {
+  "planes": [
+   [
+    266.8,
+    89.7,
+    -0.2
+   ],
+   [
+    356.8,
+    89.8,
+    -179.7
+   ]
+  ],
+  "mw": 7.781,
+  "scalar_moment_Nm": 5.916573041319707e+20,
+  "depth_km": 34.0,
+  "centroid_parameters": {
+   "time_shift": 45.0,
+   "north_shift": -110919.53826256155,
+   "east_shift": 15845.648323223077,
+   "depth": 34000.0,
+   "duration": 90.0
+  },
+  "indeterminate": false,
+  "label": null,
+  "damping": 0.4,
+  "shallow_indeterminacy": {
+   "status": "determinate",
+   "rule": "R-IND2",
+   "reasons": [],
+   "family_kagan_spread_deg": 0.0,
+   "quadrant_max_kagan_deg": 4.235
+  },
+  "kagan_to_sandbox_deg": 0.0,
+  "m0_ratio_to_sandbox": 1.0,
+  "sandbox_reference": "<project>/handoff/method_repair_20261206/fm_wphase_v05_20261206/results/V8_shallow_cv/us7000pn9s/SUMMARY.json",
+  "temporal_guard": "bypassed_no_ledger (as solve_v05.py)"
+ },
+ "ff": {
+  "computed": true,
+  "mode": "diagnostic",
+  "r1_pct": 8.31,
+  "lower_objective_plane": "NP1",
+  "lower_objective_plane_geometry": [
+   266.8,
+   89.7,
+   -0.2
+  ],
+  "preferred_plane_reported": true,
+  "flips_with_vmax": null,
+  "edge_max_pct": 10.1,
+  "edge_definition": "max over planes of the largest single counted edge fraction (W26/W50, replay_lib.metrics)",
+  "mw": 7.777,
+  "prior_mw": 7.781,
+  "fit_rejected": false,
+  "native_admission": {
+   "NP1_B_seed-7": "fail",
+   "NP2_B_seed-7": "fail"
+  },
+  "v6_pair": null,
+  "c_pair": null,
+  "edge_trigger": true,
+  "edge_both_definitions_pct": {
+   "NP1": {
+    "combined": 13.0,
+    "per_edge": {
+     "strike_start_col": 0.018187271024462763,
+     "strike_end_col": 0.04871172446129144,
+     "down_dip_row": 0.07243220307133649,
+     "up_dip_row": 0.09404192740897101
+    },
+    "W26_triggered": []
+   },
+   "NP2": {
+    "combined": 14.3,
+    "per_edge": {
+     "strike_start_col": 0.04739139790123103,
+     "strike_end_col": 0.0022365456910996223,
+     "down_dip_row": 0.1014891982883403,
+     "up_dip_row": 0.07227949883491767
+    },
+    "W26_triggered": [
+     "down_dip_row"
+    ]
+   }
+  },
+  "lower_plane_vs_old_lower_plane_angle_deg": 89.5
+ },
+ "ff_label": null,
+ "runs": {
+  "NP1_B_seed-7": {
+   "status": "completed_conditional_native",
+   "error": null,
+   "seconds": 347.28217697143555,
+   "types": [
+    "body",
+    "surf"
+   ],
+   "strike": 266.8454378038751,
+   "dip": 89.72087004468014,
+   "max_vel": 3.125,
+   "grid": "33x7 cells 5.43x4.24 km",
+   "Mw": 7.777046855305323,
+   "M0_Nm": 5.828680941599993e+20,
+   "objective": 0.19297871,
+   "avg_misfit": 0.18210691830998987,
+   "peak_slip_m": 10.94321289,
+   "t05_s": 14.76772960312439,
+   "t50_s": 40.93478557144415,
+   "t95_s": 80.70163982655089,
+   "main_pulse_end_s": null,
+   "centroid_depth_km": 16.26584461810586,
+   "edge_fractions": {
+    "strike_start_col": 0.018187271024462763,
+    "strike_end_col": 0.04871172446129144,
+    "down_dip_row": 0.07243220307133649,
+    "up_dip_row": 0.09404192740897101
+   },
+   "up_dip_row_counted": false,
+   "W26_triggered_edges": [],
+   "along_strike_L90_km": 166.5415286998493,
+   "P_cc": 0.811108609339889,
+   "SH_cc": 0.7838833851608952,
+   "P_syn_over_obs": 0.6362928770098173,
+   "SH_syn_over_obs": 0.574632182227866,
+   "edge_side_bottom_combined": 0.12958029598248547,
+   "top_row_fraction": 0.09404192740897101,
+   "native_admission": "fail",
+   "native_admission_issue_codes": [
+    "FF_SOURCE_DAG"
+   ],
+   "solution_sha256": "122920e0b76d6c961c0e7a93874b0023aca5a5d03c3e76091287418754f6bf1f",
+   "edge_metric": 0.07243220307133649
+  },
+  "NP2_B_seed-7": {
+   "status": "completed_conditional_native",
+   "error": null,
+   "seconds": 360.94192028045654,
+   "types": [
+    "body",
+    "surf"
+   ],
+   "strike": 356.84626096188526,
+   "dip": 89.83103579852161,
+   "max_vel": 3.125,
+   "grid": "33x7 cells 5.43x4.24 km",
+   "Mw": 7.777530530828468,
+   "M0_Nm": 5.8384262176999965e+20,
+   "objective": 0.209017143,
+   "avg_misfit": 0.19807648831431934,
+   "peak_slip_m": 11.45217529,
+   "t05_s": 16.745015154763422,
+   "t50_s": 35.4527183502115,
+   "t95_s": 75.61995783750832,
+   "main_pulse_end_s": 78.87,
+   "centroid_depth_km": 17.72578684030689,
+   "edge_fractions": {
+    "strike_start_col": 0.04739139790123103,
+    "strike_end_col": 0.0022365456910996223,
+    "down_dip_row": 0.1014891982883403,
+    "up_dip_row": 0.07227949883491767
+   },
+   "up_dip_row_counted": false,
+   "W26_triggered_edges": [
+    "down_dip_row"
+   ],
+   "along_strike_L90_km": 123.17621466599073,
+   "P_cc": 0.5908270415980883,
+   "SH_cc": 0.6321093577138011,
+   "P_syn_over_obs": 0.4967485508730036,
+   "SH_syn_over_obs": 0.5678838705077177,
+   "edge_side_bottom_combined": 0.14346965806651577,
+   "top_row_fraction": 0.07227949883491767,
+   "native_admission": "fail",
+   "native_admission_issue_codes": [
+    "FF_SOURCE_DAG"
+   ],
+   "solution_sha256": "6981fb39d3db60ea2f50724714ee5136f3caa52b5cd8f15deaa3732145603740",
+   "edge_metric": 0.1014891982883403
+  }
+ },
+ "old_ff": {
+  "computed": true,
+  "mode": null,
+  "r1_pct": 5.78,
+  "lower_objective_plane": "NP2",
+  "preferred_plane_reported": true,
+  "flips_with_vmax": null,
+  "flips_with_ref_geometry": false,
+  "edge_max_pct": 7.4,
+  "edge_trigger": false,
+  "mw": 7.889,
+  "prior_mw": 7.894,
+  "fit_rejected": false
+ },
+ "old_fm": {
+  "planes": [
+   [
+    267.3,
+    89.5,
+    -46.7
+   ],
+   [
+    357.9,
+    43.3,
+    -179.2
+   ]
+  ],
+  "mw": 7.894
+ },
+ "changed_conclusions": [
+  "lower-objective plane changed geometry: old NP2 [357.9, 43.3, -179.2] -> new NP1 [266.8, 89.7, -0.2] (new lower plane is closer to the OLD higher-objective plane; normal angle 89 vs 47 deg)",
+  "edge trigger False -> True (7.4 -> 10.1 %)",
+  "FF Mw 7.889 -> 7.777"
+ ],
+ "paths": {
+  "event_dir": "<project>/handoff/ff_rerun_v05_20261206/us7000pn9s",
+  "fm_workspace": "<project>/handoff/ff_rerun_v05_20261206/us7000pn9s/fm/events/us7000pn9s",
+  "fm_result": "<project>/handoff/ff_rerun_v05_20261206/us7000pn9s/fm/FM_V05_RESULT.json",
+  "ff_workspace": "<project>/handoff/ff_rerun_v05_20261206/us7000pn9s/ff_v05/us7000pn9s",
+  "plan": "<project>/handoff/ff_rerun_v05_20261206/us7000pn9s/PLAN_V05.json",
+  "implementation": "<project>/handoff/ff_rerun_v05_20261206/us7000pn9s/implementation",
+  "logs": "<project>/handoff/ff_rerun_v05_20261206/us7000pn9s/logs"
+ },
+ "deviations": [
+  {
+   "item": "FM temporal guard",
+   "what": "guard_fm_solver_inputs bypassed (copied FM workspace has no meta/temporal_source_ledger.json), exactly as solve_v05.py / verify_install.py do",
+   "reason": "brief step 1"
+  },
+  {
+   "item": "FM centroid",
+   "what": "new W-phase centroid recorded only (binding/bridge file and summary); FF origin stays the catalogue hypocentre/OT",
+   "reason": "the published recipe (installed _build_tensor_info; bridge policy \"catalogue hypocentre/OT retained for FF; centroid not applied\") never fed the FM centroid into the FF, so feeding it now would change the recipe beyond the FM"
+  },
+  {
+   "item": "FM gate",
+   "what": "fm_wphase_quality_gate status not asserted (published prepare asserted status==passed on the production gate); new FM accepted on the sandbox-equality check (<=1 deg) instead",
+   "reason": "D-2026-12-06-01 (A best effort, gates do not block); no workflow gate file exists for the new solve"
+  },
+  {
+   "item": "published run source",
+   "what": "no codex_event_campaign_20261205/results/us7000pn9s.md exists; the published A pair is three_layer_rupture_campaign_20261202/ff_work/round01_managed_v2 NP1/NP2 B_seed-7 (bpff_ff_runner_v2.py, PLAN round01_managed_v2), whose benchmark values come from the patched-green_tele replay PB_NP1/PB_NP2 in runs/us7000pn9s_early_recheck_20261206",
+   "reason": "baseline_v0.1 sources + early-recheck jobs.json"
+  },
+  {
+   "item": "FM bridge/release",
+   "what": "new bridge_v05/ (event.json, event.txt byte copies; mechanism.json = new FM) and a local RELEASE_V05.json (scope ff_diagnostic) replace fm_release/us7000pn9s/rev01",
+   "reason": "the old release binds the old FM; brief: repoint FM bridge/release"
+  },
+  {
+   "item": "seeds",
+   "what": "seed -7 only (published plan lists -7 and -29)",
+   "reason": "the published A pair (benchmark values) is seed -7"
+  },
+  {
+   "item": "green_tele",
+   "what": "installed (patched, sha256 2143b240...) green_tele used directly",
+   "reason": "the benchmark A-pair values are the patched replay; the original round01 run used the pre-fix binary"
+  },
+  {
+   "item": "6.0 km/s variant",
+   "what": "not run",
+   "reason": "not run for the published 35x7 pair either (early recheck gaps) -> flips_with_vmax stays null"
+  },
+  {
+   "item": "shared GF",
+   "what": "none (as the published round01 run)",
+   "reason": "identical"
+  },
+  {
+   "item": "raw data",
+   "what": "same frozen raw pool directory as published (modeA_v0p2 project/data), copied by the runner prepare",
+   "reason": "identical"
+  },
+  {
+   "item": "cores/scheduling",
+   "what": "sequential on one core (published schedule used 4 workers)",
+   "reason": "brief"
+  },
+  {
+   "item": "fit_rejected rule",
+   "what": "native admission status \"fail\" with only FF_SOURCE_DAG issues (483, unknown legacy raw history; identical code set to the published run) is not counted as fit rejection",
+   "reason": "published round01 run has the same FF_SOURCE_DAG-only fail in diagnostic mode and baseline fit_rejected=false"
+  }
+ ]
+}

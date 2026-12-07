@@ -1,0 +1,132 @@
+{
+ "eid": "us6000t7zp",
+ "reference": "handoff/method_repair_20261206/fm_wphase_v05_20261206/results/V8_shallow_cv/us6000t7zp/SUMMARY.json",
+ "temporal_guard": "bypassed_no_ledger (as solve_v05.py)",
+ "config": {
+  "profile": "v05",
+  "target_delta": 10.0,
+  "max_targets": 100,
+  "invert_components": [
+   "Z",
+   "R"
+  ],
+  "freqlimits": [
+   0.0006666666666666666,
+   0.001,
+   0.005,
+   0.0075
+  ],
+  "coarse_time_shifts": [
+   -60.0,
+   0.0,
+   60.0
+  ],
+  "fine_time_offsets": [
+   -30.0,
+   0.0,
+   30.0
+  ],
+  "coarse_depth_offsets_m": [
+   -15000.0,
+   0.0,
+   15000.0
+  ],
+  "fine_depth_offsets_m": [
+   -7500.0,
+   0.0,
+   7500.0
+  ],
+  "coarse_horizontal_shifts_m": [
+   -100000.0,
+   0.0,
+   100000.0
+  ],
+  "fine_horizontal_offsets_m": [
+   -50000.0,
+   0.0,
+   50000.0
+  ],
+  "coarse_durations": [
+   75.0,
+   150.0
+  ],
+  "fine_duration_offsets": [
+   -50.0,
+   0.0,
+   50.0
+  ],
+  "max_duration": 220.0,
+  "min_depth_m": 11000.0,
+  "max_depth_m": 80000.0,
+  "azimuth_sector_width_deg": null,
+  "max_stations_per_azimuth_sector": null,
+  "min_balanced_station_count": 30,
+  "relax_balanced_station_floor": true,
+  "synthesis_store_id": null,
+  "gf_interpolation": "multilinear",
+  "min_duration": 40.0,
+  "coarse_depths_m": null,
+  "mrtp_damping": 0.0,
+  "rank_exclude_ill_conditioned": false,
+  "band_policy": "magnitude_v05",
+  "r_weight_factor": 0.5,
+  "noise_mode": "placeholder",
+  "depth_grid": "node_aligned"
+ },
+ "mechanism": {
+  "source": "wphase",
+  "planes": [
+   {
+    "strike": 85.40033738491009,
+    "dip": 83.82384445448496,
+    "rake": 176.23884557401558
+   },
+   {
+    "strike": 175.80555898315575,
+    "dip": 86.260707116429,
+    "rake": 6.18938327894635
+   }
+  ],
+  "preferred_plane": 1,
+  "moment_tensor": {
+   "mrr": -1.9304476030219837e+19,
+   "mtt": 4.75742844313255e+19,
+   "mpp": -2.826980840110566e+19,
+   "mrt": 2.2107332121891197e+19,
+   "mrp": -2.755601647172325e+19,
+   "mtp": -2.4596820518902455e+20
+  },
+  "centroid_time": "2026-06-24T22:05:19.000Z",
+  "scalar_moment": 2.5192460150160445e+20,
+  "moment_unit": "N_m",
+  "magnitude_type": "Mw",
+  "notes": "local W-phase style inversion using shared Grond-prepared waveforms and global GF store; fit_metric=0.5769; targets=100"
+ },
+ "kagan_to_sandbox_deg": 0.0,
+ "m0_ratio_to_sandbox": 1.0,
+ "sandbox_params": {
+  "time_shift": 15.0,
+  "north_shift": -12500.0,
+  "east_shift": -12500.0,
+  "depth": 8000.0,
+  "duration": 40.0
+ },
+ "shallow_product": {
+  "schema": "coseismic_agent.wphase_shallow_product.v1",
+  "selected_damping": 0.05,
+  "shallow_indeterminacy": {
+   "status": "determinate",
+   "rule": "R-IND2",
+   "reasons": [],
+   "family_kagan_spread_deg": 17.3,
+   "quadrant_max_kagan_deg": 10.156
+  },
+  "cv_product": "handoff/ff_rerun_v05_20261206/us6000t7zp/fm_ws/events/us6000t7zp/mechanism/wphase/v05_shallow/SHALLOW_CV_PRODUCT.json"
+ },
+ "candidate_files": [
+  "handoff/ff_rerun_v05_20261206/us6000t7zp/fm_ws/events/us6000t7zp/mechanism/wphase/v05_shallow/pass0/mechanism_candidates.json",
+  "handoff/ff_rerun_v05_20261206/us6000t7zp/fm_ws/events/us6000t7zp/mechanism/wphase/v05_shallow/pass1/mechanism_candidates.json",
+  "handoff/ff_rerun_v05_20261206/us6000t7zp/fm_ws/events/us6000t7zp/meta/mechanism_candidates.json"
+ ],
+ "seconds": 4213.3
+}

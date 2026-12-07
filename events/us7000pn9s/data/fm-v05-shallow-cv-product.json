@@ -1,0 +1,313 @@
+{
+ "schema": "wphase_shallow_cv_damping.v1",
+ "selected_damping": 0.4,
+ "decision": {
+  "rule": "CV-minimum damping if CV(0)-CV(min) > 1 paired SE or the undamped solve is QC-unstable; else 0",
+  "cv_gain": 0.001244,
+  "paired_se": 0.000611,
+  "min_cv_damping": 0.4,
+  "undamped_unstable_flags": [],
+  "trigger": "cv_gain_gt_1se",
+  "selected": 0.4
+ },
+ "pass0_cv": {
+  "method": "station_kfold_azimuth_interleaved_one_se_rule",
+  "k": 5,
+  "rows": [
+   {
+    "damping": 0.0,
+    "cv_misfit": 0.568377,
+    "cv_se": 0.029531,
+    "fold_scores": [
+     0.663292,
+     0.519656,
+     0.599633,
+     0.561923,
+     0.497381
+    ]
+   },
+   {
+    "damping": 0.025,
+    "cv_misfit": 0.568287,
+    "cv_se": 0.029506,
+    "fold_scores": [
+     0.663156,
+     0.519602,
+     0.599419,
+     0.561909,
+     0.497351
+    ]
+   },
+   {
+    "damping": 0.05,
+    "cv_misfit": 0.568074,
+    "cv_se": 0.029442,
+    "fold_scores": [
+     0.662807,
+     0.51949,
+     0.598921,
+     0.561871,
+     0.497281
+    ]
+   },
+   {
+    "damping": 0.1,
+    "cv_misfit": 0.567641,
+    "cv_se": 0.0293,
+    "fold_scores": [
+     0.661973,
+     0.519256,
+     0.598044,
+     0.561795,
+     0.497136
+    ]
+   },
+   {
+    "damping": 0.2,
+    "cv_misfit": 0.567269,
+    "cv_se": 0.02913,
+    "fold_scores": [
+     0.660911,
+     0.519096,
+     0.597496,
+     0.561851,
+     0.49699
+    ]
+   },
+   {
+    "damping": 0.4,
+    "cv_misfit": 0.567133,
+    "cv_se": 0.02902,
+    "fold_scores": [
+     0.660297,
+     0.519116,
+     0.597241,
+     0.562067,
+     0.496945
+    ]
+   }
+  ],
+  "min_cv_damping": 0.4,
+  "selected_damping": 0.4
+ },
+ "final_cv": {
+  "method": "station_kfold_azimuth_interleaved_one_se_rule",
+  "k": 5,
+  "rows": [
+   {
+    "damping": 0.0,
+    "cv_misfit": 0.568891,
+    "cv_se": 0.029686,
+    "fold_scores": [
+     0.664922,
+     0.522186,
+     0.598086,
+     0.563445,
+     0.495814
+    ]
+   },
+   {
+    "damping": 0.025,
+    "cv_misfit": 0.568811,
+    "cv_se": 0.029656,
+    "fold_scores": [
+     0.664688,
+     0.522134,
+     0.598027,
+     0.563441,
+     0.495766
+    ]
+   },
+   {
+    "damping": 0.05,
+    "cv_misfit": 0.568594,
+    "cv_se": 0.02956,
+    "fold_scores": [
+     0.66399,
+     0.52201,
+     0.597885,
+     0.563434,
+     0.495649
+    ]
+   },
+   {
+    "damping": 0.1,
+    "cv_misfit": 0.568,
+    "cv_se": 0.029246,
+    "fold_scores": [
+     0.661824,
+     0.521771,
+     0.597578,
+     0.563429,
+     0.495398
+    ]
+   },
+   {
+    "damping": 0.2,
+    "cv_misfit": 0.567224,
+    "cv_se": 0.028771,
+    "fold_scores": [
+     0.658659,
+     0.52156,
+     0.597283,
+     0.563444,
+     0.495172
+    ]
+   },
+   {
+    "damping": 0.4,
+    "cv_misfit": 0.566829,
+    "cv_se": 0.028519,
+    "fold_scores": [
+     0.656992,
+     0.521463,
+     0.597159,
+     0.56345,
+     0.495079
+    ]
+   }
+  ],
+  "min_cv_damping": 0.4,
+  "selected_damping": 0.4
+ },
+ "final_dir": "<project>/handoff/ff_rerun_v05_20261206/us7000pn9s/fm/events/us7000pn9s/mechanism/wphase/v05_shallow/pass1",
+ "tradeoff_curve": [
+  {
+   "damping": 0.0,
+   "fit_metric": 0.563044,
+   "M0": 5.928281513883617e+20,
+   "Mw": 7.782,
+   "planes": [
+    [
+     267,
+     87,
+     -1
+    ],
+    [
+     357,
+     89,
+     -177
+    ]
+   ],
+   "mrtp_share": 0.061
+  },
+  {
+   "damping": 0.025,
+   "fit_metric": 0.563023,
+   "M0": 5.927421529102512e+20,
+   "Mw": 7.782,
+   "planes": [
+    [
+     267,
+     87,
+     -1
+    ],
+    [
+     357,
+     89,
+     -177
+    ]
+   ],
+   "mrtp_share": 0.059
+  },
+  {
+   "damping": 0.05,
+   "fit_metric": 0.562965,
+   "M0": 5.925273773541396e+20,
+   "Mw": 7.782,
+   "planes": [
+    [
+     267,
+     87,
+     -1
+    ],
+    [
+     357,
+     89,
+     -177
+    ]
+   ],
+   "mrtp_share": 0.053
+  },
+  {
+   "damping": 0.1,
+   "fit_metric": 0.562821,
+   "M0": 5.920739923417439e+20,
+   "Mw": 7.782,
+   "planes": [
+    [
+     267,
+     88,
+     -1
+    ],
+    [
+     357,
+     89,
+     -178
+    ]
+   ],
+   "mrtp_share": 0.037
+  },
+  {
+   "damping": 0.2,
+   "fit_metric": 0.562639,
+   "M0": 5.917302106459009e+20,
+   "Mw": 7.781,
+   "planes": [
+    [
+     267,
+     89,
+     0
+    ],
+    [
+     357,
+     90,
+     -179
+    ]
+   ],
+   "mrtp_share": 0.017
+  },
+  {
+   "damping": 0.4,
+   "fit_metric": 0.562541,
+   "M0": 5.916573041319707e+20,
+   "Mw": 7.781,
+   "planes": [
+    [
+     267,
+     90,
+     0
+    ],
+    [
+     357,
+     90,
+     -180
+    ]
+   ],
+   "mrtp_share": 0.005
+  }
+ ],
+ "shallow_indeterminacy": {
+  "status": "determinate",
+  "rule": "CV-admissible damping family (paired one-SE) spans > 20 deg Kagan",
+  "admissible_dampings": [
+   0.4
+  ],
+  "family_kagan_spread_deg": 0.0,
+  "family_min_dip_range_deg": [
+   90,
+   90
+  ],
+  "family_m0_range_nm": [
+   5.916573041319707e+20,
+   5.916573041319707e+20
+  ]
+ },
+ "shallow_indeterminacy_r_ind2": {
+  "status": "determinate",
+  "rule": "R-IND2",
+  "reasons": [],
+  "family_kagan_spread_deg": 0.0,
+  "quadrant_max_kagan_deg": 4.235
+ }
+}
