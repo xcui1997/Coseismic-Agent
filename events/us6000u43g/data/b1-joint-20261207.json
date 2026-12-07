@@ -1,0 +1,60 @@
+{
+ "schema": "b1_joint.v1",
+ "generated": "2026-12-07",
+ "no_new_inversion": true,
+ "source_runs": [
+  "<project>/handoff/event_review_magnitude_20261203/36_us6000u43g/public/data/fm-v05-solution.json",
+  "<project>/handoff/event_review_magnitude_20261203/36_us6000u43g/public/data/bp-frames-guarded.csv",
+  "<project>/handoff/event_review_magnitude_20261203/36_us6000u43g/public/data/bp-guards.json"
+ ],
+ "rule": "BRIEF_B1RESULTS addendum: T_main = first time after the moment-rate peak with rate < 10% of peak for >= 5 s; T_bp = first time after the BP power peak with power < 20% of peak for >= 5 s (PSF-pass arrays; others support only); W79: windows containing pP/sP cannot extend a duration. BP power = per-frame peak statistic of the saved frame tables, normalised to its 0-120 s maximum (time = window centre after P, ~ time after origin).",
+ "case": "no FF in A: duration from the W-phase FM v0.5 source duration (2 x centroid time shift = 2 x half-duration), checked against the BP envelope; BP has no interpretable frame (pP-P 3.6-6.0 s before the first 5 s window centre, W62/W79)",
+ "fm_v05": {
+  "centroid_time_s": 15.0,
+  "half_duration_s": 15.0,
+  "duration_s": 30.0,
+  "grond_duration_parameter_s": 40.0,
+  "note": "half-duration taken = centroid time shift (W-phase convention); the Grond duration parameter (40 s) is not used (the pre-v0.5 solve had it on its 40 s floor)"
+ },
+ "bp_end_s": {
+  "AU": {
+   "T_end_s": 29.0,
+   "t_peak_s": 5.0
+  },
+  "EU": {
+   "T_end_s": 29.0,
+   "t_peak_s": 6.0
+  },
+  "AK": {
+   "T_end_s": 23.0,
+   "t_peak_s": 5.0
+  }
+ },
+ "T_bp_s_support": 29.0,
+ "bp_vs_Tfm_s": -1.0,
+ "pP_minus_P_s": [
+  3.6,
+  6.0
+ ],
+ "duration_s": 30.0,
+ "range_s": [
+  29.0,
+  30.0
+ ],
+ "spatial_bp": {
+  "AU": {
+   "n_frames": 24,
+   "max_dist_km": 58.3,
+   "centroid_dist_km": 13.4,
+   "centroid_az_deg": 151.0,
+   "mean_power_after_T_fm_10s": 0.14
+  },
+  "EU": {
+   "n_frames": 24,
+   "max_dist_km": 24.1,
+   "centroid_dist_km": 2.7,
+   "centroid_az_deg": 208.0,
+   "mean_power_after_T_fm_10s": 0.08
+  }
+ }
+}

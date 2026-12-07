@@ -1,0 +1,89 @@
+{
+ "schema": "b1_joint.v1",
+ "event_id": "us6000f53e",
+ "generated": "2026-12-07",
+ "no_new_inversion": true,
+ "source_runs": [
+  "<project>/handoff/ff_rerun_v05_20261206/us6000f53e/zr_v05/us6000f53e/ff/runs_consumer_v2/NP2/B_seed-7",
+  "<project>/handoff/ff_rerun_v05_20261206/us6000f53e/zr_v05/us6000f53e/ff/runs_consumer_v2/NP1/B_seed-7",
+  "public/data/bp-sa-sequence-peaks.csv",
+  "public/data/bp-w37-psf-guard.json"
+ ],
+ "ff_model": "A v0.5 rerun NP2 (7/33), lower objective; NP1 times for comparison",
+ "ff_np1_times": {
+  "T_main_s": 41.7,
+  "t_peak_s": 24.5,
+  "t90_s": 92.2,
+  "t95_s": 94.5,
+  "t50_s": 56.7
+ },
+ "bp_power_proxy": "SA BMFM rel_power per frame, 10-s running mean, normalised; T_bp20 = last time >= 20 % of peak within 0-89.2 s after the M8.1 origin (approximate clock)",
+ "rule": "BRIEF_B1RESULTS ADDENDUM 2026-12-07; W79: BP duration only from frames before pP-h; G8 sequence contamination",
+ "existing_joint_products": {
+  "automatic_integrated": "A slot: FF release 0-80 s sits in moderate BP power; strongest SA radiation ~100-115 s after, near the M6.7 (descriptive)"
+ },
+ "ff": {
+  "T_main_s": 93.1,
+  "t_peak_s": 58.6,
+  "t90_s": 87.9,
+  "t95_s": 89.5,
+  "t50_s": 57.7
+ },
+ "arrays": {
+  "SA": {
+   "psf": "pass",
+   "T_bp20_s": 89.2,
+   "depth_phase_cutoff_s": 2.0,
+   "duration_usable": false,
+   "n_peaks_before_Tmain": 90
+  }
+ },
+ "spatial": {
+  "n_peaks": 90,
+  "n_peaks_psf_pass": 90,
+  "frac_within_near_km_of_slip": 0.12,
+  "frac_within_near_km_psf_pass": 0.12,
+  "near_km": 50.0,
+  "median_dist_to_slip_km": 63.0,
+  "bp_along_strike_p10_p90_km": [
+   -152.0,
+   10.0
+  ],
+  "bp_extent_p10_p90_km": 162.0,
+  "bp_slope_km_s": -2.02,
+  "bp_slope_psf_pass_km_s": -2.02,
+  "bp_centroid_az_deg": 143.0,
+  "bp_centroid_dist_km": 122.0,
+  "bp_main_cluster_to_peak_slip_km": 72.0,
+  "bp_main_cluster_to_ff_centroid_km": 122.0,
+  "ff_centroid_az_deg": 161.0,
+  "ff_centroid_dist_km": 38.0,
+  "peak_slip_az_deg": 173.0,
+  "peak_slip_dist_km": 93.0,
+  "strike_used_deg": 7.4,
+  "ff_grid_along_strike_km": [
+   -105.0,
+   99.0
+  ],
+  "ff_L80_km": 167.0
+ },
+ "bp_check": {
+  "spatial_ok": false,
+  "bp_window_end_s": 89.2,
+  "T_bp20_ref_s": 89.2,
+  "ref_arrays": "PSF-pass",
+  "bp_minus_Tmain_s": -3.9,
+  "result": "longer_open"
+ },
+ "combined": {
+  "case": "ff_bp_check",
+  "duration_s": 93.0,
+  "range_s": [
+   90.0,
+   93.0
+  ],
+  "confidence": "low",
+  "t95_over_Tmain": 0.96,
+  "t95_tail_caveat": false
+ }
+}

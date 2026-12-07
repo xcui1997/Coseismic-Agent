@@ -1,0 +1,178 @@
+{
+ "schema": "b1_results.v1",
+ "generated": "2026-12-07",
+ "no_new_inversion": true,
+ "source_runs": [
+  "<project>/handoff/event_review_magnitude_20261203/31_us6000t7zp/public/data/ffv05-np1-model.txt",
+  "<project>/handoff/event_review_magnitude_20261203/31_us6000t7zp/public/data/ff-v05-summary.json",
+  "<project>/handoff/codex_event_campaign_20261205/runs/us6000t7zp_claude/nnxs_fix_20261206/runs/XG_NP1",
+  "<project>/handoff/codex_event_campaign_20261205/runs/us6000t7zp_claude/nnxs_fix_20261206/runs/DD_NP1",
+  "<project>/handoff/codex_event_campaign_20261205/runs/us6000t7zp_claude/nnxs_fix_20261206/NNXS_FIX_RESULTS.json",
+  "<project>/handoff/event_review_magnitude_20261203/31_us6000t7zp/public/data/ffzr-ref-np1-model.txt",
+  "<project>/handoff/event_review_magnitude_20261203/31_us6000t7zp/public/data/ffzr-summary.json",
+  "<project>/handoff/event_review_magnitude_20261203/31_us6000t7zp/public/data/ff-greentele-recheck-20261206.json",
+  "<project>/handoff/event_review_magnitude_20261203/31_us6000t7zp/public/data/ff-downdip-20261206.json",
+  "<project>/handoff/ff_rerun_v05_20261206/us6000t7zp/FF_RERUN_SUMMARY.json",
+  "<project>/handoff/event_review_magnitude_20261203/31_us6000t7zp/public/data/fm-tweight-decision_pre_v05.json",
+  "<project>/handoff/event_review_magnitude_20261203/31_us6000t7zp/public/data/bp-b1-workline-a-joint-track.csv"
+ ],
+ "note": "Values recomputed from saved models only: Mw from summed subfault moment; t50/t95 from the saved moment-rate function (native rise/fall); L80mom = along-strike length holding 10-90% of moment; edge_pct = moment share of first/last column and top/bottom row; objective as recorded by the run (modelling_summary or its summary JSON).",
+ "candidates": {
+  "A_v05_NP1": {
+   "objective": 0.191605359,
+   "Mw": 7.53,
+   "M0_Nm": 2.486e+20,
+   "peak_slip_m": 4.38,
+   "t50_s": 38.2,
+   "t95_s": 57.7,
+   "L80mom_km": 113.0,
+   "centroid_depth_km": 18.3,
+   "edge_pct": {
+    "first_col": 2.1,
+    "last_col": 5.2,
+    "top_row": 7.1,
+    "bottom_row": 11.2
+   },
+   "grid": "29x7",
+   "strike": 85.4,
+   "dip": 83.8,
+   "source": "<project>/handoff/event_review_magnitude_20261203/31_us6000t7zp/public/data/ffv05-np1-model.txt + <project>/handoff/event_review_magnitude_20261203/31_us6000t7zp/public/data/ffv05-np1_b_seed-7-moment-rate.csv",
+   "basis": "v0.5",
+   "R1_pct": 5.31,
+   "R1_6kms_pct": 3.57,
+   "lower_plane": "NP1",
+   "edge_bottom_row_pct_eval": 11.2
+  },
+  "XG_NP1_nnxs": {
+   "objective": 0.174106166,
+   "Mw": 7.571,
+   "M0_Nm": 2.863e+20,
+   "peak_slip_m": 3.07,
+   "t50_s": 45.7,
+   "t95_s": 164.8,
+   "L80mom_km": 170.0,
+   "centroid_depth_km": 14.2,
+   "edge_pct": {
+    "first_col": 1.0,
+    "last_col": 1.2,
+    "top_row": 17.4,
+    "bottom_row": 8.5
+   },
+   "grid": "58x7",
+   "strike": 83.5,
+   "dip": 66.8,
+   "source": "<project>/handoff/codex_event_campaign_20261205/runs/us6000t7zp_claude/nnxs_fix_20261206/runs/XG_NP1",
+   "basis": "pre-v0.5",
+   "R1_pct": 9.63,
+   "R1_6kms_pct": 11.94,
+   "vs_patched_A_pre_v05_NP1_pct": -13.6,
+   "seed_spread_pct": 1.1
+  },
+  "DD_NP1_nnxs": {
+   "objective": 0.173863798,
+   "Mw": 7.572,
+   "M0_Nm": 2.87e+20,
+   "peak_slip_m": 3.85,
+   "t50_s": 46.1,
+   "t95_s": 165.3,
+   "L80mom_km": 157.0,
+   "centroid_depth_km": 15.2,
+   "edge_pct": {
+    "first_col": 0.6,
+    "last_col": 1.9,
+    "top_row": 15.7,
+    "bottom_row": 2.4
+   },
+   "grid": "58x10",
+   "strike": 83.5,
+   "dip": 66.8,
+   "source": "<project>/handoff/codex_event_campaign_20261205/runs/us6000t7zp_claude/nnxs_fix_20261206/runs/DD_NP1",
+   "basis": "pre-v0.5",
+   "R1_pct": 14.75,
+   "R1_6kms_pct": 13.42,
+   "vs_XG_NP1_pct": -0.1,
+   "vs_XG_NP2_pct": 4.5
+  },
+  "REF_GCMT_NP1": {
+   "objective": 0.188609198,
+   "Mw": 7.564,
+   "M0_Nm": 2.796e+20,
+   "peak_slip_m": 6.14,
+   "t50_s": 41.9,
+   "t95_s": 69.9,
+   "L80mom_km": 111.0,
+   "centroid_depth_km": 16.6,
+   "edge_pct": {
+    "first_col": 1.0,
+    "last_col": 6.5,
+    "top_row": 9.9,
+    "bottom_row": 9.4
+   },
+   "grid": "29x7",
+   "strike": 85.9,
+   "dip": 70.4,
+   "source": "<project>/handoff/event_review_magnitude_20261203/31_us6000t7zp/public/data/ffzr-ref-np1-model.txt + <project>/handoff/event_review_magnitude_20261203/31_us6000t7zp/public/data/ffzr-ref_np1_b_seed-7-moment-rate.csv",
+   "basis": "pre-v0.5",
+   "green_tele": "pre-fix (not rechecked)",
+   "vs_ZR_NP1_old_GF_pct": -3.1,
+   "R1_pct": 8.26
+  }
+ },
+ "recorded": {
+  "A_pre_v05_patched": {
+   "R1_pct": 2.65,
+   "lower": "NP1",
+   "objective_NP1": 0.201464087,
+   "objective_NP2": 0.206800058,
+   "Mw": 7.56,
+   "peak_slip_m": 5.05
+  },
+  "doublet_check": {
+   "D20": {
+    "mean_gain_pct": 2.6,
+    "D3_pass": false
+   },
+   "D23": {
+    "mean_gain_pct": 2.3,
+    "D3_pass": false
+   }
+  },
+  "doublet_D32_gain_pct": -0.5,
+  "tweight": {
+   "chosen_weight": 0.5,
+   "status": "needs_review",
+   "heldout_gain_pct": 0.77,
+   "quality": "W50 failed, FF not run"
+  },
+  "v05_A_runs": {
+   "NP1_B_seed-7": {
+    "objective": 0.191605359,
+    "Mw": 7.53,
+    "peak_slip_m": 4.38,
+    "t95_s": 57.7,
+    "bottom_row_pct": 11.2
+   },
+   "NP2_B_seed-7": {
+    "objective": 0.201774448,
+    "Mw": 7.53,
+    "peak_slip_m": 5.02,
+    "t95_s": 55.7,
+    "bottom_row_pct": 6.7
+   },
+   "NP1_B_v6_seed-7": {
+    "objective": 0.193228841,
+    "Mw": 7.53,
+    "peak_slip_m": 4.83,
+    "t95_s": 57.1,
+    "bottom_row_pct": 9.4
+   },
+   "NP2_B_v6_seed-7": {
+    "objective": 0.20012185,
+    "Mw": 7.53,
+    "peak_slip_m": 4.59,
+    "t95_s": 55.5,
+    "bottom_row_pct": 7.0
+   }
+  }
+ }
+}

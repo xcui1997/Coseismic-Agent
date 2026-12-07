@@ -1,0 +1,182 @@
+{
+ "schema": "b1_results.v1",
+ "event_id": "us6000kawn",
+ "generated": "2026-12-07",
+ "no_new_inversion": true,
+ "source_runs": [
+  "<project>/handoff/codex_event_campaign_20261205/runs/us6000kawn_claude/recheck_20261206/runs/PB_NP1",
+  "<project>/handoff/codex_event_campaign_20261205/runs/us6000kawn_claude/recheck_20261206/runs/PB_NP2",
+  "<project>/handoff/codex_event_campaign_20261205/runs/us6000kawn_claude/recheck_20261206/runs/PB6_NP1",
+  "<project>/handoff/codex_event_campaign_20261205/runs/us6000kawn_claude/recheck_20261206/runs/PB6_NP2",
+  "<project>/handoff/codex_event_campaign_20261205/runs/us6000kawn_claude/refgeom_newbin_20261206/runs/RG_NP1",
+  "<project>/handoff/codex_event_campaign_20261205/runs/us6000kawn_claude/refgeom_newbin_20261206/runs/RG_NP2",
+  "<project>/handoff/codex_event_campaign_20261205/runs/us6000kawn_claude/recheck_20261206/RECHECK_20261206.json",
+  "<project>/handoff/codex_event_campaign_20261205/runs/us6000kawn_claude/refgeom_newbin_20261206/REFGEOM_NEWBIN_20261206.json",
+  "<project>/handoff/event_review_magnitude_20261203/19_us6000kawn/public/data/fm-tweight-decision.json",
+  "<project>/handoff/event_review_magnitude_20261203/19_us6000kawn/public/data/fm-v05-solution.json",
+  "<project>/handoff/event_review_magnitude_20261203/19_us6000kawn/public/data/bp-guards.json"
+ ],
+ "note": "All FF candidates use the patched green_tele and the pre-v0.5 ZR (G4) moment/prior; the v0.5 FM moved 12.6 deg and dMw -0.015 from it (below the 15 deg / 0.1 rerun limits). Moment-rate quantiles from the saved rise/fall functions; L80 = along-strike length holding 10-90% of moment; edge_pct = moment share of each grid edge.",
+ "fm": {
+  "v05": {
+   "planes": [
+    [
+     256.4,
+     57.2,
+     -44.6
+    ],
+    [
+     14.5,
+     53.8,
+     -137.8
+    ]
+   ],
+   "Mw": 7.593,
+   "depth_km": 190.0,
+   "gate": {
+    "status": "passed",
+    "tier": "high",
+    "blocking_reasons": []
+   },
+   "kagan_to_pre_v05_deg": 12.6,
+   "dMw_pre_minus_v05": -0.015
+  },
+  "tweight": {
+   "chosen_weight": 0.75,
+   "heldout_ZR_gain_pct": 3.8,
+   "Mw": 7.55,
+   "flags": []
+  }
+ },
+ "candidates": {
+  "PB_NP1": {
+   "objective": 0.132273212,
+   "strike": 268.9,
+   "dip": 63.4,
+   "Mw": 7.582,
+   "peak_slip_m": 2.85,
+   "t50_s": 9.9,
+   "t95_s": 30.3,
+   "L80mom_km": 37.0,
+   "centroid_depth_km": 202.8,
+   "edge_pct": {
+    "top_row": 0.6,
+    "bottom_row": 0.3,
+    "first_col": 0.4,
+    "last_col": 0.3
+   },
+   "grid": "15x15 cells of 11.34 km"
+  },
+  "PB_NP2": {
+   "objective": 0.125515029,
+   "strike": 18.8,
+   "dip": 55.7,
+   "Mw": 7.582,
+   "peak_slip_m": 3.01,
+   "t50_s": 9.4,
+   "t95_s": 21.0,
+   "L80mom_km": 38.0,
+   "centroid_depth_km": 203.7,
+   "edge_pct": {
+    "top_row": 0.4,
+    "bottom_row": 0.2,
+    "first_col": 0.3,
+    "last_col": 0.3
+   },
+   "grid": "15x15 cells of 11.34 km"
+  },
+  "PB6_NP1": {
+   "objective": 0.12552233,
+   "strike": 268.9,
+   "dip": 63.4,
+   "Mw": 7.582,
+   "peak_slip_m": 2.64,
+   "t50_s": 9.9,
+   "t95_s": 28.5,
+   "L80mom_km": 43.0,
+   "centroid_depth_km": 202.2,
+   "edge_pct": {
+    "top_row": 0.6,
+    "bottom_row": 0.3,
+    "first_col": 0.4,
+    "last_col": 0.3
+   },
+   "grid": "15x15 cells of 11.34 km"
+  },
+  "PB6_NP2": {
+   "objective": 0.120917477,
+   "strike": 18.8,
+   "dip": 55.7,
+   "Mw": 7.583,
+   "peak_slip_m": 2.68,
+   "t50_s": 9.2,
+   "t95_s": 19.4,
+   "L80mom_km": 41.0,
+   "centroid_depth_km": 204.4,
+   "edge_pct": {
+    "top_row": 0.3,
+    "bottom_row": 0.4,
+    "first_col": 0.5,
+    "last_col": 0.3
+   },
+   "grid": "15x15 cells of 11.34 km"
+  },
+  "RG_NP1": {
+   "objective": 0.124738388,
+   "strike": 250.0,
+   "dip": 52.1,
+   "Mw": 7.582,
+   "peak_slip_m": 3.24,
+   "t50_s": 8.9,
+   "t95_s": 18.5,
+   "L80mom_km": 35.0,
+   "centroid_depth_km": 206.2,
+   "edge_pct": {
+    "top_row": 0.2,
+    "bottom_row": 0.3,
+    "first_col": 0.1,
+    "last_col": 0.3
+   },
+   "grid": "15x15 cells of 11.34 km"
+  },
+  "RG_NP2": {
+   "objective": 0.124268338,
+   "strike": 11.9,
+   "dip": 55.8,
+   "Mw": 7.583,
+   "peak_slip_m": 3.06,
+   "t50_s": 9.4,
+   "t95_s": 19.3,
+   "L80mom_km": 37.0,
+   "centroid_depth_km": 203.1,
+   "edge_pct": {
+    "top_row": 0.3,
+    "bottom_row": 0.2,
+    "first_col": 0.4,
+    "last_col": 0.3
+   },
+   "grid": "15x15 cells of 11.34 km"
+  }
+ },
+ "pairs": {
+  "ZR_3125": {
+   "R1_pct": 5.38,
+   "lower": "NP2 19/56"
+  },
+  "ZR_60": {
+   "R1_pct": 3.81,
+   "lower": "NP2"
+  },
+  "GCMT_3125": {
+   "R1_pct": 0.38,
+   "lower": "12/56"
+  },
+  "GCMT_old_GF": {
+   "R1_pct": 2.46
+  },
+  "GCMT_vs_ZR_pct": {
+   "EW": -5.7,
+   "NNE": -1.0
+  }
+ }
+}

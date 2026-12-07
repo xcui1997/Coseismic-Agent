@@ -1,0 +1,137 @@
+{
+ "schema": "b1_joint.v1",
+ "generated": "2026-12-07",
+ "event": "us6000r2xq",
+ "no_new_inversion": true,
+ "rule": "BRIEF_B1RESULTS.md ADDENDUM: T_main = first time after the moment-rate peak below 10 % of peak for >= 5 s; T_bp = same with 20 % of BP peak power, PSF-passing arrays only, frames up to the depth-phase cutoff; BP time = window centre after P (approximate source time).",
+ "ff": {
+  "run": "<project>/handoff/codex_event_campaign_20261205/runs/us6000r2xq_claude/zr_20261205/us6000r2xq/ff/runs_consumer_v2/NP2/B_seed-7",
+  "label": "A: published ZR NP2 12/68 (3.125 km/s, pre-v0.5 FM)",
+  "T_main_s": 49.1,
+  "peak_rate_time_s": 12.0,
+  "t90_s": 41.3,
+  "t95_s": 44.7,
+  "Mw": 7.541,
+  "peak_slip_m": 5.51,
+  "L80_km": 80.7,
+  "hypocentre": [
+   -60.3312,
+   -61.9417
+  ],
+  "peak_slip_cell": [
+   -60.3312,
+   -61.9417
+  ],
+  "centroid": [
+   -60.2913,
+   -61.8912
+  ],
+  "strike": 10.6,
+  "dip": 55.3,
+  "centroid_from_hypocentre": {
+   "km": 5.2,
+   "az": 32
+  },
+  "peak_slip_from_hypocentre": {
+   "km": 0.0,
+   "az": 0
+  }
+ },
+ "bp": {
+  "SA": {
+   "array": "SA",
+   "psf_pass": true,
+   "role": "spatial + timing (PSF pass, no noise run); no BP duration (pP inside every window)",
+   "n_frames": 86,
+   "power_column": "statistic",
+   "T_bp_20pct_s": 26.0,
+   "T_bp_truncated_at_s": null,
+   "frames_before_T_ref": 45,
+   "max_dist_km": 197.7,
+   "p90_dist_km": 156.6,
+   "power_weighted_mean": {
+    "lat": -60.3504,
+    "lon": -61.8802,
+    "km": 4.0,
+    "az": 122
+   },
+   "offset_to_peak_slip_km": 4.0,
+   "offset_to_ff_centroid_km": 6.6
+  },
+  "AU": {
+   "array": "AU",
+   "psf_pass": false,
+   "role": "spatial/timing support only (PSF unresolved)",
+   "n_frames": 89,
+   "power_column": "statistic",
+   "T_bp_20pct_s": null,
+   "T_bp_truncated_at_s": 90.0,
+   "frames_before_T_ref": 46,
+   "max_dist_km": 32.3,
+   "p90_dist_km": 21.9,
+   "power_weighted_mean": {
+    "lat": -60.4225,
+    "lon": -61.9586,
+    "km": 10.2,
+    "az": 185
+   },
+   "offset_to_peak_slip_km": 10.2,
+   "offset_to_ff_centroid_km": 15.1
+  },
+  "NA": {
+   "array": "NA",
+   "psf_pass": false,
+   "role": "spatial/timing support only (PSF unresolved, no noise run)",
+   "n_frames": 85,
+   "power_column": "statistic",
+   "T_bp_20pct_s": 29.0,
+   "T_bp_truncated_at_s": null,
+   "frames_before_T_ref": 45,
+   "max_dist_km": 20.8,
+   "p90_dist_km": 15.0,
+   "power_weighted_mean": {
+    "lat": -60.3082,
+    "lon": -61.9143,
+    "km": 3.0,
+    "az": 31
+   },
+   "offset_to_peak_slip_km": 3.0,
+   "offset_to_ff_centroid_km": 2.3
+  }
+ },
+ "bp_depth_phase_cutoff_s": null,
+ "combined": {
+  "case": "ff_plus_bp_check",
+  "duration_s": 49.1,
+  "range_s": [
+   44.7,
+   49.1
+  ],
+  "T_main_s": 49.1,
+  "t95_over_T_main": 0.91,
+  "confidence": "low",
+  "bp_check": "BP suggests shorter by ~20 s: SA (PSF pass, no noise run; pP inside every window) drops below 20 % at 26 s and NA at 29 s vs T_main 49.1 s (AU stays above 20 % to 90 s, PSF-unresolved); spatially the power-weighted SA/NA peaks before T_main lie 3-4 km from the hypocentre and 2-7 km from the FF centroid (5 km NNE), AU 10 km S; scattered weak SA peaks reach ~200 km",
+  "bp_T_by_array_timing_support": {
+   "SA": [
+    26.0,
+    true
+   ],
+   "AU": [
+    null,
+    false
+   ],
+   "NA": [
+    29.0,
+    false
+   ]
+  }
+ },
+ "extra": {
+  "existing_integrated_product": "A automatic-integrated slot (automatic_integrated_zr.png): descriptive; FF peak ~12 s, strongest SA/NA power 7-21 s within ~16 km"
+ },
+ "source_files": [
+  "<project>/handoff/event_review_magnitude_20261203/29_us6000r2xq/public/data/bp-frames-guarded.csv",
+  "<project>/handoff/event_review_magnitude_20261203/29_us6000r2xq/public/data/bp-guards.json",
+  "<project>/handoff/codex_event_campaign_20261205/runs/us6000r2xq_claude/zr_20261205/us6000r2xq/ff/runs_consumer_v2/NP2/B_seed-7"
+ ]
+}

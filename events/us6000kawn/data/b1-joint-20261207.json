@@ -1,0 +1,99 @@
+{
+ "schema": "b1_joint.v1",
+ "event_id": "us6000kawn",
+ "generated": "2026-12-07",
+ "no_new_inversion": true,
+ "source_runs": [
+  "<project>/handoff/codex_event_campaign_20261205/runs/us6000kawn_claude/recheck_20261206/runs/PB_NP2",
+  "<project>/handoff/event_review_magnitude_20261203/19_us6000kawn/public/data/bp-guard-frames-au.csv",
+  "<project>/handoff/event_review_magnitude_20261203/19_us6000kawn/public/data/bp-guard-frames-na.csv",
+  "<project>/handoff/event_review_magnitude_20261203/19_us6000kawn/public/data/bp-guard-frames-ak.csv",
+  "<project>/handoff/event_review_magnitude_20261203/19_us6000kawn/public/data/bp-guards.json"
+ ],
+ "rule": "BRIEF_B1RESULTS addendum: T_main = first time after the peak when the A moment rate < 10% of peak for >= 5 s; T_bp = first time after peak BP power when power < 20% of peak for >= 5 s (frames <= W79 cutoff); BP power = per-frame beam peak over pre-P noise; times = BP window centres (W19).",
+ "ff": {
+  "T_main_s": 18.4,
+  "t90_s": 16.7,
+  "t95_s": 21.0,
+  "peak_rate_time_s": 7.2
+ },
+ "bp_cutoff_W79_s": 43.0,
+ "bp": {
+  "AU": {
+   "T_bp_s": 17.7,
+   "reaches_cutoff": false
+  },
+  "NA": {
+   "T_bp_s": 20.1,
+   "reaches_cutoff": false
+  },
+  "AK": {
+   "T_bp_s": 14.9,
+   "reaches_cutoff": false
+  }
+ },
+ "psf_pass_arrays": [],
+ "case": "BP unusable for duration (no PSF-passing array) -> duration = T_main, range T_main-t95, checked against BP",
+ "duration_s": 18.4,
+ "range_s": [
+  18.4,
+  21.0
+ ],
+ "confidence": "medium",
+ "spatial": {
+  "arrays": {
+   "AU": {
+    "psf": false,
+    "n_frames": 18,
+    "mean_lat": -15.601,
+    "mean_lon": -174.453,
+    "mean_from_epicentre_km": 5.0,
+    "mean_azimuth_deg": 54.0,
+    "max_from_epicentre_km": 46.0,
+    "last_frame_from_epicentre_km": 39.0,
+    "last_frame_azimuth_deg": 172.0,
+    "offset_to_peak_slip_km": 9.0,
+    "offset_to_slip_centroid_km": 7.0
+   },
+   "NA": {
+    "psf": false,
+    "n_frames": 18,
+    "mean_lat": -15.58,
+    "mean_lon": -174.476,
+    "mean_from_epicentre_km": 6.0,
+    "mean_azimuth_deg": 18.0,
+    "max_from_epicentre_km": 30.0,
+    "last_frame_from_epicentre_km": 28.0,
+    "last_frame_azimuth_deg": 11.0,
+    "offset_to_peak_slip_km": 8.0,
+    "offset_to_slip_centroid_km": 6.0
+   },
+   "AK": {
+    "psf": false,
+    "n_frames": 18,
+    "mean_lat": -15.619,
+    "mean_lon": -174.464,
+    "mean_from_epicentre_km": 3.0,
+    "mean_azimuth_deg": 72.0,
+    "max_from_epicentre_km": 27.0,
+    "last_frame_from_epicentre_km": 21.0,
+    "last_frame_azimuth_deg": 90.0,
+    "offset_to_peak_slip_km": 8.0,
+    "offset_to_slip_centroid_km": 5.0
+   }
+  },
+  "slip_centroid": {
+   "lat": -15.621,
+   "lon": -174.512,
+   "from_epicentre_km": 2.0,
+   "azimuth_deg": 290.0
+  },
+  "peak_slip": {
+   "lat": -15.613,
+   "lon": -174.539,
+   "from_epicentre_km": 5.0,
+   "azimuth_deg": 289.0
+  }
+ },
+ "L80_km": 38.0
+}

@@ -1,0 +1,61 @@
+{
+ "schema": "b1_joint.v1",
+ "generated": "2026-12-07",
+ "event": "us6000f4ly",
+ "no_new_inversion": true,
+ "rule": "BRIEF_B1RESULTS.md ADDENDUM: T_main = first time after the moment-rate peak below 10 % of peak for >= 5 s; T_bp = same with 20 % of BP peak power, PSF-passing arrays only, frames up to the depth-phase cutoff; BP time = window centre after P (approximate source time).",
+ "ff": null,
+ "bp": {
+  "SA": {
+   "array": "SA",
+   "psf_pass": true,
+   "role": "spatial + timing support (PSF pass; pP at 12.7 s, W79: no BP duration)",
+   "n_frames": 379,
+   "power_column": "peak_power",
+   "T_bp_20pct_s": 275.0,
+   "T_bp_truncated_at_s": null,
+   "frames_before_T_ref": 226,
+   "max_dist_km": 286.4,
+   "p90_dist_km": 221.5,
+   "power_weighted_mean": {
+    "lat": -58.2819,
+    "lon": -24.5514,
+    "km": 84.4,
+    "az": 161
+   }
+  }
+ },
+ "bp_depth_phase_cutoff_s": null,
+ "combined": {
+  "case": "no_ff",
+  "duration_s": 230.0,
+  "range_s": [
+   200.0,
+   275.0
+  ],
+  "confidence": "low",
+  "fm_source_duration": {
+   "A_v05_duration_s": 200.0,
+   "A_v05_centroid_time_s": -60.0,
+   "A_v05_note": "centroid on the -60 s search bound, gate failed: timing not usable",
+   "two_subevent_end_s": 230.0,
+   "two_subevent_note": "sub1 centroid +90 s, duration 150 s (15-165 s); sub2 centroid +210 s, duration 40 s (190-230 s); sandbox candidate, not adopted"
+  },
+  "bp_timing_support": {
+   "T_bp_20pct_s": 275.0,
+   "strongest_frame_s": 256.0,
+   "note": "SA power falls below 20 % of its peak (256 s) for >= 5 s at 275 s; isolated frames >= 20 % until ~333 s; window centres; includes the M6.7 at +247 s; pP-contaminated, timing support only"
+  },
+  "sandbox_two_segment_FF_t95_s": 232.2
+ },
+ "extra": {
+  "existing_integrated_product": "A automatic-integrated slot (a-integrated.png): descriptive; 04 FF covers ~145-225 s only"
+ },
+ "source_files": [
+  "<project>/handoff/event_review_magnitude_20261203/25_us6000f4ly/public/data/bp-frames-gated.csv",
+  "<project>/handoff/event_review_magnitude_20261203/25_us6000f4ly/public/data/bp-guards.json",
+  "<project>/handoff/event_review_magnitude_20261203/25_us6000f4ly/public/data/fm-v05-summary.json",
+  "<project>/handoff/event_review_magnitude_20261203/25_us6000f4ly/public/data/b1-seq-two-subevent-fm.json",
+  "<project>/handoff/method_repair_20261206/sequence_restart/REPORT.md"
+ ]
+}

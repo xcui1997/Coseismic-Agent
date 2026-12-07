@@ -1,0 +1,114 @@
+{
+ "schema": "b1_joint.v1",
+ "event_id": "us6000qw60",
+ "generated": "2026-12-07",
+ "no_new_inversion": true,
+ "source_runs": [
+  "<project>/handoff/ff_rerun_v05_20261206/us6000qw60/ff_work/us6000qw60/ff/runs_consumer_v2/NP2/B_seed-7",
+  "<project>/handoff/ff_rerun_v05_20261206/us6000qw60/ff_work/us6000qw60/ff/runs_consumer_v2/NP1/B_seed-7",
+  "public/data/bp-peak-records.csv",
+  "public/data/bp-psf-guard-20261206.json"
+ ],
+ "ff_model": "A v0.5 rerun NP2 (209/39), lower objective; NP1 times given for comparison",
+ "ff_np1_times": {
+  "T_main_s": 203.0,
+  "t_peak_s": 151.7,
+  "t90_s": 178.2,
+  "t95_s": 187.9,
+  "t50_s": 124.2
+ },
+ "bp_power_proxy": "relative_response per frame, 10-s running mean, normalised per array; T_bp20 = last time >= 20 % of peak within 0-207.9 s",
+ "rule": "BRIEF_B1RESULTS ADDENDUM 2026-12-07; W79: BP duration only from frames before pP-h",
+ "existing_joint_products": {
+  "automatic_integrated": "A slot: v0.5 NP1/NP2 t95 188/193 s vs BP HF energy",
+  "rupture_end_estimate": {
+   "display_end_s": 210,
+   "method": "Equal-weight median of the two 36x10 finite-fault 99%-cumulative-moment times, rounded to nearest 5 s. A working model-based cutoff; not a calibrated BP and FF joint physical rupture-stop estimate.",
+   "models": {
+    "first_layer_t99_s": 210.2878269471,
+    "second_layer_t99_s": 210.0771150713
+   },
+   "median_t99_s": 210.18247100920001,
+   "bp_limits": "BP source clock and joint noise threshold are not independently calibrated. High-frequency proxies retain tails after this cutoff; these do not identify a physical stopping time by themselves.",
+   "model_status": "Both finite-fault candidates remain conditional HELD; boundaries and provenance are unresolved."
+  }
+ },
+ "ff": {
+  "T_main_s": 207.8,
+  "t_peak_s": 102.3,
+  "t90_s": 185.2,
+  "t95_s": 193.2,
+  "t50_s": 125.8
+ },
+ "arrays": {
+  "EU": {
+   "psf": "pass",
+   "T_bp20_s": 191.0,
+   "depth_phase_cutoff_s": 5.7,
+   "duration_usable": false,
+   "n_peaks_before_Tmain": 212
+  },
+  "AU": {
+   "psf": "pass",
+   "T_bp20_s": 200.0,
+   "depth_phase_cutoff_s": 5.5,
+   "duration_usable": false,
+   "n_peaks_before_Tmain": 184
+  },
+  "NA": {
+   "psf": "unresolved",
+   "T_bp20_s": 177.8,
+   "depth_phase_cutoff_s": 5.3,
+   "duration_usable": false,
+   "n_peaks_before_Tmain": 230
+  }
+ },
+ "spatial": {
+  "n_peaks": 626,
+  "n_peaks_psf_pass": 396,
+  "frac_within_near_km_of_slip": 0.66,
+  "frac_within_near_km_psf_pass": 0.63,
+  "near_km": 50.0,
+  "median_dist_to_slip_km": 27.0,
+  "bp_along_strike_p10_p90_km": [
+   6.0,
+   428.0
+  ],
+  "bp_extent_p10_p90_km": 422.0,
+  "bp_slope_km_s": 2.58,
+  "bp_slope_psf_pass_km_s": 2.56,
+  "bp_centroid_az_deg": 221.0,
+  "bp_centroid_dist_km": 181.0,
+  "bp_main_cluster_to_peak_slip_km": 85.0,
+  "bp_main_cluster_to_ff_centroid_km": 35.0,
+  "ff_centroid_az_deg": 213.0,
+  "ff_centroid_dist_km": 131.0,
+  "peak_slip_az_deg": 211.0,
+  "peak_slip_dist_km": 229.0,
+  "strike_used_deg": 209.3,
+  "ff_grid_along_strike_km": [
+   -271.0,
+   257.0
+  ],
+  "ff_L80_km": 250.0
+ },
+ "bp_check": {
+  "spatial_ok": true,
+  "bp_window_end_s": 207.9,
+  "T_bp20_ref_s": 195.5,
+  "ref_arrays": "PSF-pass",
+  "bp_minus_Tmain_s": -12.3,
+  "result": "consistent"
+ },
+ "combined": {
+  "case": "ff_bp_check",
+  "duration_s": 208.0,
+  "range_s": [
+   193.0,
+   208.0
+  ],
+  "confidence": "medium",
+  "t95_over_Tmain": 0.93,
+  "t95_tail_caveat": false
+ }
+}

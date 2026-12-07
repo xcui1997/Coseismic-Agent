@@ -1,0 +1,90 @@
+{
+ "schema": "b1_joint.v1",
+ "event_id": "us6000dg77",
+ "generated": "2026-12-07",
+ "no_new_inversion": true,
+ "rule": "BRIEF_B1RESULTS addendum: T_main = first time after the peak when the A moment rate stays < 10% of peak for >= 5 s; T_bp = last active frame with power >= 20% of the array peak; BP unusable for duration (PSF unresolved, pP at 3.3 s) -> duration = T_main, range over T_main/t95 and the other (tied) plane T_main, checked against BP",
+ "bp_duration_usable": false,
+ "bp_duration_reason": "NA 15587 km2 and AK 9215 km2 PSF unresolved; no BMFM frame passes basic QC; pP at 3.3 s",
+ "ff_model": "A = v0.5 FF rerun (2026-12-07), ffv05-np1-model.txt / ffv05-np2-model.txt (planes tied)",
+ "ff_timing": {
+  "V5_np1": {
+   "T_main_s": 42.5,
+   "t90_s": 59.7,
+   "t95_s": 66.2,
+   "peak_rate_time_s": 21.1
+  },
+  "V5_np2": {
+   "T_main_s": 41.9,
+   "t90_s": 60.6,
+   "t95_s": 65.2,
+   "peak_rate_time_s": 21.2
+  }
+ },
+ "bp_checks": {
+  "NA active frames": {
+   "psf": "unresolved",
+   "n_quality": 136,
+   "n_before_T_main": 78,
+   "usable": true,
+   "T_bp_s": 64.4,
+   "frac_power_after_T_main": 0.21,
+   "frac_peaks_near_slip": 1.0,
+   "median_dist_to_slip_km": 9.0,
+   "bp_extent_km": 52.0,
+   "bp_cluster_to_peak_slip_km": 36.0,
+   "bp_cluster_to_slip_centroid_km": 16.0,
+   "bp_late_azimuth_deg": 298.0,
+   "bp_late_distance_km": 16.0,
+   "ff_centroid_azimuth_deg": 119.0,
+   "ff_centroid_distance_km": 7.0,
+   "peak_slip_azimuth_deg": 99.0,
+   "peak_slip_distance_km": 28.0
+  },
+  "AK active frames": {
+   "psf": "unresolved",
+   "n_quality": 95,
+   "n_before_T_main": 74,
+   "usable": true,
+   "T_bp_s": 50.1,
+   "frac_power_after_T_main": 0.14,
+   "frac_peaks_near_slip": 0.86,
+   "median_dist_to_slip_km": 13.0,
+   "bp_extent_km": 60.0,
+   "bp_cluster_to_peak_slip_km": 21.0,
+   "bp_cluster_to_slip_centroid_km": 18.0,
+   "bp_late_azimuth_deg": 47.0,
+   "bp_late_distance_km": 24.0,
+   "ff_centroid_azimuth_deg": 119.0,
+   "ff_centroid_distance_km": 7.0,
+   "peak_slip_azimuth_deg": 99.0,
+   "peak_slip_distance_km": 28.0
+  }
+ },
+ "pP_minus_P_s": 3.3,
+ "combined": {
+  "case": "FF + BP check (BP unusable for duration)",
+  "duration_s": 42.5,
+  "range_s": [
+   41.9,
+   66.2
+  ],
+  "confidence": "low",
+  "timing_check": [
+   "BP suggests longer by 22 s",
+   "consistent"
+  ],
+  "spatial_ok": [
+   true,
+   true
+  ],
+  "tail_caveat": true,
+  "note": "No PSF-pass array and no BMFM frame passing basic QC; NA/AK active frames used as labelled diagnostic support only."
+ },
+ "source_runs": [
+  "<project>/handoff/event_review_magnitude_20261203/11_us6000dg77/public/data/ffv05-np1-model.txt",
+  "<project>/handoff/event_review_magnitude_20261203/11_us6000dg77/public/data/ffv05-np2-model.txt",
+  "<project>/handoff/event_review_magnitude_20261203/11_us6000dg77/public/data/bp-balanced-peaks.csv",
+  "<project>/handoff/event_review_magnitude_20261203/11_us6000dg77/public/data/bp-w37-psf-guard.json"
+ ]
+}

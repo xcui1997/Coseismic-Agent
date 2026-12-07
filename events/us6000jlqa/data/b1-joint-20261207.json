@@ -1,0 +1,90 @@
+{
+ "schema": "b1_joint.v1",
+ "generated": "2026-12-07",
+ "event": "us6000jlqa",
+ "no_new_inversion": true,
+ "rule": "BRIEF_B1RESULTS.md ADDENDUM: T_main = first time after the moment-rate peak below 10 % of peak for >= 5 s; T_bp = same with 20 % of BP peak power, PSF-passing arrays only, frames up to the depth-phase cutoff; BP time = window centre after P (approximate source time).",
+ "ff": {
+  "run": "<project>/handoff/ff_rerun_v05_20261206/us6000jlqa/ff_ws/us6000jlqa/ff/runs_consumer_v2/NP1/B_seed-7",
+  "label": "A: v0.5 FF rerun NP1 269/53 (3.125 km/s)",
+  "T_main_s": 53.2,
+  "peak_rate_time_s": 7.4,
+  "t90_s": 43.4,
+  "t95_s": 49.5,
+  "Mw": 7.692,
+  "peak_slip_m": 20.04,
+  "L80_km": 99.8,
+  "hypocentre": [
+   38.0033,
+   37.2163
+  ],
+  "peak_slip_cell": [
+   38.0033,
+   37.2163
+  ],
+  "centroid": [
+   38.03,
+   37.1164
+  ],
+  "strike": 269.1,
+  "dip": 53.4,
+  "centroid_from_hypocentre": {
+   "km": 9.2,
+   "az": 289
+  },
+  "peak_slip_from_hypocentre": {
+   "km": 0.0,
+   "az": 0
+  }
+ },
+ "bp": {
+  "NA": {
+   "array": "NA",
+   "psf_pass": false,
+   "role": "spatial/timing support only (PSF unresolved)",
+   "n_frames": 85,
+   "power_column": "noise_ratio",
+   "T_bp_20pct_s": 73.5,
+   "T_bp_truncated_at_s": null,
+   "frames_before_T_ref": 47,
+   "max_dist_km": 139.0,
+   "p90_dist_km": 110.3,
+   "power_weighted_mean": {
+    "lat": 38.0288,
+    "lon": 36.9585,
+    "km": 22.8,
+    "az": 277
+   },
+   "offset_to_peak_slip_km": 22.8,
+   "offset_to_ff_centroid_km": 13.8
+  }
+ },
+ "bp_depth_phase_cutoff_s": null,
+ "combined": {
+  "case": "ff_plus_bp_check",
+  "duration_s": 53.2,
+  "range_s": [
+   49.5,
+   53.2
+  ],
+  "T_main_s": 53.2,
+  "t95_over_T_main": 0.93,
+  "confidence": "low",
+  "bp_check": "BP suggests longer by ~20 s: the NA power (PSF-unresolved, timing support only; pP at 2.3 s inside every window) stays above 20 % until 73.5 s vs T_main 53.2 s; spatially NA peaks before T_main cluster 23 km W of the hypocentre (14 km from the FF centroid, which is 9 km WNW) and reach 110 km (p90) to 139 km W vs FF L80 100 km: same westward direction",
+  "bp_T_by_array_timing_support": {
+   "NA": [
+    73.5,
+    false
+   ]
+  }
+ },
+ "extra": {
+  "existing_integrated_product": "A automatic-integrated slot (automatic_integrated_zr.png): descriptive, no common stop imposed",
+  "AK": "no same-operator noise run; not used"
+ },
+ "source_files": [
+  "<project>/handoff/event_review_magnitude_20261203/27_us6000jlqa/public/data/bp-frames-guarded-na.csv",
+  "<project>/handoff/event_review_magnitude_20261203/27_us6000jlqa/public/data/bp-guards.json",
+  "<project>/handoff/ff_rerun_v05_20261206/us6000jlqa/ff_ws/us6000jlqa/ff/runs_consumer_v2/NP1/B_seed-7"
+ ]
+}

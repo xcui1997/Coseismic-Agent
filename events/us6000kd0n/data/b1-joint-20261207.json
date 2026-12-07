@@ -1,0 +1,112 @@
+{
+ "schema": "b1_joint.v1",
+ "event_id": "us6000kd0n",
+ "generated": "2026-12-07",
+ "no_new_inversion": true,
+ "rule": "BRIEF_B1RESULTS addendum: T_main = first time after the peak when the A moment rate stays < 10% of peak for >= 5 s; T_bp = last quality frame with power >= 20% of the array peak; BP unusable for duration (no PSF-pass array, all frames after pP) -> duration = T_main, range over T_main/t95 and the other (open) plane T_main, checked against BP",
+ "bp_duration_usable": false,
+ "bp_duration_reason": "AU 1250 km2 PSF borderline (sidelobe 0.46), NA/AK unresolved; every frame follows pP (5.6-6.0 s after P)",
+ "ff_model": "A = published 2026-12-05 FF (pre-v0.5 FM, 3.125 km/s), ffzr-np1-model.txt / ffzr-np2-model.txt",
+ "ff_timing": {
+  "A_np1": {
+   "T_main_s": 61.9,
+   "t90_s": 55.7,
+   "t95_s": 60.7,
+   "peak_rate_time_s": 12.2
+  },
+  "A_np2": {
+   "T_main_s": 70.2,
+   "t90_s": 58.4,
+   "t95_s": 62.7,
+   "peak_rate_time_s": 12.5
+  }
+ },
+ "bp_checks": {
+  "AU balanced (basic QC)": {
+   "psf": "borderline",
+   "n_quality": 24,
+   "n_before_T_main": 24,
+   "usable": true,
+   "T_bp_s": 36.0,
+   "frac_power_after_T_main": 0.0,
+   "frac_peaks_near_slip": 0.96,
+   "median_dist_to_slip_km": 3.0,
+   "bp_extent_km": 120.0,
+   "bp_cluster_to_peak_slip_km": 13.0,
+   "bp_cluster_to_slip_centroid_km": 6.0,
+   "bp_late_azimuth_deg": 237.0,
+   "bp_late_distance_km": 30.0,
+   "ff_centroid_azimuth_deg": 94.0,
+   "ff_centroid_distance_km": 15.0,
+   "peak_slip_azimuth_deg": 339.0,
+   "peak_slip_distance_km": 4.0
+  },
+  "NA 12-02 above noise": {
+   "psf": "unresolved",
+   "n_quality": 355,
+   "n_before_T_main": 57,
+   "usable": true,
+   "T_bp_s": 40.6,
+   "frac_power_after_T_main": 0.05,
+   "frac_peaks_near_slip": 0.74,
+   "median_dist_to_slip_km": 9.0,
+   "bp_extent_km": 182.0,
+   "bp_cluster_to_peak_slip_km": 17.0,
+   "bp_cluster_to_slip_centroid_km": 13.0,
+   "bp_late_azimuth_deg": 36.0,
+   "bp_late_distance_km": 23.0,
+   "ff_centroid_azimuth_deg": 94.0,
+   "ff_centroid_distance_km": 15.0,
+   "peak_slip_azimuth_deg": 339.0,
+   "peak_slip_distance_km": 4.0
+  },
+  "AK 12-02 above noise": {
+   "psf": "unresolved",
+   "n_quality": 278,
+   "n_before_T_main": 59,
+   "usable": true,
+   "T_bp_s": 29.9,
+   "frac_power_after_T_main": 0.11,
+   "frac_peaks_near_slip": 0.59,
+   "median_dist_to_slip_km": 18.0,
+   "bp_extent_km": 177.0,
+   "bp_cluster_to_peak_slip_km": 23.0,
+   "bp_cluster_to_slip_centroid_km": 10.0,
+   "bp_late_azimuth_deg": 166.0,
+   "bp_late_distance_km": 55.0,
+   "ff_centroid_azimuth_deg": 94.0,
+   "ff_centroid_distance_km": 15.0,
+   "peak_slip_azimuth_deg": 339.0,
+   "peak_slip_distance_km": 4.0
+  }
+ },
+ "pP_minus_P_s": 5.6,
+ "combined": {
+  "case": "FF + BP check (BP unusable for duration)",
+  "duration_s": 61.9,
+  "range_s": [
+   60.7,
+   70.2
+  ],
+  "confidence": "low",
+  "timing_check": [
+   "BP suggests shorter by 26 s",
+   "BP suggests shorter by 21 s",
+   "BP suggests shorter by 32 s"
+  ],
+  "spatial_ok": [
+   true,
+   true,
+   true
+  ],
+  "tail_caveat": false,
+  "note": "No PSF-pass array (AU borderline, NA/AK unresolved) and every frame follows pP; BP used as timing and spatial check only."
+ },
+ "source_runs": [
+  "<project>/handoff/event_review_magnitude_20261203/12_us6000kd0n/public/data/ffzr-np1-model.txt",
+  "<project>/handoff/event_review_magnitude_20261203/12_us6000kd0n/public/data/ffzr-np2-model.txt",
+  "<project>/handoff/event_review_magnitude_20261203/12_us6000kd0n/public/data/bp-au-balanced-peaks.csv",
+  "<project>/handoff/event_review_magnitude_20261203/12_us6000kd0n/public/data/bp-all-frames.csv",
+  "<project>/handoff/event_review_magnitude_20261203/12_us6000kd0n/public/data/bp-w37-psf-guard.json"
+ ]
+}

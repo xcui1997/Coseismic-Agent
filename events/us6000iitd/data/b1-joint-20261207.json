@@ -1,0 +1,68 @@
+{
+ "schema": "b1_joint.v1",
+ "generated": "2026-12-07",
+ "no_new_inversion": true,
+ "source_runs": [
+  "<project>/handoff/event_review_magnitude_20261203/16_us6000iitd/public/data/ffv05-np2-model.txt",
+  "<project>/handoff/event_review_magnitude_20261203/16_us6000iitd/public/data/ffv05-np2_b_seed-7-moment-rate.csv",
+  "<project>/handoff/event_review_magnitude_20261203/16_us6000iitd/public/data/ffv05-np1-model.txt",
+  "<project>/handoff/event_review_magnitude_20261203/16_us6000iitd/public/data/bp-na-balanced-peaks.csv",
+  "<project>/handoff/event_review_magnitude_20261203/16_us6000iitd/public/data/bp-guards.json"
+ ],
+ "rule": "BRIEF_B1RESULTS.md ADDENDUM: T_main = first time after the peak when the FF moment rate stays < 10% of peak for >= 5 s; T_bp = same with BP power < 20% (3-frame mean), pre-pP frames only; BP unusable -> duration = T_main, range T_main-t95.",
+ "ff_A_NP2": {
+  "T_main_s": 22.1,
+  "t90_s": 55.5,
+  "t95_s": 61.8,
+  "peak_rate_time_s": 13.6
+ },
+ "ff_A_NP1": {
+  "T_main_s": 19.8,
+  "t90_s": 59.2,
+  "t95_s": 64.1,
+  "peak_rate_time_s": 10.3
+ },
+ "bp_pre_pP_end_timing_support_s": {
+  "NA": 23.0
+ },
+ "bp_pre_pP_cutoff_s": 24.0,
+ "bp_power_at_cutoff_rel": 0.19,
+ "bp_qc_frames": {
+  "NA": 17
+ },
+ "bp_qc_frames_after_cutoff": 1,
+ "combined": {
+  "T_main_s": 22.1,
+  "t90_s": 55.5,
+  "t95_s": 61.8,
+  "bp_usable_for_duration": false,
+  "bp_reason": "single NA array, PSF unresolved (4179 km2, W37); pP-P 29 s -> frames after 24 s not interpretable (W79)",
+  "case": "FF+BP check",
+  "duration_s": 22.1,
+  "range_s": [
+   22.1,
+   61.8
+  ],
+  "t95_tail_caveat": true
+ },
+ "spatial_qc_frames_pre_pP": {
+  "n_frames": 16,
+  "bp_centroid_along_km": 5.7,
+  "bp_centroid_from_epi_km": 15.4,
+  "bp_centroid_az_deg": 270.0,
+  "ff_centroid_along_km": 3.1,
+  "ff_centroid_az_deg": 25.0,
+  "ff_centroid_from_epi_km": 4.5,
+  "peak_slip_along_km": -3.8,
+  "offset_bp_centroid_to_peak_slip_km": 20.9,
+  "offset_bp_centroid_to_ff_centroid_km": 17.8,
+  "bp_extent_p10_p90_along_km": [
+   0.0,
+   12.2
+  ],
+  "bp_extent_km": 12.2,
+  "frac_bp_within_20km_of_slip_area": 1.0,
+  "migration_slope_km_per_s": 1.11,
+  "strike_used": 338.5
+ }
+}

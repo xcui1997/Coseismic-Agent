@@ -1,0 +1,98 @@
+{
+ "schema": "b1_joint.v1",
+ "event_id": "us6000jllz",
+ "generated": "2026-12-07",
+ "no_new_inversion": true,
+ "source_runs": [
+  "<project>/handoff/ff_rerun_v05_20261206/us6000jllz/ff_work/us6000jllz/ff/runs_consumer_v2/NP2/B_seed-7",
+  "<project>/handoff/ff_rerun_v05_20261206/us6000jllz/ff_work/us6000jllz/ff/runs_consumer_v2/NP1/B_seed-7",
+  "public/data/bp-all-frames.csv",
+  "public/data/bp-all-frames-ak.csv",
+  "public/data/greentele-recheck-20261206.json"
+ ],
+ "ff_model": "A v0.5 rerun NP2 (220/46), lower objective; NP1 times for comparison",
+ "ff_np1_times": {
+  "T_main_s": 91.9,
+  "t_peak_s": 51.8,
+  "t90_s": 80.3,
+  "t95_s": 87.8,
+  "t50_s": 49.8
+ },
+ "bp_power_proxy": "NA/AK positive_contrast_Erel per frame (noise-exceeding frames), 10-s running mean, normalised; T_bp20 = last time >= 20 % of peak within 0-88.4 s; both arrays PSF-unresolved: timing support and spatial description only",
+ "rule": "BRIEF_B1RESULTS ADDENDUM 2026-12-07; W79: BP duration only from frames before pP-h (cutoff -1.7 s, so none); W37 unresolved arrays never set duration",
+ "n_frames": {
+  "NA": 481,
+  "AK": 481
+ },
+ "ff": {
+  "T_main_s": 94.2,
+  "t_peak_s": 27.2,
+  "t90_s": 79.1,
+  "t95_s": 87.1,
+  "t50_s": 46.4
+ },
+ "arrays": {
+  "NA": {
+   "psf": "unresolved",
+   "T_bp20_s": 88.1,
+   "depth_phase_cutoff_s": -1.7,
+   "duration_usable": false,
+   "n_peaks_before_Tmain": 84
+  },
+  "AK": {
+   "psf": "unresolved",
+   "T_bp20_s": 79.7,
+   "depth_phase_cutoff_s": -1.7,
+   "duration_usable": false,
+   "n_peaks_before_Tmain": 87
+  }
+ },
+ "spatial": {
+  "n_peaks": 171,
+  "n_peaks_psf_pass": 0,
+  "frac_within_near_km_of_slip": 0.91,
+  "frac_within_near_km_psf_pass": null,
+  "near_km": 50.0,
+  "median_dist_to_slip_km": 9.0,
+  "bp_along_strike_p10_p90_km": [
+   -124.0,
+   97.0
+  ],
+  "bp_extent_p10_p90_km": 221.0,
+  "bp_slope_km_s": 1.08,
+  "bp_slope_psf_pass_km_s": null,
+  "bp_centroid_az_deg": 35.0,
+  "bp_centroid_dist_km": 39.0,
+  "bp_main_cluster_to_peak_slip_km": 8.0,
+  "bp_main_cluster_to_ff_centroid_km": 53.0,
+  "ff_centroid_az_deg": 24.0,
+  "ff_centroid_dist_km": 8.0,
+  "peak_slip_az_deg": 44.0,
+  "peak_slip_dist_km": 54.0,
+  "strike_used_deg": 220.0,
+  "ff_grid_along_strike_km": [
+   -108.0,
+   104.0
+  ],
+  "ff_L80_km": 180.0
+ },
+ "bp_check": {
+  "spatial_ok": true,
+  "bp_window_end_s": 88.4,
+  "T_bp20_ref_s": 83.9,
+  "ref_arrays": "all (PSF-unresolved, timing support only)",
+  "bp_minus_Tmain_s": -10.3,
+  "result": "open_window"
+ },
+ "combined": {
+  "case": "ff_bp_check",
+  "duration_s": 94.0,
+  "range_s": [
+   87.0,
+   94.0
+  ],
+  "confidence": "low",
+  "t95_over_Tmain": 0.92,
+  "t95_tail_caveat": false
+ }
+}

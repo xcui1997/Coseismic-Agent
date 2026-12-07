@@ -1,0 +1,119 @@
+{
+ "schema": "b1_joint.v1",
+ "generated": "2026-12-07",
+ "no_new_inversion": true,
+ "source_runs": [
+  "<project>/handoff/event_review_magnitude_20261203/35_us6000pi9w/public/data/ffv05-np1-model.txt",
+  "<project>/handoff/event_review_magnitude_20261203/35_us6000pi9w/public/data/ffv05-zr_np1_b_seed-7-moment-rate.csv",
+  "<project>/handoff/event_review_magnitude_20261203/35_us6000pi9w/public/data/bp-frames-eu.csv",
+  "<project>/handoff/event_review_magnitude_20261203/35_us6000pi9w/public/data/bp-frames-au.csv",
+  "<project>/handoff/event_review_magnitude_20261203/35_us6000pi9w/public/data/bp-frames-ak.csv",
+  "<project>/handoff/event_review_magnitude_20261203/35_us6000pi9w/public/data/bp-guards.json"
+ ],
+ "rule": "BRIEF_B1RESULTS addendum: T_main = first time after the moment-rate peak with rate < 10% of peak for >= 5 s; T_bp = first time after the BP power peak with power < 20% of peak for >= 5 s (PSF-pass arrays; others support only); W79: windows containing pP/sP cannot extend a duration. BP power = per-frame peak statistic of the saved frame tables, normalised to its 0-120 s maximum (time = window centre after P, ~ time after origin).",
+ "case": "FF+BP check (BP unusable for duration: pP-P 3.2 s inside every window, W79)",
+ "ff_A": {
+  "T_main_s": 50.0,
+  "t_peak_s": 13.3,
+  "t90_s": 39.9,
+  "t95_s": 44.7
+ },
+ "ff_model": "A FF rerun on FM v0.5, NP1 161/33 (W-dip, lower objective, R1 3.35%); FM shallow-indeterminate",
+ "bp_end_s": {
+  "EU": {
+   "T_end_s": 32.0,
+   "t_peak_s": 5.0
+  },
+  "AU": {
+   "T_end_s": 43.0,
+   "t_peak_s": 6.0
+  },
+  "AK": {
+   "T_end_s": 26.0,
+   "t_peak_s": 11.0
+  }
+ },
+ "T_bp_s_support": 37.5,
+ "pP_minus_P_s": 3.2,
+ "bp_vs_Tmain_s": -12.5,
+ "duration_s": 50.0,
+ "range_s": [
+  44.7,
+  50.0
+ ],
+ "spatial": {
+  "ff_centroid": {
+   "lat": 28.615,
+   "lon": 87.374,
+   "dist_km": 1.4,
+   "az_deg": 343.0
+  },
+  "ff_peak_slip": {
+   "lat": 28.623,
+   "lon": 87.4
+  },
+  "arrays": {
+   "EU": {
+    "psf_pass": true,
+    "label": "PSF pass",
+    "n_frames": 27,
+    "along_min_km": -28.4,
+    "along_max_km": 3.2,
+    "extent_along_km": 31.6,
+    "max_dist_km": 34.8,
+    "centroid": {
+     "lat": 28.725,
+     "lon": 87.445,
+     "dist_km": 15.0,
+     "az_deg": 26.0
+    },
+    "offset_to_peak_slip_km": 12.1,
+    "offset_to_ff_centroid_km": 14.0,
+    "bp_centroid_updip_of_ff_centroid_km": 10.5,
+    "frac_on_slip_area": 1.0,
+    "median_dist_to_slip_area_km": 2.5
+   },
+   "AU": {
+    "psf_pass": true,
+    "label": "PSF pass",
+    "n_frames": 34,
+    "along_min_km": -53.6,
+    "along_max_km": -0.0,
+    "extent_along_km": 53.6,
+    "max_dist_km": 77.2,
+    "centroid": {
+     "lat": 28.751,
+     "lon": 87.432,
+     "dist_km": 17.2,
+     "az_deg": 18.0
+    },
+    "offset_to_peak_slip_km": 14.5,
+    "offset_to_ff_centroid_km": 16.1,
+    "bp_centroid_updip_of_ff_centroid_km": 10.3,
+    "frac_on_slip_area": 0.91,
+    "median_dist_to_slip_area_km": 2.5
+   },
+   "AK": {
+    "psf_pass": false,
+    "label": "PSF unresolved, support only",
+    "n_frames": 21,
+    "along_min_km": -17.9,
+    "along_max_km": -0.0,
+    "extent_along_km": 17.9,
+    "max_dist_km": 36.8,
+    "centroid": {
+     "lat": 28.7,
+     "lon": 87.462,
+     "dist_km": 13.5,
+     "az_deg": 37.0
+    },
+    "offset_to_peak_slip_km": 10.4,
+    "offset_to_ff_centroid_km": 12.7,
+    "bp_centroid_updip_of_ff_centroid_km": 11.2,
+    "frac_on_slip_area": 0.86,
+    "median_dist_to_slip_area_km": 2.5
+   }
+  }
+ },
+ "existing_joint_product": "A automatic-integrated slot: FF main pulse (~5-20 s) coincides with BP peaks moving from the epicentre to ~33 km north; frames after ~32 s two-peaked, not interpreted"
+}

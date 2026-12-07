@@ -1,0 +1,139 @@
+{
+ "schema": "b1_joint.v1",
+ "generated": "2026-12-07",
+ "event": "us7000fxq2",
+ "no_new_inversion": true,
+ "rule": "BRIEF_B1RESULTS.md ADDENDUM: T_main = first time after the moment-rate peak below 10 % of peak for >= 5 s; T_bp = same with 20 % of BP peak power, PSF-passing arrays only, frames up to the depth-phase cutoff; BP time = window centre after P (approximate source time).",
+ "ff": {
+  "run": "<project>/handoff/codex_event_campaign_20261205/runs/us7000fxq2_claude/zr_20261205/us7000fxq2/ff/runs_consumer_v2/NP1/B_seed-7",
+  "label": "A: published ZR NP1 156/54 (3.125 km/s, pre-v0.5 FM)",
+  "T_main_s": 23.7,
+  "peak_rate_time_s": 14.5,
+  "t90_s": 59.4,
+  "t95_s": 67.8,
+  "Mw": 7.521,
+  "peak_slip_m": 1.58,
+  "L80_km": 99.0,
+  "hypocentre": [
+   -4.4312,
+   -76.8114
+  ],
+  "peak_slip_cell": [
+   -4.5187,
+   -76.7723
+  ],
+  "centroid": [
+   -4.4926,
+   -76.7742
+  ],
+  "strike": 156.0,
+  "dip": 53.9,
+  "centroid_from_hypocentre": {
+   "km": 8.0,
+   "az": 149
+  },
+  "peak_slip_from_hypocentre": {
+   "km": 10.7,
+   "az": 156
+  }
+ },
+ "bp": {
+  "EU": {
+   "array": "EU",
+   "psf_pass": false,
+   "role": "spatial/timing support only (PSF unresolved)",
+   "n_frames": 86,
+   "power_column": "noise_ratio",
+   "T_bp_20pct_s": null,
+   "T_bp_truncated_at_s": 24.2,
+   "frames_before_T_ref": 19,
+   "max_dist_km": 49.6,
+   "p90_dist_km": 49.6,
+   "power_weighted_mean": {
+    "lat": -4.6885,
+    "lon": -76.7605,
+    "km": 29.2,
+    "az": 169
+   },
+   "offset_to_peak_slip_km": 18.9,
+   "offset_to_ff_centroid_km": 21.8
+  },
+  "NA": {
+   "array": "NA",
+   "psf_pass": false,
+   "role": "spatial/timing support only (PSF unresolved)",
+   "n_frames": 86,
+   "power_column": "noise_ratio",
+   "T_bp_20pct_s": null,
+   "T_bp_truncated_at_s": 24.2,
+   "frames_before_T_ref": 19,
+   "max_dist_km": 43.3,
+   "p90_dist_km": 43.3,
+   "power_weighted_mean": {
+    "lat": -4.5817,
+    "lon": -76.7457,
+    "km": 18.3,
+    "az": 156
+   },
+   "offset_to_peak_slip_km": 7.6,
+   "offset_to_ff_centroid_km": 10.4
+  },
+  "AK": {
+   "array": "AK",
+   "psf_pass": false,
+   "role": "spatial/timing support only (PSF unresolved)",
+   "n_frames": 86,
+   "power_column": "noise_ratio",
+   "T_bp_20pct_s": null,
+   "T_bp_truncated_at_s": 24.2,
+   "frames_before_T_ref": 19,
+   "max_dist_km": 43.3,
+   "p90_dist_km": 39.8,
+   "power_weighted_mean": {
+    "lat": -4.6184,
+    "lon": -76.7481,
+    "km": 22.0,
+    "az": 161
+   },
+   "offset_to_peak_slip_km": 11.4,
+   "offset_to_ff_centroid_km": 14.3
+  }
+ },
+ "bp_depth_phase_cutoff_s": 24.2,
+ "combined": {
+  "case": "ff_plus_bp_check",
+  "duration_s": 23.7,
+  "range_s": [
+   23.7,
+   67.8
+  ],
+  "T_main_s": 23.7,
+  "t95_over_T_main": 2.86,
+  "confidence": "medium",
+  "bp_check": "consistent in time: all three BP arrays (PSF-unresolved, timing support only) keep power above 20 % of their peak up to the pP cutoff (24.2 s), i.e. through T_main 23.7 s, so BP neither shortens nor extends it; spatially the power-weighted BP peaks before T_main lie 18-29 km SSE of the hypocentre, 8-22 km from the FF slip peak/centroid (BP max 43-50 km vs FF centroid 8 km): same direction, BP extent about 2-3x larger",
+  "bp_T_by_array_timing_support": {
+   "EU": [
+    null,
+    false
+   ],
+   "NA": [
+    null,
+    false
+   ],
+   "AK": [
+    null,
+    false
+   ]
+  }
+ },
+ "extra": {
+  "existing_integrated_product": "A automatic-integrated slot (automatic_integrated_zr.png): descriptive; FF main pulse end ~22-25 s, BP drift 40-57 km SSE before pP"
+ },
+ "source_files": [
+  "<project>/handoff/event_review_magnitude_20261203/26_us7000fxq2/public/data/bp-eu-w40-frames.csv",
+  "<project>/handoff/event_review_magnitude_20261203/26_us7000fxq2/public/data/bp-na-w40-frames.csv",
+  "<project>/handoff/event_review_magnitude_20261203/26_us7000fxq2/public/data/bp-ak-w40-frames.csv",
+  "<project>/handoff/event_review_magnitude_20261203/26_us7000fxq2/public/data/bp-guards.json",
+  "<project>/handoff/codex_event_campaign_20261205/runs/us7000fxq2_claude/zr_20261205/us7000fxq2/ff/runs_consumer_v2/NP1/B_seed-7"
+ ]
+}

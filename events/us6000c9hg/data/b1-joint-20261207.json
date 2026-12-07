@@ -1,0 +1,71 @@
+{
+ "schema": "b1_joint.v1",
+ "generated": "2026-12-07",
+ "no_new_inversion": true,
+ "source_runs": [
+  "<project>/handoff/event_review_magnitude_20261203/15_us6000c9hg/public/data/ffv05-np2-model.txt",
+  "<project>/handoff/event_review_magnitude_20261203/15_us6000c9hg/public/data/ffv05-np2_b_seed-7-moment-rate.csv",
+  "<project>/handoff/event_review_magnitude_20261203/15_us6000c9hg/public/data/ffv05-np1-model.txt",
+  "<project>/handoff/event_review_magnitude_20261203/15_us6000c9hg/public/data/bp-balanced-peaks.csv",
+  "<project>/handoff/event_review_magnitude_20261203/15_us6000c9hg/public/data/bp-w37-psf-guard.json"
+ ],
+ "rule": "BRIEF_B1RESULTS.md ADDENDUM: T_main = first time after the peak when the FF moment rate stays < 10% of peak for >= 5 s; T_bp = same with BP power < 20% (3-frame mean); BP unusable -> duration = T_main, range T_main-t95.",
+ "ff_A_NP2": {
+  "T_main_s": 38.8,
+  "t90_s": 46.5,
+  "t95_s": 53.9,
+  "peak_rate_time_s": 23.8
+ },
+ "ff_A_NP1": {
+  "T_main_s": 34.6,
+  "t90_s": 46.9,
+  "t95_s": 56.4,
+  "peak_rate_time_s": 24.4
+ },
+ "bp_array_end_timing_support_s": {
+  "EU": 45.7,
+  "NA": 45.7
+ },
+ "bp_qc_frames": {
+  "EU": 40,
+  "NA": 22
+ },
+ "combined": {
+  "T_main_s": 38.8,
+  "t90_s": 46.5,
+  "t95_s": 53.9,
+  "bp_usable_for_duration": false,
+  "bp_reason": "PSF passes (EU, NA) but pP at 8.5 s (W79 branch c): no interpretable pre-pP frame; arrays disagree after ~33 s (W54)",
+  "case": "FF+BP check",
+  "duration_s": 38.8,
+  "range_s": [
+   38.8,
+   53.9
+  ],
+  "t95_tail_caveat": false
+ },
+ "spatial_qc_frames_before_T_main": {
+  "n_frames": 48,
+  "bp_centroid_along_km": -5.8,
+  "bp_centroid_from_epi_km": 6.5,
+  "bp_centroid_az_deg": 143.0,
+  "ff_centroid_along_km": -3.5,
+  "ff_centroid_az_deg": 195.0,
+  "ff_centroid_from_epi_km": 3.9,
+  "peak_slip_along_km": -26.3,
+  "offset_bp_centroid_to_peak_slip_km": 31.7,
+  "offset_bp_centroid_to_ff_centroid_km": 5.2,
+  "bp_extent_p10_p90_along_km": [
+   -23.0,
+   3.4
+  ],
+  "bp_extent_km": 26.4,
+  "frac_bp_within_20km_of_slip_area": 1.0,
+  "migration_slope_km_per_s": 0.82,
+  "strike_used": 350.6
+ },
+ "qc_frames_after_T_main": {
+  "EU": 9,
+  "NA": 5
+ }
+}

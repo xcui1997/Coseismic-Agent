@@ -1,0 +1,145 @@
+{
+ "schema": "b1_joint.v1",
+ "event_id": "us7000pcdl",
+ "generated": "2026-12-07",
+ "no_new_inversion": true,
+ "source_runs": [
+  "<project>/handoff/event_review_magnitude_20261203/21_us7000pcdl/public/data/ffzr-np1-model.txt",
+  "<project>/handoff/event_review_magnitude_20261203/21_us7000pcdl/public/data/ffzr-np1_b_seed-7-moment-rate.csv",
+  "<project>/handoff/event_review_magnitude_20261203/21_us7000pcdl/public/data/bp-frames-guarded-eu.csv",
+  "<project>/handoff/event_review_magnitude_20261203/21_us7000pcdl/public/data/bp-frames-guarded-ak.csv",
+  "<project>/handoff/event_review_magnitude_20261203/21_us7000pcdl/public/data/bp-frames-guarded-na.csv",
+  "<project>/handoff/event_review_magnitude_20261203/21_us7000pcdl/public/data/bp-guards.json"
+ ],
+ "rule": "BRIEF_B1RESULTS addendum: T_main = first time after the peak when the A moment rate < 10% of peak for >= 5 s; T_bp = first time after peak BP power when power < 20% of peak for >= 5 s. W79 shallow branch (pP-P 4.5 s <= half window): no cutoff, but frames after pP carry depth-phase energy. BP power = frame statistic / same-operator noise max; times = window centres.",
+ "ff": {
+  "T_main_s": 56.3,
+  "t90_s": 45.5,
+  "t95_s": 50.7,
+  "peak_rate_time_s": 13.0
+ },
+ "bp_end_support_only_s": {
+  "EU": 78.0,
+  "AK": 59.0,
+  "NA": 82.0
+ },
+ "psf_pass_arrays": [],
+ "case": "BP unusable for duration (no PSF-passing array; W79 shallow branch) -> duration = T_main, range T_main-t95, checked against BP",
+ "duration_s": 56.3,
+ "range_s": [
+  56.3,
+  50.7
+ ],
+ "confidence": "low",
+ "spatial_to_T_main": {
+  "arrays": {
+   "EU": {
+    "psf": false,
+    "n_frames": 52,
+    "mean_lat": 17.636,
+    "mean_lon": -82.698,
+    "mean_from_epicentre_km": 32.0,
+    "mean_azimuth_deg": 267.0,
+    "max_from_epicentre_km": 145.0,
+    "last_frame_from_epicentre_km": 117.0,
+    "last_frame_azimuth_deg": 270.0,
+    "offset_to_peak_slip_km": 9.0,
+    "offset_to_slip_centroid_km": 27.0
+   },
+   "AK": {
+    "psf": false,
+    "n_frames": 52,
+    "mean_lat": 17.696,
+    "mean_lon": -82.643,
+    "mean_from_epicentre_km": 27.0,
+    "mean_azimuth_deg": 281.0,
+    "max_from_epicentre_km": 79.0,
+    "last_frame_from_epicentre_km": 79.0,
+    "last_frame_azimuth_deg": 328.0,
+    "offset_to_peak_slip_km": 9.0,
+    "offset_to_slip_centroid_km": 22.0
+   },
+   "NA": {
+    "psf": false,
+    "n_frames": 52,
+    "mean_lat": 17.518,
+    "mean_lon": -82.748,
+    "mean_from_epicentre_km": 40.0,
+    "mean_azimuth_deg": 249.0,
+    "max_from_epicentre_km": 74.0,
+    "last_frame_from_epicentre_km": 74.0,
+    "last_frame_azimuth_deg": 270.0,
+    "offset_to_peak_slip_km": 18.0,
+    "offset_to_slip_centroid_km": 34.0
+   }
+  },
+  "slip_centroid": {
+   "lat": 17.632,
+   "lon": -82.448,
+   "from_epicentre_km": 6.0,
+   "azimuth_deg": 250.0
+  },
+  "peak_slip": {
+   "lat": 17.621,
+   "lon": -82.614,
+   "from_epicentre_km": 23.0,
+   "azimuth_deg": 262.0
+  }
+ },
+ "spatial_to_45s": {
+  "arrays": {
+   "EU": {
+    "psf": false,
+    "n_frames": 41,
+    "mean_lat": 17.662,
+    "mean_lon": -82.641,
+    "mean_from_epicentre_km": 26.0,
+    "mean_azimuth_deg": 273.0,
+    "max_from_epicentre_km": 132.0,
+    "last_frame_from_epicentre_km": 132.0,
+    "last_frame_azimuth_deg": 255.0,
+    "offset_to_peak_slip_km": 5.0,
+    "offset_to_slip_centroid_km": 21.0
+   },
+   "AK": {
+    "psf": false,
+    "n_frames": 41,
+    "mean_lat": 17.641,
+    "mean_lon": -82.63,
+    "mean_from_epicentre_km": 25.0,
+    "mean_azimuth_deg": 268.0,
+    "max_from_epicentre_km": 75.0,
+    "last_frame_from_epicentre_km": 55.0,
+    "last_frame_azimuth_deg": 325.0,
+    "offset_to_peak_slip_km": 3.0,
+    "offset_to_slip_centroid_km": 19.0
+   },
+   "NA": {
+    "psf": false,
+    "n_frames": 41,
+    "mean_lat": 17.517,
+    "mean_lon": -82.726,
+    "mean_from_epicentre_km": 38.0,
+    "mean_azimuth_deg": 247.0,
+    "max_from_epicentre_km": 72.0,
+    "last_frame_from_epicentre_km": 46.0,
+    "last_frame_azimuth_deg": 224.0,
+    "offset_to_peak_slip_km": 17.0,
+    "offset_to_slip_centroid_km": 32.0
+   }
+  },
+  "slip_centroid": {
+   "lat": 17.632,
+   "lon": -82.448,
+   "from_epicentre_km": 6.0,
+   "azimuth_deg": 250.0
+  },
+  "peak_slip": {
+   "lat": 17.621,
+   "lon": -82.614,
+   "from_epicentre_km": 23.0,
+   "azimuth_deg": 262.0
+  }
+ },
+ "L80_km": 99.0
+}

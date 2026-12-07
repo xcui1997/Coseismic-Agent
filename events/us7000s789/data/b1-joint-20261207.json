@@ -1,0 +1,139 @@
+{
+ "schema": "b1_joint.v1",
+ "generated": "2026-12-07",
+ "event": "us7000s789",
+ "no_new_inversion": true,
+ "rule": "BRIEF_B1RESULTS.md ADDENDUM: T_main = first time after the moment-rate peak below 10 % of peak for >= 5 s; T_bp = same with 20 % of BP peak power, PSF-passing arrays only, frames up to the depth-phase cutoff; BP time = window centre after P (approximate source time).",
+ "ff": {
+  "run": "<project>/handoff/ff_rerun_v05_20261206/us7000s789/ff_ws/us7000s789/ff/runs_consumer_v2/NP1/B_seed-7",
+  "label": "A: v0.5 FF rerun NP1 22/82 (3.125 km/s)",
+  "T_main_s": 20.2,
+  "peak_rate_time_s": 9.7,
+  "t90_s": 26.0,
+  "t95_s": 36.4,
+  "Mw": 7.561,
+  "peak_slip_m": 2.69,
+  "L80_km": 37.6,
+  "hypocentre": [
+   -18.5738,
+   -175.4967
+  ],
+  "peak_slip_cell": [
+   -18.5783,
+   -175.485
+  ],
+  "centroid": [
+   -18.5609,
+   -175.4834
+  ],
+  "strike": 22.1,
+  "dip": 81.6,
+  "centroid_from_hypocentre": {
+   "km": 2.0,
+   "az": 44
+  },
+  "peak_slip_from_hypocentre": {
+   "km": 1.3,
+   "az": 112
+  }
+ },
+ "bp": {
+  "AU": {
+   "array": "AU",
+   "psf_pass": true,
+   "role": "duration + spatial",
+   "n_frames": 481,
+   "power_column": "noise_ratio",
+   "T_bp_20pct_s": 19.0,
+   "T_bp_truncated_at_s": null,
+   "frames_before_T_ref": 15,
+   "max_dist_km": 29.1,
+   "p90_dist_km": 29.1,
+   "power_weighted_mean": {
+    "lat": -18.4887,
+    "lon": -175.4468,
+    "km": 10.8,
+    "az": 29
+   },
+   "offset_to_peak_slip_km": 10.7,
+   "offset_to_ff_centroid_km": 8.9
+  },
+  "NA": {
+   "array": "NA",
+   "psf_pass": false,
+   "role": "spatial/timing support only",
+   "n_frames": 481,
+   "power_column": "noise_ratio",
+   "T_bp_20pct_s": 21.0,
+   "T_bp_truncated_at_s": null,
+   "frames_before_T_ref": 16,
+   "max_dist_km": 23.6,
+   "p90_dist_km": 23.6,
+   "power_weighted_mean": {
+    "lat": -18.4958,
+    "lon": -175.4579,
+    "km": 9.6,
+    "az": 25
+   },
+   "offset_to_peak_slip_km": 9.6,
+   "offset_to_ff_centroid_km": 7.7
+  },
+  "AK": {
+   "array": "AK",
+   "psf_pass": false,
+   "role": "spatial/timing support only",
+   "n_frames": 481,
+   "power_column": "noise_ratio",
+   "T_bp_20pct_s": 16.0,
+   "T_bp_truncated_at_s": null,
+   "frames_before_T_ref": 14,
+   "max_dist_km": 29.7,
+   "p90_dist_km": 26.6,
+   "power_weighted_mean": {
+    "lat": -18.5358,
+    "lon": -175.4892,
+    "km": 4.3,
+    "az": 11
+   },
+   "offset_to_peak_slip_km": 4.7,
+   "offset_to_ff_centroid_km": 2.9
+  }
+ },
+ "bp_depth_phase_cutoff_s": 43.6,
+ "combined": {
+  "case": "both",
+  "duration_s": 19.6,
+  "range_s": [
+   19.0,
+   26.0
+  ],
+  "T_bp_s": 19.0,
+  "T_main_s": 20.2,
+  "relative_difference": 0.059,
+  "confidence": "medium",
+  "bp_T_by_array": {
+   "AU": [
+    19.0,
+    true
+   ],
+   "NA": [
+    21.0,
+    false
+   ],
+   "AK": [
+    16.0,
+    false
+   ]
+  }
+ },
+ "extra": {
+  "existing_integrated_product": "A automatic-integrated slot (automatic_integrated_zr.png): descriptive, no common stop imposed"
+ },
+ "source_files": [
+  "<project>/handoff/event_review_magnitude_20261203/30_us7000s789/public/data/bp-au-w40-frames.csv",
+  "<project>/handoff/event_review_magnitude_20261203/30_us7000s789/public/data/bp-na-w40-frames.csv",
+  "<project>/handoff/event_review_magnitude_20261203/30_us7000s789/public/data/bp-ak-w40-frames.csv",
+  "<project>/handoff/event_review_magnitude_20261203/30_us7000s789/public/data/bp-guards.json",
+  "<project>/handoff/ff_rerun_v05_20261206/us7000s789/ff_ws/us7000s789/ff/runs_consumer_v2/NP1/B_seed-7"
+ ]
+}

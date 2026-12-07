@@ -1,0 +1,359 @@
+{
+ "schema": "b1_results.v1",
+ "generated": "2026-12-07",
+ "event": "us6000f4ly",
+ "no_new_inversion": true,
+ "note": "Read from saved native FF runs (Solucion.txt, point_sources.txt, segments_data.json, modelling_summary.txt). Moment-rate quantiles from the native rise/fall functions (bpff_plot_overlay.moment_rate, dt 0.05 s); L80 = along-strike length holding 10-90 % of moment on the model grid; edge_pct = share of moment in the first/last column and top/bottom row; centroid = moment-weighted subfault position relative to the hypocentre cell.",
+ "source_runs": [
+  "<project>/handoff/codex_event_campaign_20261205/runs/us6000f4ly_claude/bp_guards/BP_GUARDS.json",
+  "<project>/handoff/codex_event_campaign_20261205/runs/us6000f4ly_claude/fm_retry",
+  "<project>/handoff/codex_event_campaign_20261205/runs/us6000f4ly_claude/fm_tweight",
+  "<project>/handoff/event_review_magnitude_20261203/25_us6000f4ly/public/data/fm-v05-summary.json",
+  "<project>/handoff/method_repair_20261206/sequence_restart/ff/runs/ctrl_NP1",
+  "<project>/handoff/method_repair_20261206/sequence_restart/ff/runs/ctrl_NP2",
+  "<project>/handoff/method_repair_20261206/sequence_restart/ff/runs/cx_E_D130",
+  "<project>/handoff/method_repair_20261206/sequence_restart/ff/runs/cx_W_D130",
+  "<project>/handoff/method_repair_20261206/sequence_restart/ff/runs/cx_W_D145",
+  "<project>/handoff/method_repair_20261206/sequence_restart/fm/global_search_20261206",
+  "<project>/handoff/method_repair_20261206/sequence_restart/fm/two_subevent/TWO_SUBEVENT_RESULT.json",
+  "<project>/handoff/method_repair_20261206/sequence_restart/results/ff_fit_cc_connections.json"
+ ],
+ "candidates": {
+  "ctrl_NP1": {
+   "label": "Single-front control (production-style FF from the earliest hypocentre)",
+   "basis": "pre-v0.5",
+   "run": "<project>/handoff/method_repair_20261206/sequence_restart/ff/runs/ctrl_NP1",
+   "objective": 0.229811758,
+   "Mw": 8.01,
+   "peak_slip_m": 3.27,
+   "t50_s": 63.1,
+   "t95_s": 131.8,
+   "centroid_depth_km": 67.6,
+   "centroid_from_hypocentre_km": 21.8,
+   "centroid_azimuth_deg": 137.0,
+   "segments": [
+    {
+     "strike": 23.6,
+     "dip": 49.3,
+     "grid": "19x11",
+     "peak_slip_m": 3.27,
+     "Mw": 8.01,
+     "L80_km": 184.8,
+     "edge_pct": {
+      "first_col": 6.3,
+      "last_col": 3.3,
+      "top_row": 2.1,
+      "bottom_row": 14.6
+     }
+    }
+   ],
+   "L80_km": 184.8,
+   "edge_pct": {
+    "first_col": 6.3,
+    "last_col": 3.3,
+    "top_row": 2.1,
+    "bottom_row": 14.6
+   },
+   "strike": 23.6,
+   "dip": 49.3
+  },
+  "ctrl_NP2": {
+   "label": "Single-front control, other plane",
+   "basis": "pre-v0.5",
+   "run": "<project>/handoff/method_repair_20261206/sequence_restart/ff/runs/ctrl_NP2",
+   "objective": 0.231447428,
+   "Mw": 8.01,
+   "peak_slip_m": 3.89,
+   "t50_s": 63.7,
+   "t95_s": 134.2,
+   "centroid_depth_km": 67.8,
+   "centroid_from_hypocentre_km": 49.5,
+   "centroid_azimuth_deg": 342.0,
+   "segments": [
+    {
+     "strike": 194.7,
+     "dip": 41.0,
+     "grid": "17x13",
+     "peak_slip_m": 3.89,
+     "Mw": 8.01,
+     "L80_km": 123.4,
+     "edge_pct": {
+      "first_col": 9.4,
+      "last_col": 0.4,
+      "top_row": 0.5,
+      "bottom_row": 12.3
+     }
+    }
+   ],
+   "L80_km": 123.4,
+   "edge_pct": {
+    "first_col": 9.4,
+    "last_col": 0.4,
+    "top_row": 0.5,
+    "bottom_row": 12.3
+   },
+   "strike": 194.7,
+   "dip": 41.0
+  },
+  "cx_W_D130": {
+   "label": "Two-segment sequence FF, W planes, segment-2 delay 130 s (connections join)",
+   "basis": "pre-v0.5",
+   "run": "<project>/handoff/method_repair_20261206/sequence_restart/ff/runs/cx_W_D130",
+   "objective": 0.170799881,
+   "Mw": 8.011,
+   "peak_slip_m": 3.01,
+   "t50_s": 173.1,
+   "t95_s": 232.2,
+   "centroid_depth_km": 30.4,
+   "centroid_from_hypocentre_km": 136.2,
+   "centroid_azimuth_deg": 165.0,
+   "segments": [
+    {
+     "strike": 155.3,
+     "dip": 35.5,
+     "grid": "15x15",
+     "peak_slip_m": 2.53,
+     "Mw": 7.707,
+     "L80_km": 136.9,
+     "edge_pct": {
+      "first_col": 5.7,
+      "last_col": 11.0,
+      "top_row": 7.9,
+      "bottom_row": 1.7
+     }
+    },
+    {
+     "strike": 180.7,
+     "dip": 44.8,
+     "grid": "19x11",
+     "peak_slip_m": 3.01,
+     "Mw": 7.886,
+     "L80_km": 174.1,
+     "edge_pct": {
+      "first_col": 4.4,
+      "last_col": 7.5,
+      "top_row": 3.5,
+      "bottom_row": 3.7
+     }
+    }
+   ]
+  },
+  "cx_E_D130": {
+   "label": "Two-segment sequence FF, E planes, delay 130 s",
+   "basis": "pre-v0.5",
+   "run": "<project>/handoff/method_repair_20261206/sequence_restart/ff/runs/cx_E_D130",
+   "objective": 0.188120618,
+   "Mw": 8.011,
+   "peak_slip_m": 3.18,
+   "t50_s": 163.7,
+   "t95_s": 228.4,
+   "centroid_depth_km": 32.2,
+   "centroid_from_hypocentre_km": 95.6,
+   "centroid_azimuth_deg": 202.0,
+   "segments": [
+    {
+     "strike": 326.7,
+     "dip": 54.8,
+     "grid": "17x13",
+     "peak_slip_m": 2.76,
+     "Mw": 7.711,
+     "L80_km": 116.0,
+     "edge_pct": {
+      "first_col": 3.6,
+      "last_col": 12.3,
+      "top_row": 6.7,
+      "bottom_row": 3.9
+     }
+    },
+    {
+     "strike": 42.6,
+     "dip": 53.5,
+     "grid": "21x9",
+     "peak_slip_m": 3.18,
+     "Mw": 7.883,
+     "L80_km": 167.6,
+     "edge_pct": {
+      "first_col": 6.9,
+      "last_col": 3.3,
+      "top_row": 4.9,
+      "bottom_row": 6.1
+     }
+    }
+   ]
+  },
+  "cx_W_D145": {
+   "label": "Two-segment sequence FF, W planes, delay 145 s",
+   "basis": "pre-v0.5",
+   "run": "<project>/handoff/method_repair_20261206/sequence_restart/ff/runs/cx_W_D145",
+   "objective": 0.175244927,
+   "Mw": 8.01,
+   "peak_slip_m": 2.98,
+   "t50_s": 180.4,
+   "t95_s": 232.9,
+   "centroid_depth_km": 34.4,
+   "centroid_from_hypocentre_km": 128.0,
+   "centroid_azimuth_deg": 165.0,
+   "segments": [
+    {
+     "strike": 155.3,
+     "dip": 35.5,
+     "grid": "15x15",
+     "peak_slip_m": 2.98,
+     "Mw": 7.719,
+     "L80_km": 132.1,
+     "edge_pct": {
+      "first_col": 4.9,
+      "last_col": 11.5,
+      "top_row": 8.0,
+      "bottom_row": 2.7
+     }
+    },
+    {
+     "strike": 180.7,
+     "dip": 44.8,
+     "grid": "19x11",
+     "peak_slip_m": 2.0,
+     "Mw": 7.878,
+     "L80_km": 163.1,
+     "edge_pct": {
+      "first_col": 2.6,
+      "last_col": 6.5,
+      "top_row": 2.4,
+      "bottom_row": 5.0
+     }
+    }
+   ]
+  }
+ },
+ "pairs_R1": {
+  "two_segment_W_vs_E_D130": {
+   "R1_pct": 10.14,
+   "lower": "cx_W_D130"
+  },
+  "single_front_NP1_vs_NP2": {
+   "R1_pct": 0.71,
+   "lower": "ctrl_NP1"
+  }
+ },
+ "objective_change_pct": {
+  "two_segment_W_D130_vs_single_front_NP1": -25.68
+ },
+ "other_candidates": {
+  "A_v05_FM": {
+   "basis": "v0.5",
+   "Mw": 7.738,
+   "planes": [
+    [
+     341,
+     51,
+     -89
+    ],
+    [
+     160,
+     39,
+     -91
+    ]
+   ],
+   "time_s": -60.0,
+   "cc_z": 0.254,
+   "gate": "failed (low)",
+   "klass": "III",
+   "source": "_shared/a_grades.json; public/data/fm-v05-summary.json"
+  },
+  "W32_FM_retry": {
+   "basis": "pre-v0.5",
+   "Mw": 7.73,
+   "planes": [
+    [
+     84,
+     69,
+     38
+    ],
+    [
+     338,
+     55,
+     153
+    ]
+   ],
+   "centroid_time_s": 90,
+   "centroid_note": "time and east bounds hit",
+   "gate": "failed",
+   "kagan_usgs_deg": 44.8,
+   "source": "codex_event_campaign_20261205/results/us6000f4ly.md"
+  },
+  "T_weight_selector": {
+   "basis": "pre-v0.5",
+   "weight": 0.75,
+   "heldout_ZR_gain_pct": 2.4,
+   "Mw": 8.15,
+   "planes": [
+    [
+     157,
+     60,
+     64
+    ],
+    [
+     21,
+     38,
+     127
+    ]
+   ],
+   "centroid_time_s": 150,
+   "quality": "severe:unstable (p95 21.9 deg), W50 disqualified",
+   "source": "codex_event_campaign_20261205/results/us6000f4ly.md"
+  },
+  "two_subevent_FM": {
+   "basis": "pre-v0.5",
+   "sub1": {
+    "Mw": 7.717,
+    "planes": [
+     [
+      338,
+      52,
+      92
+     ],
+     [
+      154,
+      38,
+      87
+     ]
+    ],
+    "t_s": 90,
+    "gate": "passed (medium), Kagan to USGS 29.3 deg (offline check)"
+   },
+   "sub2": {
+    "Mw": 7.878,
+    "t_s": 210,
+    "delay_s": 120,
+    "fraction": 0.635
+   },
+   "fit": 0.7334,
+   "note": "global pair search = SUB1_MAX_T 150 solution; sub1 location unresolved (jackknife)",
+   "source": "method_repair_20261206/sequence_restart/REPORT.md (global pair search)"
+  },
+  "two_segment_FF_cc": {
+   "cx_W_D130": {
+    "P": 0.47,
+    "SH": 0.34,
+    "Rayleigh": 0.94,
+    "Love": 0.77
+   },
+   "single_front": {
+    "P": 0.14,
+    "SH": 0.11,
+    "Rayleigh": 0.29,
+    "Love": 0.1
+   },
+   "source": "results/ff_fit_cc_connections.json; REPORT.md"
+  },
+  "BP_guards": {
+   "basis": "none",
+   "W36": "early-P windows legal",
+   "W37_psf_km2": 862,
+   "W37_sidelobe": 0.29,
+   "W40": "vacuous (all 379 frames >= 2x noise)",
+   "energy_before_M81_P_pct": 25,
+   "source": "runs/us6000f4ly_claude/bp_guards/BP_GUARDS.json"
+  }
+ }
+}

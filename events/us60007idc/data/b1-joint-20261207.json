@@ -1,0 +1,126 @@
+{
+ "schema": "b1_joint.v1",
+ "event_id": "us60007idc",
+ "generated": "2026-12-07",
+ "no_new_inversion": true,
+ "rule": "BRIEF_B1RESULTS addendum: T_main = first time after the peak when the A moment rate stays < 10% of peak for >= 5 s; T_bp = last quality frame with power >= 20% of the array peak; BP unusable for duration (W79 pP at 4.6 s; EU balanced PSF pass but no noise gate) -> duration = T_main, range T_main..t95 (and the other plane T_main), checked against BP",
+ "bp_duration_usable": false,
+ "bp_duration_reason": "refined pP rule W79: pP at 4.6 s; EU balanced PSF pass (1749 km2) without a same-operator noise gate; EU 12-02 borderline; NA/AK unresolved",
+ "ff_model": "A = v0.5 FF rerun (2026-12-07), ffv05-np1-model.txt (NP1 reported)",
+ "ff_timing": {
+  "V5_np1": {
+   "T_main_s": 55.5,
+   "t90_s": 45.8,
+   "t95_s": 51.6,
+   "peak_rate_time_s": 32.0
+  },
+  "V5_np2": {
+   "T_main_s": 57.0,
+   "t90_s": 47.8,
+   "t95_s": 50.1,
+   "peak_rate_time_s": 45.9
+  }
+ },
+ "bp_checks": {
+  "EU balanced": {
+   "psf": "pass",
+   "n_quality": 52,
+   "n_before_T_main": 41,
+   "usable": true,
+   "T_bp_s": 54.1,
+   "frac_power_after_T_main": 0.07,
+   "frac_peaks_near_slip": 0.9,
+   "median_dist_to_slip_km": 12.0,
+   "bp_extent_km": 74.0,
+   "bp_cluster_to_peak_slip_km": 25.0,
+   "bp_cluster_to_slip_centroid_km": 16.0,
+   "bp_late_azimuth_deg": 278.0,
+   "bp_late_distance_km": 50.0,
+   "ff_centroid_azimuth_deg": 257.0,
+   "ff_centroid_distance_km": 40.0,
+   "peak_slip_azimuth_deg": 258.0,
+   "peak_slip_distance_km": 63.0
+  },
+  "EU 12-02": {
+   "psf": "borderline",
+   "n_quality": 47,
+   "n_before_T_main": 42,
+   "usable": true,
+   "T_bp_s": 51.1,
+   "frac_power_after_T_main": 0.03,
+   "frac_peaks_near_slip": 0.9,
+   "median_dist_to_slip_km": 12.0,
+   "bp_extent_km": 75.0,
+   "bp_cluster_to_peak_slip_km": 25.0,
+   "bp_cluster_to_slip_centroid_km": 16.0,
+   "bp_late_azimuth_deg": 277.0,
+   "bp_late_distance_km": 51.0,
+   "ff_centroid_azimuth_deg": 257.0,
+   "ff_centroid_distance_km": 40.0,
+   "peak_slip_azimuth_deg": 258.0,
+   "peak_slip_distance_km": 63.0
+  },
+  "AK 12-02": {
+   "psf": "unresolved",
+   "n_quality": 17,
+   "n_before_T_main": 17,
+   "usable": true,
+   "T_bp_s": 54.8,
+   "frac_power_after_T_main": 0.0,
+   "frac_peaks_near_slip": 0.88,
+   "median_dist_to_slip_km": 16.0,
+   "bp_extent_km": 119.0,
+   "bp_cluster_to_peak_slip_km": 39.0,
+   "bp_cluster_to_slip_centroid_km": 20.0,
+   "bp_late_azimuth_deg": 278.0,
+   "bp_late_distance_km": 53.0,
+   "ff_centroid_azimuth_deg": 257.0,
+   "ff_centroid_distance_km": 40.0,
+   "peak_slip_azimuth_deg": 258.0,
+   "peak_slip_distance_km": 63.0
+  },
+  "NA 12-02 noise-gate frames": {
+   "psf": "unresolved",
+   "n_quality": 251,
+   "n_before_T_main": 47,
+   "usable": true,
+   "T_bp_s": 103.9,
+   "frac_power_after_T_main": 0.36,
+   "frac_peaks_near_slip": 0.85,
+   "median_dist_to_slip_km": 13.0,
+   "bp_extent_km": 67.0,
+   "bp_cluster_to_peak_slip_km": 38.0,
+   "bp_cluster_to_slip_centroid_km": 15.0,
+   "bp_late_azimuth_deg": 241.0,
+   "bp_late_distance_km": 37.0,
+   "ff_centroid_azimuth_deg": 257.0,
+   "ff_centroid_distance_km": 40.0,
+   "peak_slip_azimuth_deg": 258.0,
+   "peak_slip_distance_km": 63.0
+  }
+ },
+ "pP_minus_P_s": 4.6,
+ "combined": {
+  "case": "FF + BP check (BP unusable for duration)",
+  "duration_s": 55.5,
+  "range_s": [
+   51.6,
+   57.0
+  ],
+  "confidence": "medium",
+  "timing_check": [
+   "consistent"
+  ],
+  "spatial_ok": [
+   true
+  ],
+  "tail_caveat": false
+ },
+ "source_runs": [
+  "<project>/handoff/event_review_magnitude_20261203/10_us60007idc/public/data/ffv05-np1-model.txt",
+  "<project>/handoff/event_review_magnitude_20261203/10_us60007idc/public/data/ffv05-np2-model.txt",
+  "<project>/handoff/event_review_magnitude_20261203/10_us60007idc/public/data/bp-eu-balanced-peaks.csv",
+  "<project>/handoff/event_review_magnitude_20261203/10_us60007idc/public/data/bp-peaks.csv",
+  "<project>/handoff/event_review_magnitude_20261203/10_us60007idc/public/data/bp-w37-psf-guard.json"
+ ]
+}

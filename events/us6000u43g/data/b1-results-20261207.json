@@ -1,0 +1,141 @@
+{
+ "schema": "b1_results.v1",
+ "generated": "2026-12-07",
+ "no_new_inversion": true,
+ "source_runs": [
+  "<project>/handoff/event_review_magnitude_20261203/36_us6000u43g/public/data/ffzr-np1-model.txt",
+  "<project>/handoff/event_review_magnitude_20261203/36_us6000u43g/public/data/ffzr-np2-model.txt",
+  "<project>/handoff/event_review_magnitude_20261203/36_us6000u43g/public/data/ffzr-ref-np1-model.txt",
+  "<project>/handoff/event_review_magnitude_20261203/36_us6000u43g/public/data/ffzr-ref-np2-model.txt",
+  "<project>/handoff/event_review_magnitude_20261203/36_us6000u43g/public/data/ffzr-summary.json",
+  "<project>/handoff/event_review_magnitude_20261203/36_us6000u43g/public/data/fm-v05-solution.json",
+  "<project>/handoff/event_review_magnitude_20261203/36_us6000u43g/public/data/fm-tweight-decision.json",
+  "<project>/handoff/event_review_magnitude_20261203/36_us6000u43g/public/data/b1-fm-shallow-profile.json"
+ ],
+ "note": "Values recomputed from saved models only: Mw from summed subfault moment; t50/t95 from the saved moment-rate function (native rise/fall); L80mom = along-strike length holding 10-90% of moment; edge_pct = moment share of first/last column and top/bottom row; objective as recorded by the run (modelling_summary or its summary JSON).",
+ "candidates": {
+  "ZR_NP1": {
+   "objective": 0.21743539,
+   "Mw": 7.178,
+   "M0_Nm": 7.356e+19,
+   "peak_slip_m": 2.9,
+   "t50_s": 25.6,
+   "t95_s": 49.3,
+   "L80mom_km": 64.0,
+   "centroid_depth_km": 16.5,
+   "edge_pct": {
+    "first_col": 8.7,
+    "last_col": 1.7,
+    "top_row": 11.4,
+    "bottom_row": 3.8
+   },
+   "grid": "21x11",
+   "strike": 27.7,
+   "dip": 73.0,
+   "source": "<project>/handoff/event_review_magnitude_20261203/36_us6000u43g/public/data/ffzr-np1-model.txt + <project>/handoff/event_review_magnitude_20261203/36_us6000u43g/public/data/ffzr-np1_b_seed-7-moment-rate.csv",
+   "basis": "pre-v0.5",
+   "R1_pct": 7.66,
+   "lower": "NP1 28/73 (ESE-dip)",
+   "branch": "diagnostic FF on the gate-failed production ZR"
+  },
+  "ZR_NP2": {
+   "objective": 0.234101027,
+   "Mw": 7.179,
+   "M0_Nm": 7.381e+19,
+   "peak_slip_m": 2.17,
+   "t50_s": 27.0,
+   "t95_s": 55.3,
+   "L80mom_km": 63.0,
+   "centroid_depth_km": 16.5,
+   "edge_pct": {
+    "first_col": 9.4,
+    "last_col": 2.2,
+    "top_row": 6.4,
+    "bottom_row": 5.9
+   },
+   "grid": "15x15",
+   "strike": 183.5,
+   "dip": 18.5,
+   "source": "<project>/handoff/event_review_magnitude_20261203/36_us6000u43g/public/data/ffzr-np2-model.txt + <project>/handoff/event_review_magnitude_20261203/36_us6000u43g/public/data/ffzr-np2_b_seed-7-moment-rate.csv",
+   "basis": "pre-v0.5"
+  },
+  "GCMT_NP1": {
+   "objective": 0.262461334,
+   "Mw": 7.177,
+   "M0_Nm": 7.342e+19,
+   "peak_slip_m": 2.37,
+   "t50_s": 27.5,
+   "t95_s": 46.3,
+   "L80mom_km": 68.0,
+   "centroid_depth_km": 22.8,
+   "edge_pct": {
+    "first_col": 5.7,
+    "last_col": 2.1,
+    "top_row": 0.4,
+    "bottom_row": 5.8
+   },
+   "grid": "19x13",
+   "strike": 25.0,
+   "dip": 44.0,
+   "source": "<project>/handoff/event_review_magnitude_20261203/36_us6000u43g/public/data/ffzr-ref-np1-model.txt + <project>/handoff/event_review_magnitude_20261203/36_us6000u43g/public/data/ffzr-ref_np1_b_seed-7-moment-rate.csv",
+   "basis": "pre-v0.5"
+  },
+  "GCMT_NP2": {
+   "objective": 0.259210289,
+   "Mw": 7.177,
+   "M0_Nm": 7.345e+19,
+   "peak_slip_m": 2.44,
+   "t50_s": 27.3,
+   "t95_s": 44.3,
+   "L80mom_km": 71.0,
+   "centroid_depth_km": 22.5,
+   "edge_pct": {
+    "first_col": 3.2,
+    "last_col": 5.4,
+    "top_row": 1.7,
+    "bottom_row": 5.0
+   },
+   "grid": "19x13",
+   "strike": 192.0,
+   "dip": 47.0,
+   "source": "<project>/handoff/event_review_magnitude_20261203/36_us6000u43g/public/data/ffzr-ref-np2-model.txt + <project>/handoff/event_review_magnitude_20261203/36_us6000u43g/public/data/ffzr-ref_np2_b_seed-7-moment-rate.csv",
+   "basis": "pre-v0.5",
+   "R1_pct": 1.25,
+   "lower": "NP2 192/47 (W-dip)",
+   "branch": "A_ref_input (GCMT planes, ZR moment; W47 label, D-04)",
+   "vs_ZR_pct": [
+    20.7,
+    10.7
+   ]
+  }
+ },
+ "recorded": {
+  "tweight": {
+   "chosen_weight": 0.75,
+   "heldout_gain_pct": 5.4,
+   "quality": "depth at the 10 km node (severe): quality-failed, FF not run"
+  },
+  "fm_v05": {
+   "Mw": 7.045,
+   "planes": [
+    [
+     207,
+     31,
+     -78
+    ],
+    [
+     14,
+     59,
+     -97
+    ]
+   ],
+   "centroid": {
+    "time_shift": 15.0,
+    "north_shift": 12500.0,
+    "east_shift": 0.0,
+    "depth": 6000.0,
+    "duration": 40.0
+   }
+  }
+ }
+}

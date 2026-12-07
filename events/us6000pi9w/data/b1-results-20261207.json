@@ -1,0 +1,153 @@
+{
+ "schema": "b1_results.v1",
+ "generated": "2026-12-07",
+ "no_new_inversion": true,
+ "source_runs": [
+  "<project>/handoff/event_review_magnitude_20261203/35_us6000pi9w/public/data/ffv05-np1-model.txt",
+  "<project>/handoff/event_review_magnitude_20261203/35_us6000pi9w/public/data/ffv05-np2-model.txt",
+  "<project>/handoff/event_review_magnitude_20261203/35_us6000pi9w/public/data/ff-v05-summary.json",
+  "<project>/handoff/codex_event_campaign_20261205/runs/us6000pi9w_claude/refgeom_newbin_20261206/runs/USGS_NP1",
+  "<project>/handoff/codex_event_campaign_20261205/runs/us6000pi9w_claude/refgeom_newbin_20261206/runs/GCMT_NP1",
+  "<project>/handoff/event_review_magnitude_20261203/35_us6000pi9w/public/data/ff-refgeom-newbin-20261206.json",
+  "<project>/handoff/event_review_magnitude_20261203/35_us6000pi9w/public/data/ff-recheck-20261206.json",
+  "<project>/handoff/event_review_magnitude_20261203/35_us6000pi9w/public/data/fm-tweight-decision.json",
+  "<project>/handoff/ff_rerun_v05_20261206/us6000pi9w/FF_RERUN_SUMMARY.json"
+ ],
+ "note": "Values recomputed from saved models only: Mw from summed subfault moment; t50/t95 from the saved moment-rate function (native rise/fall); L80mom = along-strike length holding 10-90% of moment; edge_pct = moment share of first/last column and top/bottom row; objective as recorded by the run (modelling_summary or its summary JSON).",
+ "candidates": {
+  "A_v05_NP1": {
+   "objective": 0.167361349,
+   "Mw": 7.143,
+   "M0_Nm": 6.517e+19,
+   "peak_slip_m": 2.39,
+   "t50_s": 15.7,
+   "t95_s": 44.7,
+   "L80mom_km": 61.0,
+   "centroid_depth_km": 10.0,
+   "edge_pct": {
+    "first_col": 2.5,
+    "last_col": 2.3,
+    "top_row": 9.3,
+    "bottom_row": 4.6
+   },
+   "grid": "21x11",
+   "strike": 161.0,
+   "dip": 33.0,
+   "source": "<project>/handoff/event_review_magnitude_20261203/35_us6000pi9w/public/data/ffv05-np1-model.txt + <project>/handoff/event_review_magnitude_20261203/35_us6000pi9w/public/data/ffv05-zr_np1_b_seed-7-moment-rate.csv",
+   "basis": "v0.5",
+   "R1_pct": 3.35,
+   "R1_6kms_pct": 4.17,
+   "lower": "NP1 W-dip"
+  },
+  "A_v05_NP2": {
+   "objective": 0.172974274,
+   "Mw": 7.142,
+   "M0_Nm": 6.51e+19,
+   "peak_slip_m": 3.31,
+   "t50_s": 14.4,
+   "t95_s": 42.4,
+   "L80mom_km": 62.0,
+   "centroid_depth_km": 12.5,
+   "edge_pct": {
+    "first_col": 2.0,
+    "last_col": 2.3,
+    "top_row": 17.4,
+    "bottom_row": 5.9
+   },
+   "grid": "23x9",
+   "strike": 8.3,
+   "dip": 60.1,
+   "source": "<project>/handoff/event_review_magnitude_20261203/35_us6000pi9w/public/data/ffv05-np2-model.txt + <project>/handoff/event_review_magnitude_20261203/35_us6000pi9w/public/data/ffv05-zr_np2_b_seed-7-moment-rate.csv",
+   "basis": "v0.5"
+  },
+  "USGS_W_patched": {
+   "objective": 0.15470691,
+   "Mw": 7.048,
+   "M0_Nm": 4.698e+19,
+   "peak_slip_m": 2.82,
+   "t50_s": 12.1,
+   "t95_s": 32.8,
+   "L80mom_km": 44.0,
+   "centroid_depth_km": 8.5,
+   "edge_pct": {
+    "first_col": 1.7,
+    "last_col": 2.1,
+    "top_row": 8.4,
+    "bottom_row": 3.3
+   },
+   "grid": "21x11",
+   "strike": 186.6,
+   "dip": 49.0,
+   "source": "<project>/handoff/codex_event_campaign_20261205/runs/us6000pi9w_claude/refgeom_newbin_20261206/runs/USGS_NP1",
+   "basis": "pre-v0.5",
+   "R1_pct": 1.49,
+   "lower": "NP1 W-dip",
+   "R1_old_binary_pct": 4.51,
+   "R1_6kms_pct": 0.84
+  },
+  "GCMT_W_patched": {
+   "objective": 0.157581434,
+   "Mw": 7.079,
+   "M0_Nm": 5.231e+19,
+   "peak_slip_m": 2.51,
+   "t50_s": 12.8,
+   "t95_s": 39.3,
+   "L80mom_km": 55.0,
+   "centroid_depth_km": 10.4,
+   "edge_pct": {
+    "first_col": 1.2,
+    "last_col": 3.2,
+    "top_row": 6.8,
+    "bottom_row": 6.3
+   },
+   "grid": "23x11",
+   "strike": 170.6,
+   "dip": 46.8,
+   "source": "<project>/handoff/codex_event_campaign_20261205/runs/us6000pi9w_claude/refgeom_newbin_20261206/runs/GCMT_NP1",
+   "basis": "pre-v0.5",
+   "R1_pct": 0.28,
+   "lower": "NP1 W-dip",
+   "R1_old_binary_pct": 0.02
+  }
+ },
+ "recorded": {
+  "ZR_pre_v05_patched": {
+   "R1_pct": 3.08,
+   "R1_6kms_pct": 4.05,
+   "lower": "NP2 E-dip",
+   "R1_old_pct": 4.47,
+   "R1_old_6kms_pct": 5.45
+  },
+  "tweight": {
+   "chosen_weight": 1.0,
+   "heldout_gain_pct": 4.8,
+   "quality": "W60 severe (depth on shallowest node, duration at bound): quality-failed, FF not run"
+  },
+  "v05_A_runs": {
+   "NP1_B_seed-7": {
+    "objective": 0.167361349,
+    "Mw": 7.14,
+    "peak_slip_m": 2.39,
+    "t95_s": 44.7
+   },
+   "NP2_B_seed-7": {
+    "objective": 0.172974274,
+    "Mw": 7.14,
+    "peak_slip_m": 3.31,
+    "t95_s": 42.4
+   },
+   "NP1_B_v6_seed-7": {
+    "objective": 0.163807899,
+    "Mw": 7.14,
+    "peak_slip_m": 2.1,
+    "t95_s": 43.0
+   },
+   "NP2_B_v6_seed-7": {
+    "objective": 0.170645639,
+    "Mw": 7.14,
+    "peak_slip_m": 2.83,
+    "t95_s": 42.3
+   }
+  }
+ }
+}

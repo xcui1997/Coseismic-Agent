@@ -1,0 +1,402 @@
+{
+ "schema": "b1_results.v1",
+ "event_id": "us6000jllz",
+ "generated": "2026-12-07",
+ "no_new_inversion": true,
+ "source_runs": [
+  "<project>/handoff/ff_rerun_v05_20261206/us6000jllz/ff_work/us6000jllz/ff/runs_consumer_v2/NP1/B_seed-7",
+  "<project>/handoff/ff_rerun_v05_20261206/us6000jllz/ff_work/us6000jllz/ff/runs_consumer_v2/NP2/B_seed-7",
+  "<project>/handoff/ff_rerun_v05_20261206/us6000jllz/ff_replay/runs/V6_NP1",
+  "<project>/handoff/ff_rerun_v05_20261206/us6000jllz/ff_replay/runs/V6_NP2",
+  "<project>/handoff/codex_event_campaign_20261205/runs/us6000jllz_early_recheck_20261206/runs",
+  "public/data/expanded-farfield-np1.txt",
+  "public/data/expanded-gnss-np1.txt",
+  "public/data/usgs-three-segment-{farfield,joint,sar-mask5}-summary.json",
+  "public/data/greentele-recheck-20261206.json",
+  "public/data/bp-psf-guard-20261206.json"
+ ],
+ "note": "Stats recomputed from the saved native runs / solution texts; t50/t95 from the native rise/fall moment rate; L80mom = along-strike length holding 10-90% of moment; edge fractions = moment share of the outer column/row. Objectives from modelling_summary records (expanded and three-segment models: pre-fix GF, different data sets, objectives not comparable).",
+ "candidates": {
+  "V05_NP1": {
+   "objective": 0.211653352,
+   "basis": "v0.5",
+   "strike": 317.2,
+   "dip": 82.7,
+   "grid": "37x7",
+   "Mw": 7.923,
+   "M0_Nm": 9.6561465352e+20,
+   "peak_slip_m": 14.06,
+   "t50_s": 49.8,
+   "t95_s": 87.8,
+   "L80mom_km": 162.0,
+   "centroid_lat": 37.403,
+   "centroid_lon": 36.82,
+   "centroid_depth_km": 16.6,
+   "centroid_from_epicentre_km": 26.0,
+   "centroid_azimuth_deg": 319.0,
+   "edge_fractions_pct": {
+    "strike_start_col": 1.4,
+    "strike_end_col": 2.1,
+    "up_dip_row": 9.5,
+    "down_dip_row": 8.1
+   }
+  },
+  "V05_NP2": {
+   "objective": 0.201764464,
+   "basis": "v0.5",
+   "strike": 220.0,
+   "dip": 45.9,
+   "grid": "37x7",
+   "Mw": 7.923,
+   "M0_Nm": 9.64951591597e+20,
+   "peak_slip_m": 13.65,
+   "t50_s": 46.4,
+   "t95_s": 87.1,
+   "L80mom_km": 180.0,
+   "centroid_lat": 37.291,
+   "centroid_lon": 37.051,
+   "centroid_depth_km": 12.3,
+   "centroid_from_epicentre_km": 8.0,
+   "centroid_azimuth_deg": 24.0,
+   "edge_fractions_pct": {
+    "strike_start_col": 3.0,
+    "strike_end_col": 2.2,
+    "up_dip_row": 9.6,
+    "down_dip_row": 11.2
+   }
+  },
+  "V05_NP1_v6": {
+   "objective": 0.212483361,
+   "basis": "v0.5",
+   "strike": 317.2,
+   "dip": 82.7,
+   "grid": "37x7",
+   "Mw": 7.923,
+   "M0_Nm": 9.65412777e+20,
+   "peak_slip_m": 10.21,
+   "t50_s": 49.2,
+   "t95_s": 85.7,
+   "L80mom_km": 168.0,
+   "centroid_lat": 37.373,
+   "centroid_lon": 36.857,
+   "centroid_depth_km": 16.8,
+   "centroid_from_epicentre_km": 21.0,
+   "centroid_azimuth_deg": 320.0,
+   "edge_fractions_pct": {
+    "strike_start_col": 1.7,
+    "strike_end_col": 2.4,
+    "up_dip_row": 9.7,
+    "down_dip_row": 8.8
+   }
+  },
+  "V05_NP2_v6": {
+   "objective": 0.200981393,
+   "basis": "v0.5",
+   "strike": 220.0,
+   "dip": 45.9,
+   "grid": "37x7",
+   "Mw": 7.924,
+   "M0_Nm": 9.6707592466e+20,
+   "peak_slip_m": 11.0,
+   "t50_s": 46.2,
+   "t95_s": 86.9,
+   "L80mom_km": 176.0,
+   "centroid_lat": 37.259,
+   "centroid_lon": 37.023,
+   "centroid_depth_km": 11.9,
+   "centroid_from_epicentre_km": 4.0,
+   "centroid_azimuth_deg": 11.0,
+   "edge_fractions_pct": {
+    "strike_start_col": 3.0,
+    "strike_end_col": 1.8,
+    "up_dip_row": 10.8,
+    "down_dip_row": 10.6
+   }
+  },
+  "PB_NP1": {
+   "objective": 0.1870635,
+   "basis": "pre-v0.5",
+   "strike": 54.2,
+   "dip": 87.6,
+   "grid": "35x7",
+   "Mw": 7.824,
+   "M0_Nm": 6.855773722999998e+20,
+   "peak_slip_m": 11.89,
+   "t50_s": 42.0,
+   "t95_s": 75.6,
+   "L80mom_km": 154.0,
+   "centroid_lat": 37.365,
+   "centroid_lon": 37.261,
+   "centroid_depth_km": 15.5,
+   "centroid_from_epicentre_km": 27.0,
+   "centroid_azimuth_deg": 55.0,
+   "edge_fractions_pct": {
+    "strike_start_col": 1.6,
+    "strike_end_col": 3.2,
+    "up_dip_row": 11.6,
+    "down_dip_row": 5.9
+   }
+  },
+  "PB_NP2": {
+   "objective": 0.189180478,
+   "basis": "pre-v0.5",
+   "strike": 323.0,
+   "dip": 64.7,
+   "grid": "35x7",
+   "Mw": 7.83,
+   "M0_Nm": 7.0019244072e+20,
+   "peak_slip_m": 9.18,
+   "t50_s": 43.1,
+   "t95_s": 78.3,
+   "L80mom_km": 161.0,
+   "centroid_lat": 37.317,
+   "centroid_lon": 36.964,
+   "centroid_depth_km": 15.3,
+   "centroid_from_epicentre_km": 11.0,
+   "centroid_azimuth_deg": 336.0,
+   "edge_fractions_pct": {
+    "strike_start_col": 2.7,
+    "strike_end_col": 3.4,
+    "up_dip_row": 14.7,
+    "down_dip_row": 9.2
+   }
+  },
+  "V6_NP1": {
+   "objective": 0.186426088,
+   "basis": "pre-v0.5",
+   "strike": 54.2,
+   "dip": 87.6,
+   "grid": "35x7",
+   "Mw": 7.825,
+   "M0_Nm": 6.8672153815e+20,
+   "peak_slip_m": 12.53,
+   "t50_s": 42.0,
+   "t95_s": 76.1,
+   "L80mom_km": 149.0,
+   "centroid_lat": 37.376,
+   "centroid_lon": 37.281,
+   "centroid_depth_km": 15.3,
+   "centroid_from_epicentre_km": 29.0,
+   "centroid_azimuth_deg": 55.0,
+   "edge_fractions_pct": {
+    "strike_start_col": 2.1,
+    "strike_end_col": 3.1,
+    "up_dip_row": 12.0,
+    "down_dip_row": 5.8
+   }
+  },
+  "V6_NP2": {
+   "objective": 0.190479457,
+   "basis": "pre-v0.5",
+   "strike": 323.0,
+   "dip": 64.7,
+   "grid": "35x7",
+   "Mw": 7.829,
+   "M0_Nm": 6.9798876949e+20,
+   "peak_slip_m": 8.89,
+   "t50_s": 43.8,
+   "t95_s": 82.0,
+   "L80mom_km": 156.0,
+   "centroid_lat": 37.295,
+   "centroid_lon": 36.987,
+   "centroid_depth_km": 15.7,
+   "centroid_from_epicentre_km": 8.0,
+   "centroid_azimuth_deg": 343.0,
+   "edge_fractions_pct": {
+    "strike_start_col": 2.4,
+    "strike_end_col": 2.1,
+    "up_dip_row": 13.7,
+    "down_dip_row": 10.0
+   }
+  },
+  "GC_NP1": {
+   "objective": 0.183889344,
+   "basis": "pre-v0.5",
+   "strike": 51.0,
+   "dip": 70.0,
+   "grid": "35x7",
+   "Mw": 7.83,
+   "M0_Nm": 7.0013191368e+20,
+   "peak_slip_m": 10.19,
+   "t50_s": 45.2,
+   "t95_s": 78.6,
+   "L80mom_km": 167.0,
+   "centroid_lat": 37.242,
+   "centroid_lon": 37.072,
+   "centroid_depth_km": 15.0,
+   "centroid_from_epicentre_km": 5.0,
+   "centroid_azimuth_deg": 71.0,
+   "edge_fractions_pct": {
+    "strike_start_col": 3.8,
+    "strike_end_col": 4.6,
+    "up_dip_row": 16.3,
+    "down_dip_row": 8.6
+   }
+  },
+  "GC_NP2": {
+   "objective": 0.195225194,
+   "basis": "pre-v0.5",
+   "strike": 143.0,
+   "dip": 86.0,
+   "grid": "35x7",
+   "Mw": 7.828,
+   "M0_Nm": 6.961980022e+20,
+   "peak_slip_m": 10.96,
+   "t50_s": 41.0,
+   "t95_s": 75.3,
+   "L80mom_km": 144.0,
+   "centroid_lat": 37.374,
+   "centroid_lon": 36.867,
+   "centroid_depth_km": 16.3,
+   "centroid_from_epicentre_km": 21.0,
+   "centroid_azimuth_deg": 322.0,
+   "edge_fractions_pct": {
+    "strike_start_col": 2.6,
+    "strike_end_col": 1.3,
+    "up_dip_row": 12.1,
+    "down_dip_row": 9.3
+   }
+  },
+  "EXPFF_NP1": {
+   "objective": null,
+   "basis": "pre-v0.5",
+   "strike": 54.2,
+   "dip": 87.6,
+   "grid": "49x9",
+   "Mw": 7.828,
+   "M0_Nm": 6.958292328999999e+20,
+   "peak_slip_m": 11.39,
+   "t50_s": 43.4,
+   "t95_s": 76.9,
+   "L80mom_km": 183.0,
+   "centroid_lat": 37.381,
+   "centroid_lon": 37.291,
+   "centroid_depth_km": 17.2,
+   "centroid_from_epicentre_km": 30.0,
+   "centroid_azimuth_deg": 55.0,
+   "edge_fractions_pct": {
+    "strike_start_col": 0.7,
+    "strike_end_col": 0.3,
+    "up_dip_row": 12.2,
+    "down_dip_row": 5.7
+   }
+  },
+  "EXPGN_NP1": {
+   "objective": null,
+   "basis": "pre-v0.5",
+   "strike": 54.2,
+   "dip": 87.6,
+   "grid": "49x9",
+   "Mw": 7.83,
+   "M0_Nm": 7.001650387101001e+20,
+   "peak_slip_m": 15.7,
+   "t50_s": 44.5,
+   "t95_s": 81.9,
+   "L80mom_km": 208.0,
+   "centroid_lat": 37.435,
+   "centroid_lon": 37.381,
+   "centroid_depth_km": 14.1,
+   "centroid_from_epicentre_km": 40.0,
+   "centroid_azimuth_deg": 54.0,
+   "edge_fractions_pct": {
+    "strike_start_col": 0.9,
+    "strike_end_col": 4.1,
+    "up_dip_row": 16.8,
+    "down_dip_row": 1.9
+   }
+  }
+ },
+ "pairs": {
+  "V05_3125": {
+   "R1_pct": 4.9,
+   "lower": "NP2"
+  },
+  "V05_60": {
+   "R1_pct": 5.72,
+   "lower": "NP2"
+  },
+  "patched_3125": {
+   "R1_pct": 1.13,
+   "lower": "NP1"
+  },
+  "patched_60": {
+   "R1_pct": 2.17,
+   "lower": "NP1"
+  },
+  "GCMT_3125": {
+   "R1_pct": 6.16,
+   "lower": "NP1"
+  },
+  "published_oldGF": {
+   "R1_pct": 0.16,
+   "lower": "NP1"
+  },
+  "vs_patched_pct": {
+   "GC_NP1": -1.7,
+   "GC_NP2": 3.2
+  }
+ },
+ "W26_patched_NP2_updip": {
+  "edge_pct": 0.14721781028370312,
+  "status": "refused before computation: one more row puts the top at 0.41 km, above the installed 0.5 km limit"
+ },
+ "three_segment": {
+  "farfield": {
+   "scalar_Mw": 7.8308320789500705,
+   "peak_slip_m": 11.181564940000001,
+   "t95_s": 79.44934055279779,
+   "t99_s": 175.83313731977384,
+   "moment_fraction_by_segment": [
+    0.03732233755793495,
+    0.6845613527711796,
+    0.27811630967088546
+   ]
+  },
+  "joint": {
+   "scalar_Mw": 7.8316429507223555,
+   "peak_slip_m": 13.08845825,
+   "t95_s": 79.87909369116872,
+   "t99_s": 140.30921078526978,
+   "moment_fraction_by_segment": [
+    0.031168428726326077,
+    0.6534155865998225,
+    0.31541598467385157
+   ]
+  },
+  "sar-mask5": {
+   "scalar_Mw": 7.832237399882687,
+   "peak_slip_m": 10.62818481,
+   "t95_s": 93.84485258796158,
+   "t99_s": 178.71876902491292,
+   "moment_fraction_by_segment": [
+    0.034777227449907265,
+    0.6424045062745651,
+    0.32281826627552757
+   ]
+  }
+ },
+ "layer1_times": {
+  "farfield": {
+   "variant": "farfield",
+   "plane": "NP1",
+   "t95_s": 76.98414608091286,
+   "t99_s": 83.15808742017579,
+   "bp_peak_count": 117,
+   "station_count": 152,
+   "ff_mass_integral_relative_error": -5.2295501262733524e-11
+  },
+  "joint": {
+   "variant": "joint",
+   "plane": "NP1",
+   "t95_s": 82.01432344439993,
+   "t99_s": 90.5219892166253,
+   "bp_peak_count": 117,
+   "station_count": 152,
+   "ff_mass_integral_relative_error": -8.19991852196722e-11
+  }
+ },
+ "bp_psf_guard": {
+  "NA": "unresolved",
+  "AK": "unresolved"
+ }
+}

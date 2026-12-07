@@ -1,0 +1,104 @@
+{
+ "schema": "b1_joint.v1",
+ "event_id": "us7000dflf",
+ "generated": "2026-12-07",
+ "no_new_inversion": true,
+ "source_runs": [
+  "<project>/handoff/codex_event_campaign_20261205/runs/us7000dflf_early_recheck_20261206/runs/PB_NP2",
+  "public/data/ff-np2-zr.txt",
+  "public/data/automatic-ff-moment-rate.csv",
+  "public/data/bp-peaks.csv",
+  "public/data/bp-psf-guard-20261206.json"
+ ],
+ "ff_model": "published A ZR NP2 (no v0.5 FF rerun for this event)",
+ "patched_PB_NP2_times": {
+  "T_main_s": 49.6,
+  "t_peak_s": 21.7,
+  "t90_s": 96.6,
+  "t95_s": 111.9,
+  "t50_s": 31.0
+ },
+ "bp_power_proxy": "positive_contrast_Erel per frame, 10-s running mean, normalised per array; T_bp20 = last time >= 20 % of peak within 0-121.9 s",
+ "rule": "BRIEF_B1RESULTS ADDENDUM 2026-12-07; W79: BP duration only from frames before pP-h",
+ "existing_joint_products": {
+  "automatic_integrated": "A slot: NP2 ZR slip with BP peaks (no duration number)"
+ },
+ "ff": {
+  "T_main_s": 54.1,
+  "t_peak_s": 24.5,
+  "t90_s": 75.6,
+  "t95_s": 84.0,
+  "t50_s": 31.2
+ },
+ "arrays": {
+  "AU": {
+   "psf": "pass",
+   "T_bp20_s": 45.5,
+   "depth_phase_cutoff_s": 3.6,
+   "duration_usable": false,
+   "n_peaks_before_Tmain": 50
+  },
+  "NA": {
+   "psf": "unresolved",
+   "T_bp20_s": 67.5,
+   "depth_phase_cutoff_s": 4.3,
+   "duration_usable": false,
+   "n_peaks_before_Tmain": 47
+  },
+  "SA": {
+   "psf": "unresolved",
+   "T_bp20_s": 84.6,
+   "depth_phase_cutoff_s": 4.2,
+   "duration_usable": false,
+   "n_peaks_before_Tmain": 50
+  }
+ },
+ "spatial": {
+  "n_peaks": 147,
+  "n_peaks_psf_pass": 50,
+  "frac_within_near_km_of_slip": 0.96,
+  "frac_within_near_km_psf_pass": 1.0,
+  "near_km": 50.0,
+  "median_dist_to_slip_km": 5.0,
+  "bp_along_strike_p10_p90_km": [
+   -84.0,
+   -2.0
+  ],
+  "bp_extent_p10_p90_km": 82.0,
+  "bp_slope_km_s": -1.72,
+  "bp_slope_psf_pass_km_s": -2.14,
+  "bp_centroid_az_deg": 328.0,
+  "bp_centroid_dist_km": 58.0,
+  "bp_main_cluster_to_peak_slip_km": 27.0,
+  "bp_main_cluster_to_ff_centroid_km": 37.0,
+  "ff_centroid_az_deg": 344.0,
+  "ff_centroid_dist_km": 37.0,
+  "peak_slip_az_deg": 337.0,
+  "peak_slip_dist_km": 47.0,
+  "strike_used_deg": 176.3,
+  "ff_grid_along_strike_km": [
+   -121.0,
+   114.0
+  ],
+  "ff_L80_km": 118.0
+ },
+ "bp_check": {
+  "spatial_ok": true,
+  "bp_window_end_s": 121.9,
+  "T_bp20_ref_s": 45.5,
+  "ref_arrays": "PSF-pass",
+  "bp_minus_Tmain_s": -8.6,
+  "result": "consistent"
+ },
+ "combined": {
+  "case": "ff_bp_check",
+  "duration_s": 54.0,
+  "range_s": [
+   54.0,
+   84.0
+  ],
+  "confidence": "medium",
+  "t95_over_Tmain": 1.55,
+  "t95_tail_caveat": true
+ }
+}

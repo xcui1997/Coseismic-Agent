@@ -1,0 +1,150 @@
+{
+ "schema": "b1_joint.v1",
+ "generated": "2026-12-07",
+ "no_new_inversion": true,
+ "source_runs": [
+  "<project>/handoff/event_review_magnitude_20261203/31_us6000t7zp/public/data/ffv05-np1-model.txt",
+  "<project>/handoff/event_review_magnitude_20261203/31_us6000t7zp/public/data/ffv05-np1_b_seed-7-moment-rate.csv",
+  "<project>/handoff/event_review_magnitude_20261203/31_us6000t7zp/public/data/bp-peaks-na.csv",
+  "<project>/handoff/event_review_magnitude_20261203/31_us6000t7zp/public/data/bp-peaks-eu.csv",
+  "<project>/handoff/event_review_magnitude_20261203/31_us6000t7zp/public/data/bp-guards-na.json",
+  "<project>/handoff/event_review_magnitude_20261203/31_us6000t7zp/public/data/bp-guards-eu.json"
+ ],
+ "rule": "BRIEF_B1RESULTS addendum: T_main = first time after the peak with moment rate < 10% of peak for >= 5 s; T_bp = same with BP power < 20%; PSF-pass arrays only for duration; W79 pP rule",
+ "case": "FF+BP check (BP unusable for duration: pP inside every window, W79)",
+ "ff_A": {
+  "T_main_s": 61.5,
+  "t_peak_s": 41.8,
+  "t90_s": 54.9,
+  "t95_s": 57.7
+ },
+ "ff_model": "A FF rerun on FM v0.5, NP1 29x7 (t7zc clock)",
+ "bp_end_s": {
+  "NA": {
+   "T_end_s": 58.7,
+   "t_peak_s": 46.7
+  },
+  "EU": {
+   "T_end_s": 77.1,
+   "t_peak_s": 61.4
+  }
+ },
+ "T_bp_s_support": 58.7,
+ "pP_minus_P_s": 3.1,
+ "bp_vs_Tmain_s": -2.8,
+ "duration_s": 61.5,
+ "range_s": [
+  57.7,
+  61.5
+ ],
+ "spatial": {
+  "ff_centroid": {
+   "lat": 10.376,
+   "lon": -68.39,
+   "dist_km": 18.2,
+   "az_deg": 88.0
+  },
+  "ff_peak_slip": {
+   "lat": 10.404,
+   "lon": -68.104
+  },
+  "arrays": {
+   "NA": {
+    "psf_pass": true,
+    "label": "PSF pass",
+    "n_frames": 21,
+    "along_min_km": 120.8,
+    "along_max_km": 187.0,
+    "extent_along_km": 66.2,
+    "max_dist_km": 187.2,
+    "centroid": {
+     "lat": 10.618,
+     "lon": -67.25,
+     "dist_km": 145.4,
+     "az_deg": 79.0
+    },
+    "offset_to_peak_slip_km": 96.4,
+    "offset_to_ff_centroid_km": 127.5,
+    "bp_centroid_updip_of_ff_centroid_km": 17.0,
+    "frac_on_slip_area": 0.0,
+    "median_dist_to_slip_area_km": 80.6
+   },
+   "EU": {
+    "psf_pass": false,
+    "label": "PSF borderline, support only",
+    "n_frames": 46,
+    "along_min_km": 0.9,
+    "along_max_km": 168.6,
+    "extent_along_km": 167.7,
+    "max_dist_km": 177.0,
+    "centroid": {
+     "lat": 10.594,
+     "lon": -67.723,
+     "dist_km": 94.4,
+     "az_deg": 75.0
+    },
+    "offset_to_peak_slip_km": 46.7,
+    "offset_to_ff_centroid_km": 76.9,
+    "bp_centroid_updip_of_ff_centroid_km": 18.4,
+    "frac_on_slip_area": 0.26,
+    "median_dist_to_slip_area_km": 29.3
+   }
+  }
+ },
+ "spatial_vs_expanded_grid_candidate": {
+  "ff_centroid": {
+   "lat": 10.444,
+   "lon": -67.762,
+   "dist_km": 87.3,
+   "az_deg": 85.0
+  },
+  "ff_peak_slip": {
+   "lat": 10.453,
+   "lon": -67.869
+  },
+  "arrays": {
+   "NA": {
+    "psf_pass": true,
+    "label": "PSF pass",
+    "n_frames": 21,
+    "along_min_km": 120.8,
+    "along_max_km": 187.2,
+    "extent_along_km": 66.4,
+    "max_dist_km": 187.2,
+    "centroid": {
+     "lat": 10.618,
+     "lon": -67.25,
+     "dist_km": 145.4,
+     "az_deg": 79.0
+    },
+    "offset_to_peak_slip_km": 70.1,
+    "offset_to_ff_centroid_km": 59.2,
+    "bp_centroid_updip_of_ff_centroid_km": 12.9,
+    "frac_on_slip_area": 0.9,
+    "median_dist_to_slip_area_km": 6.6
+   },
+   "EU": {
+    "psf_pass": false,
+    "label": "PSF borderline, support only",
+    "n_frames": 46,
+    "along_min_km": 1.3,
+    "along_max_km": 170.3,
+    "extent_along_km": 169.0,
+    "max_dist_km": 177.0,
+    "centroid": {
+     "lat": 10.594,
+     "lon": -67.723,
+     "dist_km": 94.4,
+     "az_deg": 75.0
+    },
+    "offset_to_peak_slip_km": 22.4,
+    "offset_to_ff_centroid_km": 17.3,
+    "bp_centroid_updip_of_ff_centroid_km": 16.2,
+    "frac_on_slip_area": 0.83,
+    "median_dist_to_slip_area_km": 7.1
+   }
+  }
+ },
+ "power_definition": "peak_over_event_max of the saved peak tables, renormalised to the 0-120 s maximum",
+ "existing_joint_product": "A automatic-integrated slot: BP passes the A grid end by ~25 s and reaches t7zp by ~40-45 s; moment rate peaks 38-50 s, no quiet gap"
+}

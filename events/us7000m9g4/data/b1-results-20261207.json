@@ -1,0 +1,146 @@
+{
+ "schema": "b1_results.v1",
+ "generated": "2026-12-07",
+ "no_new_inversion": true,
+ "source_runs": [
+  "<project>/handoff/event_review_magnitude_20261203/32_us7000m9g4/public/data/ffv05-np1-model.txt",
+  "<project>/handoff/event_review_magnitude_20261203/32_us7000m9g4/public/data/ffv05-np2-model.txt",
+  "<project>/handoff/event_review_magnitude_20261203/32_us7000m9g4/public/data/ff-v05-summary.json",
+  "<project>/handoff/codex_event_campaign_20261205/runs/us7000m9g4_claude/refgeom_newbin_20261206/runs/REF_NP2",
+  "<project>/handoff/event_review_magnitude_20261203/32_us7000m9g4/public/data/ff-refgeom-newbin-20261206.json",
+  "<project>/handoff/codex_event_campaign_20261205/runs/us7000m9g4_claude/recheck_20261206/zr_patched/us7000m9g4/ff/runs_consumer_v2",
+  "<project>/handoff/event_review_magnitude_20261203/32_us7000m9g4/public/data/ff-recheck-20261206.json",
+  "<project>/handoff/event_review_magnitude_20261203/32_us7000m9g4/public/data/ffzr-summary.json",
+  "<project>/handoff/event_review_magnitude_20261203/32_us7000m9g4/public/data/fm-tweight-decision.json",
+  "<project>/handoff/ff_rerun_v05_20261206/us7000m9g4/FF_RERUN_SUMMARY.json"
+ ],
+ "note": "Values recomputed from saved models only: Mw from summed subfault moment; t50/t95 from the saved moment-rate function (native rise/fall); L80mom = along-strike length holding 10-90% of moment; edge_pct = moment share of first/last column and top/bottom row; objective as recorded by the run (modelling_summary or its summary JSON).",
+ "candidates": {
+  "A_v05_NP1": {
+   "objective": 0.201423168,
+   "Mw": 7.408,
+   "M0_Nm": 1.63e+20,
+   "peak_slip_m": 1.75,
+   "t50_s": 13.2,
+   "t95_s": 57.6,
+   "L80mom_km": 53.0,
+   "centroid_depth_km": 41.6,
+   "edge_pct": {
+    "first_col": 0.3,
+    "last_col": 3.6,
+    "top_row": 0.4,
+    "bottom_row": 4.5
+   },
+   "grid": "15x15",
+   "strike": 35.1,
+   "dip": 52.9,
+   "source": "<project>/handoff/event_review_magnitude_20261203/32_us7000m9g4/public/data/ffv05-np1-model.txt + <project>/handoff/event_review_magnitude_20261203/32_us7000m9g4/public/data/ffv05-np1_b_seed-7-moment-rate.csv",
+   "basis": "v0.5",
+   "R1_pct": 1.36,
+   "lower_plane": "NP1 (35/53, SE-dipping)"
+  },
+  "A_v05_NP2": {
+   "objective": 0.204152599,
+   "Mw": 7.408,
+   "M0_Nm": 1.631e+20,
+   "peak_slip_m": 1.84,
+   "t50_s": 12.6,
+   "t95_s": 35.4,
+   "L80mom_km": 36.0,
+   "centroid_depth_km": 40.6,
+   "edge_pct": {
+    "first_col": 0.8,
+    "last_col": 0.9,
+    "top_row": 1.1,
+    "bottom_row": 4.3
+   },
+   "grid": "15x15",
+   "strike": 204.2,
+   "dip": 37.6,
+   "source": "<project>/handoff/event_review_magnitude_20261203/32_us7000m9g4/public/data/ffv05-np2-model.txt + <project>/handoff/event_review_magnitude_20261203/32_us7000m9g4/public/data/ffv05-np2_b_seed-7-moment-rate.csv"
+  },
+  "GCMT_E_patched": {
+   "objective": 0.191986769,
+   "Mw": 7.49,
+   "M0_Nm": 2.166e+20,
+   "peak_slip_m": 1.94,
+   "t50_s": 14.2,
+   "t95_s": 65.3,
+   "L80mom_km": 65.0,
+   "centroid_depth_km": 44.1,
+   "edge_pct": {
+    "first_col": 0.8,
+    "last_col": 4.4,
+    "top_row": 0.3,
+    "bottom_row": 3.6
+   },
+   "grid": "15x15",
+   "strike": 17.8,
+   "dip": 57.8,
+   "source": "<project>/handoff/codex_event_campaign_20261205/runs/us7000m9g4_claude/refgeom_newbin_20261206/runs/REF_NP2",
+   "basis": "pre-v0.5",
+   "R1_pct": 6.41,
+   "lower": "NP2 E-dip",
+   "R1_old_binary_pct": 1.58,
+   "vs_patched_ZR_same_family_pct": -11.7
+  },
+  "ZR_NP1_patched": {
+   "objective": 0.210258722,
+   "Mw": 7.491,
+   "M0_Nm": 2.169e+20,
+   "peak_slip_m": 2.54,
+   "t50_s": 13.6,
+   "t95_s": 56.4,
+   "L80mom_km": 46.0,
+   "centroid_depth_km": 39.5,
+   "edge_pct": {
+    "first_col": 2.1,
+    "last_col": 1.7,
+    "top_row": 2.6,
+    "bottom_row": 2.9
+   },
+   "grid": "15x15",
+   "strike": 224.8,
+   "dip": 23.8,
+   "source": "<project>/handoff/codex_event_campaign_20261205/runs/us7000m9g4_claude/recheck_20261206/zr_patched/us7000m9g4/ff/runs_consumer_v2/NP1/B_seed-7",
+   "basis": "pre-v0.5",
+   "R1_pct": 3.39,
+   "lower": "NP1 (225/24, NW-dipping)"
+  },
+  "ZR_NP2_patched": {
+   "objective": 0.217385411,
+   "Mw": 7.491,
+   "M0_Nm": 2.168e+20,
+   "peak_slip_m": 2.44,
+   "t50_s": 13.8,
+   "t95_s": 54.3,
+   "L80mom_km": 58.0,
+   "centroid_depth_km": 32.1,
+   "edge_pct": {
+    "first_col": 0.4,
+    "last_col": 4.4,
+    "top_row": 6.0,
+    "bottom_row": 1.2
+   },
+   "grid": "17x13",
+   "strike": 359.1,
+   "dip": 72.9,
+   "source": "<project>/handoff/codex_event_campaign_20261205/runs/us7000m9g4_claude/recheck_20261206/zr_patched/us7000m9g4/ff/runs_consumer_v2/NP2/B_seed-7"
+  }
+ },
+ "recorded": {
+  "selector_w0": {
+   "chosen_weight": 0.0,
+   "status": "ok",
+   "objectives": [
+    0.19136548,
+    0.195644081
+   ],
+   "R1_pct": 2.24,
+   "Mw": 7.38,
+   "vs_old_ZR_NP1_pct": -6.9,
+   "green_tele": "old binary"
+  },
+  "GCMT_NW_patched_objective": 0.204284757
+ }
+}

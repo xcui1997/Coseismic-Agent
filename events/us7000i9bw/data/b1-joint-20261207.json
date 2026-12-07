@@ -1,0 +1,70 @@
+{
+ "schema": "b1_joint.v1",
+ "generated": "2026-12-07",
+ "no_new_inversion": true,
+ "source_runs": [
+  "<project>/handoff/event_review_magnitude_20261203/17_us7000i9bw/public/data/ff-v05-np2-model.txt",
+  "<project>/handoff/event_review_magnitude_20261203/17_us7000i9bw/public/data/ff-v05-np2-moment-rate.csv",
+  "<project>/handoff/event_review_magnitude_20261203/17_us7000i9bw/public/data/ff-v05-np1-model.txt",
+  "<project>/handoff/event_review_magnitude_20261203/17_us7000i9bw/public/data/bp-balanced-frames-guarded.csv",
+  "<project>/handoff/event_review_magnitude_20261203/17_us7000i9bw/public/data/bp-guards.json"
+ ],
+ "rule": "BRIEF_B1RESULTS.md ADDENDUM: T_main = first time after the peak when the FF moment rate stays < 10% of peak for >= 5 s; T_bp = same with BP power < 20% (3-frame mean); BP unusable -> duration = T_main, range T_main-t95. Spatial check uses NA (borderline PSF) QC frames only.",
+ "ff_A_NP2": {
+  "T_main_s": 29.9,
+  "t90_s": 58.9,
+  "t95_s": 64.9,
+  "peak_rate_time_s": 21.7
+ },
+ "ff_A_NP1": {
+  "T_main_s": 33.1,
+  "t90_s": 51.6,
+  "t95_s": 57.4,
+  "peak_rate_time_s": 20.5
+ },
+ "bp_array_end_timing_support_s": {
+  "NA (PSF borderline)": 40.2,
+  "EU": 49.3,
+  "SA": 47.7
+ },
+ "bp_qc_frames": {
+  "NA (PSF borderline)": 56,
+  "EU": 67,
+  "SA": 72
+ },
+ "combined": {
+  "T_main_s": 29.9,
+  "t90_s": 58.9,
+  "t95_s": 64.9,
+  "bp_usable_for_duration": false,
+  "bp_reason": "NA PSF borderline (1994 km2, W52), EU/SA unresolved; pP at ~8 s (W79): no interpretable pre-pP frame",
+  "case": "FF+BP check",
+  "duration_s": 29.9,
+  "range_s": [
+   29.9,
+   64.9
+  ],
+  "t95_tail_caveat": true
+ },
+ "spatial_NA_qc_frames_before_T_main": {
+  "n_frames": 23,
+  "bp_centroid_along_km": 11.9,
+  "bp_centroid_from_epi_km": 17.4,
+  "bp_centroid_az_deg": 338.0,
+  "ff_centroid_along_km": 6.2,
+  "ff_centroid_az_deg": 255.0,
+  "ff_centroid_from_epi_km": 7.7,
+  "peak_slip_along_km": 22.0,
+  "offset_bp_centroid_to_peak_slip_km": 31.0,
+  "offset_bp_centroid_to_ff_centroid_km": 18.1,
+  "bp_extent_p10_p90_along_km": [
+   0.0,
+   31.6
+  ],
+  "bp_extent_km": 31.6,
+  "frac_bp_within_20km_of_slip_area": 0.91,
+  "migration_slope_km_per_s": 1.6,
+  "strike_used": 291.0
+ },
+ "NA_qc_frames_after_T_main": 33
+}

@@ -1,0 +1,309 @@
+{
+ "schema": "b1_results.v1",
+ "generated": "2026-12-07",
+ "no_new_inversion": true,
+ "source_runs": [
+  "<project>/handoff/event_review_magnitude_20261203/16_us6000iitd/public/data/ffzr-summary_pre_v05.json",
+  "<project>/handoff/event_review_magnitude_20261203/16_us6000iitd/public/data/fm-tweight-decision.json",
+  "<project>/handoff/event_review_magnitude_20261203/16_us6000iitd/public/data/bp-guards.json",
+  "<project>/handoff/event_review_magnitude_20261203/16_us6000iitd/public/data/ffv05-summary.json",
+  "<project>/handoff/ff_rerun_v05_20261206/us6000iitd/FF_RERUN_SUMMARY.json",
+  "<project>/handoff/ff_rerun_v05_20261206/us6000iitd/notes.json"
+ ],
+ "note": "Values from saved FF models and summaries only. t50/t95 from the cumulative saved moment rate; L80 = along-strike length holding 10-90% of moment; edge_pct = share of model moment on the first/last column and top/bottom row; centroid = moment-weighted subfault position.",
+ "candidates": {
+  "v05_NP1": {
+   "label": "v0.5 FF NP1 (A)",
+   "basis": "v0.5",
+   "objective": 0.154611379,
+   "model": "<project>/handoff/event_review_magnitude_20261203/16_us6000iitd/public/data/ffv05-np1-model.txt",
+   "rate_source": "<project>/handoff/event_review_magnitude_20261203/16_us6000iitd/public/data/ffv05-np1_b_seed-7-moment-rate.csv",
+   "strike": 74.9,
+   "dip": 83.5,
+   "Mw": 7.582,
+   "peak_slip_m": 2.38,
+   "t50_s": 14.1,
+   "t95_s": 64.1,
+   "L80mom_km": 116.0,
+   "edge_pct": {
+    "first_col": 5.2,
+    "last_col": 1.5,
+    "top_row": 2.7,
+    "bottom_row": 1.6
+   },
+   "grid": "15x15 cells of 11.34x9.36 km",
+   "centroid_lat": -6.317,
+   "centroid_lon": 146.43,
+   "centroid_depth_km": 118.6,
+   "centroid_from_epicentre_km": 8.0,
+   "centroid_azimuth_deg": 253.0
+  },
+  "v05_NP2": {
+   "label": "v0.5 FF NP2 (A)",
+   "basis": "v0.5",
+   "objective": 0.15128617,
+   "model": "<project>/handoff/event_review_magnitude_20261203/16_us6000iitd/public/data/ffv05-np2-model.txt",
+   "rate_source": "<project>/handoff/event_review_magnitude_20261203/16_us6000iitd/public/data/ffv05-np2_b_seed-7-moment-rate.csv",
+   "strike": 338.5,
+   "dip": 46.1,
+   "Mw": 7.582,
+   "peak_slip_m": 2.14,
+   "t50_s": 13.6,
+   "t95_s": 61.8,
+   "L80mom_km": 62.0,
+   "edge_pct": {
+    "first_col": 1.5,
+    "last_col": 4.4,
+    "top_row": 0.9,
+    "bottom_row": 2.8
+   },
+   "grid": "15x15 cells of 11.34x9.36 km",
+   "centroid_lat": -6.258,
+   "centroid_lon": 146.521,
+   "centroid_depth_km": 119.4,
+   "centroid_from_epicentre_km": 5.0,
+   "centroid_azimuth_deg": 25.0
+  },
+  "v05_NP1_v6": {
+   "label": "v0.5 NP1 6.0 km/s",
+   "basis": "v0.5",
+   "objective": 0.149600774,
+   "model": "<project>/handoff/event_review_magnitude_20261203/16_us6000iitd/public/data/ffv05-np1-v6-model.txt",
+   "rate_source": "<project>/handoff/event_review_magnitude_20261203/16_us6000iitd/public/data/ffv05-np1_b_v6_seed-7-moment-rate.csv",
+   "strike": 74.9,
+   "dip": 83.5,
+   "Mw": 7.582,
+   "peak_slip_m": 2.28,
+   "t50_s": 14.2,
+   "t95_s": 62.9,
+   "L80mom_km": 117.0,
+   "edge_pct": {
+    "first_col": 5.7,
+    "last_col": 3.5,
+    "top_row": 2.4,
+    "bottom_row": 1.7
+   },
+   "grid": "15x15 cells of 11.34x9.36 km",
+   "centroid_lat": -6.314,
+   "centroid_lon": 146.438,
+   "centroid_depth_km": 118.1,
+   "centroid_from_epicentre_km": 8.0,
+   "centroid_azimuth_deg": 253.0
+  },
+  "v05_NP2_v6": {
+   "label": "v0.5 NP2 6.0 km/s",
+   "basis": "v0.5",
+   "objective": 0.145676136,
+   "model": "<project>/handoff/event_review_magnitude_20261203/16_us6000iitd/public/data/ffv05-np2-v6-model.txt",
+   "rate_source": "<project>/handoff/event_review_magnitude_20261203/16_us6000iitd/public/data/ffv05-np2_b_v6_seed-7-moment-rate.csv",
+   "strike": 338.5,
+   "dip": 46.1,
+   "Mw": 7.582,
+   "peak_slip_m": 2.05,
+   "t50_s": 13.6,
+   "t95_s": 58.5,
+   "L80mom_km": 64.0,
+   "edge_pct": {
+    "first_col": 1.5,
+    "last_col": 1.7,
+    "top_row": 2.5,
+    "bottom_row": 3.3
+   },
+   "grid": "15x15 cells of 11.34x9.36 km",
+   "centroid_lat": -6.277,
+   "centroid_lon": 146.509,
+   "centroid_depth_km": 117.3,
+   "centroid_from_epicentre_km": 2.0,
+   "centroid_azimuth_deg": 16.0
+  },
+  "zr_NP1": {
+   "label": "ZR FF NP1 (old A)",
+   "basis": "pre-v0.5",
+   "objective": 0.164127946,
+   "model": "<project>/handoff/event_review_magnitude_20261203/16_us6000iitd/public/data/ffzr-np1-model_pre_v05.txt",
+   "rate_source": "<project>/handoff/event_review_magnitude_20261203/16_us6000iitd/public/data/ffzr-np1_b_seed-7-moment-rate_pre_v05.csv",
+   "strike": 246.1,
+   "dip": 89.3,
+   "Mw": 7.553,
+   "peak_slip_m": 2.34,
+   "t50_s": 13.3,
+   "t95_s": 60.6,
+   "L80mom_km": 57.0,
+   "edge_pct": {
+    "first_col": 1.7,
+    "last_col": 3.5,
+    "top_row": 2.3,
+    "bottom_row": 1.9
+   },
+   "grid": "15x15 cells of 10.98x9.06 km",
+   "centroid_lat": -6.285,
+   "centroid_lon": 146.525,
+   "centroid_depth_km": 116.6,
+   "centroid_from_epicentre_km": 3.0,
+   "centroid_azimuth_deg": 66.0
+  },
+  "zr_NP2": {
+   "label": "ZR FF NP2 (old A)",
+   "basis": "pre-v0.5",
+   "objective": 0.151698619,
+   "model": "<project>/handoff/event_review_magnitude_20261203/16_us6000iitd/public/data/ffzr-np2-model_pre_v05.txt",
+   "rate_source": "<project>/handoff/event_review_magnitude_20261203/16_us6000iitd/public/data/ffzr-np2_b_seed-7-moment-rate_pre_v05.csv",
+   "strike": 336.5,
+   "dip": 56.6,
+   "Mw": 7.554,
+   "peak_slip_m": 2.3,
+   "t50_s": 14.1,
+   "t95_s": 57.2,
+   "L80mom_km": 79.0,
+   "edge_pct": {
+    "first_col": 2.5,
+    "last_col": 3.1,
+    "top_row": 0.7,
+    "bottom_row": 1.6
+   },
+   "grid": "15x15 cells of 10.98x9.06 km",
+   "centroid_lat": -6.306,
+   "centroid_lon": 146.507,
+   "centroid_depth_km": 115.7,
+   "centroid_from_epicentre_km": 1.0,
+   "centroid_azimuth_deg": 164.0
+  },
+  "ref_NP1": {
+   "label": "W47 GCMT NP1",
+   "basis": "pre-v0.5",
+   "objective": 0.154443577,
+   "model": "<project>/handoff/event_review_magnitude_20261203/16_us6000iitd/public/data/ffzr-refgeom-np1-model.txt",
+   "rate_source": "<project>/handoff/event_review_magnitude_20261203/16_us6000iitd/public/data/ffzr-refgeom_np1_b_seed-7-moment-rate.csv",
+   "strike": 76.8,
+   "dip": 81.4,
+   "Mw": 7.553,
+   "peak_slip_m": 2.11,
+   "t50_s": 14.4,
+   "t95_s": 61.4,
+   "L80mom_km": 112.0,
+   "edge_pct": {
+    "first_col": 5.4,
+    "last_col": 3.4,
+    "top_row": 2.9,
+    "bottom_row": 2.2
+   },
+   "grid": "15x15 cells of 10.98x9.06 km",
+   "centroid_lat": -6.306,
+   "centroid_lon": 146.469,
+   "centroid_depth_km": 118.2,
+   "centroid_from_epicentre_km": 4.0,
+   "centroid_azimuth_deg": 252.0
+  },
+  "ref_NP2": {
+   "label": "W47 GCMT NP2",
+   "basis": "pre-v0.5",
+   "objective": 0.151922539,
+   "model": "<project>/handoff/event_review_magnitude_20261203/16_us6000iitd/public/data/ffzr-refgeom-np2-model.txt",
+   "rate_source": "<project>/handoff/event_review_magnitude_20261203/16_us6000iitd/public/data/ffzr-refgeom_np2_b_seed-7-moment-rate.csv",
+   "strike": 338.4,
+   "dip": 45.8,
+   "Mw": 7.553,
+   "peak_slip_m": 2.21,
+   "t50_s": 14.2,
+   "t95_s": 60.6,
+   "L80mom_km": 85.0,
+   "edge_pct": {
+    "first_col": 2.7,
+    "last_col": 3.2,
+    "top_row": 0.7,
+    "bottom_row": 3.5
+   },
+   "grid": "15x15 cells of 10.98x9.06 km",
+   "centroid_lat": -6.267,
+   "centroid_lon": 146.544,
+   "centroid_depth_km": 121.4,
+   "centroid_from_epicentre_km": 5.0,
+   "centroid_azimuth_deg": 55.0
+  }
+ },
+ "pairs": {
+  "v05_3125": {
+   "R1_pct": 2.2,
+   "lower": "NP2"
+  },
+  "v05_60": {
+   "R1_pct": 2.69,
+   "lower": "NP2"
+  },
+  "zr_3125": {
+   "R1_pct": 8.19,
+   "lower": "NP2"
+  },
+  "zr_60": {
+   "R1_pct": 8.67
+  },
+  "W47_gcmt": {
+   "R1_pct": 1.66,
+   "lower": "NP2"
+  },
+  "W47_NP1_vs_zr_NP1_pct": -5.9,
+  "W47_NP2_vs_zr_NP2_pct": 0.15
+ },
+ "fm_v05": {
+  "planes": [
+   [
+    75,
+    83,
+    -136
+   ],
+   [
+    339,
+    46,
+    -9
+   ]
+  ],
+  "Mw": 7.578,
+  "depth_km": 100.0,
+  "profile": "v05_standard (deep range, catalogue depth 116 km >= 70 km); not shallow branch, no CV damping",
+  "kagan_to_published_fm_deg": 15.4
+ },
+ "tweight_fm": {
+  "chosen_w": 0.0,
+  "heldout_gain_pct": 0.0,
+  "rows": [
+   {
+    "w": 0.0,
+    "L1": 0.5387
+   },
+   {
+    "w": 0.25,
+    "L1": 0.5484
+   },
+   {
+    "w": 0.5,
+    "L1": 0.5537
+   },
+   {
+    "w": 0.75,
+    "L1": 0.5728
+   },
+   {
+    "w": 1.0,
+    "L1": 0.5812
+   }
+  ]
+ },
+ "bp_guards": {
+  "W37": {
+   "half_power_area_km2": 4178.523715579234,
+   "max_sidelobe_beyond_60km": 0.2658343303019955,
+   "psf_long_axis_az_deg": 156.05602663733694,
+   "elongation": 1.0761502968311107,
+   "status": "unresolved",
+   "station_lon_range": [
+    -167.91141,
+    -132.4767
+   ],
+   "station_lat_range": [
+    26.82636,
+    71.0033
+   ]
+  },
+  "depth_phase_note": "pP-P ~29-30 s, sP-P ~42 s at 71-90 deg (iasp91, 2026-12-01 review); windows after ~25 s source time can contain depth phases"
+ }
+}

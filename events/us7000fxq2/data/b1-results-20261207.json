@@ -1,0 +1,658 @@
+{
+ "schema": "b1_results.v1",
+ "generated": "2026-12-07",
+ "event": "us7000fxq2",
+ "no_new_inversion": true,
+ "note": "Read from saved native FF runs (Solucion.txt, point_sources.txt, segments_data.json, modelling_summary.txt). Moment-rate quantiles from the native rise/fall functions (bpff_plot_overlay.moment_rate, dt 0.05 s); L80 = along-strike length holding 10-90 % of moment on the model grid; edge_pct = share of moment in the first/last column and top/bottom row; centroid = moment-weighted subfault position relative to the hypocentre cell.",
+ "source_runs": [
+  "<project>/handoff/codex_event_campaign_20261205/runs/us7000fxq2_claude/candidates_20261206/runs/LS015_NP1",
+  "<project>/handoff/codex_event_campaign_20261205/runs/us7000fxq2_claude/candidates_20261206/runs/LS05_NP1",
+  "<project>/handoff/codex_event_campaign_20261205/runs/us7000fxq2_claude/candidates_20261206/runs/LS05_NP2",
+  "<project>/handoff/codex_event_campaign_20261205/runs/us7000fxq2_claude/candidates_20261206/runs/LS05_v6_NP1",
+  "<project>/handoff/codex_event_campaign_20261205/runs/us7000fxq2_claude/candidates_20261206/runs/PB_NP1_B_seed-7",
+  "<project>/handoff/codex_event_campaign_20261205/runs/us7000fxq2_claude/candidates_20261206/runs/PB_NP1_B_v6_seed-7",
+  "<project>/handoff/codex_event_campaign_20261205/runs/us7000fxq2_claude/candidates_20261206/runs/PB_NP2_B_seed-7",
+  "<project>/handoff/codex_event_campaign_20261205/runs/us7000fxq2_claude/candidates_20261206/runs/PB_NP2_B_v6_seed-7",
+  "<project>/handoff/codex_event_campaign_20261205/runs/us7000fxq2_claude/candidates_20261206/runs/XL21_LS05_NP1",
+  "<project>/handoff/codex_event_campaign_20261205/runs/us7000fxq2_claude/candidates_20261206/runs/XL21_LS05_NP2",
+  "<project>/handoff/codex_event_campaign_20261205/runs/us7000fxq2_claude/candidates_20261206/runs/XL21_NP1",
+  "<project>/handoff/codex_event_campaign_20261205/runs/us7000fxq2_claude/fm_tweight",
+  "<project>/handoff/codex_event_campaign_20261205/runs/us7000fxq2_claude/zr_20261205/us7000fxq2/ff/runs_consumer_v2/NP1/B_seed-7",
+  "<project>/handoff/codex_event_campaign_20261205/runs/us7000fxq2_claude/zr_20261205/us7000fxq2/ff/runs_consumer_v2/NP1/B_v6_seed-7",
+  "<project>/handoff/codex_event_campaign_20261205/runs/us7000fxq2_claude/zr_20261205/us7000fxq2/ff/runs_consumer_v2/NP2/B_seed-7",
+  "<project>/handoff/codex_event_campaign_20261205/runs/us7000fxq2_claude/zr_20261205/us7000fxq2/ff/runs_consumer_v2/NP2/B_v6_seed-7",
+  "<project>/handoff/event_review_magnitude_20261203/26_us7000fxq2/public/data/candidates-20261206.json",
+  "<project>/handoff/event_review_magnitude_20261203/26_us7000fxq2/public/data/fm-v05-summary.json"
+ ],
+ "candidates": {
+  "PUB_NP1": {
+   "label": "Published A FF NP1 156/54, old green_tele",
+   "basis": "pre-v0.5",
+   "run": "<project>/handoff/codex_event_campaign_20261205/runs/us7000fxq2_claude/zr_20261205/us7000fxq2/ff/runs_consumer_v2/NP1/B_seed-7",
+   "objective": 0.162936255,
+   "Mw": 7.521,
+   "peak_slip_m": 1.58,
+   "t50_s": 15.9,
+   "t95_s": 67.8,
+   "centroid_depth_km": 122.3,
+   "centroid_from_hypocentre_km": 8.0,
+   "centroid_azimuth_deg": 149.0,
+   "segments": [
+    {
+     "strike": 156.0,
+     "dip": 53.9,
+     "grid": "15x15",
+     "peak_slip_m": 1.58,
+     "Mw": 7.521,
+     "L80_km": 99.0,
+     "edge_pct": {
+      "first_col": 3.7,
+      "last_col": 5.1,
+      "top_row": 3.1,
+      "bottom_row": 3.0
+     }
+    }
+   ],
+   "L80_km": 99.0,
+   "edge_pct": {
+    "first_col": 3.7,
+    "last_col": 5.1,
+    "top_row": 3.1,
+    "bottom_row": 3.0
+   },
+   "strike": 156.0,
+   "dip": 53.9
+  },
+  "PUB_NP2": {
+   "label": "Published A FF NP2 339/36, old green_tele",
+   "basis": "pre-v0.5",
+   "run": "<project>/handoff/codex_event_campaign_20261205/runs/us7000fxq2_claude/zr_20261205/us7000fxq2/ff/runs_consumer_v2/NP2/B_seed-7",
+   "objective": 0.16713196,
+   "Mw": 7.523,
+   "peak_slip_m": 1.69,
+   "t50_s": 16.0,
+   "t95_s": 63.9,
+   "centroid_depth_km": 123.1,
+   "centroid_from_hypocentre_km": 8.3,
+   "centroid_azimuth_deg": 171.0,
+   "segments": [
+    {
+     "strike": 339.1,
+     "dip": 36.1,
+     "grid": "15x15",
+     "peak_slip_m": 1.69,
+     "Mw": 7.523,
+     "L80_km": 83.3,
+     "edge_pct": {
+      "first_col": 3.5,
+      "last_col": 2.4,
+      "top_row": 3.6,
+      "bottom_row": 2.7
+     }
+    }
+   ],
+   "L80_km": 83.3,
+   "edge_pct": {
+    "first_col": 3.5,
+    "last_col": 2.4,
+    "top_row": 3.6,
+    "bottom_row": 2.7
+   },
+   "strike": 339.1,
+   "dip": 36.1
+  },
+  "PUB_NP1_v6": {
+   "label": "Published NP1 6.0 km/s",
+   "basis": "pre-v0.5",
+   "run": "<project>/handoff/codex_event_campaign_20261205/runs/us7000fxq2_claude/zr_20261205/us7000fxq2/ff/runs_consumer_v2/NP1/B_v6_seed-7",
+   "objective": 0.159670517,
+   "Mw": 7.522,
+   "peak_slip_m": 1.33,
+   "t50_s": 15.8,
+   "t95_s": 64.1,
+   "centroid_depth_km": 120.7,
+   "centroid_from_hypocentre_km": 10.8,
+   "centroid_azimuth_deg": 145.0,
+   "segments": [
+    {
+     "strike": 156.0,
+     "dip": 53.9,
+     "grid": "15x15",
+     "peak_slip_m": 1.33,
+     "Mw": 7.522,
+     "L80_km": 84.1,
+     "edge_pct": {
+      "first_col": 3.1,
+      "last_col": 5.0,
+      "top_row": 2.4,
+      "bottom_row": 2.3
+     }
+    }
+   ],
+   "L80_km": 84.1,
+   "edge_pct": {
+    "first_col": 3.1,
+    "last_col": 5.0,
+    "top_row": 2.4,
+    "bottom_row": 2.3
+   },
+   "strike": 156.0,
+   "dip": 53.9
+  },
+  "PUB_NP2_v6": {
+   "label": "Published NP2 6.0 km/s",
+   "basis": "pre-v0.5",
+   "run": "<project>/handoff/codex_event_campaign_20261205/runs/us7000fxq2_claude/zr_20261205/us7000fxq2/ff/runs_consumer_v2/NP2/B_v6_seed-7",
+   "objective": 0.159178406,
+   "Mw": 7.522,
+   "peak_slip_m": 1.44,
+   "t50_s": 15.9,
+   "t95_s": 63.7,
+   "centroid_depth_km": 122.8,
+   "centroid_from_hypocentre_km": 10.4,
+   "centroid_azimuth_deg": 170.0,
+   "segments": [
+    {
+     "strike": 339.1,
+     "dip": 36.1,
+     "grid": "15x15",
+     "peak_slip_m": 1.44,
+     "Mw": 7.522,
+     "L80_km": 90.3,
+     "edge_pct": {
+      "first_col": 4.0,
+      "last_col": 2.2,
+      "top_row": 3.8,
+      "bottom_row": 2.7
+     }
+    }
+   ],
+   "L80_km": 90.3,
+   "edge_pct": {
+    "first_col": 4.0,
+    "last_col": 2.2,
+    "top_row": 3.8,
+    "bottom_row": 2.7
+   },
+   "strike": 339.1,
+   "dip": 36.1
+  },
+  "PB_NP1": {
+   "label": "Paired baseline NP1, SH-fixed green_tele",
+   "basis": "pre-v0.5",
+   "run": "<project>/handoff/codex_event_campaign_20261205/runs/us7000fxq2_claude/candidates_20261206/runs/PB_NP1_B_seed-7",
+   "objective": 0.153440654,
+   "Mw": 7.525,
+   "peak_slip_m": 1.91,
+   "t50_s": 14.4,
+   "t95_s": 54.7,
+   "centroid_depth_km": 119.9,
+   "centroid_from_hypocentre_km": 9.5,
+   "centroid_azimuth_deg": 139.0,
+   "segments": [
+    {
+     "strike": 156.0,
+     "dip": 53.9,
+     "grid": "15x15",
+     "peak_slip_m": 1.91,
+     "Mw": 7.525,
+     "L80_km": 49.8,
+     "edge_pct": {
+      "first_col": 1.1,
+      "last_col": 2.7,
+      "top_row": 1.2,
+      "bottom_row": 1.2
+     }
+    }
+   ],
+   "L80_km": 49.8,
+   "edge_pct": {
+    "first_col": 1.1,
+    "last_col": 2.7,
+    "top_row": 1.2,
+    "bottom_row": 1.2
+   },
+   "strike": 156.0,
+   "dip": 53.9
+  },
+  "PB_NP2": {
+   "label": "Paired baseline NP2, SH-fixed",
+   "basis": "pre-v0.5",
+   "run": "<project>/handoff/codex_event_campaign_20261205/runs/us7000fxq2_claude/candidates_20261206/runs/PB_NP2_B_seed-7",
+   "objective": 0.158433825,
+   "Mw": 7.526,
+   "peak_slip_m": 1.95,
+   "t50_s": 14.4,
+   "t95_s": 56.8,
+   "centroid_depth_km": 121.4,
+   "centroid_from_hypocentre_km": 7.8,
+   "centroid_azimuth_deg": 189.0,
+   "segments": [
+    {
+     "strike": 339.1,
+     "dip": 36.1,
+     "grid": "15x15",
+     "peak_slip_m": 1.95,
+     "Mw": 7.526,
+     "L80_km": 52.1,
+     "edge_pct": {
+      "first_col": 0.7,
+      "last_col": 1.9,
+      "top_row": 3.4,
+      "bottom_row": 0.6
+     }
+    }
+   ],
+   "L80_km": 52.1,
+   "edge_pct": {
+    "first_col": 0.7,
+    "last_col": 1.9,
+    "top_row": 3.4,
+    "bottom_row": 0.6
+   },
+   "strike": 339.1,
+   "dip": 36.1
+  },
+  "PB_NP1_v6": {
+   "label": "Paired NP1 6.0 km/s",
+   "basis": "pre-v0.5",
+   "run": "<project>/handoff/codex_event_campaign_20261205/runs/us7000fxq2_claude/candidates_20261206/runs/PB_NP1_B_v6_seed-7",
+   "objective": 0.146599501,
+   "Mw": 7.526,
+   "peak_slip_m": 1.7,
+   "t50_s": 14.4,
+   "t95_s": 51.4,
+   "centroid_depth_km": 120.0,
+   "centroid_from_hypocentre_km": 10.8,
+   "centroid_azimuth_deg": 142.0,
+   "segments": [
+    {
+     "strike": 156.0,
+     "dip": 53.9,
+     "grid": "15x15",
+     "peak_slip_m": 1.7,
+     "Mw": 7.526,
+     "L80_km": 51.4,
+     "edge_pct": {
+      "first_col": 1.5,
+      "last_col": 3.7,
+      "top_row": 0.9,
+      "bottom_row": 1.3
+     }
+    }
+   ],
+   "L80_km": 51.4,
+   "edge_pct": {
+    "first_col": 1.5,
+    "last_col": 3.7,
+    "top_row": 0.9,
+    "bottom_row": 1.3
+   },
+   "strike": 156.0,
+   "dip": 53.9
+  },
+  "PB_NP2_v6": {
+   "label": "Paired NP2 6.0 km/s",
+   "basis": "pre-v0.5",
+   "run": "<project>/handoff/codex_event_campaign_20261205/runs/us7000fxq2_claude/candidates_20261206/runs/PB_NP2_B_v6_seed-7",
+   "objective": 0.147943974,
+   "Mw": 7.525,
+   "peak_slip_m": 1.83,
+   "t50_s": 14.4,
+   "t95_s": 54.0,
+   "centroid_depth_km": 121.4,
+   "centroid_from_hypocentre_km": 10.6,
+   "centroid_azimuth_deg": 181.0,
+   "segments": [
+    {
+     "strike": 339.1,
+     "dip": 36.1,
+     "grid": "15x15",
+     "peak_slip_m": 1.83,
+     "Mw": 7.525,
+     "L80_km": 52.2,
+     "edge_pct": {
+      "first_col": 1.3,
+      "last_col": 0.8,
+      "top_row": 2.9,
+      "bottom_row": 0.8
+     }
+    }
+   ],
+   "L80_km": 52.2,
+   "edge_pct": {
+    "first_col": 1.3,
+    "last_col": 0.8,
+    "top_row": 2.9,
+    "bottom_row": 0.8
+   },
+   "strike": 339.1,
+   "dip": 36.1
+  },
+  "LS05_NP1": {
+   "label": "W58 low smoothing 0.05 NP1",
+   "basis": "pre-v0.5",
+   "run": "<project>/handoff/codex_event_campaign_20261205/runs/us7000fxq2_claude/candidates_20261206/runs/LS05_NP1",
+   "objective": 0.151194111,
+   "Mw": 7.525,
+   "peak_slip_m": 2.23,
+   "t50_s": 14.2,
+   "t95_s": 55.2,
+   "centroid_depth_km": 121.0,
+   "centroid_from_hypocentre_km": 10.8,
+   "centroid_azimuth_deg": 146.0,
+   "segments": [
+    {
+     "strike": 156.0,
+     "dip": 53.9,
+     "grid": "15x15",
+     "peak_slip_m": 2.23,
+     "Mw": 7.525,
+     "L80_km": 44.5,
+     "edge_pct": {
+      "first_col": 2.0,
+      "last_col": 4.8,
+      "top_row": 0.8,
+      "bottom_row": 1.8
+     }
+    }
+   ],
+   "L80_km": 44.5,
+   "edge_pct": {
+    "first_col": 2.0,
+    "last_col": 4.8,
+    "top_row": 0.8,
+    "bottom_row": 1.8
+   },
+   "strike": 156.0,
+   "dip": 53.9
+  },
+  "LS015_NP1": {
+   "label": "W58 low smoothing 0.015 NP1",
+   "basis": "pre-v0.5",
+   "run": "<project>/handoff/codex_event_campaign_20261205/runs/us7000fxq2_claude/candidates_20261206/runs/LS015_NP1",
+   "objective": 0.145529389,
+   "Mw": 7.526,
+   "peak_slip_m": 2.39,
+   "t50_s": 14.3,
+   "t95_s": 53.4,
+   "centroid_depth_km": 119.0,
+   "centroid_from_hypocentre_km": 10.2,
+   "centroid_azimuth_deg": 137.0,
+   "segments": [
+    {
+     "strike": 156.0,
+     "dip": 53.9,
+     "grid": "15x15",
+     "peak_slip_m": 2.39,
+     "Mw": 7.526,
+     "L80_km": 38.7,
+     "edge_pct": {
+      "first_col": 2.0,
+      "last_col": 1.2,
+      "top_row": 3.6,
+      "bottom_row": 1.1
+     }
+    }
+   ],
+   "L80_km": 38.7,
+   "edge_pct": {
+    "first_col": 2.0,
+    "last_col": 1.2,
+    "top_row": 3.6,
+    "bottom_row": 1.1
+   },
+   "strike": 156.0,
+   "dip": 53.9
+  },
+  "LS05_v6_NP1": {
+   "label": "W58 low smoothing 0.05 + 6.0 km/s NP1",
+   "basis": "pre-v0.5",
+   "run": "<project>/handoff/codex_event_campaign_20261205/runs/us7000fxq2_claude/candidates_20261206/runs/LS05_v6_NP1",
+   "objective": 0.13856861,
+   "Mw": 7.526,
+   "peak_slip_m": 2.26,
+   "t50_s": 14.3,
+   "t95_s": 51.5,
+   "centroid_depth_km": 119.0,
+   "centroid_from_hypocentre_km": 16.3,
+   "centroid_azimuth_deg": 144.0,
+   "segments": [
+    {
+     "strike": 156.0,
+     "dip": 53.9,
+     "grid": "15x15",
+     "peak_slip_m": 2.26,
+     "Mw": 7.526,
+     "L80_km": 62.8,
+     "edge_pct": {
+      "first_col": 0.5,
+      "last_col": 4.3,
+      "top_row": 2.5,
+      "bottom_row": 1.7
+     }
+    }
+   ],
+   "L80_km": 62.8,
+   "edge_pct": {
+    "first_col": 0.5,
+    "last_col": 4.3,
+    "top_row": 2.5,
+    "bottom_row": 1.7
+   },
+   "strike": 156.0,
+   "dip": 53.9
+  },
+  "XL21_NP1": {
+   "label": "W57 elongated grid 21 columns NP1",
+   "basis": "pre-v0.5",
+   "run": "<project>/handoff/codex_event_campaign_20261205/runs/us7000fxq2_claude/candidates_20261206/runs/XL21_NP1",
+   "objective": 0.14642027,
+   "Mw": 7.526,
+   "peak_slip_m": 1.9,
+   "t50_s": 14.4,
+   "t95_s": 57.9,
+   "centroid_depth_km": 119.7,
+   "centroid_from_hypocentre_km": 13.6,
+   "centroid_azimuth_deg": 144.0,
+   "segments": [
+    {
+     "strike": 156.0,
+     "dip": 53.9,
+     "grid": "21x15",
+     "peak_slip_m": 1.9,
+     "Mw": 7.526,
+     "L80_km": 51.8,
+     "edge_pct": {
+      "first_col": 0.8,
+      "last_col": 0.5,
+      "top_row": 3.0,
+      "bottom_row": 0.6
+     }
+    }
+   ],
+   "L80_km": 51.8,
+   "edge_pct": {
+    "first_col": 0.8,
+    "last_col": 0.5,
+    "top_row": 3.0,
+    "bottom_row": 0.6
+   },
+   "strike": 156.0,
+   "dip": 53.9
+  },
+  "XL21_LS05_NP1": {
+   "label": "W57 elongated grid + low smoothing NP1",
+   "basis": "pre-v0.5",
+   "run": "<project>/handoff/codex_event_campaign_20261205/runs/us7000fxq2_claude/candidates_20261206/runs/XL21_LS05_NP1",
+   "objective": 0.143611908,
+   "Mw": 7.526,
+   "peak_slip_m": 2.06,
+   "t50_s": 14.2,
+   "t95_s": 59.7,
+   "centroid_depth_km": 121.6,
+   "centroid_from_hypocentre_km": 14.5,
+   "centroid_azimuth_deg": 150.0,
+   "segments": [
+    {
+     "strike": 156.0,
+     "dip": 53.9,
+     "grid": "21x15",
+     "peak_slip_m": 2.06,
+     "Mw": 7.526,
+     "L80_km": 45.1,
+     "edge_pct": {
+      "first_col": 1.2,
+      "last_col": 0.6,
+      "top_row": 2.3,
+      "bottom_row": 1.0
+     }
+    }
+   ],
+   "L80_km": 45.1,
+   "edge_pct": {
+    "first_col": 1.2,
+    "last_col": 0.6,
+    "top_row": 2.3,
+    "bottom_row": 1.0
+   },
+   "strike": 156.0,
+   "dip": 53.9
+  },
+  "LS05_NP2": {
+   "label": "W58 low smoothing 0.05 NP2",
+   "basis": "pre-v0.5",
+   "run": "<project>/handoff/codex_event_campaign_20261205/runs/us7000fxq2_claude/candidates_20261206/runs/LS05_NP2",
+   "objective": 0.15331994,
+   "Mw": 7.526,
+   "peak_slip_m": 2.47,
+   "t50_s": 14.2,
+   "t95_s": 56.1,
+   "centroid_depth_km": 122.3,
+   "centroid_from_hypocentre_km": 9.7,
+   "centroid_azimuth_deg": 175.0,
+   "segments": [
+    {
+     "strike": 339.1,
+     "dip": 36.1,
+     "grid": "15x15",
+     "peak_slip_m": 2.47,
+     "Mw": 7.526,
+     "L80_km": 46.7,
+     "edge_pct": {
+      "first_col": 1.1,
+      "last_col": 2.6,
+      "top_row": 3.9,
+      "bottom_row": 1.2
+     }
+    }
+   ],
+   "L80_km": 46.7,
+   "edge_pct": {
+    "first_col": 1.1,
+    "last_col": 2.6,
+    "top_row": 3.9,
+    "bottom_row": 1.2
+   },
+   "strike": 339.1,
+   "dip": 36.1
+  },
+  "XL21_LS05_NP2": {
+   "label": "W57 elongated grid + low smoothing NP2",
+   "basis": "pre-v0.5",
+   "run": "<project>/handoff/codex_event_campaign_20261205/runs/us7000fxq2_claude/candidates_20261206/runs/XL21_LS05_NP2",
+   "objective": 0.143078953,
+   "Mw": 7.526,
+   "peak_slip_m": 2.29,
+   "t50_s": 14.3,
+   "t95_s": 58.7,
+   "centroid_depth_km": 121.5,
+   "centroid_from_hypocentre_km": 15.8,
+   "centroid_azimuth_deg": 173.0,
+   "segments": [
+    {
+     "strike": 339.1,
+     "dip": 36.1,
+     "grid": "21x15",
+     "peak_slip_m": 2.29,
+     "Mw": 7.526,
+     "L80_km": 51.7,
+     "edge_pct": {
+      "first_col": 0.7,
+      "last_col": 0.9,
+      "top_row": 5.0,
+      "bottom_row": 0.8
+     }
+    }
+   ],
+   "L80_km": 51.7,
+   "edge_pct": {
+    "first_col": 0.7,
+    "last_col": 0.9,
+    "top_row": 5.0,
+    "bottom_row": 0.8
+   },
+   "strike": 339.1,
+   "dip": 36.1
+  }
+ },
+ "pairs_R1": {
+  "published_NP1_vs_NP2": {
+   "R1_pct": 2.58,
+   "lower": "PUB_NP1"
+  },
+  "paired_NP1_vs_NP2": {
+   "R1_pct": 3.25,
+   "lower": "PB_NP1"
+  },
+  "paired_v6_NP1_vs_NP2": {
+   "R1_pct": 0.92,
+   "lower": "PB_NP1_v6"
+  }
+ },
+ "objective_change_pct": {
+  "PB_v6_vs_PB_NP1": -4.46,
+  "PB_v6_vs_PB_NP2": -6.62
+ },
+ "other_candidates": {
+  "A_v05_FM": {
+   "basis": "v0.5",
+   "Mw": 7.51,
+   "planes": [
+    [
+     154,
+     54,
+     -92
+    ],
+    [
+     338,
+     37,
+     -87
+    ]
+   ],
+   "klass": "II",
+   "kagan_to_pre_v05_deg": 1.7,
+   "source": "_shared/a_grades.json"
+  },
+  "T_weight_selector": {
+   "basis": "pre-v0.5",
+   "weight": 0,
+   "flag": "T_destabilizes_solution_rejected",
+   "research_w0": {
+    "Mw": 7.36,
+    "kagan_usgs_deg": 50,
+    "centroid_offset_km": 555
+   },
+   "quality": "W50 failed; FF not run",
+   "source": "codex_event_campaign_20261205/results/us7000fxq2.md"
+  },
+  "W58_synthetic_recovery": {
+   "basis": "pre-v0.5",
+   "E35_target_centroid_km": 28.0,
+   "E35_target_L80_km": 45.6,
+   "E35_recovered_centroid_km": "7.8-14.1 (with noise), 13.6-17.1 (no noise)",
+   "C30_recovered_centroid_km": "-0.7 to -0.1",
+   "source": "public/data/candidates-20261206.json (misfits, centroids, L80 in campaign table)"
+  }
+ }
+}

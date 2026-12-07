@@ -1,0 +1,236 @@
+{
+ "schema": "b1_joint.v1",
+ "generated": "2026-12-07",
+ "no_new_inversion": true,
+ "source_runs": [
+  "<project>/handoff/event_review_magnitude_20261203/32_us7000m9g4/public/data/ffv05-np1-model.txt",
+  "<project>/handoff/event_review_magnitude_20261203/32_us7000m9g4/public/data/ffv05-np1_b_seed-7-moment-rate.csv",
+  "<project>/handoff/event_review_magnitude_20261203/32_us7000m9g4/public/data/bp-frames-guarded.csv",
+  "<project>/handoff/event_review_magnitude_20261203/32_us7000m9g4/public/data/bp-guards.json"
+ ],
+ "rule": "BRIEF_B1RESULTS addendum: T_main = first time after the moment-rate peak with rate < 10% of peak for >= 5 s; T_bp = first time after the BP power peak with power < 20% of peak for >= 5 s (PSF-pass arrays; others support only); W79: windows containing pP/sP cannot extend a duration. BP power = per-frame peak statistic of the saved frame tables, normalised to its 0-120 s maximum (time = window centre after P, ~ time after origin).",
+ "case": "FF+BP check (BP unusable for duration: pP-P 11.2 s, only windows centred <= 6.2 s are clean, W57/W79)",
+ "ff_A": {
+  "T_main_s": 19.8,
+  "t_peak_s": 12.7,
+  "t90_s": 54.2,
+  "t95_s": 57.6
+ },
+ "ff_model": "A FF rerun on FM v0.5, NP1 35/53 (lower objective, R1 1.36%)",
+ "bp_end_s": {
+  "AU": {
+   "T_end_s": 57.0,
+   "t_peak_s": 5.0
+  },
+  "EU": {
+   "T_end_s": 53.0,
+   "t_peak_s": 6.0
+  },
+  "AK": {
+   "T_end_s": 40.0,
+   "t_peak_s": 5.0
+  },
+  "NA": {
+   "T_end_s": 49.0,
+   "t_peak_s": 8.0
+  }
+ },
+ "T_bp_s_support": 57.0,
+ "pP_minus_P_s": 11.2,
+ "clean_window_end_s": 6.2,
+ "bp_vs_Tmain_s": 37.2,
+ "duration_s": 19.8,
+ "range_s": [
+  19.8,
+  57.6
+ ],
+ "spatial": {
+  "ff_centroid": {
+   "lat": 23.869,
+   "lon": 121.638,
+   "dist_km": 5.6,
+   "az_deg": 47.0
+  },
+  "ff_peak_slip": {
+   "lat": 23.921,
+   "lon": 121.554
+  },
+  "arrays": {
+   "AU": {
+    "psf_pass": true,
+    "label": "PSF pass",
+    "n_frames": 15,
+    "along_min_km": -18.2,
+    "along_max_km": 9.1,
+    "extent_along_km": 27.3,
+    "max_dist_km": 22.2,
+    "centroid": {
+     "lat": 23.821,
+     "lon": 121.598,
+     "dist_km": 1.7,
+     "az_deg": 180.0
+    },
+    "offset_to_peak_slip_km": 12.0,
+    "offset_to_ff_centroid_km": 6.8,
+    "bp_centroid_updip_of_ff_centroid_km": 0.2,
+    "frac_on_slip_area": 1.0,
+    "median_dist_to_slip_area_km": 2.9
+   },
+   "EU": {
+    "psf_pass": false,
+    "label": "PSF unresolved, support only",
+    "n_frames": 15,
+    "along_min_km": 0.0,
+    "along_max_km": 18.2,
+    "extent_along_km": 18.2,
+    "max_dist_km": 24.5,
+    "centroid": {
+     "lat": 23.905,
+     "lon": 121.593,
+     "dist_km": 7.7,
+     "az_deg": 356.0
+    },
+    "offset_to_peak_slip_km": 4.3,
+    "offset_to_ff_centroid_km": 6.1,
+    "bp_centroid_updip_of_ff_centroid_km": 6.0,
+    "frac_on_slip_area": 1.0,
+    "median_dist_to_slip_area_km": 4.1
+   },
+   "AK": {
+    "psf_pass": false,
+    "label": "PSF unresolved, support only",
+    "n_frames": 15,
+    "along_min_km": -35.7,
+    "along_max_km": 0.0,
+    "extent_along_km": 35.7,
+    "max_dist_km": 37.8,
+    "centroid": {
+     "lat": 23.751,
+     "lon": 121.457,
+     "dist_km": 17.1,
+     "az_deg": 237.0
+    },
+    "offset_to_peak_slip_km": 21.3,
+    "offset_to_ff_centroid_km": 22.6,
+    "bp_centroid_updip_of_ff_centroid_km": 7.5,
+    "frac_on_slip_area": 1.0,
+    "median_dist_to_slip_area_km": 2.9
+   },
+   "NA": {
+    "psf_pass": false,
+    "label": "PSF unresolved, two-peaked, support only",
+    "n_frames": 15,
+    "along_min_km": 9.1,
+    "along_max_km": 51.3,
+    "extent_along_km": 42.2,
+    "max_dist_km": 56.5,
+    "centroid": {
+     "lat": 23.997,
+     "lon": 121.606,
+     "dist_km": 18.0,
+     "az_deg": 3.0
+    },
+    "offset_to_peak_slip_km": 10.0,
+    "offset_to_ff_centroid_km": 14.5,
+    "bp_centroid_updip_of_ff_centroid_km": 10.8,
+    "frac_on_slip_area": 0.93,
+    "median_dist_to_slip_area_km": 4.1
+   }
+  }
+ },
+ "spatial_clean_windows": {
+  "ff_centroid": {
+   "lat": 23.869,
+   "lon": 121.638,
+   "dist_km": 5.6,
+   "az_deg": 47.0
+  },
+  "ff_peak_slip": {
+   "lat": 23.921,
+   "lon": 121.554
+  },
+  "arrays": {
+   "AU": {
+    "psf_pass": true,
+    "label": "PSF pass",
+    "n_frames": 2,
+    "along_min_km": 0.0,
+    "along_max_km": 0.0,
+    "extent_along_km": 0.0,
+    "max_dist_km": 0.0,
+    "centroid": {
+     "lat": 23.836,
+     "lon": 121.598,
+     "dist_km": 0.0,
+     "az_deg": 0.0
+    },
+    "offset_to_peak_slip_km": 10.4,
+    "offset_to_ff_centroid_km": 5.6,
+    "bp_centroid_updip_of_ff_centroid_km": 1.2,
+    "frac_on_slip_area": 1.0,
+    "median_dist_to_slip_area_km": 2.9
+   },
+   "EU": {
+    "psf_pass": false,
+    "label": "PSF unresolved, support only",
+    "n_frames": 2,
+    "along_min_km": 0.0,
+    "along_max_km": 0.0,
+    "extent_along_km": 0.0,
+    "max_dist_km": 0.0,
+    "centroid": {
+     "lat": 23.836,
+     "lon": 121.598,
+     "dist_km": 0.0,
+     "az_deg": 0.0
+    },
+    "offset_to_peak_slip_km": 10.4,
+    "offset_to_ff_centroid_km": 5.6,
+    "bp_centroid_updip_of_ff_centroid_km": 1.2,
+    "frac_on_slip_area": 1.0,
+    "median_dist_to_slip_area_km": 2.9
+   },
+   "AK": {
+    "psf_pass": false,
+    "label": "PSF unresolved, support only",
+    "n_frames": 2,
+    "along_min_km": 0.0,
+    "along_max_km": 0.0,
+    "extent_along_km": 0.0,
+    "max_dist_km": 0.0,
+    "centroid": {
+     "lat": 23.836,
+     "lon": 121.598,
+     "dist_km": 0.0,
+     "az_deg": 0.0
+    },
+    "offset_to_peak_slip_km": 10.4,
+    "offset_to_ff_centroid_km": 5.6,
+    "bp_centroid_updip_of_ff_centroid_km": 1.2,
+    "frac_on_slip_area": 1.0,
+    "median_dist_to_slip_area_km": 2.9
+   },
+   "NA": {
+    "psf_pass": false,
+    "label": "PSF unresolved, two-peaked, support only",
+    "n_frames": 2,
+    "along_min_km": 9.1,
+    "along_max_km": 9.1,
+    "extent_along_km": 0.0,
+    "max_dist_km": 11.1,
+    "centroid": {
+     "lat": 23.936,
+     "lon": 121.598,
+     "dist_km": 11.1,
+     "az_deg": 0.0
+    },
+    "offset_to_peak_slip_km": 4.7,
+    "offset_to_ff_centroid_km": 8.4,
+    "bp_centroid_updip_of_ff_centroid_km": 7.6,
+    "frac_on_slip_area": 1.0,
+    "median_dist_to_slip_area_km": 4.1
+   }
+  }
+ },
+ "existing_joint_product": "A automatic-integrated slot: FF moment-rate peak ~10-13 s and BP power decay ~10-20 s broadly coincide; no BP duration or direction"
+}

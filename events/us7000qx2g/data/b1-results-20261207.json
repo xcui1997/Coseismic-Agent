@@ -1,0 +1,368 @@
+{
+ "schema": "b1_results.v1",
+ "event_id": "us7000qx2g",
+ "generated": "2026-12-07",
+ "no_new_inversion": true,
+ "source_runs": [
+  "<project>/handoff/codex_event_campaign_20261205/runs/us7000qx2g_zr/zr_20261205",
+  "<project>/handoff/codex_event_campaign_20261205/runs/us7000qx2g_candidates_20261206",
+  "<coseismic-agent-v6>/runs/claude_us7000qx2g_20261205/fm/us7000qx2g/ZRTgate_mw/multiweight",
+  "<coseismic-agent-v6>/runs/codex_us7000qx2g_20261205/bp/EU/native/velocity",
+  "public/data/cand20261206-base-np1-model.txt, public/data/cand20261206-base-np1-v6-model.txt, public/data/cand20261206-base-np2-model.txt, public/data/cand20261206-base-np2-v6-model.txt, public/data/cand20261206-ref-np1-model.txt, public/data/cand20261206-ref-np2-model.txt, public/data/ffzr-np1-model.txt, public/data/ffzr-np1-v6-model.txt, public/data/ffzr-np2-model.txt, public/data/ffzr-np2-v6-model.txt, public/data/b1-candidates-20261206.json, public/data/fm-v05-solution.json, public/data/fm-tweight-decision.json, public/data/bp-w37-psf-guard.json, public/data/gnss-joint-comparison.json"
+ ],
+ "note": "t95_s from the saved run summaries (b1-candidates-20261206.json); t95_recomputed_s and other model statistics recomputed from the saved model files (native rise/fall, boxcar subfault/v_r); objectives and main-pulse end from b1-candidates-20261206.json; L80mom = along-strike length holding 10-90% of moment; edge_pct = moment share in the first/last column and top/bottom row.",
+ "fm_v05": {
+  "mw": 7.822,
+  "planes": [
+   [
+    34.1,
+    67.7,
+    89.7
+   ],
+   [
+    214.9,
+    22.3,
+    90.8
+   ]
+  ],
+  "r_ind2": "determinate",
+  "superseded": {
+   "label": "installed ZR, 2026-11-29",
+   "planes": [
+    [
+     203,
+     27,
+     84
+    ],
+    [
+     30,
+     64,
+     93
+    ]
+   ],
+   "mw": 7.729,
+   "kagan_to_v05_deg": 7.9,
+   "dmw": 0.093
+  }
+ },
+ "tweight": {
+  "chosen": 0.5,
+  "heldout_gain_pct": 2.97,
+  "Mw_w05": 7.828,
+  "basis": "pre-v0.5 production FM"
+ },
+ "R1_pct": {
+  "published_3.125": 3.87,
+  "published_6.0": 2.58,
+  "patched_3.125": 4.73,
+  "patched_6.0": 3.78,
+  "reference_geometry_patched_3.125": 2.48
+ },
+ "R1_lower": {
+  "published_3.125": "NP1",
+  "published_6.0": "NP1",
+  "patched_3.125": "NP1",
+  "patched_6.0": "NP1",
+  "reference_geometry_patched_3.125": "NP1"
+ },
+ "W47_objective_change_pct": {
+  "np1": 5.22,
+  "np2": 2.95
+ },
+ "bp_guard": {
+  "verdict": "Refined pP rule (W79): delta 8.1 s > 5 s -> branch c. Duration not available (pP at 8.1 s). Direction not available (pP at 8.1 s): EU (PSF pass) moves only ~50 km SW (< 100 km); AU (PSF pass) shows 103-146 km SW single-peak frames at 48-65 s that, although matched in direction by the A FF moment, are contradicted by EU in the same interval (W54) and are weak. Strict -> refined: unchanged. SW positions remain diagnostic; frames after pP include depth-phase energy.",
+  "classes": null
+ },
+ "candidates": {
+  "A_np1": {
+   "strike": 30.0,
+   "dip": 63.7,
+   "vr_km_s": 3.125,
+   "Mw": 7.733,
+   "M0_Nm": 4.9977756352e+20,
+   "peak_slip_m": 4.69,
+   "t50_s": 25.3,
+   "t95_s": 53.2,
+   "L80mom_km": 74.0,
+   "grid_km": [
+    169.0,
+    60.0
+   ],
+   "edge_pct": {
+    "strike_start": 2.3,
+    "strike_end": 0.8,
+    "down_dip": 3.8,
+    "up_dip_top_row": 6.1
+   },
+   "centroid_lat": 52.909,
+   "centroid_lon": 160.515,
+   "centroid_depth_km": 29.3,
+   "centroid_from_epicentre_km": 29.0,
+   "centroid_azimuth_deg": 208.0,
+   "objective": 0.143245637,
+   "main_pulse_end_s": 37.04,
+   "t95_recomputed_s": 53.1
+  },
+  "A_np2": {
+   "strike": 202.8,
+   "dip": 26.5,
+   "vr_km_s": 3.125,
+   "Mw": 7.732,
+   "M0_Nm": 4.9813678442000004e+20,
+   "peak_slip_m": 3.16,
+   "t50_s": 26.0,
+   "t95_s": 55.5,
+   "L80mom_km": 62.0,
+   "grid_km": [
+    168.0,
+    120.0
+   ],
+   "edge_pct": {
+    "strike_start": 0.4,
+    "strike_end": 3.1,
+    "down_dip": 0.8,
+    "up_dip_top_row": 1.7
+   },
+   "centroid_lat": 52.973,
+   "centroid_lon": 160.67,
+   "centroid_depth_km": 24.9,
+   "centroid_from_epicentre_km": 19.0,
+   "centroid_azimuth_deg": 190.0,
+   "objective": 0.148782566,
+   "main_pulse_end_s": 38.09,
+   "t95_recomputed_s": 55.5
+  },
+  "A_np1_v6": {
+   "strike": 30.0,
+   "dip": 63.7,
+   "vr_km_s": 6.0,
+   "Mw": 7.732,
+   "M0_Nm": 4.99568793889e+20,
+   "peak_slip_m": 4.15,
+   "t50_s": 25.1,
+   "t95_s": 50.6,
+   "L80mom_km": 79.0,
+   "grid_km": [
+    169.0,
+    60.0
+   ],
+   "edge_pct": {
+    "strike_start": 1.7,
+    "strike_end": 0.6,
+    "down_dip": 4.0,
+    "up_dip_top_row": 6.4
+   },
+   "centroid_lat": 52.918,
+   "centroid_lon": 160.518,
+   "centroid_depth_km": 28.7,
+   "centroid_from_epicentre_km": 28.0,
+   "centroid_azimuth_deg": 209.0,
+   "objective": 0.142013505,
+   "main_pulse_end_s": 37.26,
+   "t95_recomputed_s": 50.5
+  },
+  "A_np2_v6": {
+   "strike": 202.8,
+   "dip": 26.5,
+   "vr_km_s": 6.0,
+   "Mw": 7.732,
+   "M0_Nm": 4.9892387292e+20,
+   "peak_slip_m": 2.15,
+   "t50_s": 25.8,
+   "t95_s": 51.8,
+   "L80mom_km": 72.0,
+   "grid_km": [
+    168.0,
+    120.0
+   ],
+   "edge_pct": {
+    "strike_start": 0.5,
+    "strike_end": 2.2,
+    "down_dip": 1.1,
+    "up_dip_top_row": 2.6
+   },
+   "centroid_lat": 52.95,
+   "centroid_lon": 160.622,
+   "centroid_depth_km": 25.9,
+   "centroid_from_epicentre_km": 22.0,
+   "centroid_azimuth_deg": 197.0,
+   "objective": 0.145678952,
+   "main_pulse_end_s": 37.36,
+   "t95_recomputed_s": 51.7
+  },
+  "base_np1": {
+   "strike": 30.0,
+   "dip": 63.7,
+   "vr_km_s": 3.125,
+   "Mw": 7.733,
+   "M0_Nm": 5.002591106000001e+20,
+   "peak_slip_m": 4.85,
+   "t50_s": 25.7,
+   "t95_s": 51.0,
+   "L80mom_km": 68.0,
+   "grid_km": [
+    169.0,
+    60.0
+   ],
+   "edge_pct": {
+    "strike_start": 2.0,
+    "strike_end": 0.7,
+    "down_dip": 4.8,
+    "up_dip_top_row": 6.0
+   },
+   "centroid_lat": 52.901,
+   "centroid_lon": 160.508,
+   "centroid_depth_km": 29.4,
+   "centroid_from_epicentre_km": 30.0,
+   "centroid_azimuth_deg": 208.0,
+   "objective": 0.149723962,
+   "main_pulse_end_s": 36.58,
+   "t95_recomputed_s": 50.9
+  },
+  "base_np2": {
+   "strike": 202.8,
+   "dip": 26.5,
+   "vr_km_s": 3.125,
+   "Mw": 7.732,
+   "M0_Nm": 4.9874613146e+20,
+   "peak_slip_m": 2.56,
+   "t50_s": 26.4,
+   "t95_s": 52.8,
+   "L80mom_km": 50.0,
+   "grid_km": [
+    168.0,
+    120.0
+   ],
+   "edge_pct": {
+    "strike_start": 0.4,
+    "strike_end": 2.0,
+    "down_dip": 0.6,
+    "up_dip_top_row": 2.2
+   },
+   "centroid_lat": 52.986,
+   "centroid_lon": 160.613,
+   "centroid_depth_km": 26.9,
+   "centroid_from_epicentre_km": 19.0,
+   "centroid_azimuth_deg": 202.0,
+   "objective": 0.156811908,
+   "main_pulse_end_s": 37.78,
+   "t95_recomputed_s": 52.7
+  },
+  "base_np1_v6": {
+   "strike": 30.0,
+   "dip": 63.7,
+   "vr_km_s": 6.0,
+   "Mw": 7.733,
+   "M0_Nm": 5.0007003257999996e+20,
+   "peak_slip_m": 4.55,
+   "t50_s": 25.6,
+   "t95_s": 47.2,
+   "L80mom_km": 71.0,
+   "grid_km": [
+    169.0,
+    60.0
+   ],
+   "edge_pct": {
+    "strike_start": 1.8,
+    "strike_end": 0.7,
+    "down_dip": 5.7,
+    "up_dip_top_row": 6.3
+   },
+   "centroid_lat": 52.879,
+   "centroid_lon": 160.493,
+   "centroid_depth_km": 30.1,
+   "centroid_from_epicentre_km": 33.0,
+   "centroid_azimuth_deg": 208.0,
+   "objective": 0.14557156,
+   "main_pulse_end_s": 36.79,
+   "t95_recomputed_s": 47.2
+  },
+  "base_np2_v6": {
+   "strike": 202.8,
+   "dip": 26.5,
+   "vr_km_s": 6.0,
+   "Mw": 7.732,
+   "M0_Nm": 4.982880493199999e+20,
+   "peak_slip_m": 2.82,
+   "t50_s": 26.3,
+   "t95_s": 51.9,
+   "L80mom_km": 57.0,
+   "grid_km": [
+    168.0,
+    120.0
+   ],
+   "edge_pct": {
+    "strike_start": 0.5,
+    "strike_end": 2.6,
+    "down_dip": 0.8,
+    "up_dip_top_row": 3.1
+   },
+   "centroid_lat": 52.937,
+   "centroid_lon": 160.614,
+   "centroid_depth_km": 25.9,
+   "centroid_from_epicentre_km": 24.0,
+   "centroid_azimuth_deg": 197.0,
+   "objective": 0.151080176,
+   "main_pulse_end_s": 37.22,
+   "t95_recomputed_s": 51.9
+  },
+  "ref_np1": {
+   "strike": 39.3,
+   "dip": 75.1,
+   "vr_km_s": 3.125,
+   "Mw": 7.735,
+   "M0_Nm": 5.0429001714500003e+20,
+   "peak_slip_m": 5.57,
+   "t50_s": 26.3,
+   "t95_s": 36.9,
+   "L80mom_km": 71.0,
+   "grid_km": [
+    169.0,
+    55.0
+   ],
+   "edge_pct": {
+    "strike_start": 0.1,
+    "strike_end": 0.3,
+    "down_dip": 3.5,
+    "up_dip_top_row": 11.2
+   },
+   "centroid_lat": 52.929,
+   "centroid_lon": 160.416,
+   "centroid_depth_km": 24.3,
+   "centroid_from_epicentre_km": 31.0,
+   "centroid_azimuth_deg": 221.0,
+   "objective": 0.157541931,
+   "main_pulse_end_s": 38.89,
+   "t95_recomputed_s": 36.8
+  },
+  "ref_np2": {
+   "strike": 211.0,
+   "dip": 15.0,
+   "vr_km_s": 3.125,
+   "Mw": 7.733,
+   "M0_Nm": 5.0111315121100004e+20,
+   "peak_slip_m": 2.36,
+   "t50_s": 27.1,
+   "t95_s": 37.3,
+   "L80mom_km": 66.0,
+   "grid_km": [
+    168.0,
+    139.0
+   ],
+   "edge_pct": {
+    "strike_start": 0.3,
+    "strike_end": 2.1,
+    "down_dip": 0.2,
+    "up_dip_top_row": 0.4
+   },
+   "centroid_lat": 52.977,
+   "centroid_lon": 160.461,
+   "centroid_depth_km": 28.4,
+   "centroid_from_epicentre_km": 25.0,
+   "centroid_azimuth_deg": 223.0,
+   "objective": 0.161443904,
+   "main_pulse_end_s": 38.81,
+   "t95_recomputed_s": 37.3
+  }
+ }
+}
