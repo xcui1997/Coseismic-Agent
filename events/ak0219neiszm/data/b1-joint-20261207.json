@@ -3,19 +3,48 @@
  "event_id": "ak0219neiszm",
  "generated": "2026-12-07",
  "no_new_inversion": true,
+ "basis": "v0.5",
  "source_runs": [
-  "public/data/ff-np2-b.txt",
-  "public/data/ff-agent-second-120.txt",
+  "<project>/handoff/b1_v05_rerun_20261207/ak0219neiszm/ff_work/ak0219neiszm/ff/runs_consumer_v2/NP2/B_seed-7",
+  "<project>/handoff/b1_v05_rerun_20261207/ak0219neiszm/agent_ws/L2_120s/ak0219neiszm/ff/runs_consumer_v2/NP2/B_seed-7",
   "public/data/bp-peaks.csv",
   "public/data/bp-psf-guard-20261206.json"
  ],
- "ff_model": "A far-field NP2 15x15 (published; FF kept under v0.5, not rerun)",
+ "ff_model": "A FF recipe rerun on the v0.5 FM, NP2 15x15 (b1_v05_rerun_20261207; SH-fixed GF)",
  "layer2_120s_times": {
-  "T_main_s": 99.4,
-  "t_peak_s": 24.5,
-  "t90_s": 83.5,
-  "t95_s": 95.9,
+  "T_main_s": 93.4,
+  "t_peak_s": 23.8,
+  "t90_s": 76.3,
+  "t95_s": 87.5,
   "t50_s": 36.6
+ },
+ "published_A": {
+  "model": "published A far-field NP2 15x15 (pre-v0.5 FM, pre-fix GF)",
+  "ff": {
+   "T_main_s": 99.8,
+   "t_peak_s": 24.8,
+   "t90_s": 86.6,
+   "t95_s": 104.8,
+   "t50_s": 36.7
+  },
+  "combined": {
+   "case": "ff_bp_check",
+   "duration_s": 100.0,
+   "range_s": [
+    100.0,
+    105.0
+   ],
+   "confidence": "low",
+   "t95_over_Tmain": 1.05,
+   "t95_tail_caveat": false
+  },
+  "layer2_120s_times": {
+   "T_main_s": 99.4,
+   "t_peak_s": 24.5,
+   "t90_s": 83.5,
+   "t95_s": 95.9,
+   "t50_s": 36.6
+  }
  },
  "bp_power_proxy": "positive_contrast_Erel per frame, 10-s running mean, normalised per array; T_bp20 = last time >= 20 % of peak within 0-116.9 s (W40 window)",
  "rule": "BRIEF_B1RESULTS ADDENDUM 2026-12-07; W79: BP duration only from frames before pP-h",
@@ -24,11 +53,11 @@
   "note": "A integrated figure: FF-based working time ~127 s = t99 of the NP2 + GNSS model; far-field t99 153 s"
  },
  "ff": {
-  "T_main_s": 99.8,
-  "t_peak_s": 24.8,
-  "t90_s": 86.6,
-  "t95_s": 104.8,
-  "t50_s": 36.7
+  "T_main_s": 86.2,
+  "t_peak_s": 26.3,
+  "t90_s": 81.7,
+  "t95_s": 105.2,
+  "t50_s": 36.4
  },
  "arrays": {
   "NA": {
@@ -36,62 +65,62 @@
    "T_bp20_s": 75.7,
    "depth_phase_cutoff_s": 5.2,
    "duration_usable": false,
-   "n_peaks_before_Tmain": 85
+   "n_peaks_before_Tmain": 71
   },
   "EU": {
    "psf": "pass",
    "T_bp20_s": 71.7,
    "depth_phase_cutoff_s": 5.7,
    "duration_usable": false,
-   "n_peaks_before_Tmain": 88
+   "n_peaks_before_Tmain": 77
   }
  },
  "spatial": {
-  "n_peaks": 173,
-  "n_peaks_psf_pass": 173,
-  "frac_within_near_km_of_slip": 0.84,
-  "frac_within_near_km_psf_pass": 0.84,
+  "n_peaks": 148,
+  "n_peaks_psf_pass": 148,
+  "frac_within_near_km_of_slip": 0.97,
+  "frac_within_near_km_psf_pass": 0.97,
   "near_km": 50.0,
   "median_dist_to_slip_km": 10.0,
   "bp_along_strike_p10_p90_km": [
    -147.0,
    0.0
   ],
-  "bp_extent_p10_p90_km": 147.0,
-  "bp_slope_km_s": -1.85,
-  "bp_slope_psf_pass_km_s": -1.85,
+  "bp_extent_p10_p90_km": 148.0,
+  "bp_slope_km_s": -2.13,
+  "bp_slope_psf_pass_km_s": -2.13,
   "bp_centroid_az_deg": 67.0,
-  "bp_centroid_dist_km": 66.0,
-  "bp_main_cluster_to_peak_slip_km": 49.0,
-  "bp_main_cluster_to_ff_centroid_km": 30.0,
-  "ff_centroid_az_deg": 76.0,
-  "ff_centroid_dist_km": 26.0,
-  "peak_slip_az_deg": 17.0,
-  "peak_slip_dist_km": 12.0,
-  "strike_used_deg": 244.6,
+  "bp_centroid_dist_km": 65.0,
+  "bp_main_cluster_to_peak_slip_km": 43.0,
+  "bp_main_cluster_to_ff_centroid_km": 17.0,
+  "ff_centroid_az_deg": 66.0,
+  "ff_centroid_dist_km": 35.0,
+  "peak_slip_az_deg": 26.0,
+  "peak_slip_dist_km": 13.0,
+  "strike_used_deg": 254.7,
   "ff_grid_along_strike_km": [
-   -152.0,
-   135.0
+   -157.0,
+   140.0
   ],
-  "ff_L80_km": 151.0
+  "ff_L80_km": 144.0
  },
  "bp_check": {
   "spatial_ok": true,
   "bp_window_end_s": 116.9,
   "T_bp20_ref_s": 73.7,
   "ref_arrays": "PSF-pass",
-  "bp_minus_Tmain_s": -26.1,
-  "result": "shorter"
+  "bp_minus_Tmain_s": -12.5,
+  "result": "consistent"
  },
  "combined": {
   "case": "ff_bp_check",
-  "duration_s": 100.0,
+  "duration_s": 86.0,
   "range_s": [
-   100.0,
+   86.0,
    105.0
   ],
-  "confidence": "low",
-  "t95_over_Tmain": 1.05,
+  "confidence": "medium",
+  "t95_over_Tmain": 1.22,
   "t95_tail_caveat": false
  }
 }

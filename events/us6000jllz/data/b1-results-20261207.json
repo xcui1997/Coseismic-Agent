@@ -2,7 +2,7 @@
  "schema": "b1_results.v1",
  "event_id": "us6000jllz",
  "generated": "2026-12-07",
- "no_new_inversion": true,
+ "no_new_inversion": false,
  "source_runs": [
   "<project>/handoff/ff_rerun_v05_20261206/us6000jllz/ff_work/us6000jllz/ff/runs_consumer_v2/NP1/B_seed-7",
   "<project>/handoff/ff_rerun_v05_20261206/us6000jllz/ff_work/us6000jllz/ff/runs_consumer_v2/NP2/B_seed-7",
@@ -13,7 +13,8 @@
   "public/data/expanded-gnss-np1.txt",
   "public/data/usgs-three-segment-{farfield,joint,sar-mask5}-summary.json",
   "public/data/greentele-recheck-20261206.json",
-  "public/data/bp-psf-guard-20261206.json"
+  "public/data/bp-psf-guard-20261206.json",
+  "<project>/handoff/b1_v05_rerun_20261207/us6000jllz/runs"
  ],
  "note": "Stats recomputed from the saved native runs / solution texts; t50/t95 from the native rise/fall moment rate; L80mom = along-strike length holding 10-90% of moment; edge fractions = moment share of the outer column/row. Objectives from modelling_summary records (expanded and three-segment models: pre-fix GF, different data sets, objectives not comparable).",
  "candidates": {
@@ -304,6 +305,62 @@
     "up_dip_row": 16.8,
     "down_dip_row": 1.9
    }
+  },
+  "DD_NP2": {
+   "objective": 0.201890111,
+   "basis": "v0.5",
+   "strike": 220.0,
+   "dip": 45.9,
+   "grid": "37x8",
+   "Mw": 7.923,
+   "M0_Nm": 9.661872419e+20,
+   "peak_slip_m": 11.93,
+   "t50_s": 48.0,
+   "t95_s": 86.9,
+   "L80mom_km": 178.0,
+   "centroid_lat": 37.286,
+   "centroid_lon": 37.03,
+   "centroid_depth_km": 13.3,
+   "centroid_from_epicentre_km": 7.0,
+   "centroid_azimuth_deg": 12.0,
+   "edge_fractions_pct": {
+    "strike_start_col": 2.2,
+    "strike_end_col": 2.4,
+    "up_dip_row": 9.5,
+    "down_dip_row": 8.7
+   },
+   "T_main_s": 93.7,
+   "W26_triggered_edges": [],
+   "objective_change_vs_v05_A_pct": 0.06,
+   "source": "<project>/handoff/b1_v05_rerun_20261207/us6000jllz/runs/DD_NP2"
+  },
+  "DD6_NP2": {
+   "objective": 0.2007128,
+   "basis": "v0.5",
+   "strike": 220.0,
+   "dip": 45.9,
+   "grid": "37x8",
+   "Mw": 7.923,
+   "M0_Nm": 9.6627490571e+20,
+   "peak_slip_m": 9.74,
+   "t50_s": 47.4,
+   "t95_s": 85.9,
+   "L80mom_km": 179.0,
+   "centroid_lat": 37.271,
+   "centroid_lon": 37.015,
+   "centroid_depth_km": 13.3,
+   "centroid_from_epicentre_km": 5.0,
+   "centroid_azimuth_deg": 1.0,
+   "edge_fractions_pct": {
+    "strike_start_col": 2.9,
+    "strike_end_col": 2.0,
+    "up_dip_row": 9.1,
+    "down_dip_row": 7.5
+   },
+   "T_main_s": 95.3,
+   "W26_triggered_edges": [],
+   "objective_change_vs_v05_A_pct": -0.13,
+   "source": "<project>/handoff/b1_v05_rerun_20261207/us6000jllz/runs/DD6_NP2"
   }
  },
  "pairs": {
@@ -334,6 +391,22 @@
   "vs_patched_pct": {
    "GC_NP1": -1.7,
    "GC_NP2": 3.2
+  },
+  "DD_3125": {
+   "R1_pct": 4.84,
+   "lower": "NP2",
+   "basis": "v0.5",
+   "vs": "V05_NP1"
+  },
+  "DD_60": {
+   "R1_pct": 5.86,
+   "lower": "NP2",
+   "basis": "v0.5",
+   "vs": "V05_NP1_v6"
+  },
+  "vs_v05_pct": {
+   "DD_NP2": 0.06,
+   "DD6_NP2": -0.13
   }
  },
  "W26_patched_NP2_updip": {
@@ -398,5 +471,8 @@
  "bp_psf_guard": {
   "NA": "unresolved",
   "AK": "unresolved"
+ },
+ "v05_rerun_20261207": {
+  "note": "DD_NP2 and DD6_NP2: new W26 down-dip candidates on the v0.5 A NP2 (v0.5 A FF inputs, installed SH-fixed green_tele); summaries in b1_v05_rerun_20261207/us6000jllz/<cid>/CANDIDATE_SUMMARY.json"
  }
 }

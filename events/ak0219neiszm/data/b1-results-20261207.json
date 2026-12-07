@@ -3,21 +3,479 @@
  "event_id": "ak0219neiszm",
  "generated": "2026-12-07",
  "no_new_inversion": true,
+ "basis": "v0.5",
  "source_runs": [
-  "public/data/ff-np2-b.txt",
-  "public/data/ff-np1-b.txt",
-  "public/data/ff-agent-first.txt",
-  "public/data/ff-agent-second.txt",
-  "public/data/ff-agent-second-120.txt",
-  "<project>/handoff/codex_event_campaign_20261205/runs/ak0219neiszm_early_recheck_20261206/runs/PB_NP1",
-  "<project>/handoff/codex_event_campaign_20261205/runs/ak0219neiszm_early_recheck_20261206/runs/PB_NP2",
-  "<project>/handoff/codex_event_campaign_20261205/runs/ak0219neiszm_early_recheck_20261206/runs/V6_NP1",
-  "<project>/handoff/codex_event_campaign_20261205/runs/ak0219neiszm_early_recheck_20261206/runs/V6_NP2",
-  "public/data/agent-120-comparison.json",
+  "<project>/handoff/b1_v05_rerun_20261207/ak0219neiszm/ff_work/ak0219neiszm/ff/runs_consumer_v2/NP1/B_seed-7",
+  "<project>/handoff/b1_v05_rerun_20261207/ak0219neiszm/ff_work/ak0219neiszm/ff/runs_consumer_v2/NP2/B_seed-7",
+  "<project>/handoff/b1_v05_rerun_20261207/ak0219neiszm/ff_replay/runs/V6_NP1",
+  "<project>/handoff/b1_v05_rerun_20261207/ak0219neiszm/ff_replay/runs/V6_NP2",
+  "<project>/handoff/b1_v05_rerun_20261207/ak0219neiszm/agent_ws/L1_19x15/ak0219neiszm/ff/runs_consumer_v2/NP2/B_seed-7",
+  "<project>/handoff/b1_v05_rerun_20261207/ak0219neiszm/agent_ws/L2_90s/ak0219neiszm/ff/runs_consumer_v2/NP2/B_seed-7",
+  "<project>/handoff/b1_v05_rerun_20261207/ak0219neiszm/agent_ws/L2_120s/ak0219neiszm/ff/runs_consumer_v2/NP2/B_seed-7",
+  "<project>/handoff/b1_v05_rerun_20261207/ak0219neiszm/eval/V05_METRICS.json",
+  "<project>/handoff/b1_v05_rerun_20261207/ak0219neiszm/old_b1-results-20261207.json",
   "public/data/bp-psf-guard-20261206.json"
  ],
- "note": "Stats recomputed from the saved slip models; t50/t95 from the native rise/fall moment rate; L80mom = along-strike length holding 10-90% of moment; edge fractions = moment share of the outer column/row. B-layer models have no recorded objective (compared by waveform CC, edge cells and BP distance). No v0.5 FF rerun exists: the FF is kept under v0.5 by the FM-change rule.",
+ "note": "v0.5 rerun 2026-12-07 (b1_v05_rerun_20261207): A FF recipe with only the FM changed (v0.5 planes, M0) and the installed SH-fixed green_tele, so the SH-fixed paired planes are the v0.5 A pair; B-layer candidates keep their own change (+4 strike-end columns; 180/90/120 s onset caps). Stats from the saved slip models; t50/t95 from the native rise/fall moment rate; L80mom = along-strike length holding 10-90% of moment; edge fractions = moment share of the outer column/row; was = pre-v0.5 value.",
  "candidates": {
+  "A_NP1": {
+   "run": "<project>/handoff/b1_v05_rerun_20261207/ak0219neiszm/ff_work/ak0219neiszm/ff/runs_consumer_v2/NP1/B_seed-7",
+   "objective": 0.176421076,
+   "strike": 46.4,
+   "dip": 78.6,
+   "grid": "27x9",
+   "Mw": 8.227,
+   "M0_Nm": 2.7531035434e+21,
+   "peak_slip_m": 10.86,
+   "t50_s": 35.6,
+   "t95_s": 82.7,
+   "L80mom_km": 166.0,
+   "centroid_lat": 55.483,
+   "centroid_lon": -157.697,
+   "centroid_depth_km": 28.6,
+   "centroid_from_epicentre_km": 18.0,
+   "centroid_azimuth_deg": 42.0,
+   "edge_fractions_pct": {
+    "strike_start_col": 0.7,
+    "strike_end_col": 1.6,
+    "up_dip_row": 14.7,
+    "down_dip_row": 1.9
+   },
+   "T_main_s": 84.9,
+   "t90_s": 70.5,
+   "wave_cc": {
+    "P": 0.789,
+    "SH": 0.805,
+    "Rayleigh": 0.946,
+    "Love": 0.893
+   },
+   "active_edge_20pct": {
+    "first": 0,
+    "last": 0,
+    "upper": 15,
+    "lower": 0
+   },
+   "bp_dist_median_km": {
+    "EU": 42.0,
+    "NA": 68.5
+   },
+   "latest_onset_cap_s": 180.0,
+   "native_admission": "fail (FF_SOURCE_DAG history issues only, same as the published diagnostic A runs; not a fit rejection)",
+   "basis": "v0.5",
+   "was": {
+    "basis": "pre-v0.5",
+    "source": "PB_NP1",
+    "objective": 0.154666662,
+    "Mw": 8.192,
+    "peak_slip_m": 8.34,
+    "t95_s": 106.8,
+    "L80mom_km": 174.0,
+    "strike": 57.2,
+    "dip": 73.5,
+    "grid": "27x9"
+   }
+  },
+  "A_NP2": {
+   "run": "<project>/handoff/b1_v05_rerun_20261207/ak0219neiszm/ff_work/ak0219neiszm/ff/runs_consumer_v2/NP2/B_seed-7",
+   "objective": 0.183627233,
+   "strike": 254.7,
+   "dip": 12.9,
+   "grid": "15x15",
+   "Mw": 8.226,
+   "M0_Nm": 2.74886237584e+21,
+   "peak_slip_m": 4.28,
+   "t50_s": 36.4,
+   "t95_s": 105.2,
+   "L80mom_km": 144.0,
+   "centroid_lat": 55.493,
+   "centroid_lon": -157.381,
+   "centroid_depth_km": 36.2,
+   "centroid_from_epicentre_km": 35.0,
+   "centroid_azimuth_deg": 66.0,
+   "edge_fractions_pct": {
+    "strike_start_col": 3.5,
+    "strike_end_col": 1.7,
+    "up_dip_row": 0.4,
+    "down_dip_row": 1.8
+   },
+   "T_main_s": 86.2,
+   "t90_s": 81.7,
+   "wave_cc": {
+    "P": 0.884,
+    "SH": 0.822,
+    "Rayleigh": 0.926,
+    "Love": 0.883
+   },
+   "active_edge_20pct": {
+    "first": 0,
+    "last": 2,
+    "upper": 0,
+    "lower": 1
+   },
+   "bp_dist_median_km": {
+    "EU": 38.8,
+    "NA": 63.2
+   },
+   "latest_onset_cap_s": 180.0,
+   "native_admission": "fail (FF_SOURCE_DAG history issues only, same as the published diagnostic A runs; not a fit rejection)",
+   "basis": "v0.5",
+   "was": {
+    "basis": "pre-v0.5",
+    "source": "PB_NP2",
+    "objective": 0.169224873,
+    "Mw": 8.193,
+    "peak_slip_m": 4.04,
+    "t95_s": 91.7,
+    "L80mom_km": 143.0,
+    "strike": 244.6,
+    "dip": 16.6,
+    "grid": "15x15"
+   }
+  },
+  "V6_NP1": {
+   "run": "<project>/handoff/b1_v05_rerun_20261207/ak0219neiszm/ff_replay/runs/V6_NP1",
+   "objective": 0.174233109,
+   "strike": 46.4,
+   "dip": 78.6,
+   "grid": "27x9",
+   "Mw": 8.226,
+   "M0_Nm": 2.7489262533e+21,
+   "peak_slip_m": 8.91,
+   "t50_s": 35.5,
+   "t95_s": 73.7,
+   "L80mom_km": 183.0,
+   "centroid_lat": 55.475,
+   "centroid_lon": -157.709,
+   "centroid_depth_km": 29.0,
+   "centroid_from_epicentre_km": 17.0,
+   "centroid_azimuth_deg": 42.0,
+   "edge_fractions_pct": {
+    "strike_start_col": 0.7,
+    "strike_end_col": 1.1,
+    "up_dip_row": 15.0,
+    "down_dip_row": 3.2
+   },
+   "T_main_s": 80.8,
+   "t90_s": 62.0,
+   "wave_cc": {
+    "P": 0.775,
+    "SH": 0.814,
+    "Rayleigh": 0.947,
+    "Love": 0.891
+   },
+   "active_edge_20pct": {
+    "first": 0,
+    "last": 0,
+    "upper": 22,
+    "lower": 0
+   },
+   "bp_dist_median_km": {
+    "EU": 41.8,
+    "NA": 67.2
+   },
+   "latest_onset_cap_s": 180.0,
+   "native_admission": "not re-run (native replay)",
+   "basis": "v0.5",
+   "was": {
+    "basis": "pre-v0.5",
+    "source": "V6_NP1",
+    "objective": 0.15567638,
+    "Mw": 8.19,
+    "peak_slip_m": 6.76,
+    "t95_s": 93.8,
+    "L80mom_km": 155.0,
+    "strike": 57.2,
+    "dip": 73.5,
+    "grid": "27x9"
+   }
+  },
+  "V6_NP2": {
+   "run": "<project>/handoff/b1_v05_rerun_20261207/ak0219neiszm/ff_replay/runs/V6_NP2",
+   "objective": 0.174277842,
+   "strike": 254.7,
+   "dip": 12.9,
+   "grid": "15x15",
+   "Mw": 8.226,
+   "M0_Nm": 2.7497278892699995e+21,
+   "peak_slip_m": 3.98,
+   "t50_s": 35.7,
+   "t95_s": 83.9,
+   "L80mom_km": 142.0,
+   "centroid_lat": 55.342,
+   "centroid_lon": -157.288,
+   "centroid_depth_km": 32.2,
+   "centroid_from_epicentre_km": 38.0,
+   "centroid_azimuth_deg": 93.0,
+   "edge_fractions_pct": {
+    "strike_start_col": 3.1,
+    "strike_end_col": 0.4,
+    "up_dip_row": 1.4,
+    "down_dip_row": 0.5
+   },
+   "T_main_s": 86.8,
+   "t90_s": 73.7,
+   "wave_cc": {
+    "P": 0.874,
+    "SH": 0.804,
+    "Rayleigh": 0.94,
+    "Love": 0.907
+   },
+   "active_edge_20pct": {
+    "first": 0,
+    "last": 0,
+    "upper": 0,
+    "lower": 0
+   },
+   "bp_dist_median_km": {
+    "EU": 45.0,
+    "NA": 47.9
+   },
+   "latest_onset_cap_s": 180.0,
+   "native_admission": "not re-run (native replay)",
+   "basis": "v0.5",
+   "was": {
+    "basis": "pre-v0.5",
+    "source": "V6_NP2",
+    "objective": 0.164370164,
+    "Mw": 8.192,
+    "peak_slip_m": 3.72,
+    "t95_s": 87.6,
+    "L80mom_km": 139.0,
+    "strike": 244.6,
+    "dip": 16.6,
+    "grid": "15x15"
+   }
+  },
+  "L1_19x15": {
+   "run": "<project>/handoff/b1_v05_rerun_20261207/ak0219neiszm/agent_ws/L1_19x15/ak0219neiszm/ff/runs_consumer_v2/NP2/B_seed-7",
+   "objective": 0.169514805,
+   "strike": 254.7,
+   "dip": 12.9,
+   "grid": "19x15",
+   "Mw": 8.227,
+   "M0_Nm": 2.75459780369e+21,
+   "peak_slip_m": 4.01,
+   "t50_s": 37.2,
+   "t95_s": 157.3,
+   "L80mom_km": 194.0,
+   "centroid_lat": 55.443,
+   "centroid_lon": -157.633,
+   "centroid_depth_km": 36.0,
+   "centroid_from_epicentre_km": 18.0,
+   "centroid_azimuth_deg": 61.0,
+   "edge_fractions_pct": {
+    "strike_start_col": 3.1,
+    "strike_end_col": 3.2,
+    "up_dip_row": 1.1,
+    "down_dip_row": 1.8
+   },
+   "T_main_s": 84.4,
+   "t90_s": 94.3,
+   "wave_cc": {
+    "P": 0.879,
+    "SH": 0.816,
+    "Rayleigh": 0.934,
+    "Love": 0.878
+   },
+   "active_edge_20pct": {
+    "first": 0,
+    "last": 2,
+    "upper": 0,
+    "lower": 0
+   },
+   "bp_dist_median_km": {
+    "EU": 45.0,
+    "NA": 63.2
+   },
+   "latest_onset_cap_s": 180.0,
+   "native_admission": "fail (FF_SOURCE_DAG history issues only, same as the published diagnostic A runs; not a fit rejection)",
+   "basis": "v0.5",
+   "was": {
+    "basis": "pre-v0.5",
+    "source": "L1_19x15",
+    "objective": null,
+    "Mw": 8.192,
+    "peak_slip_m": 3.21,
+    "t95_s": 153.1,
+    "L80mom_km": 187.0,
+    "strike": 244.6,
+    "dip": 16.6,
+    "grid": "19x15",
+    "wave_cc": {
+     "P": 0.912,
+     "SH": 0.819,
+     "Rayleigh": 0.944,
+     "Love": 0.892
+    }
+   }
+  },
+  "L2_90s": {
+   "run": "<project>/handoff/b1_v05_rerun_20261207/ak0219neiszm/agent_ws/L2_90s/ak0219neiszm/ff/runs_consumer_v2/NP2/B_seed-7",
+   "objective": 0.181672081,
+   "strike": 254.7,
+   "dip": 12.9,
+   "grid": "19x15",
+   "Mw": 8.225,
+   "M0_Nm": 2.7392820324899996e+21,
+   "peak_slip_m": 3.86,
+   "t50_s": 35.8,
+   "t95_s": 84.4,
+   "L80mom_km": 137.0,
+   "centroid_lat": 55.394,
+   "centroid_lon": -157.417,
+   "centroid_depth_km": 34.0,
+   "centroid_from_epicentre_km": 30.0,
+   "centroid_azimuth_deg": 83.0,
+   "edge_fractions_pct": {
+    "strike_start_col": 3.2,
+    "strike_end_col": 0.2,
+    "up_dip_row": 0.9,
+    "down_dip_row": 0.5
+   },
+   "T_main_s": 91.8,
+   "t90_s": 74.5,
+   "wave_cc": {
+    "P": 0.866,
+    "SH": 0.819,
+    "Rayleigh": 0.928,
+    "Love": 0.896
+   },
+   "active_edge_20pct": {
+    "first": 0,
+    "last": 0,
+    "upper": 0,
+    "lower": 0
+   },
+   "bp_dist_median_km": {
+    "EU": 38.3,
+    "NA": 61.0
+   },
+   "latest_onset_cap_s": 90.0,
+   "native_admission": "fail (FF_SOURCE_DAG history issues only, same as the published diagnostic A runs; not a fit rejection)",
+   "basis": "v0.5",
+   "was": {
+    "basis": "pre-v0.5",
+    "source": "L2_90s",
+    "objective": null,
+    "Mw": 8.187,
+    "peak_slip_m": 3.13,
+    "t95_s": 89.0,
+    "L80mom_km": 169.0,
+    "strike": 244.6,
+    "dip": 16.6,
+    "grid": "19x15",
+    "wave_cc": {
+     "P": 0.9,
+     "SH": 0.836,
+     "Rayleigh": 0.943,
+     "Love": 0.89
+    }
+   }
+  },
+  "L2_120s": {
+   "run": "<project>/handoff/b1_v05_rerun_20261207/ak0219neiszm/agent_ws/L2_120s/ak0219neiszm/ff/runs_consumer_v2/NP2/B_seed-7",
+   "objective": 0.174593762,
+   "strike": 254.7,
+   "dip": 12.9,
+   "grid": "19x15",
+   "Mw": 8.226,
+   "M0_Nm": 2.7451489288e+21,
+   "peak_slip_m": 4.18,
+   "t50_s": 36.6,
+   "t95_s": 87.5,
+   "L80mom_km": 148.0,
+   "centroid_lat": 55.414,
+   "centroid_lon": -157.297,
+   "centroid_depth_km": 34.0,
+   "centroid_from_epicentre_km": 38.0,
+   "centroid_azimuth_deg": 81.0,
+   "edge_fractions_pct": {
+    "strike_start_col": 4.0,
+    "strike_end_col": 0.4,
+    "up_dip_row": 1.4,
+    "down_dip_row": 0.8
+   },
+   "T_main_s": 93.4,
+   "t90_s": 76.3,
+   "wave_cc": {
+    "P": 0.877,
+    "SH": 0.82,
+    "Rayleigh": 0.942,
+    "Love": 0.89
+   },
+   "active_edge_20pct": {
+    "first": 0,
+    "last": 0,
+    "upper": 0,
+    "lower": 0
+   },
+   "bp_dist_median_km": {
+    "EU": 38.4,
+    "NA": 50.4
+   },
+   "latest_onset_cap_s": 120.0,
+   "native_admission": "fail (FF_SOURCE_DAG history issues only, same as the published diagnostic A runs; not a fit rejection)",
+   "basis": "v0.5",
+   "was": {
+    "basis": "pre-v0.5",
+    "source": "L2_120s",
+    "objective": null,
+    "Mw": 8.191,
+    "peak_slip_m": 3.69,
+    "t95_s": 95.9,
+    "L80mom_km": 153.0,
+    "strike": 244.6,
+    "dip": 16.6,
+    "grid": "19x15",
+    "wave_cc": {
+     "P": 0.909,
+     "SH": 0.829,
+     "Rayleigh": 0.944,
+     "Love": 0.884
+    }
+   }
+  }
+ },
+ "pairs": {
+  "A_v05": {
+   "R1_pct": 4.08,
+   "lower": "NP1"
+  },
+  "V6_v05": {
+   "R1_pct": 0.03,
+   "lower": "NP1"
+  },
+  "v6_vs_3125_pct": [
+   -1.24,
+   -5.09
+  ]
+ },
+ "published_A": {
+  "A_NP1": {
+   "objective": 0.15137814,
+   "basis": "pre-v0.5",
+   "strike": 57.2,
+   "dip": 73.5,
+   "grid": "27x9",
+   "Mw": 8.19,
+   "M0_Nm": 2.4231497549e+21,
+   "peak_slip_m": 7.75,
+   "t50_s": 35.8,
+   "t95_s": 98.0,
+   "L80mom_km": 180.0,
+   "centroid_lat": 55.477,
+   "centroid_lon": -157.583,
+   "centroid_depth_km": 34.3,
+   "centroid_from_epicentre_km": 23.0,
+   "centroid_azimuth_deg": 57.0,
+   "edge_fractions_pct": {
+    "strike_start_col": 1.4,
+    "strike_end_col": 2.9,
+    "up_dip_row": 9.2,
+    "down_dip_row": 3.6
+   },
+   "note": "published A FF (pre-v0.5 FM, pre-fix GF); A unchanged"
+  },
   "A_NP2": {
    "objective": 0.165518656,
    "basis": "pre-v0.5",
@@ -56,250 +514,15 @@
    "bp_dist_median_km": {
     "EU": 39.1,
     "NA": 62.2
-   }
+   },
+   "note": "published A FF (pre-v0.5 FM, pre-fix GF); A unchanged"
   },
-  "A_NP1": {
-   "objective": 0.15137814,
-   "basis": "pre-v0.5",
-   "strike": 57.2,
-   "dip": 73.5,
-   "grid": "27x9",
-   "Mw": 8.19,
-   "M0_Nm": 2.4231497549e+21,
-   "peak_slip_m": 7.75,
-   "t50_s": 35.8,
-   "t95_s": 98.0,
-   "L80mom_km": 180.0,
-   "centroid_lat": 55.477,
-   "centroid_lon": -157.583,
-   "centroid_depth_km": 34.3,
-   "centroid_from_epicentre_km": 23.0,
-   "centroid_azimuth_deg": 57.0,
-   "edge_fractions_pct": {
-    "strike_start_col": 1.4,
-    "strike_end_col": 2.9,
-    "up_dip_row": 9.2,
-    "down_dip_row": 3.6
-   }
-  },
-  "L1_19x15": {
-   "objective": null,
-   "basis": "pre-v0.5",
-   "strike": 244.6,
-   "dip": 16.6,
-   "grid": "19x15",
-   "Mw": 8.192,
-   "M0_Nm": 2.44340797974e+21,
-   "peak_slip_m": 3.21,
-   "t50_s": 37.3,
-   "t95_s": 153.1,
-   "L80mom_km": 187.0,
-   "centroid_lat": 55.37,
-   "centroid_lon": -157.687,
-   "centroid_depth_km": 33.6,
-   "centroid_from_epicentre_km": 13.0,
-   "centroid_azimuth_deg": 87.0,
-   "edge_fractions_pct": {
-    "strike_start_col": 1.2,
-    "strike_end_col": 3.4,
-    "up_dip_row": 0.4,
-    "down_dip_row": 1.5
-   },
-   "wave_cc": {
-    "P": 0.912,
-    "SH": 0.819,
-    "Rayleigh": 0.944,
-    "Love": 0.892
-   },
-   "active_edge_20pct": {
-    "first": 0,
-    "last": 1,
-    "upper": 0,
-    "lower": 0
-   },
-   "bp_dist_median_km": {
-    "EU": 52.3,
-    "NA": 67.9
-   }
-  },
-  "L2_90s": {
-   "objective": null,
-   "basis": "pre-v0.5",
-   "strike": 244.6,
-   "dip": 16.6,
-   "grid": "19x15",
-   "Mw": 8.187,
-   "M0_Nm": 2.4046080327865e+21,
-   "peak_slip_m": 3.13,
-   "t50_s": 37.0,
-   "t95_s": 89.0,
-   "L80mom_km": 169.0,
-   "centroid_lat": 55.412,
-   "centroid_lon": -157.45,
-   "centroid_depth_km": 32.9,
-   "centroid_from_epicentre_km": 28.0,
-   "centroid_azimuth_deg": 79.0,
-   "edge_fractions_pct": {
-    "strike_start_col": 3.9,
-    "strike_end_col": 0.9,
-    "up_dip_row": 0.6,
-    "down_dip_row": 1.9
-   },
-   "wave_cc": {
-    "P": 0.9,
-    "SH": 0.836,
-    "Rayleigh": 0.943,
-    "Love": 0.89
-   },
-   "active_edge_20pct": {
-    "first": 0,
-    "last": 0,
-    "upper": 0,
-    "lower": 0
-   },
-   "bp_dist_median_km": {
-    "EU": 41.6,
-    "NA": 56.2
-   }
-  },
-  "L2_120s": {
-   "objective": null,
-   "basis": "pre-v0.5",
-   "strike": 244.6,
-   "dip": 16.6,
-   "grid": "19x15",
-   "Mw": 8.191,
-   "M0_Nm": 2.433402016599999e+21,
-   "peak_slip_m": 3.69,
-   "t50_s": 36.6,
-   "t95_s": 95.9,
-   "L80mom_km": 153.0,
-   "centroid_lat": 55.384,
-   "centroid_lon": -157.515,
-   "centroid_depth_km": 32.6,
-   "centroid_from_epicentre_km": 24.0,
-   "centroid_azimuth_deg": 84.0,
-   "edge_fractions_pct": {
-    "strike_start_col": 3.8,
-    "strike_end_col": 1.3,
-    "up_dip_row": 1.0,
-    "down_dip_row": 1.9
-   },
-   "wave_cc": {
-    "P": 0.909,
-    "SH": 0.829,
-    "Rayleigh": 0.944,
-    "Love": 0.884
-   },
-   "active_edge_20pct": {
-    "first": 0,
-    "last": 0,
-    "upper": 0,
-    "lower": 0
-   },
-   "bp_dist_median_km": {
-    "EU": 45.7,
-    "NA": 70.7
-   }
-  },
-  "PB_NP1": {
-   "objective": 0.154666662,
-   "basis": "pre-v0.5",
-   "strike": 57.2,
-   "dip": 73.5,
-   "grid": "27x9",
-   "Mw": 8.192,
-   "M0_Nm": 2.44538016279e+21,
-   "peak_slip_m": 8.34,
-   "t50_s": 32.7,
-   "t95_s": 106.8,
-   "L80mom_km": 174.0,
-   "centroid_lat": 55.42,
-   "centroid_lon": -157.739,
-   "centroid_depth_km": 34.2,
-   "centroid_from_epicentre_km": 11.0,
-   "centroid_azimuth_deg": 56.0,
-   "edge_fractions_pct": {
-    "strike_start_col": 2.8,
-    "strike_end_col": 2.6,
-    "up_dip_row": 10.0,
-    "down_dip_row": 3.8
-   }
-  },
-  "PB_NP2": {
-   "objective": 0.169224873,
-   "basis": "pre-v0.5",
-   "strike": 244.6,
-   "dip": 16.6,
-   "grid": "15x15",
-   "Mw": 8.193,
-   "M0_Nm": 2.44801734758e+21,
-   "peak_slip_m": 4.04,
-   "t50_s": 32.9,
-   "t95_s": 91.7,
-   "L80mom_km": 143.0,
-   "centroid_lat": 55.432,
-   "centroid_lon": -157.359,
-   "centroid_depth_km": 32.8,
-   "centroid_from_epicentre_km": 34.0,
-   "centroid_azimuth_deg": 77.0,
-   "edge_fractions_pct": {
-    "strike_start_col": 4.0,
-    "strike_end_col": 1.4,
-    "up_dip_row": 1.3,
-    "down_dip_row": 0.8
-   }
-  },
-  "V6_NP1": {
-   "objective": 0.15567638,
-   "basis": "pre-v0.5",
-   "strike": 57.2,
-   "dip": 73.5,
-   "grid": "27x9",
-   "Mw": 8.19,
-   "M0_Nm": 2.4280004661999997e+21,
-   "peak_slip_m": 6.76,
-   "t50_s": 32.6,
-   "t95_s": 93.8,
-   "L80mom_km": 155.0,
-   "centroid_lat": 55.497,
-   "centroid_lon": -157.513,
-   "centroid_depth_km": 36.1,
-   "centroid_from_epicentre_km": 28.0,
-   "centroid_azimuth_deg": 58.0,
-   "edge_fractions_pct": {
-    "strike_start_col": 1.0,
-    "strike_end_col": 2.9,
-    "up_dip_row": 9.3,
-    "down_dip_row": 4.1
-   }
-  },
-  "V6_NP2": {
-   "objective": 0.164370164,
-   "basis": "pre-v0.5",
-   "strike": 244.6,
-   "dip": 16.6,
-   "grid": "15x15",
-   "Mw": 8.192,
-   "M0_Nm": 2.44226493014e+21,
-   "peak_slip_m": 3.72,
-   "t50_s": 32.5,
-   "t95_s": 87.6,
-   "L80mom_km": 139.0,
-   "centroid_lat": 55.434,
-   "centroid_lon": -157.319,
-   "centroid_depth_km": 32.5,
-   "centroid_from_epicentre_km": 37.0,
-   "centroid_azimuth_deg": 77.0,
-   "edge_fractions_pct": {
-    "strike_start_col": 4.5,
-    "strike_end_col": 0.9,
-    "up_dip_row": 1.2,
-    "down_dip_row": 0.6
-   }
+  "pair": {
+   "R1_pct": 9.34,
+   "lower": "NP1"
   }
  },
- "pairs": {
+ "pre_v05_pairs": {
   "A_published": {
    "R1_pct": 9.34,
    "lower": "NP1"
@@ -311,6 +534,32 @@
   "ZR_60": {
    "R1_pct": 5.58,
    "lower": "NP1"
+  }
+ },
+ "fm_v05": {
+  "planes": [
+   [
+    46.4,
+    78.6,
+    83.9
+   ],
+   [
+    254.7,
+    12.9,
+    117.7
+   ]
+  ],
+  "scalar_moment_Nm": 2.719800793657244e+21,
+  "Mw": 8.223,
+  "kagan_to_sandbox_deg": 0.0,
+  "indeterminate_R_IND2": null,
+  "R_IND2_note": "not applicable: catalogue depth 35 km > 30 km (V6 standard profile, no shallow product)",
+  "centroid": {
+   "time_shift_s": 30.0,
+   "east_km": 50.0,
+   "north_km": 0.0,
+   "depth_km": 30.0,
+   "note": "recorded as bridge context only; FF origin = catalogue hypocentre/OT (published recipe, old and new)"
   }
  },
  "bp_psf_guard": {

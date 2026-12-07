@@ -93,6 +93,63 @@
  },
  "spatial_vs_expanded_grid_candidate": {
   "ff_centroid": {
+   "lat": 10.422,
+   "lon": -67.86,
+   "dist_km": 76.3,
+   "az_deg": 86.0
+  },
+  "ff_peak_slip": {
+   "lat": 10.429,
+   "lon": -67.85
+  },
+  "arrays": {
+   "NA": {
+    "psf_pass": true,
+    "label": "PSF pass",
+    "n_frames": 21,
+    "along_min_km": 120.8,
+    "along_max_km": 187.0,
+    "extent_along_km": 66.2,
+    "max_dist_km": 187.2,
+    "centroid": {
+     "lat": 10.618,
+     "lon": -67.25,
+     "dist_km": 145.4,
+     "az_deg": 79.0
+    },
+    "offset_to_peak_slip_km": 68.9,
+    "offset_to_ff_centroid_km": 70.2,
+    "bp_centroid_updip_of_ff_centroid_km": 16.4,
+    "frac_on_slip_area": 0.57,
+    "median_dist_to_slip_area_km": 10.8
+   },
+   "EU": {
+    "psf_pass": false,
+    "label": "PSF borderline, support only",
+    "n_frames": 46,
+    "along_min_km": 0.9,
+    "along_max_km": 168.6,
+    "extent_along_km": 167.7,
+    "max_dist_km": 177.0,
+    "centroid": {
+     "lat": 10.594,
+     "lon": -67.723,
+     "dist_km": 94.4,
+     "az_deg": 75.0
+    },
+    "offset_to_peak_slip_km": 23.1,
+    "offset_to_ff_centroid_km": 24.4,
+    "bp_centroid_updip_of_ff_centroid_km": 17.9,
+    "frac_on_slip_area": 0.72,
+    "median_dist_to_slip_area_km": 12.5
+   }
+  },
+  "candidate": "v0.5 expanded grid 58x7 NP1 (b1_v05_rerun_20261207/us6000t7zp/runs/XG_NP1)"
+ },
+ "power_definition": "peak_over_event_max of the saved peak tables, renormalised to the 0-120 s maximum",
+ "existing_joint_product": "A automatic-integrated slot: BP passes the A grid end by ~25 s and reaches t7zp by ~40-45 s; moment rate peaks 38-50 s, no quiet gap",
+ "spatial_vs_expanded_grid_candidate_was_pre_v05": {
+  "ff_centroid": {
    "lat": 10.444,
    "lon": -67.762,
    "dist_km": 87.3,
@@ -145,6 +202,59 @@
    }
   }
  },
- "power_definition": "peak_over_event_max of the saved peak tables, renormalised to the 0-120 s maximum",
- "existing_joint_product": "A automatic-integrated slot: BP passes the A grid end by ~25 s and reaches t7zp by ~40-45 s; moment rate peaks 38-50 s, no quiet gap"
+ "spatial_vs_downdip_candidate": {
+  "ff_centroid": {
+   "lat": 10.413,
+   "lon": -67.921,
+   "dist_km": 69.6,
+   "az_deg": 86.0
+  },
+  "ff_peak_slip": {
+   "lat": 10.432,
+   "lon": -67.808
+  },
+  "arrays": {
+   "NA": {
+    "psf_pass": true,
+    "label": "PSF pass",
+    "n_frames": 21,
+    "along_min_km": 120.8,
+    "along_max_km": 187.0,
+    "extent_along_km": 66.2,
+    "max_dist_km": 187.2,
+    "centroid": {
+     "lat": 10.618,
+     "lon": -67.25,
+     "dist_km": 145.4,
+     "az_deg": 79.0
+    },
+    "offset_to_peak_slip_km": 64.4,
+    "offset_to_ff_centroid_km": 76.8,
+    "bp_centroid_updip_of_ff_centroid_km": 16.9,
+    "frac_on_slip_area": 0.57,
+    "median_dist_to_slip_area_km": 10.8
+   },
+   "EU": {
+    "psf_pass": false,
+    "label": "PSF borderline, support only",
+    "n_frames": 46,
+    "along_min_km": 0.9,
+    "along_max_km": 168.6,
+    "extent_along_km": 167.7,
+    "max_dist_km": 177.0,
+    "centroid": {
+     "lat": 10.594,
+     "lon": -67.723,
+     "dist_km": 94.4,
+     "az_deg": 75.0
+    },
+    "offset_to_peak_slip_km": 20.3,
+    "offset_to_ff_centroid_km": 29.6,
+    "bp_centroid_updip_of_ff_centroid_km": 18.4,
+    "frac_on_slip_area": 0.72,
+    "median_dist_to_slip_area_km": 13.1
+   }
+  },
+  "candidate": "v0.5 expanded + down-dip 58x10 NP1 (runs/DD_NP1)"
+ }
 }

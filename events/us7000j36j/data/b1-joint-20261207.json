@@ -2,25 +2,57 @@
  "schema": "b1_joint.v1",
  "generated": "2026-12-07",
  "no_new_inversion": true,
+ "basis": "v0.5",
  "source_runs": [
-  "<project>/handoff/event_review_magnitude_20261203/18_us7000j36j/public/data/ffzr-np2-model.txt",
-  "<project>/handoff/event_review_magnitude_20261203/18_us7000j36j/public/data/ffzr-np2_b_seed-7-moment-rate.csv",
-  "<project>/handoff/event_review_magnitude_20261203/18_us7000j36j/public/data/ffzr-np1-model.txt",
+  "<project>/handoff/b1_v05_rerun_20261207/us7000j36j/ff_ws/us7000j36j/ff/runs_consumer_v2/NP1/B_seed-7",
+  "<project>/handoff/b1_v05_rerun_20261207/us7000j36j/ff_ws/us7000j36j/ff/runs_consumer_v2/NP2/B_seed-7",
   "<project>/handoff/event_review_magnitude_20261203/18_us7000j36j/public/data/bp-na-w40-frames.csv",
   "<project>/handoff/event_review_magnitude_20261203/18_us7000j36j/public/data/bp-guards.json"
  ],
  "rule": "BRIEF_B1RESULTS.md ADDENDUM: T_main = first time after the peak when the FF moment rate stays < 10% of peak for >= 5 s; T_bp = same with BP power (noise ratio) < 20% (3-frame mean); BP unusable -> duration = T_main, range T_main-t95.",
- "ff_A_NP2": {
-  "T_main_s": 24.0,
-  "t90_s": 23.4,
-  "t95_s": 30.0,
-  "peak_rate_time_s": 14.7
+ "ff_model": "A FF recipe rerun on the v0.5 FM, NP1 (lower objective; R1 0.50%, plane unresolved)",
+ "ff_v05_lower": {
+  "plane": "NP1",
+  "T_main_s": 23.4,
+  "t90_s": 20.2,
+  "t95_s": 23.0,
+  "peak_rate_time_s": 13.2
  },
- "ff_A_NP1": {
-  "T_main_s": 23.9,
-  "t90_s": 23.4,
-  "t95_s": 29.1,
-  "peak_rate_time_s": 12.7
+ "ff_v05_other": {
+  "plane": "NP2",
+  "T_main_s": 23.3,
+  "t90_s": 20.6,
+  "t95_s": 24.0,
+  "peak_rate_time_s": 13.6
+ },
+ "published_A": {
+  "model": "published ZR A FF NP2 (pre-v0.5 FM, pre-fix GF)",
+  "ff_A_NP2": {
+   "T_main_s": 24.0,
+   "t90_s": 23.4,
+   "t95_s": 30.0,
+   "peak_rate_time_s": 14.7
+  },
+  "ff_A_NP1": {
+   "T_main_s": 23.9,
+   "t90_s": 23.4,
+   "t95_s": 29.1,
+   "peak_rate_time_s": 12.7
+  },
+  "combined": {
+   "T_main_s": 24.0,
+   "t90_s": 23.4,
+   "t95_s": 30.0,
+   "bp_usable_for_duration": false,
+   "bp_reason": "single NA array, PSF unresolved (8958 km2, W37); pP at 27 s -> frames after 22 s not interpretable (W79)",
+   "case": "FF+BP check",
+   "duration_s": 24.0,
+   "range_s": [
+    24.0,
+    30.0
+   ],
+   "t95_tail_caveat": false
+  }
  },
  "bp_pre_pP_cutoff_s": 22.0,
  "bp_end_within_cutoff_s": 22.0,
@@ -30,37 +62,37 @@
   "NA": 77
  },
  "combined": {
-  "T_main_s": 24.0,
-  "t90_s": 23.4,
-  "t95_s": 30.0,
+  "T_main_s": 23.4,
+  "t90_s": 20.2,
+  "t95_s": 23.0,
   "bp_usable_for_duration": false,
   "bp_reason": "single NA array, PSF unresolved (8958 km2, W37); pP at 27 s -> frames after 22 s not interpretable (W79)",
   "case": "FF+BP check",
-  "duration_s": 24.0,
+  "duration_s": 23.4,
   "range_s": [
-   24.0,
-   30.0
+   23.0,
+   23.4
   ],
   "t95_tail_caveat": false
  },
  "spatial_qc_frames_pre_pP": {
   "n_frames": 18,
-  "bp_centroid_along_km": -1.9,
+  "bp_centroid_along_km": 0.2,
   "bp_centroid_from_epi_km": 2.3,
   "bp_centroid_az_deg": 180.0,
-  "ff_centroid_along_km": -1.6,
-  "ff_centroid_az_deg": 148.0,
-  "ff_centroid_from_epi_km": 1.6,
-  "peak_slip_along_km": -4.0,
-  "offset_bp_centroid_to_peak_slip_km": 5.1,
-  "offset_bp_centroid_to_ff_centroid_km": 1.2,
+  "ff_centroid_along_km": -4.3,
+  "ff_centroid_az_deg": 268.0,
+  "ff_centroid_from_epi_km": 4.3,
+  "peak_slip_along_km": -4.2,
+  "offset_bp_centroid_to_peak_slip_km": 5.2,
+  "offset_bp_centroid_to_ff_centroid_km": 4.8,
   "bp_extent_p10_p90_along_km": [
-   -9.2,
-   2.8
+   -0.3,
+   0.8
   ],
-  "bp_extent_km": 12.0,
+  "bp_extent_km": 1.1,
   "frac_bp_within_20km_of_slip_area": 1.0,
-  "migration_slope_km_per_s": -0.41,
-  "strike_used": 326.0
+  "migration_slope_km_per_s": 0.04,
+  "strike_used": 94.3
  }
 }

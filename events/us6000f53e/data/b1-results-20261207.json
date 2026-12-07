@@ -2,7 +2,7 @@
  "schema": "b1_results.v1",
  "event_id": "us6000f53e",
  "generated": "2026-12-07",
- "no_new_inversion": true,
+ "no_new_inversion": false,
  "source_runs": [
   "<project>/handoff/ff_rerun_v05_20261206/us6000f53e/zr_v05/us6000f53e/ff/runs_consumer_v2/NP1/B_seed-7",
   "<project>/handoff/ff_rerun_v05_20261206/us6000f53e/zr_v05/us6000f53e/ff/runs_consumer_v2/NP2/B_seed-7",
@@ -12,7 +12,12 @@
   "<project>/handoff/codex_event_campaign_20261205/runs/us6000f53e_candidates_20261206/ws_ref/us6000f53e/ff/cand_runs",
   "public/data/b1-candidates-20261206.json",
   "public/data/b1-fm-tweight-decision.json",
-  "public/data/bp-w37-psf-guard.json"
+  "public/data/bp-w37-psf-guard.json",
+  "<project>/handoff/b1_v05_rerun_20261207/us6000f53e/ws_zr/us6000f53e/ff/cand_runs/v05_exp1_np1_dd3",
+  "<project>/handoff/b1_v05_rerun_20261207/us6000f53e/ws_zr/us6000f53e/ff/cand_runs/v05_exp1_np2_ss3_dd3",
+  "<project>/handoff/b1_v05_rerun_20261207/us6000f53e/ws_zr/us6000f53e/ff/cand_runs/v05_exp1_np2_v6_ss3_dd3",
+  "<project>/handoff/b1_v05_rerun_20261207/us6000f53e/ws_zr/us6000f53e/ff/cand_runs/v05_exp2_np2_v6_ss6_dd3",
+  "<project>/handoff/b1_v05_rerun_20261207/us6000f53e/ws_zr/us6000f53e/ff/cand_runs/v05_pair_np1_v6_dd3"
  ],
  "note": "Stats recomputed from the saved native runs (Solucion.txt + point_sources.txt); t50/t95 from the native rise/fall moment rate; L80mom = along-strike length holding 10-90% of moment; edge fractions = moment share of the outer column/row (the shallowest row is the top edge). Objectives from modelling_summary records. Historical-prior FF and T-weight numbers as recorded (no saved model on this page).",
  "candidates": {
@@ -369,6 +374,186 @@
    "t95_s": 72.11669738760264,
    "strike": 12.95885484662257,
    "dip": 49.88271483622292
+  },
+  "v05_exp1_np1_dd3": {
+   "strike": 228.4,
+   "dip": 64.3,
+   "grid": "27x12",
+   "Mw": 7.888,
+   "M0_Nm": 8.555816787599998e+20,
+   "peak_slip_m": 4.28,
+   "t50_s": 56.5,
+   "t95_s": 77.8,
+   "L80mom_km": 169.0,
+   "centroid_lat": -58.437,
+   "centroid_lon": -25.534,
+   "centroid_depth_km": 33.8,
+   "centroid_from_epicentre_km": 17.0,
+   "centroid_azimuth_deg": 246.0,
+   "edge_fractions_pct": {
+    "strike_start_col": 2.0,
+    "strike_end_col": 7.2,
+    "up_dip_row": 5.0,
+    "down_dip_row": 7.6
+   },
+   "objective": 0.190981403,
+   "T_main_s": 82.2,
+   "t90_s": 69.5,
+   "objective_change_pct": -1.46,
+   "edge_fractions_pct_baseline": {
+    "strike_start_col": 2.0,
+    "strike_end_col": 7.6,
+    "up_dip_row": 5.3,
+    "down_dip_row": 12.1
+   },
+   "basis": "v0.5",
+   "decision": "recorded",
+   "baseline": "A_v05_NP1",
+   "old_id": "exp1_np1_dd3"
+  },
+  "v05_exp1_np2_ss3_dd3": {
+   "strike": 7.4,
+   "dip": 32.6,
+   "grid": "24x14",
+   "Mw": 7.891,
+   "M0_Nm": 8.63562258146e+20,
+   "peak_slip_m": 3.21,
+   "t50_s": 54.9,
+   "t95_s": 91.6,
+   "L80mom_km": 133.0,
+   "centroid_lat": -58.914,
+   "centroid_lon": -25.087,
+   "centroid_depth_km": 34.2,
+   "centroid_from_epicentre_km": 61.0,
+   "centroid_azimuth_deg": 170.0,
+   "edge_fractions_pct": {
+    "strike_start_col": 8.8,
+    "strike_end_col": 1.2,
+    "up_dip_row": 3.8,
+    "down_dip_row": 8.0
+   },
+   "objective": 0.181074694,
+   "T_main_s": 69.8,
+   "t90_s": 89.7,
+   "objective_change_pct": -4.86,
+   "edge_fractions_pct_baseline": {
+    "strike_start_col": 9.9,
+    "strike_end_col": 2.7,
+    "up_dip_row": 2.8,
+    "down_dip_row": 13.8
+   },
+   "basis": "v0.5",
+   "decision": "recorded",
+   "baseline": "A_v05_NP2",
+   "old_id": "exp1_np2_ss3_dd3"
+  },
+  "v05_exp1_np2_v6_ss3_dd3": {
+   "strike": 7.4,
+   "dip": 32.6,
+   "grid": "24x14",
+   "Mw": 7.889,
+   "M0_Nm": 8.5904285911e+20,
+   "peak_slip_m": 2.56,
+   "t50_s": 55.5,
+   "t95_s": 102.4,
+   "L80mom_km": 160.0,
+   "centroid_lat": -58.859,
+   "centroid_lon": -24.985,
+   "centroid_depth_km": 37.5,
+   "centroid_from_epicentre_km": 56.0,
+   "centroid_azimuth_deg": 163.0,
+   "edge_fractions_pct": {
+    "strike_start_col": 6.6,
+    "strike_end_col": 0.8,
+    "up_dip_row": 3.3,
+    "down_dip_row": 11.3
+   },
+   "objective": 0.184314072,
+   "T_main_s": 70.0,
+   "t90_s": 96.9,
+   "objective_change_pct": -1.93,
+   "edge_fractions_pct_baseline": {
+    "strike_start_col": 10.2,
+    "strike_end_col": 4.3,
+    "up_dip_row": 3.0,
+    "down_dip_row": 12.4
+   },
+   "basis": "v0.5",
+   "decision": "recorded",
+   "baseline": "A_v05_NP2_v6",
+   "old_id": "exp1_np2_v6_ss3_dd3"
+  },
+  "v05_exp2_np2_v6_ss6_dd3": {
+   "strike": 7.4,
+   "dip": 32.6,
+   "grid": "27x14",
+   "Mw": 7.89,
+   "M0_Nm": 8.609364132542e+20,
+   "peak_slip_m": 3.32,
+   "t50_s": 56.0,
+   "t95_s": 92.7,
+   "L80mom_km": 191.0,
+   "centroid_lat": -58.932,
+   "centroid_lon": -25.003,
+   "centroid_depth_km": 37.5,
+   "centroid_from_epicentre_km": 64.0,
+   "centroid_azimuth_deg": 166.0,
+   "edge_fractions_pct": {
+    "strike_start_col": 5.0,
+    "strike_end_col": 1.8,
+    "up_dip_row": 4.2,
+    "down_dip_row": 8.6
+   },
+   "objective": 0.180787638,
+   "T_main_s": 72.5,
+   "t90_s": 89.6,
+   "objective_change_pct": -3.8,
+   "edge_fractions_pct_baseline": {
+    "strike_start_col": 10.2,
+    "strike_end_col": 4.3,
+    "up_dip_row": 3.0,
+    "down_dip_row": 12.4
+   },
+   "basis": "v0.5",
+   "decision": "recorded",
+   "baseline": "A_v05_NP2_v6",
+   "old_id": "exp2_np2_v6_ss6_dd3"
+  },
+  "v05_pair_np1_v6_dd3": {
+   "strike": 228.4,
+   "dip": 64.3,
+   "grid": "27x12",
+   "Mw": 7.889,
+   "M0_Nm": 8.57577353075e+20,
+   "peak_slip_m": 5.14,
+   "t50_s": 57.2,
+   "t95_s": 97.2,
+   "L80mom_km": 156.0,
+   "centroid_lat": -58.42,
+   "centroid_lon": -25.552,
+   "centroid_depth_km": 38.2,
+   "centroid_from_epicentre_km": 18.0,
+   "centroid_azimuth_deg": 253.0,
+   "edge_fractions_pct": {
+    "strike_start_col": 2.5,
+    "strike_end_col": 5.8,
+    "up_dip_row": 3.7,
+    "down_dip_row": 10.0
+   },
+   "objective": 0.192859575,
+   "T_main_s": 71.2,
+   "t90_s": 87.7,
+   "objective_change_pct": 0.88,
+   "edge_fractions_pct_baseline": {
+    "strike_start_col": 2.5,
+    "strike_end_col": 8.6,
+    "up_dip_row": 7.7,
+    "down_dip_row": 7.8
+   },
+   "basis": "v0.5",
+   "decision": "recorded",
+   "baseline": "A_v05_NP1_v6",
+   "old_id": null
   }
  },
  "pairs": {
@@ -454,5 +639,34 @@
  },
  "bp_psf_guard": {
   "SA": "pass"
+ },
+ "v05_rerun": {
+  "date": "2026-12-07",
+  "brief": "<project>/handoff/b1_v05_rerun_20261207/BRIEF.md",
+  "folder": "<project>/handoff/b1_v05_rerun_20261207/us6000f53e",
+  "pairs": {
+   "V05_3125": {
+    "R1_pct": 1.83,
+    "lower": "NP2"
+   },
+   "exp1_3125": {
+    "R1_pct": 5.47,
+    "lower": "NP2"
+   },
+   "exp_v6_step2": {
+    "R1_pct": 6.68,
+    "lower": "NP2"
+   },
+   "exp_v6_step1": {
+    "R1_pct": 4.64,
+    "lower": "NP2"
+   }
+  },
+  "control": {
+   "solution_identical_to_A_NP2": true,
+   "objective": 0.190320313,
+   "A_objective": 0.190320313
+  },
+  "note": "v0.5 reruns of the 2026-12-06 W26 expansion recipe (original run_cand.py) on the v0.5 A FF inputs, SH-fixed green_tele; v05_pair_np1_v6_dd3 is a pairing diagnostic outside the recipe."
  }
 }

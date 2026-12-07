@@ -2,7 +2,7 @@
  "schema": "b1_results.v1",
  "event_id": "us6000qw60",
  "generated": "2026-12-07",
- "no_new_inversion": true,
+ "no_new_inversion": false,
  "source_runs": [
   "<project>/handoff/ff_rerun_v05_20261206/us6000qw60/ff_work/us6000qw60/ff/runs_consumer_v2/NP1/B_seed-7",
   "<project>/handoff/ff_rerun_v05_20261206/us6000qw60/ff_work/us6000qw60/ff/runs_consumer_v2/NP2/B_seed-7",
@@ -20,7 +20,27 @@
   "public/data/agent-layer2-extended-solution.txt",
   "public/data/agent-layer2-extended-down-solution.txt",
   "public/data/agent-layer2-extended-42-solution.txt",
-  "public/data/bp-psf-guard-20261206.json"
+  "public/data/bp-psf-guard-20261206.json",
+  "<project>/handoff/b1_v05_rerun_20261207/us6000qw60/runs/W26D_NP1",
+  "<project>/handoff/b1_v05_rerun_20261207/us6000qw60/runs/W26D_NP2",
+  "<project>/handoff/b1_v05_rerun_20261207/us6000qw60/runs/L1_X6",
+  "<project>/handoff/b1_v05_rerun_20261207/us6000qw60/runs/L1_X6D1",
+  "<project>/handoff/b1_v05_rerun_20261207/us6000qw60/runs/L1_NP1_X6S",
+  "<project>/handoff/b1_v05_rerun_20261207/us6000qw60/runs/L1_NP1_X6SD1",
+  "<project>/handoff/b1_v05_rerun_20261207/us6000qw60/runs/L2_BASE",
+  "<project>/handoff/b1_v05_rerun_20261207/us6000qw60/runs/L2_X6",
+  "<project>/handoff/b1_v05_rerun_20261207/us6000qw60/runs/L2_X6D1",
+  "<project>/handoff/b1_v05_rerun_20261207/us6000qw60/runs/L2_X12",
+  "<project>/handoff/b1_v05_rerun_20261207/us6000qw60/runs/W26D_NP1",
+  "<project>/handoff/b1_v05_rerun_20261207/us6000qw60/runs/W26D_NP2",
+  "<project>/handoff/b1_v05_rerun_20261207/us6000qw60/runs/L1_X6",
+  "<project>/handoff/b1_v05_rerun_20261207/us6000qw60/runs/L1_X6D1",
+  "<project>/handoff/b1_v05_rerun_20261207/us6000qw60/runs/L1_NP1_X6S",
+  "<project>/handoff/b1_v05_rerun_20261207/us6000qw60/runs/L1_NP1_X6SD1",
+  "<project>/handoff/b1_v05_rerun_20261207/us6000qw60/runs/L2_BASE",
+  "<project>/handoff/b1_v05_rerun_20261207/us6000qw60/runs/L2_X6",
+  "<project>/handoff/b1_v05_rerun_20261207/us6000qw60/runs/L2_X6D1",
+  "<project>/handoff/b1_v05_rerun_20261207/us6000qw60/runs/L2_X12"
  ],
  "note": "Stats recomputed from the saved slip models; t50/t95 from the native rise/fall moment rate (extension models: saved moment-rate npz); L80mom = along-strike length holding 10-90% of moment; edge fractions = moment share of the outer column/row. Objectives from modelling_summary records. Extension models have no recorded objective (comparison by waveform CC only).",
  "candidates": {
@@ -542,6 +562,606 @@
     }
    },
    "status": "diagnostic comparison only; source provenance unknown; HELD"
+  },
+  "v05_W26D_NP1": {
+   "strike": 40.1,
+   "dip": 51.5,
+   "grid": "33x8",
+   "Mw": 8.716,
+   "M0_Nm": 1.4938000752e+22,
+   "peak_slip_m": 20.74,
+   "t50_s": 124.1,
+   "t95_s": 188.3,
+   "L80mom_km": 306.0,
+   "centroid_lat": 51.55,
+   "centroid_lon": 159.188,
+   "centroid_depth_km": 51.6,
+   "centroid_from_epicentre_km": 127.0,
+   "centroid_azimuth_deg": 215.0,
+   "edge_fractions_pct": {
+    "strike_start_col": 4.7,
+    "strike_end_col": 0.6,
+    "up_dip_row": 3.8,
+    "down_dip_row": 10.0
+   },
+   "objective": 0.186961144,
+   "T_main_s": 200.9,
+   "t90_s": 180.9,
+   "bp": {
+    "frac_bp_within_50km_of_slip": 0.53,
+    "frac_bp_within_50km_psf_pass": 0.54,
+    "median_bp_dist_to_slip_km": 48.0,
+    "ff_grid_along_strike_km": [
+     -257.0,
+     272.0
+    ],
+    "bp_along_strike_p10_p90_km": [
+     5.0,
+     418.0
+    ],
+    "bp_beyond_grid_end_km": 146.0,
+    "bp_main_cluster_to_peak_slip_km": 82.0,
+    "bp_main_cluster_to_ff_centroid_km": 34.0,
+    "n_peaks": 606,
+    "joint_duration_s": 201.0,
+    "joint_range_s": [
+     188.0,
+     201.0
+    ],
+    "bp_check": "consistent",
+    "note": "BP-on-slip = share of noise-passing BP peaks (all arrays, 0 to T_main of this model) within 50 km of a cell with >= 20% of peak slip; same rule as b1-joint-20261207.json"
+   },
+   "objective_change_pct": -0.97,
+   "edge_fractions_pct_baseline": {
+    "strike_start_col": 9.2,
+    "strike_end_col": 0.5,
+    "up_dip_row": 3.8,
+    "down_dip_row": 17.6
+   },
+   "basis": "v0.5",
+   "decision": "recorded",
+   "baseline": "A_v05_NP1",
+   "old_id": "W26D_NP1"
+  },
+  "v05_W26D_NP2": {
+   "strike": 209.3,
+   "dip": 39.0,
+   "grid": "29x8",
+   "Mw": 8.717,
+   "M0_Nm": 1.49570596661e+22,
+   "peak_slip_m": 13.39,
+   "t50_s": 126.0,
+   "t95_s": 186.5,
+   "L80mom_km": 296.0,
+   "centroid_lat": 51.676,
+   "centroid_lon": 159.204,
+   "centroid_depth_km": 48.5,
+   "centroid_from_epicentre_km": 115.0,
+   "centroid_azimuth_deg": 218.0,
+   "edge_fractions_pct": {
+    "strike_start_col": 0.5,
+    "strike_end_col": 4.6,
+    "up_dip_row": 6.6,
+    "down_dip_row": 9.7
+   },
+   "objective": 0.19283165,
+   "T_main_s": 200.2,
+   "t90_s": 179.6,
+   "bp": {
+    "frac_bp_within_50km_of_slip": 0.69,
+    "frac_bp_within_50km_psf_pass": 0.67,
+    "median_bp_dist_to_slip_km": 21.0,
+    "ff_grid_along_strike_km": [
+     -271.0,
+     257.0
+    ],
+    "bp_along_strike_p10_p90_km": [
+     5.0,
+     414.0
+    ],
+    "bp_beyond_grid_end_km": 157.0,
+    "bp_main_cluster_to_peak_slip_km": 10.0,
+    "bp_main_cluster_to_ff_centroid_km": 40.0,
+    "n_peaks": 603,
+    "joint_duration_s": 200.0,
+    "joint_range_s": [
+     186.0,
+     200.0
+    ],
+    "bp_check": "consistent",
+    "note": "BP-on-slip = share of noise-passing BP peaks (all arrays, 0 to T_main of this model) within 50 km of a cell with >= 20% of peak slip; same rule as b1-joint-20261207.json"
+   },
+   "objective_change_pct": 7.08,
+   "edge_fractions_pct_baseline": {
+    "strike_start_col": 0.3,
+    "strike_end_col": 7.4,
+    "up_dip_row": 8.1,
+    "down_dip_row": 10.4
+   },
+   "basis": "v0.5",
+   "decision": "rejected",
+   "baseline": "A_v05_NP2",
+   "old_id": null
+  },
+  "v05_L1_X6": {
+   "strike": 209.3,
+   "dip": 39.0,
+   "grid": "35x7",
+   "Mw": 8.716,
+   "M0_Nm": 1.49250197908e+22,
+   "peak_slip_m": 12.37,
+   "t50_s": 126.4,
+   "t95_s": 185.8,
+   "L80mom_km": 342.0,
+   "centroid_lat": 51.13,
+   "centroid_lon": 158.794,
+   "centroid_depth_km": 44.1,
+   "centroid_from_epicentre_km": 181.0,
+   "centroid_azimuth_deg": 214.0,
+   "edge_fractions_pct": {
+    "strike_start_col": 1.1,
+    "strike_end_col": 5.6,
+    "up_dip_row": 7.6,
+    "down_dip_row": 12.8
+   },
+   "objective": 0.162162438,
+   "T_main_s": 202.4,
+   "t90_s": 175.5,
+   "bp": {
+    "frac_bp_within_50km_of_slip": 0.84,
+    "frac_bp_within_50km_psf_pass": 0.83,
+    "median_bp_dist_to_slip_km": 17.0,
+    "ff_grid_along_strike_km": [
+     -271.0,
+     366.0
+    ],
+    "bp_along_strike_p10_p90_km": [
+     5.0,
+     419.0
+    ],
+    "bp_beyond_grid_end_km": 53.0,
+    "bp_main_cluster_to_peak_slip_km": 191.0,
+    "bp_main_cluster_to_ff_centroid_km": 41.0,
+    "n_peaks": 611,
+    "joint_duration_s": 202.0,
+    "joint_range_s": [
+     186.0,
+     202.0
+    ],
+    "bp_check": "consistent",
+    "note": "BP-on-slip = share of noise-passing BP peaks (all arrays, 0 to T_main of this model) within 50 km of a cell with >= 20% of peak slip; same rule as b1-joint-20261207.json"
+   },
+   "objective_change_pct": -9.95,
+   "edge_fractions_pct_baseline": {
+    "strike_start_col": 0.3,
+    "strike_end_col": 7.4,
+    "up_dip_row": 8.1,
+    "down_dip_row": 10.4
+   },
+   "basis": "v0.5",
+   "decision": "held",
+   "baseline": "A_v05_NP2",
+   "old_id": "L1_36x9"
+  },
+  "v05_L1_X6D1": {
+   "strike": 209.3,
+   "dip": 39.0,
+   "grid": "35x8",
+   "Mw": 8.716,
+   "M0_Nm": 1.4923864383e+22,
+   "peak_slip_m": 10.95,
+   "t50_s": 123.5,
+   "t95_s": 183.6,
+   "L80mom_km": 400.0,
+   "centroid_lat": 51.203,
+   "centroid_lon": 158.818,
+   "centroid_depth_km": 46.1,
+   "centroid_from_epicentre_km": 174.0,
+   "centroid_azimuth_deg": 215.0,
+   "edge_fractions_pct": {
+    "strike_start_col": 1.4,
+    "strike_end_col": 5.7,
+    "up_dip_row": 7.9,
+    "down_dip_row": 8.8
+   },
+   "objective": 0.158007726,
+   "T_main_s": 198.6,
+   "t90_s": 174.2,
+   "bp": {
+    "frac_bp_within_50km_of_slip": 0.88,
+    "frac_bp_within_50km_psf_pass": 0.88,
+    "median_bp_dist_to_slip_km": 12.0,
+    "ff_grid_along_strike_km": [
+     -271.0,
+     366.0
+    ],
+    "bp_along_strike_p10_p90_km": [
+     5.0,
+     409.0
+    ],
+    "bp_beyond_grid_end_km": 43.0,
+    "bp_main_cluster_to_peak_slip_km": 195.0,
+    "bp_main_cluster_to_ff_centroid_km": 34.0,
+    "n_peaks": 596,
+    "joint_duration_s": 199.0,
+    "joint_range_s": [
+     184.0,
+     199.0
+    ],
+    "bp_check": "consistent",
+    "note": "BP-on-slip = share of noise-passing BP peaks (all arrays, 0 to T_main of this model) within 50 km of a cell with >= 20% of peak slip; same rule as b1-joint-20261207.json"
+   },
+   "objective_change_pct": -12.26,
+   "edge_fractions_pct_baseline": {
+    "strike_start_col": 0.3,
+    "strike_end_col": 7.4,
+    "up_dip_row": 8.1,
+    "down_dip_row": 10.4
+   },
+   "basis": "v0.5",
+   "decision": "held",
+   "baseline": "A_v05_NP2",
+   "old_id": "L1_36x10"
+  },
+  "v05_L1_NP1_X6S": {
+   "strike": 40.1,
+   "dip": 51.5,
+   "grid": "39x7",
+   "Mw": 8.716,
+   "M0_Nm": 1.4902671971e+22,
+   "peak_slip_m": 17.26,
+   "t50_s": 123.0,
+   "t95_s": 182.9,
+   "L80mom_km": 406.0,
+   "centroid_lat": 51.227,
+   "centroid_lon": 158.654,
+   "centroid_depth_km": 45.9,
+   "centroid_from_epicentre_km": 178.0,
+   "centroid_azimuth_deg": 218.0,
+   "edge_fractions_pct": {
+    "strike_start_col": 5.5,
+    "strike_end_col": 1.7,
+    "up_dip_row": 6.5,
+    "down_dip_row": 14.5
+   },
+   "objective": 0.161186904,
+   "T_main_s": 199.0,
+   "t90_s": 174.5,
+   "bp": {
+    "frac_bp_within_50km_of_slip": 0.86,
+    "frac_bp_within_50km_psf_pass": 0.86,
+    "median_bp_dist_to_slip_km": 17.0,
+    "ff_grid_along_strike_km": [
+     -257.0,
+     365.0
+    ],
+    "bp_along_strike_p10_p90_km": [
+     5.0,
+     410.0
+    ],
+    "bp_beyond_grid_end_km": 45.0,
+    "bp_main_cluster_to_peak_slip_km": 193.0,
+    "bp_main_cluster_to_ff_centroid_km": 31.0,
+    "n_peaks": 599,
+    "joint_duration_s": 199.0,
+    "joint_range_s": [
+     183.0,
+     199.0
+    ],
+    "bp_check": "consistent",
+    "note": "BP-on-slip = share of noise-passing BP peaks (all arrays, 0 to T_main of this model) within 50 km of a cell with >= 20% of peak slip; same rule as b1-joint-20261207.json"
+   },
+   "objective_change_pct": -14.62,
+   "edge_fractions_pct_baseline": {
+    "strike_start_col": 9.2,
+    "strike_end_col": 0.5,
+    "up_dip_row": 3.8,
+    "down_dip_row": 17.6
+   },
+   "basis": "v0.5",
+   "decision": "recorded",
+   "baseline": "A_v05_NP1",
+   "old_id": null
+  },
+  "v05_L1_NP1_X6SD1": {
+   "strike": 40.1,
+   "dip": 51.5,
+   "grid": "39x8",
+   "Mw": 8.716,
+   "M0_Nm": 1.49338182346e+22,
+   "peak_slip_m": 14.11,
+   "t50_s": 123.9,
+   "t95_s": 184.0,
+   "L80mom_km": 394.0,
+   "centroid_lat": 51.215,
+   "centroid_lon": 158.66,
+   "centroid_depth_km": 47.4,
+   "centroid_from_epicentre_km": 179.0,
+   "centroid_azimuth_deg": 218.0,
+   "edge_fractions_pct": {
+    "strike_start_col": 5.6,
+    "strike_end_col": 1.1,
+    "up_dip_row": 5.4,
+    "down_dip_row": 8.0
+   },
+   "objective": 0.160078064,
+   "T_main_s": 198.9,
+   "t90_s": 175.1,
+   "bp": {
+    "frac_bp_within_50km_of_slip": 0.86,
+    "frac_bp_within_50km_psf_pass": 0.86,
+    "median_bp_dist_to_slip_km": 18.0,
+    "ff_grid_along_strike_km": [
+     -257.0,
+     367.0
+    ],
+    "bp_along_strike_p10_p90_km": [
+     5.0,
+     410.0
+    ],
+    "bp_beyond_grid_end_km": 43.0,
+    "bp_main_cluster_to_peak_slip_km": 176.0,
+    "bp_main_cluster_to_ff_centroid_km": 32.0,
+    "n_peaks": 598,
+    "joint_duration_s": 199.0,
+    "joint_range_s": [
+     184.0,
+     199.0
+    ],
+    "bp_check": "consistent",
+    "note": "BP-on-slip = share of noise-passing BP peaks (all arrays, 0 to T_main of this model) within 50 km of a cell with >= 20% of peak slip; same rule as b1-joint-20261207.json"
+   },
+   "objective_change_pct": -15.21,
+   "edge_fractions_pct_baseline": {
+    "strike_start_col": 9.2,
+    "strike_end_col": 0.5,
+    "up_dip_row": 3.8,
+    "down_dip_row": 17.6
+   },
+   "basis": "v0.5",
+   "decision": "recorded",
+   "baseline": "A_v05_NP1",
+   "old_id": null
+  },
+  "v05_L2_BASE": {
+   "strike": 209.3,
+   "dip": 39.0,
+   "grid": "29x7",
+   "Mw": 8.716,
+   "M0_Nm": 1.491667703889e+22,
+   "peak_slip_m": 17.39,
+   "t50_s": 127.0,
+   "t95_s": 193.8,
+   "L80mom_km": 261.0,
+   "centroid_lat": 51.501,
+   "centroid_lon": 159.161,
+   "centroid_depth_km": 42.9,
+   "centroid_from_epicentre_km": 133.0,
+   "centroid_azimuth_deg": 214.0,
+   "edge_fractions_pct": {
+    "strike_start_col": 0.2,
+    "strike_end_col": 8.3,
+    "up_dip_row": 7.8,
+    "down_dip_row": 10.8
+   },
+   "objective": 0.178097337,
+   "T_main_s": 209.1,
+   "t90_s": 185.0,
+   "bp": {
+    "frac_bp_within_50km_of_slip": 0.66,
+    "frac_bp_within_50km_psf_pass": 0.63,
+    "median_bp_dist_to_slip_km": 31.0,
+    "ff_grid_along_strike_km": [
+     -272.0,
+     256.0
+    ],
+    "bp_along_strike_p10_p90_km": [
+     6.0,
+     428.0
+    ],
+    "bp_beyond_grid_end_km": 172.0,
+    "bp_main_cluster_to_peak_slip_km": 81.0,
+    "bp_main_cluster_to_ff_centroid_km": 33.0,
+    "n_peaks": 626,
+    "joint_duration_s": 209.0,
+    "joint_range_s": [
+     194.0,
+     209.0
+    ],
+    "bp_check": "consistent",
+    "note": "BP-on-slip = share of noise-passing BP peaks (all arrays, 0 to T_main of this model) within 50 km of a cell with >= 20% of peak slip; same rule as b1-joint-20261207.json"
+   },
+   "objective_change_pct": -1.1,
+   "edge_fractions_pct_baseline": {
+    "strike_start_col": 0.3,
+    "strike_end_col": 7.4,
+    "up_dip_row": 8.1,
+    "down_dip_row": 10.4
+   },
+   "basis": "v0.5",
+   "decision": "recorded",
+   "baseline": "A_v05_NP2",
+   "old_id": null
+  },
+  "v05_L2_X6": {
+   "strike": 209.3,
+   "dip": 39.0,
+   "grid": "35x7",
+   "Mw": 8.717,
+   "M0_Nm": 1.4954552030899999e+22,
+   "peak_slip_m": 11.75,
+   "t50_s": 126.3,
+   "t95_s": 192.3,
+   "L80mom_km": 347.0,
+   "centroid_lat": 51.174,
+   "centroid_lon": 158.882,
+   "centroid_depth_km": 41.8,
+   "centroid_from_epicentre_km": 174.0,
+   "centroid_azimuth_deg": 213.0,
+   "edge_fractions_pct": {
+    "strike_start_col": 1.4,
+    "strike_end_col": 5.2,
+    "up_dip_row": 8.4,
+    "down_dip_row": 9.9
+   },
+   "objective": 0.157221854,
+   "T_main_s": 206.1,
+   "t90_s": 182.0,
+   "bp": {
+    "frac_bp_within_50km_of_slip": 0.83,
+    "frac_bp_within_50km_psf_pass": 0.82,
+    "median_bp_dist_to_slip_km": 16.0,
+    "ff_grid_along_strike_km": [
+     -272.0,
+     365.0
+    ],
+    "bp_along_strike_p10_p90_km": [
+     6.0,
+     426.0
+    ],
+    "bp_beyond_grid_end_km": 61.0,
+    "bp_main_cluster_to_peak_slip_km": 171.0,
+    "bp_main_cluster_to_ff_centroid_km": 37.0,
+    "n_peaks": 620,
+    "joint_duration_s": 206.0,
+    "joint_range_s": [
+     192.0,
+     206.0
+    ],
+    "bp_check": "consistent",
+    "note": "BP-on-slip = share of noise-passing BP peaks (all arrays, 0 to T_main of this model) within 50 km of a cell with >= 20% of peak slip; same rule as b1-joint-20261207.json"
+   },
+   "objective_change_pct": -11.72,
+   "edge_fractions_pct_baseline": {
+    "strike_start_col": 0.2,
+    "strike_end_col": 8.3,
+    "up_dip_row": 7.8,
+    "down_dip_row": 10.8
+   },
+   "basis": "v0.5",
+   "decision": "held",
+   "baseline": "L2_BASE",
+   "old_id": "L2_36x9"
+  },
+  "v05_L2_X6D1": {
+   "strike": 209.3,
+   "dip": 39.0,
+   "grid": "35x8",
+   "Mw": 8.717,
+   "M0_Nm": 1.4958836925799997e+22,
+   "peak_slip_m": 10.93,
+   "t50_s": 125.7,
+   "t95_s": 192.6,
+   "L80mom_km": 357.0,
+   "centroid_lat": 51.131,
+   "centroid_lon": 158.836,
+   "centroid_depth_km": 42.1,
+   "centroid_from_epicentre_km": 180.0,
+   "centroid_azimuth_deg": 213.0,
+   "edge_fractions_pct": {
+    "strike_start_col": 1.0,
+    "strike_end_col": 5.1,
+    "up_dip_row": 10.0,
+    "down_dip_row": 5.9
+   },
+   "objective": 0.154280379,
+   "T_main_s": 207.0,
+   "t90_s": 182.0,
+   "bp": {
+    "frac_bp_within_50km_of_slip": 0.84,
+    "frac_bp_within_50km_psf_pass": 0.83,
+    "median_bp_dist_to_slip_km": 17.0,
+    "ff_grid_along_strike_km": [
+     -272.0,
+     365.0
+    ],
+    "bp_along_strike_p10_p90_km": [
+     6.0,
+     427.0
+    ],
+    "bp_beyond_grid_end_km": 62.0,
+    "bp_main_cluster_to_peak_slip_km": 172.0,
+    "bp_main_cluster_to_ff_centroid_km": 41.0,
+    "n_peaks": 622,
+    "joint_duration_s": 207.0,
+    "joint_range_s": [
+     193.0,
+     207.0
+    ],
+    "bp_check": "consistent",
+    "note": "BP-on-slip = share of noise-passing BP peaks (all arrays, 0 to T_main of this model) within 50 km of a cell with >= 20% of peak slip; same rule as b1-joint-20261207.json"
+   },
+   "objective_change_pct": -13.37,
+   "edge_fractions_pct_baseline": {
+    "strike_start_col": 0.2,
+    "strike_end_col": 8.3,
+    "up_dip_row": 7.8,
+    "down_dip_row": 10.8
+   },
+   "basis": "v0.5",
+   "decision": "held",
+   "baseline": "L2_BASE",
+   "old_id": "L2_36x10"
+  },
+  "v05_L2_X12": {
+   "strike": 209.3,
+   "dip": 39.0,
+   "grid": "41x7",
+   "Mw": 8.717,
+   "M0_Nm": 1.4955541296609998e+22,
+   "peak_slip_m": 9.22,
+   "t50_s": 129.7,
+   "t95_s": 192.2,
+   "L80mom_km": 354.0,
+   "centroid_lat": 51.031,
+   "centroid_lon": 158.771,
+   "centroid_depth_km": 40.8,
+   "centroid_from_epicentre_km": 192.0,
+   "centroid_azimuth_deg": 212.0,
+   "edge_fractions_pct": {
+    "strike_start_col": 0.8,
+    "strike_end_col": 0.4,
+    "up_dip_row": 10.1,
+    "down_dip_row": 10.2
+   },
+   "objective": 0.160030454,
+   "T_main_s": 204.2,
+   "t90_s": 185.2,
+   "bp": {
+    "frac_bp_within_50km_of_slip": 0.92,
+    "frac_bp_within_50km_psf_pass": 0.92,
+    "median_bp_dist_to_slip_km": 11.0,
+    "ff_grid_along_strike_km": [
+     -272.0,
+     475.0
+    ],
+    "bp_along_strike_p10_p90_km": [
+     5.0,
+     421.0
+    ],
+    "bp_beyond_grid_end_km": -54.0,
+    "bp_main_cluster_to_peak_slip_km": 175.0,
+    "bp_main_cluster_to_ff_centroid_km": 51.0,
+    "n_peaks": 615,
+    "joint_duration_s": 204.0,
+    "joint_range_s": [
+     192.0,
+     204.0
+    ],
+    "bp_check": "consistent",
+    "note": "BP-on-slip = share of noise-passing BP peaks (all arrays, 0 to T_main of this model) within 50 km of a cell with >= 20% of peak slip; same rule as b1-joint-20261207.json"
+   },
+   "objective_change_pct": -10.14,
+   "edge_fractions_pct_baseline": {
+    "strike_start_col": 0.2,
+    "strike_end_col": 8.3,
+    "up_dip_row": 7.8,
+    "down_dip_row": 10.8
+   },
+   "basis": "v0.5",
+   "decision": "rejected",
+   "baseline": "L2_BASE",
+   "old_id": "L2_42x9"
   }
  },
  "pairs": {
@@ -571,5 +1191,84 @@
   "NA": "unresolved",
   "EU": "pass",
   "AU": "pass"
+ },
+ "v05_rerun": {
+  "date": "2026-12-07",
+  "brief": "<project>/handoff/b1_v05_rerun_20261207/BRIEF.md",
+  "folder": "<project>/handoff/b1_v05_rerun_20261207/us6000qw60",
+  "pairs": {
+   "V05_3125": {
+    "R1_pct": 4.84,
+    "lower": "NP2"
+   },
+   "W26D": {
+    "R1_pct": 3.14,
+    "lower": "NP1"
+   },
+   "L1_X6": {
+    "R1_pct": 0.61,
+    "lower": "NP1"
+   },
+   "L1_X6D1": {
+    "R1_pct": 1.31,
+    "lower": "NP2"
+   }
+  },
+  "control": {
+   "solution_identical_to_A_NP2": true,
+   "objective": 0.180076659,
+   "A_objective": 0.180076659
+  },
+  "A_bp_on_slip": {
+   "NP1": {
+    "frac_bp_within_50km_of_slip": 0.51,
+    "frac_bp_within_50km_psf_pass": 0.51,
+    "median_bp_dist_to_slip_km": 50.0,
+    "ff_grid_along_strike_km": [
+     -257.0,
+     271.0
+    ],
+    "bp_along_strike_p10_p90_km": [
+     5.0,
+     419.0
+    ],
+    "bp_beyond_grid_end_km": 148.0,
+    "bp_main_cluster_to_peak_slip_km": 98.0,
+    "bp_main_cluster_to_ff_centroid_km": 24.0,
+    "n_peaks": 611,
+    "joint_duration_s": 203.0,
+    "joint_range_s": [
+     188.0,
+     203.0
+    ],
+    "bp_check": "consistent",
+    "note": "BP-on-slip = share of noise-passing BP peaks (all arrays, 0 to T_main of this model) within 50 km of a cell with >= 20% of peak slip; same rule as b1-joint-20261207.json"
+   },
+   "NP2": {
+    "frac_bp_within_50km_of_slip": 0.66,
+    "frac_bp_within_50km_psf_pass": 0.63,
+    "median_bp_dist_to_slip_km": 27.0,
+    "ff_grid_along_strike_km": [
+     -271.0,
+     257.0
+    ],
+    "bp_along_strike_p10_p90_km": [
+     6.0,
+     428.0
+    ],
+    "bp_beyond_grid_end_km": 171.0,
+    "bp_main_cluster_to_peak_slip_km": 85.0,
+    "bp_main_cluster_to_ff_centroid_km": 35.0,
+    "n_peaks": 626,
+    "joint_duration_s": 208.0,
+    "joint_range_s": [
+     193.0,
+     208.0
+    ],
+    "bp_check": "consistent",
+    "note": "BP-on-slip = share of noise-passing BP peaks (all arrays, 0 to T_main of this model) within 50 km of a cell with >= 20% of peak slip; same rule as b1-joint-20261207.json"
+   }
+  },
+  "note": "v0.5 reruns: native replay of the v0.5 A FF inputs with the candidate grid/speed change, SH-fixed green_tele. Layer recipes mapped by cell count (+6/+12 SW columns of 18.19 km). BP-on-slip = share of noise-passing BP peaks before T_main within 50 km of a cell with >= 20 % of peak slip (joint rule)."
  }
 }

@@ -2,15 +2,48 @@
  "schema": "b1_joint.v1",
  "event_id": "us7000dflf",
  "generated": "2026-12-07",
- "no_new_inversion": true,
+ "no_new_inversion": false,
  "source_runs": [
-  "<project>/handoff/codex_event_campaign_20261205/runs/us7000dflf_early_recheck_20261206/runs/PB_NP2",
-  "public/data/ff-np2-zr.txt",
-  "public/data/automatic-ff-moment-rate.csv",
+  "<project>/handoff/b1_v05_rerun_20261207/us7000dflf/ff_v05/us7000dflf/ff/runs_consumer_v2/NP2/B_seed-7",
   "public/data/bp-peaks.csv",
   "public/data/bp-psf-guard-20261206.json"
  ],
- "ff_model": "published A ZR NP2 (no v0.5 FF rerun for this event)",
+ "ff_model": "A ZR NP2 on the v0.5 FM (B1 v0.5 rerun 2026-12-07; same plane family as the published joint; installed patched green_tele)",
+ "ff_times_v05_NP1": {
+  "T_main_s": 47.0,
+  "t_peak_s": 20.6,
+  "t90_s": 47.6,
+  "t95_s": 74.3,
+  "t50_s": 28.8
+ },
+ "published_A_pre_v05": {
+  "ff": {
+   "T_main_s": 54.1,
+   "t_peak_s": 24.5,
+   "t90_s": 75.6,
+   "t95_s": 84.0,
+   "t50_s": 31.2
+  },
+  "combined": {
+   "case": "ff_bp_check",
+   "duration_s": 54.0,
+   "range_s": [
+    54.0,
+    84.0
+   ],
+   "confidence": "medium",
+   "t95_over_Tmain": 1.55,
+   "t95_tail_caveat": true
+  },
+  "patched_PB_NP2_times": {
+   "T_main_s": 49.6,
+   "t_peak_s": 21.7,
+   "t90_s": 96.6,
+   "t95_s": 111.9,
+   "t50_s": 31.0
+  },
+  "ff_model": "published A ZR NP2 (no v0.5 FF rerun for this event)"
+ },
  "patched_PB_NP2_times": {
   "T_main_s": 49.6,
   "t_peak_s": 21.7,
@@ -24,11 +57,11 @@
   "automatic_integrated": "A slot: NP2 ZR slip with BP peaks (no duration number)"
  },
  "ff": {
-  "T_main_s": 54.1,
-  "t_peak_s": 24.5,
-  "t90_s": 75.6,
-  "t95_s": 84.0,
-  "t50_s": 31.2
+  "T_main_s": 51.7,
+  "t_peak_s": 24.0,
+  "t90_s": 50.2,
+  "t95_s": 79.4,
+  "t50_s": 29.6
  },
  "arrays": {
   "AU": {
@@ -36,69 +69,69 @@
    "T_bp20_s": 45.5,
    "depth_phase_cutoff_s": 3.6,
    "duration_usable": false,
-   "n_peaks_before_Tmain": 50
+   "n_peaks_before_Tmain": 49
   },
   "NA": {
    "psf": "unresolved",
    "T_bp20_s": 67.5,
    "depth_phase_cutoff_s": 4.3,
    "duration_usable": false,
-   "n_peaks_before_Tmain": 47
+   "n_peaks_before_Tmain": 45
   },
   "SA": {
    "psf": "unresolved",
    "T_bp20_s": 84.6,
    "depth_phase_cutoff_s": 4.2,
    "duration_usable": false,
-   "n_peaks_before_Tmain": 50
+   "n_peaks_before_Tmain": 48
   }
  },
  "spatial": {
-  "n_peaks": 147,
-  "n_peaks_psf_pass": 50,
+  "n_peaks": 142,
+  "n_peaks_psf_pass": 49,
   "frac_within_near_km_of_slip": 0.96,
   "frac_within_near_km_psf_pass": 1.0,
   "near_km": 50.0,
-  "median_dist_to_slip_km": 5.0,
+  "median_dist_to_slip_km": 10.0,
   "bp_along_strike_p10_p90_km": [
-   -84.0,
-   -2.0
+   -87.0,
+   -1.0
   ],
-  "bp_extent_p10_p90_km": 82.0,
-  "bp_slope_km_s": -1.72,
-  "bp_slope_psf_pass_km_s": -2.14,
-  "bp_centroid_az_deg": 328.0,
-  "bp_centroid_dist_km": 58.0,
-  "bp_main_cluster_to_peak_slip_km": 27.0,
-  "bp_main_cluster_to_ff_centroid_km": 37.0,
-  "ff_centroid_az_deg": 344.0,
+  "bp_extent_p10_p90_km": 86.0,
+  "bp_slope_km_s": -1.71,
+  "bp_slope_psf_pass_km_s": -2.19,
+  "bp_centroid_az_deg": 327.0,
+  "bp_centroid_dist_km": 59.0,
+  "bp_main_cluster_to_peak_slip_km": 21.0,
+  "bp_main_cluster_to_ff_centroid_km": 36.0,
+  "ff_centroid_az_deg": 343.0,
   "ff_centroid_dist_km": 37.0,
-  "peak_slip_az_deg": 337.0,
-  "peak_slip_dist_km": 47.0,
-  "strike_used_deg": 176.3,
+  "peak_slip_az_deg": 332.0,
+  "peak_slip_dist_km": 50.0,
+  "strike_used_deg": 188.1,
   "ff_grid_along_strike_km": [
-   -121.0,
-   114.0
+   -118.0,
+   108.0
   ],
-  "ff_L80_km": 118.0
+  "ff_L80_km": 65.0
  },
  "bp_check": {
   "spatial_ok": true,
   "bp_window_end_s": 121.9,
   "T_bp20_ref_s": 45.5,
   "ref_arrays": "PSF-pass",
-  "bp_minus_Tmain_s": -8.6,
+  "bp_minus_Tmain_s": -6.2,
   "result": "consistent"
  },
  "combined": {
   "case": "ff_bp_check",
-  "duration_s": 54.0,
+  "duration_s": 52.0,
   "range_s": [
-   54.0,
-   84.0
+   52.0,
+   79.0
   ],
   "confidence": "medium",
-  "t95_over_Tmain": 1.55,
+  "t95_over_Tmain": 1.54,
   "t95_tail_caveat": true
  }
 }
