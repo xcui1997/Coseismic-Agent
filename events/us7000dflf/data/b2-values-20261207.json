@@ -1,0 +1,103 @@
+{
+ "schema": "b2_values.v1",
+ "event_id": "us7000dflf",
+ "generated": "2026-12-07",
+ "no_new_inversion": true,
+ "sources": [
+  "public/data/b1-results-20261207.json",
+  "public/data/b1-joint-20261207.json",
+  "published values as stated in the studies table"
+ ],
+ "R1_pct_v05": 2.4,
+ "lower_plane": "NP1",
+ "L80_km": [
+  65.0,
+  78.0
+ ],
+ "bp_main_cluster_to_peak_slip_km": 21.0,
+ "rows": [
+  {
+   "key": "Mw",
+   "quantity": "Mw",
+   "unit": "",
+   "compare": "partial",
+   "ours": {
+    "value": 7.98,
+    "source": "A v0.5 FM"
+   },
+   "published": [
+    {
+     "cite": null,
+     "label": "USGS catalogue",
+     "value": 8.1
+    }
+   ]
+  },
+  {
+   "key": "peak_slip",
+   "quantity": "Peak slip",
+   "unit": "m",
+   "compare": "partial",
+   "ours": {
+    "value": 5.29,
+    "lo": 5.29,
+    "hi": 7.06,
+    "source": "A FF, NP2–NP1"
+   },
+   "published": [
+    {
+     "cite": "zeng2025",
+     "label": "Zeng 2025",
+     "value": 7.0
+    }
+   ]
+  },
+  {
+   "key": "slip_depth",
+   "quantity": "Slip depth (ours: moment centroid)",
+   "unit": "km",
+   "compare": "agree",
+   "ours": {
+    "value": 38.8,
+    "lo": 38.4,
+    "hi": 39.3,
+    "source": "A FF"
+   },
+   "published": [
+    {
+     "cite": "zeng2025",
+     "label": "Zeng 2025",
+     "value": 35,
+     "lo": 20,
+     "hi": 50
+    },
+    {
+     "cite": "ye2025",
+     "label": "Ye 2025",
+     "value": 37.5,
+     "lo": 20,
+     "hi": 55
+    }
+   ]
+  },
+  {
+   "key": "duration",
+   "quantity": "Duration of main release",
+   "unit": "s",
+   "compare": "agree",
+   "ours": {
+    "value": 52.0,
+    "lo": 52.0,
+    "hi": 79.0,
+    "source": "B1 BP+FF joint"
+   },
+   "published": [
+    {
+     "cite": "zeng2025",
+     "label": "Zeng 2025 (10 s onset + ~40 s pulse)",
+     "value": 50
+    }
+   ]
+  }
+ ]
+}
