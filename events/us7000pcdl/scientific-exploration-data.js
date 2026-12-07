@@ -17,7 +17,7 @@ window.SCIENTIFIC_EXPLORATION = {
       "authors": "Rosencrantz and Mann",
       "journal": "Geology, 19(7), 690–693",
       "date": "1991-07",
-      "url": "https://doi.org/10.1130/0091-7613(1991)019<0690:SIMOTF>2.3.CO;2",
+      "url": "https://doi.org/10.1130/0091-7613(1991)019%3C0690:SIMOTF%3E2.3.CO;2",
       "summary": {
         "en": "Side-scan mapping of continuous fault lineaments along the southern Cayman Trough wall; the Swan Islands transform is dominated by two major lineaments that overlap in a right-stepping sense across a large push-up ridge beneath the Swan Islands (abstract read).",
         "zh": "侧扫声呐揭示开曼海槽南壁连续的断层线性构造；Swan Islands 转换断层以两条主线性构造为主，二者在 Swan 群岛下方的大型挤压隆起处呈右阶重叠（已读摘要）。"

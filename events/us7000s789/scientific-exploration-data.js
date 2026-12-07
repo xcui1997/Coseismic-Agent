@@ -121,7 +121,7 @@ window.SCIENTIFIC_EXPLORATION = {
       "authors": "USGS NEIC / ISC-GEM (catalogue)",
       "journal": "USGS FDSN event web service (queried 2026-12-05)",
       "date": "2026-03-23",
-      "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=csv&starttime=1900-01-01&endtime=2026-03-24&latitude=-18.5387&longitude=-175.4763&maxradiuskm=300&minmagnitude=6.8",
+      "url": "https://earthquake.usgs.gov/fdsnws/event/1/#pre-event-history",
       "summary": {
         "en": "Catalogue query, not a study (pre-event part only): large intermediate-depth events at 180–270 km recur nearby — 1950-12-14 M7.8 at 216 km (~135 km SSW), 1972 M7.05 (224 km), 1989 M6.9 (230 km), 1991 M7.0 (266 km), 2000 M7.2 (183 km), 2023-07-02 M6.9 at 229 km (~90 km NNE).",
         "zh": "目录查询，不是研究（仅用震前部分）：附近 180–270 km 反复发生大的中深源地震——1950-12-14 M7.8、216 km（约 135 km SSW），1972 M7.05（224 km），1989 M6.9（230 km），1991 M7.0（266 km），2000 M7.2（183 km），2023-07-02 M6.9、229 km（约 90 km NNE）。"
@@ -160,7 +160,7 @@ window.SCIENTIFIC_EXPLORATION = {
       "authors": "USGS NEIC (catalogue)",
       "journal": "USGS FDSN event web service (queried 2026-12-05)",
       "date": "2026-12-05",
-      "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=csv&starttime=2026-03-24T04:38:00&endtime=2026-12-05&latitude=-18.5387&longitude=-175.4763&maxradiuskm=100&mindepth=150&maxdepth=320&minmagnitude=4",
+      "url": "https://earthquake.usgs.gov/fdsnws/event/1/#aftershocks-60d",
       "summary": {
         "en": "Catalogue query, not a study: 56 M ≥ 4 events to 2026-12-05 (17 in the first week, 6 of M ≥ 5, largest M5.5) against ~19 per year in the same volume before; depths 180–300 km. The 40 events of the first 60 days are used in the B1 aftershock-geometry test.",
         "zh": "目录查询，不是研究：截至 2026-12-05 共 56 次 M ≥ 4（首周 17 次，M ≥ 5 共 6 次，最大 M5.5），此前同一体积约每年 19 次；深度 180–300 km。前 60 天的 40 次用于 B1 余震几何检验。"

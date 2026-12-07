@@ -12,66 +12,66 @@ window.SCIENTIFIC_EXPLORATION = {
   "sources": [
     {
       "id": "nishimura",
-      "title": "Nishimura et al. (2023)",
+      "title": "Episodic transient deformation revealed by the analysis of multiple GNSS networks in the Noto Peninsula, central Japan",
       "url": "https://doi.org/10.1038/s41598-023-35459-z",
       "journal": "Scientific Reports",
       "date": "2023",
       "phase": "pre",
-      "authors": "Nishimura et al."
+      "authors": "Nishimura, Hiramatsu, Ohta"
     },
     {
       "id": "yoshida",
-      "title": "Yoshida et al. (2023)",
+      "title": "Updip fluid flow in the crust of the northeastern Noto Peninsula, Japan, triggered the 2023 Mw 6.2 Suzu earthquake during swarm activity",
       "url": "https://doi.org/10.1029/2023GL106023",
       "journal": "Geophysical Research Letters",
       "date": "2023",
       "phase": "pre",
-      "authors": "Yoshida et al."
+      "authors": "Yoshida, Uchida, Matsumoto, Orimo et al."
     },
     {
       "id": "ma",
-      "title": "Ma et al. (2024)",
+      "title": "Slow rupture in a fluid-rich fault zone initiated the 2024 Mw 7.5 Noto earthquake",
       "url": "https://doi.org/10.1126/science.ado5143",
       "journal": "Science",
       "date": "2024",
       "phase": "post",
-      "authors": "Ma et al."
+      "authors": "Ma, Zeng, Luo, Liu et al."
     },
     {
       "id": "xu",
-      "title": "Xu et al. (2024)",
+      "title": "Dual-initiation ruptures in the 2024 Noto earthquake encircling a fault asperity at a swarm edge",
       "url": "https://doi.org/10.1126/science.adp0493",
       "journal": "Science",
       "date": "2024",
       "phase": "post",
-      "authors": "Xu et al."
+      "authors": "Xu, Ji, Meng, Ampuero et al."
     },
     {
       "id": "oku",
-      "title": "Okuwaki et al. (2024)",
+      "title": "A multiplex rupture sequence under complex fault network due to preceding earthquake swarms during the 2024 Mw 7.5 Noto Peninsula, Japan, earthquake",
       "url": "https://doi.org/10.1029/2024GL109224",
       "journal": "Geophysical Research Letters",
       "date": "2024",
       "phase": "post",
-      "authors": "Okuwaki et al."
+      "authors": "Okuwaki, Yagi, Murakami, Fukahata"
     },
     {
       "id": "tsunami",
-      "title": "The multi-segment complexity of the 2024 Noto earthquake governs tsunami generation (2024)",
+      "title": "The multi-segment complexity of the 2024 Mw 7.5 Noto Peninsula earthquake governs tsunami generation",
       "url": "https://doi.org/10.1029/2024GL109790",
       "journal": "Geophysical Research Letters",
       "date": "2024",
       "phase": "post",
-      "authors": "2024 study"
+      "authors": "Kutschera, Jia, Oryan, Wong et al."
     },
     {
       "id": "kobayashi",
-      "title": "Kobayashi et al. (2025)",
+      "title": "Multi-fault segment complexity and multi-rupture episodes during the 2024 Mw 7.5 Noto Peninsula earthquake",
       "url": "https://doi.org/10.1186/s40623-025-02213-w",
       "journal": "Earth, Planets and Space",
       "date": "2025",
       "phase": "post",
-      "authors": "Kobayashi et al."
+      "authors": "Enomoto, Kaneko, Tang, Fukushima et al."
     }
   ],
   "questions": [

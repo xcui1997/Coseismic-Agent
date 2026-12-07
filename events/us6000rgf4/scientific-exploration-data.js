@@ -17,7 +17,7 @@ window.SCIENTIFIC_EXPLORATION = {
       "authors": "Livermore, Balanyá, Maldonado et al.",
       "journal": "Geology, 28(7), 607–610",
       "date": "2000-07",
-      "url": "https://doi.org/10.1130/0091-7613(2000)28<607:AOADSC>2.0.CO;2",
+      "url": "https://doi.org/10.1130/0091-7613(2000)28%3C607:AOADSC%3E2.0.CO;2",
       "summary": {
         "en": "Bathymetry and magnetic data: all three remaining Phoenix Ridge segments became extinct at chron C2A (3.3 ± 0.2 Ma), synchronous with a ridge–trench collision south of the Hero Fracture Zone; spreading slowed at ~7.8 Ma, probably raising transpressional stress across the Shackleton Fracture Zone (abstract read).",
         "zh": "测深与磁异常：Phoenix 洋脊剩余三段均在 C2A 期（3.3 ± 0.2 Ma）停止扩张，与 Hero 断裂带以南的洋脊—海沟碰撞同步；约 7.8 Ma 扩张减速，可能增大了 Shackleton 断裂带的横压应力（已读摘要）。"

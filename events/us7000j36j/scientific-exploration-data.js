@@ -95,7 +95,7 @@ window.SCIENTIFIC_EXPLORATION = {
       "authors": "Global CMT Project",
       "journal": "GCMT catalogue",
       "date": "2023-01-09",
-      "url": "https://www.globalcmt.org/cgi-bin/globalcmt-cgi-bin/CMT5/form?itype=ymd&yr=2023&mo=1&day=9&otype=ymd&oyr=2023&omo=1&oday=10&lmw=7&umw=10",
+      "url": "https://www.globalcmt.org/CMTsearch.html",
       "summary": {
         "en": "Catalogue entry read. Centroid +12.3 s, 7.19°S 130.03°E (~15 km south of the epicentre), 92.4 km; Mw 7.6, M0 3.6e20 N m, half-duration 16.1 s; planes 94/43/50 and 323/59/121.",
         "zh": "已读目录条目。质心 +12.3 s，7.19°S 130.03°E（震中以南约 15 km），92.4 km；Mw 7.6，M0 3.6e20 N m，半持续时间 16.1 s；节面 94/43/50 与 323/59/121。"

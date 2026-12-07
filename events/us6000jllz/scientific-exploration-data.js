@@ -40,7 +40,7 @@ window.SCIENTIFIC_EXPLORATION = {
     {
       "id": "xu2023",
       "title": "Xu et al. (2023)",
-      "url": "https://www.nature.com/articles/s43247-023-01030-x",
+      "url": "https://doi.org/10.1038/s43247-023-01030-x",
       "journal": "Communications Earth & Environment",
       "date": "2023",
       "phase": "post",

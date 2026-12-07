@@ -69,7 +69,7 @@ window.SCIENTIFIC_EXPLORATION = {
       "authors": "Global CMT Project",
       "journal": "GCMT catalogue (read 2026-12-05)",
       "date": "2023-12-02",
-      "url": "https://www.globalcmt.org/cgi-bin/globalcmt-cgi-bin/CMT5/form?itype=ymd&yr=2023&mo=12&day=2&otype=nd&nday=1&lmw=7&umw=10&llat=0&ulat=15&llon=120&ulon=135&list=0",
+      "url": "https://www.globalcmt.org/CMTsearch.html",
       "summary": {
         "en": "Catalogue entry read. Centroid +14.8 s, 8.43°N 126.97°E (~61 km ESE of the epicentre, toward the trench), 30 km; Mw 7.6, M0 3.01e20 N m, half-duration 15.2 s; planes 165/22/64 and 13/71/100.",
         "zh": "已读目录条目。质心 +14.8 s，8.43°N 126.97°E（震中 ESE 约 61 km，朝向海沟），30 km；Mw 7.6，M0 3.01e20 N m，半持续时间 15.2 s；节面 165/22/64 与 13/71/100。"

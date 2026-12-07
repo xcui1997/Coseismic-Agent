@@ -43,7 +43,7 @@ window.SCIENTIFIC_EXPLORATION = {
       "authors": "Millen and Hamburger",
       "journal": "Geology, 26(7), 659–662",
       "date": "1998-07",
-      "url": "https://doi.org/10.1130/0091-7613(1998)026<0659:SEFTOT>2.3.CO;2",
+      "url": "https://doi.org/10.1130/0091-7613(1998)026%3C0659:SEFTOT%3E2.3.CO;2",
       "summary": {
         "en": "Intermediate-depth seismicity ends abruptly along an E–W zone at the northern termination of the Tonga subduction zone, where the slab shoals and the Pacific plate is downwarped and torn on near-vertical planes striking ~285° (abstract read).",
         "zh": "在汤加俯冲带北端，中深源地震沿一条东西向带突然终止，板片变浅，太平洋板块下弯并沿走向约 285° 的近直立面撕裂（已读摘要）。"
