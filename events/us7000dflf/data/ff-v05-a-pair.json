@@ -1,0 +1,391 @@
+{
+ "schema": "a_ff_v05_pair.v1",
+ "event_id": "us7000dflf",
+ "generated": "2026-12-08",
+ "change": "CHG-20261208-01: A FF swapped to the v0.5 pair (researcher T2 approval 2026-12-08)",
+ "source_runs": {
+  "NP1": "<project>/handoff/b1_v05_rerun_20261207/us7000dflf/ff_v05/us7000dflf/ff/runs_consumer_v2/NP1/B_seed-7",
+  "NP2": "<project>/handoff/b1_v05_rerun_20261207/us7000dflf/ff_v05/us7000dflf/ff/runs_consumer_v2/NP2/B_seed-7"
+ },
+ "metrics_source": "public/data/b1-results-20261207.json (= B1_V05_RESULTS.json runs A_NP1/A_NP2)",
+ "mode": "conditional_native",
+ "run_status": {
+  "NP1": "completed_conditional_native",
+  "NP2": "completed_conditional_native"
+ },
+ "native_admission_post": {
+  "NP1": "pass",
+  "NP2": "pass"
+ },
+ "objective": {
+  "NP1": 0.169884965,
+  "NP2": 0.173966885
+ },
+ "R1_pct": 2.403,
+ "lower_objective_plane": "NP1",
+ "R1_definition": "(objective_high - objective_low) / objective_low",
+ "preferred_plane_reported": false,
+ "R1_6p0_kms_pct": 1.23,
+ "lower_6p0_kms": "NP2",
+ "edge_combined_pct": {
+  "NP1": 13.8,
+  "NP2": 12.0
+ },
+ "edge_definition": "side + bottom rows/columns combined; trigger at >= 10 %",
+ "edge_trigger": true,
+ "runs": {
+  "NP1": {
+   "strike": 30.3,
+   "dip": 59.2,
+   "grid": "25x9",
+   "Mw": 7.981,
+   "M0_Nm": 1.1786771828699998e+21,
+   "peak_slip_m": 7.06,
+   "t50_s": 28.8,
+   "t95_s": 74.3,
+   "L80mom_km": 78.0,
+   "centroid_lat": -29.438,
+   "centroid_lon": -177.021,
+   "centroid_depth_km": 38.4,
+   "centroid_from_epicentre_km": 40.0,
+   "centroid_azimuth_deg": 38.0,
+   "edge_fractions_pct": {
+    "strike_start_col": 0.6,
+    "strike_end_col": 2.1,
+    "up_dip_row": 3.8,
+    "down_dip_row": 11.1
+   },
+   "T_main_s": 47.0,
+   "t_peak_s": 20.6,
+   "t90_s": 47.6,
+   "objective": 0.169884965,
+   "source": "<project>/handoff/b1_v05_rerun_20261207/us7000dflf/ff_v05/us7000dflf/ff/runs_consumer_v2/NP1/B_seed-7",
+   "run_status": "completed_conditional_native"
+  },
+  "NP2": {
+   "strike": 188.1,
+   "dip": 32.8,
+   "grid": "19x11",
+   "Mw": 7.98,
+   "M0_Nm": 1.1768651196599999e+21,
+   "peak_slip_m": 5.29,
+   "t50_s": 29.6,
+   "t95_s": 79.4,
+   "L80mom_km": 65.0,
+   "centroid_lat": -29.402,
+   "centroid_lon": -177.396,
+   "centroid_depth_km": 39.3,
+   "centroid_from_epicentre_km": 37.0,
+   "centroid_azimuth_deg": 342.0,
+   "edge_fractions_pct": {
+    "strike_start_col": 2.2,
+    "strike_end_col": 1.2,
+    "up_dip_row": 2.3,
+    "down_dip_row": 8.6
+   },
+   "T_main_s": 51.7,
+   "t_peak_s": 24.0,
+   "t90_s": 50.2,
+   "objective": 0.173966885,
+   "source": "<project>/handoff/b1_v05_rerun_20261207/us7000dflf/ff_v05/us7000dflf/ff/runs_consumer_v2/NP2/B_seed-7",
+   "run_status": "completed_conditional_native"
+  }
+ },
+ "moment_rate_quantiles": {
+  "NP1": {
+   "moment_Nm": 1.17867718287e+21,
+   "integrated_Nm": 1.17867718287e+21,
+   "t05_s": 14.291162895813336,
+   "t50_s": 28.86745240944978,
+   "t95_s": 74.3254666915701,
+   "t95_minus_t05_s": 60.03430379575676,
+   "definition": "Native asymmetric-cosine rise/fall and subfault/vrupture boxcar; cumulative model moment quantiles, not BP significant duration."
+  },
+  "NP2": {
+   "moment_Nm": 1.1768651196599999e+21,
+   "integrated_Nm": 1.1768651196599999e+21,
+   "t05_s": 16.121651709105862,
+   "t50_s": 29.709274589822044,
+   "t95_s": 79.43209737443817,
+   "t95_minus_t05_s": 63.31044566533231,
+   "definition": "Native asymmetric-cosine rise/fall and subfault/vrupture boxcar; cumulative model moment quantiles, not BP significant duration."
+  }
+ },
+ "waveforms": {
+  "NP1": {
+   "counts": {
+    "P": 39,
+    "SH": 33,
+    "Rayleigh": 45,
+    "Love": 27
+   },
+   "median_cc": {
+    "P": 0.8608713211587682,
+    "SH": 0.7335576392445124,
+    "Rayleigh": 0.9459419476635226,
+    "Love": 0.8789705830294424
+   },
+   "selected": [
+    {
+     "family": "P",
+     "name": "XMAS",
+     "component": "BHZ",
+     "azimuth": 34.27517946654615,
+     "cc": 0.77295122100122
+    },
+    {
+     "family": "P",
+     "name": "QSPA",
+     "component": "BHZ",
+     "azimuth": 180.0507077777279,
+     "cc": 0.5767404333465048
+    },
+    {
+     "family": "P",
+     "name": "UGM",
+     "component": "BHZ",
+     "azimuth": 271.8524025073815,
+     "cc": 0.9583821990734069
+    },
+    {
+     "family": "P",
+     "name": "YSS",
+     "component": "BHZ",
+     "azimuth": 333.92063694536716,
+     "cc": 0.9219386857262242
+    },
+    {
+     "family": "SH",
+     "name": "XMAS",
+     "component": "BHT",
+     "azimuth": 34.27517946654615,
+     "cc": 0.859718468648636
+    },
+    {
+     "family": "SH",
+     "name": "EFI",
+     "component": "BHT",
+     "azimuth": 146.97560686959008,
+     "cc": 0.8323231193273779
+    },
+    {
+     "family": "SH",
+     "name": "TAU",
+     "component": "BHT",
+     "azimuth": 235.15633289569178,
+     "cc": 0.3401060578982752
+    },
+    {
+     "family": "SH",
+     "name": "MDJ",
+     "component": "BHT",
+     "azimuth": 325.3241132965529,
+     "cc": 0.8261145077829044
+    },
+    {
+     "family": "Rayleigh",
+     "name": "TPNV",
+     "component": "BHZ",
+     "azimuth": 44.354072663506194,
+     "cc": 0.8940245163877855
+    },
+    {
+     "family": "Rayleigh",
+     "name": "PMSA",
+     "component": "BHZ",
+     "azimuth": 155.76668367577224,
+     "cc": 0.875623167372322
+    },
+    {
+     "family": "Rayleigh",
+     "name": "COCO",
+     "component": "BHZ",
+     "azimuth": 261.3156396467892,
+     "cc": 0.9723577919996403
+    },
+    {
+     "family": "Rayleigh",
+     "name": "MDJ",
+     "component": "BHZ",
+     "azimuth": 325.3241132965529,
+     "cc": 0.8877737231105056
+    },
+    {
+     "family": "Love",
+     "name": "POHA",
+     "component": "BHT",
+     "azimuth": 25.592721147898427,
+     "cc": 0.5763534816763997
+    },
+    {
+     "family": "Love",
+     "name": "QSPA",
+     "component": "BHT",
+     "azimuth": 180.0507077777279,
+     "cc": 0.9271896420656062
+    },
+    {
+     "family": "Love",
+     "name": "NWAO",
+     "component": "BHT",
+     "azimuth": 248.56588805093753,
+     "cc": 0.9288270906673765
+    },
+    {
+     "family": "Love",
+     "name": "GUMO",
+     "component": "BHT",
+     "azimuth": 314.4612594419241,
+     "cc": 0.9645369804201882
+    }
+   ]
+  },
+  "NP2": {
+   "counts": {
+    "P": 39,
+    "SH": 33,
+    "Rayleigh": 45,
+    "Love": 27
+   },
+   "median_cc": {
+    "P": 0.8505671336409929,
+    "SH": 0.6995191874631935,
+    "Rayleigh": 0.9241890708010814,
+    "Love": 0.8266706511935731
+   },
+   "selected": [
+    {
+     "family": "P",
+     "name": "XMAS",
+     "component": "BHZ",
+     "azimuth": 34.27517946654615,
+     "cc": 0.7297115679175271
+    },
+    {
+     "family": "P",
+     "name": "QSPA",
+     "component": "BHZ",
+     "azimuth": 180.0507077777279,
+     "cc": 0.7212875591486425
+    },
+    {
+     "family": "P",
+     "name": "UGM",
+     "component": "BHZ",
+     "azimuth": 271.8524025073815,
+     "cc": 0.9621961846596718
+    },
+    {
+     "family": "P",
+     "name": "YSS",
+     "component": "BHZ",
+     "azimuth": 333.92063694536716,
+     "cc": 0.9250094618083243
+    },
+    {
+     "family": "SH",
+     "name": "XMAS",
+     "component": "BHT",
+     "azimuth": 34.27517946654615,
+     "cc": 0.8368211296307413
+    },
+    {
+     "family": "SH",
+     "name": "EFI",
+     "component": "BHT",
+     "azimuth": 146.97560686959008,
+     "cc": 0.8447267114752561
+    },
+    {
+     "family": "SH",
+     "name": "TAU",
+     "component": "BHT",
+     "azimuth": 235.15633289569178,
+     "cc": 0.07601392913529333
+    },
+    {
+     "family": "SH",
+     "name": "MDJ",
+     "component": "BHT",
+     "azimuth": 325.3241132965529,
+     "cc": 0.8748847653044577
+    },
+    {
+     "family": "Rayleigh",
+     "name": "TPNV",
+     "component": "BHZ",
+     "azimuth": 44.354072663506194,
+     "cc": 0.9126792363339222
+    },
+    {
+     "family": "Rayleigh",
+     "name": "PMSA",
+     "component": "BHZ",
+     "azimuth": 155.76668367577224,
+     "cc": 0.9098225925473444
+    },
+    {
+     "family": "Rayleigh",
+     "name": "COCO",
+     "component": "BHZ",
+     "azimuth": 261.3156396467892,
+     "cc": 0.9115587320098268
+    },
+    {
+     "family": "Rayleigh",
+     "name": "MDJ",
+     "component": "BHZ",
+     "azimuth": 325.3241132965529,
+     "cc": 0.9040323787168933
+    },
+    {
+     "family": "Love",
+     "name": "POHA",
+     "component": "BHT",
+     "azimuth": 25.592721147898427,
+     "cc": 0.4409196090630886
+    },
+    {
+     "family": "Love",
+     "name": "QSPA",
+     "component": "BHT",
+     "azimuth": 180.0507077777279,
+     "cc": 0.9237221385248136
+    },
+    {
+     "family": "Love",
+     "name": "NWAO",
+     "component": "BHT",
+     "azimuth": 248.56588805093753,
+     "cc": 0.8564586354110083
+    },
+    {
+     "family": "Love",
+     "name": "GUMO",
+     "component": "BHT",
+     "azimuth": 314.4612594419241,
+     "cc": 0.9405060903120226
+    }
+   ]
+  }
+ },
+ "ff_stations": {
+  "NP1": 51,
+  "NP2": 51
+ },
+ "superseded_published_A": {
+  "basis": "automatic ZR FM, pre-v0.5, green_tele SH-fixed replay 2026-12-06",
+  "R1_pct": 2.68,
+  "lower_objective_plane": "NP1",
+  "R1_6p0_kms_pct": 2.42,
+  "edge_max_pct": 12.4,
+  "Mw": 8.01,
+  "ff_class": 3,
+  "objective": {
+   "NP1": 0.1756,
+   "NP2": 0.1803
+  },
+  "files_renamed": "*_pre_aswap"
+ },
+ "shallow_indeterminate": false
+}

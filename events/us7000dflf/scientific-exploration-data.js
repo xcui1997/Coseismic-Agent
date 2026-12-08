@@ -96,8 +96,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "高频辐射是否位于大滑动区上倾边缘？"
       },
       "finding": {
-        "en": "The far-field NP2 model and NA/SA BP peaks allow a first spatial comparison. Array peaks are broad or competing, so the relative position has not yet been resolved.",
-        "zh": "远场 NP2 与 NA、SA 的 BP 峰可用于空间比较；阵列峰较宽或存在竞争峰，相对位置尚未判定。"
+        "en": "The far-field NP2 model and NA/SA BP peaks allow a first spatial comparison. Array peaks are broad or competing, so the relative position has not yet been resolved. Built on the pre-swap A FF (NP2); not yet re-evaluated.",
+        "zh": "远场 NP2 与 NA、SA 的 BP 峰可用于空间比较；阵列峰较宽或存在竞争峰，相对位置尚未判定。基于换前 A FF（NP2），尚未重新评估。"
       },
       "approach": {
         "en": "Highest priority: test an unusual reversal of the conventional down-dip high-frequency pattern; compare BP and FF resolution jointly.",
@@ -202,8 +202,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "Mw 7.4 前震与 Mw 8.1 主震有何联系？"
       },
       "finding": {
-        "en": "The two events occurred about 1 h 47 min apart. Our archived NP2 and BP products describe the mainshock; no foreshock stress-transfer test is included.",
-        "zh": "两次事件相隔约 1 小时 47 分；现有 NP2 与 BP 产品针对主震，尚无前震应力传递试验。"
+        "en": "The two events occurred about 1 h 47 min apart. Our archived NP2 and BP products describe the mainshock; no foreshock stress-transfer test is included. Built on the pre-swap A FF (NP2); not yet re-evaluated.",
+        "zh": "两次事件相隔约 1 小时 47 分；现有 NP2 与 BP 产品针对主震，尚无前震应力传递试验。基于换前 A FF（NP2），尚未重新评估。"
       },
       "approach": {
         "en": "High priority because the doublet is distinctive. Potential extension: compare static stress transfer, delayed interaction and independent failure against the same geometry and event sequence.",
@@ -255,8 +255,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "海啸观测能限制多少浅部滑动？"
       },
       "finding": {
-        "en": "The present far-field NP2 model offers a baseline slip distribution; no event-specific tsunami comparison or near-field joint inversion is included here.",
-        "zh": "当前远场 NP2 提供基线滑动分布；本项目尚无对应的海啸波形比较或近场联合反演。"
+        "en": "The present far-field NP2 model offers a baseline slip distribution; no event-specific tsunami comparison or near-field joint inversion is included here. Built on the pre-swap A FF (NP2); not yet re-evaluated.",
+        "zh": "当前远场 NP2 提供基线滑动分布；本项目尚无对应的海啸波形比较或近场联合反演。基于换前 A FF（NP2），尚未重新评估。"
       },
       "approach": {
         "en": "Hazard priority: test alternative shallow-slip scenarios. Potential extension: combine paired tsunami records with hold-out tests across multiple slip and bathymetry models.",

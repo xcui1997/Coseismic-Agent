@@ -1,10 +1,10 @@
 {
-  "code": "A_automatic_ZR",
-  "title": "A · automatic ZR + baseline AU69/EU380/NA107",
+  "code": "A_automatic_ZR_v05",
+  "title": "A \u00b7 automatic ZR on FM v0.5 + baseline AU69/EU380/NA107",
   "display_start_s": 0,
   "display_end_s": 50,
   "method": "Earliest time retaining 99% of every displayed FF model cumulative moment and 99% of the equal-active-array BP diagnostic support; round upward to 5 s. BP 10-s window width is already included by box integration, so no second padding is added.",
-  "bp_definition": "Per eligible frame: max(raw coherence / own conditional noise threshold - 1, 0) times saved localization-and-noise dual gate. Spread across its 10-s source window; normalize each active array by total area, then equal-array mean. Native overlapping windows are descriptive weights, not independent samples. NA107 has no eligible support and is explicitly unavailable, not a zero-duration measurement.",
+  "bp_definition": "Per eligible frame: max(raw coherence / own conditional noise threshold - 1, 0) times saved localization-and-noise dual gate. Spread across its 10-s source window; normalize each active array by total area, then equal-array mean. NA107 has no eligible support and is explicitly unavailable.",
   "active_arrays": [
     "AU",
     "EU"
@@ -24,32 +24,32 @@
     {
       "fraction": 0.95,
       "ff_quantile_s": {
-        "ZR NP1": 45.00990989193599,
-        "ZR NP2": 39.756727859997675
+        "ZR v0.5 NP1": 37.46340149591462,
+        "ZR v0.5 NP2": 37.51907431645345
       },
       "bp_quantile_s": 19.387177298496322,
-      "joint_unrounded_s": 45.00990989193599,
-      "display_end_s": 50
+      "joint_unrounded_s": 37.51907431645345,
+      "display_end_s": 40
     },
     {
       "fraction": 0.99,
       "ff_quantile_s": {
-        "ZR NP1": 48.4046384842497,
-        "ZR NP2": 48.015360945456514
+        "ZR v0.5 NP1": 47.55706882230909,
+        "ZR v0.5 NP2": 49.39072578604818
       },
       "bp_quantile_s": 40.620514658393205,
-      "joint_unrounded_s": 48.4046384842497,
+      "joint_unrounded_s": 49.39072578604818,
       "display_end_s": 50
     },
     {
       "fraction": 0.995,
       "ff_quantile_s": {
-        "ZR NP1": 49.37874077294646,
-        "ZR NP2": 49.57838090531554
+        "ZR v0.5 NP1": 48.88768288540696,
+        "ZR v0.5 NP2": 50.45937497232083
       },
       "bp_quantile_s": 42.855696280205926,
-      "joint_unrounded_s": 49.57838090531554,
-      "display_end_s": 50
+      "joint_unrounded_s": 50.45937497232083,
+      "display_end_s": 55
     }
   ],
   "uniform_eligible_weight_sensitivity": {
@@ -57,14 +57,14 @@
     "display_end_s": 50
   },
   "ff_fraction_at_display_end": {
-    "ZR NP1": 0.9967937330249053,
-    "ZR NP2": 0.9961886106879115
+    "ZR v0.5 NP1": 0.9978380019612717,
+    "ZR v0.5 NP2": 0.99294182169869
   },
   "bp_fraction_at_display_end": 1.0,
   "bp_support_fraction_outside_display": 0.0,
   "ff_moment_fraction_outside_display": {
-    "ZR NP1": 0.0032062669750947403,
-    "ZR NP2": 0.0038113893120884645
+    "ZR v0.5 NP1": 0.0021619980387282967,
+    "ZR v0.5 NP2": 0.0070581783013099475
   },
   "arrays": {
     "AU": {
