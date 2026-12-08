@@ -1,0 +1,165 @@
+{
+ "schema": "b1_final.v2",
+ "event_id": "us6000t7zp",
+ "generated": "2026-12-07",
+ "no_new_inversion_in_this_script": true,
+ "source_runs": [
+  "<project>/handoff/b1_v05_rerun_20261207/us6000t7zp/runs/XG_NP1",
+  "<project>/handoff/b1_v05_rerun_20261207/us6000t7zp/runs/DD_NP1",
+  "<project>/handoff/b1_v05_rerun_20261207/us6000t7zp/runs/XG6_NP1",
+  "<project>/handoff/ff_rerun_v05_20261206/us6000t7zp/zr_t7zc_v05/us6000t7zp/ff/runs_consumer_v2/NP1/B_seed-7",
+  "<project>/handoff/b1_final_ff_20261207/coverage_scan/us6000t7zp.json",
+  "public/data/bp-peaks-na.csv",
+  "public/data/bp-peaks-eu.csv",
+  "public/data/b1-results-20261207.json"
+ ],
+ "final_run": "XG_NP1",
+ "selection_rule": "runs within 1 % of the lowest objective tie; better BP coverage decides",
+ "selection_note": "XG6 (6.0 km/s, 0.1726) is within 1 % of XG (0.1732) but not comparable to the 3.125 km/s A and has the same BP coverage; DD 58x10 is 2.4 % worse than XG; XG kept (same speed as A).",
+ "bp_selection": {
+  "arrays": {
+   "NA": "PSF pass",
+   "EU": "PSF borderline, support only"
+  },
+  "t_window_s": [
+   0,
+   61.5
+  ],
+  "power_min": 0.2,
+  "noise": "peak_over_noise>=2",
+  "n": {
+   "NA": 21,
+   "EU": 46
+  },
+  "doublet_caveat": "W36: BP frames after ~25-40 s align on the t7zp coda (doublet); BP beyond the A grid end partly reflects the second event."
+ },
+ "segments_note": "two coplanar NNXS segments (29x7 + 29x7) joined along strike for the figure and agreement (b1_final reads models[0] only)",
+ "final": {
+  "T_main_s": 81.6,
+  "t95_s": 153.3,
+  "t50_s": 41.2,
+  "bp_end20_s": {
+   "EU": 61.4,
+   "NA": 57.7
+  },
+  "strike": 85.400337,
+  "Mw": 7.54,
+  "peak_slip_m": 3.69,
+  "objective": 0.173165962,
+  "avg_misfit": 0.1567789940359055,
+  "M0_Nm": 2.5549404599999998e+20,
+  "grid": "58x7 (29x7 + 29x7)",
+  "objective_change_vs_A_pct": -9.6,
+  "dip": 83.8,
+  "L80_km": 173.0,
+  "centroid_depth_km": 14.8,
+  "R1_pct": 11.38,
+  "R1_6kms_pct": 13.48,
+  "seed_spread_pct": 0.3,
+  "edge_pct": {
+   "first_col": 1.1,
+   "last_col": 2.3,
+   "top_row": 14.6,
+   "bottom_row": 6.7
+  },
+  "agreement": {
+   "psf_pass": {
+    "n": 21,
+    "frac_bp_on_ff_release": 1.0,
+    "bp_along_p10_p90_km": [
+     122,
+     177
+    ]
+   },
+   "all": {
+    "n": 67,
+    "frac_bp_on_ff_release": 1.0,
+    "bp_along_p10_p90_km": [
+     13,
+     168
+    ]
+   },
+   "ff_grid_along_km": [
+    -69,
+    201
+   ],
+   "n_cells_drawn": 406
+  }
+ },
+ "A_v05_NP1": {
+  "objective": 0.191605359,
+  "grid": "29x7",
+  "run": "<project>/handoff/ff_rerun_v05_20261206/us6000t7zp/zr_t7zc_v05/us6000t7zp/ff/runs_consumer_v2/NP1/B_seed-7",
+  "agreement": {
+   "psf_pass": {
+    "n": 21,
+    "frac_bp_on_ff_release": 0.0,
+    "bp_along_p10_p90_km": [
+     122,
+     177
+    ]
+   },
+   "all": {
+    "n": 67,
+    "frac_bp_on_ff_release": 0.55,
+    "bp_along_p10_p90_km": [
+     13,
+     168
+    ]
+   },
+   "ff_grid_along_km": [
+    -69,
+    66
+   ],
+   "n_cells_drawn": 203
+  },
+  "R1_pct": 5.31,
+  "t95_s": 57.7
+ },
+ "comparison_runs": {
+  "XG_NP1": {
+   "path": "<project>/handoff/b1_v05_rerun_20261207/us6000t7zp/runs/XG_NP1",
+   "grid": "29x7+29x7",
+   "objective": 0.173165962,
+   "objective_change_vs_A_pct": -9.6,
+   "comparable_to_A": true,
+   "category": "expanded grid 58x7 (NNXS-fixed, v0.5 FM, same plane as A)",
+   "frac_bp_outside": 0.1,
+   "bp_beyond_A_covered_frac": 0.9,
+   "verdict": "right_direction"
+  },
+  "XG6_NP1": {
+   "path": "<project>/handoff/b1_v05_rerun_20261207/us6000t7zp/runs/XG6_NP1",
+   "grid": "29x7+29x7",
+   "objective": 0.172570378,
+   "objective_change_vs_A_pct": null,
+   "comparable_to_A": false,
+   "category": "expanded grid 58x7, 6.0 km/s (v0.5 FM)",
+   "frac_bp_outside": 0.1,
+   "bp_beyond_A_covered_frac": 0.9,
+   "verdict": "right_direction"
+  },
+  "DD_NP1": {
+   "path": "<project>/handoff/b1_v05_rerun_20261207/us6000t7zp/runs/DD_NP1",
+   "grid": "29x10+29x10",
+   "objective": 0.177319452,
+   "objective_change_vs_A_pct": -7.5,
+   "comparable_to_A": true,
+   "category": "expanded + 3 down-dip rows 58x10 (v0.5 FM, same plane)",
+   "frac_bp_outside": 0.1,
+   "bp_beyond_A_covered_frac": 0.9,
+   "verdict": "right_direction"
+  },
+  "REF_GCMT_NP1": {
+   "path": "<project>/handoff/event_review_magnitude_20261203/31_us6000t7zp/public/data/ffzr-ref-np1-model.txt",
+   "grid": "29x7",
+   "objective": 0.188609198,
+   "objective_change_vs_A_pct": null,
+   "comparable_to_A": false,
+   "category": "W47 GCMT re-gridded plane (pre-v0.5, old GF)",
+   "frac_bp_outside": 1.0,
+   "bp_beyond_A_covered_frac": 0.0,
+   "verdict": "wrong_direction"
+  }
+ }
+}

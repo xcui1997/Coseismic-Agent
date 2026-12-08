@@ -1,0 +1,331 @@
+{
+ "schema": "b1_coverage.v1",
+ "event_id": "us7000asvb",
+ "generated": "2026-12-07",
+ "checker_sha": "caa5134cdcc3",
+ "source": [
+  "<project>/handoff/b1_final_ff_20261207/geom_reruns/EVAL.json",
+  "<project>/handoff/b1_final_ff_20261207/coverage_scan/us7000asvb.json"
+ ],
+ "note": "EVAL uses BP 0-72 s (120 peaks, W40 window); the earlier coverage scan used 0-49.5 s (75 peaks, min(T_main, 72 s)).",
+ "geom_reruns_eval": {
+  "epicentre": [
+   55.0715,
+   -158.596
+  ],
+  "n_bp": 120,
+  "n_psf": 120,
+  "base": "ctrl",
+  "runs": {
+   "S108_x4": {
+    "objective": 0.228601247,
+    "check": {
+     "fault_strike_deg": 108.2,
+     "fault_dip_deg": 69.6,
+     "coverage": {
+      "n_bp": 120,
+      "tolerance_km": 25.0,
+      "grid_along_km": [
+       -131,
+       95
+      ],
+      "grid_across_km": [
+       -9,
+       12
+      ],
+      "bp_along_p5_p95_km": [
+       -135,
+       5
+      ],
+      "beyond_end_km": 0,
+      "beyond_start_km": 0,
+      "frac_outside_footprint": 0.32,
+      "frac_outside_across": 0.32,
+      "across_exceed_p90_km": 41
+     },
+     "direction": {
+      "main_side": "strike_start",
+      "drift_deg": 30.4,
+      "near_half_deg": 51.9,
+      "far_half_deg": 35.8,
+      "bend_deg": -16.0,
+      "far_quarter_across_offset_km": 76,
+      "far_quarter_along_km": 129,
+      "chord_deg": 30.7,
+      "half_footprint_width_km": 10
+     },
+     "advice": {
+      "action": "rotate",
+      "reason": "BP path runs +30.7 deg off the fault strike (far-end offset +76 km at 129 km)",
+      "new_strike_deg": 77.5,
+      "test_strikes_deg": [
+       100.5,
+       92.8,
+       77.5
+      ],
+      "first": "|chord| > 30 deg: first test the other nodal plane extended toward the BP (a plane choice can hide behind \"rotate\"), with a speed range that allows the BP speed",
+      "end": "strike_start",
+      "extend_km": 8,
+      "extend_cells": 1,
+      "note": "If every step toward the BP worsens the fit and the BP rests on one array or no PSF-pass array, keep the FF and mark the BP direction unconfirmed. Extend toward the BP only. Do not extend the opposite end or add down-dip rows without their own trigger. Dip stays at the FM value unless an independent tectonic surface is available (then test it as a labelled variant)."
+     }
+    },
+    "guard_vs_ctrl": {
+     "n_new_cells": 225,
+     "frac_moment_in_new_cells": 0.878,
+     "new_cells_on_bp_path_frac": 0.65,
+     "new_moment_median_dist_to_bp_km": 26,
+     "bp_beyond_base_covered_frac": 0.58,
+     "objective_change_pct": 32.19,
+     "frac_bp_beyond_base": 0.38,
+     "rotation_deg": 42.8,
+     "verdict": "right_direction_but_fit_worse",
+     "action": "extension direction is right; test length/dip/speed before rejecting"
+    },
+    "objective_change_pct": 32.19
+   },
+   "S78_x4": {
+    "objective": 0.173465207,
+    "check": {
+     "fault_strike_deg": 78.2,
+     "fault_dip_deg": 69.6,
+     "coverage": {
+      "n_bp": 120,
+      "tolerance_km": 25.0,
+      "grid_along_km": [
+       -131,
+       95
+      ],
+      "grid_across_km": [
+       -9,
+       12
+      ],
+      "bp_along_p5_p95_km": [
+       -156,
+       17
+      ],
+      "beyond_end_km": 0,
+      "beyond_start_km": 1,
+      "frac_outside_footprint": 0.28,
+      "frac_outside_across": 0.21,
+      "across_exceed_p90_km": 15
+     },
+     "direction": {
+      "main_side": "strike_start",
+      "drift_deg": 10.7,
+      "near_half_deg": -38.4,
+      "far_half_deg": 7.4,
+      "bend_deg": 45.8,
+      "far_quarter_across_offset_km": 1,
+      "far_quarter_along_km": 150,
+      "chord_deg": 0.5,
+      "half_footprint_width_km": 10
+     },
+     "advice": {
+      "action": "extend_along",
+      "reason": "BP runs past the grid end along the same strike",
+      "end": "strike_start",
+      "extend_km": 8,
+      "extend_cells": 2,
+      "note": "If every step toward the BP worsens the fit and the BP rests on one array or no PSF-pass array, keep the FF and mark the BP direction unconfirmed. Extend toward the BP only. Do not extend the opposite end or add down-dip rows without their own trigger. Dip stays at the FM value unless an independent tectonic surface is available (then test it as a labelled variant)."
+     }
+    },
+    "guard_vs_ctrl": {
+     "n_new_cells": 153,
+     "frac_moment_in_new_cells": 0.507,
+     "new_cells_on_bp_path_frac": 0.69,
+     "new_moment_median_dist_to_bp_km": 19,
+     "bp_beyond_base_covered_frac": 0.64,
+     "objective_change_pct": 0.31,
+     "frac_bp_beyond_base": 0.38,
+     "rotation_deg": 12.8,
+     "verdict": "right_direction_but_fit_worse",
+     "action": "extension direction is right; test length/dip/speed before rejecting"
+    },
+    "objective_change_pct": 0.31
+   },
+   "S87_x4": {
+    "objective": 0.187578395,
+    "check": {
+     "fault_strike_deg": 86.8,
+     "fault_dip_deg": 69.6,
+     "coverage": {
+      "n_bp": 120,
+      "tolerance_km": 25.0,
+      "grid_along_km": [
+       -131,
+       95
+      ],
+      "grid_across_km": [
+       -9,
+       12
+      ],
+      "bp_along_p5_p95_km": [
+       -154,
+       14
+      ],
+      "beyond_end_km": 0,
+      "beyond_start_km": 0,
+      "frac_outside_footprint": 0.24,
+      "frac_outside_across": 0.23,
+      "across_exceed_p90_km": 14
+     },
+     "direction": {
+      "main_side": "strike_start",
+      "drift_deg": 16.7,
+      "near_half_deg": -16.3,
+      "far_half_deg": 14.1,
+      "bend_deg": 30.4,
+      "far_quarter_across_offset_km": 25,
+      "far_quarter_along_km": 148,
+      "chord_deg": 9.5,
+      "half_footprint_width_km": 10
+     },
+     "advice": {
+      "action": "rotate",
+      "reason": "BP path runs +9.5 deg off the fault strike (far-end offset +25 km at 148 km)",
+      "new_strike_deg": 77.3,
+      "test_strikes_deg": [
+       84.4,
+       82.1,
+       77.3
+      ],
+      "end": "strike_start",
+      "extend_km": 8,
+      "extend_cells": 1,
+      "note": "If every step toward the BP worsens the fit and the BP rests on one array or no PSF-pass array, keep the FF and mark the BP direction unconfirmed. Extend toward the BP only. Do not extend the opposite end or add down-dip rows without their own trigger. Dip stays at the FM value unless an independent tectonic surface is available (then test it as a labelled variant)."
+     }
+    },
+    "guard_vs_ctrl": {
+     "n_new_cells": 194,
+     "frac_moment_in_new_cells": 0.691,
+     "new_cells_on_bp_path_frac": 0.68,
+     "new_moment_median_dist_to_bp_km": 17,
+     "bp_beyond_base_covered_frac": 0.51,
+     "objective_change_pct": 8.47,
+     "frac_bp_beyond_base": 0.38,
+     "rotation_deg": 21.4,
+     "verdict": "right_direction_but_fit_worse",
+     "action": "extension direction is right; test length/dip/speed before rejecting"
+    },
+    "objective_change_pct": 8.47
+   },
+   "ctrl": {
+    "objective": 0.172935188,
+    "check": {
+     "fault_strike_deg": 65.4,
+     "fault_dip_deg": 69.6,
+     "coverage": {
+      "n_bp": 120,
+      "tolerance_km": 25.0,
+      "grid_along_km": [
+       -100,
+       95
+      ],
+      "grid_across_km": [
+       -9,
+       12
+      ],
+      "bp_along_p5_p95_km": [
+       -153,
+       21
+      ],
+      "beyond_end_km": 0,
+      "beyond_start_km": 28,
+      "frac_outside_footprint": 0.38,
+      "frac_outside_across": 0.27,
+      "across_exceed_p90_km": 23
+     },
+     "direction": {
+      "main_side": "strike_start",
+      "drift_deg": 1.6,
+      "near_half_deg": -52.6,
+      "far_half_deg": -3.7,
+      "bend_deg": 48.9,
+      "far_quarter_across_offset_km": -33,
+      "far_quarter_along_km": 147,
+      "chord_deg": -12.7,
+      "half_footprint_width_km": 10
+     },
+     "advice": {
+      "action": "rotate",
+      "reason": "BP path runs -12.7 deg off the fault strike (far-end offset -33 km at 147 km)",
+      "new_strike_deg": 78.2,
+      "test_strikes_deg": [
+       68.6,
+       71.8,
+       78.2
+      ],
+      "end": "strike_start",
+      "extend_km": 36,
+      "extend_cells": 5,
+      "note": "If every step toward the BP worsens the fit and the BP rests on one array or no PSF-pass array, keep the FF and mark the BP direction unconfirmed. Extend toward the BP only. Do not extend the opposite end or add down-dip rows without their own trigger. Dip stays at the FM value unless an independent tectonic surface is available (then test it as a labelled variant)."
+     }
+    }
+   }
+  }
+ },
+ "coverage_scan_A": {
+  "model": {
+   "grid": "25x9",
+   "dx_km": 7.77,
+   "dy_km": 6.57,
+   "strike": 65.4,
+   "dip": 69.6,
+   "objective": 0.172935188,
+   "n_cells": 225
+  },
+  "check": {
+   "fault_strike_deg": 65.4,
+   "fault_dip_deg": 69.6,
+   "coverage": {
+    "n_bp": 75,
+    "tolerance_km": 25.0,
+    "grid_along_km": [
+     -100,
+     95
+    ],
+    "grid_across_km": [
+     -9,
+     12
+    ],
+    "bp_along_p5_p95_km": [
+     -54,
+     15
+    ],
+    "beyond_end_km": 0,
+    "beyond_start_km": 0,
+    "frac_outside_footprint": 0.29,
+    "frac_outside_across": 0.29,
+    "across_exceed_p90_km": 29
+   },
+   "direction": {
+    "main_side": "strike_start",
+    "drift_deg": -37.8,
+    "near_half_deg": null,
+    "far_half_deg": 10.4,
+    "bend_deg": null,
+    "far_quarter_across_offset_km": -49,
+    "far_quarter_along_km": 53,
+    "chord_deg": -42.8,
+    "half_footprint_width_km": 10
+   },
+   "advice": {
+    "action": "rotate",
+    "reason": "BP path runs -42.8 deg off the fault strike (far-end offset -49 km at 53 km)",
+    "new_strike_deg": 108.2,
+    "test_strikes_deg": [
+     86.8,
+     108.2,
+     129.6
+    ],
+    "end": "strike_start",
+    "extend_km": 8,
+    "extend_cells": 1,
+    "note": "Extend toward the BP only. Do not extend the opposite end or add down-dip rows without their own trigger. Dip stays at the FM value unless an independent tectonic surface is available (then test it as a labelled variant)."
+   }
+  },
+  "n_bp": 75,
+  "bp_source": "public/data/bp_campaign_peaks.csv (NA, EU; velocity, bmfm, basic_qc_pass=True; 0-49.5 s = min(T_main, W40 72 s) as build_b1_joint.py) + bp-w37-psf-guard.json *_balanced_campaign32 W37"
+ }
+}

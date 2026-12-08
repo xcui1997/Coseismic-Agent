@@ -1,0 +1,204 @@
+{
+ "schema": "b1_final.v2",
+ "event_id": "us7000asvb",
+ "generated": "2026-12-07",
+ "no_new_inversion_in_this_script": true,
+ "source_runs": [
+  "<project>/handoff/b1_final_ff_20261207/geom_reruns/us7000asvb/runs/S78_x4",
+  "<project>/handoff/ff_rerun_v05_20261206/us7000asvb/zr_v05/us7000asvb/ff/runs_consumer_v2/NP1/B_seed-7",
+  "<project>/handoff/ff_rerun_v05_20261206/us7000asvb/zr_v05/us7000asvb/ff/runs_consumer_v2/NP2/B_seed-7",
+  "<project>/handoff/b1_final_ff_20261207/geom_reruns/EVAL.json",
+  "public/data/bp_campaign_peaks.csv",
+  "public/data/bp-w37-psf-guard.json"
+ ],
+ "bp_selection": "NA, EU; velocity BMFM; basic_qc_pass; 0-72 s (W40); power = relative_response; both arrays PSF pass (as build_b1_joint.py)",
+ "final_run": "S78_x4",
+ "selection_rule": "runs within 1 % of the lowest objective tie; better BP coverage decides",
+ "final": {
+  "T_main_s": 84.1,
+  "t95_s": 77.7,
+  "t50_s": 32.6,
+  "bp_end20_s": {
+   "EU": 70.4,
+   "NA": 60.4
+  },
+  "strike": 78.199997,
+  "Mw": 7.85,
+  "peak_slip_m": 3.6,
+  "T_main_rule": "rate < 10 % of peak for 5 s (b1_final.main_pulse_end)",
+  "main_release_end_20pct_s": 49.4,
+  "objective": 0.173465207,
+  "objective_change_vs_A_pct": 0.3,
+  "strike_deg": 78.2,
+  "dip_deg": 69.6,
+  "grid": "29x9 cells 7.77x6.57 km",
+  "hyp_stk": 17,
+  "max_vel_km_s": 3.125,
+  "Mw_status": 7.85,
+  "peak_slip_m_status": 3.6,
+  "t95_s_status": 77.8,
+  "main_pulse_end_s_status": 84.09,
+  "L90_km": 177,
+  "centroid_depth_km": 31.1,
+  "P_cc": 0.895,
+  "SH_cc": 0.665,
+  "edge_fractions": {
+   "strike_start_col": 0.011885351046692255,
+   "strike_end_col": 0.022651895746407292,
+   "down_dip_row": 0.09927864849625279,
+   "up_dip_row": 0.07353805097016318
+  },
+  "bp_agreement": {
+   "psf_pass": {
+    "n": 120,
+    "frac_bp_on_ff_release": 1.0,
+    "bp_along_p10_p90_km": [
+     -150,
+     11
+    ]
+   },
+   "all": {
+    "n": 120,
+    "frac_bp_on_ff_release": 1.0,
+    "bp_along_p10_p90_km": [
+     -150,
+     11
+    ]
+   },
+   "ff_grid_along_km": [
+    -131,
+    95
+   ]
+  },
+  "coverage": {
+   "n_bp": 120,
+   "tolerance_km": 25.0,
+   "grid_along_km": [
+    -131,
+    95
+   ],
+   "grid_across_km": [
+    -9,
+    12
+   ],
+   "bp_along_p5_p95_km": [
+    -156,
+    17
+   ],
+   "beyond_end_km": 0,
+   "beyond_start_km": 1,
+   "frac_outside_footprint": 0.28,
+   "frac_outside_across": 0.21,
+   "across_exceed_p90_km": 15
+  },
+  "guard_vs_A": {
+   "n_new_cells": 153,
+   "frac_moment_in_new_cells": 0.507,
+   "new_cells_on_bp_path_frac": 0.69,
+   "new_moment_median_dist_to_bp_km": 19,
+   "bp_beyond_base_covered_frac": 0.64,
+   "objective_change_pct": 0.31,
+   "frac_bp_beyond_base": 0.38,
+   "rotation_deg": 12.8,
+   "verdict": "right_direction_but_fit_worse",
+   "action": "extension direction is right; test length/dip/speed before rejecting"
+  }
+ },
+ "A_NP1": {
+  "objective": 0.172935188,
+  "T_main_s": 49.5,
+  "main_release_end_20pct_s": 47.0,
+  "t95_s": 75.8,
+  "strike_deg": 65.4,
+  "dip_deg": 69.6,
+  "grid": "25x9",
+  "bp_agreement": {
+   "psf_pass": {
+    "n": 120,
+    "frac_bp_on_ff_release": 0.89,
+    "bp_along_p10_p90_km": [
+     -147,
+     15
+    ]
+   },
+   "all": {
+    "n": 120,
+    "frac_bp_on_ff_release": 0.89,
+    "bp_along_p10_p90_km": [
+     -147,
+     15
+    ]
+   },
+   "ff_grid_along_km": [
+    -100,
+    95
+   ]
+  },
+  "coverage": {
+   "n_bp": 120,
+   "tolerance_km": 25.0,
+   "grid_along_km": [
+    -100,
+    95
+   ],
+   "grid_across_km": [
+    -9,
+    12
+   ],
+   "bp_along_p5_p95_km": [
+    -153,
+    21
+   ],
+   "beyond_end_km": 0,
+   "beyond_start_km": 28,
+   "frac_outside_footprint": 0.38,
+   "frac_outside_across": 0.27,
+   "across_exceed_p90_km": 23
+  }
+ },
+ "comparison_runs": {
+  "S108_x4": {
+   "objective": 0.228601247,
+   "change_vs_A_pct": 32.2,
+   "strike_deg": 108.2,
+   "frac_bp_outside": 0.32,
+   "beyond_start_km": 0,
+   "bp_beyond_A_covered_frac": 0.58,
+   "guard": "right_direction_but_fit_worse"
+  },
+  "S78_x4": {
+   "objective": 0.173465207,
+   "change_vs_A_pct": 0.3,
+   "strike_deg": 78.2,
+   "frac_bp_outside": 0.28,
+   "beyond_start_km": 1,
+   "bp_beyond_A_covered_frac": 0.64,
+   "guard": "right_direction_but_fit_worse"
+  },
+  "S87_x4": {
+   "objective": 0.187578395,
+   "change_vs_A_pct": 8.5,
+   "strike_deg": 86.8,
+   "frac_bp_outside": 0.24,
+   "beyond_start_km": 0,
+   "bp_beyond_A_covered_frac": 0.51,
+   "guard": "right_direction_but_fit_worse"
+  },
+  "ctrl": {
+   "objective": 0.172935188,
+   "change_vs_A_pct": 0.0,
+   "strike_deg": 65.4,
+   "frac_bp_outside": 0.38,
+   "beyond_start_km": 28,
+   "bp_beyond_A_covered_frac": null,
+   "guard": null
+  }
+ },
+ "open_plane_question": {
+  "NP2": "234.6/20.8 (shallow interface), 15x15",
+  "objective": 0.180987388,
+  "change_vs_NP1_pct": 4.7,
+  "frac_bp_outside": 0.0,
+  "note": "covers the BP but fits worse; plane choice listed for the researcher, not decided here"
+ }
+}

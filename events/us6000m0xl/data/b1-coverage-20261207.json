@@ -1,0 +1,313 @@
+{
+ "schema": "b1_coverage.v1",
+ "event_id": "us6000m0xl",
+ "generated": "2026-12-07",
+ "checker": "ff_coverage_check.py (sha caa5134cdcc3, geom_reruns)",
+ "note": "A check from coverage_scan (A_key A_NP2 = CTRL_NP2 geometry); rerun checks from geom_reruns/EVAL.json (base ctrl = same geometry, SH-fixed).",
+ "A_scan": {
+  "A_key": "A_NP2",
+  "ff_source": "<project>/handoff/codex_event_campaign_20261205/runs/us6000m0xl_early_recheck_20261206/runs/CTRL_NP2",
+  "bp_by_array": {
+   "AK": {
+    "n": 71,
+    "use": "support"
+   },
+   "AU": {
+    "n": 79,
+    "use": "psf"
+   },
+   "EU": {
+    "n": 77,
+    "use": "support"
+   },
+   "NA": {
+    "n": 72,
+    "use": "support"
+   }
+  },
+  "n_bp_total": 299,
+  "n_bp_psf": 79,
+  "check": {
+   "fault_strike_deg": 54.5,
+   "fault_dip_deg": 21.2,
+   "coverage": {
+    "n_bp": 79,
+    "tolerance_km": 25.0,
+    "grid_along_km": [
+     -82,
+     82
+    ],
+    "grid_across_km": [
+     -20,
+     31
+    ],
+    "bp_along_p5_p95_km": [
+     -137,
+     89
+    ],
+    "beyond_end_km": 0,
+    "beyond_start_km": 30,
+    "frac_outside_footprint": 0.25,
+    "frac_outside_across": 0.11,
+    "across_exceed_p90_km": 4
+   },
+   "direction": {
+    "main_side": "strike_start",
+    "drift_deg": -11.4,
+    "near_half_deg": -8.6,
+    "far_half_deg": -16.2,
+    "bend_deg": -7.7,
+    "far_quarter_across_offset_km": -23,
+    "far_quarter_along_km": 137,
+    "chord_deg": -9.6,
+    "half_footprint_width_km": 26
+   },
+   "advice": {
+    "action": "rotate",
+    "reason": "BP path runs -9.6 deg off the fault strike (far-end offset -23 km at 137 km)",
+    "new_strike_deg": 64.1,
+    "test_strikes_deg": [
+     59.3,
+     64.1,
+     68.9
+    ],
+    "end": "strike_start",
+    "extend_km": 37,
+    "extend_cells": 6,
+    "note": "Extend toward the BP only. Do not extend the opposite end or add down-dip rows without their own trigger. Dip stays at the FM value unless an independent tectonic surface is available (then test it as a labelled variant)."
+   }
+  }
+ },
+ "geom_reruns": {
+  "epicentre": [
+   37.4889,
+   137.2367
+  ],
+  "n_bp": 299,
+  "n_psf": 79,
+  "base": "ctrl",
+  "runs": {
+   "S59_x6": {
+    "objective": 0.170252994,
+    "check": {
+     "fault_strike_deg": 59.3,
+     "fault_dip_deg": 21.2,
+     "coverage": {
+      "n_bp": 79,
+      "tolerance_km": 25.0,
+      "grid_along_km": [
+       -124,
+       82
+      ],
+      "grid_across_km": [
+       -20,
+       31
+      ],
+      "bp_along_p5_p95_km": [
+       -138,
+       94
+      ],
+      "beyond_end_km": 0,
+      "beyond_start_km": 0,
+      "frac_outside_footprint": 0.15,
+      "frac_outside_across": 0.14,
+      "across_exceed_p90_km": 3
+     },
+     "direction": {
+      "main_side": "strike_start",
+      "drift_deg": -6.9,
+      "near_half_deg": -4.8,
+      "far_half_deg": -11.8,
+      "bend_deg": -7.1,
+      "far_quarter_across_offset_km": -12,
+      "far_quarter_along_km": 138,
+      "chord_deg": -5.1,
+      "half_footprint_width_km": 26
+     },
+     "advice": {
+      "action": "none",
+      "reason": "BP inside the grid footprint"
+     }
+    },
+    "guard_vs_ctrl": {
+     "n_new_cells": 67,
+     "frac_moment_in_new_cells": 0.126,
+     "new_cells_on_bp_path_frac": 0.46,
+     "new_moment_median_dist_to_bp_km": 29,
+     "bp_beyond_base_covered_frac": 0.5,
+     "objective_change_pct": -0.29,
+     "frac_bp_beyond_base": 0.25,
+     "rotation_deg": 4.8,
+     "verdict": "right_direction",
+     "action": "keep"
+    },
+    "objective_change_pct": -0.29
+   },
+   "S64_x6": {
+    "objective": 0.178701267,
+    "check": {
+     "fault_strike_deg": 64.1,
+     "fault_dip_deg": 21.2,
+     "coverage": {
+      "n_bp": 79,
+      "tolerance_km": 25.0,
+      "grid_along_km": [
+       -124,
+       82
+      ],
+      "grid_across_km": [
+       -20,
+       31
+      ],
+      "bp_along_p5_p95_km": [
+       -139,
+       98
+      ],
+      "beyond_end_km": 0,
+      "beyond_start_km": 0,
+      "frac_outside_footprint": 0.13,
+      "frac_outside_across": 0.11,
+      "across_exceed_p90_km": 1
+     },
+     "direction": {
+      "main_side": "strike_start",
+      "drift_deg": -2.3,
+      "near_half_deg": -0.6,
+      "far_half_deg": -7.5,
+      "bend_deg": -6.9,
+      "far_quarter_across_offset_km": -1,
+      "far_quarter_along_km": 139,
+      "chord_deg": -0.3,
+      "half_footprint_width_km": 26
+     },
+     "advice": {
+      "action": "none",
+      "reason": "BP inside the grid footprint"
+     }
+    },
+    "guard_vs_ctrl": {
+     "n_new_cells": 79,
+     "frac_moment_in_new_cells": 0.192,
+     "new_cells_on_bp_path_frac": 0.53,
+     "new_moment_median_dist_to_bp_km": 31,
+     "bp_beyond_base_covered_frac": 0.55,
+     "objective_change_pct": 4.66,
+     "frac_bp_beyond_base": 0.25,
+     "rotation_deg": 9.6,
+     "verdict": "right_direction_but_fit_worse",
+     "action": "extension direction is right; test length/dip/speed before rejecting"
+    },
+    "objective_change_pct": 4.66
+   },
+   "S69_x6": {
+    "objective": 0.188878804,
+    "check": {
+     "fault_strike_deg": 68.9,
+     "fault_dip_deg": 21.2,
+     "coverage": {
+      "n_bp": 79,
+      "tolerance_km": 25.0,
+      "grid_along_km": [
+       -124,
+       82
+      ],
+      "grid_across_km": [
+       -21,
+       31
+      ],
+      "bp_along_p5_p95_km": [
+       -138,
+       102
+      ],
+      "beyond_end_km": 0,
+      "beyond_start_km": 0,
+      "frac_outside_footprint": 0.13,
+      "frac_outside_across": 0.11,
+      "across_exceed_p90_km": 5
+     },
+     "direction": {
+      "main_side": "strike_start",
+      "drift_deg": 2.3,
+      "near_half_deg": 3.7,
+      "far_half_deg": -3.0,
+      "bend_deg": -6.7,
+      "far_quarter_across_offset_km": 11,
+      "far_quarter_along_km": 138,
+      "chord_deg": 4.5,
+      "half_footprint_width_km": 26
+     },
+     "advice": {
+      "action": "none",
+      "reason": "BP inside the grid footprint"
+     }
+    },
+    "guard_vs_ctrl": {
+     "n_new_cells": 95,
+     "frac_moment_in_new_cells": 0.269,
+     "new_cells_on_bp_path_frac": 0.48,
+     "new_moment_median_dist_to_bp_km": 28,
+     "bp_beyond_base_covered_frac": 0.7,
+     "objective_change_pct": 10.62,
+     "frac_bp_beyond_base": 0.25,
+     "rotation_deg": 14.4,
+     "verdict": "right_direction_but_fit_worse",
+     "action": "extension direction is right; test length/dip/speed before rejecting"
+    },
+    "objective_change_pct": 10.62
+   },
+   "ctrl": {
+    "objective": 0.170750752,
+    "check": {
+     "fault_strike_deg": 54.5,
+     "fault_dip_deg": 21.2,
+     "coverage": {
+      "n_bp": 79,
+      "tolerance_km": 25.0,
+      "grid_along_km": [
+       -82,
+       82
+      ],
+      "grid_across_km": [
+       -20,
+       31
+      ],
+      "bp_along_p5_p95_km": [
+       -137,
+       89
+      ],
+      "beyond_end_km": 0,
+      "beyond_start_km": 30,
+      "frac_outside_footprint": 0.25,
+      "frac_outside_across": 0.11,
+      "across_exceed_p90_km": 4
+     },
+     "direction": {
+      "main_side": "strike_start",
+      "drift_deg": -11.4,
+      "near_half_deg": -8.6,
+      "far_half_deg": -16.2,
+      "bend_deg": -7.7,
+      "far_quarter_across_offset_km": -23,
+      "far_quarter_along_km": 137,
+      "chord_deg": -9.6,
+      "half_footprint_width_km": 26
+     },
+     "advice": {
+      "action": "rotate",
+      "reason": "BP path runs -9.6 deg off the fault strike (far-end offset -23 km at 137 km)",
+      "new_strike_deg": 64.1,
+      "test_strikes_deg": [
+       56.9,
+       59.3,
+       64.1
+      ],
+      "end": "strike_start",
+      "extend_km": 37,
+      "extend_cells": 6,
+      "note": "If every step toward the BP worsens the fit and the BP rests on one array or no PSF-pass array, keep the FF and mark the BP direction unconfirmed. Extend toward the BP only. Do not extend the opposite end or add down-dip rows without their own trigger. Dip stays at the FM value unless an independent tectonic surface is available (then test it as a labelled variant)."
+     }
+    }
+   }
+  }
+ }
+}
