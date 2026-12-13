@@ -355,8 +355,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "有多少滑动到达地表？远场模型中深而宽的滑动是否真实？"
       },
       "finding": {
-        "en": "Field offset ~3.5 m vertical at the surface; USGS (with NISAR) puts 5.5 m peak slip at 6.6 km and up to 2.7 m in the top 3 km. Our teleseismic-only models smear 2.2–2.9 m peak slip over 70–90 km and down to ~30 km; they predict only 0.3–0.6 m of NISAR offset where 2 m is observed (C).",
-        "zh": "地表垂直位错约 3.5 m；USGS（含 NISAR）的峰值滑动 5.5 m 位于 6.6 km 深，顶部 3 km 内最大 2.7 m。本项目仅远震模型把 2.2–2.9 m 的峰值滑动摊在 70–90 km 长、深达约 30 km 的范围内；在观测 2 m 的地方只预测 0.3–0.6 m 的 NISAR 偏移（C）。"
+        "en": "Field offset ~3.5 m vertical at the surface; USGS (with NISAR) puts 5.5 m peak slip at 6.6 km and up to 2.7 m in the top 3 km. Our teleseismic-only models smear 2.2–2.9 m peak slip over 70–90 km and down to ~30 km; they predict only 0.3–0.6 m of NISAR offset where 2 m is observed (C). Update 2026-12-12: the A FF on the v0.6 FM (correct Mw 6.96) still puts the moment centroid at ~23 km, deeper than the near-field/InSAR slip (top ~10 km).",
+        "zh": "地表垂直位错约 3.5 m；USGS（含 NISAR）的峰值滑动 5.5 m 位于 6.6 km 深，顶部 3 km 内最大 2.7 m。本项目仅远震模型把 2.2–2.9 m 的峰值滑动摊在 70–90 km 长、深达约 30 km 的范围内；在观测 2 m 的地方只预测 0.3–0.6 m 的 NISAR 偏移（C）。 2026-12-12 更新：v0.6 FM 上的 A FF（Mw 6.96 已正确）矩心仍约 23 km，比近场/InSAR 滑动（顶部约 10 km）更深。"
       },
       "approach": {
         "en": "Compare the C joint slip in the top 5 km with the field offsets; run a depth-restricted (0–15 km) teleseismic model and compare the objective.",
@@ -463,8 +463,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "为何覆盖良好时生产 W 震相仍给出 2 倍的矩、19° 或 73° 的倾角和卡在深度下界的质心？"
       },
       "finding": {
-        "en": "The ZR weak direction is the Mrθ/Mrφ dip-slip pair (singular-value ratio 0.097); every solve stops at the shallowest depth. This is the classical shallow-source trade-off between dip and moment (Kanamori & Given 1981), made worse by the installed 11 km floor (Duputel et al. 2012 use 12 km). Update 2026-12-07: the installed W-phase FM v0.5 (2 km store, interpolated depth) no longer sticks at 11 km; it gives Mw 7.04 at 6 km, but R-IND2 flags it shallow-indeterminate (quadrant leave-out 38°).",
-        "zh": "ZR 最弱方向是 Mrθ/Mrφ 倾滑对（奇异值比 0.097）；每次求解都停在最浅深度。这是经典的浅源倾角与矩的折中（Kanamori & Given 1981），安装版的 11 km 下限使其更严重（Duputel 等 2012 用 12 km）。 2026-12-07 更新：安装版 W-phase FM v0.5（2 km 库、深度插值）不再卡在 11 km；得 6 km 处 Mw 7.04，但 R-IND2 判为浅源不确定（留一象限 38°）。"
+        "en": "The ZR weak direction is the Mrθ/Mrφ dip-slip pair (singular-value ratio 0.097); every solve stops at the shallowest depth. This is the classical shallow-source trade-off between dip and moment (Kanamori & Given 1981), made worse by the installed 11 km floor (Duputel et al. 2012 use 12 km). Update 2026-12-07: the installed W-phase FM v0.5 (2 km store, interpolated depth) no longer sticks at 11 km; it gives Mw 7.04 at 6 km, but R-IND2 flags it shallow-indeterminate (quadrant leave-out 38°). Update 2026-12-12: A FM v0.6 (true W window, ZRT) gives Mw 6.96 with depth fixed at the conventional 12 km floor (not resolved), R-IND2 determinate.",
+        "zh": "ZR 最弱方向是 Mrθ/Mrφ 倾滑对（奇异值比 0.097）；每次求解都停在最浅深度。这是经典的浅源倾角与矩的折中（Kanamori & Given 1981），安装版的 11 km 下限使其更严重（Duputel 等 2012 用 12 km）。 2026-12-07 更新：安装版 W-phase FM v0.5（2 km 库、深度插值）不再卡在 11 km；得 6 km 处 Mw 7.04，但 R-IND2 判为浅源不确定（留一象限 38°）。 2026-12-12 更新：A FM v0.6（真 W 窗、ZRT）得 Mw 6.96，深度固定于常规 12 km 下限（未分辨），R-IND2 确定。"
       },
       "approach": {
         "en": "Re-solve with the depth fixed at 12–15 km and a duration from GCMT; compare M0 and dip with GCMT; add a depth-floor check to the gate.",

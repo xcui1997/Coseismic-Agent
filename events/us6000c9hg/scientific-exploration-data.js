@@ -236,8 +236,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "破裂的是哪个节面？倾角多大？"
       },
       "finding": {
-        "en": "v0.5 rerun: the NNW plane NP2 351/42 has the lower objective but R1 is only 2.8% (4.5% at 6.0 km/s), so A no longer reports a preference (pre-v0.5: 9.9% with NP2 355/71). The v0.5 dip (42°) is near GCMT/USGS (49°). Built on the pre-v0.5 FF and not yet re-evaluated: the GCMT plane (350/49) changed the objective by -2.9% (5.2% R1); conditional preference NNW from GNSS control and literature, W54 separability pending. Untouched GNSS prediction (training horizontal RMS): GCMT NP2 1.64 cm, ZR NP2 1.56 cm, ZR NP1 2.42 cm.",
-        "zh": "v0.5 重跑：NNW 节面 NP2 351/42 目标函数较低，但 R1 仅 2.8%（6.0 km/s 下 4.5%），A 不再报告偏好（v0.5 前：NP2 355/71 为 9.9%）。v0.5 倾角（42°）接近 GCMT/USGS（49°）。以下基于 v0.5 前的 FF，尚未重新评估：换用 GCMT 节面（350/49）目标函数变化 -2.9%（R1 5.2%）；GNSS 控制与文献给出条件性偏好 NNW，W54 可分性待做。未参与训练的 GNSS 预测（训练站水平 RMS）：GCMT NP2 1.64 cm，ZR NP2 1.56 cm，ZR NP1 2.42 cm。"
+        "en": "v0.5 rerun: the NNW plane NP2 351/42 has the lower objective but R1 is only 2.8% (4.5% at 6.0 km/s), so A no longer reports a preference (pre-v0.5: 9.9% with NP2 355/71). The FM dip is near GCMT/USGS (49°): 42° in v0.5 (the FF's FM) and 47° in the current A FM v0.6. Built on the pre-v0.5 FF and not yet re-evaluated: the GCMT plane (350/49) changed the objective by -2.9% (5.2% R1); conditional preference NNW from GNSS control and literature, W54 separability pending. Untouched GNSS prediction (training horizontal RMS): GCMT NP2 1.64 cm, ZR NP2 1.56 cm, ZR NP1 2.42 cm.",
+        "zh": "v0.5 重跑：NNW 节面 NP2 351/42 目标函数较低，但 R1 仅 2.8%（6.0 km/s 下 4.5%），A 不再报告偏好（v0.5 前：NP2 355/71 为 9.9%）。FM 倾角接近 GCMT/USGS（49°）：v0.5（FF 所用）为 42°，当前 A FM v0.6 为 47°。以下基于 v0.5 前的 FF，尚未重新评估：换用 GCMT 节面（350/49）目标函数变化 -2.9%（R1 5.2%）；GNSS 控制与文献给出条件性偏好 NNW，W54 可分性待做。未参与训练的 GNSS 预测（训练站水平 RMS）：GCMT NP2 1.64 cm，ZR NP2 1.56 cm，ZR NP1 2.42 cm。"
       },
       "approach": {
         "en": "Scan dip 45–85° on the NNW plane with fixed data, scoring held-out stations and the untouched GNSS prediction; add the relocation-based geometry (1/58, Grapenthin; 1/70, Jie) as labelled candidates.",
@@ -476,8 +476,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "新问题（来自后续文章）：Simeonof 地震及其余滑是否触发了 Sand Point？发生在什么板片构造上？"
       },
       "finding": {
-        "en": "Not addressed by A (events are handled singly). Relevant output: our NNW plane and its dips (42° v0.5 FM, 49° GCMT, 71° superseded ZR) bracket the dip threshold (~65°) at which Herman & Furlong find the sign of the Simeonof Coulomb change flips.",
-        "zh": "A 未涉及（逐事件处理）。相关输出：本项目的 NNW 节面及其倾角（v0.5 FM 42°、GCMT 49°、被取代的 ZR 71°）跨过 Herman 与 Furlong 发现的库仑应力符号翻转倾角（约 65°）。"
+        "en": "Not addressed by A (events are handled singly). Relevant output: our NNW plane and its dips (47° A FM v0.6, 42° v0.5 FM, 49° GCMT, 71° superseded ZR) bracket the dip threshold (~65°) at which Herman & Furlong find the sign of the Simeonof Coulomb change flips.",
+        "zh": "A 未涉及（逐事件处理）。相关输出：本项目的 NNW 节面及其倾角（A FM v0.6 47°、v0.5 FM 42°、GCMT 49°、被取代的 ZR 71°）跨过 Herman 与 Furlong 发现的库仑应力符号翻转倾角（约 65°）。"
       },
       "approach": {
         "en": "Compute ΔCFS from published Simeonof slip and afterslip models on our NP2 at 71° and 49°, and compare with incoming-plate fabric and fracture-zone azimuths.",
@@ -532,8 +532,8 @@ window.SCIENTIFIC_EXPLORATION = {
             "zh": "InSAR + GNSS 将破裂限于 19–39 km，切穿整个孕震板片；可能重新激活俯冲的 Kula–Resurrection 洋脊构造。"
           },
           "learning": {
-            "en": "Learn: depth extent is a structural constraint. Test: compare our NP2 slip depth range and the 38 km v0.5 W-phase centroid (superseded 50.9 km) with 19–39 km; not done.",
-            "zh": "学习：深度范围是构造约束。检验：将本项目 NP2 滑动深度范围与 v0.5 W-phase 质心 38 km（被取代值 50.9 km）同 19–39 km 比较；尚未进行。"
+            "en": "Learn: depth extent is a structural constraint. Test: compare our NP2 slip depth range and the W-phase centroid (v0.6 fixed at the conventional 12 km floor, not resolved; v0.5 38 km; superseded 50.9 km) with 19–39 km; not done.",
+            "zh": "学习：深度范围是构造约束。检验：将本项目 NP2 滑动深度范围与 W-phase 质心（v0.6 固定于常规 12 km 下限、未分辨；v0.5 为 38 km；被取代值 50.9 km）同 19–39 km 比较；尚未进行。"
           }
         },
         {

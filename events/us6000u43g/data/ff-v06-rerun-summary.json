@@ -1,0 +1,253 @@
+{
+ "event_id": "us6000u43g",
+ "nn": 36,
+ "fm": {
+  "planes": [
+   [
+    16.0,
+    45.3,
+    -90.0
+   ],
+   [
+    195.9,
+    44.7,
+    -90.0
+   ]
+  ],
+  "mw": 6.964,
+  "scalar_moment_Nm": 3.512135340895527e+19,
+  "depth_km": 12.0,
+  "centroid": {
+   "time_s": 7.5,
+   "north_km": 0.0,
+   "east_km": 0.0,
+   "depth_km": 12.0,
+   "duration_s": 20.0
+  },
+  "shallow_floor_km": 12.0,
+  "on_shallow_floor": true,
+  "indeterminate": false,
+  "shallow_indeterminacy_status": {
+   "cv_family": "determinate",
+   "r_ind2": {
+    "status": "determinate",
+    "rule": "R-IND2",
+    "reasons": [],
+    "family_kagan_spread_deg": 0.0,
+    "quadrant_max_kagan_deg": 1.584
+   }
+  },
+  "damping": 0.4,
+  "profile": "v06_shallow",
+  "fit_metric": 0.71353,
+  "stations": 87,
+  "source": "<project>/handoff/fm_v06_20261212/fm/us6000u43g_v06",
+  "planes_identical_to_tested_J2": true,
+  "kagan_to_current_A_fm_v05_deg": 15.6,
+  "current_A_fm_v05": {
+   "planes": [
+    [
+     207,
+     31,
+     -78
+    ],
+    [
+     14,
+     59,
+     -97
+    ]
+   ],
+   "mw": 7.045,
+   "depth_km": 6.0
+  }
+ },
+ "ff": {
+  "computed": true,
+  "mode": "scientific",
+  "r1_pct": 0.58,
+  "lower_objective_plane": "NP1",
+  "preferred_plane_reported": false,
+  "flips_with_vmax": null,
+  "edge_max_pct": 18.0,
+  "edge_trigger": true,
+  "mw": 6.96,
+  "prior_mw": 6.96,
+  "fit_rejected": false
+ },
+ "old_ff": {
+  "computed": false,
+  "mode": "not_run",
+  "r1_pct": null,
+  "lower_objective_plane": null,
+  "preferred_plane_reported": false,
+  "flips_with_vmax": null,
+  "flips_with_ref_geometry": null,
+  "edge_max_pct": null,
+  "edge_trigger": null,
+  "mw": null,
+  "prior_mw": null,
+  "fit_rejected": null
+ },
+ "old_ff_source": "regression_benchmark_v0/candidates/v05_aswap_20261208/36_us6000u43g.json",
+ "recipe_reference_b1_pre_v05": {
+  "ZR_NP1": {
+   "objective": 0.21743539,
+   "Mw": 7.178,
+   "peak_slip_m": 2.9,
+   "t50_s": 25.6,
+   "t95_s": 49.3,
+   "L80mom_km": 64.0,
+   "centroid_depth_km": 16.5,
+   "edge_pct": {
+    "first_col": 8.7,
+    "last_col": 1.7,
+    "top_row": 11.4,
+    "bottom_row": 3.8
+   },
+   "grid": "21x11",
+   "strike": 27.7,
+   "dip": 73.0
+  },
+  "ZR_NP2": {
+   "objective": 0.234101027,
+   "Mw": 7.179,
+   "peak_slip_m": 2.17,
+   "t50_s": 27.0,
+   "t95_s": 55.3,
+   "L80mom_km": 63.0,
+   "centroid_depth_km": 16.5,
+   "edge_pct": {
+    "first_col": 9.4,
+    "last_col": 2.2,
+    "top_row": 6.4,
+    "bottom_row": 5.9
+   },
+   "grid": "15x15",
+   "strike": 183.5,
+   "dip": 18.5
+  }
+ },
+ "plane_geometry": {
+  "rule": "dip direction = strike + 90",
+  "new": {
+   "NP1": "16/45, dips toward 106 (ESE)",
+   "NP2": "196/45, dips toward 286 (WNW)"
+  },
+  "recipe_b1_pre_v05": {
+   "NP1": "28/73, dips toward 118 (ESE)",
+   "NP2": "184/18, dips toward 274 (WNW)"
+  },
+  "current_A_fm_v05": {
+   "NP1": "207/31, dips toward 297 (WNW)",
+   "NP2": "14/59, dips toward 104 (ESE)"
+  }
+ },
+ "per_plane_metrics": {
+  "NP1": {
+   "objective": 0.185476229,
+   "average_misfit": 0.15842901002499163,
+   "Mw": 6.96,
+   "peak_slip_m": 1.87,
+   "t50_s": 21.7,
+   "t95_s": 41.2,
+   "T_main_s": 44.6,
+   "t90_s": 38.6,
+   "L80mom_km": 54.0,
+   "centroid_lat": 32.349,
+   "centroid_lon": 93.845,
+   "centroid_depth_km": 23.2,
+   "centroid_from_epicentre_km": 3.0,
+   "centroid_azimuth_deg": 104.0,
+   "edge_pct": {
+    "first_col": 4.0,
+    "last_col": 5.6,
+    "top_row": 2.4,
+    "bottom_row": 8.4
+   },
+   "edge_side_bottom_pct": 18.0,
+   "top_edge_depth_km": 2.92,
+   "grid": "17x13 cells of 4.11x3.86 km",
+   "strike": 16.0,
+   "dip": 45.3,
+   "rake": -89.97579675761547,
+   "native_admission": "pass",
+   "status": "completed_conditional_native"
+  },
+  "NP2": {
+   "objective": 0.186551034,
+   "average_misfit": 0.15719164246223588,
+   "Mw": 6.961,
+   "peak_slip_m": 2.01,
+   "t50_s": 22.1,
+   "t95_s": 42.0,
+   "T_main_s": 44.8,
+   "t90_s": 39.4,
+   "L80mom_km": 54.0,
+   "centroid_lat": 32.35,
+   "centroid_lon": 93.726,
+   "centroid_depth_km": 23.5,
+   "centroid_from_epicentre_km": 9.0,
+   "centroid_azimuth_deg": 267.0,
+   "edge_pct": {
+    "first_col": 3.5,
+    "last_col": 5.6,
+    "top_row": 1.3,
+    "bottom_row": 8.0
+   },
+   "edge_side_bottom_pct": 17.1,
+   "top_edge_depth_km": 2.56,
+   "grid": "17x15 cells of 4.11x3.38 km",
+   "strike": 195.9,
+   "dip": 44.7,
+   "rake": -90.02442129908776,
+   "native_admission": "pass",
+   "status": "completed_conditional_native"
+  }
+ },
+ "comparison": {
+  "r1_pct": 0.58,
+  "lower": "NP1",
+  "misfit_margin_pct": 0.79
+ },
+ "changed_conclusions": [
+  "A FF: not run (current A, v0.5 FM; no FF rerun on v0.5) -> computed (scientific, native admission pass/pass) on the v0.6 FM.",
+  "Lower-objective plane: NP1 = 16/45, dips toward 106 (ESE); R1 0.58 % -> far field unresolved (< 5 %).",
+  "For context only (not A): the page's B1 diagnostic FF on the gate-failed pre-v0.5 ZR planes leaned NP1 28/73, dips toward 118 (ESE) by 7.66 % (Mw 7.18).",
+  "Mw 6.96 (FF) vs prior 6.96 (v0.6 FM); current A FM v0.5 Mw 7.045.",
+  "Edge (side + bottom combined): NP1 18.0 %, NP2 17.1 % -> trigger True.",
+  "FM v0.6: 16/45/-90 & 196/45/-90, Mw 6.96, centroid on the 12 km floor, shallow-determinate (R-IND2 quadrant 1.6 deg, CV damping 0.4). vs current A v0.5 (207/31/-78 & 14/59/-97, Mw 7.05, 6 km, R-IND2 indeterminate): pure normal faulting with both planes at 45 deg -> the two planes are near-mirror images, so the far field cannot separate them.",
+  "FF: R1 0.58 % (NP1 ESE-dipping lower by objective; averaged misfit slightly favours NP2) -> far field unresolved; no plane preference. Mw 6.96 now matches the FM (the old diagnostic FF carried the inflated Mw 7.18 ZR moment).",
+  "Edge: side + bottom combined 18.0 % (NP1) / 17.1 % (NP2) >= 10 % -> edge trigger (largest single edge = bottom row 8.4 %/8.0 %; moment centroid ~23 km deep, slip reaches the grid bottom). Teleseismic-only slip remains deep vs the near-field evidence (C/InSAR: top ~10 km).",
+  "Duration: t95 41-42 s, T_main ~45 s (old diagnostic 49-55 s)."
+ ],
+ "eval_rules": {
+  "r1": "(higher - lower)/lower objective, base 3.125 km/s; < 5 % = far field unresolved",
+  "edge": "side + bottom combined moment fraction (first col + last col + bottom row) per plane; trigger >= 10 %",
+  "fit_rejected": "no automatic fit-rejection rule fired (both runs completed with native admission)"
+ },
+ "paths": {
+  "event_dir": "<project>/handoff/ff_rerun_v06_20261212/us6000u43g",
+  "fm_result": "<project>/handoff/ff_rerun_v06_20261212/us6000u43g/fm/FM_V06.json",
+  "fm_source": "<project>/handoff/fm_v06_20261212/fm/us6000u43g_v06",
+  "fm_workspace": "<project>/handoff/ff_rerun_v06_20261212/us6000u43g/fm_ws/events/us6000u43g",
+  "ff_workspace": "<project>/handoff/ff_rerun_v06_20261212/us6000u43g/zr_v06/us6000u43g",
+  "runs": {
+   "NP1": "<project>/handoff/ff_rerun_v06_20261212/us6000u43g/zr_v06/us6000u43g/ff/runs_consumer_v2/NP1/B_seed-7",
+   "NP2": "<project>/handoff/ff_rerun_v06_20261212/us6000u43g/zr_v06/us6000u43g/ff/runs_consumer_v2/NP2/B_seed-7"
+  },
+  "ff_eval": "<project>/handoff/ff_rerun_v06_20261212/us6000u43g/FF_EVAL_V06.json",
+  "implementation": "<project>/handoff/ff_rerun_v06_20261212/us6000u43g/implementation",
+  "logs": "<project>/handoff/ff_rerun_v06_20261212/us6000u43g/logs",
+  "recipe_source": "<project>/handoff/codex_event_campaign_20261205/runs/us6000u43g_claude/implementation"
+ },
+ "deviations": [
+  "Recipe source: there is no published A FF for 36 (current A = v0.5 FM, FF not run; v05_aswap_20261208/36 ff.mode 'not_run'; page A fault slot 'not available'). The only teleseismic FF in the A recipe is the page's B1 diagnostic FF on the gate-failed pre-v0.5 ZR planes (runs/us6000u43g_claude/implementation: prepare_zr_online.py, run_zr_sharedgf.py, ff_runner_zr.py, launch.sh; PLAN_ZR.json). That recipe was copied; only the FM changed. old_ff = the current A (not run).",
+  "FM evidence: the v0.6 production (fm_v06_20261212/fm/us6000u43g_v06) was solved with output_dir, which writes no source-evidence manifest; scientific-mode native admission needs one. make_fm_ws.py created it with the installed runtime API persist_wphase_evidence over the UNCHANGED v0.6 outputs (mechanism, candidates, diagnostics, config) in fm_ws/; source hashes in fm_ws/events/us6000u43g/meta/EVIDENCE_SOURCE.json. Nothing re-solved.",
+  "Prepare script prepare_v06.py = original prepare_zr_online.py with 13 asserted string replacements (implementation/PREPARE_DERIVATION.json): SRC -> fm_ws, workspace zr_v06, PLAN_V06.json, own registry, mechanism.usgs.json and the old reference-based gate not copied (D-04; gate not blocking, D-2026-12-06-01), ComCat geojson read from the original folder, replay hook.",
+  "FF data: kept raw FDSN returns of the original run (zr_20261205/.../data/raw_acquisition, 250 receipts) replayed offline through replay_fdsn.py (copied from ff_rerun_v05_20261206/us6000pi9w) with the original teleseismic_candidates.json; the installed producer re-captured and re-processed at the new source context. All 250 kept returns served; 232 requests not in the kept acquisition failed as in the original. No new download. Body 43 sta/63 traces (original 61), surface 35 sta/53 traces (identical set). Body differences: +COCO.BHT, KONO.BHT, FOMA.BHT, DGAR.BHZ; -ABPO.BHT, VSU.BHT (installed producer selection with the new FM/source context).",
+  "Hypocentre/origin: as in the original (event.txt identity 32.3376/93.7837/18 km, origin 14:33:40.289, the location the v0.6 solve also consumed); the FM centroid (+7.5 s, 0/0 km, 12 km, 20 s) is recorded but not consumed by the recipe (as in the original).",
+  "Runner ff_runner_zr.py and run_zr_sharedgf.py copied unchanged: seed -7, 250 iterations, slip x2, min source duration 180 s, branch B, scientific mode, base 3.125 km/s only (original ran no 6.0 km/s: Mw < 7.5), installed SH-fixed green_tele via the shared GF cache (normal cache API). Native admission pass on both planes.",
+  "Evaluation (eval_v06.py): per-plane metrics with the page helper b1r_lib (15_us6000c9hg copy, read-only); edge rule = side + bottom combined (first col + last col + bottom row), trigger >= 10 % (v0.6 brief); top row reported but not counted."
+ ],
+ "green_tele_sha256": "2143b2408d4cf4b9ec8bac8874fdc3672aa9aec8967b4cef853cba555b0990e2"
+}

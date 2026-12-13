@@ -1,0 +1,540 @@
+{
+ "event_id": "us6000pi9w",
+ "nn": 35,
+ "fm": {
+  "planes": [
+   [
+    163.1,
+    59.8,
+    -100.7
+   ],
+   [
+    3.7,
+    31.9,
+    -72.3
+   ]
+  ],
+  "mw": 7.109,
+  "scalar_moment_Nm": 5.807327894592387e+19,
+  "depth_km": 12.0,
+  "depth_floor_km": 12.0,
+  "depth_on_12km_floor": true,
+  "centroid": {
+   "time_s": 7.5,
+   "north_km": -12.5,
+   "east_km": -12.5,
+   "depth_km": 12.0,
+   "duration_s": 20.0,
+   "duration_on_min_20s": true
+  },
+  "profile": "v06_shallow",
+  "source": "<project>/handoff/fm_v06_20261212/fm/us6000pi9w_v06",
+  "planes_identical_to_J2": true,
+  "indeterminate": false,
+  "shallow_indeterminacy_status": "determinate",
+  "shallow_indeterminacy_detail": {
+   "r_ind2": {
+    "status": "determinate",
+    "rule": "R-IND2",
+    "reasons": [],
+    "family_kagan_spread_deg": 8.6,
+    "quadrant_max_kagan_deg": 11.739
+   },
+   "cv_family": {
+    "status": "determinate",
+    "rule": "CV-admissible damping family (paired one-SE) spans > 20 deg Kagan",
+    "admissible_dampings": [
+     0.0,
+     0.025,
+     0.05,
+     0.1
+    ],
+    "family_kagan_spread_deg": 8.6,
+    "family_min_dip_range_deg": [
+     32,
+     38
+    ],
+    "family_m0_range_nm": [
+     5.231983290202339e+19,
+     5.807327894592387e+19
+    ]
+   }
+  },
+  "damping": 0.0,
+  "gate_noref": {
+   "status": "passed",
+   "tier": "high",
+   "blocking": [],
+   "warnings": []
+  },
+  "kagan_to_current_A_fm_deg": 28.9,
+  "current_A_fm": {
+   "planes": [
+    [
+     161,
+     33,
+     -113
+    ],
+    [
+     8,
+     60,
+     -76
+    ]
+   ],
+   "mw": 7.147,
+   "depth_km": 6.0
+  },
+  "fm_used_in_ff": {
+   "tensor": "v06 moment tensor",
+   "scalar_M0": "v06 scalar_moment (tensor moment_mag replaced, as in the recipe)",
+   "planes": "both v06 nearest-DC planes",
+   "centroid": "recorded only: the recipe builds tensor_info from the catalogue hypocentre/OT and the FM tensor (identical to the current A FF recipe)"
+  }
+ },
+ "ff": {
+  "computed": true,
+  "mode": "scientific",
+  "r1_pct": 1.71,
+  "lower_objective_plane": "NP2",
+  "preferred_plane_reported": false,
+  "flips_with_vmax": false,
+  "edge_max_single_pct_v05rule": 6.7,
+  "edge_max_pct": 13.1,
+  "edge_trigger": true,
+  "edge_trigger_lower_plane_only": false,
+  "mw": 7.11,
+  "prior_mw": 7.11,
+  "fit_rejected": false,
+  "fm_shallow_indeterminate_label": false
+ },
+ "old_ff": {
+  "computed": true,
+  "mode": "scientific",
+  "r1_pct": 3.35,
+  "lower_objective_plane": "NP1",
+  "preferred_plane_reported": false,
+  "flips_with_vmax": false,
+  "edge_max_pct": 5.9,
+  "edge_trigger": false,
+  "mw": 7.14,
+  "prior_mw": 7.15,
+  "fit_rejected": false,
+  "flips_with_ref_geometry": null,
+  "fm_shallow_indeterminate_label": true,
+  "edge_side_bottom_combined_pct_recomputed": 10.2,
+  "edge_trigger_under_combined_rule_recomputed": "True"
+ },
+ "old_ff_source": "<project>/handoff/regression_benchmark_v0/candidates/v05_aswap_20261208/35_us6000pi9w.json",
+ "plane_geometry": {
+  "rule": "dip direction = strike + 90",
+  "old": {
+   "NP1": "W-dipping (161/33/-113, dip dir 251, 33 deg)",
+   "NP2": "E-dipping (8/60/-76, dip dir 98, 60 deg)"
+  },
+  "new": {
+   "NP1": "W-dipping (163/60/-101, dip dir 253, 60 deg)",
+   "NP2": "E-dipping (4/32/-72, dip dir 94, 32 deg)"
+  }
+ },
+ "changed_conclusions": [
+  "lower-objective plane: old NP1 (W-dipping (161/33/-113, dip dir 251, 33 deg)) -> new NP2 (E-dipping (4/32/-72, dip dir 94, 32 deg)); FAULT FAMILY OF THE LEAN CHANGED",
+  "r1_pct: 3.35 -> 1.71",
+  "mw: 7.14 -> 7.11",
+  "prior_mw: 7.15 -> 7.11",
+  "edge (side+bottom combined, max over planes): old 10.2 % (recomputed; old benchmark single-edge max 5.9) -> new 13.1 %; trigger old True -> new True",
+  "far-field plane: unresolved before and after (R1 < 5 %)",
+  "flips_with_vmax False -> False",
+  "FM shallow-indeterminate label: old True -> new False (R-IND2 determinate)",
+  "FM v0.6: 163/60/-101 & 4/32/-72, Mw 7.109 (M0 5.81e19 N m), centroid depth 12 km = ON the 12 km v0.6 shallow floor, duration 20 s = minimum; R-IND2 'determinate' (family Kagan spread 8.6 deg, quadrant max 11.7 deg), CV damping 0. The FF-carried label 'FM shallow-indeterminate' is therefore dropped. Kagan to the current A (v0.5) FM 28.9 deg; v0.6 is close to the published pre-v0.5 FM (165/59/-101 & 5/33/-73).",
+  "Far field still unresolved: R1 1.71 % at 3.125 km/s (5.39 % at 6.0 km/s, same side, so no vmax flip; the base-velocity rule keeps R1 < 5 %).",
+  "The weak lean moved back from the W-dipping family (v0.5: 161/33, W) to the E-dipping family (v0.6: 4/32, E), i.e. back to the side the published (pre-v0.5) FF leaned to. In every FM version the lower-objective plane is the ~32-33 deg plane, whichever family carries that dip: the lean follows the dip, not the fault family, and is not a fault-plane determination.",
+  "Fit: lower objective 0.1829 (v0.6) vs 0.1674 (v0.5 rerun, NP1), about 9 % higher with the v0.6 FM on the same kept data (processing context follows the new M0, so not a strict like-for-like).",
+  "Edge (v06 brief rule, side+bottom combined >= 10 %): triggered by the higher-objective steep plane NP1 (13.1 %: 2.9 + 3.5 + 6.7); the lower plane NP2 is 8.5 % (no trigger). Under the same rule the old v0.5 runs give 10.2 % (NP2, higher plane) / 9.4 % (NP1, lower plane), so the max-over-planes trigger is True before and after; the benchmark old value (False, 5.9 %) used the v0.5 single-edge rule. Top rows (19.7 % / 11.1 %) excluded as shallowest feasible rows (W50).",
+  "Duration/size: lower plane NP2 t50 15.5 s, t90 35.6 s, t95 40.0 s, T_main 44.2 s, L80 54 km, peak slip 1.96 m, FF Mw 7.11 (v0.5 lean plane: t95 44.7 s, T_main 50 s, L80 61 km, peak 2.39 m, Mw 7.14)."
+ ],
+ "per_plane_metrics": {
+  "NP1_B_seed-7": {
+   "objective": 0.186020225,
+   "grid": "23x9",
+   "strike": 163.1,
+   "dip": 59.8,
+   "Mw": 7.106,
+   "M0_Nm": 5.7507377487199986e+19,
+   "peak_slip_m": 2.67,
+   "t50_s": 14.5,
+   "t90_s": 36.6,
+   "t95_s": 40.2,
+   "T_main_s": 41.8,
+   "L80mom_km": 65.0,
+   "centroid_lat": 28.639,
+   "centroid_lon": 87.352,
+   "centroid_depth_km": 12.2,
+   "centroid_from_epicentre_km": 5.0,
+   "centroid_azimuth_deg": 327.0,
+   "edge_fractions_pct": {
+    "strike_start_col": 2.9,
+    "strike_end_col": 3.5,
+    "up_dip_row": 19.7,
+    "down_dip_row": 6.7
+   },
+   "edge_side_bottom_combined_pct": 13.1,
+   "native_admission": "pass",
+   "status": "completed_conditional_native"
+  },
+  "NP2_B_seed-7": {
+   "objective": 0.182899475,
+   "grid": "21x11",
+   "strike": 3.7,
+   "dip": 31.9,
+   "Mw": 7.107,
+   "M0_Nm": 5.7545982045e+19,
+   "peak_slip_m": 1.96,
+   "t50_s": 15.5,
+   "t90_s": 35.6,
+   "t95_s": 40.0,
+   "T_main_s": 44.2,
+   "L80mom_km": 54.0,
+   "centroid_lat": 28.544,
+   "centroid_lon": 87.367,
+   "centroid_depth_km": 9.6,
+   "centroid_from_epicentre_km": 7.0,
+   "centroid_azimuth_deg": 189.0,
+   "edge_fractions_pct": {
+    "strike_start_col": 3.7,
+    "strike_end_col": 0.6,
+    "up_dip_row": 11.1,
+    "down_dip_row": 4.2
+   },
+   "edge_side_bottom_combined_pct": 8.5,
+   "native_admission": "pass",
+   "status": "completed_conditional_native"
+  },
+  "NP1_B_v6_seed-7": {
+   "objective": 0.186789155,
+   "grid": "23x9",
+   "strike": 163.1,
+   "dip": 59.8,
+   "Mw": 7.107,
+   "M0_Nm": 5.753114539999999e+19,
+   "peak_slip_m": 2.92,
+   "t50_s": 14.6,
+   "t90_s": 36.8,
+   "t95_s": 40.4,
+   "T_main_s": 44.9,
+   "L80mom_km": 59.0,
+   "centroid_lat": 28.641,
+   "centroid_lon": 87.35,
+   "centroid_depth_km": 12.4,
+   "centroid_from_epicentre_km": 5.0,
+   "centroid_azimuth_deg": 327.0,
+   "edge_fractions_pct": {
+    "strike_start_col": 1.9,
+    "strike_end_col": 1.8,
+    "up_dip_row": 18.2,
+    "down_dip_row": 6.2
+   },
+   "edge_side_bottom_combined_pct": 9.9,
+   "native_admission": "pass",
+   "status": "completed_conditional_native"
+  },
+  "NP2_B_v6_seed-7": {
+   "objective": 0.177238911,
+   "grid": "21x11",
+   "strike": 3.7,
+   "dip": 31.9,
+   "Mw": 7.106,
+   "M0_Nm": 5.743450849399999e+19,
+   "peak_slip_m": 1.99,
+   "t50_s": 15.6,
+   "t90_s": 36.6,
+   "t95_s": 40.9,
+   "T_main_s": 44.1,
+   "L80mom_km": 61.0,
+   "centroid_lat": 28.557,
+   "centroid_lon": 87.373,
+   "centroid_depth_km": 9.9,
+   "centroid_from_epicentre_km": 5.0,
+   "centroid_azimuth_deg": 186.0,
+   "edge_fractions_pct": {
+    "strike_start_col": 3.7,
+    "strike_end_col": 1.2,
+    "up_dip_row": 12.2,
+    "down_dip_row": 6.3
+   },
+   "edge_side_bottom_combined_pct": 11.2,
+   "native_admission": "pass",
+   "status": "completed_conditional_native"
+  }
+ },
+ "old_per_plane_metrics_same_code": {
+  "NP1_B_seed-7": {
+   "strike": 161.0,
+   "dip": 33.0,
+   "grid": "21x11",
+   "Mw": 7.143,
+   "M0_Nm": 6.5170766993999995e+19,
+   "peak_slip_m": 2.39,
+   "t50_s": 15.6,
+   "t95_s": 44.6,
+   "L80mom_km": 61.0,
+   "centroid_lat": 28.615,
+   "centroid_lon": 87.374,
+   "centroid_depth_km": 10.0,
+   "centroid_from_epicentre_km": 1.0,
+   "centroid_azimuth_deg": 343.0,
+   "edge_fractions_pct": {
+    "strike_start_col": 2.5,
+    "strike_end_col": 2.3,
+    "up_dip_row": 9.3,
+    "down_dip_row": 4.6
+   },
+   "T_main_s": 50.0,
+   "t90_s": 39.8,
+   "objective": 0.167361349,
+   "edge_side_bottom_combined_pct": 9.4
+  },
+  "NP1_B_v6_seed-7": {
+   "strike": 161.0,
+   "dip": 33.0,
+   "grid": "21x11",
+   "Mw": 7.143,
+   "M0_Nm": 6.522176852799999e+19,
+   "peak_slip_m": 2.1,
+   "t50_s": 15.2,
+   "t95_s": 42.9,
+   "L80mom_km": 63.0,
+   "centroid_lat": 28.618,
+   "centroid_lon": 87.373,
+   "centroid_depth_km": 9.9,
+   "centroid_from_epicentre_km": 2.0,
+   "centroid_azimuth_deg": 345.0,
+   "edge_fractions_pct": {
+    "strike_start_col": 2.7,
+    "strike_end_col": 2.3,
+    "up_dip_row": 9.4,
+    "down_dip_row": 4.4
+   },
+   "T_main_s": 48.0,
+   "t90_s": 39.0,
+   "objective": 0.163807899,
+   "edge_side_bottom_combined_pct": 9.4
+  },
+  "NP2_B_seed-7": {
+   "strike": 8.3,
+   "dip": 60.1,
+   "grid": "23x9",
+   "Mw": 7.142,
+   "M0_Nm": 6.510199466000001e+19,
+   "peak_slip_m": 3.31,
+   "t50_s": 14.4,
+   "t95_s": 42.4,
+   "L80mom_km": 62.0,
+   "centroid_lat": 28.606,
+   "centroid_lon": 87.394,
+   "centroid_depth_km": 12.5,
+   "centroid_from_epicentre_km": 2.0,
+   "centroid_azimuth_deg": 80.0,
+   "edge_fractions_pct": {
+    "strike_start_col": 2.0,
+    "strike_end_col": 2.3,
+    "up_dip_row": 17.4,
+    "down_dip_row": 5.9
+   },
+   "T_main_s": 47.0,
+   "t90_s": 38.6,
+   "objective": 0.172974274,
+   "edge_side_bottom_combined_pct": 10.2
+  },
+  "NP2_B_v6_seed-7": {
+   "strike": 8.3,
+   "dip": 60.1,
+   "grid": "23x9",
+   "Mw": 7.142,
+   "M0_Nm": 6.5063442227e+19,
+   "peak_slip_m": 2.83,
+   "t50_s": 14.2,
+   "t95_s": 42.2,
+   "L80mom_km": 63.0,
+   "centroid_lat": 28.631,
+   "centroid_lon": 87.399,
+   "centroid_depth_km": 12.7,
+   "centroid_from_epicentre_km": 4.0,
+   "centroid_azimuth_deg": 33.0,
+   "edge_fractions_pct": {
+    "strike_start_col": 2.0,
+    "strike_end_col": 3.6,
+    "up_dip_row": 17.1,
+    "down_dip_row": 6.5
+   },
+   "T_main_s": 47.0,
+   "t90_s": 38.2,
+   "objective": 0.170645639,
+   "edge_side_bottom_combined_pct": 12.1
+  }
+ },
+ "runs": {
+  "NP1_B_seed-7": {
+   "moment_Nm": 5.7507377487199896e+19,
+   "integrated_Nm": 5.750737748719999e+19,
+   "t05_s": 4.331161777548047,
+   "t50_s": 14.52942974540388,
+   "t95_s": 40.25886055066151,
+   "t95_minus_t05_s": 35.92769877311346,
+   "definition": "Native asymmetric-cosine rise/fall and subfault/vrupture boxcar; cumulative model moment quantiles, not BP significant duration.",
+   "run": "<project>/handoff/ff_rerun_v06_20261212/us6000pi9w/zr_v06/us6000pi9w/ff/runs_consumer_v2/NP1/B_seed-7",
+   "status": "completed_conditional_native",
+   "Mw": 7.106482375259237,
+   "peak_slip_m": 2.6682464599999998,
+   "main_pulse_end_s": 41.78,
+   "objective": 0.186020225,
+   "average_misfit": 0.1637547293533475,
+   "edge_first_col": 0.02897643698620927,
+   "edge_last_col": 0.034803007674023716,
+   "edge_bottom_row": 0.06747843702077573,
+   "top_row": 0.19692286993126434,
+   "top_edge_depth_km": 2.87116775644148,
+   "top_row_is_shallowest_feasible": true,
+   "grid": "23x9",
+   "strike": 163.09580310866062,
+   "dip": 59.780195318075165,
+   "rake": -100.72133362518439,
+   "max_vel": 3.125,
+   "seconds": 312.61849546432495,
+   "solution_sha256": "936e9c9db9ae0e22ca90f11146427d6248f206328db17ba660211c31149a5491",
+   "native_admission": "pass"
+  },
+  "NP2_B_seed-7": {
+   "moment_Nm": 5.75459820449999e+19,
+   "integrated_Nm": 5.754598204500001e+19,
+   "t05_s": 4.704583899806763,
+   "t50_s": 15.573500081941408,
+   "t95_s": 40.096312012075714,
+   "t95_minus_t05_s": 35.39172811226895,
+   "definition": "Native asymmetric-cosine rise/fall and subfault/vrupture boxcar; cumulative model moment quantiles, not BP significant duration.",
+   "run": "<project>/handoff/ff_rerun_v06_20261212/us6000pi9w/zr_v06/us6000pi9w/ff/runs_consumer_v2/NP2/B_seed-7",
+   "status": "completed_conditional_native",
+   "Mw": 7.1066766705801365,
+   "peak_slip_m": 1.96456436,
+   "main_pulse_end_s": 44.19,
+   "objective": 0.182899475,
+   "average_misfit": 0.1600666124861037,
+   "edge_first_col": 0.03682448391171599,
+   "edge_last_col": 0.006486238599736108,
+   "edge_bottom_row": 0.0417489366698321,
+   "top_row": 0.11095100601475887,
+   "top_edge_depth_km": 1.9000000000000004,
+   "top_row_is_shallowest_feasible": true,
+   "grid": "21x11",
+   "strike": 3.711020321469228,
+   "dip": 31.895110015824415,
+   "rake": -72.28746407946748,
+   "max_vel": 3.125,
+   "seconds": 368.2935757637024,
+   "solution_sha256": "ae005e19ca6cfe9a62fa947ee381e4f96935ab3250aee3729e6ab7a76c7d0d13",
+   "native_admission": "pass"
+  },
+  "NP1_B_v6_seed-7": {
+   "moment_Nm": 5.7531145399999955e+19,
+   "integrated_Nm": 5.75311454e+19,
+   "t05_s": 4.4140792496276875,
+   "t50_s": 14.671674216862813,
+   "t95_s": 40.453327726527995,
+   "t95_minus_t05_s": 36.039248476900305,
+   "definition": "Native asymmetric-cosine rise/fall and subfault/vrupture boxcar; cumulative model moment quantiles, not BP significant duration.",
+   "run": "<project>/handoff/ff_rerun_v06_20261212/us6000pi9w/zr_v06/us6000pi9w/ff/runs_consumer_v2/NP1/B_v6_seed-7",
+   "status": "completed_conditional_native",
+   "Mw": 7.106602013716145,
+   "peak_slip_m": 2.9181597900000003,
+   "main_pulse_end_s": 44.88,
+   "objective": 0.186789155,
+   "average_misfit": 0.16533138229354816,
+   "edge_first_col": 0.01878201959107875,
+   "edge_last_col": 0.01759018620199417,
+   "edge_bottom_row": 0.06242239251506368,
+   "top_row": 0.18228255107884578,
+   "top_edge_depth_km": 2.87116775644148,
+   "top_row_is_shallowest_feasible": true,
+   "grid": "23x9",
+   "strike": 163.09580310866062,
+   "dip": 59.780195318075165,
+   "rake": -100.72133362518439,
+   "max_vel": 6.0,
+   "seconds": 316.1558508872986,
+   "solution_sha256": "698a613cca2e939f26c17b7aeae2000a2a3336939092e5fe36901be075dec75d",
+   "native_admission": "pass"
+  },
+  "NP2_B_v6_seed-7": {
+   "moment_Nm": 5.743450849399995e+19,
+   "integrated_Nm": 5.7434508494e+19,
+   "t05_s": 4.7147934369537605,
+   "t50_s": 15.642996581843638,
+   "t95_s": 40.98269052270195,
+   "t95_minus_t05_s": 36.26789708574819,
+   "definition": "Native asymmetric-cosine rise/fall and subfault/vrupture boxcar; cumulative model moment quantiles, not BP significant duration.",
+   "run": "<project>/handoff/ff_rerun_v06_20261212/us6000pi9w/zr_v06/us6000pi9w/ff/runs_consumer_v2/NP2/B_v6_seed-7",
+   "status": "completed_conditional_native",
+   "Mw": 7.106115272578109,
+   "peak_slip_m": 1.99431442,
+   "main_pulse_end_s": 44.06,
+   "objective": 0.177238911,
+   "average_misfit": 0.15757276927502875,
+   "edge_first_col": 0.037332353949263694,
+   "edge_last_col": 0.011923316799542909,
+   "edge_bottom_row": 0.06314757599743168,
+   "top_row": 0.12163334175184594,
+   "top_edge_depth_km": 1.9000000000000004,
+   "top_row_is_shallowest_feasible": true,
+   "grid": "21x11",
+   "strike": 3.711020321469228,
+   "dip": 31.895110015824415,
+   "rake": -72.28746407946748,
+   "max_vel": 6.0,
+   "seconds": 375.26731133461,
+   "solution_sha256": "8d641ed5b1395784f4597a79cc6bb080eead72b0e9d5d44c1fd8a4531e7c770c",
+   "native_admission": "pass"
+  }
+ },
+ "comparisons": {
+  "B_seed-7": {
+   "margin_pct": 1.7062651492028642,
+   "better": "NP2",
+   "misfit_margin_pct": 2.3041137748598146
+  },
+  "B_v6_seed-7": {
+   "margin_pct": 5.38834500060769,
+   "better": "NP2",
+   "misfit_margin_pct": 4.923828561378814
+  }
+ },
+ "eval_rules": {
+  "r1": "(higher-lower)/lower objective, base 3.125 km/s; <5 % = far field unresolved",
+  "preferred_plane_reported": "R1 >= 5 % and no flip with vmax (as published)",
+  "edge": "v06 brief: side + bottom combined moment fraction (first col + last col + bottom row) per plane, max over both planes; trigger >= 10 %. Top row excluded (shallowest feasible row, W50). v05 single-edge max kept as edge_max_single_pct_v05rule",
+  "fit_rejected": "no automatic fit-rejection rule fired (both runs completed with native admission)",
+  "T_main": "first time after the peak with moment rate < 10 % of peak for >= 5 s (b1r_lib.ff_times)",
+  "L80": "along-strike 10-90 % cumulative moment extent (b1r_lib.stats L80mom_km)"
+ },
+ "paths": {
+  "event_dir": "<project>/handoff/ff_rerun_v06_20261212/us6000pi9w",
+  "fm_source": "<project>/handoff/fm_v06_20261212/fm/us6000pi9w_v06",
+  "fm_standin_workspace": "<project>/handoff/ff_rerun_v06_20261212/us6000pi9w/fm_ws/events/us6000pi9w",
+  "fm_record": "<project>/handoff/ff_rerun_v06_20261212/us6000pi9w/fm/FM_V06.json",
+  "ff_workspace": "<project>/handoff/ff_rerun_v06_20261212/us6000pi9w/zr_v06/us6000pi9w",
+  "ff_eval": "<project>/handoff/ff_rerun_v06_20261212/us6000pi9w/FF_EVAL_V06.json",
+  "implementation": "<project>/handoff/ff_rerun_v06_20261212/us6000pi9w/implementation",
+  "logs": "<project>/handoff/ff_rerun_v06_20261212/us6000pi9w/logs",
+  "plan": "<project>/handoff/ff_rerun_v06_20261212/us6000pi9w/PLAN_V06.json"
+ },
+ "deviations": [
+  "FM: not re-solved. Installed v0.6 production result fm_v06_20261212/fm/us6000pi9w_v06 used as is (RESULT.json planes_identical/params_identical/m0_identical = true vs J2_depth). Because that solve wrote its outputs to an output_dir and not into a workspace meta/, a local stand-in FM workspace fm_ws/events/us6000pi9w was built (implementation/build_fm_ws_v06.py): mechanism.wphase.json = byte copy of the v06 mechanism.json, mechanism_candidates.json = first v06 candidate only, a stand-in evidence manifest binding the v06 files by path+sha256, event.json / fm_temporal_gate / grond event.txt byte-copied from the v06 production workspace (catalogue hypocentre, no FM content). mechanism.usgs.json not copied (D-04).",
+  "FM gate: installed fm_report._wphase_quality_gate recomputed on the v06 candidate diagnostics without references (passed, high, no blocking/warnings); recorded, not blocking (D-2026-12-06-01).",
+  "Attempt 1 (kept in attempt1_failed_admission/, 1.2 GB, not deleted): all 4 runs were refused by native admission before the inversion (SELECTED_PRIOR_UNAVAILABLE: KeyError 'manifest_path') because the v1 stand-in evidence lacked run_id/manifest_path. Fixed by implementation/fix_evidence_v06.py: stand-in solver-run manifest + evidence v2 bound by path+sha256 to the unchanged v06 production files, written to fm_ws meta and the prepared FF workspace meta; ZR_PRODUCTION_BINDING.json re-records the evidence sha (old value kept). Admission check verified offline (_selected_prior: kind local_wphase_evidence, no issues), then all 4 runs were relaunched on the same prepared data: native admission pass.",
+  "Prepare: prepare_v06.py = the current A FF recipe prepare_v05.py (ff_rerun_v05_20261206/us6000pi9w) with 5 recorded string replacements (PREPARE_DERIVATION_V06.json): docstring, workspace zr_v06, plan PLAN_V06.json, manifest key label, binding note. Plan values identical (seed -7, 250 iterations, slip x2, min duration 180 s).",
+  "FF data: same offline replay of the kept raw FDSN returns of the published recheck acquisition (replay_fdsn.py, published teleseismic_candidates.json) as the v0.5 rerun; the installed managed producer re-processed at the new source context (time_shift/half_duration follow the v06 M0). 246 channel returns served from kept data; body 47 sta/69 traces, surface 42/59 = v0.5 rerun and published counts. No new download.",
+  "Runner ff_runner_zr.py and run_v05.py copied unchanged (sha256 identical); branch B, scientific mode, current installed green_tele (sha256 2143b240..., SH fix) via the shared GF cache (normal cache API); base 3.125 and 6.0 km/s as the current A FF.",
+  "Centroid: as in the current A FF recipe, tensor_info is built from the catalogue hypocentre/OT and the FM moment tensor; the v06 centroid (+7.5 s, -12.5 km N, -12.5 km E, 12 km, 20 s) is recorded but not consumed (kept identical to the recipe).",
+  "Evaluation: eval_v06.py = eval_v05.py with paths repointed plus (a) B1 per-plane metrics via b1r_lib.py (copied from b1_v05_rerun_20261207/us7000dflf; t50/t90/t95, T_main 10 %/5 s, L80, moment centroid, per-edge fractions) and (b) the v06 brief's edge rule: side+bottom combined fraction (first col + last col + bottom row), trigger >= 10 %, max over both planes (also given for the lower plane only). The v0.5 single-edge max is kept as edge_max_single_pct_v05rule. Top row excluded as the shallowest feasible row (W50), as before.",
+  "old_ff = regression_benchmark_v0/candidates/v05_aswap_20261208/35_us6000pi9w.json; its edge_max_pct (5.9) used the v0.5 single-edge rule, so the old side+bottom combined value was recomputed read-only from the v0.5 rerun runs with the same code (old_ff.edge_side_bottom_combined_pct_recomputed)."
+ ],
+ "green_tele_sha256": "2143b2408d4cf4b9ec8bac8874fdc3672aa9aec8967b4cef853cba555b0990e2"
+}

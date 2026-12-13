@@ -484,8 +484,8 @@ window.SCIENTIFIC_EXPLORATION = {
             "zh": "Mww 24.8/80.4/−102.3 与 257.5/15.5/−38.4，双力偶 88%。"
           },
           "learning": {
-            "en": "Learn: an independent agency agrees with GCMT within 2°. Test: add a reference-consistency flag to the FM gate (production change); not done.",
-            "zh": "学习：独立机构与 GCMT 相差 2° 内。检验：在 FM 质量门中加入参考一致性标记（生产改动）；未做。"
+            "en": "Learn: an independent agency agrees with GCMT within 2°. A reference-consistency flag in the FM gate is not used: the gate is reference-free (CHG-20261211-01, D-04); reference agreement is reported offline only.",
+            "zh": "学习：独立机构与 GCMT 相差 2° 内。FM 质量门不加入参考一致性标记：质量门不使用参考解（CHG-20261211-01，D-04）；参考一致性仅作离线报告。"
           }
         }
       ]
@@ -621,7 +621,7 @@ window.SCIENTIFIC_EXPLORATION = {
     }
   ],
   "methodNote": {
-    "en": "D is built on the pre-v0.5 FF (NP2 18/72 lower, unresolved); not yet re-evaluated on the v0.5 FM and FF rerun (steep NNE plane preferred, R1 5.54%). Published results are external comparisons, not inputs to A. No dedicated rupture, finite-fault, BP or geodetic study of this event was found by 2026-12-05; ComCat queries are catalogue data, not studies.",
-    "zh": "D 基于 v0.5 前 FF（NP2 18/72 较低，未分辨）；尚未按 v0.5 FM 与 FF 重跑（偏好北北东陡面，R1 5.54%）重新评价。发表结果是外部对照，不是 A 的输入。截至 2026-12-05 未找到本事件专门的破裂、有限断层、BP 或大地测量研究；ComCat 查询为目录数据而非研究。"
+    "en": "D is built on the pre-v0.5 FF (NP2 18/72 lower, unresolved); not yet re-evaluated on the v0.5 FF rerun or the v0.6 FM (steep NNE plane preferred, R1 5.54%). Published results are external comparisons, not inputs to A. No dedicated rupture, finite-fault, BP or geodetic study of this event was found by 2026-12-05; ComCat queries are catalogue data, not studies.",
+    "zh": "D 基于 v0.5 前 FF（NP2 18/72 较低，未分辨）；尚未按 v0.5 FF 重跑及 v0.6 FM（偏好北北东陡面，R1 5.54%）重新评价。发表结果是外部对照，不是 A 的输入。截至 2026-12-05 未找到本事件专门的破裂、有限断层、BP 或大地测量研究；ComCat 查询为目录数据而非研究。"
   }
 };

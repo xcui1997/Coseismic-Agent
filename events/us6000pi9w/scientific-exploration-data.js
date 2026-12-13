@@ -392,8 +392,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "哪个节面破裂？主断层是 45–60° 的平面，还是根部低角度的铲形断层？"
       },
       "finding": {
-        "en": "The far field cannot decide: its lean follows the prior (patched green_tele: ZR E-dipping 3.1%, USGS W-dipping 1.5%, GCMT tie). LiCSAR InSAR, after a separability test, rejects every E-dipping geometry (null-level residuals) and fits the W-dipping USGS geometry to 6.1 cm training / 6.6 cm held-out; the ZR dip 59° geometry fits neither plane.",
-        "zh": "远场无法判断：其倾向随先验变化（修正版 green_tele：ZR 东倾 3.1%，USGS 西倾 1.5%，GCMT 持平）。LiCSAR InSAR 经可分性检验后否定所有东倾几何（残差在零模型水平），对西倾 USGS 几何的拟合为训练 6.1 cm / 留出 6.6 cm；ZR 倾角 59° 的几何两节面都拟合不了。"
+        "en": "The far field cannot decide: its lean follows the prior (patched green_tele: ZR E-dipping 3.1%, USGS W-dipping 1.5%, GCMT tie). LiCSAR InSAR, after a separability test, rejects every E-dipping geometry (null-level residuals) and fits the W-dipping USGS geometry to 6.1 cm training / 6.6 cm held-out; the ZR dip 59° geometry fits neither plane. The A FF on FM v0.6 leans weakly to the E-dipping 32° plane (R1 1.71%, unresolved); InSAR has not been re-run on the v0.6 geometry.",
+        "zh": "远场无法判断：其倾向随先验变化（修正版 green_tele：ZR 东倾 3.1%，USGS 西倾 1.5%，GCMT 持平）。LiCSAR InSAR 经可分性检验后否定所有东倾几何（残差在零模型水平），对西倾 USGS 几何的拟合为训练 6.1 cm / 留出 6.6 cm；ZR 倾角 59° 的几何两节面都拟合不了。基于 FM v0.6 的 A FF 弱倾向东倾 32° 节面（R1 1.71%，未分辨）；InSAR 尚未在 v0.6 几何上重跑。"
       },
       "approach": {
         "en": "Grid-search dip (35–65°) and a two-segment listric geometry in the static InSAR test, then rerun the teleseismic FF on the best geometry and compare objectives, SH/P and held-out tracks.",
@@ -547,8 +547,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "为何自动远场产品对这次 Mw 7.1 浅源正断地震表现不佳（首次 W-phase 失败、t95 偏长、峰值滑动偏低、质心偏深）？"
       },
       "finding": {
-        "en": "The first production W-phase solve (90 stations) converged to a spurious thrust at the −90 s bound (fit 0.97); the 180-station retry passed but gives 159% of the USGS moment, a centroid on the 11 km minimum-depth bound and a strike 22° from USGS. The FF t95 (~44 s) is twice the published 23–25 s and the peak slip 3.1 m vs 4–5 m.",
-        "zh": "首次生产 W-phase 解（90 站）收敛到 −90 s 边界上的虚假逆冲（拟合 0.97）；180 站重解通过，但矩为 USGS 的 159%，质心在 11 km 最小深度边界，走向与 USGS 相差 22°。FF t95（约 44 s）是已发表 23–25 s 的两倍，峰值滑动 3.1 m 对 4–5 m。"
+        "en": "The first production W-phase solve (90 stations) converged to a spurious thrust at the −90 s bound (fit 0.97); the 180-station retry passed but gives 159% of the USGS moment, a centroid on the 11 km minimum-depth bound and a strike 22° from USGS. The FF t95 (~44 s) is twice the published 23–25 s and the peak slip 3.1 m vs 4–5 m. With the current A (FM v0.6, 2026-12-12) the moment is 122% of USGS Mww, the depth is fixed at the conventional 12 km floor (not resolved), and the FF rerun gives t95 ~40 s and peak slip 2.0–2.7 m; the question stands.",
+        "zh": "首次生产 W-phase 解（90 站）收敛到 −90 s 边界上的虚假逆冲（拟合 0.97）；180 站重解通过，但矩为 USGS 的 159%，质心在 11 km 最小深度边界，走向与 USGS 相差 22°。FF t95（约 44 s）是已发表 23–25 s 的两倍，峰值滑动 3.1 m 对 4–5 m。当前 A（FM v0.6，2026-12-12）矩为 USGS Mww 的 122%，深度固定在常规 12 km 下限（未分辨），FF 重跑 t95 约 40 s、峰值滑动 2.0–2.7 m；问题仍然成立。"
       },
       "approach": {
         "en": "Repeat the W-phase with a higher-frequency band for Mw ~7 (e.g. 1.67–10 mHz), the 5 km depth node and station-count sensitivity; FF with a duration bound from BP and a shallower grid top.",
@@ -578,8 +578,8 @@ window.SCIENTIFIC_EXPLORATION = {
             "zh": "联合反演：质心深度约 4.8 km，约束稳健；持续 24 s。"
           },
           "learning": {
-            "en": "Learn: the 11 km W-phase floor is too deep here. Test: rerun W-phase with the 5 km node and compare M0; not done.",
-            "zh": "学习：11 km 的 W-phase 下限在此偏深。检验：加入 5 km 节点重跑 W-phase 并比较 M0；未做。"
+            "en": "Learn: the 11 km (pre-v0.5) and 12 km (v0.6) W-phase depth floors are deeper than this. Test: rerun W-phase with the 5 km node and compare M0; not done.",
+            "zh": "学习：11 km（v0.5 前）与 12 km（v0.6）的 W-phase 深度下限都深于此。检验：加入 5 km 节点重跑 W-phase 并比较 M0；未做。"
           }
         },
         {

@@ -1,0 +1,380 @@
+{
+ "event_id": "us7000lff4",
+ "nn": 20,
+ "fm": {
+  "source": "<project>/handoff/fm_v06_20261212/fm/us7000lff4_v06",
+  "profile": "v06 (CHG-20261211-01)",
+  "planes": [
+   [
+    3.9,
+    71.6,
+    92.7
+   ],
+   [
+    175.5,
+    18.6,
+    82.0
+   ]
+  ],
+  "mw": 7.651,
+  "scalar_moment_nm": 3.774525513040329e+20,
+  "depth_km": 40.0,
+  "centroid": {
+   "time_s": 30.0,
+   "north_km": 0.0,
+   "east_km": 50.0,
+   "depth_km": 40.0,
+   "duration_s": 90.0
+  },
+  "catalogue_depth_km": 40.0,
+  "shallow_branch": false,
+  "floor_12km_applies": false,
+  "depth_on_12km_floor": false,
+  "search_min_depth_km": 11.0,
+  "shallow_cv_product": null,
+  "indeterminate": false,
+  "planes_identical_to_tested": true,
+  "qc_status": "passed",
+  "fit_metric": 0.606699,
+  "kagan_to_current_A_fm_deg": 22.3,
+  "dMw_vs_current_A": 0.137
+ },
+ "ff": {
+  "computed": true,
+  "mode": "scientific",
+  "r1_pct": 5.64,
+  "lower_objective_plane": "NP1",
+  "lower_objective_plane_geometry": [
+   4,
+   72,
+   93
+  ],
+  "preferred_plane_reported": true,
+  "preferred_plane_reason": "R1 5.64 % >= 5 % (W41) at 3.125 km/s: lower objective NP1 4/72/93 (steep, east-dipping) reported as the automatic far-field plane, but marginal: 4.09 % at 6.0 km/s (same sign, below 5 %), and the misfit favours NP2 (1.3 %). Independent geometry (Slab2/trench west-dipping interface = NP2 175/19) disagrees; conditional.",
+  "flips_with_vmax": false,
+  "flips_with_ref_geometry": null,
+  "edge_max_pct": 7.4,
+  "edge_rule": "side + bottom combined fraction (first col + last col + bottom row), trigger >= 10 %",
+  "edge_trigger": false,
+  "mw": 7.65,
+  "prior_mw": 7.65,
+  "fit_rejected": false,
+  "misfit_margin_pct": 1.32,
+  "misfit_lower_plane": "NP2",
+  "v6_pair": {
+   "lower": "NP1",
+   "r1_pct": 4.09,
+   "misfit_margin_pct": 3.3,
+   "misfit_lower": "NP2"
+  },
+  "native_admission_all_pass": true,
+  "label": "far-field NP1 marginal (R1 5.6 %, 4.1 % at 6.0 km/s); conflicts with Slab2 west-dipping NP2"
+ },
+ "runs": {
+  "NP1": {
+   "objective": 0.183170751,
+   "misfit": 0.16437450869226775,
+   "strike": 3.9090367527834182,
+   "dip": 71.61301919266049,
+   "rake": 92.67041026379157,
+   "max_vel": 3.125,
+   "grid": "19x13 cells of 8.11x6.42 km",
+   "native_admission": "pass",
+   "P_cc": 0.8670826982056126,
+   "SH_cc": 0.8217834314330217,
+   "P_syn_obs": 0.43594060699454046,
+   "SH_syn_obs": 0.7405011192206644,
+   "syn_SH_over_P": 3.9847044003346377,
+   "obs_SH_over_P": 2.8275807227456475,
+   "seconds": 590.4123606681824,
+   "run": "<project>/handoff/ff_rerun_v06_20261212/us7000lff4/ff_ws/us7000lff4/ff/runs_consumer_v2/NP1/B_seed-7",
+   "b1_metrics": {
+    "Mw": 7.648,
+    "peak_slip_m": 2.31,
+    "t50_s": 18.1,
+    "t95_s": 62.8,
+    "T_main_s": 40.4,
+    "t90_s": 55.5,
+    "L80mom_km": 85.0,
+    "centroid": {
+     "lat": 8.485,
+     "lon": 126.403,
+     "depth_km": 36.6,
+     "dist_from_epicentre_km": 4.9,
+     "azimuth_deg": 197.0
+    },
+    "edge_pct": {
+     "top_row": 3.3,
+     "bottom_row": 2.2,
+     "first_col": 1.4,
+     "last_col": 3.3
+    },
+    "peak_rate_time_s": 11.1
+   },
+   "edge": {
+    "per_edge_pct": {
+     "top_row": 3.3,
+     "bottom_row": 2.2,
+     "first_col": 1.4,
+     "last_col": 3.3
+    },
+    "side_bottom_combined_pct": 6.9,
+    "trigger": false
+   }
+  },
+  "NP2": {
+   "objective": 0.193494901,
+   "misfit": 0.1622355672399286,
+   "strike": 175.49800248350004,
+   "dip": 18.573250192031807,
+   "rake": 82.02124267131398,
+   "max_vel": 3.125,
+   "grid": "15x15 cells of 10.28x8.48 km",
+   "native_admission": "pass",
+   "P_cc": 0.8599532405596286,
+   "SH_cc": 0.8201789595079668,
+   "P_syn_obs": 0.5407970200069729,
+   "SH_syn_obs": 0.7793822974212279,
+   "syn_SH_over_P": 3.171017899486632,
+   "obs_SH_over_P": 2.8275807227456475,
+   "seconds": 642.0025360584259,
+   "run": "<project>/handoff/ff_rerun_v06_20261212/us7000lff4/ff_ws/us7000lff4/ff/runs_consumer_v2/NP2/B_seed-7",
+   "b1_metrics": {
+    "Mw": 7.649,
+    "peak_slip_m": 2.76,
+    "t50_s": 18.0,
+    "t95_s": 63.8,
+    "T_main_s": 27.9,
+    "t90_s": 57.8,
+    "L80mom_km": 75.0,
+    "centroid": {
+     "lat": 8.526,
+     "lon": 126.511,
+     "depth_km": 36.5,
+     "dist_from_epicentre_km": 10.4,
+     "azimuth_deg": 91.0
+    },
+    "edge_pct": {
+     "top_row": 2.8,
+     "bottom_row": 2.2,
+     "first_col": 1.5,
+     "last_col": 3.7
+    },
+    "peak_rate_time_s": 12.8
+   },
+   "edge": {
+    "per_edge_pct": {
+     "top_row": 2.8,
+     "bottom_row": 2.2,
+     "first_col": 1.5,
+     "last_col": 3.7
+    },
+    "side_bottom_combined_pct": 7.4,
+    "trigger": false
+   }
+  },
+  "NP1_v6": {
+   "objective": 0.181325883,
+   "misfit": 0.1642323010646045,
+   "strike": 3.9090367527834182,
+   "dip": 71.61301919266049,
+   "rake": 92.67041026379157,
+   "max_vel": 6.0,
+   "grid": "19x13 cells of 8.11x6.42 km",
+   "native_admission": "pass",
+   "P_cc": 0.8764324901078477,
+   "SH_cc": 0.8053211148486041,
+   "P_syn_obs": 0.43969213354394737,
+   "SH_syn_obs": 0.7457867011450073,
+   "syn_SH_over_P": 4.008485398003726,
+   "obs_SH_over_P": 2.8275807227456475,
+   "seconds": 590.1633627414703,
+   "run": "<project>/handoff/ff_rerun_v06_20261212/us7000lff4/ff_ws/us7000lff4/ff/runs_consumer_v2/NP1/B_v6_seed-7",
+   "b1_metrics": {
+    "Mw": 7.648,
+    "peak_slip_m": 2.55,
+    "t50_s": 18.1,
+    "t95_s": 66.9,
+    "T_main_s": 40.1,
+    "t90_s": 58.4,
+    "L80mom_km": 79.0,
+    "centroid": {
+     "lat": 8.453,
+     "lon": 126.407,
+     "depth_km": 38.8,
+     "dist_from_epicentre_km": 8.2,
+     "azimuth_deg": 187.0
+    },
+    "edge_pct": {
+     "top_row": 2.2,
+     "bottom_row": 3.0,
+     "first_col": 2.3,
+     "last_col": 2.1
+    },
+    "peak_rate_time_s": 12.0
+   },
+   "edge": {
+    "per_edge_pct": {
+     "top_row": 2.2,
+     "bottom_row": 3.0,
+     "first_col": 2.3,
+     "last_col": 2.1
+    },
+    "side_bottom_combined_pct": 7.4,
+    "trigger": false
+   }
+  },
+  "NP2_v6": {
+   "objective": 0.188745514,
+   "misfit": 0.15897808046129727,
+   "strike": 175.49800248350004,
+   "dip": 18.573250192031807,
+   "rake": 82.02124267131398,
+   "max_vel": 6.0,
+   "grid": "15x15 cells of 10.28x8.48 km",
+   "native_admission": "pass",
+   "P_cc": 0.8589202661749908,
+   "SH_cc": 0.8419991171056421,
+   "P_syn_obs": 0.5455535429852951,
+   "SH_syn_obs": 0.8072515857654583,
+   "syn_SH_over_P": 3.241169444389622,
+   "obs_SH_over_P": 2.8275807227456475,
+   "seconds": 640.7560164928436,
+   "run": "<project>/handoff/ff_rerun_v06_20261212/us7000lff4/ff_ws/us7000lff4/ff/runs_consumer_v2/NP2/B_v6_seed-7",
+   "b1_metrics": {
+    "Mw": 7.649,
+    "peak_slip_m": 2.16,
+    "t50_s": 17.9,
+    "t95_s": 73.7,
+    "T_main_s": 27.7,
+    "t90_s": 60.7,
+    "L80mom_km": 65.0,
+    "centroid": {
+     "lat": 8.505,
+     "lon": 126.508,
+     "depth_km": 36.7,
+     "dist_from_epicentre_km": 10.4,
+     "azimuth_deg": 104.0
+    },
+    "edge_pct": {
+     "top_row": 2.8,
+     "bottom_row": 2.9,
+     "first_col": 2.0,
+     "last_col": 3.2
+    },
+    "peak_rate_time_s": 13.5
+   },
+   "edge": {
+    "per_edge_pct": {
+     "top_row": 2.8,
+     "bottom_row": 2.9,
+     "first_col": 2.0,
+     "last_col": 3.2
+    },
+    "side_bottom_combined_pct": 8.1,
+    "trigger": false
+   }
+  }
+ },
+ "old_ff": {
+  "computed": true,
+  "mode": "scientific",
+  "r1_pct": 1.71,
+  "lower_objective_plane": "NP2",
+  "preferred_plane_reported": false,
+  "flips_with_vmax": true,
+  "flips_with_ref_geometry": true,
+  "edge_max_pct": 5.4,
+  "edge_trigger": false,
+  "mw": 7.5,
+  "prior_mw": 7.5,
+  "fit_rejected": false
+ },
+ "old_fm": {
+  "planes": [
+   [
+    15,
+    54,
+    108
+   ],
+   [
+    165,
+    39,
+    66
+   ]
+  ],
+  "mw": 7.514,
+  "note": "current A FM (v0.5); the old FF itself was built on the pre-v0.5 production ZR (171/40/75, 10/52/102, Mw 7.50)"
+ },
+ "old_ff_per_plane_b1": {
+  "source": "<project>/handoff/event_review_magnitude_20261203/20_us7000lff4/public/data/b1-results-20261207.json + b1-joint-20261207.json",
+  "NP1_10_52": {
+   "objective": 0.185123,
+   "Mw": 7.504,
+   "peak_slip_m": 2.5,
+   "t50_s": 14.8,
+   "t95_s": 59.5,
+   "L80mom_km": 54,
+   "centroid_depth_km": 45.4,
+   "edge_pct": {
+    "top_row": 0.5,
+    "bottom_row": 5.4,
+    "first_col": 1.8,
+    "last_col": 1.1
+   }
+  },
+  "NP2_171_40": {
+   "objective": 0.182004,
+   "Mw": 7.501,
+   "peak_slip_m": 1.94,
+   "t50_s": 14.7,
+   "t95_s": 57.0,
+   "T_main_s": 25.7,
+   "t90_s": 50.8,
+   "L80mom_km": 61,
+   "centroid_depth_km": 38.2,
+   "edge_pct": {
+    "top_row": 0.8,
+    "bottom_row": 3.6,
+    "first_col": 1.2,
+    "last_col": 3.6
+   }
+  }
+ },
+ "changed_conclusions": [
+  "FM: v0.6 planes 3.9/71.6/92.7 and 175.5/18.6/82.0, Mw 7.65 (M0 3.77e20 N m), centroid 40 km depth, 50 km E, +30 s, 90 s; current A (v0.5) 15/54/108 & 165/39/66, Mw 7.51 (Kagan 22.3 deg, dMw +0.138). The shallow plane dip drops from ~39-40 deg to 19 deg, and M0 rises 1.4x: the dip-moment trade-off flagged on the page (W13/W30/W47) is largely removed reference-free.",
+  "FF lower-objective plane flips from NP2 (west-dipping, 171/40) to NP1 (steep east-dipping, 4/72): R1 1.71 % -> 5.64 %. At 6.0 km/s NP1 stays lower (4.09 %; old pair flipped with vmax, new does not). Misfit still favours NP2 by 1.3 %.",
+  "By the W41 rule (R1 >= 5 %) the far field now reports a plane (NP1), preferred_plane_reported false -> true, but only marginally (below 5 % at 6.0 km/s) and against the misfit and the independent Slab2/trench evidence for the west-dipping NP2. The page's overall 'conditional NP2 from Slab2 geometry' verdict therefore now conflicts with the far-field ordering; recommend wording 'far-field marginally favours the steep NP1; geometry favours NP2; unresolved overall'. This mirrors the published B1 GCMT reference-geometry pair (13/71 lower by 2.3 %).",
+  "FF Mw 7.65 (prior 7.65) vs 7.50; peak slip 2.31 m (NP1) / 2.76 m (NP2) vs 2.50/1.94 m; t95 63-64 s vs 57-60 s; T_main 40 s (NP1) / 28 s (NP2) vs 25.7 s (old NP2); L80 75-85 km vs 54-61 km; moment centroid 5 km (NP1) / 10 km (NP2) from the epicentre at 36.5 km depth (compact deep source unchanged).",
+  "Edges: side+bottom combined 6.9 % (NP1) / 7.4 % (NP2), 7.4/8.1 % at 6.0 km/s, top row <= 3.3 %; no edge trigger (unchanged).",
+  "SH/P: synthetic SH/P now 3.98 (NP1) / 3.17 (NP2) vs observed 2.83; SH syn/obs 0.74/0.78 (old 0.24/0.27, pre-SH-fix binary); P CC 0.87/0.86, SH CC 0.82/0.82."
+ ],
+ "paths": {
+  "fm": "<project>/handoff/fm_v06_20261212/fm/us7000lff4_v06",
+  "fm_check": "<project>/handoff/ff_rerun_v06_20261212/us7000lff4/FM_V06_CHECK.json",
+  "ff_workspace": "<project>/handoff/ff_rerun_v06_20261212/us7000lff4/ff_ws/us7000lff4",
+  "runs": {
+   "NP1": "<project>/handoff/ff_rerun_v06_20261212/us7000lff4/ff_ws/us7000lff4/ff/runs_consumer_v2/NP1/B_seed-7",
+   "NP2": "<project>/handoff/ff_rerun_v06_20261212/us7000lff4/ff_ws/us7000lff4/ff/runs_consumer_v2/NP2/B_seed-7",
+   "NP1_v6": "<project>/handoff/ff_rerun_v06_20261212/us7000lff4/ff_ws/us7000lff4/ff/runs_consumer_v2/NP1/B_v6_seed-7",
+   "NP2_v6": "<project>/handoff/ff_rerun_v06_20261212/us7000lff4/ff_ws/us7000lff4/ff/runs_consumer_v2/NP2/B_v6_seed-7"
+  },
+  "metrics": "<project>/handoff/ff_rerun_v06_20261212/us7000lff4/eval/CANDIDATE_METRICS.json",
+  "b1_metrics": "<project>/handoff/ff_rerun_v06_20261212/us7000lff4/eval/B1_METRICS.json",
+  "implementation": "<project>/handoff/ff_rerun_v06_20261212/us7000lff4/implementation",
+  "plan": "<project>/handoff/ff_rerun_v06_20261212/us7000lff4/PLAN_RERUN.json",
+  "data_comparison": "<project>/handoff/ff_rerun_v06_20261212/us7000lff4/ff_ws/us7000lff4/DATA_COMPARISON_TO_PUBLISHED.json",
+  "published_ff_run": "<project>/handoff/codex_event_campaign_20261205/runs/us7000lff4_claude (zr_20261205, PLAN_ZR.json, implementation/launch.sh)"
+ },
+ "deviations": [
+  "FM evidence: the v0.6 production run wrote output_dir files only (no solver_runs evidence chain). Native admission (scientific) needs meta/mechanism.wphase.evidence.json -> manifest; a binding manifest (schema ff_rerun_v06.fm_output_binding.v1) was written in the FF workspace pointing to the original production files by path + sha256 (not persist_wphase_evidence, nothing re-solved). Admission passed on all 4 runs.",
+  "green_tele: installed SH-fixed binary; the published FF used the pre-fix binary, so old and new objectives/SH amplitudes are not strictly comparable.",
+  "Body-GF cache: the same campaign cache as the published run (codex_event_campaign_20261205/ff_gf_cache) through the same ff_shared_gf API (binary-hash key); 2 new entries for the new planes (10a29e68..., cbb0a683...; 3.6 GB), nothing else touched.",
+  "Data: published raw FDSN capture relocated byte-identically and reprocessed by the installed producer (online discovery off, no backfill) because processed files were cleaned; 441/441 body and 441/441 surface processed files byte-identical to the published receipts, 83 body / 80 surface records, 57 stations, sampling_filter identical. No download.",
+  "Grid: created by the same native create_finite_fault from the new FM (size scales with the new M0): NP1 19x13 cells of 8.11x6.42 km (surface-safety 'adjusted': hyp_dip clamped, as the published NP1), NP2 15x15 of 10.28x8.48 km; published 15x15 of 8.66 km. This follows from the recipe, not a setting change.",
+  "Tensor/grid at the catalogue hypocentre with the exact W17-corrected origin as the published recipe; the v0.6 FM centroid (40 km, 50 km E, +30 s) does not enter FF in this recipe (old or new); recorded only. Scalar M0 = FM Frobenius M0 as weak prior (same policy).",
+  "meta/mechanism.usgs.json and the old fm_wphase_quality_gate.json were not copied into the FF workspace (D-04; not read by the runner).",
+  "B1 reference-geometry runs not repeated (D-04): flips_with_ref_geometry = null.",
+  "Cores: prep on 40, the 4 runs on 40-43 in parallel (the published launch.sh pattern), evaluation on 44; nice 10, single-thread BLAS/OMP."
+ ]
+}

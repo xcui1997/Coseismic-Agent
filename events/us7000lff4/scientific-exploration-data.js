@@ -206,24 +206,24 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "断层几何与地震矩"
       },
       "title": {
-        "en": "Did the rupture occur on the west-dipping plate interface, and what is its dip — 16–22° as in the references or ~40° as in our W-phase solve?",
-        "zh": "破裂是否发生在西倾的板块界面上？其倾角是参考解的 16–22°，还是本项目 W-phase 解的约 40°？"
+        "en": "Did the rupture occur on the west-dipping plate interface (dip ~16–22° as in the references and in the v0.6 W-phase FM) or on the steep east-dipping plane?",
+        "zh": "破裂是发生在西倾的板块界面上（倾角约 16–22°，与参考解及 v0.6 W-phase FM 一致），还是在陡倾的东倾节面上？"
       },
       "finding": {
-        "en": "Far field: plane unresolved (objective margin 1.7%, order flips at 6.0 km/s). Conditional preference for the west-dipping plane from Slab2 trench geometry only; the InSAR forward test (east-dipping planes overpredict, same sign under ZR and GCMT) is not plane evidence without a W54 separability test. The GCMT geometry (22°) fits better than ZR (40°) on both planes (2.6% objective for NP2); A's moment is 72–75% of the references (dip–moment trade-off).",
-        "zh": "远场：节面未分辨（目标函数差距 1.7%，6.0 km/s 时顺序反转）。仅凭 Slab2 海沟几何条件性偏好西倾节面；InSAR 正演检验（东倾节面过度预测，ZR 与 GCMT 下同号）未做 W54 可分性检验，不算节面证据。GCMT 几何（22°）在两节面上都比 ZR（40°）拟合更好（NP2 目标函数低 2.6%）；A 的地震矩为参考值的 72–75%（倾角—地震矩权衡）。"
+        "en": "v0.6 A: the W-phase shallow plane dips 19° (earlier solves ~40°) with M<sub>w</sub> 7.65. The FF rerun on it leans marginally to the steep NP1 (R1 5.64%, 4.09% at 6.0 km/s, misfit favours NP2), while Slab2/trench geometry favours the west-dipping NP2: far field marginally favours NP1; geometry favours NP2; unresolved overall. The InSAR forward test and the GCMT-geometry FF were built on the earlier FF and not re-evaluated on v0.6.",
+        "zh": "v0.6 A：W-phase 缓倾节面倾角 19°（此前的解约 40°），M<sub>w</sub> 7.65。基于它重跑的 FF 略偏陡倾的 NP1（R1 5.64%，6.0 km/s 时 4.09%，波形误差偏向 NP2），而 Slab2/海沟几何偏向西倾的 NP2：远场略偏 NP1；几何偏 NP2；总体未分辨。InSAR 正演检验与 GCMT 几何 FF 基于此前 FF，未在 v0.6 上重新评估。"
       },
       "approach": {
         "en": "Scan the FF dip (15–45°) at fixed strike with the moment free; compare with the Slab2 dip at the hypocentre; re-solve the W-phase with the centroid depth fixed near 30–40 km instead of the 11 km node; obtain the PHIVOLCS GPS to test dip with near-field data.",
         "zh": "在固定走向、地震矩自由的条件下扫描 FF 倾角（15–45°）；与震源处 Slab2 倾角对比；把 W-phase 质心深度固定在 30–40 km 附近（而非 11 km 节点）重解；获取 PHIVOLCS GPS，用近场数据检验倾角。"
       },
       "hypotheses": {
-        "en": "H1: interface rupture at ~20° (references; better teleseismic fit). H2: a steeper (~40°) splay or intraslab thrust (A). H3: the W-phase dip is a long-period artefact of the shallow centroid node, and moment is under-estimated accordingly. (v0.5 note: without the 11 km floor the v0.5 centroid is at 30 km and the shallow-plane dip stays 39°; H1–H3 built on the pre-v0.5 FM, not yet re-evaluated.)",
-        "zh": "H1：约 20° 的界面破裂（参考解；远震拟合更好）。H2：更陡（约 40°）的分支或板内逆冲（A）。H3：W-phase 倾角是浅质心节点造成的长周期假象，地震矩相应被低估。（v0.5 注：去掉 11 km 下限后 v0.5 质心深 30 km，缓倾节面倾角仍为 39°；H1–H3 基于 v0.5 前的 FM，尚未重新评估。）"
+        "en": "H1: interface rupture at ~20° (references; v0.6 FM shallow plane; Slab2 geometry). H2: a steep east-dipping back-thrust or intraslab fault (the marginal far-field lean of the v0.6 FF). H3: the earlier ~40° W-phase dip was an artefact of the surface-wave-dominated fit window (removed in v0.6), and the plane question is now limited by the small far-field margin.",
+        "zh": "H1：约 20° 的界面破裂（参考解；v0.6 FM 缓倾节面；Slab2 几何）。H2：陡倾东倾的反冲或板内断层（v0.6 FF 远场的勉强倾向）。H3：此前约 40° 的 W-phase 倾角是以面波为主的拟合窗造成的假象（v0.6 已消除），节面问题现受限于远场差距较小。"
       },
       "test": {
-        "en": "Reference-geometry FF done (B1); dip scan, Slab2 comparison and W-phase depth-fixed re-solve not yet run.",
-        "zh": "参考几何 FF 已做（B1）；倾角扫描、Slab2 对比与固定深度的 W-phase 重解尚未进行。"
+        "en": "Reference-geometry FF done on the earlier FM (B1, not re-run); W-phase v0.6 re-solve done (A); dip scan and Slab2 comparison not yet run.",
+        "zh": "参考几何 FF 已在此前 FM 上做过（B1，未重跑）；W-phase v0.6 重解已做（A）；倾角扫描与 Slab2 对比尚未进行。"
       },
       "preSources": [
         "hayes2018",
@@ -298,12 +298,12 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "地震矩在何时何地释放：在震源附近 25–55 km 深，还是如 GCMT 质心所示向海沟上倾方向？"
       },
       "finding": {
-        "en": "Our FF releases most moment in 0–25 s in a ~60 km patch around the hypocentre (centroid within 6 km horizontally, 38–45 km deep); the reference-geometry runs agree (t95 36–40 s). BP can only be read before the depth-phase cutoff (~6–7 s; pP − P 11–12 s): EU and AU peaks are on the epicentre and NA 11 km W, so BP cannot test the GCMT centroid, which lies ~61 km ESE at 30 km.",
-        "zh": "本项目 FF 在 0–25 s 内于震源周围约 60 km 区域释放大部分地震矩（质心水平距离 6 km 以内，深 38–45 km）；参考几何运行一致（t95 36–40 s）。BP 只能在深度震相截止（约 6–7 s；pP − P 11–12 s）之前解读：EU、AU 峰在震中，NA 偏西 11 km，因此 BP 无法检验 GCMT 质心（ESE 约 61 km、30 km 深）。"
+        "en": "Our v0.6-FM FF releases most moment in the first ~30–40 s (rate peak 11–13 s) in a 75–85 km (L80) patch around the hypocentre (moment centroid 5–10 km from the epicentre, ~36.5 km deep), while the v0.6 W-phase centroid lies 50 km E at 40 km; the earlier reference-geometry runs ended earlier (t95 36–40 s). BP can only be read before the depth-phase cutoff (~6–7 s; pP − P 11–12 s): EU and AU peaks are on the epicentre and NA 11 km W, so BP cannot test the GCMT centroid, which lies ~61 km ESE at 30 km.",
+        "zh": "本项目基于 v0.6 FM 的 FF 在前约 30–40 s（矩率峰 11–13 s）于震源周围 75–85 km（L80）区域释放大部分地震矩（矩心距震中 5–10 km，深约 36.5 km），而 v0.6 W-phase 质心在偏东 50 km、40 km 深；此前的参考几何运行结束更早（t95 36–40 s）。BP 只能在深度震相截止（约 6–7 s；pP − P 11–12 s）之前解读：EU、AU 峰在震中，NA 偏西 11 km，因此 BP 无法检验 GCMT 质心（ESE 约 61 km、30 km 深）。"
       },
       "approach": {
-        "en": "Re-run the FF with the hypocentre cell moved up-dip and with a grid extended to the trench; compare the W-phase centroid scan (pre-v0.5: 11 km node, 50 km E; v0.5: 30 km) with GCMT; use the tsunami arrival times to bound up-dip slip.",
-        "zh": "把震源单元向上倾方向移动、并把网格延伸到海沟后重跑 FF；把 W-phase 质心扫描（v0.5 前：11 km 节点、偏东 50 km；v0.5：30 km）与 GCMT 对比；用海啸到时约束上倾滑动。"
+        "en": "Re-run the FF with the hypocentre cell moved up-dip and with a grid extended to the trench; compare the W-phase centroid (v0.6: 40 km, 50 km E) with GCMT; use the tsunami arrival times to bound up-dip slip.",
+        "zh": "把震源单元向上倾方向移动、并把网格延伸到海沟后重跑 FF；把 W-phase 质心（v0.6：40 km、偏东 50 km）与 GCMT 对比；用海啸到时约束上倾滑动。"
       },
       "hypotheses": {
         "en": "H1: compact deep-interface rupture around the hypocentre (our FF, PHIVOLCS 16–40 km). H2: significant up-dip slip toward the trench (GCMT centroid; BP cannot test it before the depth-phase cutoff). H3: the centroid offset is a trade-off with the 3-D structure of the trench, not real slip.",
@@ -450,8 +450,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "新问题（来自后续资料）：观测海啸（潮位站 12.5 cm、周期 6.7–28 分钟）是否与本项目这种紧凑的深部震源一致？还是需要更靠近海沟的滑动？"
       },
       "finding": {
-        "en": "Not addressed by A. Our models put little slip shallower than ~20 km (top of grid ~6.5 km, not at the trench); the GCMT-geometry NP2 has a similar compact patch.",
-        "zh": "A 未涉及。本项目模型在约 20 km 以浅的滑动很少（网格顶部约 6.5 km，未到海沟）；GCMT 几何 NP2 同样是紧凑的滑动区。"
+        "en": "Not addressed by A. The earlier models put little slip shallower than ~20 km (top of grid ~6.5 km, not at the trench); the GCMT-geometry NP2 has a similar compact patch. Built on the earlier FF; not yet re-evaluated on the v0.6 rerun.",
+        "zh": "A 未涉及。此前的模型在约 20 km 以浅的滑动很少（网格顶部约 6.5 km，未到海沟）；GCMT 几何 NP2 同样是紧凑的滑动区。基于此前 FF；尚未在 v0.6 重跑上重新评估。"
       },
       "approach": {
         "en": "Compute seafloor uplift from our NP2 and GCMT-geometry models and simulate the tide-gauge records; compare amplitude and dominant period with the observations.",
