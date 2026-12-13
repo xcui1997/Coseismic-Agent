@@ -1,0 +1,169 @@
+{
+ "design": "FF rerun (v0.6 FM) evaluation for us6000m0xl (NN 28). Follows ff_rerun_v05_20261206/BRIEF.md step 3 and the v0.6 brief:\n- objective / averaged misfit per plane from the native modelling_summary.txt; R1 = (higher - lower) / lower objective (base 3.125 km/s;\n  the published A FF ran no 6.0 km/s variant, so flips_with_vmax = None);\n- campaign metric code (replay_lib.metrics, copy of ff_rerun_v05_20261206/us6000jllz/implementation/replay_lib.py; same code used for\n  the 2026-12-06 early-page recheck of this event): W26 edge fractions with the W50 shallowest-row rule, P/SH fit ratios;\n- per-plane B1-results metrics with the page helper b1r_lib (event_review_magnitude_20261203/15_us6000c9hg/figure_sources/b1_results_20261207,\n  read-only import, as the 36 rerun did): Mw, peak slip, t50, t95, T_main (moment rate < 10 % of peak for >= 5 s), t90, L80 (along-strike\n  moment), moment-weighted centroid, edge fractions per edge;\n- edge rule (v0.6 brief): side + bottom combined fraction = first_col + last_col + bottom_row, trigger >= 10 %;\n- preferred_plane_reported = R1 >= 5 %.\nWrites FF_EVAL_V06.json and FF_RERUN_SUMMARY.json. usage: eval_v06.py",
+ "event": "us6000m0xl",
+ "nn": 28,
+ "runs": {
+  "NP1": {
+   "strike": 52.0,
+   "dip": 41.3,
+   "Mw": 7.537,
+   "peak_slip_m": 3.64,
+   "t50_s": 30.2,
+   "t95_s": 44.0,
+   "L80mom_km": 103.0,
+   "edge_pct": {
+    "first_col": 1.6,
+    "last_col": 2.5,
+    "top_row": 10.6,
+    "bottom_row": 6.9
+   },
+   "grid": "29x7 cells of 4.68x4.29 km",
+   "centroid_lat": 37.486,
+   "centroid_lon": 137.292,
+   "centroid_depth_km": 11.1,
+   "centroid_from_epicentre_km": 2.0,
+   "centroid_azimuth_deg": 95.0,
+   "T_main_s": 49.5,
+   "t90_s": 41.5,
+   "peak_rate_time_s": 30.7,
+   "edge_side_bottom_pct": 11.0,
+   "run": "<project>/handoff/ff_rerun_v06_20261212/us6000m0xl/ff_work/us6000m0xl/ff/runs_consumer_v2/NP1/B_seed-7",
+   "status": "completed_conditional_native",
+   "execution_mode": "diagnostic",
+   "objective": 0.139422014,
+   "average_misfit": 0.12957779813223647,
+   "rake": 112.66382669779357,
+   "max_vel": 3.125,
+   "seconds": 429.22137427330017,
+   "solution_sha256": "3d720825f9529f73720d9c58f5385ac685a8e3504b6db143b83a4e9c2ae941cc",
+   "campaign_metrics": {
+    "Mw": 7.537317505204023,
+    "peak_slip_m": 3.63651642,
+    "t95_s": 44.055246663511866,
+    "main_pulse_end_s": 49.47,
+    "centroid_depth_km": 11.094877495386356,
+    "edge_fractions": {
+     "strike_start_col": 0.015628118843696158,
+     "strike_end_col": 0.025491922403465338,
+     "down_dip_row": 0.0691094330872659,
+     "up_dip_row": 0.1055755046605565
+    },
+    "up_dip_row_counted": true,
+    "top_edge_depth_km": 2.928571428571429,
+    "W26_triggered_edges": [
+     "up_dip_row"
+    ],
+    "P_cc": 0.8603736494081932,
+    "SH_cc": 0.8387756008840709,
+    "P_syn_over_obs": 0.8275122901956166,
+    "SH_syn_over_obs": 0.7279589642150837,
+    "syn_SH_over_P": 2.933832431501627,
+    "obs_SH_over_P": 2.956724365894075,
+    "n_P": 57,
+    "n_SH": 32
+   },
+   "native_admission": "fail",
+   "native_admission_issue_kinds": [
+    "FF_SOURCE_DAG"
+   ]
+  },
+  "NP2": {
+   "strike": 202.9,
+   "dip": 52.5,
+   "Mw": 7.538,
+   "peak_slip_m": 4.03,
+   "t50_s": 30.0,
+   "t95_s": 43.7,
+   "L80mom_km": 100.0,
+   "edge_pct": {
+    "first_col": 2.5,
+    "last_col": 2.0,
+    "top_row": 12.5,
+    "bottom_row": 6.8
+   },
+   "grid": "29x7 cells of 4.68x4.24 km",
+   "centroid_lat": 37.552,
+   "centroid_lon": 137.297,
+   "centroid_depth_km": 10.9,
+   "centroid_from_epicentre_km": 7.0,
+   "centroid_azimuth_deg": 18.0,
+   "T_main_s": 46.2,
+   "t90_s": 41.4,
+   "peak_rate_time_s": 31.8,
+   "edge_side_bottom_pct": 11.3,
+   "run": "<project>/handoff/ff_rerun_v06_20261212/us6000m0xl/ff_work/us6000m0xl/ff/runs_consumer_v2/NP2/B_seed-7",
+   "status": "completed_conditional_native",
+   "execution_mode": "diagnostic",
+   "objective": 0.141452715,
+   "average_misfit": 0.12994917512297657,
+   "rake": 71.31087444794193,
+   "max_vel": 3.125,
+   "seconds": 419.39405965805054,
+   "solution_sha256": "63518806bd7467f6f0e4cf7f20433dad44f50fe5e837c2f8f47b065986847a34",
+   "campaign_metrics": {
+    "Mw": 7.538178439011788,
+    "peak_slip_m": 4.02744171,
+    "t95_s": 43.790268842041776,
+    "main_pulse_end_s": 46.26,
+    "centroid_depth_km": 10.895910074159463,
+    "edge_fractions": {
+     "strike_start_col": 0.025280327740931915,
+     "strike_end_col": 0.020400798389512816,
+     "down_dip_row": 0.06785032414015288,
+     "up_dip_row": 0.1254949622625486
+    },
+    "up_dip_row_counted": false,
+    "top_edge_depth_km": 1.585006224246209,
+    "W26_triggered_edges": [],
+    "P_cc": 0.8516617240810052,
+    "SH_cc": 0.8481158683817859,
+    "P_syn_over_obs": 0.796164768801847,
+    "SH_syn_over_obs": 0.728759468429448,
+    "syn_SH_over_P": 2.6250996544043073,
+    "obs_SH_over_P": 2.956724365894075,
+    "n_P": 57,
+    "n_SH": 32
+   },
+   "native_admission": "fail",
+   "native_admission_issue_kinds": [
+    "FF_SOURCE_DAG"
+   ]
+  }
+ },
+ "comparison": {
+  "r1_pct": 1.46,
+  "lower": "NP1",
+  "misfit_lower": "NP1",
+  "misfit_margin_pct": 0.29
+ },
+ "ff": {
+  "computed": true,
+  "mode": "diagnostic",
+  "r1_pct": 1.46,
+  "lower_objective_plane": "NP1",
+  "preferred_plane_reported": false,
+  "flips_with_vmax": null,
+  "flips_with_ref_geometry": null,
+  "edge_max_pct": 11.3,
+  "edge_trigger": true,
+  "mw": 7.54,
+  "prior_mw": 7.54,
+  "fit_rejected": false,
+  "edge_side_bottom_by_plane_pct": {
+   "NP1": 11.0,
+   "NP2": 11.3
+  },
+  "W26_triggered_edges": {
+   "NP1": [
+    "up_dip_row"
+   ],
+   "NP2": []
+  }
+ },
+ "green_tele_sha256": "2143b2408d4cf4b9ec8bac8874fdc3672aa9aec8967b4cef853cba555b0990e2",
+ "rules": {
+  "r1": "(higher - lower)/lower objective, base 3.125 km/s; < 5 % = far field unresolved",
+  "edge": "side + bottom combined moment fraction (first col + last col + bottom row) per plane; trigger >= 10 %; W26 per-edge (campaign) also recorded",
+  "fit_rejected": "no automatic fit-rejection rule fired (both runs completed)"
+ }
+}
