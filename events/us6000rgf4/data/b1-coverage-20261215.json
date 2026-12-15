@@ -1,0 +1,47 @@
+{
+ "source": "b1_final_ff_20261207/coverage_scan/us6000rgf4.json",
+ "A_check": {
+  "fault_strike_deg": 13.4,
+  "fault_dip_deg": 70.0,
+  "coverage": {
+   "n_bp": 47,
+   "tolerance_km": 25.0,
+   "grid_along_km": [
+    -79,
+    75
+   ],
+   "grid_across_km": [
+    -1,
+    9
+   ],
+   "bp_along_p5_p95_km": [
+    2,
+    77
+   ],
+   "beyond_end_km": 0,
+   "beyond_start_km": 0,
+   "frac_outside_footprint": 0.13,
+   "frac_outside_across": 0.13,
+   "across_exceed_p90_km": 1
+  },
+  "direction": {
+   "main_side": "strike_end",
+   "drift_deg": -30.6,
+   "near_half_deg": null,
+   "far_half_deg": -42.7,
+   "bend_deg": null,
+   "far_quarter_across_offset_km": -10,
+   "far_quarter_along_km": 66,
+   "chord_deg": -8.5,
+   "half_footprint_width_km": 5
+  },
+  "advice": {
+   "action": "none",
+   "reason": "BP inside the grid footprint"
+  }
+ },
+ "notes": [
+  "BP: 0 <= t <= T_main 51.0 s (builder map window). SA = PSF resolved (only decision array) but W40 not computable (no same-operator noise run): SA frames gated by in_interpretation_window only, NOT by a noise test. NA (unresolved) W40-pass frames; AU (unresolved, W40 not computable) interpretation-window frames as support.",
+  "PB = SH-fixed paired baselines, REF = W47 GCMT pair, V6/XG = new-binary 6 km/s and cross-grid runs (pre-v0.5 FM); objectives from b1-results-20261207.json, not like-for-like with v0.5 A. guard_vs_own_base uses PB_* as base for REF/XG."
+ ]
+}

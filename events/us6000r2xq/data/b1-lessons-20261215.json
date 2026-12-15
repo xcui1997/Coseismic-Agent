@@ -1,0 +1,35 @@
+{
+ "schema": "b1_lessons.v1",
+ "event": "29_us6000r2xq",
+ "generated": "2026-12-15",
+ "sources": [
+  "<project>/handoff/b_lit_redo_20261214/b1_tests/F6/29_us6000r2xq/RESULT.json",
+  "<project>/handoff/b_lit_redo_20261214/b1_tests/F1/29_us6000r2xq/RESULT.json",
+  "<project>/handoff/b_lit_redo_20261214/b1_tests/F5/nondc_all_events.csv"
+ ],
+ "F6": {
+  "lesson_refs": [
+   "lodolo2026 p.7",
+   "lodolo2026 p.3"
+  ],
+  "finding": "Split at the 12 s FF peak, the SA image (ctrl = saved cube exactly) stays within 5-9 km of the epicentre in 0-12 s and 12-30 s (migration speeds 0.1-0.9 km/s); the subsets disagree (0-30 s power centroids 5-27 km at az 134-198 deg, 0-12 s migration az 131-223 deg), so no two-phase ENE-then-SE pattern and no direction is resolved; peaks after 30 s jump 150-460 km and are not used.",
+  "decision": "recorded",
+  "confidence": "IV"
+ },
+ "nondc": {
+  "eps_signed": -0.0526,
+  "NDC_pct": 10.5,
+  "class_": "below GCMT-artefact mean 17.2%",
+  "lesson": "rosler2024 p.8"
+ },
+ "not_run": [
+  {
+   "lesson": "lodolo2026 p.3: FF on the bathymetric FZ1 azimuth (~310 deg)",
+   "reason": "a literature geometry may not enter the model (D-04); the FM-plane test is already unresolved"
+  },
+  {
+   "lesson": "lodolo2026 p.3: onset-delay cross-check of the doublet",
+   "reason": "no run needed: saved FF moment-rate peaks 12 s (this event) and 21 s (event 22)"
+  }
+ ]
+}

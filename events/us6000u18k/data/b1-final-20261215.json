@@ -1,0 +1,213 @@
+{
+ "schema": "b1_final.v2",
+ "event_id": "us6000u18k",
+ "generated": "2026-12-15",
+ "no_new_inversion_in_this_script": true,
+ "source_runs": [
+  "<project>/handoff/ff_rerun_v05_20261206/us6000u18k/ff_ws/us6000u18k/ff/runs_consumer_v2/NP1/B_seed-7",
+  "<project>/handoff/ff_rerun_v05_20261206/us6000u18k/ff_ws/us6000u18k/ff/runs_consumer_v2/NP2/B_seed-7",
+  "public/data/bp-balanced-peaks.csv",
+  "public/data/bp-w37-psf-guard.json"
+ ],
+ "bp_selection": "balanced-station BMFM peaks EU / NA / AK, basic_qc_pass frames, power = relative_response, 0-100 s; no PSF-pass array (EU borderline, NA/AK unresolved): all support only; pP at 3.1 s (W79)",
+ "final_run": "A_NP1",
+ "selection_rule": "A FF kept: NP1 has the lower objective (R1 3.7 %), and the BP lies inside the NP1 grid (0 % outside) but 39 % outside the NP2 grid",
+ "final": {
+  "T_main_s": 48.0,
+  "t95_s": 49.2,
+  "t50_s": 24.0,
+  "bp_end20_s": {
+   "AK": 38.4,
+   "EU": 42.7
+  },
+  "strike": 285.15979,
+  "Mw": 7.7,
+  "peak_slip_m": 9.11,
+  "run": "<project>/handoff/ff_rerun_v05_20261206/us6000u18k/ff_ws/us6000u18k/ff/runs_consumer_v2/NP1/B_seed-7",
+  "objective": 0.17377764,
+  "avg_misfit": 0.16138419442165788,
+  "L90_km": 136,
+  "L80_km": 115,
+  "centroid_depth_km": 9.3,
+  "centroid_along_km": -16.7,
+  "strike_deg": 285.2,
+  "dip_deg": 62.9,
+  "grid": "31x7",
+  "T_main_20pct_s": 35.6,
+  "bp_agreement_to_T_main": {
+   "psf_pass": {
+    "n": 0
+   },
+   "all": {
+    "n": 31,
+    "frac_bp_on_ff_release": 1.0,
+    "bp_along_p10_p90_km": [
+     -80,
+     0
+    ]
+   },
+   "ff_grid_along_km": [
+    -83,
+    79
+   ]
+  },
+  "bp_agreement_plot_window": {
+   "psf_pass": {
+    "n": 0
+   },
+   "all": {
+    "n": 31,
+    "frac_bp_on_ff_release": 1.0,
+    "bp_along_p10_p90_km": [
+     -80,
+     0
+    ]
+   },
+   "ff_grid_along_km": [
+    -83,
+    79
+   ]
+  },
+  "bp_map_distance_to_T_main": {
+   "psf_pass": {
+    "n": 0
+   },
+   "all": {
+    "n": 28,
+    "frac_within_25km": 1.0,
+    "median_km": 3.0,
+    "p90_km": 3.1
+   }
+  },
+  "objective_vs_final_pct": 0.0
+ },
+ "runs": {
+  "A_NP1": {
+   "run": "<project>/handoff/ff_rerun_v05_20261206/us6000u18k/ff_ws/us6000u18k/ff/runs_consumer_v2/NP1/B_seed-7",
+   "objective": 0.17377764,
+   "avg_misfit": 0.16138419442165788,
+   "Mw": 7.7,
+   "peak_slip_m": 9.11,
+   "t95_s": 49.2,
+   "T_main_s": 48.0,
+   "L90_km": 136,
+   "L80_km": 115,
+   "centroid_depth_km": 9.3,
+   "centroid_along_km": -16.7,
+   "strike_deg": 285.2,
+   "dip_deg": 62.9,
+   "grid": "31x7",
+   "T_main_20pct_s": 35.6,
+   "bp_agreement_to_T_main": {
+    "psf_pass": {
+     "n": 0
+    },
+    "all": {
+     "n": 31,
+     "frac_bp_on_ff_release": 1.0,
+     "bp_along_p10_p90_km": [
+      -80,
+      0
+     ]
+    },
+    "ff_grid_along_km": [
+     -83,
+     79
+    ]
+   },
+   "bp_agreement_plot_window": {
+    "psf_pass": {
+     "n": 0
+    },
+    "all": {
+     "n": 31,
+     "frac_bp_on_ff_release": 1.0,
+     "bp_along_p10_p90_km": [
+      -80,
+      0
+     ]
+    },
+    "ff_grid_along_km": [
+     -83,
+     79
+    ]
+   },
+   "bp_map_distance_to_T_main": {
+    "psf_pass": {
+     "n": 0
+    },
+    "all": {
+     "n": 28,
+     "frac_within_25km": 1.0,
+     "median_km": 3.0,
+     "p90_km": 3.1
+    }
+   },
+   "objective_vs_final_pct": 0.0
+  },
+  "A_NP2": {
+   "run": "<project>/handoff/ff_rerun_v05_20261206/us6000u18k/ff_ws/us6000u18k/ff/runs_consumer_v2/NP2/B_seed-7",
+   "objective": 0.180243134,
+   "avg_misfit": 0.17054874051473431,
+   "Mw": 7.7,
+   "peak_slip_m": 6.22,
+   "t95_s": 57.9,
+   "T_main_s": 42.4,
+   "L90_km": 130,
+   "L80_km": 104,
+   "centroid_depth_km": 15.8,
+   "centroid_along_km": 3.5,
+   "strike_deg": 26.1,
+   "dip_deg": 69.6,
+   "grid": "31x7",
+   "T_main_20pct_s": 38.2,
+   "bp_agreement_to_T_main": {
+    "psf_pass": {
+     "n": 0
+    },
+    "all": {
+     "n": 30,
+     "frac_bp_on_ff_release": 1.0,
+     "bp_along_p10_p90_km": [
+      0,
+      14
+     ]
+    },
+    "ff_grid_along_km": [
+     -83,
+     79
+    ]
+   },
+   "bp_agreement_plot_window": {
+    "psf_pass": {
+     "n": 0
+    },
+    "all": {
+     "n": 31,
+     "frac_bp_on_ff_release": 1.0,
+     "bp_along_p10_p90_km": [
+      0,
+      14
+     ]
+    },
+    "ff_grid_along_km": [
+     -83,
+     79
+    ]
+   },
+   "bp_map_distance_to_T_main": {
+    "psf_pass": {
+     "n": 0
+    },
+    "all": {
+     "n": 27,
+     "frac_within_25km": 0.59,
+     "median_km": 4.0,
+     "p90_km": 72.9
+    }
+   },
+   "objective_vs_final_pct": 3.72
+  }
+ },
+ "notes": "No PSF-pass array: BP is support only. NP2 grid leaves 39 % of BP outside (coverage scan A_other_planes)."
+}

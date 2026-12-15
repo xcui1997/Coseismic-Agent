@@ -1,0 +1,95 @@
+{
+ "source": "b1_final_ff_20261207/coverage_scan/us6000r2xq.json",
+ "A_check": {
+  "fault_strike_deg": 10.6,
+  "fault_dip_deg": 55.3,
+  "coverage": {
+   "n_bp": 45,
+   "tolerance_km": 25.0,
+   "grid_along_km": [
+    -68,
+    68
+   ],
+   "grid_across_km": [
+    -6,
+    11
+   ],
+   "bp_along_p5_p95_km": [
+    -10,
+    157
+   ],
+   "beyond_end_km": 65,
+   "beyond_start_km": 0,
+   "frac_outside_footprint": 0.13,
+   "frac_outside_across": 0.04,
+   "across_exceed_p90_km": 0
+  },
+  "direction": {
+   "main_side": "strike_end",
+   "drift_deg": -3.6,
+   "near_half_deg": null,
+   "far_half_deg": -17.7,
+   "bend_deg": null,
+   "far_quarter_across_offset_km": 1,
+   "far_quarter_along_km": 154,
+   "chord_deg": 0.3,
+   "half_footprint_width_km": 8
+  },
+  "advice": {
+   "action": "extend_along",
+   "reason": "BP runs past the grid end along the same strike",
+   "end": "strike_end",
+   "extend_km": 69,
+   "extend_cells": 15,
+   "note": "Extend toward the BP only. Do not extend the opposite end or add down-dip rows without their own trigger. Dip stays at the FM value unless an independent tectonic surface is available (then test it as a labelled variant)."
+  }
+ },
+ "sensitivity_SA_power20": {
+  "fault_strike_deg": 10.6,
+  "fault_dip_deg": 55.3,
+  "coverage": {
+   "n_bp": 21,
+   "tolerance_km": 25.0,
+   "grid_along_km": [
+    -68,
+    68
+   ],
+   "grid_across_km": [
+    -6,
+    11
+   ],
+   "bp_along_p5_p95_km": [
+    -13,
+    1
+   ],
+   "beyond_end_km": 0,
+   "beyond_start_km": 0,
+   "frac_outside_footprint": 0.0,
+   "frac_outside_across": 0.0,
+   "across_exceed_p90_km": 0
+  },
+  "direction": {
+   "main_side": "strike_start",
+   "drift_deg": null,
+   "near_half_deg": null,
+   "far_half_deg": null,
+   "bend_deg": null,
+   "far_quarter_across_offset_km": 5,
+   "far_quarter_along_km": 10,
+   "chord_deg": 26.7,
+   "half_footprint_width_km": 8
+  },
+  "advice": {
+   "action": "none",
+   "reason": "BP inside the grid footprint"
+  }
+ },
+ "notes": [
+  "A = published ZR NP2 12/68 (pre-v0.5 FM, old green_tele), the A FF of the B1 joint builder; epicentre = A hypocentre cell (builder).",
+  "BP = builder set: bp-frames-guarded.csv, frames with t <= T_main 49.1 s (builder spatial window). SA = PSF pass but W40 not computable (no noise run) -> all SA frames used, as the builder does (not noise-filtered). AU (passes_W40) and NA (no noise run) are support only.",
+  "No bp-psf-guard-20261206.json for this event: PSF flags from the builder / bp-guards.json.",
+  "XL (43 cols) are SH-fixed patched-binary runs: guard_vs_A without objective (A is old binary); guard_vs_PB_* is the paired same-binary comparison with objective.",
+  "TC (T-candidate FM) and REF objectives: REF same binary/basis as A (objective comparable); TC uses a different FM -> objective not compared.",
+  "pP inside every BP window (W79): BP locations are spatial support; SA PSF pass is the only decision array."
+ ]
+}

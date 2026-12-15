@@ -1,0 +1,62 @@
+{
+ "schema": "b1_coverage.v1",
+ "event_id": "us6000tkt2",
+ "generated": "2026-12-15",
+ "checker": "ff_coverage_check.py (coverage_scan 2026-12-07)",
+ "A_scan": {
+  "A_key": null,
+  "epicentre": [
+   -8.3358,
+   121.3446
+  ],
+  "n_bp": 67,
+  "n_bp_psf": 0,
+  "check": {
+   "fault_strike_deg": 265.4,
+   "fault_dip_deg": 54.7,
+   "coverage": {
+    "n_bp": 67,
+    "tolerance_km": 25.0,
+    "grid_along_km": [
+     -93,
+     90
+    ],
+    "grid_across_km": [
+     -7,
+     10
+    ],
+    "bp_along_p5_p95_km": [
+     -10,
+     84
+    ],
+    "beyond_end_km": 0,
+    "beyond_start_km": 0,
+    "frac_outside_footprint": 0.21,
+    "frac_outside_across": 0.21,
+    "across_exceed_p90_km": 67
+   },
+   "direction": {
+    "main_side": "strike_end",
+    "drift_deg": 33.9,
+    "near_half_deg": null,
+    "far_half_deg": 28.8,
+    "bend_deg": null,
+    "far_quarter_across_offset_km": -7,
+    "far_quarter_along_km": 68,
+    "chord_deg": -5.9,
+    "half_footprint_width_km": 9
+   },
+   "advice": {
+    "action": "extend_along",
+    "reason": "BP runs past the grid end along the same strike",
+    "end": "strike_end",
+    "extend_km": 6,
+    "extend_cells": 1,
+    "note": "Extend toward the BP only. Do not extend the opposite end or add down-dip rows without their own trigger. Dip stays at the FM value unless an independent tectonic surface is available (then test it as a labelled variant)."
+   }
+  }
+ },
+ "extra": {
+  "note": "Scan advised extend_along 6 km at the strike end (across-strike scatter, support-grade BP); not run."
+ }
+}

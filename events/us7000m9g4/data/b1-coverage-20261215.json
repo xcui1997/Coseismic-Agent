@@ -1,0 +1,181 @@
+{
+ "schema": "b1_coverage.v1",
+ "event_id": "us7000m9g4",
+ "generated": "2026-12-15",
+ "source": "<project>/handoff/b1_final_ff_20261207/coverage_scan/us7000m9g4.json",
+ "checker": "ff_coverage_check (coverage scan 2026-12-07, checker in b1_final_ff_20261207/coverage_scan)",
+ "A": {
+  "check": {
+   "fault_strike_deg": 35.1,
+   "fault_dip_deg": 52.9,
+   "coverage": {
+    "n_bp": 15,
+    "tolerance_km": 25.0,
+    "grid_along_km": [
+     -61,
+     56
+    ],
+    "grid_across_km": [
+     -30,
+     28
+    ],
+    "bp_along_p5_p95_km": [
+     -12,
+     9
+    ],
+    "beyond_end_km": 0,
+    "beyond_start_km": 0,
+    "frac_outside_footprint": 0.0,
+    "frac_outside_across": 0.0,
+    "across_exceed_p90_km": 0
+   },
+   "direction": {
+    "main_side": "strike_start",
+    "drift_deg": null,
+    "near_half_deg": null,
+    "far_half_deg": null,
+    "bend_deg": null,
+    "far_quarter_across_offset_km": 13,
+    "far_quarter_along_km": 18,
+    "chord_deg": 35.1,
+    "half_footprint_width_km": 29
+   },
+   "advice": {
+    "action": "none",
+    "reason": "BP inside the grid footprint"
+   }
+  }
+ },
+ "candidates": {
+  "A_v05_NP2": {
+   "category": "A pair: other nodal plane 204/38 (v0.5)",
+   "grid": "15x15",
+   "check": {
+    "fault_strike_deg": 204.2,
+    "fault_dip_deg": 37.6,
+    "coverage": {
+     "n_bp": 15,
+     "tolerance_km": 25.0,
+     "grid_along_km": [
+      -61,
+      56
+     ],
+     "grid_across_km": [
+      -40,
+      37
+     ],
+     "bp_along_p5_p95_km": [
+      -10,
+      13
+     ],
+     "beyond_end_km": 0,
+     "beyond_start_km": 0,
+     "frac_outside_footprint": 0.0,
+     "frac_outside_across": 0.0,
+     "across_exceed_p90_km": 0
+    },
+    "direction": {
+     "main_side": "strike_end",
+     "drift_deg": null,
+     "near_half_deg": null,
+     "far_half_deg": null,
+     "bend_deg": null,
+     "far_quarter_across_offset_km": -9,
+     "far_quarter_along_km": 20,
+     "chord_deg": -24.2,
+     "half_footprint_width_km": 38
+    },
+    "advice": {
+     "action": "none",
+     "reason": "BP inside the grid footprint"
+    }
+   },
+   "guard_vs_A": {
+    "verdict": "different_plane",
+    "strike_difference_deg": 169.1,
+    "action": "compare as a plane choice, not as an extension",
+    "objective_comparable": true
+   }
+  },
+  "GCMT_E_patched": {
+   "category": "W47 GCMT re-gridded plane 18/58 (pre-v0.5, patched GF)",
+   "grid": "15x15",
+   "check": {
+    "fault_strike_deg": 17.8,
+    "fault_dip_deg": 57.8,
+    "coverage": {
+     "n_bp": 15,
+     "tolerance_km": 25.0,
+     "grid_along_km": [
+      -67,
+      61
+     ],
+     "grid_across_km": [
+      -23,
+      27
+     ],
+     "bp_along_p5_p95_km": [
+      -14,
+      11
+     ],
+     "beyond_end_km": 0,
+     "beyond_start_km": 0,
+     "frac_outside_footprint": 0.0,
+     "frac_outside_across": 0.0,
+     "across_exceed_p90_km": 0
+    },
+    "direction": {
+     "main_side": "strike_start",
+     "drift_deg": null,
+     "near_half_deg": null,
+     "far_half_deg": null,
+     "bend_deg": null,
+     "far_quarter_across_offset_km": 7,
+     "far_quarter_along_km": 21,
+     "chord_deg": 17.8,
+     "half_footprint_width_km": 25
+    },
+    "advice": {
+     "action": "none",
+     "reason": "BP inside the grid footprint"
+    }
+   },
+   "guard_vs_A": {
+    "n_new_cells": 39,
+    "frac_moment_in_new_cells": 0.079,
+    "new_cells_on_bp_path_frac": 0.23,
+    "new_moment_median_dist_to_bp_km": 40,
+    "bp_beyond_base_covered_frac": null,
+    "objective_change_pct": null,
+    "frac_bp_beyond_base": 0.0,
+    "verdict": "not_needed",
+    "action": "the BP was already inside the base grid; keep the base unless the fit gain is clear (> 1 %) and the new moment sits on the BP",
+    "objective_comparable": false
+   }
+  }
+ },
+ "other_planes": null,
+ "bp_source": {
+  "csv": "<project>/handoff/event_review_magnitude_20261203/32_us7000m9g4/public/data/bp-frames-guarded.csv",
+  "arrays": {
+   "AU": "psf",
+   "EU": "support",
+   "AK": "support",
+   "NA": "support (two-peaked)"
+  },
+  "t_window_s": [
+   0,
+   19.8
+  ],
+  "power_min": 0.2,
+  "noise": "passes_W40",
+  "builder": "<project>/handoff/event_review_magnitude_20261203/32_us7000m9g4/figure_sources/b1_results_20261207/build_b1_results.py"
+ },
+ "notes": [
+  "A = v0.5 FF rerun NP1 35/53 (exported ffv05-np1-model.txt, builder A); epicentre (23.8356, 121.5976) as in the builder.",
+  "BP = builder spatial(): bp-frames-guarded.csv, AU PSF pass, EU/AK/NA support; frames 0..T_main 19.8 s, power >= 20 % of 0-120 s max (noise_ratio), passes_W40 only.",
+  "pP-P 11.2 s: only windows centred <= 6.2 s are depth-phase clean (builder spatial_clean_windows); this scan uses the builder main window 0..T_main.",
+  "No grid-extension candidates exist; candidates are re-gridded / other-plane geometries. Pre-v0.5 runs use a different FM -> objective not compared; A_v05_NP2 is the same-run pair.",
+  "No bp-psf-guard-20261206.json: PSF flags from builder / bp-guards.json."
+ ]
+}

@@ -1,0 +1,417 @@
+{
+ "schema": "b1_final.v2",
+ "event_id": "us6000pi9w",
+ "generated": "2026-12-15",
+ "no_new_inversion_in_this_script": true,
+ "source_runs": [
+  "<project>/handoff/ff_rerun_v06_20261212/us6000pi9w/zr_v06/us6000pi9w/ff/runs_consumer_v2/NP2/B_seed-7",
+  "public/data/bp-frames-{eu,au,ak}.csv",
+  "public/data/ff-v06-summary.json",
+  "<project>/handoff/b_lit_redo_20261214/b1_tests/F1/35_us6000pi9w",
+  "<project>/handoff/b_lit_redo_20261214/b1_tests/F2/35_us6000pi9w",
+  "<project>/handoff/b_lit_redo_20261214/b1_tests/F3/35_us6000pi9w",
+  "<project>/handoff/b_lit_redo_20261214/b1_tests/F5/nondc_all_events.csv"
+ ],
+ "final_run": "A: ff_rerun_v06_20261212 NP2/B_seed-7 (FM v0.6 4/32, E-dip)",
+ "selection_rule": "gains are measured against the annealing seed noise (4 seeds); no stage-1 run beat it, so A's FF is kept as the B1 final",
+ "seed_noise": {
+  "objectives": {
+   "-7": 0.182899475,
+   "-3": 0.178654,
+   "-13": 0.181628168,
+   "-29": 0.175734177
+  },
+  "spread_pct": 4.08
+ },
+ "final": {
+  "T_main_s": 44.2,
+  "t95_s": 40.0,
+  "t50_s": 15.5,
+  "bp_end20_s": {
+   "AK": 25.0,
+   "AU": 42.0,
+   "EU": 31.0
+  },
+  "strike": 3.71102,
+  "Mw": 7.11,
+  "peak_slip_m": 1.96,
+  "objective": 0.182899475,
+  "objective_change_vs_A_pct": 0.0,
+  "grid": "21x11",
+  "strike_deg": 3.7,
+  "dip_deg": 31.9,
+  "max_vel_km_s": 3.125,
+  "t95_s_summary": 40.1,
+  "main_pulse_end_s_summary": 44.19,
+  "L80_km": 54.3,
+  "SH_cc": 0.38,
+  "P_cc": 0.86,
+  "bp_agreement": {
+   "psf_pass": {
+    "n": 61,
+    "frac_bp_on_ff_release": 1.0,
+    "bp_along_p10_p90_km": [
+     0,
+     34
+    ]
+   },
+   "all": {
+    "n": 82,
+    "frac_bp_on_ff_release": 1.0,
+    "bp_along_p10_p90_km": [
+     0,
+     34
+    ]
+   },
+   "ff_grid_along_km": [
+    -43,
+    40
+   ]
+  },
+  "coverage": {
+   "n_bp": 61,
+   "tolerance_km": 25.0,
+   "grid_along_km": [
+    -43,
+    40
+   ],
+   "grid_across_km": [
+    -13,
+    19
+   ],
+   "bp_along_p5_p95_km": [
+    0,
+    34
+   ],
+   "beyond_end_km": 0,
+   "beyond_start_km": 0,
+   "frac_outside_footprint": 0.03,
+   "frac_outside_across": 0.0,
+   "across_exceed_p90_km": 0
+  },
+  "advice": {
+   "action": "none",
+   "reason": "BP inside the grid footprint"
+  }
+ },
+ "other_plane_NP1": {
+  "objective": 0.186020225,
+  "R1_pct": 1.71,
+  "peak_slip_m": 2.67,
+  "t95_s": 40.3
+ },
+ "duration": {
+  "value_s": 40,
+  "range_s": [
+   37,
+   42
+  ],
+  "basis": "t95 across ties and seeds (F1, F3); onset cap 35 s ties (+0.66 %), 25 s +4.5 %, 15 s +19.1 % with worse held-out fit"
+ },
+ "peak_slip": {
+  "range_noise_level_m": [
+   1.57,
+   2.98
+  ],
+  "both_planes_m": [
+   1.57,
+   3.26
+  ],
+  "within_1pct_m": [
+   1.57,
+   1.96
+  ],
+  "parameterisation": "NP2 21x11 (3.9 x 3.4 km): smoothing x0.5 / x1 / x2 and half-cell 42x20; every run within the 4.1 % seed noise",
+  "note": "peak slip is grid- and smoothing-dependent; moment-weighted quantities are preferred for comparison"
+ },
+ "vr_scan": {
+  "misfit_curve": {
+   "2.0": {
+    "n_seeds": 1,
+    "mean": 0.179573,
+    "min": 0.179572701,
+    "max": 0.179572701,
+    "mean_vs_ctrl_mean_pct": -0.29
+   },
+   "2.5": {
+    "n_seeds": 1,
+    "mean": 0.181063,
+    "min": 0.181063026,
+    "max": 0.181063026,
+    "mean_vs_ctrl_mean_pct": 0.54
+   },
+   "3.125": {
+    "n_seeds": 3,
+    "mean": 0.180087,
+    "min": 0.175734177,
+    "max": 0.182899475,
+    "mean_vs_ctrl_mean_pct": 0.0
+   },
+   "4.0": {
+    "n_seeds": 1,
+    "mean": 0.182523,
+    "min": 0.182522923,
+    "max": 0.182522923,
+    "mean_vs_ctrl_mean_pct": 1.35
+   },
+   "5.0": {
+    "n_seeds": 1,
+    "mean": 0.180397,
+    "min": 0.180397019,
+    "max": 0.180397019,
+    "mean_vs_ctrl_mean_pct": 0.17
+   },
+   "6.0": {
+    "n_seeds": 1,
+    "mean": 0.182275,
+    "min": 0.182274908,
+    "max": 0.182274908,
+    "mean_vs_ctrl_mean_pct": 1.21
+   }
+  },
+  "front_speed_km_s": [
+   1.4,
+   2.0
+  ],
+  "finding": "Objective is flat within seed noise: scan points -1.82 to -0.21 % of ctrl vs a 4.1 % spread of three ctrl seeds (0.1757-0.1829); peak slip 1.8-2.7 m, t95 38-42 s at every cap; the inverted front speed stays 1.4-2.0 km/s even with a 6 km/s cap; N-side (BP direction) body nrmse improves by 0.013 at 6.0, inside noise."
+ },
+ "stage1_runs": {
+  "F1": {
+   "ctrl": {
+    "change": "base replay (seed -7)",
+    "objective": 0.182899475,
+    "vs_ctrl_pct": 0.0,
+    "Mw": 7.107,
+    "peak_slip_m": 1.96,
+    "t95_s": 40.1,
+    "L80_km": 54.3
+   },
+   "ctrl_seed-3": {
+    "change": "base, annealing seed -3 (noise floor)",
+    "objective": 0.178654,
+    "vs_ctrl_pct": -2.32,
+    "Mw": 7.107,
+    "peak_slip_m": 2.07,
+    "t95_s": 41.6,
+    "L80_km": 55.8
+   },
+   "ctrl_seed-13": {
+    "change": "base, annealing seed -13 (noise floor)",
+    "objective": 0.181628168,
+    "vs_ctrl_pct": -0.7,
+    "Mw": 7.106,
+    "peak_slip_m": 2.07,
+    "t95_s": 41.9,
+    "L80_km": 64.6
+   },
+   "HO_T15": {
+    "change": "held-out version: rupture-onset cap t_latest=15 s (A 180 s)",
+    "objective": 0.218765676,
+    "vs_ctrl_pct": 20.75,
+    "Mw": 7.104,
+    "peak_slip_m": 2.23,
+    "t95_s": 20.9,
+    "L80_km": 62.7
+   },
+   "HO_T25": {
+    "change": "held-out version: rupture-onset cap t_latest=25 s (A 180 s)",
+    "objective": 0.1918668,
+    "vs_ctrl_pct": 5.9,
+    "Mw": 7.104,
+    "peak_slip_m": 2.24,
+    "t95_s": 26.5,
+    "L80_km": 63.4
+   },
+   "HO_T35": {
+    "change": "held-out version: rupture-onset cap t_latest=35 s (A 180 s)",
+    "objective": 0.180465475,
+    "vs_ctrl_pct": -0.39,
+    "Mw": 7.106,
+    "peak_slip_m": 1.7,
+    "t95_s": 36.3,
+    "L80_km": 63.8
+   },
+   "HO_ctrl": {
+    "change": "held-out version: base",
+    "objective": 0.181178391,
+    "vs_ctrl_pct": -0.94,
+    "Mw": 7.107,
+    "peak_slip_m": 1.84,
+    "t95_s": 41.1,
+    "L80_km": 60.4
+   },
+   "T15": {
+    "change": "rupture-onset cap t_latest=15 s (A 180 s)",
+    "objective": 0.217806309,
+    "vs_ctrl_pct": 19.09,
+    "Mw": 7.104,
+    "peak_slip_m": 2.33,
+    "t95_s": 21.0,
+    "L80_km": 62.3
+   },
+   "T25": {
+    "change": "rupture-onset cap t_latest=25 s (A 180 s)",
+    "objective": 0.191156894,
+    "vs_ctrl_pct": 4.51,
+    "Mw": 7.104,
+    "peak_slip_m": 2.23,
+    "t95_s": 26.5,
+    "L80_km": 63.6
+   },
+   "T35": {
+    "change": "rupture-onset cap t_latest=35 s (A 180 s)",
+    "objective": 0.184101626,
+    "vs_ctrl_pct": 0.66,
+    "Mw": 7.105,
+    "peak_slip_m": 2.35,
+    "t95_s": 36.8,
+    "L80_km": 58.4
+   }
+  },
+  "F2": {
+   "NP2_ctrl": {
+    "change": "none (replay of base)",
+    "objective": 0.182899475,
+    "vs_ctrl_pct": 0.0,
+    "Mw": 7.107,
+    "peak_slip_m": 1.96,
+    "t95_s": 40.1,
+    "L80_km": 54.3
+   },
+   "NP2_refine": {
+    "change": "half-cell grid 42x20 cells 1.97x1.87 km",
+    "objective": 0.177103728,
+    "vs_ctrl_pct": -3.17,
+    "Mw": 7.107,
+    "peak_slip_m": 2.98,
+    "t95_s": 41.6,
+    "L80_km": 62.5
+   },
+   "NP2_sw0.5": {
+    "change": "slip-smoothness weight x0.5",
+    "objective": 0.176136941,
+    "vs_ctrl_pct": -3.7,
+    "Mw": 7.107,
+    "peak_slip_m": 2.78,
+    "t95_s": 41.5,
+    "L80_km": 58.6
+   },
+   "NP2_sw2": {
+    "change": "slip-smoothness weight x2",
+    "objective": 0.185690328,
+    "vs_ctrl_pct": 1.53,
+    "Mw": 7.106,
+    "peak_slip_m": 1.57,
+    "t95_s": 40.6,
+    "L80_km": 60.6
+   },
+   "NP1_ctrl": {
+    "change": "none (replay of base) [other plane / base NP1]",
+    "objective": 0.186020225,
+    "vs_ctrl_pct": 0.0,
+    "Mw": 7.106,
+    "peak_slip_m": 2.67,
+    "t95_s": 40.3,
+    "L80_km": 65.3
+   },
+   "NP1_sw0.5": {
+    "change": "slip-smoothness weight x0.5 [other plane / base NP1]",
+    "objective": 0.179608494,
+    "vs_ctrl_pct": -3.45,
+    "Mw": 7.107,
+    "peak_slip_m": 3.26,
+    "t95_s": 40.0,
+    "L80_km": 56.4
+   },
+   "NP1_sw2": {
+    "change": "slip-smoothness weight x2 [other plane / base NP1]",
+    "objective": 0.193099663,
+    "vs_ctrl_pct": 3.81,
+    "Mw": 7.106,
+    "peak_slip_m": 2.17,
+    "t95_s": 40.7,
+    "L80_km": 61.3
+   }
+  },
+  "F3": {
+   "V2.0": {
+    "change": "max_vel 2.0 / rupture_vel 1.6 km/s, seed -7",
+    "objective": 0.179572701,
+    "vs_ctrl_pct": -1.82,
+    "Mw": 7.107,
+    "peak_slip_m": 2.7,
+    "t95_s": 42.0,
+    "L80_km": 53.8
+   },
+   "V2.5": {
+    "change": "max_vel 2.5 / rupture_vel 2.0 km/s, seed -7",
+    "objective": 0.181063026,
+    "vs_ctrl_pct": -1.0,
+    "Mw": 7.106,
+    "peak_slip_m": 2.43,
+    "t95_s": 41.3,
+    "L80_km": 53.1
+   },
+   "ctrl_s29": {
+    "change": "max_vel 3.125 / rupture_vel 2.5 km/s, seed -29",
+    "objective": 0.175734177,
+    "vs_ctrl_pct": -3.92,
+    "Mw": 7.107,
+    "peak_slip_m": 1.89,
+    "t95_s": 41.2,
+    "L80_km": 60.5
+   },
+   "ctrl_s13": {
+    "change": "max_vel 3.125 / rupture_vel 2.5 km/s, seed -13",
+    "objective": 0.181628168,
+    "vs_ctrl_pct": -0.7,
+    "Mw": 7.106,
+    "peak_slip_m": 2.07,
+    "t95_s": 41.9,
+    "L80_km": 64.6
+   },
+   "ctrl": {
+    "change": "max_vel 3.125 / rupture_vel 2.5 km/s, seed -7 (base recipe)",
+    "objective": 0.182899475,
+    "vs_ctrl_pct": 0.0,
+    "Mw": 7.107,
+    "peak_slip_m": 1.96,
+    "t95_s": 40.1,
+    "L80_km": 54.3
+   },
+   "V4.0": {
+    "change": "max_vel 4.0 / rupture_vel 3.2 km/s, seed -7",
+    "objective": 0.182522923,
+    "vs_ctrl_pct": -0.21,
+    "Mw": 7.106,
+    "peak_slip_m": 2.25,
+    "t95_s": 40.3,
+    "L80_km": 61.7
+   },
+   "V5.0": {
+    "change": "max_vel 5.0 / rupture_vel 4.0 km/s, seed -7",
+    "objective": 0.180397019,
+    "vs_ctrl_pct": -1.37,
+    "Mw": 7.107,
+    "peak_slip_m": 1.82,
+    "t95_s": 40.1,
+    "L80_km": 66.5
+   },
+   "V6.0": {
+    "change": "max_vel 6.0 / rupture_vel 4.8 km/s, seed -7",
+    "objective": 0.182274908,
+    "vs_ctrl_pct": -0.34,
+    "Mw": 7.106,
+    "peak_slip_m": 2.16,
+    "t95_s": 38.1,
+    "L80_km": 65.4
+   }
+  }
+ },
+ "fm_nondc": {
+  "NDC_pct": 3.2,
+  "eps": 0.0159,
+  "profile": "v06_shallow",
+  "class_": "below the GCMT-artefact mean 17.2% (Rosler et al. 2024 size-only test)"
+ }
+}

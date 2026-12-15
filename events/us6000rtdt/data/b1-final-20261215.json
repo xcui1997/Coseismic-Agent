@@ -1,0 +1,185 @@
+{
+ "schema": "b1_final.v2",
+ "event_id": "us6000rtdt",
+ "generated": "2026-12-15",
+ "no_new_inversion_in_this_script": true,
+ "source_runs": [
+  "<project>/handoff/codex_event_campaign_20261205/runs/us6000rtdt_claude/zr_20261205/us6000rtdt/ff/runs_consumer_v2/NP2/B_seed-7",
+  "public/data/bp-frames-guarded.csv",
+  "public/data/b1-joint-20261207.json",
+  "public/data/b1-results-20261207.json",
+  "b_lit_redo_20261214/b1_tests/F5/nondc_all_events.csv"
+ ],
+ "final_run": "A: zr_20261205 NP2/B_seed-7 (= page ffzr-np2-b-model.txt)",
+ "selection_rule": "no stage-1 run beat the annealing seed noise; A's FF is kept as the B1 final (runs within the seed noise of the lowest objective tie; better BP coverage decides)",
+ "final": {
+  "T_main_s": 27.7,
+  "t95_s": 50.5,
+  "t50_s": 10.2,
+  "bp_end20_s": {
+   "AU": 27.3,
+   "EU": 27.4,
+   "NA": 26.8
+  },
+  "strike": 196.375443,
+  "Mw": 7.51,
+  "peak_slip_m": 3.13,
+  "objective": 0.168458313,
+  "objective_change_vs_A_pct": 0.0,
+  "grid": "15x15 cells of 8.67x7.15 km",
+  "strike_deg": 196.4,
+  "dip_deg": 23.5,
+  "max_vel_km_s": 3.125,
+  "L80_km": 41.0,
+  "centroid_depth_km": 39.6,
+  "main_pulse_end_s_page": 27.8,
+  "t95_s_page": 50.5,
+  "bp_agreement": {
+   "psf_pass": {
+    "n": 45,
+    "frac_bp_on_ff_release": 1.0,
+    "bp_along_p10_p90_km": [
+     -33,
+     25
+    ]
+   },
+   "all": {
+    "n": 66,
+    "frac_bp_on_ff_release": 1.0,
+    "bp_along_p10_p90_km": [
+     -24,
+     24
+    ]
+   },
+   "ff_grid_along_km": [
+    -68,
+    62
+   ]
+  },
+  "coverage": {
+   "n_bp": 45,
+   "tolerance_km": 25.0,
+   "grid_along_km": [
+    -68,
+    62
+   ],
+   "grid_across_km": [
+    -51,
+    47
+   ],
+   "bp_along_p5_p95_km": [
+    -39,
+    26
+   ],
+   "beyond_end_km": 0,
+   "beyond_start_km": 0,
+   "frac_outside_footprint": 0.0,
+   "frac_outside_across": 0.0,
+   "across_exceed_p90_km": 0
+  },
+  "advice": {
+   "action": "none",
+   "reason": "BP inside the grid footprint"
+  }
+ },
+ "A_NP2": {
+  "objective": 0.168458313,
+  "note": "identical to the final run"
+ },
+ "comparison_runs": {
+  "NP1": {
+   "objective": 0.169365048,
+   "t95_s": 52.3,
+   "peak_slip_m": 3.52,
+   "Mw": 7.506
+  },
+  "NP2": {
+   "objective": 0.168458313,
+   "t95_s": 50.5,
+   "peak_slip_m": 3.13,
+   "Mw": 7.505
+  },
+  "NP1_v6": {
+   "objective": 0.165867716,
+   "t95_s": 51.0,
+   "peak_slip_m": 3.14,
+   "Mw": 7.506
+  },
+  "NP2_v6": {
+   "objective": 0.165259153,
+   "t95_s": 50.7,
+   "peak_slip_m": 3.07,
+   "Mw": 7.506
+  },
+  "T_shallow": {
+   "objective": 0.165935308,
+   "t95_s": 57.0,
+   "peak_slip_m": 3.3,
+   "Mw": 7.568
+  },
+  "T_steep": {
+   "objective": 0.160610363,
+   "t95_s": 57.0,
+   "peak_slip_m": 3.78,
+   "Mw": 7.568
+  },
+  "P_NP1_B_seed-7": {
+   "objective": 0.176077724,
+   "t95_s": 49.3,
+   "peak_slip_m": 3.45,
+   "Mw": 7.506
+  },
+  "P_NP2_B_seed-7": {
+   "objective": 0.176130489,
+   "t95_s": 46.3,
+   "peak_slip_m": 3.23,
+   "Mw": 7.506
+  },
+  "P_NP1_B_sw0.05_seed-7": {
+   "objective": 0.172225475,
+   "t95_s": 50.9,
+   "peak_slip_m": 4.21,
+   "Mw": 7.507
+  },
+  "P_NP2_B_sw0.05_seed-7": {
+   "objective": 0.169491142,
+   "t95_s": 48.3,
+   "peak_slip_m": 3.99,
+   "Mw": 7.506
+  },
+  "LG2_NP2_B_seed-7": {
+   "objective": 0.172514051,
+   "t95_s": 54.1,
+   "peak_slip_m": 3.11,
+   "Mw": 7.507
+  },
+  "REF_NP1_B_seed-7": {
+   "objective": 0.171180889,
+   "t95_s": 27.8,
+   "peak_slip_m": 3.19,
+   "Mw": 7.508
+  },
+  "REF_NP2_B_seed-7": {
+   "objective": 0.17661348,
+   "t95_s": 28.9,
+   "peak_slip_m": 3.09,
+   "Mw": 7.508
+  }
+ },
+ "joint_duration_s": 27.8,
+ "joint_range_s": [
+  27.8,
+  50.5
+ ],
+ "bp_end_ignoring_cutoff_support_only_s": {
+  "EU": 35.5,
+  "AU": 43.2,
+  "NA": 65.9
+ },
+ "fm_nondc": {
+  "NDC_pct": 7.3,
+  "eps": -0.0365,
+  "profile": "v05_standard",
+  "class_": "below the GCMT-artefact mean 17.2% (Rosler et al. 2024 size-only test)"
+ }
+}

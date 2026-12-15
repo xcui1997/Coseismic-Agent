@@ -1,12 +1,13 @@
 {
  "schema": "b2_values.v1",
  "event_id": "us6000kd0n",
- "generated": "2026-12-14",
+ "generated": "2026-12-15",
  "no_new_inversion": true,
  "source_files": [
   "public/data/wphase-v06-mechanism.json",
   "public/data/b1-results-20261207.json",
   "public/data/b1-joint-20261207.json",
+  "public/data/b1-final-20261215.json",
   "<project>/handoff/b_lit_redo_20261214/events/12_us6000kd0n/lit.json"
  ],
  "published_basis": "lit.json blit.v1: roger2026 tier-1 Paper2Skill package, naeini2026 tier-2 full text (PDF pages); robert2025 abstract-level; usgs_ffm agency product as summarised on the page",
@@ -29,8 +30,8 @@
  },
  "counts": {
   "agree": 3,
-  "partial": 4,
-  "differ": 2,
+  "partial": 5,
+  "differ": 1,
   "na": 1
  },
  "rows": [
@@ -214,12 +215,17 @@
    "key": "duration",
    "quantity": "Duration",
    "unit": "s",
-   "compare": "differ",
+   "compare": "partial",
    "ours": {
-    "value": 61.9,
-    "lo": 60.7,
-    "hi": 70.2,
-    "source": "B1 BP+FF joint"
+    "value": 55.0,
+    "lo": 43,
+    "hi": 56,
+    "source": "B1 final t95 range at the seed-noise floor (F1)",
+    "previous_joint": {
+     "value": 61.9,
+     "lo": 60.7,
+     "hi": 70.2
+    }
    },
    "published": [
     {
@@ -235,7 +241,7 @@
      "page": null
     }
    ],
-   "note": "our BP power ends by 30-41 s; our FF t95 61-63 s"
+   "note": "USGS 44 s inside our 43-56 s; Naeini 35 s needs a >1.7 % worse fit; our BP power ends by 30-42 s"
   },
   {
    "key": "rupture_speed",

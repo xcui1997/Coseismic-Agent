@@ -1,0 +1,291 @@
+{
+ "schema": "b1_lessons.v1",
+ "event": "10_us60007idc",
+ "generated": "2026-12-15",
+ "sources": [
+  "<project>/handoff/b_lit_redo_20261214/b1_tests/F1/10_us60007idc/RESULT.json",
+  "<project>/handoff/b_lit_redo_20261214/b1_tests/F2/10_us60007idc/RESULT.json",
+  "<project>/handoff/b_lit_redo_20261214/b1_tests/F3/10_us60007idc/RESULT.json",
+  "<project>/handoff/b_lit_redo_20261214/b1_tests/F4/10_us60007idc/RESULT.json",
+  "<project>/handoff/b_lit_redo_20261214/b1_tests/F7/10_us60007idc/RESULT.json",
+  "<project>/handoff/b_lit_redo_20261214/b1_tests/F5/nondc_all_events.csv"
+ ],
+ "F1": {
+  "refs": [
+   "calais2025 p.9",
+   "tadapansawut2021 p.3"
+  ],
+  "finding": "No late re-activation in any control seed: rate after T_main is 2-7.5 % of M0, no post-gap peak >= 20 % of peak, main release 20-45 s; capping onset at 55 s (before the published surge) gives -0.08 % objective and 35 s gives +1.37 %, both inside or within 0.8 % of the 2.4 % seed spread (0.20024-0.20497); held-out residual energy 0.597 (ctrl) vs 0.602/0.598/0.577 (T35/T55/T80).",
+  "decision": "recorded",
+  "runs": {
+   "ctrl": {
+    "vs_ctrl_pct": 0.0,
+    "peak_slip_m": 7.82,
+    "t95_s": 51.7,
+    "main_pulse_end_s": 55.49,
+    "L80_km": 97.1
+   },
+   "ctrl_seed-3": {
+    "vs_ctrl_pct": -1.77,
+    "peak_slip_m": 8.01,
+    "t95_s": 51.3,
+    "main_pulse_end_s": 51.99,
+    "L80_km": 107.9
+   },
+   "ctrl_seed-13": {
+    "vs_ctrl_pct": 0.55,
+    "peak_slip_m": 6.95,
+    "t95_s": 53.9,
+    "main_pulse_end_s": 48.300000000000004,
+    "L80_km": 101.1
+   },
+   "HO_T35": {
+    "vs_ctrl_pct": 1.7,
+    "peak_slip_m": 8.47,
+    "t95_s": 41.6,
+    "main_pulse_end_s": 44.32,
+    "L80_km": 81.0
+   },
+   "HO_T55": {
+    "vs_ctrl_pct": -0.23,
+    "peak_slip_m": 7.38,
+    "t95_s": 46.0,
+    "main_pulse_end_s": 47.24,
+    "L80_km": 94.5
+   },
+   "HO_T80": {
+    "vs_ctrl_pct": 0.15,
+    "peak_slip_m": 8.63,
+    "t95_s": 62.3,
+    "main_pulse_end_s": 54.370000000000005,
+    "L80_km": 99.1
+   },
+   "HO_ctrl": {
+    "vs_ctrl_pct": 2.51,
+    "peak_slip_m": 8.01,
+    "t95_s": 47.9,
+    "main_pulse_end_s": 49.68,
+    "L80_km": 95.4
+   },
+   "T35": {
+    "vs_ctrl_pct": 1.37,
+    "peak_slip_m": 8.62,
+    "t95_s": 42.0,
+    "main_pulse_end_s": 44.86,
+    "L80_km": 88.6
+   },
+   "T55": {
+    "vs_ctrl_pct": -0.08,
+    "peak_slip_m": 8.59,
+    "t95_s": 44.3,
+    "main_pulse_end_s": 47.11,
+    "L80_km": 88.6
+   },
+   "T80": {
+    "vs_ctrl_pct": 1.05,
+    "peak_slip_m": 8.68,
+    "t95_s": 62.8,
+    "main_pulse_end_s": 65.69,
+    "L80_km": 98.7
+   }
+  }
+ },
+ "F2": {
+  "refs": [
+   "tadapansawut2021 p.3",
+   "calais2025 p.8",
+   "ye2022 p.8 (event 02: report peak slip as a range over smoothing weights)",
+   "mangiagalli2026 p.11 (event 31: peak slip changes ~40% with grid halving)"
+  ],
+  "finding": "NP1 (77/84, 33x7): within 1% of the ctrl misfit the peak slip is 7.3-7.8 m (sw2, ctrl); sw0.5 (-1.8%) gives 11.5 m, and the half-cell 66x14 grid (-1.8%) gives 8.2 m with a longer L80 (125 vs 97 km) and t95 63 s; the parameterisation range is 7.3-11.5 m; NP2 gives 3.9-6.0 m.",
+  "decision": "recorded",
+  "peak_within_1pct": [
+   7.26,
+   7.82
+  ],
+  "peak_param_range": [
+   7.26,
+   11.47
+  ],
+  "peak_both_planes": [
+   3.92,
+   11.47
+  ],
+  "runs": {
+   "NP1_ctrl": {
+    "vs_ctrl_pct": 0.0,
+    "peak_slip_m": 7.82,
+    "t95_s": 51.7,
+    "main_pulse_end_s": 55.49,
+    "L80_km": 97.1
+   },
+   "NP1_refine": {
+    "vs_ctrl_pct": 1.47,
+    "peak_slip_m": 8.21,
+    "t95_s": 63.2,
+    "main_pulse_end_s": 64.96000000000001,
+    "L80_km": 125.4
+   },
+   "NP1_sw0.5": {
+    "vs_ctrl_pct": -1.21,
+    "peak_slip_m": 11.47,
+    "t95_s": 53.8,
+    "main_pulse_end_s": 63.59,
+    "L80_km": 99.3
+   },
+   "NP1_sw2": {
+    "vs_ctrl_pct": 1.01,
+    "peak_slip_m": 7.26,
+    "t95_s": 55.0,
+    "main_pulse_end_s": 57.71,
+    "L80_km": 101.7
+   },
+   "NP2_ctrl": {
+    "vs_ctrl_pct": 0.0,
+    "peak_slip_m": 4.15,
+    "t95_s": 50.1,
+    "main_pulse_end_s": 57.01,
+    "L80_km": 143.6
+   },
+   "NP2_sw0.5": {
+    "vs_ctrl_pct": -0.12,
+    "peak_slip_m": 6.01,
+    "t95_s": 53.3,
+    "main_pulse_end_s": 54.34,
+    "L80_km": 120.7
+   },
+   "NP2_sw2": {
+    "vs_ctrl_pct": 1.61,
+    "peak_slip_m": 3.92,
+    "t95_s": 52.4,
+    "main_pulse_end_s": 53.46,
+    "L80_km": 125.9
+   }
+  }
+ },
+ "F3": {
+  "refs": [
+   "tadapansawut2021 p.3 (460 km fault, Vr max 6 km/s needed)",
+   "calais2025 p.9 (35-55 s gap then surge)"
+  ],
+  "finding": "On the 169 km A grid the objective is lowest at Vmax 4.0 (3-seed mean 0.20231, -1.07 % vs ctrl 3-seed mean 0.20449; seed spread 0.08 %); 2.0 is +1.2 % (3 seeds) and 5.0/6.0 are +0.9/+1.4 % vs the ctrl mean (single seed), so this grid prefers 3-4 km/s, not supershear; at 4.0 one seed puts 8 % of moment on the strike-start (E) column, and L80 grows 97 -> 100-138 km.",
+  "decision": "recorded",
+  "seed_noise_ctrl_pct": 0.55,
+  "misfit_curve": {
+   "2.0": {
+    "n_seeds": 3,
+    "mean": 0.20701,
+    "min": 0.206463978,
+    "max": 0.207655609,
+    "mean_vs_ctrl_mean_pct": 1.23
+   },
+   "2.5": {
+    "n_seeds": 1,
+    "mean": 0.204151,
+    "min": 0.204151005,
+    "max": 0.204151005,
+    "mean_vs_ctrl_mean_pct": -0.17
+   },
+   "3.125": {
+    "n_seeds": 3,
+    "mean": 0.204492,
+    "min": 0.203848541,
+    "max": 0.204973429,
+    "mean_vs_ctrl_mean_pct": 0.0
+   },
+   "4.0": {
+    "n_seeds": 3,
+    "mean": 0.20231,
+    "min": 0.202251837,
+    "max": 0.202406272,
+    "mean_vs_ctrl_mean_pct": -1.07
+   },
+   "5.0": {
+    "n_seeds": 1,
+    "mean": 0.206375,
+    "min": 0.206375048,
+    "max": 0.206375048,
+    "mean_vs_ctrl_mean_pct": 0.92
+   },
+   "6.0": {
+    "n_seeds": 1,
+    "mean": 0.207433,
+    "min": 0.207432628,
+    "max": 0.207432628,
+    "mean_vs_ctrl_mean_pct": 1.44
+   }
+  }
+ },
+ "F4": {
+  "refs": [
+   "tadapansawut2021 p.3 (long grid, free Vr up to 6 km/s when aftershocks extend beyond the grid)",
+   "calais2025 p.9 (late re-activation after the first gap)"
+  ],
+  "finding": "A straight 353-km grid on the aftershock trend (80 deg, -250..+105 km) lowers the objective by 1.8/2.5/2.7% at max_vel 3.125/4.5/6.0 (tied within 1%, so speed is unresolved); the 255-km grid (-150..+105) does not (+0.4/-0.4%); with min_vel 2.0 the long grid still gains 1.9% over its own control; Mw 7.73, peak slip 5.4-7.8 m (A 7.8 m), L80 179-194 km (A 97 km), main pulse end 71 s (A 55 s), and a 60-75 s moment pulse 120-150 km W appears only on the long grid.",
+  "decision": "adopted (after stage-2 seeds)"
+ },
+ "F7": {
+  "refs": [
+   "calais2025 p.7"
+  ],
+  "finding": "Shifts of +20.4/+40.9 km ENE give -0.69/-0.62 % (inside the 2.4 % seed spread), while -20.4/-40.9 km WSW give +1.40/+3.29 % (the 41 km W shift is 2.7 % above the worst seed); the slip centroid stays 30-40 km W of the catalogue epicentre except for the +41 km run (-12.7 km).",
+  "decision": "recorded",
+  "runs": {
+   "ctrl": {
+    "vs_ctrl_pct": 0.0,
+    "peak_slip_m": 7.82,
+    "t95_s": 51.7,
+    "main_pulse_end_s": 55.49,
+    "L80_km": 97.1
+   },
+   "ctrl_seed-3": {
+    "vs_ctrl_pct": -1.77,
+    "peak_slip_m": 8.01,
+    "t95_s": 51.3,
+    "main_pulse_end_s": 51.99,
+    "L80_km": 107.9
+   },
+   "ctrl_seed-13": {
+    "vs_ctrl_pct": 0.55,
+    "peak_slip_m": 6.95,
+    "t95_s": 53.9,
+    "main_pulse_end_s": 48.300000000000004,
+    "L80_km": 101.1
+   },
+   "H+20": {
+    "vs_ctrl_pct": -0.69,
+    "peak_slip_m": 7.85,
+    "t95_s": 70.5,
+    "main_pulse_end_s": 54.72,
+    "L80_km": 103.9
+   },
+   "H+40": {
+    "vs_ctrl_pct": -0.62,
+    "peak_slip_m": 8.31,
+    "t95_s": 80.8,
+    "main_pulse_end_s": 47.050000000000004,
+    "L80_km": 101.1
+   },
+   "H-20": {
+    "vs_ctrl_pct": 1.4,
+    "peak_slip_m": 8.06,
+    "t95_s": 59.8,
+    "main_pulse_end_s": 48.620000000000005,
+    "L80_km": 116.6
+   },
+   "H-40": {
+    "vs_ctrl_pct": 3.29,
+    "peak_slip_m": 8.71,
+    "t95_s": 63.0,
+    "main_pulse_end_s": 66.68,
+    "L80_km": 108.1
+   }
+  }
+ },
+ "nondc": {
+  "eps_signed": 0.0916,
+  "NDC_pct": 18.3,
+  "class_": "within 1 sigma of artefact (17.2-40.8%)",
+  "lesson": "rosler2024 p.8"
+ }
+}

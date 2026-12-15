@@ -1,0 +1,88 @@
+{
+ "source": "b1_final_ff_20261207/coverage_scan/us6000f53e.json",
+ "A_check": {
+  "fault_strike_deg": 7.4,
+  "fault_dip_deg": 32.6,
+  "coverage": {
+   "n_bp": 90,
+   "tolerance_km": 25.0,
+   "grid_along_km": [
+    -105,
+    99
+   ],
+   "grid_across_km": [
+    -31,
+    40
+   ],
+   "bp_along_p5_p95_km": [
+    -180,
+    62
+   ],
+   "beyond_end_km": 0,
+   "beyond_start_km": 50,
+   "frac_outside_footprint": 0.88,
+   "frac_outside_across": 0.83,
+   "across_exceed_p90_km": 41
+  },
+  "direction": {
+   "main_side": "strike_start",
+   "drift_deg": -11.4,
+   "near_half_deg": 6.2,
+   "far_half_deg": -6.3,
+   "bend_deg": -12.6,
+   "far_quarter_across_offset_km": 70,
+   "far_quarter_along_km": 152,
+   "chord_deg": 24.7,
+   "half_footprint_width_km": 35
+  },
+  "advice": {
+   "action": "rotate",
+   "reason": "BP path runs +24.7 deg off the fault strike (far-end offset +70 km at 152 km)",
+   "new_strike_deg": 342.7,
+   "test_strikes_deg": [
+    355.1,
+    342.7,
+    330.4
+   ],
+   "end": "strike_start",
+   "extend_km": 59,
+   "extend_cells": 7,
+   "note": "Extend toward the BP only. Do not extend the opposite end or add down-dip rows without their own trigger. Dip stays at the FM value unless an independent tectonic surface is available (then test it as a labelled variant)."
+  }
+ },
+ "geometry_reruns": {
+  "S330_x7": {
+   "objective": 0.206623837,
+   "change_pct": 8.57,
+   "verdict": "right_direction_but_fit_worse",
+   "bp_beyond_base_covered_frac": 0.62,
+   "frac_bp_outside": 0.3
+  },
+  "S343_x7": {
+   "objective": 0.197766423,
+   "change_pct": 3.91,
+   "verdict": "wrong_direction",
+   "bp_beyond_base_covered_frac": 0.39,
+   "frac_bp_outside": 0.53
+  },
+  "S355_x7": {
+   "objective": 0.185857967,
+   "change_pct": -2.34,
+   "verdict": "wrong_direction",
+   "bp_beyond_base_covered_frac": 0.25,
+   "frac_bp_outside": 0.67
+  },
+  "ctrl": {
+   "objective": 0.190320313,
+   "change_pct": null,
+   "verdict": null,
+   "bp_beyond_base_covered_frac": null,
+   "frac_bp_outside": 0.88
+  }
+ },
+ "notes": [
+  "A = v0.5 NP2 21x11 run (build_b1_joint.py). v05_ctrl_np2, V05_*_v6 and the pre-v0.5 base_* runs are bases, not grid candidates.",
+  "Pre-v0.5 candidates are on a different FM (NP2 strike 13 vs 7.4); guard vs A is approximate, guard vs own base is the cleaner test.",
+  "SA BP clock is approximate (M8.1 sequence; G8 contamination); single array."
+ ]
+}

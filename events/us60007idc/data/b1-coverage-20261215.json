@@ -1,0 +1,54 @@
+{
+ "source": "b1_final_ff_20261207/coverage_scan/us60007idc.json",
+ "A_check": {
+  "fault_strike_deg": 77.4,
+  "fault_dip_deg": 84.2,
+  "coverage": {
+   "n_bp": 41,
+   "tolerance_km": 25.0,
+   "grid_along_km": [
+    -86,
+    83
+   ],
+   "grid_across_km": [
+    -1,
+    2
+   ],
+   "bp_along_p5_p95_km": [
+    -71,
+    -26
+   ],
+   "beyond_end_km": 0,
+   "beyond_start_km": 0,
+   "frac_outside_footprint": 0.1,
+   "frac_outside_across": 0.1,
+   "across_exceed_p90_km": 0
+  },
+  "direction": {
+   "main_side": "strike_start",
+   "drift_deg": -8.6,
+   "near_half_deg": null,
+   "far_half_deg": 26.1,
+   "bend_deg": null,
+   "far_quarter_across_offset_km": -12,
+   "far_quarter_along_km": 68,
+   "chord_deg": -10.1,
+   "half_footprint_width_km": 2
+  },
+  "advice": {
+   "action": "none",
+   "reason": "BP inside the grid footprint"
+  }
+ },
+ "F4_aftershock_coverage": {
+  "A": 0.26,
+  "XL150": 0.38,
+  "XL250": 0.74
+ },
+ "F4_bp_coverage_all_runs": 0.9,
+ "notes": [
+  "A = v0.5 FF NP1 77.4/84 (ffv05-np1-model.txt; builder PRIM). v6 and C variants keep the A grid (skipped).",
+  "Pre-v0.5 NP1 is 257/78: the same steep trace with strike flipped by ~180 deg; guard(A, cand) returns different_plane on strike alone, so guard_vs_A_strike_flipped repeats it with A strike +180 (positions unchanged).",
+  "LG1 runs: NNXS split (29+28 columns) of the 57x7 longer grid; both segments concatenated. The pre-NNXS-fix zr_longgrid_np1 runs are superseded and not scanned."
+ ]
+}

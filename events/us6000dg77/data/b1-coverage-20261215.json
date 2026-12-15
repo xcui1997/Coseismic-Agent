@@ -1,0 +1,200 @@
+{
+ "schema": "b1_coverage.v1",
+ "event_id": "us6000dg77",
+ "generated": "2026-12-15",
+ "module": "ff_coverage_check.py (v2, tol 25 km)",
+ "scan_A_check": {
+  "name": "V5_np1",
+  "grid": {
+   "nx": 31,
+   "ny": 7,
+   "dx": 4.95,
+   "dy": 4.24,
+   "nseg": 1,
+   "strike": 90.9,
+   "dip": 57.6,
+   "n_cells": 217,
+   "length_km": 153.5,
+   "width_km": 29.7
+  },
+  "objective": null,
+  "check": {
+   "fault_strike_deg": 90.9,
+   "fault_dip_deg": 57.6,
+   "coverage": {
+    "n_bp": 231,
+    "tolerance_km": 25.0,
+    "grid_along_km": [
+     -78,
+     75
+    ],
+    "grid_across_km": [
+     -6,
+     9
+    ],
+    "bp_along_p5_p95_km": [
+     -31,
+     40
+    ],
+    "beyond_end_km": 0,
+    "beyond_start_km": 0,
+    "frac_outside_footprint": 0.09,
+    "frac_outside_across": 0.09,
+    "across_exceed_p90_km": 0
+   },
+   "direction": {
+    "main_side": "strike_end",
+    "drift_deg": -31.7,
+    "near_half_deg": null,
+    "far_half_deg": -30.4,
+    "bend_deg": null,
+    "far_quarter_across_offset_km": -23,
+    "far_quarter_along_km": 31,
+    "chord_deg": -36.2,
+    "half_footprint_width_km": 8
+   },
+   "advice": {
+    "action": "none",
+    "reason": "BP inside the grid footprint"
+   }
+  }
+ },
+ "scan_A_other_planes": {
+  "V5_np2": {
+   "grid": {
+    "nx": 27,
+    "ny": 9,
+    "dx": 5.69,
+    "dy": 4.09,
+    "nseg": 1,
+    "strike": 275.9,
+    "dip": 32.5,
+    "n_cells": 243,
+    "length_km": 153.6,
+    "width_km": 36.8
+   },
+   "objective": null,
+   "check": {
+    "fault_strike_deg": 275.9,
+    "fault_dip_deg": 32.5,
+    "coverage": {
+     "n_bp": 231,
+     "tolerance_km": 25.0,
+     "grid_along_km": [
+      -79,
+      75
+     ],
+     "grid_across_km": [
+      -13,
+      18
+     ],
+     "bp_along_p5_p95_km": [
+      -37,
+      32
+     ],
+     "beyond_end_km": 0,
+     "beyond_start_km": 0,
+     "frac_outside_footprint": 0.04,
+     "frac_outside_across": 0.04,
+     "across_exceed_p90_km": 0
+    },
+    "direction": {
+     "main_side": "strike_start",
+     "drift_deg": 33.2,
+     "near_half_deg": null,
+     "far_half_deg": 29.1,
+     "bend_deg": null,
+     "far_quarter_across_offset_km": 25,
+     "far_quarter_along_km": 33,
+     "chord_deg": 37.6,
+     "half_footprint_width_km": 16
+    },
+    "advice": {
+     "action": "none",
+     "reason": "BP inside the grid footprint"
+    }
+   }
+  }
+ },
+ "final_check": {
+  "fault_strike_deg": 90.9,
+  "fault_dip_deg": 57.6,
+  "coverage": {
+   "n_bp": 231,
+   "tolerance_km": 25.0,
+   "grid_along_km": [
+    -78,
+    75
+   ],
+   "grid_across_km": [
+    -6,
+    9
+   ],
+   "bp_along_p5_p95_km": [
+    -31,
+    40
+   ],
+   "beyond_end_km": 0,
+   "beyond_start_km": 0,
+   "frac_outside_footprint": 0.09,
+   "frac_outside_across": 0.09,
+   "across_exceed_p90_km": 0
+  },
+  "direction": {
+   "main_side": "strike_end",
+   "drift_deg": -31.7,
+   "near_half_deg": null,
+   "far_half_deg": -30.4,
+   "bend_deg": null,
+   "far_quarter_across_offset_km": -23,
+   "far_quarter_along_km": 31,
+   "chord_deg": -36.2,
+   "half_footprint_width_km": 8
+  },
+  "advice": {
+   "action": "none",
+   "reason": "BP inside the grid footprint"
+  }
+ },
+ "final_other_plane_check": {
+  "fault_strike_deg": 275.9,
+  "fault_dip_deg": 32.5,
+  "coverage": {
+   "n_bp": 231,
+   "tolerance_km": 25.0,
+   "grid_along_km": [
+    -79,
+    75
+   ],
+   "grid_across_km": [
+    -13,
+    18
+   ],
+   "bp_along_p5_p95_km": [
+    -37,
+    32
+   ],
+   "beyond_end_km": 0,
+   "beyond_start_km": 0,
+   "frac_outside_footprint": 0.04,
+   "frac_outside_across": 0.04,
+   "across_exceed_p90_km": 0
+  },
+  "direction": {
+   "main_side": "strike_start",
+   "drift_deg": 33.2,
+   "near_half_deg": null,
+   "far_half_deg": 29.1,
+   "bend_deg": null,
+   "far_quarter_across_offset_km": 25,
+   "far_quarter_along_km": 33,
+   "chord_deg": 37.6,
+   "half_footprint_width_km": 16
+  },
+  "advice": {
+   "action": "none",
+   "reason": "BP inside the grid footprint"
+  }
+ },
+ "note": "BP has no PSF-passing array: check() falls back to all active NA/AK frames (support grade only)."
+}

@@ -1,17 +1,17 @@
 {
  "schema": "b2_values.v1",
  "event_id": "us7000pn9s",
- "generated": "2026-12-14",
+ "generated": "2026-12-15",
  "no_new_inversion": true,
  "source_files": [
   "public/data/b1-results-20261207.json (fm_v05, candidates.v05_NP1, bp_direction)",
-  "public/data/b1-final-20261207.json (final)",
+  "public/data/b1-final-20261215.json (final, NNXS-corrected)",
   "<project>/handoff/b_lit_redo_20261214/events/13_us7000pn9s/lit.json"
  ],
  "literature": "b_lit_redo_20261214 (tier 1 package inoue2025; tier 2 full text gap(preprint), lindsey2025, ulrich2026, latour2025(preprint), antoine2025(AAM); tier 3 abstract-level ye2025, surface, wei2025, li2025cee, luo2026, he)",
  "counts": {
-  "agree": 2,
-  "partial": 5,
+  "agree": 3,
+  "partial": 4,
   "differ": 0,
   "na": 0
  },
@@ -126,7 +126,7 @@
    "unit": "km",
    "compare": "partial",
    "ours": {
-    "value": 17.5,
+    "value": 16.4,
     "source": "B1 final FF"
    },
    "published": [
@@ -146,12 +146,12 @@
    "key": "peak_slip",
    "quantity": "Peak slip",
    "unit": "m",
-   "compare": "partial",
+   "compare": "agree",
    "ours": {
-    "value": 8.43,
-    "lo": 8.43,
-    "hi": 10.94,
-    "source": "B1 final – A NP1"
+    "value": 5.55,
+    "lo": 5.06,
+    "hi": 5.55,
+    "source": "B1 final, 3 annealing seeds (A NP1 10.94 m not used: different plane)"
    },
    "published": [
     {
@@ -212,7 +212,7 @@
    "unit": "km",
    "compare": "partial",
    "ours": {
-    "value": 325,
+    "value": 314,
     "source": "B1 final FF"
    },
    "published": [
@@ -274,9 +274,9 @@
    "unit": "s",
    "compare": "agree",
    "ours": {
-    "value": 77.2,
-    "lo": 75.0,
-    "hi": 77.2,
+    "value": 77.4,
+    "lo": 74.6,
+    "hi": 77.4,
     "source": "B1 final FF (t95–T_main)"
    },
    "published": [

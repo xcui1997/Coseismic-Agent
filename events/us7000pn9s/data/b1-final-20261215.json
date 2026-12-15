@@ -1,0 +1,182 @@
+{
+ "schema": "b1_final.v2",
+ "event_id": "us7000pn9s",
+ "generated": "2026-12-15",
+ "no_new_inversion_in_this_script": true,
+ "source_runs": [
+  "<project>/handoff/b_lit_redo_20261214/b1_tests/F4/13_us7000pn9s/runs/NP2_x37_v55_split",
+  "<project>/handoff/b_lit_redo_20261214/b1_tests/F4/13_us7000pn9s/runs/NP1_ctrl_v55",
+  "<project>/handoff/b1_final_ff_20261207/geom_reruns/us7000pn9s/runs/NP2_x37_v55",
+  "<project>/handoff/ff_rerun_v05_20261206/us7000pn9s/ff_v05/us7000pn9s/ff/runs_consumer_v2/NP1/B_seed-7",
+  "<project>/handoff/b_lit_redo_20261214/b1_tests/F4/13_us7000pn9s/EVAL.json",
+  "<project>/handoff/b_lit_redo_20261214/b1_tests/F4/13_us7000pn9s/RESULT.json",
+  "public/data/bp-peaks.csv"
+ ],
+ "correction": "The 2026-12-07 B1 final run used one 70-column segment, beyond green_tele NNXS = 50: columns 51-70 had wrong teleseismic move-out. Rerun NNXS-safe as two 35-column segments (identical cells).",
+ "final_run": "NP2_x37_v55_split",
+ "selection_rule": "tie with NP1 at the same speed (within the seed noise); the AU PSF-passing BP coverage decides (18% vs 79% outside)",
+ "final": {
+  "T_main_s": 77.4,
+  "t95_s": 74.58998671108805,
+  "t50_s": 36.2,
+  "bp_end20_s": {
+   "AU": 73.6,
+   "EU": 78.4
+  },
+  "strike": 356.846252,
+  "Mw": 7.785905664921577,
+  "peak_slip_m": 5.55322266,
+  "objective": 0.192725405,
+  "main_pulse_end_s": 77.38,
+  "L80_km": 276.78646487150127,
+  "L90_km": 313.9653361583909,
+  "centroid_depth_km": 16.38009137704953,
+  "P_cc": 0.5839684976514894,
+  "SH_cc": 0.6131451537645741,
+  "cols": [
+   35,
+   35
+  ],
+  "max_vel": 5.5,
+  "segment_moment_frac": [
+   0.464,
+   0.536
+  ],
+  "chain_end_col_frac": [
+   0.006,
+   0.008
+  ],
+  "bottom_row_frac": 0.053,
+  "objective_change_vs_NP1_v55_pct": 0.35,
+  "frac_bp_outside": 0.18,
+  "bp_on_ff": {
+   "psf_pass": {
+    "n": 56,
+    "frac_bp_on_ff_release": 1.0,
+    "frac_bp_within_50km_2d": 0.82
+   },
+   "all": {
+    "n": 100,
+    "frac_bp_on_ff_release": 0.97,
+    "frac_bp_within_50km_2d": 0.83
+   },
+   "n_cells_drawn": 490
+  }
+ },
+ "NP1_ctrl_v55": {
+  "objective": 0.192055613,
+  "Mw": 7.778008061784368,
+  "peak_slip_m": 8.34443054,
+  "t95_s": 79.33529722824319,
+  "main_pulse_end_s": 82.89,
+  "L80_km": 153.8966296391783,
+  "L90_km": 164.60701148848227,
+  "centroid_depth_km": 16.971266289510794,
+  "P_cc": 0.7934910016606749,
+  "SH_cc": 0.7762104924591126,
+  "cols": [
+   33
+  ],
+  "max_vel": 5.5,
+  "segment_moment_frac": [
+   1.0
+  ],
+  "chain_end_col_frac": [
+   0.028,
+   0.041
+  ],
+  "bottom_row_frac": 0.055,
+  "frac_bp_outside": 0.79
+ },
+ "old_final_NNXS_overflow": {
+  "objective": 0.193242908,
+  "Mw": 7.786116618149157,
+  "peak_slip_m": 8.43292786,
+  "t95_s": 75.04877166893102,
+  "main_pulse_end_s": 77.16,
+  "L80_km": null,
+  "L90_km": null,
+  "centroid_depth_km": 17.488754528787116,
+  "P_cc": 0.6098403607775886,
+  "SH_cc": 0.6148154160261594,
+  "cols": null,
+  "max_vel": 5.5,
+  "segment_moment_frac": null,
+  "chain_end_col_frac": null,
+  "bottom_row_frac": null
+ },
+ "seed_check": {
+  "pairs": {
+   "-7": {
+    "NP2_x37_v55_split": 0.192725405,
+    "NP1_ctrl_v55": 0.192055613,
+    "diff_pct": 0.35,
+    "peak_slip_m": 5.55,
+    "L80_km": 277,
+    "t95_s": 74.6
+   },
+   "-13": {
+    "NP2_x37_v55_split": 0.193045452,
+    "NP1_ctrl_v55": 0.19425045,
+    "diff_pct": -0.62,
+    "peak_slip_m": 5.06,
+    "L80_km": 278,
+    "t95_s": 76.4
+   },
+   "-29": {
+    "NP2_x37_v55_split": 0.191821754,
+    "NP1_ctrl_v55": 0.193268597,
+    "diff_pct": -0.75,
+    "peak_slip_m": 5.1,
+    "L80_km": 298,
+    "t95_s": 74.8
+   }
+  },
+  "noise_NP2_pct": 0.64,
+  "noise_NP1_pct": 1.14,
+  "mean_diff_pct": -0.34,
+  "peak_slip_range_m": [
+   5.06,
+   5.55
+  ]
+ },
+ "f4_runs": {
+  "NP1_ctrl": {
+   "objective": 0.19297871,
+   "frac_bp_outside": 0.79
+  },
+  "NP1_ctrl_v55": {
+   "objective": 0.192055613,
+   "frac_bp_outside": 0.79
+  },
+  "NP2_ctrl": {
+   "objective": 0.209017143,
+   "frac_bp_outside": 0.71
+  },
+  "NP2_x37_split": {
+   "objective": 0.200203136,
+   "frac_bp_outside": 0.18
+  },
+  "NP2_x37_v55_split": {
+   "objective": 0.192725405,
+   "frac_bp_outside": 0.18
+  },
+  "old_NP2_x37": {
+   "objective": 0.198073372,
+   "frac_bp_outside": 0.18
+  },
+  "old_NP2_x37_v55": {
+   "objective": 0.193242908,
+   "frac_bp_outside": 0.18
+  },
+  "old_NP1_ctrl_v55": {
+   "objective": 0.192055613,
+   "frac_bp_outside": 0.79
+  },
+  "old_NP2_ctrl": {
+   "objective": 0.209017143,
+   "frac_bp_outside": 0.71
+  }
+ },
+ "f4_note": "The published B1 final choice (NP2 +37 col S, v<=5.5) holds by the old rule, but its slip numbers came from an NNXS-overflowed run (columns 51-70 = the 20 southernmost cells had wrong teleseismic move-out). Stage 2 should replace the 13 B1 final model files and numbers with runs/NP2_x37_v55_split (peak 5.55 m, not 8.43 m). ff_nnxs_split.write_plane_files cannot do this case (hypocentre column 54 > 50), so the split was written by hand: hypocentre chunk (cols 36-70) is segment 1, chunk 1 (cols 1-35) is attached before it with the native connections key; rupture distance, depth and position match the single plane (max |diff| 7e-14 km, 0.0006 deg lon)."
+}

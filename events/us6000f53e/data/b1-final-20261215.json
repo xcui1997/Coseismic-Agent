@@ -1,0 +1,99 @@
+{
+ "schema": "b1_final.v2",
+ "event": "04_us6000f53e",
+ "generated": "2026-12-15",
+ "no_new_inversion_in_this_script": true,
+ "source_runs": [
+  "<project>/handoff/ff_rerun_v05_20261206/us6000f53e/zr_v05/us6000f53e/ff/runs_consumer_v2/NP2/B_seed-7",
+  "public/data/bp-sa-sequence-peaks.csv",
+  "public/data/bp-w37-psf-guard.json",
+  "<project>/handoff/b1_final_ff_20261207/geom_reruns/EVAL.json"
+ ],
+ "final_run": "A v0.5 NP2 B_seed-7 (unchanged)",
+ "selection_rule": "geometry reruns toward the BP fit worse (343, 330) or go the wrong way (355, -2.3 %, 25 % of BP covered); single SA array, approximate clock: keep A",
+ "final": {
+  "T_main_s": 93.1,
+  "t95_s": 89.5,
+  "t50_s": 57.7,
+  "bp_end20_s": {
+   "SA": 89.2
+  },
+  "strike": 7.393188,
+  "Mw": 7.89,
+  "peak_slip_m": 3.63,
+  "objective": 0.190320313,
+  "grid": "21x11",
+  "dip": 33.0,
+  "L80_km": 167.0,
+  "bp_agreement": {
+   "psf_pass": {
+    "n": 90,
+    "frac_bp_on_ff_release": 0.79,
+    "bp_along_p10_p90_km": [
+     -152,
+     10
+    ]
+   },
+   "all": {
+    "n": 90,
+    "frac_bp_on_ff_release": 0.79,
+    "bp_along_p10_p90_km": [
+     -152,
+     10
+    ]
+   },
+   "ff_grid_along_km": [
+    -105,
+    99
+   ]
+  }
+ },
+ "geometry_reruns": {
+  "S330_x7": {
+   "objective": 0.206623837,
+   "change_pct": 8.57,
+   "verdict": "right_direction_but_fit_worse",
+   "bp_beyond_base_covered_frac": 0.62,
+   "frac_bp_outside": 0.3
+  },
+  "S343_x7": {
+   "objective": 0.197766423,
+   "change_pct": 3.91,
+   "verdict": "wrong_direction",
+   "bp_beyond_base_covered_frac": 0.39,
+   "frac_bp_outside": 0.53
+  },
+  "S355_x7": {
+   "objective": 0.185857967,
+   "change_pct": -2.34,
+   "verdict": "wrong_direction",
+   "bp_beyond_base_covered_frac": 0.25,
+   "frac_bp_outside": 0.67
+  },
+  "ctrl": {
+   "objective": 0.190320313,
+   "change_pct": null,
+   "verdict": null,
+   "bp_beyond_base_covered_frac": null,
+   "frac_bp_outside": 0.88
+  }
+ },
+ "joint_20261207": {
+  "case": "ff_bp_check",
+  "duration_s": 93.0,
+  "range_s": [
+   90.0,
+   93.0
+  ],
+  "confidence": "low",
+  "t95_over_Tmain": 0.96,
+  "t95_tail_caveat": false,
+  "ff": {
+   "T_main_s": 93.1,
+   "t_peak_s": 58.6,
+   "t90_s": 87.9,
+   "t95_s": 89.5,
+   "t50_s": 57.7
+  }
+ }
+}

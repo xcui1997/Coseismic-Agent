@@ -1,0 +1,253 @@
+{
+ "schema": "b1_final.v2",
+ "event_id": "us7000srb1",
+ "generated": "2026-12-15",
+ "no_new_inversion_in_this_script": true,
+ "source_runs": [
+  "<project>/handoff/codex_event_campaign_20261205/runs/us7000srb1_claude/candidates_20261206/zr_20261206/us7000srb1/ff/runs_consumer_v2/NP2/B_seed-7",
+  "<project>/handoff/codex_event_campaign_20261205/runs/us7000srb1_claude/candidates_20261206/zr_20261206/us7000srb1/ff/runs_consumer_v2/NP1/B_seed-7",
+  "public/data/bp-peaks.csv",
+  "public/data/bp-w37-psf-guard.json"
+ ],
+ "bp_selection": "EU basic_qc_pass (PSF pass); NA/AU noise_exceedance frames (PSF unresolved, support only); power = relative_response; 0-100 s; pP at 14.6 s (W79): later frames are timing support only",
+ "final_run": "PB_NP2",
+ "selection_rule": "planes within annealing scatter tie and BP coverage ties (0 % outside on both), so A\u2019s plane NP2 is kept, on the SH-fixed GF",
+ "final": {
+  "T_main_s": 20.1,
+  "t95_s": 67.9,
+  "t50_s": 13.3,
+  "bp_end20_s": {
+   "AU": 62.1,
+   "EU": 33.6,
+   "NA": 35.2
+  },
+  "strike": 170.625732,
+  "Mw": 7.78,
+  "peak_slip_m": 4.85,
+  "run": "<project>/handoff/codex_event_campaign_20261205/runs/us7000srb1_claude/candidates_20261206/zr_20261206/us7000srb1/ff/runs_consumer_v2/NP2/B_seed-7",
+  "objective": 0.188422024,
+  "avg_misfit": 0.161694918438074,
+  "L90_km": 95,
+  "L80_km": 83,
+  "centroid_depth_km": 53.0,
+  "centroid_along_km": 5.6,
+  "strike_deg": 170.6,
+  "dip_deg": 46.2,
+  "grid": "15x15",
+  "T_main_20pct_s": 18.4,
+  "bp_agreement_to_T_main": {
+   "psf_pass": {
+    "n": 14,
+    "frac_bp_on_ff_release": 1.0,
+    "bp_along_p10_p90_km": [
+     -4,
+     3
+    ]
+   },
+   "all": {
+    "n": 41,
+    "frac_bp_on_ff_release": 1.0,
+    "bp_along_p10_p90_km": [
+     -1,
+     23
+    ]
+   },
+   "ff_grid_along_km": [
+    -94,
+    84
+   ]
+  },
+  "bp_agreement_plot_window": {
+   "psf_pass": {
+    "n": 40,
+    "frac_bp_on_ff_release": 0.57,
+    "bp_along_p10_p90_km": [
+     -128,
+     3
+    ]
+   },
+   "all": {
+    "n": 217,
+    "frac_bp_on_ff_release": 0.52,
+    "bp_along_p10_p90_km": [
+     -23,
+     153
+    ]
+   },
+   "ff_grid_along_km": [
+    -94,
+    84
+   ]
+  },
+  "bp_map_distance_to_T_main": {
+   "psf_pass": {
+    "n": 14,
+    "frac_within_25km": 1.0,
+    "median_km": 4.6,
+    "p90_km": 5.7
+   },
+   "all": {
+    "n": 41,
+    "frac_within_25km": 0.98,
+    "median_km": 4.1,
+    "p90_km": 21.4
+   }
+  },
+  "objective_vs_final_pct": 0.0
+ },
+ "runs": {
+  "PB_NP2": {
+   "run": "<project>/handoff/codex_event_campaign_20261205/runs/us7000srb1_claude/candidates_20261206/zr_20261206/us7000srb1/ff/runs_consumer_v2/NP2/B_seed-7",
+   "objective": 0.188422024,
+   "avg_misfit": 0.161694918438074,
+   "Mw": 7.78,
+   "peak_slip_m": 4.85,
+   "t95_s": 67.9,
+   "T_main_s": 20.1,
+   "L90_km": 95,
+   "L80_km": 83,
+   "centroid_depth_km": 53.0,
+   "centroid_along_km": 5.6,
+   "strike_deg": 170.6,
+   "dip_deg": 46.2,
+   "grid": "15x15",
+   "T_main_20pct_s": 18.4,
+   "bp_agreement_to_T_main": {
+    "psf_pass": {
+     "n": 14,
+     "frac_bp_on_ff_release": 1.0,
+     "bp_along_p10_p90_km": [
+      -4,
+      3
+     ]
+    },
+    "all": {
+     "n": 41,
+     "frac_bp_on_ff_release": 1.0,
+     "bp_along_p10_p90_km": [
+      -1,
+      23
+     ]
+    },
+    "ff_grid_along_km": [
+     -94,
+     84
+    ]
+   },
+   "bp_agreement_plot_window": {
+    "psf_pass": {
+     "n": 40,
+     "frac_bp_on_ff_release": 0.57,
+     "bp_along_p10_p90_km": [
+      -128,
+      3
+     ]
+    },
+    "all": {
+     "n": 217,
+     "frac_bp_on_ff_release": 0.52,
+     "bp_along_p10_p90_km": [
+      -23,
+      153
+     ]
+    },
+    "ff_grid_along_km": [
+     -94,
+     84
+    ]
+   },
+   "bp_map_distance_to_T_main": {
+    "psf_pass": {
+     "n": 14,
+     "frac_within_25km": 1.0,
+     "median_km": 4.6,
+     "p90_km": 5.7
+    },
+    "all": {
+     "n": 41,
+     "frac_within_25km": 0.98,
+     "median_km": 4.1,
+     "p90_km": 21.4
+    }
+   },
+   "objective_vs_final_pct": 0.0
+  },
+  "PB_NP1": {
+   "run": "<project>/handoff/codex_event_campaign_20261205/runs/us7000srb1_claude/candidates_20261206/zr_20261206/us7000srb1/ff/runs_consumer_v2/NP1/B_seed-7",
+   "objective": 0.186463609,
+   "avg_misfit": 0.16317502584137564,
+   "Mw": 7.78,
+   "peak_slip_m": 4.67,
+   "t95_s": 62.8,
+   "T_main_s": 19.8,
+   "L90_km": 95,
+   "L80_km": 59,
+   "centroid_depth_km": 55.6,
+   "centroid_along_km": -12.0,
+   "strike_deg": 348.1,
+   "dip_deg": 43.9,
+   "grid": "15x15",
+   "T_main_20pct_s": 18.4,
+   "bp_agreement_to_T_main": {
+    "psf_pass": {
+     "n": 14,
+     "frac_bp_on_ff_release": 1.0,
+     "bp_along_p10_p90_km": [
+      -3,
+      4
+     ]
+    },
+    "all": {
+     "n": 41,
+     "frac_bp_on_ff_release": 1.0,
+     "bp_along_p10_p90_km": [
+      -24,
+      1
+     ]
+    },
+    "ff_grid_along_km": [
+     -94,
+     84
+    ]
+   },
+   "bp_agreement_plot_window": {
+    "psf_pass": {
+     "n": 40,
+     "frac_bp_on_ff_release": 0.78,
+     "bp_along_p10_p90_km": [
+      -3,
+      128
+     ]
+    },
+    "all": {
+     "n": 217,
+     "frac_bp_on_ff_release": 0.57,
+     "bp_along_p10_p90_km": [
+      -156,
+      20
+     ]
+    },
+    "ff_grid_along_km": [
+     -94,
+     84
+    ]
+   },
+   "bp_map_distance_to_T_main": {
+    "psf_pass": {
+     "n": 14,
+     "frac_within_25km": 1.0,
+     "median_km": 4.1,
+     "p90_km": 5.7
+    },
+    "all": {
+     "n": 41,
+     "frac_within_25km": 0.98,
+     "median_km": 5.0,
+     "p90_km": 18.9
+    }
+   },
+   "objective_vs_final_pct": -1.04
+  }
+ },
+ "notes": "Plane unresolved (FF class III). F2 peak-slip range from this base."
+}

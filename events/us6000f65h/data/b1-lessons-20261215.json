@@ -1,0 +1,89 @@
+{
+ "schema": "b1_lessons.v1",
+ "event": "34_us6000f65h",
+ "generated": "2026-12-15",
+ "no_new_inversion_in_this_script": true,
+ "sources": [
+  "<project>/handoff/b_lit_redo_20261214/b1_tests/F5/34_us6000f65h/RESULT.json",
+  "<project>/handoff/b_lit_redo_20261214/b1_tests/F5/nondc_all_events.csv",
+  "public/data/wphase-v05-mechanism.json",
+  "public/data/b1-joint-20261207.json"
+ ],
+ "fm_v05": {
+  "Mw": 7.148,
+  "planes": [
+   [
+    300,
+    45,
+    90
+   ],
+   [
+    120,
+    45,
+    90
+   ]
+  ],
+  "profile": "v05_shallow"
+ },
+ "nondc": {
+  "eps_signed": -0.3674,
+  "NDC_pct": 73.5,
+  "DC_pct": 26.5,
+  "depth_km": 10.0,
+  "class_": "above 61.7% threshold: candidate real non-DC",
+  "lesson": "rosler2024 p.8",
+  "finding": "Saved v05_shallow W-phase MT (Mw 7.148): epsilon -0.367, NDC 2|eps| = 73.5% (above the 61.7% size-only threshold); isotropic part 0.000 (deviatoric solver); centroid depth 10 km. Large NDC together with a large DC difference to the offline GCMT (Kagan 40.9 deg) points to an unstable tensor rather than a physical non-DC source.",
+  "decision": "recorded",
+  "confidence": "IV",
+  "compare_after": "Offline references (after the computation, D-04): usgs_mww eps +0.050, gcmt eps -0.100; sign disagrees with ours."
+ },
+ "bp": {
+  "EU": {
+   "n_frames": 26,
+   "max_dist_km": 47.7,
+   "max_west_km": 42.2,
+   "t_max_west_s": 23.6,
+   "mean_power_after_T_fm_10s": 0.61
+  },
+  "bp_end_s": {
+   "EU": {
+    "T_end_s": 54.4,
+    "t_peak_s": 5.0
+   },
+   "NA": {
+    "T_end_s": 32.2,
+    "t_peak_s": 6.0
+   }
+  },
+  "pP_minus_P_s": 3.1
+ },
+ "joint": {
+  "duration_s": 30.0,
+  "range_s": [
+   30.0,
+   54.4
+  ]
+ },
+ "not_run": [
+  {
+   "lesson": "okuwaki2022 p.5: BP station jackknife",
+   "reason": "not run in stage 1 (F6 subset tests covered other events)"
+  },
+  {
+   "lesson": "calais2022 p.26: aftershock-calibrated BP",
+   "reason": "not run in stage 1 (no calibration events processed)"
+  },
+  {
+   "lesson": "okuwaki2022 p.7: multi-mechanism FF",
+   "reason": "A has no FF (v0.5 FM shallow-indeterminate; external-mechanism FF rejected)"
+  },
+  {
+   "lesson": "calais2022 p.29: two-point-source long-period inversion",
+   "reason": "not run in stage 1; no two-source W-phase on the v0.5 data yet"
+  },
+  {
+   "lesson": "calais2022 p.22: regional depth scan",
+   "reason": "no regional waveforms held (not testable)"
+  }
+ ]
+}

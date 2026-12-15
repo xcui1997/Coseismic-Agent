@@ -1,0 +1,280 @@
+{
+ "schema": "b1_coverage.v1",
+ "event_id": "ak0219neiszm",
+ "generated": "2026-12-15",
+ "source": "<project>/handoff/b1_final_ff_20261207/coverage_scan/ak0219neiszm.json",
+ "checker": "ff_coverage_check (coverage scan 2026-12-07, checker in b1_final_ff_20261207/coverage_scan)",
+ "A": {
+  "model": {
+   "grid": "15x15",
+   "dx_km": 19.85,
+   "dy_km": 16.37,
+   "strike": 254.7,
+   "dip": 12.9,
+   "objective": 0.183627233,
+   "n_cells": 225
+  },
+  "src": "<project>/handoff/b1_v05_rerun_20261207/ak0219neiszm/ff_work/ak0219neiszm/ff/runs_consumer_v2/NP2/B_seed-7",
+  "check": {
+   "fault_strike_deg": 254.7,
+   "fault_dip_deg": 12.9,
+   "coverage": {
+    "n_bp": 148,
+    "tolerance_km": 25.0,
+    "grid_along_km": [
+     -157,
+     140
+    ],
+    "grid_across_km": [
+     -126,
+     113
+    ],
+    "bp_along_p5_p95_km": [
+     -160,
+     2
+    ],
+    "beyond_end_km": 0,
+    "beyond_start_km": 0,
+    "frac_outside_footprint": 0.0,
+    "frac_outside_across": 0.0,
+    "across_exceed_p90_km": 0
+   },
+   "direction": {
+    "main_side": "strike_start",
+    "drift_deg": 3.4,
+    "near_half_deg": 27.5,
+    "far_half_deg": -3.4,
+    "bend_deg": -30.8,
+    "far_quarter_across_offset_km": -14,
+    "far_quarter_along_km": 145,
+    "chord_deg": -5.5,
+    "half_footprint_width_km": 120
+   },
+   "advice": {
+    "action": "none",
+    "reason": "BP inside the grid footprint"
+   }
+  }
+ },
+ "candidates": {
+  "A_NP1": {
+   "label": "A recipe other nodal plane (v0.5 FM), 27x9; not an extension",
+   "model": {
+    "grid": "27x9",
+    "dx_km": 11.03,
+    "dy_km": 7.85,
+    "strike": 46.4,
+    "dip": 78.6,
+    "objective": 0.176421076,
+    "n_cells": 243
+   },
+   "src": "<project>/handoff/b1_v05_rerun_20261207/ak0219neiszm/ff_work/ak0219neiszm/ff/runs_consumer_v2/NP1/B_seed-7",
+   "plane_relation_to_A": "other_plane",
+   "check": {
+    "fault_strike_deg": 46.4,
+    "fault_dip_deg": 78.6,
+    "coverage": {
+     "n_bp": 148,
+     "tolerance_km": 25.0,
+     "grid_along_km": [
+      -153,
+      145
+     ],
+     "grid_across_km": [
+      -6,
+      8
+     ],
+     "bp_along_p5_p95_km": [
+      -4,
+      135
+     ],
+     "beyond_end_km": 0,
+     "beyond_start_km": 0,
+     "frac_outside_footprint": 0.4,
+     "frac_outside_across": 0.37,
+     "across_exceed_p90_km": 51
+    },
+    "direction": {
+     "main_side": "strike_end",
+     "drift_deg": 15.2,
+     "near_half_deg": 15.4,
+     "far_half_deg": -18.6,
+     "bend_deg": -34.0,
+     "far_quarter_across_offset_km": 82,
+     "far_quarter_along_km": 123,
+     "chord_deg": 33.9,
+     "half_footprint_width_km": 7
+    },
+    "advice": {
+     "action": "rotate",
+     "reason": "BP path runs +33.9 deg off the fault strike (far-end offset +82 km at 123 km)",
+     "new_strike_deg": 80.3,
+     "test_strikes_deg": [
+      63.3,
+      80.3,
+      97.2
+     ],
+     "end": "strike_end",
+     "extend_km": 11,
+     "extend_cells": 1,
+     "note": "Extend toward the BP only. Do not extend the opposite end or add down-dip rows without their own trigger. Dip stays at the FM value unless an independent tectonic surface is available (then test it as a labelled variant)."
+    }
+   },
+   "guard": {
+    "verdict": "different_plane",
+    "strike_difference_deg": 151.7,
+    "action": "compare as a plane choice, not as an extension"
+   }
+  },
+  "L1_19x15": {
+   "label": "B1 L1: +4 along-strike columns (15x15 -> 19x15)",
+   "model": {
+    "grid": "19x15",
+    "dx_km": 19.85,
+    "dy_km": 16.37,
+    "strike": 254.7,
+    "dip": 12.9,
+    "objective": 0.169514805,
+    "n_cells": 285
+   },
+   "src": "<project>/handoff/b1_v05_rerun_20261207/ak0219neiszm/agent_ws/L1_19x15/ak0219neiszm/ff/runs_consumer_v2/NP2/B_seed-7",
+   "plane_relation_to_A": "same_family",
+   "check": {
+    "fault_strike_deg": 254.7,
+    "fault_dip_deg": 12.9,
+    "coverage": {
+     "n_bp": 148,
+     "tolerance_km": 25.0,
+     "grid_along_km": [
+      -157,
+      220
+     ],
+     "grid_across_km": [
+      -126,
+      113
+     ],
+     "bp_along_p5_p95_km": [
+      -160,
+      2
+     ],
+     "beyond_end_km": 0,
+     "beyond_start_km": 0,
+     "frac_outside_footprint": 0.0,
+     "frac_outside_across": 0.0,
+     "across_exceed_p90_km": 0
+    },
+    "direction": {
+     "main_side": "strike_start",
+     "drift_deg": 3.4,
+     "near_half_deg": 27.5,
+     "far_half_deg": -3.4,
+     "bend_deg": -30.8,
+     "far_quarter_across_offset_km": -14,
+     "far_quarter_along_km": 145,
+     "chord_deg": -5.5,
+     "half_footprint_width_km": 120
+    },
+    "advice": {
+     "action": "none",
+     "reason": "BP inside the grid footprint"
+    }
+   },
+   "guard": {
+    "n_new_cells": 60,
+    "frac_moment_in_new_cells": 0.081,
+    "new_cells_on_bp_path_frac": 0.0,
+    "new_moment_median_dist_to_bp_km": 202,
+    "bp_beyond_base_covered_frac": null,
+    "objective_change_pct": -7.69,
+    "frac_bp_beyond_base": 0.0,
+    "verdict": "not_needed",
+    "action": "the BP was already inside the base grid; keep the base unless the fit gain is clear (> 1 %) and the new moment sits on the BP"
+   }
+  },
+  "L2_120s": {
+   "label": "B1 L2 19x15, 120 s window",
+   "model": {
+    "grid": "19x15",
+    "dx_km": 19.85,
+    "dy_km": 16.37,
+    "strike": 254.7,
+    "dip": 12.9,
+    "objective": 0.174593762,
+    "n_cells": 285
+   },
+   "src": "<project>/handoff/b1_v05_rerun_20261207/ak0219neiszm/agent_ws/L2_120s/ak0219neiszm/ff/runs_consumer_v2/NP2/B_seed-7",
+   "plane_relation_to_A": "same_family",
+   "check": {
+    "fault_strike_deg": 254.7,
+    "fault_dip_deg": 12.9,
+    "coverage": {
+     "n_bp": 148,
+     "tolerance_km": 25.0,
+     "grid_along_km": [
+      -157,
+      220
+     ],
+     "grid_across_km": [
+      -126,
+      113
+     ],
+     "bp_along_p5_p95_km": [
+      -160,
+      2
+     ],
+     "beyond_end_km": 0,
+     "beyond_start_km": 0,
+     "frac_outside_footprint": 0.0,
+     "frac_outside_across": 0.0,
+     "across_exceed_p90_km": 0
+    },
+    "direction": {
+     "main_side": "strike_start",
+     "drift_deg": 3.4,
+     "near_half_deg": 27.5,
+     "far_half_deg": -3.4,
+     "bend_deg": -30.8,
+     "far_quarter_across_offset_km": -14,
+     "far_quarter_along_km": 145,
+     "chord_deg": -5.5,
+     "half_footprint_width_km": 120
+    },
+    "advice": {
+     "action": "none",
+     "reason": "BP inside the grid footprint"
+    }
+   },
+   "guard": {
+    "n_new_cells": 60,
+    "frac_moment_in_new_cells": 0.02,
+    "new_cells_on_bp_path_frac": 0.0,
+    "new_moment_median_dist_to_bp_km": 176,
+    "bp_beyond_base_covered_frac": null,
+    "objective_change_pct": -4.92,
+    "frac_bp_beyond_base": 0.0,
+    "verdict": "not_needed",
+    "action": "the BP was already inside the base grid; keep the base unless the fit gain is clear (> 1 %) and the new moment sits on the BP"
+   },
+   "guard_vs_own_base": {
+    "base": "L1_19x15",
+    "base_model": {
+     "grid": "19x15",
+     "dx_km": 19.85,
+     "dy_km": 16.37,
+     "strike": 254.7,
+     "dip": 12.9,
+     "objective": 0.169514805,
+     "n_cells": 285
+    },
+    "n_new_cells": 0,
+    "verdict": "no_new_cells"
+   }
+  }
+ },
+ "other_planes": null,
+ "bp_source": "public/data/bp-peaks.csv (NA, EU; noise_exceedance=True; 0-86.2 s = min(T_main, W40 116.9 s) as build_b1_joint.py) + bp-psf-guard-20261206.json W37",
+ "notes": [
+  "A = v0.5 A-recipe NP2 15x15 as in build_b1_joint.py; V6_NP1/V6_NP2 replays keep the A grid (not grid-changing, skipped).",
+  "L2_* use the L1 19x15 grid; guard also given vs L1 (own base)."
+ ]
+}

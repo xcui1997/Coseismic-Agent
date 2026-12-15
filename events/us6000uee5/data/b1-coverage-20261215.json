@@ -1,0 +1,242 @@
+{
+ "schema": "b1_coverage.v1",
+ "event_id": "us6000uee5",
+ "generated": "2026-12-15",
+ "source": "<project>/handoff/b1_final_ff_20261207/coverage_scan/us6000uee5.json",
+ "checker": "ff_coverage_check (coverage scan 2026-12-07, checker in b1_final_ff_20261207/coverage_scan)",
+ "A": {
+  "check": {
+   "fault_strike_deg": 328.7,
+   "fault_dip_deg": 63.6,
+   "coverage": {
+    "n_bp": 62,
+    "tolerance_km": 25.0,
+    "grid_along_km": [
+     -56,
+     53
+    ],
+    "grid_across_km": [
+     -4,
+     10
+    ],
+    "bp_along_p5_p95_km": [
+     -22,
+     22
+    ],
+    "beyond_end_km": 0,
+    "beyond_start_km": 0,
+    "frac_outside_footprint": 0.21,
+    "frac_outside_across": 0.21,
+    "across_exceed_p90_km": 30
+   },
+   "direction": {
+    "main_side": "strike_start",
+    "drift_deg": null,
+    "near_half_deg": null,
+    "far_half_deg": null,
+    "bend_deg": null,
+    "far_quarter_across_offset_km": 65,
+    "far_quarter_along_km": 23,
+    "chord_deg": 70.6,
+    "half_footprint_width_km": 7
+   },
+   "advice": {
+    "action": "rotate",
+    "reason": "BP path runs +70.6 deg off the fault strike (far-end offset +65 km at 23 km)",
+    "new_strike_deg": 258.1,
+    "test_strikes_deg": [
+     293.4,
+     258.1,
+     222.8
+    ],
+    "end": "strike_start",
+    "extend_km": 4,
+    "extend_cells": 1,
+    "note": "Extend toward the BP only. Do not extend the opposite end or add down-dip rows without their own trigger. Dip stays at the FM value unless an independent tectonic surface is available (then test it as a labelled variant)."
+   }
+  }
+ },
+ "candidates": {
+  "A_NP1": {
+   "category": "A pair: other nodal plane (v0.5)",
+   "grid": "27x9",
+   "check": {
+    "fault_strike_deg": 233.9,
+    "fault_dip_deg": 80.4,
+    "coverage": {
+     "n_bp": 62,
+     "tolerance_km": 25.0,
+     "grid_along_km": [
+      -56,
+      53
+     ],
+     "grid_across_km": [
+      -1,
+      4
+     ],
+     "bp_along_p5_p95_km": [
+      -64,
+      4
+     ],
+     "beyond_end_km": 0,
+     "beyond_start_km": 0,
+     "frac_outside_footprint": 0.08,
+     "frac_outside_across": 0.08,
+     "across_exceed_p90_km": 0
+    },
+    "direction": {
+     "main_side": "strike_start",
+     "drift_deg": -19.9,
+     "near_half_deg": null,
+     "far_half_deg": -27.8,
+     "bend_deg": null,
+     "far_quarter_across_offset_km": -10,
+     "far_quarter_along_km": 63,
+     "chord_deg": -9.0,
+     "half_footprint_width_km": 2
+    },
+    "advice": {
+     "action": "none",
+     "reason": "BP inside the grid footprint"
+    }
+   },
+   "guard_vs_A": {
+    "verdict": "different_plane",
+    "strike_difference_deg": 94.8,
+    "action": "compare as a plane choice, not as an extension",
+    "objective_comparable": true
+   }
+  },
+  "ZRT_NP2": {
+   "category": "conditional ZRT run (different FM/data), plane 329/81",
+   "grid": "25x9",
+   "check": {
+    "fault_strike_deg": 328.8,
+    "fault_dip_deg": 81.1,
+    "coverage": {
+     "n_bp": 62,
+     "tolerance_km": 25.0,
+     "grid_along_km": [
+      -52,
+      50
+     ],
+     "grid_across_km": [
+      -1,
+      3
+     ],
+     "bp_along_p5_p95_km": [
+      -22,
+      22
+     ],
+     "beyond_end_km": 0,
+     "beyond_start_km": 0,
+     "frac_outside_footprint": 0.24,
+     "frac_outside_across": 0.24,
+     "across_exceed_p90_km": 36
+    },
+    "direction": {
+     "main_side": "strike_start",
+     "drift_deg": null,
+     "near_half_deg": null,
+     "far_half_deg": null,
+     "bend_deg": null,
+     "far_quarter_across_offset_km": 65,
+     "far_quarter_along_km": 23,
+     "chord_deg": 70.7,
+     "half_footprint_width_km": 2
+    },
+    "advice": {
+     "action": "rotate",
+     "reason": "BP path runs +70.7 deg off the fault strike (far-end offset +65 km at 23 km)",
+     "new_strike_deg": 258.1,
+     "test_strikes_deg": [
+      293.5,
+      258.1,
+      222.8
+     ],
+     "end": "strike_start",
+     "extend_km": 4,
+     "extend_cells": 1,
+     "note": "Extend toward the BP only. Do not extend the opposite end or add down-dip rows without their own trigger. Dip stays at the FM value unless an independent tectonic surface is available (then test it as a labelled variant)."
+    }
+   },
+   "guard_vs_A": {
+    "n_new_cells": 0,
+    "verdict": "no_new_cells",
+    "objective_comparable": false
+   }
+  },
+  "ZRT_NP1": {
+   "category": "conditional ZRT run, plane 235/69",
+   "grid": "25x9",
+   "check": {
+    "fault_strike_deg": 235.3,
+    "fault_dip_deg": 68.7,
+    "coverage": {
+     "n_bp": 62,
+     "tolerance_km": 25.0,
+     "grid_along_km": [
+      -52,
+      50
+     ],
+     "grid_across_km": [
+      -3,
+      8
+     ],
+     "bp_along_p5_p95_km": [
+      -64,
+      5
+     ],
+     "beyond_end_km": 0,
+     "beyond_start_km": 0,
+     "frac_outside_footprint": 0.0,
+     "frac_outside_across": 0.0,
+     "across_exceed_p90_km": 0
+    },
+    "direction": {
+     "main_side": "strike_start",
+     "drift_deg": -18.6,
+     "near_half_deg": null,
+     "far_half_deg": -26.5,
+     "bend_deg": null,
+     "far_quarter_across_offset_km": -8,
+     "far_quarter_along_km": 63,
+     "chord_deg": -7.4,
+     "half_footprint_width_km": 5
+    },
+    "advice": {
+     "action": "none",
+     "reason": "BP inside the grid footprint"
+    }
+   },
+   "guard_vs_A": {
+    "verdict": "different_plane",
+    "strike_difference_deg": 93.4,
+    "action": "compare as a plane choice, not as an extension",
+    "objective_comparable": false
+   }
+  }
+ },
+ "other_planes": null,
+ "bp_source": {
+  "csv": "<project>/handoff/event_review_magnitude_20261203/33_us6000uee5/public/data/bp-peaks-0-120-v2.csv",
+  "psf": "<project>/handoff/event_review_magnitude_20261203/33_us6000uee5/public/data/bp-psf-guard-20261206.json",
+  "arrays": {
+   "AU": "psf",
+   "EU": "psf",
+   "NA127": "support"
+  },
+  "t_window_s": [
+   0,
+   39.2
+  ],
+  "power_min": 0.2,
+  "noise": "noise_pass",
+  "builder": "<project>/handoff/b1_v05_rerun_20261207/us6000uee5/implementation/build_b1_v05_page.py"
+ },
+ "notes": [
+  "A = v0.5 ZR NP2 (lower objective, b1_v05_rerun build_b1_v05_page.py); epicentre (51.7693, 177.1494) as in the builder.",
+  "BP = builder spatial(): bp-peaks-0-120-v2.csv cohorts AU_baseline + EU_baseline (PSF pass in bp-psf-guard-20261206.json) and NA_expanded_127 (support; NA W37 unresolved); frames 0..T_main 39.2 s, power >= 20 % of 0-120 s max, noise_pass only.",
+  "No grid-extension candidates exist (A and ZRT both native grids from the same v0.5 setup). ZRT runs use different data (T added) -> objective not compared."
+ ]
+}

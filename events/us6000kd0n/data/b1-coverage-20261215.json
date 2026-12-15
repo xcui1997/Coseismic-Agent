@@ -1,0 +1,123 @@
+{
+ "schema": "b1_coverage.v1",
+ "generated": "2026-12-15",
+ "module": "ff_coverage_check.py v2",
+ "scan_A": {
+  "bp_selection": {
+   "n_bp": 219,
+   "arrays": [
+    "AU (bmfm, basic_qc_pass)",
+    "NA",
+    "AK (above_noise)"
+   ],
+   "psf_pass_arrays": [],
+   "fallback_all_peaks": true
+  },
+  "check": {
+   "fault_strike_deg": 96.4,
+   "fault_dip_deg": 53.6,
+   "coverage": {
+    "n_bp": 219,
+    "tolerance_km": 25.0,
+    "grid_along_km": [
+     -83,
+     79
+    ],
+    "grid_across_km": [
+     -11,
+     15
+    ],
+    "bp_along_p5_p95_km": [
+     -224,
+     72
+    ],
+    "beyond_end_km": 0,
+    "beyond_start_km": 116,
+    "frac_outside_footprint": 0.44,
+    "frac_outside_across": 0.42,
+    "across_exceed_p90_km": 46
+   },
+   "direction": {
+    "main_side": "strike_start",
+    "drift_deg": 43.1,
+    "near_half_deg": 20.3,
+    "far_half_deg": 51.3,
+    "bend_deg": 31.0,
+    "far_quarter_across_offset_km": 343,
+    "far_quarter_along_km": 363,
+    "chord_deg": 43.4,
+    "half_footprint_width_km": 13
+   },
+   "advice": {
+    "action": "rotate",
+    "reason": "BP path runs +43.4 deg off the fault strike (far-end offset +343 km at 363 km)",
+    "new_strike_deg": 53.0,
+    "test_strikes_deg": [
+     74.7,
+     53.0,
+     31.3
+    ],
+    "end": "strike_start",
+    "extend_km": 122,
+    "extend_cells": 21,
+    "note": "Extend toward the BP only. Do not extend the opposite end or add down-dip rows without their own trigger. Dip stays at the FM value unless an independent tectonic surface is available (then test it as a labelled variant)."
+   }
+  }
+ },
+ "final": {
+  "bp_selection": "B1 joint builder quality frames (AU basic QC, NA/AK above noise), t <= 100 s",
+  "n_bp": 219,
+  "check": {
+   "fault_strike_deg": 96.4,
+   "fault_dip_deg": 53.6,
+   "coverage": {
+    "n_bp": 219,
+    "tolerance_km": 25.0,
+    "grid_along_km": [
+     -83,
+     79
+    ],
+    "grid_across_km": [
+     -11,
+     15
+    ],
+    "bp_along_p5_p95_km": [
+     -224,
+     72
+    ],
+    "beyond_end_km": 0,
+    "beyond_start_km": 116,
+    "frac_outside_footprint": 0.44,
+    "frac_outside_across": 0.42,
+    "across_exceed_p90_km": 46
+   },
+   "direction": {
+    "main_side": "strike_start",
+    "drift_deg": 43.1,
+    "near_half_deg": 20.3,
+    "far_half_deg": 51.3,
+    "bend_deg": 31.0,
+    "far_quarter_across_offset_km": 343,
+    "far_quarter_along_km": 363,
+    "chord_deg": 43.4,
+    "half_footprint_width_km": 13
+   },
+   "advice": {
+    "action": "rotate",
+    "reason": "BP path runs +43.4 deg off the fault strike (far-end offset +343 km at 363 km)",
+    "new_strike_deg": 53.0,
+    "test_strikes_deg": [
+     85.5,
+     74.7,
+     53.0
+    ],
+    "first": "|chord| > 30 deg: first test the other nodal plane extended toward the BP (a plane choice can hide behind \"rotate\"), with a speed range that allows the BP speed",
+    "end": "strike_start",
+    "extend_km": 122,
+    "extend_cells": 21,
+    "note": "If every step toward the BP worsens the fit and the BP rests on one array or no PSF-pass array, keep the FF and mark the BP direction unconfirmed. Extend toward the BP only. Do not extend the opposite end or add down-dip rows without their own trigger. Dip stays at the FM value unless an independent tectonic surface is available (then test it as a labelled variant)."
+   }
+  }
+ },
+ "decision": "support-grade only (no PSF-pass array): flag, no geometry change"
+}

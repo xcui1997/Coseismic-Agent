@@ -1,0 +1,68 @@
+{
+ "schema": "b1_final.v2",
+ "event_id": "us6000kawn",
+ "generated": "2026-12-15",
+ "no_new_inversion_in_this_script": true,
+ "source_runs": [
+  "<project>/handoff/codex_event_campaign_20261205/runs/us6000kawn_claude/recheck_20261206/runs/PB_NP2",
+  "<project>/handoff/b1_final_ff_20261207/coverage_scan/us6000kawn.json",
+  "public/data/bp-guard-frames-au.csv",
+  "public/data/bp-guard-frames-na.csv",
+  "public/data/bp-guard-frames-ak.csv"
+ ],
+ "final_run": "A PB_NP2 (unchanged)",
+ "selection_rule": "no stage-1 FF candidate for this event; A kept. Coverage advice (rotate) not run: all BP arrays PSF-unresolved.",
+ "bp_selection": {
+  "arrays": {
+   "AU": "PSF borderline (support)",
+   "NA": "unresolved",
+   "AK": "unresolved"
+  },
+  "t_window_s": [
+   0,
+   43.0
+  ],
+  "noise": "pass_noise_gate",
+  "n": {
+   "AU": 45,
+   "NA": 39,
+   "AK": 37
+  }
+ },
+ "final": {
+  "T_main_s": 18.4,
+  "t95_s": 21.0,
+  "t50_s": 9.4,
+  "bp_end20_s": {
+   "AK": 16.7,
+   "AU": 17.7,
+   "NA": 20.1
+  },
+  "strike": 18.829382,
+  "Mw": 7.58,
+  "peak_slip_m": 3.01,
+  "objective": 0.125515029,
+  "grid": "15x15",
+  "L80_km": 38.0,
+  "centroid_depth_km": 203.7,
+  "agreement": {
+   "n": 121,
+   "frac_bp_on_ff_release": 0.6,
+   "bp_along_p10_p90_km": [
+    -44,
+    103
+   ],
+   "ff_grid_along_km": [
+    -90,
+    81
+   ]
+  },
+  "T_main_joint_s": 18.4,
+  "t95_joint_s": 21.0
+ },
+ "A_objective": 0.125515029,
+ "W47_GCMT": {
+  "RG_NP1": 0.124738388,
+  "RG_NP2": 0.124268338
+ }
+}

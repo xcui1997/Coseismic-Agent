@@ -1,0 +1,42 @@
+{
+ "schema": "b1_lessons.v1",
+ "event": "22_us6000rgf4",
+ "generated": "2026-12-15",
+ "sources": [
+  "<project>/handoff/b_lit_redo_20261214/b1_tests/F6/22_us6000rgf4/RESULT.json",
+  "<project>/handoff/b_lit_redo_20261214/b1_tests/F5/nondc_all_events.csv"
+ ],
+ "F6": {
+  "lesson_refs": [
+   "lodolo2026 p.7",
+   "lodolo2026 p.3"
+  ],
+  "finding": "The SA NNE drift (12-30 s migration az 28 deg, 2.9 km/s; ctrl reproduces the saved cube exactly) keeps its northward component in all 6 station sets but its sense rotates with the eastern sector: az 27-38 deg with the eastern stations present (full, east half, drop-west, drop-middle) and az 335-359 deg without them (west half, drop-east); the drift points toward the array (circular-mean station azimuth 344 deg), so it is read as an array-ward PSF/swimming artefact, not a rupture direction.",
+  "decision": "recorded",
+  "confidence": "IV",
+  "drift_az_0_40s_by_subset": {
+   "ctrl_P_0.5-2Hz": 26,
+   "az_low_half": 356,
+   "az_high_half": 26,
+   "jk_drop_sector0": 24,
+   "jk_drop_sector1": 40,
+   "jk_drop_sector2": 12
+  }
+ },
+ "nondc": {
+  "eps_signed": 0.1066,
+  "NDC_pct": 21.3,
+  "class_": "within 1 sigma of artefact (17.2-40.8%)",
+  "lesson": "rosler2024 p.8"
+ },
+ "not_run": [
+  {
+   "lesson": "lodolo2026 p.3: FF on the bathymetric FZ1 azimuth (~310 deg)",
+   "reason": "a literature geometry may not enter the model (D-04); the FM-plane test is already unresolved (R1 3.53 %)"
+  },
+  {
+   "lesson": "lodolo2026 p.3: onset-delay cross-check of the doublet",
+   "reason": "no run needed: our saved FF moment-rate peaks are 12 s (event 29) and 21 s (this event)"
+  }
+ ]
+}

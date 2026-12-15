@@ -1,0 +1,237 @@
+{
+ "schema": "b1_final.v2",
+ "event_id": "us7000i9bw",
+ "generated": "2026-12-15",
+ "no_new_inversion_in_this_script": true,
+ "source_runs": [
+  "<project>/handoff/ff_rerun_v05_20261206/us7000i9bw/ff_ws/us7000i9bw/ff/runs_consumer_v2/NP2/B_seed-7",
+  "public/data/bp-balanced-frames-guarded.csv",
+  "public/data/bp-guards.json",
+  "<project>/handoff/b_lit_redo_20261214/b1_tests/F7/17_us7000i9bw/RESULT.json",
+  "<project>/handoff/b_lit_redo_20261214/b1_tests/F5/17_us7000i9bw/RESULT.json",
+  "<project>/handoff/b_lit_redo_20261214/b1_tests/F5/nondc_all_events.csv"
+ ],
+ "final_run": "A v0.5 NP2 B_seed-7 (unchanged A FF)",
+ "selection_rule": "a stage-1 run is adopted only if its gain exceeds the annealing seed noise, it is physically sane and the BP/aftershock guard does not contradict it; otherwise the A FF stays the B1 final",
+ "final": {
+  "T_main_s": 29.9,
+  "t95_s": 64.9,
+  "t50_s": 21.3,
+  "bp_end20_s": {
+   "NA": 42.5
+  },
+  "strike": 290.991364,
+  "Mw": 7.46,
+  "peak_slip_m": 2.39,
+  "objective": 0.18384032,
+  "grid": "15x15 cells of 8.26x6.10 km",
+  "strike_deg": 291.0,
+  "dip_deg": 35.7,
+  "max_vel_km_s": 3.125,
+  "P_cc": 0.83,
+  "SH_cc": 0.62,
+  "L80_km": 87.0,
+  "edge_max_pct": 4.9,
+  "bp_agreement": {
+   "all_support": {
+    "n": 56,
+    "frac_bp_on_ff_release": 0.88,
+    "bp_along_p10_p90_km": [
+     0,
+     67
+    ]
+   },
+   "ff_grid_along_km": [
+    -65,
+    59
+   ]
+  },
+  "coverage": {
+   "n_bp": 56,
+   "tolerance_km": 25.0,
+   "grid_along_km": [
+    -65,
+    59
+   ],
+   "grid_across_km": [
+    -34,
+    41
+   ],
+   "bp_along_p5_p95_km": [
+    -6,
+    81
+   ],
+   "beyond_end_km": 0,
+   "beyond_start_km": 0,
+   "frac_outside_footprint": 0.11,
+   "frac_outside_across": 0.11,
+   "across_exceed_p90_km": 2
+  },
+  "coverage_advice": {
+   "action": "none",
+   "reason": "BP inside the grid footprint"
+  }
+ },
+ "seed_noise": {
+  "objectives": {
+   "ctrl": 0.18384032,
+   "ctrl_seed-3": 0.18457894,
+   "ctrl_seed-13": 0.179559126
+  },
+  "spread_pct": 2.8,
+  "best_ctrl_objective": 0.179559126,
+  "t95_s": {
+   "ctrl": 64.9,
+   "ctrl_seed-3": 58.4,
+   "ctrl_seed-13": 60.0
+  }
+ },
+ "F7_hypocentre_runs": {
+  "ctrl": {
+   "change": "base replay (seed -7)",
+   "objective": 0.18384032,
+   "vs_ctrl_pct": 0.0,
+   "Mw": 7.459,
+   "peak_slip_m": 2.39,
+   "t95_s": 64.9,
+   "main_pulse_end_s": 29.85,
+   "L80_km": 87.0
+  },
+  "ctrl_seed-3": {
+   "change": "base, annealing seed -3 (noise floor)",
+   "objective": 0.18457894,
+   "vs_ctrl_pct": 0.4,
+   "Mw": 7.459,
+   "peak_slip_m": 2.61,
+   "t95_s": 58.4,
+   "main_pulse_end_s": 31.89,
+   "L80_km": 58.4
+  },
+  "ctrl_seed-13": {
+   "change": "base, annealing seed -13 (noise floor)",
+   "objective": 0.179559126,
+   "vs_ctrl_pct": -2.33,
+   "Mw": 7.459,
+   "peak_slip_m": 2.46,
+   "t95_s": 60.0,
+   "main_pulse_end_s": 30.02,
+   "L80_km": 57.9
+  },
+  "H+20": {
+   "change": "hypocentre +16.5 km along strike 291 deg, grid fixed in space",
+   "objective": 0.172651216,
+   "vs_ctrl_pct": -6.09,
+   "Mw": 7.46,
+   "peak_slip_m": 2.29,
+   "t95_s": 66.7,
+   "main_pulse_end_s": 28.3,
+   "L80_km": 103.3
+  },
+  "H+40": {
+   "change": "hypocentre +41.3 km along strike 291 deg, grid fixed in space",
+   "objective": 0.181547388,
+   "vs_ctrl_pct": -1.25,
+   "Mw": 7.462,
+   "peak_slip_m": 2.73,
+   "t95_s": 71.7,
+   "main_pulse_end_s": 32.22,
+   "L80_km": 102.3
+  },
+  "H-20": {
+   "change": "hypocentre -16.5 km along strike 291 deg, grid fixed in space",
+   "objective": 0.176616058,
+   "vs_ctrl_pct": -3.93,
+   "Mw": 7.461,
+   "peak_slip_m": 2.47,
+   "t95_s": 71.2,
+   "main_pulse_end_s": 29.650000000000002,
+   "L80_km": 66.8
+  },
+  "H-40": {
+   "change": "hypocentre -41.3 km along strike 291 deg, grid fixed in space",
+   "objective": 0.174094364,
+   "vs_ctrl_pct": -5.3,
+   "Mw": 7.459,
+   "peak_slip_m": 2.24,
+   "t95_s": 68.8,
+   "main_pulse_end_s": 28.830000000000002,
+   "L80_km": 83.7
+  },
+  "SSN_along": {
+   "change": "hypocentre +24.8 km along strike 291 deg, grid fixed in space",
+   "objective": 0.171739206,
+   "vs_ctrl_pct": -6.58,
+   "Mw": 7.461,
+   "peak_slip_m": 2.58,
+   "t95_s": 68.1,
+   "main_pulse_end_s": 27.89,
+   "L80_km": 104.3
+  },
+  "SSN_move": {
+   "change": "epicentre translated 44 km toward 233 deg with the grid (SSN location bias check)",
+   "objective": 0.176543862,
+   "vs_ctrl_pct": -3.97,
+   "Mw": 7.458,
+   "peak_slip_m": 2.29,
+   "t95_s": 58.5,
+   "main_pulse_end_s": 29.93,
+   "L80_km": 61.5
+  }
+ },
+ "F7_decision": "recorded",
+ "F7_confidence": "IV",
+ "F7_best_vs_best_ctrl_seed_pct": -4.36,
+ "F5_band_runs": {
+  "B100_500": {
+   "change": "pass band 100-500 s",
+   "Mw": 7.449,
+   "kagan_to_ctrl_deg": 9.7,
+   "depth_km": 12.0
+  },
+  "B125_333": {
+   "change": "pass band 125-333 s",
+   "Mw": 7.589,
+   "kagan_to_ctrl_deg": 22.3,
+   "depth_km": 6.0
+  },
+  "B200_1000": {
+   "change": "pass band 200-1000 s",
+   "Mw": 7.553,
+   "kagan_to_ctrl_deg": 19.8,
+   "depth_km": 20.0
+  },
+  "B200_333": {
+   "change": "pass band 200-333 s",
+   "Mw": 7.645,
+   "kagan_to_ctrl_deg": 24.4,
+   "depth_km": 6.0
+  },
+  "D15": {
+   "change": "centroid depth fixed at 15 km (ctrl band)",
+   "Mw": 7.472,
+   "kagan_to_ctrl_deg": 0.2,
+   "depth_km": 15.0
+  },
+  "ctrl": {
+   "change": "installed v05 profile, page run replay",
+   "Mw": 7.462,
+   "kagan_to_ctrl_deg": 0.0,
+   "depth_km": 12.0
+  },
+  "nondc_from_saved_MT": {
+   "change": "none (eigen-decomposition of the page-shown MT)",
+   "Mw": 7.462,
+   "kagan_to_ctrl_deg": null,
+   "depth_km": 0.0
+  }
+ },
+ "F5_decision": "recorded",
+ "F5_confidence": "III",
+ "nondc": {
+  "eps": 0.0968,
+  "ndc_pct": 19.4,
+  "cls": "within 1 sigma of artefact (17.2-40.8%)",
+  "profile": "v05_shallow"
+ },
+ "moment_after_T_main_note": "23-29 % of M0 after T_main in all F7 runs (long tail, open issue)"
+}

@@ -1,0 +1,310 @@
+{
+ "schema": "b1_final.v2",
+ "event_id": "us6000kd0n",
+ "generated": "2026-12-15",
+ "no_new_inversion_in_this_script": true,
+ "source_runs": [
+  "<project>/handoff/codex_event_campaign_20261205/runs/us6000kd0n_claude/zr_20261205/us6000kd0n/ff/runs_consumer_v2/NP1/B_seed-7",
+  "<project>/handoff/codex_event_campaign_20261205/runs/us6000kd0n_claude/recheck_20261206/runs/PB_NP1",
+  "<project>/handoff/b_lit_redo_20261214/b1_tests/F1/12_us6000kd0n",
+  "<project>/handoff/b_lit_redo_20261214/b1_tests/F7/12_us6000kd0n",
+  "<project>/handoff/b_lit_redo_20261214/b1_tests/F5/12_us6000kd0n",
+  "public/data/bp-au-balanced-peaks.csv",
+  "public/data/bp-all-frames.csv"
+ ],
+ "final_run": "A_np1 (published 2026-12-05, zr_20261205 NP1 B_seed-7)",
+ "selection_rule": "adopt a stage-1 run only if its gain exceeds the annealing seed noise (1.06 %, 3 control seeds), it is physically sane and BP does not contradict it; none qualified, so A is kept",
+ "final": {
+  "T_main_s": 61.9,
+  "t95_s": 60.7,
+  "t50_s": 19.8,
+  "bp_end20_s": {
+   "AK": 29.9,
+   "AU": 39.1,
+   "NA": 41.9
+  },
+  "strike": 96.388817,
+  "Mw": 7.69,
+  "peak_slip_m": 4.87,
+  "objective": 0.195431516,
+  "objective_PB_NP1_patched_gf": 0.195753619,
+  "grid": "27x9",
+  "dip": 53.6,
+  "bp_agreement": {
+   "psf_pass": {
+    "n": 0
+   },
+   "all": {
+    "n": 219,
+    "frac_bp_on_ff_release": 0.68,
+    "bp_along_p10_p90_km": [
+     -163,
+     47
+    ]
+   },
+   "ff_grid_along_km": [
+    -83,
+    79
+   ]
+  },
+  "coverage": {
+   "n_bp": 219,
+   "tolerance_km": 25.0,
+   "grid_along_km": [
+    -83,
+    79
+   ],
+   "grid_across_km": [
+    -11,
+    15
+   ],
+   "bp_along_p5_p95_km": [
+    -224,
+    72
+   ],
+   "beyond_end_km": 0,
+   "beyond_start_km": 116,
+   "frac_outside_footprint": 0.44,
+   "frac_outside_across": 0.42,
+   "across_exceed_p90_km": 46
+  },
+  "duration_range_t95_s": [
+   43,
+   56
+  ],
+  "duration_note": "t95 range allowed at the seed-noise floor: onset caps 40-50 s tie (t95 43-45 s), control seeds 50-56 s; a 35 s source (cap 30 s, t95 39 s) costs +1.7 %. A T_main 62 s includes weakly constrained late moment (0.4-2.3 % of M0 after T_main)."
+ },
+ "seed_noise": {
+  "objectives": {
+   "ctrl_seed-7": 0.195753619,
+   "seed-3": 0.193693325,
+   "seed-13": 0.193999261
+  },
+  "spread_pct": 1.06,
+  "t95_s": [
+   54.9,
+   56.3,
+   49.9
+  ]
+ },
+ "hypocentre_shift_best_vs_best_seed_pct": -0.01,
+ "stage1_tests": {
+  "F1": {
+   "lesson_refs": [
+    "naeini2026 p.11"
+   ],
+   "decision": "recorded",
+   "confidence": "III",
+   "finding": "Capping rupture onset at 50/40/30 s cuts t95 from 54.9 s to 44.6/42.8/39.3 s for +0.56/+0.81/+1.69 % objective; the 3-seed control spread is 1.06 % (0.19369-0.19575), so the 40-50 s caps sit only 0.5-0.8 % above the worst seed and the 30 s cap is clearly worse; held-out residual energy is 0.718 (ctrl) vs 0.716/0.730/0.730 (T30/T40/T50), i.e. not decisive.",
+   "seed_noise_pct": 1.06,
+   "runs": {
+    "ctrl": {
+     "change": "base replay (seed -7)",
+     "objective": 0.195753619,
+     "vs_ctrl_pct": 0.0,
+     "t95_s": 54.9,
+     "main_pulse_end_s": 60.480000000000004,
+     "peak_slip_m": 4.87,
+     "L80_km": 93.5,
+     "frac_moment_after_T_main": 0.004,
+     "slip_centroid_along_km": 15.9
+    },
+    "ctrl_seed-3": {
+     "change": "base, annealing seed -3 (noise floor)",
+     "objective": 0.193693325,
+     "vs_ctrl_pct": -1.05,
+     "t95_s": 56.3,
+     "main_pulse_end_s": 61.34,
+     "peak_slip_m": 4.68,
+     "L80_km": 99.2,
+     "frac_moment_after_T_main": 0.006,
+     "slip_centroid_along_km": 13.9
+    },
+    "ctrl_seed-13": {
+     "change": "base, annealing seed -13 (noise floor)",
+     "objective": 0.193999261,
+     "vs_ctrl_pct": -0.9,
+     "t95_s": 49.9,
+     "main_pulse_end_s": 54.120000000000005,
+     "peak_slip_m": 5.61,
+     "L80_km": 85.9,
+     "frac_moment_after_T_main": 0.023,
+     "slip_centroid_along_km": 16.9
+    },
+    "HO_T30": {
+     "change": "held-out version: rupture-onset cap t_latest=30 s (A 180 s)",
+     "objective": 0.201875255,
+     "vs_ctrl_pct": 4.63,
+     "t95_s": 39.4,
+     "main_pulse_end_s": 43.27,
+     "peak_slip_m": 4.87,
+     "L80_km": 101.3,
+     "frac_moment_after_T_main": 0.004,
+     "slip_centroid_along_km": 18.0
+    },
+    "HO_T40": {
+     "change": "held-out version: rupture-onset cap t_latest=40 s (A 180 s)",
+     "objective": 0.195295379,
+     "vs_ctrl_pct": 1.22,
+     "t95_s": 42.7,
+     "main_pulse_end_s": 47.43,
+     "peak_slip_m": 4.94,
+     "L80_km": 88.3,
+     "frac_moment_after_T_main": 0.008,
+     "slip_centroid_along_km": 18.4
+    },
+    "HO_T50": {
+     "change": "held-out version: rupture-onset cap t_latest=50 s (A 180 s)",
+     "objective": 0.194797307,
+     "vs_ctrl_pct": 0.97,
+     "t95_s": 42.6,
+     "main_pulse_end_s": 46.660000000000004,
+     "peak_slip_m": 5.01,
+     "L80_km": 90.0,
+     "frac_moment_after_T_main": 0.009,
+     "slip_centroid_along_km": 17.7
+    },
+    "HO_ctrl": {
+     "change": "held-out version: base",
+     "objective": 0.192934036,
+     "vs_ctrl_pct": -1.44,
+     "t95_s": 55.7,
+     "main_pulse_end_s": 60.56,
+     "peak_slip_m": 4.88,
+     "L80_km": 82.8,
+     "frac_moment_after_T_main": 0.008,
+     "slip_centroid_along_km": 18.2
+    },
+    "T30": {
+     "change": "rupture-onset cap t_latest=30 s (A 180 s)",
+     "objective": 0.199052855,
+     "vs_ctrl_pct": 1.69,
+     "t95_s": 39.3,
+     "main_pulse_end_s": 43.0,
+     "peak_slip_m": 4.52,
+     "L80_km": 99.3,
+     "frac_moment_after_T_main": 0.005,
+     "slip_centroid_along_km": 19.6
+    },
+    "T40": {
+     "change": "rupture-onset cap t_latest=40 s (A 180 s)",
+     "objective": 0.197345272,
+     "vs_ctrl_pct": 0.81,
+     "t95_s": 42.8,
+     "main_pulse_end_s": 47.31,
+     "peak_slip_m": 4.57,
+     "L80_km": 95.1,
+     "frac_moment_after_T_main": 0.007,
+     "slip_centroid_along_km": 13.0
+    },
+    "T50": {
+     "change": "rupture-onset cap t_latest=50 s (A 180 s)",
+     "objective": 0.196852341,
+     "vs_ctrl_pct": 0.56,
+     "t95_s": 44.6,
+     "main_pulse_end_s": 49.230000000000004,
+     "peak_slip_m": 4.26,
+     "L80_km": 100.0,
+     "frac_moment_after_T_main": 0.011,
+     "slip_centroid_along_km": 15.2
+    }
+   }
+  },
+  "F7": {
+   "lesson_refs": [
+    "roger2026 p.7"
+   ],
+   "decision": "recorded",
+   "confidence": "III",
+   "finding": "All four shifts stay within about the seed spread (1.06 %): +18/+42 km E give +0.44/+0.55 %, -18/-42 km W give -1.06/-0.75 %; the slip centroid follows the hypocentre (along-strike -13.4/2.5/15.9/16.4/33.0 km for -42/-18/0/+18/+42 km), and t95 rises to 73-76 s in every shifted run (ctrl 54.9 s).",
+   "seed_noise_pct": 1.06,
+   "runs": {
+    "ctrl": {
+     "change": "base replay (seed -7)",
+     "objective": 0.195753619,
+     "vs_ctrl_pct": 0.0,
+     "t95_s": 54.9,
+     "main_pulse_end_s": 60.480000000000004,
+     "peak_slip_m": 4.87,
+     "L80_km": 93.5,
+     "frac_moment_after_T_main": 0.004,
+     "slip_centroid_along_km": 15.9
+    },
+    "ctrl_seed-3": {
+     "change": "base, annealing seed -3 (noise floor)",
+     "objective": 0.193693325,
+     "vs_ctrl_pct": -1.05,
+     "t95_s": 56.3,
+     "main_pulse_end_s": 61.34,
+     "peak_slip_m": 4.68,
+     "L80_km": 99.2,
+     "frac_moment_after_T_main": 0.006,
+     "slip_centroid_along_km": 13.9
+    },
+    "ctrl_seed-13": {
+     "change": "base, annealing seed -13 (noise floor)",
+     "objective": 0.193999261,
+     "vs_ctrl_pct": -0.9,
+     "t95_s": 49.9,
+     "main_pulse_end_s": 54.120000000000005,
+     "peak_slip_m": 5.61,
+     "L80_km": 85.9,
+     "frac_moment_after_T_main": 0.023,
+     "slip_centroid_along_km": 16.9
+    },
+    "H+20": {
+     "change": "hypocentre +18.0 km along strike 96 deg, grid fixed in space",
+     "objective": 0.196619436,
+     "vs_ctrl_pct": 0.44,
+     "t95_s": 76.2,
+     "main_pulse_end_s": 47.62,
+     "peak_slip_m": 4.92,
+     "L80_km": 118.6,
+     "frac_moment_after_T_main": 0.099,
+     "slip_centroid_along_km": 16.4
+    },
+    "H+40": {
+     "change": "hypocentre +42.1 km along strike 96 deg, grid fixed in space",
+     "objective": 0.196824074,
+     "vs_ctrl_pct": 0.55,
+     "t95_s": 73.6,
+     "main_pulse_end_s": 51.76,
+     "peak_slip_m": 5.26,
+     "L80_km": 101.9,
+     "frac_moment_after_T_main": 0.07,
+     "slip_centroid_along_km": 33.0
+    },
+    "H-20": {
+     "change": "hypocentre -18.0 km along strike 96 deg, grid fixed in space",
+     "objective": 0.193679988,
+     "vs_ctrl_pct": -1.06,
+     "t95_s": 73.4,
+     "main_pulse_end_s": 60.21,
+     "peak_slip_m": 4.48,
+     "L80_km": 89.5,
+     "frac_moment_after_T_main": 0.086,
+     "slip_centroid_along_km": 2.5
+    },
+    "H-40": {
+     "change": "hypocentre -42.1 km along strike 96 deg, grid fixed in space",
+     "objective": 0.194285035,
+     "vs_ctrl_pct": -0.75,
+     "t95_s": 74.3,
+     "main_pulse_end_s": 60.22,
+     "peak_slip_m": 5.28,
+     "L80_km": 100.6,
+     "frac_moment_after_T_main": 0.094,
+     "slip_centroid_along_km": -13.4
+    }
+   }
+  }
+ },
+ "fm_nondc": {
+  "eps": 0.3507,
+  "ndc_pct": 70.1,
+  "threshold_pct": 61.7,
+  "class_": "II",
+  "finding": "Saved v06_shallow W-phase MT (Mw 7.683): epsilon +0.351, NDC 2|eps| = 70.1% (above the 61.7% size-only threshold); isotropic part 0.000 (deviatoric solver); centroid depth 36 km."
+ },
+ "bp_note": "No PSF-pass array (AU borderline, NA/AK unresolved); every frame follows pP (~5.6 s). BP is support only."
+}

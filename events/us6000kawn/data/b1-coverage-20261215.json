@@ -1,0 +1,89 @@
+{
+ "schema": "b1_coverage.v1",
+ "event_id": "us6000kawn",
+ "generated": "2026-12-15",
+ "source": "<project>/handoff/b1_final_ff_20261207/coverage_scan/us6000kawn.json",
+ "note": "No geometry rerun; A check from the coverage scan.",
+ "A_PB_NP2": {
+  "name": "PB_NP2",
+  "grid": {
+   "nx": 15,
+   "ny": 15,
+   "dx": 11.335036326823802,
+   "dy": 9.351404969629638,
+   "nseg": 1,
+   "strike": 18.8,
+   "dip": 55.7,
+   "n_cells": 225,
+   "length_km": 170.0,
+   "width_km": 140.3
+  },
+  "objective": 0.125515029,
+  "check": {
+   "fault_strike_deg": 18.8,
+   "fault_dip_deg": 55.7,
+   "coverage": {
+    "n_bp": 121,
+    "tolerance_km": 25.0,
+    "grid_along_km": [
+     -90,
+     81
+    ],
+    "grid_across_km": [
+     -42,
+     37
+    ],
+    "bp_along_p5_p95_km": [
+     -53,
+     136
+    ],
+    "beyond_end_km": 31,
+    "beyond_start_km": 0,
+    "frac_outside_footprint": 0.21,
+    "frac_outside_across": 0.17,
+    "across_exceed_p90_km": 13
+   },
+   "direction": {
+    "main_side": "strike_end",
+    "drift_deg": 29.2,
+    "near_half_deg": null,
+    "far_half_deg": 33.6,
+    "bend_deg": null,
+    "far_quarter_across_offset_km": 48,
+    "far_quarter_along_km": 107,
+    "chord_deg": 24.2,
+    "half_footprint_width_km": 40
+   },
+   "advice": {
+    "action": "rotate",
+    "reason": "BP path runs +24.2 deg off the fault strike (far-end offset +48 km at 107 km)",
+    "new_strike_deg": 43.0,
+    "test_strikes_deg": [
+     30.9,
+     43.0,
+     55.1
+    ],
+    "end": "strike_end",
+    "extend_km": 42,
+    "extend_cells": 4,
+    "note": "Extend toward the BP only. Do not extend the opposite end or add down-dip rows without their own trigger. Dip stays at the FM value unless an independent tectonic surface is available (then test it as a labelled variant)."
+   }
+  }
+ },
+ "bp_source": {
+  "file": [
+   "<project>/handoff/event_review_magnitude_20261203/19_us6000kawn/public/data/bp-guard-frames-au.csv",
+   "<project>/handoff/event_review_magnitude_20261203/19_us6000kawn/public/data/bp-guard-frames-na.csv",
+   "<project>/handoff/event_review_magnitude_20261203/19_us6000kawn/public/data/bp-guard-frames-ak.csv"
+  ],
+  "arrays": [
+   "AU",
+   "NA",
+   "AK"
+  ],
+  "frames": "pass_noise_gate, 0-43 s (W79 cutoff)",
+  "psf": "<project>/handoff/event_review_magnitude_20261203/19_us6000kawn/public/data/bp-guards.json"
+ },
+ "psf_pass_arrays": [],
+ "bp_fallback_all_peaks": true
+}

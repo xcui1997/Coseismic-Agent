@@ -1,0 +1,73 @@
+{
+ "schema": "b1_coverage.v1",
+ "event_id": "us6000iitd",
+ "generated": "2026-12-15",
+ "source": "<project>/handoff/b1_final_ff_20261207/coverage_scan/us6000iitd.json",
+ "note": "No geometry rerun; A check from the coverage scan (pre-pP P-only peaks).",
+ "A_v05_NP2": {
+  "name": "v05_NP2",
+  "grid": {
+   "nx": 15,
+   "ny": 15,
+   "dx": 11.34,
+   "dy": 9.36,
+   "nseg": 1,
+   "strike": 338.5,
+   "dip": 46.1,
+   "n_cells": 225,
+   "length_km": 170.1,
+   "width_km": 140.4
+  },
+  "objective": 0.15128617,
+  "check": {
+   "fault_strike_deg": 338.5,
+   "fault_dip_deg": 46.1,
+   "coverage": {
+    "n_bp": 16,
+    "tolerance_km": 25.0,
+    "grid_along_km": [
+     -89,
+     81
+    ],
+    "grid_across_km": [
+     -51,
+     47
+    ],
+    "bp_along_p5_p95_km": [
+     0,
+     12
+    ],
+    "beyond_end_km": 0,
+    "beyond_start_km": 0,
+    "frac_outside_footprint": 0.0,
+    "frac_outside_across": 0.0,
+    "across_exceed_p90_km": 0
+   },
+   "direction": {
+    "main_side": "strike_end",
+    "drift_deg": null,
+    "near_half_deg": null,
+    "far_half_deg": null,
+    "bend_deg": null,
+    "far_quarter_across_offset_km": -31,
+    "far_quarter_along_km": 12,
+    "chord_deg": -68.5,
+    "half_footprint_width_km": 49
+   },
+   "advice": {
+    "action": "none",
+    "reason": "BP inside the grid footprint"
+   }
+  }
+ },
+ "bp_source": {
+  "file": "<project>/handoff/event_review_magnitude_20261203/16_us6000iitd/public/data/bp-na-balanced-peaks.csv",
+  "arrays": [
+   "NA"
+  ],
+  "method": "bmfm velocity",
+  "frames": "basic_qc_pass, pre-pP only (<= 24 s, W79)",
+  "psf": "<project>/handoff/event_review_magnitude_20261203/16_us6000iitd/public/data/bp-guards.json"
+ },
+ "psf_pass_arrays": []
+}

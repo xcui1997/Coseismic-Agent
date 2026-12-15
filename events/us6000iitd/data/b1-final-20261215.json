@@ -1,0 +1,160 @@
+{
+ "schema": "b1_final.v2",
+ "event_id": "us6000iitd",
+ "generated": "2026-12-15",
+ "no_new_inversion_in_this_script": true,
+ "source_runs": [
+  "<project>/handoff/ff_rerun_v05_20261206/us6000iitd/ff_ws/us6000iitd/ff/runs_consumer_v2/NP2/B_seed-7",
+  "<project>/handoff/b1_final_ff_20261207/coverage_scan/us6000iitd.json",
+  "<project>/handoff/b_lit_redo_20261214/b1_tests/F6/16_us6000iitd/NA/peaks_PxpP.csv",
+  "<project>/handoff/b_lit_redo_20261214/b1_tests/F6/16_us6000iitd/RESULT.json"
+ ],
+ "final_run": "A v0.5 NP2 (unchanged)",
+ "selection_rule": "no stage-1 FF candidate; A kept. BP replaced by the F6 P*pP image (adopted).",
+ "bp_selection": {
+  "array": "NA (PSF unresolved, support)",
+  "image": "P*pP (vera2024 p.6 gate passed: median |pP/P| 0.60, 99% >= 0.4)",
+  "t_window_s": [
+   5,
+   40
+  ],
+  "n": 30
+ },
+ "final": {
+  "T_main_s": 22.1,
+  "t95_s": 61.7,
+  "t50_s": 13.5,
+  "bp_end20_s": {
+   "NA": 39.6
+  },
+  "strike": 338.549561,
+  "Mw": 7.58,
+  "peak_slip_m": 2.14,
+  "objective": 0.15128617,
+  "grid": "15x15",
+  "L80_km": 62.0,
+  "centroid_depth_km": 119.4,
+  "agreement_PxpP": {
+   "n": 30,
+   "frac_bp_on_ff_release": 0.83,
+   "max_offset_from_epi_km": 35,
+   "bp_along_p10_p90_km": [
+    -21,
+    17
+   ],
+   "ff_grid_along_km": [
+    -89,
+    81
+   ]
+  },
+  "agreement_P_only": {
+   "n": 34,
+   "frac_bp_on_ff_release": 0.94,
+   "max_offset_from_epi_km": 55,
+   "bp_along_p10_p90_km": [
+    1,
+    19
+   ],
+   "ff_grid_along_km": [
+    -89,
+    81
+   ]
+  },
+  "T_main_joint_s": 22.1,
+  "t95_joint_s": 61.8
+ },
+ "bp_tracks": {
+  "ctrl_P_0.5-2Hz": {
+   "0-20s": {
+    "n_frames": 16,
+    "v_east_kms": -2.908321179789269,
+    "v_north_kms": -0.06551107005244056,
+    "speed_kms": 2.9090589174353725,
+    "azimuth_deg": 268.7096084126239,
+    "end_offset_km": 32.30562611684591,
+    "max_offset_km": 32.480592067842174
+   },
+   "0-40s": {
+    "n_frames": 34,
+    "v_east_kms": 0.666166555904732,
+    "v_north_kms": 0.792100433628439,
+    "speed_kms": 1.0349883946983818,
+    "azimuth_deg": 40.06426301487636,
+    "end_offset_km": 35.2025054098736,
+    "max_offset_km": 55.220106779074335
+   },
+   "0-60s": {
+    "n_frames": 52,
+    "v_east_kms": 0.9075881539310627,
+    "v_north_kms": 0.9651162624815913,
+    "speed_kms": 1.3248266517784244,
+    "azimuth_deg": 43.240468938128174,
+    "end_offset_km": 94.03192549619352,
+    "max_offset_km": 94.03192549619352
+   },
+   "20-60s": {
+    "n_frames": 36,
+    "v_east_kms": 1.2161590042825006,
+    "v_north_kms": 1.1365965952226305,
+    "speed_kms": 1.6646004157061476,
+    "azimuth_deg": 46.93681560143176,
+    "end_offset_km": 94.03192549619352,
+    "max_offset_km": 94.03192549619352
+   }
+  },
+  "PxpP": {
+   "0-20s": {
+    "n_frames": 14,
+    "v_east_kms": -2.7321602431680043,
+    "v_north_kms": 0.7975074070213629,
+    "speed_kms": 2.8461759711236736,
+    "azimuth_deg": 286.2723283306368,
+    "end_offset_km": 24.74412011603363,
+    "max_offset_km": 34.97222798736574
+   },
+   "0-40s": {
+    "n_frames": 30,
+    "v_east_kms": 0.6753642826898025,
+    "v_north_kms": 0.6131178207240751,
+    "speed_kms": 0.9121569911054515,
+    "azimuth_deg": 47.76580396789632,
+    "end_offset_km": 11.119499999999862,
+    "max_offset_km": 35.141806616431765
+   },
+   "0-60s": {
+    "n_frames": 46,
+    "v_east_kms": 0.9347914246032385,
+    "v_north_kms": -0.01971776907944927,
+    "speed_kms": 0.9349993571811815,
+    "azimuth_deg": 91.2083737765754,
+    "end_offset_km": 24.74412011603363,
+    "max_offset_km": 59.5692821126563
+   },
+   "20-60s": {
+    "n_frames": 32,
+    "v_east_kms": 0.7785770222562726,
+    "v_north_kms": -1.0464139615339194,
+    "speed_kms": 1.3042869157047292,
+    "azimuth_deg": 143.34916530988687,
+    "end_offset_km": 24.74412011603363,
+    "max_offset_km": 59.5692821126563
+   }
+  }
+ },
+ "pP_minus_P_s": [
+  28.882199296317935,
+  29.747883830127364,
+  30.069574035879782
+ ],
+ "pP_ghost": {
+  "lat": -5.594399999999999,
+  "lon": 146.90380000000002,
+  "east_km": 44.209872203695525,
+  "north_km": 77.83650000000011,
+  "dist_km": 89.51554911029206,
+  "azimuth_deg": 29.595873895046395,
+  "moveout_rms_s": 0.055885337920242445,
+  "appears_at_P_frame_time_s": 29.747883830127364
+ },
+ "f6_finding": "ctrl reproduces the saved NA cube exactly; the pP gate allows P+pP on NA (predicted |pP/P| 0.60, 99% of stations >= 0.4). P-only peaks go west (az 270-275 deg, 32 km by 18 s) and then jump NE (az 15-68 deg, 27-62 km) from 24 s, i.e. at the pP-P delay (29.7 s) and towards the predicted pP ghost (az 30 deg, 90 km). The P*pP image keeps the early W-SW branch (az 180-251 deg, 22-35 km in 6-18 s) but not the late NE branch, so the late NE 'emitters' of the P-only image are read as pP contamination."
+}

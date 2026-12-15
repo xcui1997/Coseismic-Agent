@@ -1,0 +1,438 @@
+{
+ "schema": "b1_coverage.v1",
+ "event_id": "us7000srb1",
+ "generated": "2026-12-15",
+ "source": "<project>/handoff/b1_final_ff_20261207/coverage_scan/us7000srb1.json",
+ "checker": "ff_coverage_check (coverage scan 2026-12-07, checker in b1_final_ff_20261207/coverage_scan)",
+ "A": {
+  "model": {
+   "grid": "15x15",
+   "dx_km": 11.87,
+   "dy_km": 9.79,
+   "strike": 170.6,
+   "dip": 46.2,
+   "objective": 0.17741245,
+   "n_cells": 225
+  },
+  "src": "<project>/handoff/event_review_magnitude_20261203/08_us7000srb1/public/data/ff-zr-np2-v3125.txt",
+  "check": {
+   "fault_strike_deg": 170.6,
+   "fault_dip_deg": 46.2,
+   "coverage": {
+    "n_bp": 13,
+    "tolerance_km": 25.0,
+    "grid_along_km": [
+     -94,
+     84
+    ],
+    "grid_across_km": [
+     -53,
+     49
+    ],
+    "bp_along_p5_p95_km": [
+     -3,
+     3
+    ],
+    "beyond_end_km": 0,
+    "beyond_start_km": 0,
+    "frac_outside_footprint": 0.0,
+    "frac_outside_across": 0.0,
+    "across_exceed_p90_km": 0
+   },
+   "direction": {
+    "main_side": "strike_end",
+    "drift_deg": null,
+    "near_half_deg": null,
+    "far_half_deg": null,
+    "bend_deg": null,
+    "far_quarter_across_offset_km": -1,
+    "far_quarter_along_km": 3,
+    "chord_deg": -9.4,
+    "half_footprint_width_km": 51
+   },
+   "advice": {
+    "action": "none",
+    "reason": "BP inside the grid footprint"
+   }
+  }
+ },
+ "candidates": {
+  "A_np1": {
+   "label": "A ZR other nodal plane; not an extension",
+   "model": {
+    "grid": "15x15",
+    "dx_km": 11.87,
+    "dy_km": 9.79,
+    "strike": 348.1,
+    "dip": 43.9,
+    "objective": 0.18062517,
+    "n_cells": 225
+   },
+   "src": "<project>/handoff/event_review_magnitude_20261203/08_us7000srb1/public/data/ff-zr-np1-v3125.txt",
+   "plane_relation_to_A": "other_plane",
+   "check": {
+    "fault_strike_deg": 348.1,
+    "fault_dip_deg": 43.9,
+    "coverage": {
+     "n_bp": 13,
+     "tolerance_km": 25.0,
+     "grid_along_km": [
+      -94,
+      84
+     ],
+     "grid_across_km": [
+      -55,
+      51
+     ],
+     "bp_along_p5_p95_km": [
+      -3,
+      3
+     ],
+     "beyond_end_km": 0,
+     "beyond_start_km": 0,
+     "frac_outside_footprint": 0.0,
+     "frac_outside_across": 0.0,
+     "across_exceed_p90_km": 0
+    },
+    "direction": {
+     "main_side": "strike_start",
+     "drift_deg": null,
+     "near_half_deg": null,
+     "far_half_deg": null,
+     "bend_deg": null,
+     "far_quarter_across_offset_km": 0,
+     "far_quarter_along_km": 3,
+     "chord_deg": 6.5,
+     "half_footprint_width_km": 53
+    },
+    "advice": {
+     "action": "none",
+     "reason": "BP inside the grid footprint"
+    }
+   },
+   "guard": {
+    "verdict": "different_plane",
+    "strike_difference_deg": 177.5,
+    "action": "compare as a plane choice, not as an extension"
+   }
+  },
+  "REF_np1": {
+   "label": "W47 reference geometry NP1 re-gridded (patched GF, D-04 diagnostic)",
+   "model": {
+    "grid": "15x15",
+    "dx_km": 11.87,
+    "dy_km": 9.79,
+    "strike": 353.9,
+    "dip": 46.0,
+    "objective": 0.184887275,
+    "n_cells": 225
+   },
+   "src": "<project>/handoff/codex_event_campaign_20261205/runs/us7000srb1_claude/refgeom_newbin_20261206/runs/REF_NP1/Solucion.txt",
+   "plane_relation_to_A": "other_plane",
+   "check": {
+    "fault_strike_deg": 353.9,
+    "fault_dip_deg": 46.0,
+    "coverage": {
+     "n_bp": 13,
+     "tolerance_km": 25.0,
+     "grid_along_km": [
+      -94,
+      84
+     ],
+     "grid_across_km": [
+      -53,
+      49
+     ],
+     "bp_along_p5_p95_km": [
+      -3,
+      4
+     ],
+     "beyond_end_km": 0,
+     "beyond_start_km": 0,
+     "frac_outside_footprint": 0.0,
+     "frac_outside_across": 0.0,
+     "across_exceed_p90_km": 0
+    },
+    "direction": {
+     "main_side": "strike_end",
+     "drift_deg": null,
+     "near_half_deg": null,
+     "far_half_deg": null,
+     "bend_deg": null,
+     "far_quarter_across_offset_km": 8,
+     "far_quarter_along_km": 6,
+     "chord_deg": 53.0,
+     "half_footprint_width_km": 51
+    },
+    "advice": {
+     "action": "none",
+     "reason": "BP inside the grid footprint"
+    }
+   },
+   "guard": {
+    "verdict": "different_plane",
+    "strike_difference_deg": 176.7,
+    "action": "compare as a plane choice, not as an extension"
+   },
+   "guard_vs_own_base": {
+    "base": "PB_np1",
+    "base_model": {
+     "grid": "15x15",
+     "dx_km": 11.87,
+     "dy_km": 9.79,
+     "strike": 348.1,
+     "dip": 43.9,
+     "objective": 0.186463609,
+     "n_cells": 225
+    },
+    "n_new_cells": 6,
+    "frac_moment_in_new_cells": 0.007,
+    "new_cells_on_bp_path_frac": 0.0,
+    "new_moment_median_dist_to_bp_km": 82,
+    "bp_beyond_base_covered_frac": null,
+    "objective_change_pct": -0.85,
+    "frac_bp_beyond_base": 0.0,
+    "verdict": "not_needed",
+    "action": "the BP was already inside the base grid; keep the base unless the fit gain is clear (> 1 %) and the new moment sits on the BP"
+   }
+  },
+  "REF_np2": {
+   "label": "W47 reference geometry NP2 re-gridded (patched GF, D-04 diagnostic)",
+   "model": {
+    "grid": "15x15",
+    "dx_km": 11.87,
+    "dy_km": 9.79,
+    "strike": 163.9,
+    "dip": 44.4,
+    "objective": 0.184110597,
+    "n_cells": 225
+   },
+   "src": "<project>/handoff/codex_event_campaign_20261205/runs/us7000srb1_claude/refgeom_newbin_20261206/runs/REF_NP2/Solucion.txt",
+   "plane_relation_to_A": "same_family",
+   "check": {
+    "fault_strike_deg": 163.9,
+    "fault_dip_deg": 44.4,
+    "coverage": {
+     "n_bp": 13,
+     "tolerance_km": 25.0,
+     "grid_along_km": [
+      -94,
+      84
+     ],
+     "grid_across_km": [
+      -55,
+      50
+     ],
+     "bp_along_p5_p95_km": [
+      -3,
+      3
+     ],
+     "beyond_end_km": 0,
+     "beyond_start_km": 0,
+     "frac_outside_footprint": 0.0,
+     "frac_outside_across": 0.0,
+     "across_exceed_p90_km": 0
+    },
+    "direction": {
+     "main_side": "strike_end",
+     "drift_deg": null,
+     "near_half_deg": null,
+     "far_half_deg": null,
+     "bend_deg": null,
+     "far_quarter_across_offset_km": -1,
+     "far_quarter_along_km": 3,
+     "chord_deg": -15.0,
+     "half_footprint_width_km": 52
+    },
+    "advice": {
+     "action": "none",
+     "reason": "BP inside the grid footprint"
+    }
+   },
+   "guard": {
+    "n_new_cells": 14,
+    "frac_moment_in_new_cells": 0.037,
+    "new_cells_on_bp_path_frac": 0.0,
+    "new_moment_median_dist_to_bp_km": 77,
+    "bp_beyond_base_covered_frac": null,
+    "objective_change_pct": 3.78,
+    "frac_bp_beyond_base": 0.0,
+    "verdict": "not_needed",
+    "action": "the BP was already inside the base grid; keep the base unless the fit gain is clear (> 1 %) and the new moment sits on the BP"
+   },
+   "guard_vs_own_base": {
+    "base": "PB_np2",
+    "base_model": {
+     "grid": "15x15",
+     "dx_km": 11.87,
+     "dy_km": 9.79,
+     "strike": 170.6,
+     "dip": 46.2,
+     "objective": 0.188422024,
+     "n_cells": 225
+    },
+    "n_new_cells": 14,
+    "frac_moment_in_new_cells": 0.037,
+    "new_cells_on_bp_path_frac": 0.0,
+    "new_moment_median_dist_to_bp_km": 77,
+    "bp_beyond_base_covered_frac": null,
+    "objective_change_pct": -2.29,
+    "frac_bp_beyond_base": 0.0,
+    "verdict": "not_needed",
+    "action": "the BP was already inside the base grid; keep the base unless the fit gain is clear (> 1 %) and the new moment sits on the BP"
+   }
+  },
+  "STEEP_np1": {
+   "label": "steep-dip variant NP1 re-gridded (patched GF, diagnostic)",
+   "model": {
+    "grid": "15x15",
+    "dx_km": 11.87,
+    "dy_km": 9.31,
+    "strike": 348.1,
+    "dip": 53.9,
+    "objective": 0.185890242,
+    "n_cells": 225
+   },
+   "src": "<project>/handoff/codex_event_campaign_20261205/runs/us7000srb1_claude/refgeom_newbin_20261206/runs/STEEP_NP1/Solucion.txt",
+   "plane_relation_to_A": "other_plane",
+   "check": {
+    "fault_strike_deg": 348.1,
+    "fault_dip_deg": 53.9,
+    "coverage": {
+     "n_bp": 13,
+     "tolerance_km": 25.0,
+     "grid_along_km": [
+      -94,
+      84
+     ],
+     "grid_across_km": [
+      -43,
+      39
+     ],
+     "bp_along_p5_p95_km": [
+      -3,
+      3
+     ],
+     "beyond_end_km": 0,
+     "beyond_start_km": 0,
+     "frac_outside_footprint": 0.0,
+     "frac_outside_across": 0.0,
+     "across_exceed_p90_km": 0
+    },
+    "direction": {
+     "main_side": "strike_start",
+     "drift_deg": null,
+     "near_half_deg": null,
+     "far_half_deg": null,
+     "bend_deg": null,
+     "far_quarter_across_offset_km": 0,
+     "far_quarter_along_km": 3,
+     "chord_deg": 6.5,
+     "half_footprint_width_km": 41
+    },
+    "advice": {
+     "action": "none",
+     "reason": "BP inside the grid footprint"
+    }
+   },
+   "guard": {
+    "verdict": "different_plane",
+    "strike_difference_deg": 177.5,
+    "action": "compare as a plane choice, not as an extension"
+   },
+   "guard_vs_own_base": {
+    "base": "PB_np1",
+    "base_model": {
+     "grid": "15x15",
+     "dx_km": 11.87,
+     "dy_km": 9.79,
+     "strike": 348.1,
+     "dip": 43.9,
+     "objective": 0.186463609,
+     "n_cells": 225
+    },
+    "n_new_cells": 0,
+    "verdict": "no_new_cells"
+   }
+  },
+  "STEEP_np2": {
+   "label": "steep-dip variant NP2 re-gridded (patched GF, diagnostic)",
+   "model": {
+    "grid": "15x15",
+    "dx_km": 11.87,
+    "dy_km": 9.06,
+    "strike": 170.6,
+    "dip": 56.2,
+    "objective": 0.194596693,
+    "n_cells": 225
+   },
+   "src": "<project>/handoff/codex_event_campaign_20261205/runs/us7000srb1_claude/refgeom_newbin_20261206/runs/STEEP_NP2/Solucion.txt",
+   "plane_relation_to_A": "same_family",
+   "check": {
+    "fault_strike_deg": 170.6,
+    "fault_dip_deg": 56.2,
+    "coverage": {
+     "n_bp": 13,
+     "tolerance_km": 25.0,
+     "grid_along_km": [
+      -94,
+      84
+     ],
+     "grid_across_km": [
+      -40,
+      36
+     ],
+     "bp_along_p5_p95_km": [
+      -3,
+      3
+     ],
+     "beyond_end_km": 0,
+     "beyond_start_km": 0,
+     "frac_outside_footprint": 0.0,
+     "frac_outside_across": 0.0,
+     "across_exceed_p90_km": 0
+    },
+    "direction": {
+     "main_side": "strike_end",
+     "drift_deg": null,
+     "near_half_deg": null,
+     "far_half_deg": null,
+     "bend_deg": null,
+     "far_quarter_across_offset_km": -1,
+     "far_quarter_along_km": 3,
+     "chord_deg": -9.4,
+     "half_footprint_width_km": 38
+    },
+    "advice": {
+     "action": "none",
+     "reason": "BP inside the grid footprint"
+    }
+   },
+   "guard": {
+    "n_new_cells": 0,
+    "verdict": "no_new_cells"
+   },
+   "guard_vs_own_base": {
+    "base": "PB_np2",
+    "base_model": {
+     "grid": "15x15",
+     "dx_km": 11.87,
+     "dy_km": 9.79,
+     "strike": 170.6,
+     "dip": 46.2,
+     "objective": 0.188422024,
+     "n_cells": 225
+    },
+    "n_new_cells": 0,
+    "verdict": "no_new_cells"
+   }
+  }
+ },
+ "other_planes": null,
+ "bp_source": "public/data/bp-peaks.csv: EU basic_qc_pass (PSF pass), NA/AU noise_exceedance frames (PSF unresolved, support); 0-18.4 s = T_main of A NP2 as build_b1_results.py; PSF from bp-w37-psf-guard.json",
+ "notes": [
+  "A = published ZR NP2 (ff-zr-np2-v3125.txt, builder PRIM, R1 1.81 % unresolved). Objectives from candidates-20261206.json / ff-refgeom-20261206.json.",
+  "T_main of A is only 18.4 s, so few PSF-pass EU frames enter; sensitivity_w58 repeats the A check to the W58 elongated main-pulse end (24.060000000000002 s).",
+  "No saved W26/W58 grid-extension FF run was found for this event (W58 here is a recovery test, not a longer-grid inversion)."
+ ]
+}

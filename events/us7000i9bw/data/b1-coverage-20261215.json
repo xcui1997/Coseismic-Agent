@@ -1,0 +1,189 @@
+{
+ "schema": "b1_coverage.v1",
+ "event_id": "us7000i9bw",
+ "generated": "2026-12-15",
+ "module": {
+  "path": "<project>/handoff/event_review_magnitude_20261203/ff_coverage_check.py",
+  "sha256_12": "b9275ac93cf3"
+ },
+ "bp_source": {
+  "file": "<project>/handoff/event_review_magnitude_20261203/17_us7000i9bw/public/data/bp-balanced-frames-guarded.csv",
+  "arrays": [
+   "NA (PSF borderline; builder joint uses NA only)"
+  ],
+  "frames": "passes_W40 and not edge",
+  "psf": "<project>/handoff/event_review_magnitude_20261203/17_us7000i9bw/public/data/bp-guards.json"
+ },
+ "A_scan_check": {
+  "name": "v05_NP2",
+  "grid": {
+   "nx": 15,
+   "ny": 15,
+   "dx": 8.26,
+   "dy": 6.1,
+   "nseg": 1,
+   "strike": 291.0,
+   "dip": 35.7,
+   "n_cells": 225,
+   "length_km": 123.9,
+   "width_km": 91.5
+  },
+  "objective": 0.18384032,
+  "check": {
+   "fault_strike_deg": 291.0,
+   "fault_dip_deg": 35.7,
+   "coverage": {
+    "n_bp": 56,
+    "tolerance_km": 25.0,
+    "grid_along_km": [
+     -65,
+     59
+    ],
+    "grid_across_km": [
+     -34,
+     41
+    ],
+    "bp_along_p5_p95_km": [
+     -6,
+     81
+    ],
+    "beyond_end_km": 0,
+    "beyond_start_km": 0,
+    "frac_outside_footprint": 0.11,
+    "frac_outside_across": 0.11,
+    "across_exceed_p90_km": 2
+   },
+   "direction": {
+    "main_side": "strike_end",
+    "drift_deg": 22.7,
+    "near_half_deg": -0.9,
+    "far_half_deg": 25.3,
+    "bend_deg": 26.3,
+    "far_quarter_across_offset_km": 40,
+    "far_quarter_along_km": 67,
+    "chord_deg": 31.1,
+    "half_footprint_width_km": 37
+   },
+   "advice": {
+    "action": "none",
+    "reason": "BP inside the grid footprint"
+   }
+  }
+ },
+ "A_other_planes": {
+  "v05_NP1": {
+   "grid": {
+    "nx": 19,
+    "ny": 11,
+    "dx": 6.52,
+    "dy": 5.89,
+    "nseg": 1,
+    "strike": 127.6,
+    "dip": 55.5,
+    "n_cells": 209,
+    "length_km": 123.9,
+    "width_km": 64.8
+   },
+   "objective": 0.185109779,
+   "check": {
+    "fault_strike_deg": 127.6,
+    "fault_dip_deg": 55.5,
+    "coverage": {
+     "n_bp": 56,
+     "tolerance_km": 25.0,
+     "grid_along_km": [
+      -64,
+      60
+     ],
+     "grid_across_km": [
+      -16,
+      21
+     ],
+     "bp_along_p5_p95_km": [
+      -96,
+      0
+     ],
+     "beyond_end_km": 0,
+     "beyond_start_km": 7,
+     "frac_outside_footprint": 0.18,
+     "frac_outside_across": 0.11,
+     "across_exceed_p90_km": 11
+    },
+    "direction": {
+     "main_side": "strike_start",
+     "drift_deg": -22.1,
+     "near_half_deg": -10.6,
+     "far_half_deg": -18.9,
+     "bend_deg": -8.2,
+     "far_quarter_across_offset_km": -28,
+     "far_quarter_along_km": 73,
+     "chord_deg": -20.9,
+     "half_footprint_width_km": 18
+    },
+    "advice": {
+     "action": "rotate",
+     "reason": "BP path runs -20.9 deg off the fault strike (far-end offset -28 km at 73 km)",
+     "new_strike_deg": 148.4,
+     "test_strikes_deg": [
+      138.0,
+      148.4,
+      158.9
+     ],
+     "end": "strike_start",
+     "extend_km": 13,
+     "extend_cells": 3,
+     "note": "Extend toward the BP only. Do not extend the opposite end or add down-dip rows without their own trigger. Dip stays at the FM value unless an independent tectonic surface is available (then test it as a labelled variant)."
+    }
+   }
+  }
+ },
+ "final_run": {
+  "name": "A v0.5 NP2 (unchanged)",
+  "check": {
+   "fault_strike_deg": 291.0,
+   "fault_dip_deg": 35.7,
+   "coverage": {
+    "n_bp": 56,
+    "tolerance_km": 25.0,
+    "grid_along_km": [
+     -65,
+     59
+    ],
+    "grid_across_km": [
+     -34,
+     41
+    ],
+    "bp_along_p5_p95_km": [
+     -6,
+     81
+    ],
+    "beyond_end_km": 0,
+    "beyond_start_km": 0,
+    "frac_outside_footprint": 0.11,
+    "frac_outside_across": 0.11,
+    "across_exceed_p90_km": 2
+   },
+   "direction": {
+    "main_side": "strike_end",
+    "drift_deg": 22.7,
+    "near_half_deg": -0.9,
+    "far_half_deg": 25.3,
+    "bend_deg": 26.3,
+    "far_quarter_across_offset_km": 40,
+    "far_quarter_along_km": 67,
+    "chord_deg": 31.1,
+    "half_footprint_width_km": 37
+   },
+   "advice": {
+    "action": "none",
+    "reason": "BP inside the grid footprint"
+   }
+  }
+ },
+ "notes": [
+  "A = v0.5 FF NP2 (builder joint A). NP1 checked as other plane.",
+  "BP: NA only (PSF borderline 1994 km2), EU/SA unresolved and not used by the joint; pP ~8 s. Window 0-100 s.",
+  "Objectives for exported txt models from b1-results-20261207.json; tcand/xgrid/ref are old-GF pre-v0.5 runs, paired with ZR old-GF on the same plane.",
+  "No PSF-pass array: check()/guard() fall back to all noise-passing peaks (support only)."
+ ]
+}

@@ -1,0 +1,226 @@
+{
+ "schema": "b1_coverage.v1",
+ "event_id": "us7000qx2g",
+ "generated": "2026-12-15",
+ "source": [
+  "<project>/handoff/b1_final_ff_20261207/coverage_scan/us7000qx2g.json",
+  "<project>/handoff/b_lit_redo_20261214/b1_tests/F4/07_us7000qx2g/EVAL.json"
+ ],
+ "A_NP1_23x9": {
+  "model": {
+   "grid": "23x9",
+   "dx_km": 7.33,
+   "dy_km": 6.63,
+   "strike": 30.0,
+   "dip": 63.7,
+   "objective": 0.143245637,
+   "n_cells": 207
+  },
+  "src": "<project>/handoff/event_review_magnitude_20261203/07_us7000qx2g/public/data/ffzr-np1-model.txt",
+  "check": {
+   "fault_strike_deg": 30.0,
+   "fault_dip_deg": 63.7,
+   "coverage": {
+    "n_bp": 49,
+    "tolerance_km": 25.0,
+    "grid_along_km": [
+     -87,
+     82
+    ],
+    "grid_across_km": [
+     -11,
+     15
+    ],
+    "bp_along_p5_p95_km": [
+     -50,
+     1
+    ],
+    "beyond_end_km": 0,
+    "beyond_start_km": 0,
+    "frac_outside_footprint": 0.04,
+    "frac_outside_across": 0.04,
+    "across_exceed_p90_km": 0
+   },
+   "direction": {
+    "main_side": "strike_start",
+    "drift_deg": 14.3,
+    "near_half_deg": null,
+    "far_half_deg": null,
+    "bend_deg": null,
+    "far_quarter_across_offset_km": 18,
+    "far_quarter_along_km": 48,
+    "chord_deg": 20.2,
+    "half_footprint_width_km": 13
+   },
+   "advice": {
+    "action": "none",
+    "reason": "BP inside the grid footprint"
+   }
+  }
+ },
+ "f4_eval": {
+  "NP1_AS": {
+   "check": {
+    "n_bp": 49,
+    "tolerance_km": 25.0,
+    "grid_along_km": [
+     -131,
+     31
+    ],
+    "grid_across_km": [
+     -11,
+     15
+    ],
+    "bp_along_p5_p95_km": [
+     -50,
+     1
+    ],
+    "beyond_end_km": 0,
+    "beyond_start_km": 0,
+    "frac_outside_footprint": 0.04,
+    "frac_outside_across": 0.04,
+    "across_exceed_p90_km": 0
+   },
+   "guard": {
+    "verdict": "not_needed",
+    "bp_beyond_base_covered_frac": 0.0,
+    "frac_bp_beyond_base": 0.04,
+    "frac_moment_in_new_cells": 0.04,
+    "new_cells_on_bp_path_frac": 0.0,
+    "strike_difference_deg": null
+   },
+   "bp_covered_frac": 0.96,
+   "aftershock_covered_frac": 0.59,
+   "moment_frac_in_new_cells": 0.04
+  },
+  "SLAB_AS": {
+   "check": {
+    "n_bp": 49,
+    "tolerance_km": 25.0,
+    "grid_along_km": [
+     -35,
+     126
+    ],
+    "grid_across_km": [
+     -24,
+     32
+    ],
+    "bp_along_p5_p95_km": [
+     -1,
+     50
+    ],
+    "beyond_end_km": 0,
+    "beyond_start_km": 0,
+    "frac_outside_footprint": 0.0,
+    "frac_outside_across": 0.0,
+    "across_exceed_p90_km": 0
+   },
+   "guard": {
+    "verdict": "different_plane",
+    "bp_beyond_base_covered_frac": null,
+    "frac_bp_beyond_base": null,
+    "frac_moment_in_new_cells": null,
+    "new_cells_on_bp_path_frac": null,
+    "strike_difference_deg": 180.0
+   },
+   "bp_covered_frac": 0.98,
+   "aftershock_covered_frac": 0.74,
+   "moment_frac_in_new_cells": 0.412
+  },
+  "SLAB_ASW": {
+   "check": {
+    "n_bp": 49,
+    "tolerance_km": 25.0,
+    "grid_along_km": [
+     -35,
+     126
+    ],
+    "grid_across_km": [
+     -56,
+     26
+    ],
+    "bp_along_p5_p95_km": [
+     -1,
+     50
+    ],
+    "beyond_end_km": 0,
+    "beyond_start_km": 0,
+    "frac_outside_footprint": 0.0,
+    "frac_outside_across": 0.0,
+    "across_exceed_p90_km": 0
+   },
+   "guard": {
+    "verdict": "different_plane",
+    "bp_beyond_base_covered_frac": null,
+    "frac_bp_beyond_base": null,
+    "frac_moment_in_new_cells": null,
+    "new_cells_on_bp_path_frac": null,
+    "strike_difference_deg": 180.0
+   },
+   "bp_covered_frac": 1.0,
+   "aftershock_covered_frac": 0.82,
+   "moment_frac_in_new_cells": 0.448
+  },
+  "SLAB_C": {
+   "check": {
+    "n_bp": 49,
+    "tolerance_km": 25.0,
+    "grid_along_km": [
+     -87,
+     82
+    ],
+    "grid_across_km": [
+     -24,
+     32
+    ],
+    "bp_along_p5_p95_km": [
+     -1,
+     50
+    ],
+    "beyond_end_km": 0,
+    "beyond_start_km": 0,
+    "frac_outside_footprint": 0.0,
+    "frac_outside_across": 0.0,
+    "across_exceed_p90_km": 0
+   },
+   "guard": {
+    "verdict": "different_plane",
+    "bp_beyond_base_covered_frac": null,
+    "frac_bp_beyond_base": null,
+    "frac_moment_in_new_cells": null,
+    "new_cells_on_bp_path_frac": null,
+    "strike_difference_deg": 180.0
+   },
+   "bp_covered_frac": 0.98,
+   "aftershock_covered_frac": 0.72,
+   "moment_frac_in_new_cells": 0.33
+  },
+  "ctrl": {
+   "check": {
+    "n_bp": 49,
+    "tolerance_km": 25.0,
+    "grid_along_km": [
+     -87,
+     82
+    ],
+    "grid_across_km": [
+     -11,
+     15
+    ],
+    "bp_along_p5_p95_km": [
+     -50,
+     1
+    ],
+    "beyond_end_km": 0,
+    "beyond_start_km": 0,
+    "frac_outside_footprint": 0.04,
+    "frac_outside_across": 0.04,
+    "across_exceed_p90_km": 0
+   },
+   "guard": null,
+   "bp_covered_frac": 0.96,
+   "aftershock_covered_frac": 0.57,
+   "moment_frac_in_new_cells": 0.0
+  }
+ }
+}

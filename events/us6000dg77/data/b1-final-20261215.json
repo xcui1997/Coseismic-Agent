@@ -1,0 +1,157 @@
+{
+ "schema": "b1_final.v2",
+ "event_id": "us6000dg77",
+ "generated": "2026-12-15",
+ "no_new_inversion_in_this_script": true,
+ "source_runs": [
+  "<project>/handoff/ff_rerun_v05_20261206/us6000dg77/ff_v05/us6000dg77/ff/runs_consumer_v2/NP1/B_seed-7",
+  "<project>/handoff/ff_rerun_v05_20261206/us6000dg77/ff_v05/us6000dg77/ff/runs_consumer_v2/NP2/B_seed-7",
+  "public/data/bp-balanced-peaks.csv",
+  "public/data/bp-w37-psf-guard.json",
+  "<project>/handoff/b1_final_ff_20261207/coverage_scan/us6000dg77.json"
+ ],
+ "final_run": "A v0.5 FF NP1 B_seed-7",
+ "selection_rule": "no stage-1 run beat the annealing seed noise; A's FF is kept as the B1 final (no stage-1 FF test was assigned to this event)",
+ "final": {
+  "T_main_s": 42.4,
+  "t95_s": 66.1,
+  "t50_s": 29.0,
+  "bp_end20_s": {
+   "AK": 52.4,
+   "NA": 65.4
+  },
+  "strike": 90.87159,
+  "Mw": 7.65,
+  "peak_slip_m": 4.22,
+  "objective": 0.147668317,
+  "objective_change_vs_A_pct": 0.0,
+  "grid": "31x7 cells 4.95x4.24 km",
+  "strike_deg": 90.9,
+  "dip_deg": 57.6,
+  "max_vel_km_s": 3.125,
+  "t95_saved_s": 66.2,
+  "bp_agreement": {
+   "all_support": {
+    "n": 231,
+    "frac_bp_on_ff_release": 0.83,
+    "bp_along_p10_p90_km": [
+     -21,
+     31
+    ]
+   },
+   "NA": {
+    "n": 136,
+    "frac_bp_on_ff_release": 0.72,
+    "bp_along_p10_p90_km": [
+     -31,
+     15
+    ]
+   },
+   "AK": {
+    "n": 95,
+    "frac_bp_on_ff_release": 0.99,
+    "bp_along_p10_p90_km": [
+     0,
+     40
+    ]
+   },
+   "ff_grid_along_km": [
+    -78,
+    75
+   ]
+  },
+  "coverage": {
+   "n_bp": 231,
+   "tolerance_km": 25.0,
+   "grid_along_km": [
+    -78,
+    75
+   ],
+   "grid_across_km": [
+    -6,
+    9
+   ],
+   "bp_along_p5_p95_km": [
+    -31,
+    40
+   ],
+   "beyond_end_km": 0,
+   "beyond_start_km": 0,
+   "frac_outside_footprint": 0.09,
+   "frac_outside_across": 0.09,
+   "across_exceed_p90_km": 0
+  },
+  "advice": {
+   "action": "none",
+   "reason": "BP inside the grid footprint"
+  }
+ },
+ "comparison_runs": {
+  "A_NP2": {
+   "objective": 0.147713557,
+   "R1_pct": 0.03,
+   "grid": "27x9 cells 5.69x4.09 km",
+   "peak_slip_m": 4.36,
+   "t95_s": 65.2,
+   "bp_agreement": {
+    "all_support": {
+     "n": 231,
+     "frac_bp_on_ff_release": 0.85,
+     "bp_along_p10_p90_km": [
+      -29,
+      21
+     ]
+    },
+    "NA": {
+     "n": 136,
+     "frac_bp_on_ff_release": 0.75,
+     "bp_along_p10_p90_km": [
+      -16,
+      32
+     ]
+    },
+    "AK": {
+     "n": 95,
+     "frac_bp_on_ff_release": 1.0,
+     "bp_along_p10_p90_km": [
+      -37,
+      0
+     ]
+    },
+    "ff_grid_along_km": [
+     -79,
+     75
+    ]
+   },
+   "coverage": {
+    "n_bp": 231,
+    "tolerance_km": 25.0,
+    "grid_along_km": [
+     -79,
+     75
+    ],
+    "grid_across_km": [
+     -13,
+     18
+    ],
+    "bp_along_p5_p95_km": [
+     -37,
+     32
+    ],
+    "beyond_end_km": 0,
+    "beyond_start_km": 0,
+    "frac_outside_footprint": 0.04,
+    "frac_outside_across": 0.04,
+    "across_exceed_p90_km": 0
+   }
+  }
+ },
+ "A_objective": 0.147668317,
+ "bp_note": "NA and AK PSF-unresolved (15,587 / 9,215 km2), no BMFM frame passes basic QC, pP at 3.3 s: support only, no direction or duration from BP",
+ "f5_nondc": {
+  "NDC_pct": 6.7,
+  "eps": 0.0333,
+  "rosler_class": "below GCMT-artefact mean 17.2%",
+  "profile": "v06_shallow"
+ }
+}
