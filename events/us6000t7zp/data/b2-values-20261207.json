@@ -1,0 +1,278 @@
+{
+ "schema": "b2_values.v1",
+ "event_id": "us6000t7zp",
+ "generated": "2026-12-14",
+ "no_new_inversion": true,
+ "source_files": [
+  "public/data/wphase-v05-mechanism.json",
+  "public/data/b1-final-20261207.json (final)",
+  "public/data/b1-joint-20261207.json",
+  "public/data/bp-direction-w56.json",
+  "<project>/handoff/b_lit_redo_20261214/events/31_us6000t7zp/lit.json"
+ ],
+ "literature": "A7 Paper2Skill packages reused (celis2026, mangiagalli2026, yamaguchi2026 preprint; strict exit 0); wong2026 preprint tier 2; riquelme2026 abstract only",
+ "counts": {
+  "agree": 2,
+  "partial": 4,
+  "differ": 0,
+  "na": 1
+ },
+ "rows": [
+  {
+   "key": "Mw",
+   "quantity": "Mw",
+   "unit": "",
+   "compare": "agree",
+   "ours": {
+    "value": 7.53,
+    "source": "A v0.5 FM"
+   },
+   "published": [
+    {
+     "cite": "mangiagalli2026",
+     "label": "Mangiagalli 2026 p.1",
+     "value": 7.53,
+     "lo": null,
+     "hi": null,
+     "page": 1,
+     "quote": "gives M0 = 2.51 × 1020 N m (Mw 7.53)",
+     "tier": 1
+    },
+    {
+     "cite": "wong2026",
+     "label": "Wong 2026 (preprint) p.2",
+     "value": 7.6,
+     "lo": null,
+     "hi": null,
+     "page": 2,
+     "quote": "more consistent with a single 𝑀𝑤 7.6 rupture that propagated unilaterally",
+     "tier": 2
+    },
+    {
+     "cite": "riquelme2026",
+     "label": "Riquelme 2026 (abstract)",
+     "value": 7.6,
+     "lo": null,
+     "hi": null,
+     "page": null,
+     "quote": "a scalar seismic moment equivalent to Mw 7.6",
+     "tier": 3
+    },
+    {
+     "cite": "yamaguchi2026",
+     "label": "Yamaguchi 2026 (preprint) p.6",
+     "value": 7.7,
+     "lo": null,
+     "hi": null,
+     "page": 6,
+     "quote": "MW 7.7",
+     "tier": 1
+    }
+   ]
+  },
+  {
+   "key": "length",
+   "quantity": "Rupture length (ours: L80, B1 final)",
+   "unit": "km",
+   "compare": "partial",
+   "ours": {
+    "value": 173.0,
+    "source": "B1 final FF"
+   },
+   "published": [
+    {
+     "cite": "celis2026",
+     "label": "Celis 2026 p.1",
+     "value": 200,
+     "lo": null,
+     "hi": null,
+     "page": 1,
+     "quote": "the subevents exhibit a relatively compact, ∼200-km-long rupture lasting ∼60 s, with eastward directivity",
+     "tier": 1
+    },
+    {
+     "cite": "yamaguchi2026",
+     "label": "Yamaguchi 2026 (preprint) p.2",
+     "value": 220,
+     "lo": null,
+     "hi": null,
+     "page": 2,
+     "quote": "All models indicate predominantly eastward rupture over approximately 220 km",
+     "tier": 1
+    },
+    {
+     "cite": "wong2026",
+     "label": "Wong 2026 (preprint) p.2",
+     "value": 220,
+     "lo": null,
+     "hi": null,
+     "page": 2,
+     "quote": "∼220 km in 70 s, with pronounced eastward directivity",
+     "tier": 2
+    }
+   ]
+  },
+  {
+   "key": "peak_slip",
+   "quantity": "Peak slip",
+   "unit": "m",
+   "compare": "partial",
+   "ours": {
+    "value": 3.69,
+    "source": "B1 final FF"
+   },
+   "published": [
+    {
+     "cite": "mangiagalli2026",
+     "label": "Mangiagalli 2026 p.1",
+     "value": 2.32,
+     "lo": null,
+     "hi": null,
+     "page": 1,
+     "quote": "with peak slip of 2.32 m",
+     "tier": 1
+    },
+    {
+     "cite": "wong2026",
+     "label": "Wong 2026 (preprint) p.4",
+     "value": 2.6,
+     "lo": null,
+     "hi": null,
+     "page": 4,
+     "quote": "located farther east around the town of Caraballeda with peak slip up to 2.6 m",
+     "tier": 2
+    },
+    {
+     "cite": "yamaguchi2026",
+     "label": "Yamaguchi 2026 (preprint) p.6",
+     "value": 3.45,
+     "lo": 2.9,
+     "hi": 4.0,
+     "page": 6,
+     "quote": "maximum slip range was 2.9–4.0 m, and the average slip range was 1.4–1.9 m",
+     "tier": 1
+    }
+   ]
+  },
+  {
+   "key": "duration",
+   "quantity": "Duration (ours: FF main release)",
+   "unit": "s",
+   "compare": "partial",
+   "ours": {
+    "value": 81.6,
+    "lo": 61.5,
+    "hi": 81.6,
+    "source": "B1 final FF (A grid – final)"
+   },
+   "published": [
+    {
+     "cite": "yamaguchi2026",
+     "label": "Yamaguchi 2026 (preprint) p.7",
+     "value": 56,
+     "lo": null,
+     "hi": null,
+     "page": 7,
+     "quote": "propagate eastward until 56 s",
+     "tier": 1
+    },
+    {
+     "cite": "celis2026",
+     "label": "Celis 2026 p.5",
+     "value": 65,
+     "lo": 60,
+     "hi": 70,
+     "page": 5,
+     "quote": "The total duration is ∼60 to 70 s",
+     "tier": 1
+    },
+    {
+     "cite": "wong2026",
+     "label": "Wong 2026 (preprint) p.2",
+     "value": 70,
+     "lo": null,
+     "hi": null,
+     "page": 2,
+     "quote": "∼220 km in 70 s, with pronounced eastward directivity",
+     "tier": 2
+    },
+    {
+     "cite": "riquelme2026",
+     "label": "Riquelme 2026 (abstract)",
+     "value": 70,
+     "lo": null,
+     "hi": null,
+     "page": null,
+     "quote": "The duration of ∼70 s is approximately twice the value predicted by global scaling laws",
+     "tier": 3
+    }
+   ]
+  },
+  {
+   "key": "speed",
+   "quantity": "Rupture speed (ours: BP slope 5–50 s)",
+   "unit": "km/s",
+   "compare": "partial",
+   "ours": {
+    "value": 4.25,
+    "lo": 2.68,
+    "hi": 4.25,
+    "source": "W56 BP, NA (EU borderline)"
+   },
+   "published": [
+    {
+     "cite": "celis2026",
+     "label": "Celis 2026 east p.8",
+     "value": 3.4,
+     "lo": null,
+     "hi": null,
+     "page": 8,
+     "quote": "the third and fifth patches would yield only 75 km/22 s = 3.4 km/s",
+     "tier": 1
+    },
+    {
+     "cite": "riquelme2026",
+     "label": "Riquelme 2026 local (abstract)",
+     "value": 5.5,
+     "lo": null,
+     "hi": null,
+     "page": null,
+     "quote": "reached supershear velocities of up to ∼ 5.5 km/s at distances of ∼50 km from the hypocenter",
+     "tier": 3
+    },
+    {
+     "cite": "yamaguchi2026",
+     "label": "Yamaguchi 2026 18–34 s (preprint) p.7",
+     "value": 5.75,
+     "lo": 5.5,
+     "hi": 6.0,
+     "page": 7,
+     "quote": "velocity was approximately 5.5–6 km/s (Figure 1f)",
+     "tier": 1
+    }
+   ]
+  },
+  {
+   "key": "dip",
+   "quantity": "Dip",
+   "unit": "deg",
+   "compare": "agree",
+   "ours": {
+    "value": 83.8,
+    "source": "B1 final (S-dipping)"
+   },
+   "published": [
+    {
+     "cite": "mangiagalli2026",
+     "label": "Mangiagalli 2026 (fixed) p.7",
+     "value": 73.7,
+     "lo": null,
+     "hi": null,
+     "page": 7,
+     "quote": "strike 85.9°, dip 73.7°, rake −175.6°",
+     "tier": 1
+    }
+   ]
+  }
+ ]
+}

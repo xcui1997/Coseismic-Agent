@@ -71,8 +71,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2025-02-26",
       "url": "https://doi.org/10.1029/2024JC021880",
       "summary": {
-        "en": "Full text read (open repository copy). Teleseismic P/SH finite fault refined by tsunami modelling against 3 tide gauges and ~7 DARTs: south-dipping plane strike 80°, rake −90°, dip 32.5° (grid search), 152 × 40 km, M0 4.23e20 N m, peak slip 5.2 m, Vr ≤ 2.5 km/s, ~45 s; slip NE of the epicentre toward the trench, up to 2.37 m subsidence; tsunami arrivals required moving the epicentre ~20 km east. The USGS FFM fits the body waves very poorly.",
-        "zh": "已读全文（开放存储副本）。远震 P/SH 有限断层经海啸模拟（3 个验潮站、约 7 个 DART）修正：南倾节面走向 80°、滑动角 −90°、倾角 32.5°（网格搜索），152 × 40 km，M0 4.23e20 N m，峰值滑动 5.2 m，破裂速度 ≤ 2.5 km/s，约 45 s；滑动位于震中东北、靠近海沟，海底沉降最大 2.37 m；海啸到时要求震中东移约 20 km。USGS FFM 对体波拟合很差。"
+        "en": "Earlier summary from an open repository copy; on 2026-12-14 that copy returned a browser check page, so only the abstract was re-checked. Teleseismic P/SH finite fault refined by tsunami modelling against 3 tide gauges and ~7 DARTs: south-dipping plane strike 80°, rake −90°, dip 32.5° (grid search), 152 × 40 km, M0 4.23e20 N m, peak slip 5.2 m, Vr ≤ 2.5 km/s, ~45 s; slip NE of the epicentre toward the trench, up to 2.37 m subsidence; tsunami arrivals required moving the epicentre ~20 km east. The USGS FFM fits the body waves very poorly.",
+        "zh": "早期摘要来自开放存储副本；2026-12-14 该副本返回浏览器验证页，仅复核了摘要。远震 P/SH 有限断层经海啸模拟（3 个验潮站、约 7 个 DART）修正：南倾节面走向 80°、滑动角 −90°、倾角 32.5°（网格搜索），152 × 40 km，M0 4.23e20 N m，峰值滑动 5.2 m，破裂速度 ≤ 2.5 km/s，约 45 s；滑动位于震中东北、靠近海沟，海底沉降最大 2.37 m；海啸到时要求震中东移约 20 km。USGS FFM 对体波拟合很差。"
       }
     },
     {
@@ -84,8 +84,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2026-02-27",
       "url": "https://doi.org/10.5194/nhess-26-943-2026",
       "summary": {
-        "en": "Article page and summary read. SWOT KaRIn imaged the tsunami in a 120 km swath ~1 h after the mainshock, the first 2D satellite map of a tsunami wavefield. A uniform-slip source from GCMT (274/47/−71, 95 × 48 km, 1.7 m) fits gauges and DARTs reasonably; a time-dependent source gets phases right but underestimates amplitudes. The moment tensor is strongly non-double-couple.",
-        "zh": "已读文章页与摘要。SWOT KaRIn 在主震后约 1 小时以 120 km 宽条带成像海啸，为首个二维卫星海啸波场图。基于 GCMT 的均匀滑动源（274/47/−71，95 × 48 km，1.7 m）较好拟合验潮站与 DART；时变震源相位正确但低估振幅。矩张量强烈偏离双力偶。"
+        "en": "Full text read (Paper2Skill package, 2026-12-14). SWOT KaRIn imaged the tsunami in a 120 km swath ~1 h after the mainshock, the first 2D satellite map of a tsunami wavefield. A uniform-slip source from GCMT (274/47/−71, 95 × 48 km, 1.7 m) fits gauges and DARTs reasonably; a time-dependent source gets phases right but underestimates amplitudes. The moment tensor is strongly non-double-couple.",
+        "zh": "已读全文（2026-12-14 Paper2Skill 包）。SWOT KaRIn 在主震后约 1 小时以 120 km 宽条带成像海啸，为首个二维卫星海啸波场图。基于 GCMT 的均匀滑动源（274/47/−71，95 × 48 km，1.7 m）较好拟合验潮站与 DART；时变震源相位正确但低估振幅。矩张量强烈偏离双力偶。"
       }
     },
     {
@@ -97,8 +97,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2026-01-28",
       "url": "https://doi.org/10.1007/s11069-025-07902-z",
       "summary": {
-        "en": "Abstract read (full text behind login). New Zealand broadband array processing plus W-phase and tsunami analysis delineates the rupture extent without scaling laws; the array-derived source correlates well with post-event finite-fault inversion and synthetic tsunamis are > 70% coherent with coastal records.",
-        "zh": "已读摘要（全文需登录）。新西兰宽频阵列处理结合 W-phase 与海啸分析，不用定标律直接圈定破裂范围；阵列震源与震后有限断层反演吻合，合成海啸与沿岸记录相干度 > 70%。"
+        "en": "Full text read (open access, 2026-12-14): MUSIC radiators give ~78 km and 35 s, ~2.2 km/s (p.11). New Zealand broadband array processing plus W-phase and tsunami analysis delineates the rupture extent without scaling laws; the array-derived source correlates well with post-event finite-fault inversion and synthetic tsunamis are > 70% coherent with coastal records.",
+        "zh": "已读全文（开放获取，2026-12-14）：MUSIC 辐射源给出约 78 km、35 秒、约 2.2 km/s（p.11）。新西兰宽频阵列处理结合 W-phase 与海啸分析，不用定标律直接圈定破裂范围；阵列震源与震后有限断层反演吻合，合成海啸与沿岸记录相干度 > 70%。"
       }
     },
     {

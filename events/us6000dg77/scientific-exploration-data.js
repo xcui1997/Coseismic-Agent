@@ -58,8 +58,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2021-12-01",
       "url": "https://doi.org/10.1785/0320210035",
       "summary": {
-        "en": "Own W-phase 276.9/21.2/94.8, Mw 7.68; Slab2-following fault (5° at the trench to 37° at 30 km) with 70 P + 33 SH: slip up to 4.2 m at 10–25 km, negligible above 10 km, bilateral ~100 km, ~50 s, stress drop ~5.5 MPa; not a tsunami earthquake; three Mw 5.6–6.1 thrust foreshocks in the preceding hour; many normal-faulting aftershocks south of the trench (full text read).",
-        "zh": "自算 W-phase 276.9/21.2/94.8、Mw 7.68；沿 Slab2 的断层（海沟处 5°，30 km 处 37°），70 条 P + 33 条 SH：滑动最大 4.2 m，位于 10–25 km，10 km 以上可忽略，双侧约 100 km、约 50 s，应力降约 5.5 MPa；非海啸地震；主震前 1 小时有三次 Mw 5.6–6.1 逆冲前震；海沟以南有大量正断层余震（已读全文）。"
+        "en": "Own W-phase 276.9/21.2/94.8, Mw 7.68; Slab2-following fault (5° at the trench to 37° at 30 km) with 70 P + 33 SH: slip up to 4.2 m at 10–25 km, negligible above 10 km, bilateral ~100 km, ~50 s, stress drop ~5.5 MPa; not a tsunami earthquake; three Mw 5.6–6.1 thrust foreshocks in the preceding hour; many normal-faulting aftershocks south of the trench (earlier summary; abstract only in the 2026-12-14 check, full text not retrievable).",
+        "zh": "自算 W-phase 276.9/21.2/94.8、Mw 7.68；沿 Slab2 的断层（海沟处 5°，30 km 处 37°），70 条 P + 33 条 SH：滑动最大 4.2 m，位于 10–25 km，10 km 以上可忽略，双侧约 100 km、约 50 s，应力降约 5.5 MPa；非海啸地震；主震前 1 小时有三次 Mw 5.6–6.1 逆冲前震；海沟以南有大量正断层余震（早期摘要；2026-12-14 核查仅读摘要，全文无法获取）。"
       }
     },
     {
@@ -71,8 +71,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2022-11-10",
       "url": "https://doi.org/10.1029/2022EA002346",
       "summary": {
-        "en": "Tsunami waveform inversion on a 120 × 60 km plane (279/23/101, top at the trench): slip peaks 4.1 m near the trench, M0 3.39e20 N m (Mw 7.65), best fit to 50–500 s seismic waves with slow 1.0 km/s rupture; maxima Lenakel 135 cm, Lifou 37 cm (full text read).",
-        "zh": "在 120 × 60 km 断层（279/23/101，顶边位于海沟）上反演海啸波形：滑动峰值 4.1 m 位于海沟附近，M0 3.39e20 N m（Mw 7.65），以 1.0 km/s 慢破裂最好拟合 50–500 s 地震波；最大波幅 Lenakel 135 cm、Lifou 37 cm（已读全文）。"
+        "en": "Tsunami waveform inversion on a 120 × 60 km plane (279/23/101, top at the trench): slip peaks 4.1 m near the trench, M0 3.39e20 N m (Mw 7.65), best fit to 50–500 s seismic waves with slow 1.0 km/s rupture; maxima Lenakel 135 cm, Lifou 37 cm (earlier summary; abstract only in the 2026-12-14 check, full text not retrievable).",
+        "zh": "在 120 × 60 km 断层（279/23/101，顶边位于海沟）上反演海啸波形：滑动峰值 4.1 m 位于海沟附近，M0 3.39e20 N m（Mw 7.65），以 1.0 km/s 慢破裂最好拟合 50–500 s 地震波；最大波幅 Lenakel 135 cm、Lifou 37 cm（早期摘要；2026-12-14 核查仅读摘要，全文无法获取）。"
       }
     },
     {
@@ -84,8 +84,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2023-02-02",
       "url": "https://doi.org/10.5194/nhess-23-393-2023",
       "summary": {
-        "en": "COMCOT models of three 2021 sources (uniform GCMT slip, Gusman inversion, USGS FFM) and an Mw 8.2 scenario; >28 cm at 8 gauges and ~1.3–1.5 m at resonant Lenakel; the Norfolk Ridge acts as a waveguide; it says the USGS FFM used GPS, whereas the USGS FSP lists GPS = 0 (full text read).",
-        "zh": "用 COMCOT 模拟三种 2021 源（均匀 GCMT 滑动、Gusman 反演、USGS FFM）和 Mw 8.2 情景；8 个验潮站超过 28 cm，共振港 Lenakel 约 1.3–1.5 m；诺福克海岭起波导作用；文中称 USGS FFM 用了 GPS，而 USGS FSP 列 GPS = 0（已读全文）。"
+        "en": "COMCOT models of three 2021 sources (uniform GCMT slip, Gusman inversion, USGS FFM) and an Mw 8.2 scenario; >28 cm at 8 gauges and ~1.3–1.5 m at resonant Lenakel; the Norfolk Ridge acts as a waveguide; it says the USGS FFM used GPS, whereas the USGS FSP lists GPS = 0 (full text read; Paper2Skill package 2026-12-14).",
+        "zh": "用 COMCOT 模拟三种 2021 源（均匀 GCMT 滑动、Gusman 反演、USGS FFM）和 Mw 8.2 情景；8 个验潮站超过 28 cm，共振港 Lenakel 约 1.3–1.5 m；诺福克海岭起波导作用；文中称 USGS FFM 用了 GPS，而 USGS FSP 列 GPS = 0（已读全文；2026-12-14 Paper2Skill 包）。"
       }
     },
     {
@@ -97,8 +97,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2025-02-26",
       "url": "https://doi.org/10.1029/2024JC021880",
       "summary": {
-        "en": "The Ye et al. model under-predicts tsunami amplitudes; the preferred 2021 model (75 × 165 km, dip 5–38°, hypocentre moved up-dip) has centroid 12.4 km, peak slip 7.5 m, Mw 7.69, rupture time 55 s, seafloor uplift 1.31 m; the 19 May 2023 Mw 7.7 outer-rise event ~95 km WSW (80°/32.5° S-dipping) gives opposite tsunami polarity (full text read).",
-        "zh": "Ye 等模型低估海啸波幅；优选 2021 模型（75 × 165 km，倾角 5–38°，震源上移）质心 12.4 km、峰值滑动 7.5 m、Mw 7.69、破裂 55 s、海底抬升 1.31 m；约 95 km 西南西的 2023 年 5 月 19 日 Mw 7.7 外隆事件（80°/32.5° 南倾）海啸初动极性相反（已读全文）。"
+        "en": "The Ye et al. model under-predicts tsunami amplitudes; the preferred 2021 model (75 × 165 km, dip 5–38°, hypocentre moved up-dip) has centroid 12.4 km, peak slip 7.5 m, Mw 7.69, rupture time 55 s, seafloor uplift 1.31 m; the 19 May 2023 Mw 7.7 outer-rise event ~95 km WSW (80°/32.5° S-dipping) gives opposite tsunami polarity (earlier summary; abstract only in the 2026-12-14 check, full text not retrievable).",
+        "zh": "Ye 等模型低估海啸波幅；优选 2021 模型（75 × 165 km，倾角 5–38°，震源上移）质心 12.4 km、峰值滑动 7.5 m、Mw 7.69、破裂 55 s、海底抬升 1.31 m；约 95 km 西南西的 2023 年 5 月 19 日 Mw 7.7 外隆事件（80°/32.5° 南倾）海啸初动极性相反（早期摘要；2026-12-14 核查仅读摘要，全文无法获取）。"
       }
     },
     {
@@ -110,8 +110,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2021-11-16",
       "url": "https://doi.org/10.5194/nhess-21-3489-2021",
       "summary": {
-        "en": "The 2018 sequence near Maré: Mw 7.1 interplate thrust (29 Aug 2018), then the Mw 7.5 normal-faulting event in the down-going plate (5 Dec 2018) followed 2 h 25 min later by an Mw 6.8 thrust; ~1.5 m tsunami at Lenakel (abstract and partial text read).",
-        "zh": "2018 年马雷附近序列：Mw 7.1 板间逆冲（2018-08-29），之后俯冲板内 Mw 7.5 正断层（2018-12-05），2 小时 25 分后 Mw 6.8 逆冲；Lenakel 海啸约 1.5 m（已读摘要与部分正文）。"
+        "en": "The 2018 sequence near Maré: Mw 7.1 interplate thrust (29 Aug 2018), then the Mw 7.5 normal-faulting event in the down-going plate (5 Dec 2018) followed 2 h 25 min later by an Mw 6.8 thrust; ~1.5 m tsunami at Lenakel (full text read 2026-12-14; no content on the 2021 event).",
+        "zh": "2018 年马雷附近序列：Mw 7.1 板间逆冲（2018-08-29），之后俯冲板内 Mw 7.5 正断层（2018-12-05），2 小时 25 分后 Mw 6.8 逆冲；Lenakel 海啸约 1.5 m（2026-12-14 已读全文；无 2021 年事件内容）。"
       }
     }
   ],

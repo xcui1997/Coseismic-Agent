@@ -110,8 +110,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2026-07-23",
       "url": "https://doi.org/10.21203/rs.3.rs-10354213/v1",
       "summary": {
-        "en": "Tsunami-source inversion of offshore pressure-gauge data: the main uplift (~100 km E–W × 50 km N–S) lies mostly up-dip of the hypocentre; best rectangle 40 km long × 116 km wide, 0.6 m uniform slip (Mw 7.4); this far-offshore up-dip slip is poorly resolved by land data; width ≈ 3 × length departs from interplate scaling (abstract read).",
-        "zh": "离岸压力计海啸源反演：主要抬升区（东西约 100 km × 南北 50 km）大多位于震源上倾方向；最佳矩形长 40 km、宽 116 km、均匀滑动 0.6 m（Mw 7.4）；陆地资料难以分辨这部分远海上倾滑动；宽度约为长度 3 倍，偏离板间地震标度（已读摘要）。"
+        "en": "Tsunami-source inversion of offshore pressure-gauge data: the main uplift (~100 km E–W × 50 km N–S) lies mostly up-dip of the hypocentre; best rectangle 40 km long × 116 km wide, 0.6 m uniform slip (Mw 7.4); this far-offshore up-dip slip is poorly resolved by land data; width ≈ 3 × length departs from interplate scaling (full text read; preprint, not peer reviewed).",
+        "zh": "离岸压力计海啸源反演：主要抬升区（东西约 100 km × 南北 50 km）大多位于震源上倾方向；最佳矩形长 40 km、宽 116 km、均匀滑动 0.6 m（Mw 7.4）；陆地资料难以分辨这部分远海上倾滑动；宽度约为长度 3 倍，偏离板间地震标度（已读全文；预印本，未经同行评审）。"
       }
     },
     {
@@ -123,8 +123,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2026-10-26",
       "url": "https://doi.org/10.1186/s40623-026-02573-x",
       "summary": {
-        "en": "GEONET coseismic displacements of four M~7.5 interplate events (1994, 2011, 2025, 2026): 2025, 1994 and 2026 ruptured the northern, central and southern parts of the 1968 source; 2011 and 2026 displacements are nearly identical (recurrent rupture); 2025 and 2026 may load the central 1994 asperity (abstract read).",
-        "zh": "四次 M~7.5 板间地震（1994、2011、2025、2026）的 GEONET 同震位移：2025、1994、2026 年分别破裂 1968 年震源区的北、中、南部；2011 与 2026 位移几乎相同（重复破裂）；2025 与 2026 年可能加载中部的 1994 年凹凸体（已读摘要）。"
+        "en": "GEONET coseismic displacements of four M~7.5 interplate events (1994, 2011, 2025, 2026): 2025, 1994 and 2026 ruptured the northern, central and southern parts of the 1968 source; 2011 and 2026 displacements are nearly identical (recurrent rupture); 2025 and 2026 may load the central 1994 asperity (full text read (Paper2Skill package, strict verify passed)).",
+        "zh": "四次 M~7.5 板间地震（1994、2011、2025、2026）的 GEONET 同震位移：2025、1994、2026 年分别破裂 1968 年震源区的北、中、南部；2011 与 2026 位移几乎相同（重复破裂）；2025 与 2026 年可能加载中部的 1994 年凹凸体（已读全文（Paper2Skill 包，严格校验通过））。"
       }
     },
     {
@@ -214,8 +214,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2026-10",
       "url": "https://doi.org/10.3130/aijs.91.1145",
       "summary": {
-        "en": "For 2025 (MJ 7.5) one strong-motion generation area coincides with the large-slip area and another lies deeper; for 1994 three such areas lie near the edge of the large-slip area (abstract read).",
-        "zh": "2025 年（MJ 7.5）一个强震动生成区与大滑动区重合，另一个更深；1994 年三个强震动生成区位于大滑动区边缘（已读摘要）。"
+        "en": "For 2025 (MJ 7.5) one strong-motion generation area coincides with the large-slip area and another lies deeper; for 1994 three such areas lie near the edge of the large-slip area (full text read, Japanese with English abstract).",
+        "zh": "2025 年（MJ 7.5）一个强震动生成区与大滑动区重合，另一个更深；1994 年三个强震动生成区位于大滑动区边缘（已读全文，日文附英文摘要）。"
       }
     },
     {
@@ -227,8 +227,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2026-08-20",
       "url": "https://doi.org/10.21203/rs.3.rs-10595184/v1",
       "summary": {
-        "en": "Joint teleseismic-P, strong-motion and GNSS inversion splits the 1994 event into two NW–SE-aligned patches with north-westward rupture; patch limits match gravity segmentation (abstract read; it does not discuss 2025 directly).",
-        "zh": "远场 P、强震与 GNSS 联合反演把 1994 年地震分为两个 NW—SE 排列的斑块，破裂向西北扩展；斑块边界与重力分段一致（已读摘要；未直接讨论 2025 年）。"
+        "en": "Joint teleseismic-P, strong-motion and GNSS inversion splits the 1994 event into two NW–SE-aligned patches with north-westward rupture; patch limits match gravity segmentation (full text read; preprint, not peer reviewed; it mentions 2025 only as context citing others).",
+        "zh": "远场 P、强震与 GNSS 联合反演把 1994 年地震分为两个 NW—SE 排列的斑块，破裂向西北扩展；斑块边界与重力分段一致（已读全文；预印本，未经同行评审；仅引用他人文献提及 2025 年）。"
       }
     },
     {

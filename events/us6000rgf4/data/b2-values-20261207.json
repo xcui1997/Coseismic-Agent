@@ -1,0 +1,236 @@
+{
+ "schema": "b2_values.v1",
+ "event_id": "us6000rgf4",
+ "generated": "2026-12-14",
+ "no_new_inversion": true,
+ "source_files": [
+  "public/data/fm-v05-solution.json",
+  "public/data/wphase-v05-mechanism.json",
+  "public/data/b1-results-20261207.json",
+  "public/data/b1-joint-20261207.json",
+  "<project>/handoff/b_lit_redo_20261214/events/22_us6000rgf4/lit.json"
+ ],
+ "sources": [
+  "ours: page saved products",
+  "published: page-anchored lit.json (blit.v1); USGS/EarthScope rows are agency products (tier 3)"
+ ],
+ "note": "lodolo2026 reports the 22 Aug and 10 Oct 2025 doublet; only values it attributes to 10 October (or to both events) are used here.",
+ "counts": {
+  "agree": 5,
+  "partial": 1,
+  "differ": 0,
+  "na": 2
+ },
+ "R1_pct_v05": 3.53,
+ "p_axis_trend_plunge_deg": [
+  57.6,
+  10.7
+ ],
+ "rows": [
+  {
+   "key": "Mw",
+   "quantity": "Mw",
+   "unit": "",
+   "compare": "agree",
+   "ours": {
+    "value": 7.65,
+    "lo": null,
+    "hi": null,
+    "source": "A v0.5 FM"
+   },
+   "published": [
+    {
+     "cite": "lodolo2026",
+     "label": "Lodolo 2026 p.3",
+     "value": 7.6,
+     "lo": null,
+     "hi": null,
+     "page": 3,
+     "quote": "The Mw 7.5 earthquake on August 22 and Mw 7.6 on October 10"
+    },
+    {
+     "cite": "usgs_products",
+     "label": "USGS Mww (agency product)",
+     "value": 7.62,
+     "lo": null,
+     "hi": null,
+     "page": null,
+     "quote": "USGS Mww (M0 3.42e20 N m) — agency product"
+    }
+   ]
+  },
+  {
+   "key": "strike",
+   "quantity": "Strike of the WNW plane",
+   "unit": "deg",
+   "compare": "partial",
+   "ours": {
+    "value": 285.0,
+    "lo": null,
+    "hi": null,
+    "source": "A v0.5 NP1 105/85 as 285",
+    "text": "NP1 105/85 (= 285° near-vertical); FF plane unresolved, NNE 13/70 lower by R1 3.53% (< 5%)"
+   },
+   "published": [
+    {
+     "cite": "lodolo2026",
+     "label": "Lodolo 2026 p.3 (GCMT strikes)",
+     "value": 285,
+     "lo": null,
+     "hi": null,
+     "page": 3,
+     "quote": "whereas the focal mechanisms of the two main shocks yield strike orientations near 285°"
+    },
+    {
+     "cite": "usgs_products",
+     "label": "USGS Mww (agency product)",
+     "value": 284,
+     "lo": null,
+     "hi": null,
+     "page": null,
+     "quote": "Mww 284/88/5 (or 194/85/178)"
+    }
+   ]
+  },
+  {
+   "key": "depth",
+   "quantity": "Centroid depth",
+   "unit": "km",
+   "compare": "agree",
+   "ours": {
+    "value": 14.0,
+    "lo": 14.1,
+    "hi": 14.3,
+    "source": "A v0.5 FM; bar = FF moment centroid"
+   },
+   "published": [
+    {
+     "cite": "usgs_products",
+     "label": "USGS Mww (agency product)",
+     "value": 13.5,
+     "lo": null,
+     "hi": null,
+     "page": null,
+     "quote": "Mww centroid 13.5 km"
+    }
+   ]
+  },
+  {
+   "key": "length",
+   "quantity": "Rupture length (ours FF L80; theirs scaling expectation)",
+   "unit": "km",
+   "compare": "na",
+   "ours": {
+    "value": 83.0,
+    "lo": 83.0,
+    "hi": 87.0,
+    "source": "A FF L80, NP2-NP1"
+   },
+   "published": [
+    {
+     "cite": "lodolo2026",
+     "label": "Lodolo 2026 p.4 (scaling, not measured)",
+     "value": 100,
+     "lo": null,
+     "hi": null,
+     "page": 4,
+     "quote": "given the expected ~100 km rupture length for an event of this magnitude"
+    }
+   ]
+  },
+  {
+   "key": "direction",
+   "quantity": "Rupture direction",
+   "unit": "",
+   "compare": "na",
+   "ours": {
+    "value": null,
+    "text": "no direction claimed (SA no noise run, W79); SA peaks to T_main mean 20 km at 6°, later frames 30-60 km NNE",
+    "source": "BP (descriptive)"
+   },
+   "published": [
+    {
+     "cite": "lodolo2026",
+     "label": "Lodolo 2026 p.3",
+     "value": null,
+     "text": "purely bilateral, WNW and ESE (GSN BP)",
+     "page": 3
+    }
+   ]
+  },
+  {
+   "key": "timing",
+   "quantity": "Delay of main high-frequency radiation",
+   "unit": "s",
+   "compare": "agree",
+   "ours": {
+    "value": 21.0,
+    "lo": 10.0,
+    "hi": 22.0,
+    "source": "FF moment-rate peak; bar = SA strongest power"
+   },
+   "published": [
+    {
+     "cite": "lodolo2026",
+     "label": "Lodolo 2026 p.3 (peak coherence)",
+     "value": 15,
+     "lo": null,
+     "hi": null,
+     "page": 3,
+     "quote": "whereas in October it is delayed by approximately 15 s (Fig. S2)"
+    },
+    {
+     "cite": "earthscope_bp",
+     "label": "EarthScope GSN BP (agency product)",
+     "value": 20.9,
+     "lo": 15.9,
+     "hi": 25.9,
+     "page": null,
+     "quote": "GSN power >= 0.2 at 15.9-25.9 s"
+    }
+   ]
+  },
+  {
+   "key": "p_axis",
+   "quantity": "P-axis trend vs present SHmax",
+   "unit": "deg",
+   "compare": "agree",
+   "ours": {
+    "value": 58,
+    "lo": null,
+    "hi": null,
+    "source": "A v0.5 tensor P axis (plunge 11°)"
+   },
+   "published": [
+    {
+     "cite": "maestro2026",
+     "label": "Maestro 2026 p.13 (regional SHmax)",
+     "value": 50,
+     "lo": 12,
+     "hi": 79,
+     "page": 13,
+     "quote": "These focal mechanisms define a predominant NE-SW SH direction, with an azimuth range of N012E-N079E and a standard deviation of 19◦"
+    }
+   ]
+  },
+  {
+   "key": "hf_location",
+   "quantity": "HF radiation location",
+   "unit": "",
+   "compare": "agree",
+   "ours": {
+    "value": null,
+    "text": "SA power-weighted mean 20 km from the epicentre, 6 km from the FF moment centroid",
+    "source": "BP SA"
+   },
+   "published": [
+    {
+     "cite": "earthscope_bp",
+     "label": "EarthScope GSN (agency product)",
+     "value": null,
+     "text": "stationary at the grid centre (preliminary epicentre)"
+    }
+   ]
+  }
+ ]
+}

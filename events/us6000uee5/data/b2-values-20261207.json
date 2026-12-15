@@ -1,0 +1,118 @@
+{
+ "schema": "b2_values.v1",
+ "event_id": "us6000uee5",
+ "generated": "2026-12-14",
+ "no_new_inversion": true,
+ "source_files": [
+  "public/data/fm-v05-solution.json",
+  "public/data/b1-results-20261207.json",
+  "<project>/handoff/b_lit_redo_20261214/events/33_us6000uee5/lit.json"
+ ],
+ "published_basis": "agency products only (no same-event paper exists, search 2026-12-14)",
+ "rows": [
+  {
+   "key": "Mw",
+   "quantity": "Mw",
+   "unit": "",
+   "compare": "agree",
+   "ours": {
+    "value": 7.35,
+    "source": "A v0.5 FM"
+   },
+   "published": [
+    {
+     "cite": "USGS_FF_uee5",
+     "label": "USGS FF (product)",
+     "value": 7.36
+    },
+    {
+     "cite": "USGS_MT_uee5",
+     "label": "USGS Mww (product)",
+     "value": 7.37
+    },
+    {
+     "cite": "GCMT_quick",
+     "label": "GCMT quick (product)",
+     "value": 7.35
+    }
+   ]
+  },
+  {
+   "key": "dip",
+   "quantity": "Dip of the NE-trending plane",
+   "unit": "°",
+   "compare": "partial",
+   "ours": {
+    "value": 80.4,
+    "source": "A v0.5 FM NP1 (unresolved)"
+   },
+   "published": [
+    {
+     "cite": "USGS_FF_uee5",
+     "label": "USGS FF 233/68 (product)",
+     "value": 68
+    }
+   ]
+  },
+  {
+   "key": "depth",
+   "quantity": "Depth (ours: FM centroid; FF moment centroid range)",
+   "unit": "km",
+   "compare": "agree",
+   "ours": {
+    "value": 12.0,
+    "lo": 12.0,
+    "hi": 14.0,
+    "source": "A FM / A FF"
+   },
+   "published": [
+    {
+     "cite": "USGS_MT_uee5",
+     "label": "USGS Mww depth (product)",
+     "value": 11.5
+    },
+    {
+     "cite": "USGS_FF_uee5",
+     "label": "USGS FF hypocentre (product)",
+     "value": 10
+    }
+   ]
+  },
+  {
+   "key": "peak_slip",
+   "quantity": "Peak slip",
+   "unit": "m",
+   "compare": "partial",
+   "ours": {
+    "value": 4.65,
+    "lo": 4.03,
+    "hi": 4.65,
+    "source": "A FF NP1–NP2"
+   },
+   "published": [
+    {
+     "cite": "USGS_FF_uee5",
+     "label": "USGS FF (product)",
+     "value": 5.4
+    }
+   ]
+  },
+  {
+   "key": "rupture_speed",
+   "quantity": "Rupture speed",
+   "unit": "km/s",
+   "compare": "na",
+   "ours": {
+    "value": null,
+    "text": "none"
+   },
+   "published": [
+    {
+     "cite": "USGS_FF_uee5",
+     "label": "USGS mean 1.47 (product)",
+     "value": null
+    }
+   ]
+  }
+ ]
+}

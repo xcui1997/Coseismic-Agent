@@ -1,0 +1,390 @@
+{
+ "schema": "b2_values.v1",
+ "event_id": "us6000pi9w",
+ "generated": "2026-12-14",
+ "no_new_inversion": true,
+ "source_files": [
+  "public/data/ff-v06-rerun-summary.json",
+  "public/data/ff-v06-eval.json",
+  "public/data/b1-joint-20261207.json",
+  "<project>/handoff/b_lit_redo_20261214/events/35_us6000pi9w/lit.json"
+ ],
+ "ours_basis": "A FM v0.6 (CHG-20261211-01) and A FF rerun on v0.6; BP from the A layer",
+ "r1_pct": 1.71,
+ "planes": [
+  [
+   163.1,
+   59.8,
+   -100.7
+  ],
+  [
+   3.7,
+   31.9,
+   -72.3
+  ]
+ ],
+ "bp_centroid_km": {
+  "EU": 15.0,
+  "AU": 17.2
+ },
+ "counts": {
+  "agree": 4,
+  "partial": 2,
+  "differ": 2,
+  "na": 0
+ },
+ "rows": [
+  {
+   "key": "Mw",
+   "quantity": "Mw",
+   "unit": "",
+   "compare": "agree",
+   "ours": {
+    "value": 7.11,
+    "source": "A v0.6 FM"
+   },
+   "published": [
+    {
+     "cite": "xu2025cee",
+     "value": 7.1,
+     "lo": null,
+     "hi": null,
+     "page": 6,
+     "quote": "the total energy release is equivalent to an Mw 7.1 earthquake",
+     "label": "Xu 2025 (p.6)"
+    },
+    {
+     "cite": "zou2026srl",
+     "value": 7.0,
+     "lo": null,
+     "hi": null,
+     "page": 6,
+     "quote": "The moment magnitude calculated using our best-fit slip model ... is 7.0",
+     "label": "Zou 2026 preprint (p.6)"
+    },
+    {
+     "cite": "he2026cee",
+     "value": 6.97,
+     "lo": null,
+     "hi": null,
+     "page": 6,
+     "quote": "The total seismic moment is 3.18 × 10^19 N m (MW 6.97)",
+     "label": "He 2026 dynamic (p.6)"
+    },
+    {
+     "cite": "usgs2025",
+     "label": "USGS Mww (product)",
+     "value": 7.1,
+     "lo": null,
+     "hi": null,
+     "page": null,
+     "quote": "Mww 7.1 (agency product)"
+    }
+   ]
+  },
+  {
+   "key": "dip",
+   "quantity": "Dip of west-dipping plane",
+   "unit": "°",
+   "compare": "partial",
+   "ours": {
+    "value": 60.0,
+    "source": "A v0.6 FM NP1; FF R1 1.71% unresolved"
+   },
+   "published": [
+    {
+     "cite": "xu2025cee",
+     "value": 60,
+     "lo": 32,
+     "hi": 60,
+     "page": 3,
+     "quote": "a westward-dipping fault, with a dip angle of 60° at the Earth’s surface and 32° in the down-dip portion",
+     "label": "Xu 2025 listric (p.3)"
+    },
+    {
+     "cite": "liu2025rs",
+     "value": 55,
+     "lo": null,
+     "hi": null,
+     "page": 7,
+     "quote": "a westward dip and a relatively steep dip angle of about 55°",
+     "label": "Liu 2025 (p.7)"
+    },
+    {
+     "cite": "he2026cee",
+     "value": 55.5,
+     "lo": null,
+     "hi": null,
+     "page": 4,
+     "quote": "corresponding to an optimal dip angle of 55.5°",
+     "label": "He 2026 (p.4)"
+    },
+    {
+     "cite": "zou2026srl",
+     "value": 65,
+     "lo": 60,
+     "hi": 70,
+     "page": 6,
+     "quote": "The estimated best-fit average dip angles are 65°±5° for the main fault and a 70°±15° for the sub-fault",
+     "label": "Zou 2026 preprint (p.6)"
+    },
+    {
+     "cite": "wei2026cee",
+     "value": 46,
+     "lo": 38,
+     "hi": 51,
+     "page": 2,
+     "quote": "yields strikes of 181°, 192°, and 180° for S1, S2, and S3, with corresponding dip angles of 51°, 46°, and 38°",
+     "label": "Wei 2026 S1–S3 (p.2)"
+    }
+   ]
+  },
+  {
+   "key": "slip_depth",
+   "quantity": "Slip depth (ours: FF moment centroid; published: peak-slip depth)",
+   "unit": "km",
+   "compare": "partial",
+   "ours": {
+    "value": 10.9,
+    "lo": 9.6,
+    "hi": 12.2,
+    "source": "A FF v0.6, both planes"
+   },
+   "published": [
+    {
+     "cite": "liu2025rs",
+     "value": 5,
+     "lo": null,
+     "hi": null,
+     "page": 7,
+     "quote": "the maximum rupture occurring around 5 km depth",
+     "label": "Liu 2025 (p.7)"
+    },
+    {
+     "cite": "he2026cee",
+     "value": 5,
+     "lo": 4,
+     "hi": 6,
+     "page": 4,
+     "quote": "approximately 5 m at depths of 4–6 km",
+     "label": "He 2026 (p.4)"
+    },
+    {
+     "cite": "zou2026srl",
+     "value": 6,
+     "lo": null,
+     "hi": null,
+     "page": 6,
+     "quote": "occurs at a relatively shallow depth of ∼6 km",
+     "label": "Zou 2026 preprint (p.6)"
+    },
+    {
+     "cite": "ma2026ncomms",
+     "value": 7.5,
+     "lo": 5,
+     "hi": 10,
+     "page": 4,
+     "quote": "with slip on F1 and the southern part of F2 concentrated between the depth of 5–10 km",
+     "label": "Ma 2026 (p.4)"
+    }
+   ]
+  },
+  {
+   "key": "peak_slip",
+   "quantity": "Peak slip",
+   "unit": "m",
+   "compare": "differ",
+   "ours": {
+    "value": 2.67,
+    "lo": 1.96,
+    "hi": 2.67,
+    "source": "A FF v0.6, NP2–NP1"
+   },
+   "published": [
+    {
+     "cite": "xu2025cee",
+     "value": 4.3,
+     "lo": null,
+     "hi": null,
+     "page": 6,
+     "quote": "the largest asperity was located at the geometric bend, with a slip of 4.3 m",
+     "label": "Xu 2025 (p.6)"
+    },
+    {
+     "cite": "liu2025rs",
+     "value": 4.5,
+     "lo": 4,
+     "hi": 5,
+     "page": 7,
+     "quote": "the maximum rupture occurring around 5 km depth, approximately 4–5 m",
+     "label": "Liu 2025 (p.7)"
+    },
+    {
+     "cite": "he2026cee",
+     "value": 5,
+     "lo": null,
+     "hi": null,
+     "page": 4,
+     "quote": "The maximum slip reaches approximately 5 m at depths of 4–6 km",
+     "label": "He 2026 (p.4)"
+    },
+    {
+     "cite": "zou2026srl",
+     "value": 4.3,
+     "lo": null,
+     "hi": null,
+     "page": 6,
+     "quote": "Maximum slip (∼4.3 m) occurs at a relatively shallow depth of ∼6 km",
+     "label": "Zou 2026 preprint (p.6)"
+    },
+    {
+     "cite": "wei2026cee",
+     "value": 3,
+     "lo": null,
+     "hi": null,
+     "page": 2,
+     "quote": "Subsurface slip peaks at ~3 m at a depth of 4–6 km and extends ~60 km along strike",
+     "label": "Wei 2026 (p.2)"
+    }
+   ]
+  },
+  {
+   "key": "extent",
+   "quantity": "Rupture extent (ours: L80)",
+   "unit": "km",
+   "compare": "agree",
+   "ours": {
+    "value": 59.5,
+    "lo": 54.0,
+    "hi": 65.0,
+    "source": "A FF v0.6, NP2–NP1"
+   },
+   "published": [
+    {
+     "cite": "wei2026cee",
+     "value": 60,
+     "lo": null,
+     "hi": null,
+     "page": 2,
+     "quote": "extends ~60 km along strike and ~15 km down dip",
+     "label": "Wei 2026 slip extent (p.2)"
+    },
+    {
+     "cite": "zou2026srl",
+     "value": 50,
+     "lo": null,
+     "hi": null,
+     "page": 3,
+     "quote": "a ∼50-km long rupture near the 87.5° longitude (“main fault”)",
+     "label": "Zou 2026 rupture (p.3)"
+    },
+    {
+     "cite": "ma2026ncomms",
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "page": 4,
+     "quote": "rupture propagated unilaterally northward ... continuing for ~30 km",
+     "label": "Ma 2026 BP track (p.4)",
+     "value_text": "~30 km BP track"
+    },
+    {
+     "cite": "xu2025cee",
+     "value": 25,
+     "lo": null,
+     "hi": null,
+     "page": 6,
+     "quote": "resulting in a roughly 25 km-long surface rupture with a maximum surface displacement of 3.0 m",
+     "label": "Xu 2025 surface rupture (p.6)"
+    }
+   ]
+  },
+  {
+   "key": "duration",
+   "quantity": "Duration",
+   "unit": "s",
+   "compare": "differ",
+   "ours": {
+    "value": 40.2,
+    "lo": 40.0,
+    "hi": 40.2,
+    "source": "A FF v0.6 t95 (main pulse 5–20 s)"
+   },
+   "published": [
+    {
+     "cite": "he2026cee",
+     "value": 20,
+     "lo": null,
+     "hi": null,
+     "page": 6,
+     "quote": "the entire rupture process lasted about 20 s, with the majority of energy being released after 7 s",
+     "label": "He 2026 dynamic (p.6)"
+    },
+    {
+     "cite": "wei2026cee",
+     "value": 20,
+     "lo": null,
+     "hi": null,
+     "page": 2,
+     "quote": "Southward propagation then arrested, while northward rupture continued until ~20 s after the origin time",
+     "label": "Wei 2026 kinematic (p.2)"
+    }
+   ]
+  },
+  {
+   "key": "rupture_speed",
+   "quantity": "Rupture speed after ~10 s",
+   "unit": "km/s",
+   "compare": "agree",
+   "ours": {
+    "value": 2.5,
+    "lo": 2.0,
+    "hi": 3.0,
+    "source": "A BP EU/AU apparent"
+   },
+   "published": [
+    {
+     "cite": "ma2026ncomms",
+     "value": 2.7,
+     "lo": null,
+     "hi": null,
+     "page": 4,
+     "quote": "before accelerating to ~2.7 km/s and continuing for ~30 km",
+     "label": "Ma 2026 BP (p.4)"
+    },
+    {
+     "cite": "xu2025cee",
+     "value": 2.4,
+     "lo": 1.8,
+     "hi": 3.0,
+     "page": 6,
+     "quote": "The second stage, starting ~10 s after the earthquake began, saw the rupture accelerate (1.8 km/s to 3.0 km/s)",
+     "label": "Xu 2025 BP (p.6)"
+    }
+   ]
+  },
+  {
+   "key": "hf",
+   "quantity": "Northward reach of high-frequency radiation",
+   "unit": "km",
+   "compare": "agree",
+   "ours": {
+    "value": 33,
+    "lo": null,
+    "hi": null,
+    "source": "A BP EU/AU by 21–24 s"
+   },
+   "published": [
+    {
+     "cite": "xu2025cee",
+     "value": 40,
+     "lo": null,
+     "hi": null,
+     "page": 6,
+     "quote": "around 20 s after the event nucleated, the rupture nearly stopped at a geometric bend approximately 40 km north of the epicenter",
+     "label": "Xu 2025 BP peak ~24 s at bend (p.6)"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,285 @@
+{
+ "schema": "b2_values.v1",
+ "event_id": "us6000tkt2",
+ "generated": "2026-12-14",
+ "no_new_inversion": true,
+ "source_files": [
+  "public/data/wphase-v06-mechanism.json",
+  "public/data/b1-results-20261207.json",
+  "public/data/b1-joint-20261207.json",
+  "<project>/handoff/b_lit_redo_20261214/events/09_us6000tkt2/lit.json (blit.v1; liu2026 abstract-level, iwantoro2026 full text preprint, tier-3 product text)"
+ ],
+ "R1_pct_v05": 0.93,
+ "counts": {
+  "agree": 4,
+  "partial": 3,
+  "differ": 0,
+  "na": 2
+ },
+ "rows": [
+  {
+   "key": "Mw",
+   "quantity": "Mw",
+   "unit": "",
+   "compare": "agree",
+   "ours": {
+    "value": 7.77,
+    "lo": null,
+    "hi": null,
+    "source": "A FM v0.6"
+   },
+   "ours_ff": {
+    "lo": 7.79,
+    "hi": 7.79
+   },
+   "published": [
+    {
+     "cite": "usgs2026",
+     "label": "USGS Mww (product)",
+     "value": 7.76,
+     "page": null,
+     "basis": "agency/product text as stated on the page (tier 3, not extracted)"
+    },
+    {
+     "cite": "iwantoro2026",
+     "label": "Iwantoro 2026 (relays USGS FF; preprint)",
+     "value": 7.76,
+     "lo": null,
+     "hi": null,
+     "page": 2,
+     "quote": "The USGS finite-fault solution gives a magnitude of Mw 7.76"
+    },
+    {
+     "cite": "liu2026",
+     "label": "Liu 2026 (title; abstract level)",
+     "value": 7.7,
+     "lo": null,
+     "hi": null,
+     "page": null,
+     "quote": "Preliminary report on seismic intensity of the 2026 MW 7.7 Flores, Indonesia earthquake"
+    },
+    {
+     "cite": "fujii2026",
+     "label": "Fujii & Satake (web report)",
+     "value": 7.8,
+     "page": null,
+     "basis": "agency/product text as stated on the page (tier 3, not extracted)"
+    }
+   ]
+  },
+  {
+   "key": "dip",
+   "quantity": "Dip of the south-dipping plane",
+   "unit": "°",
+   "compare": "partial",
+   "ours": {
+    "value": 37.0,
+    "lo": null,
+    "hi": null,
+    "source": "A FM v0.6 NP2 89°/37°; plane unresolved (R1 0.93%)"
+   },
+   "published": [
+    {
+     "cite": "usgs2026",
+     "label": "USGS FF (product)",
+     "value": 32,
+     "page": null,
+     "basis": "agency/product text as stated on the page (tier 3, not extracted)"
+    },
+    {
+     "cite": "iwantoro2026",
+     "label": "Iwantoro 2026 (USGS plane; preprint)",
+     "value": 32,
+     "lo": null,
+     "hi": null,
+     "page": 10,
+     "quote": "Δ Fault dip angle; inclination of the fault plane from the horizontal ° 32"
+    },
+    {
+     "cite": "geofon2026",
+     "label": "GEOFON (product)",
+     "value": 27,
+     "page": null,
+     "basis": "agency/product text as stated on the page (tier 3, not extracted)"
+    }
+   ],
+   "strike_ours": 89.0,
+   "strike_published": 90
+  },
+  {
+   "key": "depth",
+   "quantity": "Depth (ours: FF moment centroid)",
+   "unit": "km",
+   "compare": "agree",
+   "ours": {
+    "value": 14.6,
+    "lo": 13.5,
+    "hi": 15.7,
+    "source": "A FF v0.5, both planes"
+   },
+   "ours_fm_depth_km": 12.0,
+   "ours_fm_depth_note": "v0.6 depth at the 12 km floor (not resolved)",
+   "published": [
+    {
+     "cite": "iwantoro2026",
+     "label": "BMKG focal depth (via Iwantoro 2026; preprint)",
+     "value": 15,
+     "lo": null,
+     "hi": null,
+     "page": 2,
+     "quote": "BMKG reported a focal depth of approximately 15 km and an epicentre about 30 km northeast of Nagekeo"
+    }
+   ]
+  },
+  {
+   "key": "peak_slip",
+   "quantity": "Peak slip",
+   "unit": "m",
+   "compare": "agree",
+   "ours": {
+    "value": 6.15,
+    "lo": 6.15,
+    "hi": 9.04,
+    "source": "A FF v0.5, NP2–NP1"
+   },
+   "published": [
+    {
+     "cite": "usgs2026",
+     "label": "USGS FF v3 (product)",
+     "value": 7.06,
+     "page": null,
+     "basis": "agency/product text as stated on the page (tier 3, not extracted)"
+    }
+   ]
+  },
+  {
+   "key": "length",
+   "quantity": "Rupture length (ours: L80)",
+   "unit": "km",
+   "compare": "partial",
+   "ours": {
+    "value": 147.5,
+    "lo": 147.0,
+    "hi": 148.0,
+    "source": "A FF v0.5 L80"
+   },
+   "published": [
+    {
+     "cite": "iwantoro2026",
+     "label": "Iwantoro 2026 uniform source (preprint)",
+     "value": 138.2,
+     "lo": null,
+     "hi": null,
+     "page": 10,
+     "quote": "L Fault length; along-strike dimension of the rupture km 138.2"
+    },
+    {
+     "cite": "fujii2026",
+     "label": "Fujii & Satake uniform source (web)",
+     "value": 150,
+     "page": null,
+     "basis": "agency/product text as stated on the page (tier 3, not extracted)"
+    },
+    {
+     "cite": "bernard2026",
+     "label": "Aftershock span (news)",
+     "value": 160,
+     "page": null,
+     "basis": "agency/product text as stated on the page (tier 3, not extracted)"
+    }
+   ]
+  },
+  {
+   "key": "direction",
+   "quantity": "Rupture direction",
+   "unit": "",
+   "compare": "agree",
+   "ours": {
+    "value": null,
+    "text": "FF moment centroid az 282° (NP1) / 241° (NP2); peak slip 70 km at az 271°; BP no direction"
+   },
+   "published": [
+    {
+     "cite": "liu2026",
+     "label": "Liu 2026 (abstract)",
+     "value": null,
+     "text": "westward HF migration",
+     "page": null,
+     "quote": "High-frequency energy peaks at 18–22 s after rupture initiation and migrates predominantly westward from the epicentral region."
+    },
+    {
+     "cite": "bernard2026",
+     "label": "news",
+     "value": null,
+     "text": "east end to west",
+     "page": null,
+     "basis": "agency/product text as stated on the page (tier 3, not extracted)"
+    }
+   ]
+  },
+  {
+   "key": "duration",
+   "quantity": "Duration",
+   "unit": "s",
+   "compare": "na",
+   "ours": {
+    "value": 77.1,
+    "lo": 57.2,
+    "hi": 77.1,
+    "source": "B1 BP+FF joint"
+   },
+   "published": [
+    {
+     "cite": "usgs2026",
+     "label": "USGS Mww triangle (product)",
+     "value": null,
+     "text": "39 s source-time triangle; definition differs (R5)",
+     "page": null,
+     "basis": "agency/product text as stated on the page (tier 3, not extracted)"
+    }
+   ]
+  },
+  {
+   "key": "rupture_speed",
+   "quantity": "Rupture speed",
+   "unit": "km/s",
+   "compare": "na",
+   "ours": {
+    "value": null,
+    "text": "not resolved (FF uses fixed 2.5 km/s initial, 3.125 km/s max)"
+   },
+   "published": [
+    {
+     "cite": "usgs2026",
+     "label": "USGS FF v3 (product)",
+     "value": 2.05,
+     "page": null,
+     "basis": "agency/product text as stated on the page (tier 3, not extracted)"
+    }
+   ]
+  },
+  {
+   "key": "hf_peak",
+   "quantity": "HF energy peak time",
+   "unit": "s",
+   "compare": "partial",
+   "ours": {
+    "value": 18.5,
+    "lo": 15,
+    "hi": 22,
+    "source": "NZ BP power peak, PSF-unresolved (diagnostic; B1 joint text)"
+   },
+   "published": [
+    {
+     "cite": "liu2026",
+     "label": "Liu 2026 Australian array (abstract)",
+     "value": 20,
+     "lo": 18,
+     "hi": 22,
+     "page": null,
+     "quote": "High-frequency energy peaks at 18–22 s after rupture initiation and migrates predominantly westward from the epicentral region."
+    }
+   ]
+  }
+ ]
+}

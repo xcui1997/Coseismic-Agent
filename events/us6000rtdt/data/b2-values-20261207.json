@@ -1,0 +1,375 @@
+{
+ "schema": "b2_values.v1",
+ "event_id": "us6000rtdt",
+ "generated": "2026-12-14",
+ "no_new_inversion": true,
+ "source_files": [
+  "public/data/fm-v05-solution.json",
+  "public/data/b1-results-20261207.json",
+  "public/data/b1-joint-20261207.json",
+  "b_lit_redo_20261214/events/23_us6000rtdt/lit.json (page-anchored; tier 3 abstract/product labelled)"
+ ],
+ "counts": {
+  "agree": 5,
+  "partial": 3,
+  "differ": 0,
+  "na": 2
+ },
+ "R1_pct": 0.54,
+ "L80_km": 41.0,
+ "rows": [
+  {
+   "key": "Mw",
+   "quantity": "Mw",
+   "unit": "",
+   "compare": "agree",
+   "ours": {
+    "value": 7.56,
+    "source": "A v0.5 FM"
+   },
+   "published": [
+    {
+     "cite": "nishimura2026",
+     "label": "Nishimura 2026 (p.7)",
+     "value": 7.47,
+     "lo": null,
+     "hi": null,
+     "page": 7,
+     "quote": "Dec. 8, 2025 41.013 ±0.005 142.477 ±0.008 36.9 56.0 ±3.3 91.1 ±3.7 196 16 83 ±0.7 0.994 ±0.066 7.47",
+     "tier": 1
+    },
+    {
+     "cite": "kubota2026",
+     "label": "Kubota 2026 preprint (p.3)",
+     "value": 7.4,
+     "lo": null,
+     "hi": null,
+     "page": 3,
+     "quote": "the seismic moment is Mo = 1.6 × 10^20 Nm (assuming the rigidity of 60 GPa, MW 7.40)",
+     "tier": 2
+    },
+    {
+     "cite": "usgs_products",
+     "label": "USGS Mww (product)",
+     "value": 7.6,
+     "tier": 3
+    },
+    {
+     "cite": "gsi2025",
+     "label": "GSI rectangle (product)",
+     "value": 7.41,
+     "lo": null,
+     "hi": null,
+     "page": null,
+     "quote": "Mw 7.41 (μ = 40 GPa)",
+     "tier": 3
+    },
+    {
+     "cite": "cheng2026",
+     "label": "Cheng 2026 (abstract)",
+     "value": 7.52,
+     "lo": null,
+     "hi": null,
+     "page": null,
+     "quote": "maximum slip ~2 m, Mw 7.52",
+     "tier": 3
+    }
+   ]
+  },
+  {
+   "key": "strike",
+   "quantity": "Strike, shallow plane",
+   "unit": "°",
+   "compare": "agree",
+   "ours": {
+    "value": 178.8,
+    "lo": 178.8,
+    "hi": 196.4,
+    "source": "A FM NP2; bar to A FF NP2"
+   },
+   "published": [
+    {
+     "cite": "nishimura2026",
+     "label": "Nishimura 2026 (p.7)",
+     "value": 196,
+     "lo": null,
+     "hi": null,
+     "page": 7,
+     "quote": "Dec. 8, 2025 41.013 ±0.005 142.477 ±0.008 36.9 56.0 ±3.3 91.1 ±3.7 196 16 83 ±0.7 0.994 ±0.066 7.47",
+     "tier": 1
+    },
+    {
+     "cite": "gsi2025",
+     "label": "GSI rectangle (product)",
+     "value": 188.3,
+     "lo": null,
+     "hi": null,
+     "page": null,
+     "quote": "strike 188.3°, dip 21.1°, rake 76.1°, length 56.4 km",
+     "tier": 3
+    }
+   ]
+  },
+  {
+   "key": "dip",
+   "quantity": "Dip, shallow plane",
+   "unit": "°",
+   "compare": "agree",
+   "ours": {
+    "value": 20.1,
+    "lo": 20.1,
+    "hi": 23.5,
+    "source": "A FM NP2; bar to A FF NP2"
+   },
+   "published": [
+    {
+     "cite": "nishimura2026",
+     "label": "Nishimura 2026 (p.7)",
+     "value": 16,
+     "lo": null,
+     "hi": null,
+     "page": 7,
+     "quote": "Dec. 8, 2025 41.013 ±0.005 142.477 ±0.008 36.9 56.0 ±3.3 91.1 ±3.7 196 16 83 ±0.7 0.994 ±0.066 7.47",
+     "tier": 1
+    },
+    {
+     "cite": "gsi2025",
+     "label": "GSI rectangle (product)",
+     "value": 21.1,
+     "lo": null,
+     "hi": null,
+     "page": null,
+     "quote": "strike 188.3°, dip 21.1°",
+     "tier": 3
+    }
+   ]
+  },
+  {
+   "key": "depth",
+   "quantity": "Centroid / fault-centre depth",
+   "unit": "km",
+   "compare": "agree",
+   "ours": {
+    "value": 40.0,
+    "lo": 39.6,
+    "hi": 44.4,
+    "source": "A FM centroid; bar = A FF moment centroids"
+   },
+   "published": [
+    {
+     "cite": "nishimura2026",
+     "label": "Nishimura 2026 (p.7)",
+     "value": 36.9,
+     "lo": null,
+     "hi": null,
+     "page": 7,
+     "quote": "Dec. 8, 2025 41.013 ±0.005 142.477 ±0.008 36.9 56.0 ±3.3 91.1 ±3.7 196 16 83 ±0.7 0.994 ±0.066 7.47",
+     "tier": 1
+    },
+    {
+     "cite": "kubota2026",
+     "label": "Kubota 2026 preprint (p.3)",
+     "value": 40,
+     "lo": null,
+     "hi": null,
+     "page": 3,
+     "quote": "the depth of the fault center (about 40 km) is consistent with the centroid of the GCMT solution",
+     "tier": 2
+    },
+    {
+     "cite": "zhang2026",
+     "label": "Zhang 2026 slip depth (abstract)",
+     "value": 37.5,
+     "lo": 25,
+     "hi": 50,
+     "page": null,
+     "quote": "compact thrust rupture at 25–50 km depth",
+     "tier": 3
+    }
+   ]
+  },
+  {
+   "key": "peak_slip",
+   "quantity": "Peak slip",
+   "unit": "m",
+   "compare": "partial",
+   "ours": {
+    "value": 3.13,
+    "lo": 3.13,
+    "hi": 3.52,
+    "source": "A FF NP2; bar to NP1"
+   },
+   "published": [
+    {
+     "cite": "zhang2026",
+     "label": "Zhang 2026 (abstract)",
+     "value": 2.5,
+     "lo": null,
+     "hi": null,
+     "page": null,
+     "quote": "peak slip ~2.5 m near 35 km",
+     "tier": 3
+    },
+    {
+     "cite": "usgs_products",
+     "label": "USGS FFM (product)",
+     "value": 4.31,
+     "lo": null,
+     "hi": null,
+     "page": null,
+     "quote": "max slip 4.31 m",
+     "tier": 3
+    },
+    {
+     "cite": "cheng2026",
+     "label": "Cheng 2026 (abstract)",
+     "value": 2.0,
+     "lo": null,
+     "hi": null,
+     "page": null,
+     "quote": "maximum slip ~2 m",
+     "tier": 3
+    }
+   ]
+  },
+  {
+   "key": "length",
+   "quantity": "Along-strike length (ours: L80)",
+   "unit": "km",
+   "compare": "partial",
+   "ours": {
+    "value": 41.0,
+    "source": "A FF, both planes"
+   },
+   "published": [
+    {
+     "cite": "nishimura2026",
+     "label": "Nishimura 2026 (p.7)",
+     "value": 56.0,
+     "lo": 52.7,
+     "hi": 59.3,
+     "page": 7,
+     "quote": "Dec. 8, 2025 41.013 ±0.005 142.477 ±0.008 36.9 56.0 ±3.3 91.1 ±3.7 196 16 83 ±0.7 0.994 ±0.066 7.47",
+     "tier": 1
+    },
+    {
+     "cite": "kubota2026",
+     "label": "Kubota 2026 preprint (p.3)",
+     "value": 40,
+     "lo": 30.1,
+     "hi": 48.6,
+     "page": 3,
+     "quote": "L0 = 40 km in length and W0 = 116 km in width with a slip amount of D0 = 0.6 m",
+     "tier": 2
+    }
+   ]
+  },
+  {
+   "key": "width",
+   "quantity": "Down-dip width",
+   "unit": "km",
+   "compare": "na",
+   "ours": {
+    "value": null,
+    "source": "not measured (synthetic test: compact vs ~80 km indistinguishable)"
+   },
+   "published": [
+    {
+     "cite": "nishimura2026",
+     "label": "Nishimura 2026 (p.7)",
+     "value": 91.1,
+     "lo": 87.4,
+     "hi": 94.8,
+     "page": 7,
+     "quote": "Dec. 8, 2025 41.013 ±0.005 142.477 ±0.008 36.9 56.0 ±3.3 91.1 ±3.7 196 16 83 ±0.7 0.994 ±0.066 7.47",
+     "tier": 1
+    },
+    {
+     "cite": "kubota2026",
+     "label": "Kubota 2026 preprint (p.3)",
+     "value": 116,
+     "lo": 108.0,
+     "hi": 119.7,
+     "page": 3,
+     "quote": "95% confidence intervals of 108.0–119.7 km and 30.1–48.6 km for the width and length, respectively",
+     "tier": 2
+    }
+   ]
+  },
+  {
+   "key": "duration",
+   "quantity": "Duration of main release",
+   "unit": "s",
+   "compare": "agree",
+   "ours": {
+    "value": 27.8,
+    "lo": 27.8,
+    "hi": 50.5,
+    "source": "B1 FF+BP joint (T_main; bar to t95)"
+   },
+   "published": [
+    {
+     "cite": "usgs_products",
+     "label": "USGS (product)",
+     "value": 29,
+     "lo": null,
+     "hi": null,
+     "page": null,
+     "quote": "source duration 29 s",
+     "tier": 3
+    }
+   ]
+  },
+  {
+   "key": "rupture_speed",
+   "quantity": "Rupture speed",
+   "unit": "km/s",
+   "compare": "na",
+   "ours": {
+    "value": null,
+    "source": "not measured (FF max speed is a setting, 3.125 km/s)"
+   },
+   "published": [
+    {
+     "cite": "satoh2026",
+     "label": "Satoh 2026 SMGA1 (p.7)",
+     "value": 3.7,
+     "lo": null,
+     "hi": null,
+     "page": 7,
+     "quote": "1 28/14 392.0 19.2 6.12×10^19 4.16×10^19 3.70 142.233/41.386 57.10",
+     "tier": 2
+    },
+    {
+     "cite": "satoh2026",
+     "label": "Satoh 2026 SMGA2 (p.7)",
+     "value": 3.84,
+     "lo": null,
+     "hi": null,
+     "page": 7,
+     "quote": "2 14/14 196.0 54.0 6.08×10^19 8.27×10^19 3.84 142.419/41.051 49.90",
+     "tier": 2
+    }
+   ]
+  },
+  {
+   "key": "hf",
+   "quantity": "High-frequency radiation",
+   "unit": "",
+   "compare": "partial",
+   "ours": {
+    "value": null,
+    "source": "BP pre-cutoff (≤6.4 s) peaks on the epicentre"
+   },
+   "published": [
+    {
+     "cite": "satoh2026",
+     "label": "Satoh 2026 (p.7)",
+     "value": null,
+     "page": 7,
+     "text": "SMGA2 contains the hypocentre (NE corner 142.419°E 41.051°N, 49.9 km); SMGA1 deeper, landward (57.1 km)"
+    }
+   ]
+  }
+ ]
+}

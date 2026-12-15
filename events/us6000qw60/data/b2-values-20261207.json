@@ -1,0 +1,210 @@
+{
+ "schema": "b2_values.v1",
+ "event_id": "us6000qw60",
+ "generated": "2026-12-14",
+ "no_new_inversion": true,
+ "source_files": [
+  "public/data/wphase-v05-mechanism.json",
+  "public/data/b1-final-20261207.json (final)",
+  "public/data/b1-results-20261207.json (V05_NP2)",
+  "public/data/b1-joint-20261207.json (spatial, combined)",
+  "<project>/handoff/b_lit_redo_20261214/events/01_us6000qw60/lit.json"
+ ],
+ "literature": "b_lit_redo_20261214: tier 1 FAILED (no PDF retrievable); all 9 studies abstract-level (2 closed, 7 OA but retrieval failed)",
+ "counts": {
+  "agree": 5,
+  "partial": 1,
+  "differ": 0,
+  "na": 2
+ },
+ "rows": [
+  {
+   "key": "Mw",
+   "quantity": "Mw",
+   "unit": "",
+   "compare": "agree",
+   "ours": {
+    "value": 8.72,
+    "source": "A v0.5 FM"
+   },
+   "published": [
+    {
+     "cite": "liu",
+     "label": "Liu 2026 (abstract)",
+     "value": 8.8,
+     "lo": null,
+     "hi": null,
+     "page": null,
+     "quote": "a moment magnitude (Mw) 8.8 great earthquake ruptured along offshore southern Kamchatka",
+     "access": "abstract"
+    }
+   ]
+  },
+  {
+   "key": "slip_depth",
+   "quantity": "Slip depth (ours: moment centroid)",
+   "unit": "km",
+   "compare": "agree",
+   "ours": {
+    "value": 37.0,
+    "lo": 37.0,
+    "hi": 42.0,
+    "source": "B1 final – A NP2"
+   },
+   "published": [
+    {
+     "cite": "tang",
+     "label": "Tang 2026 main slip (abstract)",
+     "value": 29.5,
+     "lo": 13,
+     "hi": 46,
+     "page": null,
+     "quote": "indicating that the main slip occurred at depths of about 13–46 km",
+     "access": "failed"
+    }
+   ]
+  },
+  {
+   "key": "peak_slip",
+   "quantity": "Peak slip",
+   "unit": "m",
+   "compare": "partial",
+   "ours": {
+    "value": 8.49,
+    "lo": 8.49,
+    "hi": 15.37,
+    "source": "B1 final – A NP2"
+   },
+   "published": [
+    {
+     "cite": "tang",
+     "label": "Tang 2026 (abstract)",
+     "value": 9,
+     "lo": null,
+     "hi": null,
+     "page": null,
+     "quote": "with a maximum slip of 9 meters on the plate interface",
+     "access": "failed"
+    },
+    {
+     "cite": "liu",
+     "label": "Liu 2026 (abstract)",
+     "value": 14,
+     "lo": null,
+     "hi": null,
+     "page": null,
+     "quote": "A slip of up to 14 meters was located offshore southern Kamchatka and Paramushir Island.",
+     "access": "abstract"
+    },
+    {
+     "cite": "li",
+     "label": "Li 2026 (abstract)",
+     "value": 14,
+     "lo": null,
+     "hi": null,
+     "page": null,
+     "quote": "The peak slip (∼14 m) exceeds the accumulated slip deficit since the 1952 event (∼6 m)",
+     "access": "failed"
+    },
+    {
+     "cite": "zhu2026",
+     "label": "Zhu 2026 (abstract)",
+     "value": 16,
+     "lo": null,
+     "hi": null,
+     "page": null,
+     "quote": "The unilateral rupture extends approximately 500 km along strike, with a peak slip of about 16 m.",
+     "access": "failed"
+    }
+   ]
+  },
+  {
+   "key": "length",
+   "quantity": "Rupture length (ours: L90 of B1 final)",
+   "unit": "km",
+   "compare": "agree",
+   "ours": {
+    "value": 439,
+    "source": "B1 final FF"
+   },
+   "published": [
+    {
+     "cite": "tang",
+     "label": "Tang 2026 (at least) (abstract)",
+     "value": 480,
+     "lo": null,
+     "hi": null,
+     "page": null,
+     "quote": "The coseismic slip extended at least 480 kilometers southwestward from the mainshock",
+     "access": "failed"
+    },
+    {
+     "cite": "zhu2026",
+     "label": "Zhu 2026 (abstract)",
+     "value": 500,
+     "lo": null,
+     "hi": null,
+     "page": null,
+     "quote": "The unilateral rupture extends approximately 500 km along strike, with a peak slip of about 16 m.",
+     "access": "failed"
+    }
+   ]
+  },
+  {
+   "key": "duration",
+   "quantity": "Duration",
+   "unit": "s",
+   "compare": "agree",
+   "ours": {
+    "value": 208.0,
+    "lo": 193.0,
+    "hi": 208.0,
+    "source": "B1 BP+FF joint"
+   },
+   "published": [
+    {
+     "cite": "shibata",
+     "label": "Shibata 2026 BP (abstract)",
+     "value": 180,
+     "lo": null,
+     "hi": null,
+     "page": null,
+     "quote": "BP analysis of teleseismic P waves indicated a total duration of ∼180 s and an average rupture propagation velocity of 2.2 km/s.",
+     "access": "failed"
+    }
+   ]
+  },
+  {
+   "key": "speed",
+   "quantity": "Rupture speed (ours: BP slope)",
+   "unit": "km/s",
+   "compare": "agree",
+   "ours": {
+    "value": 2.58,
+    "source": "BP slope, all arrays"
+   },
+   "published": [
+    {
+     "cite": "shibata",
+     "label": "Shibata 2026 BP (abstract)",
+     "value": 2.2,
+     "lo": null,
+     "hi": null,
+     "page": null,
+     "quote": "an average rupture propagation velocity of 2.2 km/s",
+     "access": "failed"
+    },
+    {
+     "cite": "xiao",
+     "label": "Xiao 2026 (abstract)",
+     "value": 2.1,
+     "lo": 1.9,
+     "hi": 2.3,
+     "page": null,
+     "quote": "We find that the rupture propagates southwest at 1.9–2.3 km/s",
+     "access": "failed"
+    }
+   ]
+  }
+ ]
+}

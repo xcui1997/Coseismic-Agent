@@ -178,6 +178,19 @@ window.SCIENTIFIC_EXPLORATION = {
         "en": "Page and all 15 frame footprint files read (2026-12-05). Frames span 122.9–137.4°E; none covers the epicentre or Tanimbar (129.5–132°E, 6.5–8.5°S), so no event-matched interferogram exists in this archive.",
         "zh": "已读页面及全部 15 个 frame 范围文件（2026-12-05）。各 frame 覆盖 122.9–137.4°E；无一覆盖震中或塔宁巴尔（129.5–132°E、6.5–8.5°S），因此该档案中没有与本事件匹配的干涉图。"
       }
+    },
+    {
+      "id": "jma2023_us7000j36j",
+      "phase": "post",
+      "title": "Tanimbar Islands earthquake of 10 January 2023 (JST): preliminary teleseismic body-wave source-process analysis and W-phase mechanism (in Japanese)",
+      "authors": "Japan Meteorological Agency",
+      "journal": "JMA world earthquake products (agency product, preliminary)",
+      "date": "2023-04-24",
+      "url": "https://www.data.jma.go.jp/eqev/data/world/20230110/sr202301100247.pdf",
+      "summary": {
+        "en": "Agency product read in full (1 page each, Japanese). Kikuchi–Kanamori teleseismic body-wave inversion on the assumed E–W plane 97°/41°/52°, maximum rupture speed 2.9 km/s: main rupture area ~60 × 30 km around the start point, maximum slip 1.7 m (rigidity 70 GPa), main duration ~20 s, M0 3.47e20 N m (Mw 7.63). W-phase: Mw 7.6, 95.5/41.5/51.1 and 322.6/58.9/119.1, depth 101 km.",
+        "zh": "已读全文的机构产品（各 1 页，日文）。Kikuchi–Kanamori 远震体波反演，假定东西走向节面 97°/41°/52°，最大破裂速度 2.9 km/s：主破裂区约 60 × 30 km、位于起始点附近，最大滑动 1.7 m（剪切模量 70 GPa），主破裂持续约 20 秒，M0 3.47e20 N m（Mw 7.63）。W-phase：Mw 7.6，95.5/41.5/51.1 与 322.6/58.9/119.1，深 101 km。"
+      }
     }
   ],
   "questions": [

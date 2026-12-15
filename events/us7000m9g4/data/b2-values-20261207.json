@@ -1,0 +1,240 @@
+{
+ "schema": "b2_values.v1",
+ "event_id": "us7000m9g4",
+ "generated": "2026-12-14",
+ "no_new_inversion": true,
+ "source_files": [
+  "public/data/ff-v05-rerun-summary.json",
+  "public/data/b1-results-20261207.json",
+  "public/data/b1-joint-20261207.json",
+  "<project>/handoff/b_lit_redo_20261214/events/32_us7000m9g4/lit.json"
+ ],
+ "published_basis": "page-anchored values from lit.json (blit.v1); abstract-level values have page null",
+ "rows": [
+  {
+   "key": "Mw",
+   "quantity": "Mw",
+   "unit": "",
+   "compare": "agree",
+   "ours": {
+    "value": 7.41,
+    "source": "A v0.5 FM"
+   },
+   "published": [
+    {
+     "cite": "zheng2024scirep",
+     "label": "Zheng 2024 (p.3)",
+     "value": 7.48,
+     "lo": null,
+     "hi": null,
+     "page": 3,
+     "quote": "releasing a scalar seismic moment of 2.09 × 10^20 Nm (Mw 7.48)"
+    }
+   ]
+  },
+  {
+   "key": "strike",
+   "quantity": "Strike of the SE-dipping plane",
+   "unit": "°",
+   "compare": "partial",
+   "ours": {
+    "value": 35.1,
+    "source": "A FF NP1 (weak lean, unresolved)"
+   },
+   "published": [
+    {
+     "cite": "zheng2024scirep",
+     "label": "Zheng 2024 (p.3)",
+     "value": 25.4,
+     "lo": null,
+     "hi": null,
+     "page": 3,
+     "quote": "we fixed the fault orientation at the optimal strike of 25.4° obtained by the Bayesian estimation"
+    }
+   ]
+  },
+  {
+   "key": "dip",
+   "quantity": "Dip of the SE-dipping plane",
+   "unit": "°",
+   "compare": "partial",
+   "ours": {
+    "value": 52.9,
+    "source": "A FF NP1"
+   },
+   "published": [
+    {
+     "cite": "zheng2024scirep",
+     "label": "Zheng 2024 listric 90→45° (p.3)",
+     "value": 67.5,
+     "lo": 45,
+     "hi": 90,
+     "page": 3,
+     "quote": "we set the fault dip to decrease gradually from 90° to 45° with the increasing depth"
+    }
+   ]
+  },
+  {
+   "key": "depth",
+   "quantity": "Slip depth (ours: moment centroid)",
+   "unit": "km",
+   "compare": "agree",
+   "ours": {
+    "value": 41.1,
+    "lo": 40.6,
+    "hi": 41.6,
+    "source": "A FF NP2–NP1"
+   },
+   "published": [
+    {
+     "cite": "yang2025era",
+     "label": "Yang 2025 large slip (abstract)",
+     "value": 45,
+     "lo": 41,
+     "hi": 49,
+     "page": null,
+     "quote": "the depth of the large slip zone is about 41–49 km"
+    }
+   ]
+  },
+  {
+   "key": "peak_slip",
+   "quantity": "Peak slip",
+   "unit": "m",
+   "compare": "partial",
+   "ours": {
+    "value": 1.75,
+    "lo": 1.75,
+    "hi": 1.84,
+    "source": "A FF NP1–NP2"
+   },
+   "published": [
+    {
+     "cite": "zheng2024scirep",
+     "label": "Zheng 2024 (p.3)",
+     "value": 2.58,
+     "lo": null,
+     "hi": null,
+     "page": 3,
+     "quote": "with a peak slip of up to 2.58 m and an average slip of about 1.15 m"
+    },
+    {
+     "cite": "yang2025era",
+     "label": "Yang 2025 (abstract)",
+     "value": 2,
+     "lo": null,
+     "hi": null,
+     "page": null,
+     "quote": "with a maximum slip of 2 m"
+    },
+    {
+     "cite": "hsu2026srl",
+     "label": "Hsu 2026 LVF (abstract)",
+     "value": 2.3,
+     "lo": null,
+     "hi": null,
+     "page": null,
+     "quote": "with maximum slips of 2.3 and 1.1 m, respectively"
+    }
+   ]
+  },
+  {
+   "key": "length",
+   "quantity": "Along-strike extent (ours: L80)",
+   "unit": "km",
+   "compare": "agree",
+   "ours": {
+    "value": 53.0,
+    "lo": 36.0,
+    "hi": 53.0,
+    "source": "A FF NP2–NP1"
+   },
+   "published": [
+    {
+     "cite": "zheng2024scirep",
+     "label": "Zheng 2024 asperity (p.3)",
+     "value": 45,
+     "lo": null,
+     "hi": null,
+     "page": 3,
+     "quote": "The asperity extends about 45 km along the fault strike and about 50 km along the down-dip direction"
+    }
+   ]
+  },
+  {
+   "key": "duration",
+   "quantity": "Duration",
+   "unit": "s",
+   "compare": "partial",
+   "ours": {
+    "value": 19.8,
+    "lo": 19.8,
+    "hi": 57.6,
+    "source": "B1 joint: T_main–t95"
+   },
+   "published": [
+    {
+     "cite": "zheng2024scirep",
+     "label": "Zheng 2024 (p.3)",
+     "value": 48.0,
+     "lo": null,
+     "hi": null,
+     "page": 3,
+     "quote": "The duration of the entire source rupture is approximately 48.0 s"
+    },
+    {
+     "cite": "yang2025era",
+     "label": "Yang 2025 (abstract)",
+     "value": 31,
+     "lo": null,
+     "hi": null,
+     "page": null,
+     "quote": "The rupture of the mainshock was mainly unilateral, lasting 31 s, with a maximum slip of 2 m"
+    }
+   ]
+  },
+  {
+   "key": "direction",
+   "quantity": "Direction",
+   "unit": "",
+   "compare": "na",
+   "ours": {
+    "value": null,
+    "text": "none (BP pP-limited after ~6 s)"
+   },
+   "published": [
+    {
+     "cite": "zheng2024scirep",
+     "value": null,
+     "label": "unilateral NNE (p.3)"
+    },
+    {
+     "cite": "xu2026era",
+     "value": null,
+     "label": "N0°W (abstract)"
+    }
+   ]
+  },
+  {
+   "key": "rupture_speed",
+   "quantity": "Rupture speed",
+   "unit": "km/s",
+   "compare": "na",
+   "ours": {
+    "value": null,
+    "text": "none"
+   },
+   "published": [
+    {
+     "cite": "zheng2024scirep",
+     "label": "Zheng 2024 (p.9; grid-searched)",
+     "value": 2.5,
+     "lo": 1.5,
+     "hi": 3.5,
+     "page": 9,
+     "quote": "the rupture velocity was selected as 2.5 km/s from the range from 1.5 to 3.5 km/s"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,373 @@
+{
+ "schema": "b2_values.v1",
+ "event_id": "us60007idc",
+ "generated": "2026-12-14",
+ "no_new_inversion": true,
+ "source_files": [
+  "public/data/fm-v05-solution.json",
+  "public/data/b1-results-20261207.json",
+  "public/data/b1-joint-20261207.json",
+  "public/data/bp-eu-balanced-peaks.csv",
+  "<project>/handoff/b_lit_redo_20261214/events/10_us60007idc/lit.json"
+ ],
+ "sources": [
+  "ours: page saved products (A FM v0.5, A FF v0.5 NP1, B1 joint, EU balanced BP)",
+  "published: page-anchored lit.json (blit.v1); tier-3 abstract/SI values labelled"
+ ],
+ "counts": {
+  "agree": 3,
+  "partial": 3,
+  "differ": 2,
+  "na": 1
+ },
+ "R1_pct_v05": 5.49,
+ "ff_grid_along_strike_km": 169.0,
+ "rows": [
+  {
+   "key": "Mw",
+   "quantity": "Mw",
+   "unit": "",
+   "compare": "partial",
+   "ours": {
+    "value": 7.73,
+    "lo": null,
+    "hi": null,
+    "source": "A v0.5 FM"
+   },
+   "published": [
+    {
+     "cite": "tadapansawut2021",
+     "label": "Tadapansawut 2021 p.4 (wide model)",
+     "value": 8.0,
+     "lo": null,
+     "hi": null,
+     "page": 4,
+     "quote": "The total seismic moment was 0.124 × 1022 N m (MW 8.0)",
+     "tier": 1
+    },
+    {
+     "cite": "calais2025",
+     "label": "Calais 2025 p.2",
+     "value": 7.7,
+     "lo": null,
+     "hi": null,
+     "page": 2,
+     "quote": "On 28 January 2020, an earthquake of moment magnitude 7.7 ruptured the Oriente transform fault",
+     "tier": 2
+    }
+   ]
+  },
+  {
+   "key": "plane",
+   "quantity": "Fault strike (ours: A FM NP1, FF reported plane)",
+   "unit": "deg",
+   "compare": "agree",
+   "ours": {
+    "value": 77.4,
+    "lo": null,
+    "hi": null,
+    "source": "A FM NP1 77/84; FF R1 5.49%"
+   },
+   "published": [
+    {
+     "cite": "tadapansawut2021",
+     "label": "Tadapansawut 2021 p.3 (model plane, dip 90)",
+     "value": 77,
+     "lo": null,
+     "hi": null,
+     "page": 3,
+     "quote": "We assigned the model fault plane strike and dip angles of 77° and 90°, respectively.",
+     "tier": 1
+    },
+    {
+     "cite": "calais2025",
+     "label": "Calais 2025 p.7 (dip 89 S)",
+     "value": 78,
+     "lo": null,
+     "hi": null,
+     "page": 7,
+     "quote": "a strike of N78° and dipping 89° to the south",
+     "tier": 2
+    }
+   ]
+  },
+  {
+   "key": "slip_depth",
+   "quantity": "Slip depth (ours: FF moment centroid)",
+   "unit": "km",
+   "compare": "agree",
+   "ours": {
+    "value": 17.3,
+    "lo": 17.3,
+    "hi": 18.9,
+    "source": "A FF NP1 (bar NP1-NP2)"
+   },
+   "published": [
+    {
+     "cite": "calais2025",
+     "label": "Calais 2025 p.8 (main slip 0-20 km)",
+     "value": 10,
+     "lo": 0,
+     "hi": 20,
+     "page": 8,
+     "quote": "a substantial area of slip is observed extending approximately 100-110 km westward and 0–20 km in depth, with a maximum slip of approximately 4 m.",
+     "tier": 2
+    }
+   ]
+  },
+  {
+   "key": "peak_slip",
+   "quantity": "Peak slip",
+   "unit": "m",
+   "compare": "differ",
+   "ours": {
+    "value": 7.82,
+    "lo": null,
+    "hi": null,
+    "source": "A FF NP1 (reported)",
+    "np2": 4.15
+   },
+   "published": [
+    {
+     "cite": "calais2025",
+     "label": "Calais 2025 p.8",
+     "value": 4,
+     "lo": null,
+     "hi": null,
+     "page": 8,
+     "quote": "a substantial area of slip is observed extending approximately 100-110 km westward and 0–20 km in depth, with a maximum slip of approximately 4 m.",
+     "tier": 2
+    }
+   ]
+  },
+  {
+   "key": "length",
+   "quantity": "Rupture length (ours: FF L80, grid-limited)",
+   "unit": "km",
+   "compare": "differ",
+   "ours": {
+    "value": 97.0,
+    "lo": null,
+    "hi": null,
+    "source": "A FF NP1 L80; grid 169 km"
+   },
+   "published": [
+    {
+     "cite": "tadapansawut2021",
+     "label": "Tadapansawut 2021 p.5",
+     "value": 300,
+     "lo": null,
+     "hi": null,
+     "page": 5,
+     "quote": "until the rupture ceased after 80 s about 300 km west of the epicenter.",
+     "tier": 1
+    },
+    {
+     "cite": "calais2025",
+     "label": "Calais 2025 p.2",
+     "value": 300,
+     "lo": null,
+     "hi": null,
+     "page": 2,
+     "quote": "Its estimated rupture length is approximately 300 km, with a downdip width of 20 km",
+     "tier": 2
+    },
+    {
+     "cite": "caoge2021",
+     "label": "Cao & Ge 2021 (abstract only)",
+     "value": 250,
+     "lo": null,
+     "hi": null,
+     "page": null,
+     "quote": "破裂规模约为250 km，破裂时长约为98 s，平均破裂速率约为2.55 km·s-1",
+     "tier": 3
+    }
+   ]
+  },
+  {
+   "key": "direction",
+   "quantity": "Rupture direction",
+   "unit": "",
+   "compare": "agree",
+   "ours": {
+    "value": null,
+    "text": "WSW: FF NP1 moment centroid 257 deg, 40 km; EU BP late peaks 278 deg",
+    "source": "A FF / BP (descriptive)"
+   },
+   "published": [
+    {
+     "cite": "tadapansawut2021",
+     "label": "Tadapansawut 2021 p.4",
+     "value": null,
+     "text": "almost-unilateral westward"
+    },
+    {
+     "cite": "calais2025",
+     "label": "Calais 2025 p.14",
+     "value": null,
+     "text": "predominantly unilaterally westward"
+    },
+    {
+     "cite": "bao2022",
+     "label": "Bao 2022 SI p.35 (Fig. S9)",
+     "value": null,
+     "text": "AK BP: bilateral (western and eastern branch)"
+    }
+   ]
+  },
+  {
+   "key": "duration",
+   "quantity": "Duration",
+   "unit": "s",
+   "compare": "partial",
+   "ours": {
+    "value": 55.5,
+    "lo": 51.6,
+    "hi": 57.0,
+    "source": "B1 BP+FF joint (medium)"
+   },
+   "published": [
+    {
+     "cite": "tadapansawut2021",
+     "label": "Tadapansawut 2021 p.5",
+     "value": 80,
+     "lo": null,
+     "hi": null,
+     "page": 5,
+     "quote": "until the rupture ceased after 80 s about 300 km west of the epicenter.",
+     "tier": 1
+    },
+    {
+     "cite": "calais2025",
+     "label": "Calais 2025 p.9 (STF end)",
+     "value": 80,
+     "lo": null,
+     "hi": null,
+     "page": 9,
+     "quote": "then a secondary surge of moment release from 55 to 80 s",
+     "tier": 2
+    },
+    {
+     "cite": "caoge2021",
+     "label": "Cao & Ge 2021 (abstract only)",
+     "value": 98,
+     "lo": null,
+     "hi": null,
+     "page": null,
+     "quote": "破裂规模约为250 km，破裂时长约为98 s，平均破裂速率约为2.55 km·s-1",
+     "tier": 3
+    }
+   ]
+  },
+  {
+   "key": "rupture_speed",
+   "quantity": "Rupture speed",
+   "unit": "km/s",
+   "compare": "na",
+   "ours": {
+    "value": null,
+    "text": "not estimated: A FF fixed at 3.125 km/s (6.0 km/s variant only as a plane test)",
+    "source": "A FF"
+   },
+   "published": [
+    {
+     "cite": "tadapansawut2021",
+     "label": "Tadapansawut 2021 p.5 (>5, 0-20 s)",
+     "value": 5,
+     "lo": null,
+     "hi": null,
+     "page": 5,
+     "quote": "the rupture-front speed was >5 km/s for the initial rupture episode (0–20 s; Figure 3b)",
+     "tier": 1
+    },
+    {
+     "cite": "calais2025",
+     "label": "Calais 2025 p.8 (first ~20 s)",
+     "value": 3.25,
+     "lo": 3.0,
+     "hi": 3.5,
+     "page": 8,
+     "quote": "a local rupture speed of 3–3.5 km/s for the first ∼20 s or ∼60 km. Rupture then accelerates to close to 4 km/s",
+     "tier": 2
+    },
+    {
+     "cite": "calais2025",
+     "label": "Calais 2025 p.9 (FLVR2)",
+     "value": 5,
+     "lo": null,
+     "hi": null,
+     "page": 9,
+     "quote": "identify a local rupture velocity close to 5 km/s, clearly supershear, in the area labeled FLVR2",
+     "tier": 2
+    },
+    {
+     "cite": "bao2022",
+     "label": "Bao 2022 SI p.11 (Table S5)",
+     "value": 5.1,
+     "lo": 4.6,
+     "hi": 5.6,
+     "page": 11,
+     "quote": "2020 M7.7 Caribbean 4.6~5.6 4 1.15~1.40 4.05 1.14~1.38",
+     "tier": 3
+    },
+    {
+     "cite": "caoge2021",
+     "label": "Cao & Ge 2021 (abstract, average)",
+     "value": 2.55,
+     "lo": null,
+     "hi": null,
+     "page": null,
+     "quote": "平均破裂速率约为2.55 km·s-1",
+     "tier": 3
+    }
+   ]
+  },
+  {
+   "key": "hf_location",
+   "quantity": "HF radiation location",
+   "unit": "",
+   "compare": "partial",
+   "ours": {
+    "value": null,
+    "text": "EU balanced BP quality frames 20-73 km WSW at 15-56 s and 224-248 km at 100-110 s (PSF pass, no noise gate; diagnostic)",
+    "source": "BP",
+    "eu_early": {
+     "n": 42,
+     "t": [
+      15,
+      56
+     ],
+     "d_km": [
+      20,
+      73
+     ]
+    },
+    "eu_late": {
+     "n": 10,
+     "t": [
+      100,
+      110
+     ],
+     "d_km": [
+      224,
+      248
+     ]
+    }
+   },
+   "published": [
+    {
+     "cite": "calais2025",
+     "label": "Calais 2025 p.13",
+     "value": null,
+     "text": "HF sources along the Oriente trace toward WSW: ~3 km/s for 40-50 km, then >4 km/s for ~200 km"
+    },
+    {
+     "cite": "caoge2021",
+     "label": "Cao & Ge 2021 (abstract only)",
+     "value": null,
+     "text": "HF peaks at 5-15, 21-30 and 66-79 s; westward unilateral"
+    }
+   ]
+  }
+ ]
+}

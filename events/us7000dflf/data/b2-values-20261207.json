@@ -1,13 +1,19 @@
 {
  "schema": "b2_values.v1",
  "event_id": "us7000dflf",
- "generated": "2026-12-07",
+ "generated": "2026-12-14",
  "no_new_inversion": true,
+ "source_files": [
+  "public/data/b1-results-20261207.json",
+  "public/data/b1-joint-20261207.json",
+  "b_lit_redo_20261214/events/03_us7000dflf/lit.json"
+ ],
  "sources": [
   "public/data/b1-results-20261207.json",
   "public/data/b1-joint-20261207.json",
-  "published values as stated in the studies table"
+  "lit.json (page-anchored published values)"
  ],
+ "published_basis": "wei2023 = Research Square preprint (not peer reviewed), Paper2Skill package, page = PDF page; zeng2025/ye2025 = abstract only (GRL/JGR PDF HTTP 403), page null; USGS Mw = catalogue",
  "R1_pct_v05": 2.4,
  "lower_plane": "NP1",
  "L80_km": [
@@ -29,7 +35,31 @@
     {
      "cite": null,
      "label": "USGS catalogue",
-     "value": 8.1
+     "value": 8.1,
+     "page": null
+    }
+   ]
+  },
+  {
+   "key": "dip",
+   "quantity": "Dip of the west-dipping plane",
+   "unit": "°",
+   "compare": "partial",
+   "ours": {
+    "value": 32.8,
+    "source": "A v0.5 FM, west-dipping plane (other plane 59°)"
+   },
+   "published": [
+    {
+     "cite": "wei2023",
+     "label": "Wei 2023 preprint",
+     "value": 19,
+     "lo": null,
+     "hi": null,
+     "page": 7,
+     "quote": "We adopt the strike and dip angles of the fault plane from the GCMT solution (strike of 196° and dip of 19°).",
+     "access": "package",
+     "peer_reviewed": false
     }
    ]
   },
@@ -46,9 +76,26 @@
    },
    "published": [
     {
+     "cite": "wei2023",
+     "label": "Wei 2023 preprint",
+     "value": 7,
+     "lo": null,
+     "hi": null,
+     "page": 3,
+     "quote": "The preferred slip model for the mainshock reveals a single compact patch with a maximum slip amplitude of ~7 m.",
+     "access": "package",
+     "peer_reviewed": false
+    },
+    {
      "cite": "zeng2025",
-     "label": "Zeng 2025",
-     "value": 7.0
+     "label": "Zeng 2025 (abstract)",
+     "value": 7,
+     "lo": null,
+     "hi": null,
+     "page": null,
+     "quote": "a compact slip patch with a ∼7‐m peak slip of the earthquake located on the slab‐mantle interface",
+     "access": "failed",
+     "peer_reviewed": true
     }
    ]
   },
@@ -65,18 +112,62 @@
    },
    "published": [
     {
-     "cite": "zeng2025",
-     "label": "Zeng 2025",
+     "cite": "wei2023",
+     "label": "Wei 2023 preprint",
      "value": 35,
      "lo": 20,
-     "hi": 50
+     "hi": 50,
+     "page": 3,
+     "quote": "This patch is situated at 20-50 km depth and extends ~100 km, parallel to the strike of the slab",
+     "access": "package",
+     "peer_reviewed": false
+    },
+    {
+     "cite": "zeng2025",
+     "label": "Zeng 2025 (abstract)",
+     "value": 35,
+     "lo": 20,
+     "hi": 50,
+     "page": null,
+     "quote": "located on the slab‐mantle interface at the depth of 20–50 km",
+     "access": "failed",
+     "peer_reviewed": true
     },
     {
      "cite": "ye2025",
-     "label": "Ye 2025",
+     "label": "Ye 2025 (abstract)",
      "value": 37.5,
      "lo": 20,
-     "hi": 55
+     "hi": 55,
+     "page": null,
+     "quote": "all substantial coseismic slip in the mainshock is located along the mantle/slab interface at depths from 20 to 55 km",
+     "access": "failed",
+     "peer_reviewed": true
+    }
+   ]
+  },
+  {
+   "key": "length",
+   "quantity": "Along-strike extent (ours: L80)",
+   "unit": "km",
+   "compare": "partial",
+   "ours": {
+    "value": 71.5,
+    "lo": 65.0,
+    "hi": 78.0,
+    "source": "A FF, NP2–NP1"
+   },
+   "published": [
+    {
+     "cite": "wei2023",
+     "label": "Wei 2023 preprint",
+     "value": 100,
+     "lo": null,
+     "hi": null,
+     "page": 3,
+     "quote": "This patch is situated at 20-50 km depth and extends ~100 km, parallel to the strike of the slab",
+     "access": "package",
+     "peer_reviewed": false
     }
    ]
   },
@@ -93,9 +184,94 @@
    },
    "published": [
     {
+     "cite": "wei2023",
+     "label": "Wei 2023 preprint",
+     "value": 50,
+     "lo": null,
+     "hi": null,
+     "page": 3,
+     "quote": "The moment-rate function (inset in Figure 2b) indicates a weak 10-s initiation followed by a 40-s major pulse",
+     "access": "package",
+     "peer_reviewed": false
+    }
+   ]
+  },
+  {
+   "key": "rupture_speed",
+   "quantity": "Rupture speed",
+   "unit": "km/s",
+   "compare": "na",
+   "ours": {
+    "value": null,
+    "source": "not estimated: A FF rupture front fixed at 3.125 km/s; BP direction not available (NA/SA PSF-unresolved)"
+   },
+   "published": [
+    {
+     "cite": "wei2023",
+     "label": "Wei 2023 preprint",
+     "value": 1.4,
+     "lo": null,
+     "hi": null,
+     "page": 5,
+     "quote": "The first stage corresponds to a weak rupture initiation propagating down-dip towards the west at a speed of ~1.4 km/s.",
+     "access": "package",
+     "peer_reviewed": false
+    },
+    {
+     "cite": "wei2023",
+     "label": "Wei 2023 preprint",
+     "value": 3.9,
+     "lo": null,
+     "hi": null,
+     "page": 5,
+     "quote": "the rupture propagated along the up-dip boundary of the coseismic slip, roughly parallel to the trench, at a speed of ~3.9 km/s.",
+     "access": "package",
+     "peer_reviewed": false
+    }
+   ]
+  },
+  {
+   "key": "hf_location",
+   "quantity": "HF radiation location",
+   "unit": "",
+   "compare": "na",
+   "ours": {
+    "value": null,
+    "source": "BP main cluster 21 km from peak slip; uncalibrated BP"
+   },
+   "published": [
+    {
+     "cite": "wei2023",
+     "label": "Wei 2023 preprint",
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "page": 5,
+     "quote": "The BP image of the mainshock reveals a remarkable feature wherein the HF sources are all located along the up-dip boundary of the coseismic slip",
+     "access": "package",
+     "peer_reviewed": false
+    },
+    {
+     "cite": "wei2023",
+     "label": "Wei 2023 preprint",
+     "value": 70,
+     "lo": null,
+     "hi": null,
+     "page": 4,
+     "quote": "for the mainshock and Mw7.4 foreshock, the sources of the initial 10-s HF waves are located ~70 and 30 km northeast of their NEIC epicenters",
+     "access": "package",
+     "peer_reviewed": false
+    },
+    {
      "cite": "zeng2025",
-     "label": "Zeng 2025 (10 s onset + ~40 s pulse)",
-     "value": 50
+     "label": "Zeng 2025 (abstract)",
+     "value": 20,
+     "lo": null,
+     "hi": null,
+     "page": null,
+     "quote": "the high‐frequency energy was radiated from ∼20 km depth along the updip edge of the slip patch",
+     "access": "failed",
+     "peer_reviewed": true
     }
    ]
   }

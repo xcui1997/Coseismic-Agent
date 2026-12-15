@@ -1,0 +1,124 @@
+{
+ "schema": "b2_values.v1",
+ "event_id": "us6000kawn",
+ "generated": "2026-12-14",
+ "no_new_inversion": true,
+ "source_files": [
+  "public/data/wphase-v05-mechanism.json (Mw, moment tensor -> 2|eps|)",
+  "public/data/b1-results-20261207.json (fm.v05, PB_NP1, PB_NP2)",
+  "public/data/b1-joint-20261207.json",
+  "<project>/handoff/b_lit_redo_20261214/events/19_us6000kawn/lit.json"
+ ],
+ "literature": "b_lit_redo_20261214: tier 1 package rosler2024 (method, not same-event; strict exit 0); tier 2 xi2024 (preprint), huang2026; tier 3 usgs_event, gcmt_final (products), williams2026 (PDF 403)",
+ "ours_2eps_pct": 55.2,
+ "counts": {
+  "agree": 3,
+  "partial": 1,
+  "differ": 0,
+  "na": 2
+ },
+ "rows": [
+  {
+   "key": "Mw",
+   "quantity": "Mw",
+   "unit": "",
+   "compare": "agree",
+   "ours": {
+    "value": 7.59,
+    "source": "A v0.5 FM"
+   },
+   "published": [
+    {
+     "cite": null,
+     "label": "USGS Mww (agency product)",
+     "value": 7.6,
+     "access": "product"
+    },
+    {
+     "cite": null,
+     "label": "GCMT (agency product)",
+     "value": 7.55,
+     "access": "product"
+    }
+   ]
+  },
+  {
+   "key": "depth",
+   "quantity": "Centroid depth (ours: W-phase – FF moment centroid)",
+   "unit": "km",
+   "compare": "agree",
+   "ours": {
+    "value": 190.0,
+    "lo": 190.0,
+    "hi": 203.7,
+    "source": "A FM / A FF"
+   },
+   "published": [
+    {
+     "cite": null,
+     "label": "GCMT centroid (agency product)",
+     "value": 205,
+     "access": "product"
+    },
+    {
+     "cite": null,
+     "label": "USGS (agency product)",
+     "value": 220,
+     "access": "product"
+    }
+   ]
+  },
+  {
+   "key": "duration",
+   "quantity": "Duration (GCMT: 2 x half duration)",
+   "unit": "s",
+   "compare": "partial",
+   "ours": {
+    "value": 18.4,
+    "lo": 18.4,
+    "hi": 21.0,
+    "source": "B1 BP+FF joint"
+   },
+   "published": [
+    {
+     "cite": null,
+     "label": "GCMT 2 x 14.6 s (agency product)",
+     "value": 29.2,
+     "access": "product"
+    }
+   ]
+  },
+  {
+   "key": "ndc",
+   "quantity": "Non-DC size 2|eps|",
+   "unit": "%",
+   "compare": "na",
+   "ours": {
+    "value": 55.2,
+    "source": "saved A v0.5 FM tensor"
+   },
+   "published": [
+    {
+     "cite": "rosler2024",
+     "label": "Rösler 2024 size-only threshold",
+     "value": 61.7,
+     "lo": null,
+     "hi": null,
+     "page": 8,
+     "quote": "based only on their size must be placed at 2σ from their global average of 23.5% at 61.7%",
+     "access": "package"
+    },
+    {
+     "cite": "rosler2024",
+     "label": "Rösler 2024 GCMT mean, Mw > 6.5",
+     "value": 17.2,
+     "lo": null,
+     "hi": null,
+     "page": 7,
+     "quote": "earthquakes with Mw > 6.5 have, on average, smaller NDC components (17.2%), which are determined with greater precision",
+     "access": "package"
+    }
+   ]
+  }
+ ]
+}

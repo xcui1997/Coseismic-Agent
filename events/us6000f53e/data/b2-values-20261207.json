@@ -1,0 +1,348 @@
+{
+ "schema": "b2_values.v1",
+ "event_id": "us6000f53e",
+ "generated": "2026-12-14",
+ "no_new_inversion": true,
+ "window_note": "later catalogue origin 18:35:17 UTC; published values attributed per subevent (Jia E4-E5, Metz C-D, Yamaguchi Episode 4); whole-sequence values not compared",
+ "source_files": [
+  "public/data/wphase-v05-solution.json",
+  "public/data/b1-results-20261207.json",
+  "public/data/b1-joint-20261207.json",
+  "<project>/handoff/b_lit_redo_20261214/events/04_us6000f53e/lit.json"
+ ],
+ "sources": [
+  "ours: page saved products",
+  "published: page-anchored lit.json (blit.v1)"
+ ],
+ "counts": {
+  "agree": 2,
+  "partial": 4,
+  "differ": 0,
+  "na": 3
+ },
+ "R1_pct_v05": 1.83,
+ "rows": [
+  {
+   "key": "Mw",
+   "quantity": "Mw (later-origin window)",
+   "unit": "",
+   "compare": "agree",
+   "ours": {
+    "value": 7.89,
+    "lo": null,
+    "hi": null,
+    "source": "A v0.5 FM"
+   },
+   "published": [
+    {
+     "cite": "jia2022",
+     "label": "Jia 2022 E4+E5 (SI p.17, M0 sum)",
+     "value": 7.84,
+     "lo": null,
+     "hi": null,
+     "page": 17,
+     "quote": "E4 3.11 7.59 213 24 118 / E5 4.25 7.69 199 22 94",
+     "note": "DERIVED (our arithmetic): M0(E4)+M0(E5) = 7.36e20 N m -> Mw 7.84; Metz 2022 p.7 calls it 'cumulative Mw 7.9'"
+    },
+    {
+     "cite": "metz2022",
+     "label": "Metz 2022 C p.9",
+     "value": 7.98,
+     "lo": null,
+     "hi": null,
+     "page": 9,
+     "quote": "subevent moment magnitudes Mw of 8.02 and 7.98 (cumulative Mw 8.2) were obtained for B and C, respectively",
+     "note": "subevent C (PDR), origin 18:35:15 ± 13 s (Table 2 p.7) = this origin"
+    },
+    {
+     "cite": "metz2022",
+     "label": "Metz 2022 D p.7",
+     "value": 7.61,
+     "lo": null,
+     "hi": null,
+     "page": 7,
+     "quote": "makes the moment magnitude of A, Mw 7.57, a little smaller than that of D, Mw 7.61",
+     "note": "subevent D (PDR), origin 18:36:01 ± 2 s"
+    }
+   ]
+  },
+  {
+   "key": "plane",
+   "quantity": "Fault geometry",
+   "unit": "",
+   "compare": "partial",
+   "ours": {
+    "value": null,
+    "text": "NP1 228/64/111, NP2 7/33/54; FF plane unresolved (R1 1.83%)",
+    "source": "A v0.5 FM / A FF"
+   },
+   "published": [
+    {
+     "cite": "jia2022",
+     "label": "Jia 2022 p.5",
+     "value": null,
+     "text": "E4-E5 average 206/23/106"
+    },
+    {
+     "cite": "metz2022",
+     "label": "Metz 2022 p.7",
+     "value": null,
+     "text": "C 218/39/111, D 219/20/128"
+    }
+   ]
+  },
+  {
+   "key": "depth",
+   "quantity": "Centroid depth (ours: FF moment centroid)",
+   "unit": "km",
+   "compare": "partial",
+   "ours": {
+    "value": 31.6,
+    "lo": 29.8,
+    "hi": 33.4,
+    "source": "A FF, NP1-NP2"
+   },
+   "published": [
+    {
+     "cite": "jia2022",
+     "label": "Jia 2022 E4 p.5",
+     "value": 25,
+     "lo": null,
+     "hi": null,
+     "page": 5,
+     "quote": "The depth of E4 (25 km) is significantly deeper than E5 (9 km)",
+     "note": "E4"
+    },
+    {
+     "cite": "jia2022",
+     "label": "Jia 2022 E5 p.5",
+     "value": 9,
+     "lo": null,
+     "hi": null,
+     "page": 5,
+     "quote": "The depth of E4 (25 km) is significantly deeper than E5 (9 km)",
+     "note": "E5"
+    },
+    {
+     "cite": "metz2022",
+     "label": "Metz 2022 C p.7",
+     "value": 25,
+     "lo": 21,
+     "hi": 29,
+     "page": 7,
+     "quote": "Centroid depth (km) 18 ± 5 32 ± 19 18 ± 4 16 ± 6 25 ± 4 31 ± 4",
+     "note": "Table 2: C PDR 25 ± 4"
+    },
+    {
+     "cite": "metz2022",
+     "label": "Metz 2022 D p.6",
+     "value": 31,
+     "lo": 27,
+     "hi": 35,
+     "page": 6,
+     "quote": "on trench parallel striking rupture planes with respective centroid depths of 18 ± 5 or 31 ± 4 km",
+     "note": "D (A 18 ± 5)"
+    }
+   ]
+  },
+  {
+   "key": "peak_slip",
+   "quantity": "Peak slip",
+   "unit": "m",
+   "compare": "partial",
+   "ours": {
+    "value": 4.3,
+    "lo": 3.63,
+    "hi": 4.97,
+    "source": "A FF, NP2-NP1"
+   },
+   "published": [
+    {
+     "cite": "metz2022",
+     "label": "Metz 2022 C p.9",
+     "value": 5.0,
+     "lo": 3.3,
+     "hi": 6.7,
+     "page": 9,
+     "quote": "Maximum slip of 5.8 ± 2.2 or 5.0 ± 1.7 m with subevent moment magnitudes Mw of 8.02 and 7.98",
+     "note": "C (B 5.8 ± 2.2 m)"
+    },
+    {
+     "cite": "metz2022",
+     "label": "Metz 2022 D p.6",
+     "value": 3.1,
+     "lo": 2.6,
+     "hi": 3.6,
+     "page": 6,
+     "quote": "has a larger along-strike extent of 150 versus 58 km but a smaller maximum slip of 2.3 versus 3.1 m",
+     "note": "D (A 2.3 m)"
+    },
+    {
+     "cite": "yamaguchi2025",
+     "label": "Yamaguchi 2025 p.4 (potency)",
+     "value": 6.4,
+     "lo": null,
+     "hi": null,
+     "page": 4,
+     "quote": "The source area spans about 400 km in length, with a maximum potency of 6.4 m at about 210 km south-southeast of the epicentre",
+     "note": "potency density on a non-planar surface; peak lies in the Episode 4 area (p.7: large slip event 200 km SSW in Episode 4)"
+    }
+   ]
+  },
+  {
+   "key": "length",
+   "quantity": "Rupture length (ours: FF L80)",
+   "unit": "km",
+   "compare": "agree",
+   "ours": {
+    "value": 167.0,
+    "lo": null,
+    "hi": null,
+    "source": "A FF L80"
+   },
+   "published": [
+    {
+     "cite": "metz2022",
+     "label": "Metz 2022 C p.7",
+     "value": 178,
+     "lo": 130,
+     "hi": 226,
+     "page": 7,
+     "quote": "Length (km) 150 ± 32 — 270 ± 56 — 178 ± 48 58 ± 11 462",
+     "note": "Table 2: C PDR 178 ± 48; D 58 ± 11; BP (whole) 462"
+    }
+   ]
+  },
+  {
+   "key": "direction",
+   "quantity": "Rupture direction",
+   "unit": "",
+   "compare": "na",
+   "ours": {
+    "value": null,
+    "text": "no direction claimed; SA BP drifts S at 2.0 km/s (single array, diagnostic)",
+    "source": "BP"
+   },
+   "published": [
+    {
+     "cite": "yamaguchi2025",
+     "label": "Yamaguchi 2025 p.5",
+     "value": null,
+     "text": "Episode 4 SW from ~100 km SSW of the first epicentre"
+    },
+    {
+     "cite": "metz2022",
+     "label": "Metz 2022 p.7",
+     "value": null,
+     "text": "D mostly down-dip and southward"
+    }
+   ]
+  },
+  {
+   "key": "duration",
+   "quantity": "Duration (from the 18:35:17 origin)",
+   "unit": "s",
+   "compare": "partial",
+   "ours": {
+    "value": 93.0,
+    "lo": 90.0,
+    "hi": 93.0,
+    "source": "B1 BP+FF joint (low)"
+   },
+   "published": [
+    {
+     "cite": "metz2022",
+     "label": "Metz 2022 C p.9",
+     "value": 78,
+     "lo": null,
+     "hi": null,
+     "page": 9,
+     "quote": "The higher speed of C leads to a shorter duration (78 s versus 163 s)",
+     "note": "C; D lasted 24 s (p.7)"
+    },
+    {
+     "cite": "jia2022",
+     "label": "Jia 2022 E5 end p.5 (derived)",
+     "value": 106,
+     "lo": null,
+     "hi": null,
+     "page": 5,
+     "quote": "final two subevents E4 (τC = 195s, dC = 26s, Mw 7.6) and E5 (τC = 226s, dC = 50s, Mw 7.7)",
+     "note": "DERIVED: E5 ends at ~226+25 = 251 s after 18:32:52, i.e. ~106 s after the 18:35:17 origin"
+    },
+    {
+     "cite": "yamaguchi2025",
+     "label": "Yamaguchi 2025 Ep. 4 p.8 (upper bound)",
+     "value": 135,
+     "lo": null,
+     "hi": null,
+     "page": 8,
+     "quote": "in Episode 4 (145–280 s), the fast rupture propagated in a south-southwest direction along the trench",
+     "note": "Episode 4 window 145-280 s; 280 s is the preset total model duration (p.4), so 135 s is an upper bound"
+    }
+   ]
+  },
+  {
+   "key": "rupture_speed",
+   "quantity": "Rupture speed",
+   "unit": "km/s",
+   "compare": "na",
+   "ours": {
+    "value": null,
+    "text": "not estimated: A FF fixed at 3.125 km/s (6.0 km/s test); BP slope 2.0 km/s diagnostic",
+    "source": "A FF / BP"
+   },
+   "published": [
+    {
+     "cite": "yamaguchi2025",
+     "label": "Yamaguchi 2025 Ep. 4 p.8",
+     "value": 3.2,
+     "lo": null,
+     "hi": null,
+     "page": 8,
+     "quote": "hypocentre of the MW 8.1 event as the starting point of Episode 4, the rupture velocity in Episode 4 is about 3.2 km/s",
+     "note": "Episode 4, from the USGS Mw 8.1 hypocentre"
+    },
+    {
+     "cite": "metz2022",
+     "label": "Metz 2022 C p.9",
+     "value": 1.5,
+     "lo": null,
+     "hi": null,
+     "page": 9,
+     "quote": "slow mean rupture velocities of initially 1.2 km/s during event B, and then 1.5 km/s during event C",
+     "note": "C; D 2.1 km/s (Table 2 p.7)"
+    },
+    {
+     "cite": "metz2022",
+     "label": "Metz 2022 D p.7",
+     "value": 2.1,
+     "lo": null,
+     "hi": null,
+     "page": 7,
+     "quote": "vrup (km/s) 1.5 1.2 1.5 2.1 1.2",
+     "note": "Table 2: A 1.5, B 1.2, C 1.5, D 2.1, BP 1.2"
+    }
+   ]
+  },
+  {
+   "key": "hf",
+   "quantity": "HF radiation location",
+   "unit": "",
+   "compare": "na",
+   "ours": {
+    "value": null,
+    "text": "SA BP centroid 122 km at az 143° from the epicentre; 12% within 50 km of FF slip",
+    "source": "BP (diagnostic)"
+   },
+   "published": [
+    {
+     "cite": "metz2022",
+     "label": "Metz 2022 p.7, 10",
+     "value": null,
+     "text": "strongest HF emissions on subevent D; emitters W (down-dip) of the shallow slip patch C"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,432 @@
+{
+ "schema": "b2_values.v1",
+ "event_id": "us6000f4ly",
+ "generated": "2026-12-14",
+ "no_new_inversion": true,
+ "window_note": "earliest catalogue origin 18:32:52 UTC; first-stage values (Jia E1+E2, Metz A, Yamaguchi Ep. 1-2) and whole-sequence values on the same clock; B1 sandbox values labelled held",
+ "source_files": [
+  "public/data/fm-v05-summary.json",
+  "public/data/b1-results-20261207.json",
+  "public/data/b1-joint-20261207.json",
+  "<project>/handoff/b_lit_redo_20261214/events/25_us6000f4ly/lit.json"
+ ],
+ "sources": [
+  "ours: page saved products",
+  "published: page-anchored lit.json (blit.v1)"
+ ],
+ "counts": {
+  "agree": 3,
+  "partial": 2,
+  "differ": 4,
+  "na": 3
+ },
+ "rows": [
+  {
+   "key": "Mw1",
+   "quantity": "Mw, first stage",
+   "unit": "",
+   "compare": "partial",
+   "ours": {
+    "value": 7.74,
+    "lo": null,
+    "hi": null,
+    "source": "A v0.5 FM"
+   },
+   "published": [
+    {
+     "cite": "jia2022",
+     "label": "Jia 2022 E1+E2 p.4",
+     "value": 7.4,
+     "lo": null,
+     "hi": null,
+     "page": 4,
+     "quote": "which in total (Mw 7.4) generally represents the NEIC Mw 7.5 foreshock",
+     "note": "E1 + E2 (each Mw 7.2; tau_C 13 and 36 s)"
+    },
+    {
+     "cite": "metz2022",
+     "label": "Metz 2022 A (PDR) p.7",
+     "value": 7.57,
+     "lo": null,
+     "hi": null,
+     "page": 7,
+     "quote": "makes the moment magnitude of A, Mw 7.57, a little smaller than that of D, Mw 7.61",
+     "note": "subevent A (PDR), origin 18:32:54 ± 2 s = this origin"
+    },
+    {
+     "cite": "metz2022",
+     "label": "Metz 2022 A (CMT) p.7",
+     "value": 7.31,
+     "lo": null,
+     "hi": null,
+     "page": 7,
+     "quote": "Mw 7.31 and 7.40 for A and D, respectively and a shorter duration of 21 s estimated for A",
+     "note": "subevent A (CMT, first arrivals)"
+    }
+   ]
+  },
+  {
+   "key": "Mwseq",
+   "quantity": "Mw, whole sequence (ours: B1 sandbox sequence FF)",
+   "unit": "",
+   "compare": "differ",
+   "ours": {
+    "value": 8.01,
+    "lo": null,
+    "hi": null,
+    "source": "B1 sandbox, held"
+   },
+   "published": [
+    {
+     "cite": "jia2022",
+     "label": "Jia 2022 p.5",
+     "value": 8.24,
+     "lo": null,
+     "hi": null,
+     "page": 5,
+     "quote": "Total Mw 8.24",
+     "note": "whole sequence (Fig. 3a inset label)"
+    },
+    {
+     "cite": "metz2022",
+     "label": "Metz 2022 p.9",
+     "value": 8.22,
+     "lo": 8.2,
+     "hi": 8.25,
+     "page": 9,
+     "quote": "Both CMT and PDR estimate a similar cumulative Mw 8.2–8.25 with a long duration of at least 225 s",
+     "note": "whole sequence"
+    },
+    {
+     "cite": "yamaguchi2025",
+     "label": "Yamaguchi 2025 p.4, 7",
+     "value": 8.5,
+     "lo": 8.3,
+     "hi": 8.5,
+     "page": 4,
+     "quote": "The total seismic moment is 6.47 × 1021 N m (MW 8.5).",
+     "note": "whole sequence; range 8.3-8.5 across structure/surface models (p.7)"
+    }
+   ]
+  },
+  {
+   "key": "plane",
+   "quantity": "Mechanism / geometry",
+   "unit": "",
+   "compare": "differ",
+   "ours": {
+    "value": null,
+    "text": "A FM normal 341/51/-89 and 160/39/-91; B1 sandbox sub1 338/52/92 (thrust)",
+    "source": "A v0.5 FM"
+   },
+   "published": [
+    {
+     "cite": "jia2022",
+     "label": "Jia 2022 p.4",
+     "value": null,
+     "text": "E1-E2 thrust 157/18/82"
+    },
+    {
+     "cite": "metz2022",
+     "label": "Metz 2022 p.7",
+     "value": null,
+     "text": "A thrust 147/21/80"
+    }
+   ]
+  },
+  {
+   "key": "depth",
+   "quantity": "Centroid depth, first stage",
+   "unit": "km",
+   "compare": "partial",
+   "ours": {
+    "value": 20.0,
+    "lo": null,
+    "hi": null,
+    "source": "A v0.5 FM"
+   },
+   "published": [
+    {
+     "cite": "jia2022",
+     "label": "Jia 2022 E1/E2 p.4",
+     "value": 23,
+     "lo": 7,
+     "hi": 39,
+     "page": 4,
+     "quote": "the centroid depth of E1 is deep (39 km) while E2 is shallow (7 km)",
+     "note": "E1 39 km, E2 7 km (value = midpoint, range = the two subevents)"
+    },
+    {
+     "cite": "metz2022",
+     "label": "Metz 2022 A (PDR) p.6",
+     "value": 18,
+     "lo": 13,
+     "hi": 23,
+     "page": 6,
+     "quote": "on trench parallel striking rupture planes with respective centroid depths of 18 ± 5 or 31 ± 4 km",
+     "note": "A (PDR); CMT first-arrival depth 40 ± 6 km (p.7)"
+    },
+    {
+     "cite": "metz2022",
+     "label": "Metz 2022 A (CMT) p.7",
+     "value": 40,
+     "lo": 34,
+     "hi": 46,
+     "page": 7,
+     "quote": "obtained using the PDR with 40 ± 6 km compared to 18 ± 5 km",
+     "note": "A, CMT fitting first-arriving P and S only"
+    }
+   ]
+  },
+  {
+   "key": "peak_slip",
+   "quantity": "Peak slip, first stage (ours: B1 sandbox segment 1)",
+   "unit": "m",
+   "compare": "agree",
+   "ours": {
+    "value": 2.53,
+    "lo": null,
+    "hi": null,
+    "source": "B1 sandbox, held"
+   },
+   "published": [
+    {
+     "cite": "metz2022",
+     "label": "Metz 2022 A p.7",
+     "value": 2.3,
+     "lo": 1.8,
+     "hi": 2.8,
+     "page": 7,
+     "quote": "Max. slip (m) 2.3 ± 0.5 — 5.8 ± 2.2 — 5.0 ± 1.7 3.1 ± 0.5",
+     "note": "Table 2: A 2.3 ± 0.5 m"
+    }
+   ]
+  },
+  {
+   "key": "length",
+   "quantity": "Rupture length, first stage (ours: B1 sandbox segment-1 L80)",
+   "unit": "km",
+   "compare": "agree",
+   "ours": {
+    "value": 137,
+    "lo": null,
+    "hi": null,
+    "source": "B1 sandbox, held"
+   },
+   "published": [
+    {
+     "cite": "metz2022",
+     "label": "Metz 2022 A p.7",
+     "value": 150,
+     "lo": 118,
+     "hi": 182,
+     "page": 7,
+     "quote": "Length (km) 150 ± 32 — 270 ± 56 — 178 ± 48 58 ± 11 462",
+     "note": "Table 2: A 150 ± 32 km; BP (whole) 462 km"
+    },
+    {
+     "cite": "yamaguchi2025",
+     "label": "Yamaguchi 2025 Ep. 1-2 p.5 (S reach)",
+     "value": 130,
+     "lo": null,
+     "hi": null,
+     "page": 5,
+     "quote": "the southward rupture propagation stagnated at around 130 km SSW from the epicentre",
+     "note": "southward reach of Episodes 1-2 (along-strike, from the epicentre; Episode 1 also ran NNE)"
+    }
+   ]
+  },
+  {
+   "key": "direction",
+   "quantity": "Direction, 30-100 s",
+   "unit": "",
+   "compare": "differ",
+   "ours": {
+    "value": null,
+    "text": "SA BP peaks up to 158 km N at 60-100 s (single array, no direction claimed)",
+    "source": "BP (descriptive)"
+   },
+   "published": [
+    {
+     "cite": "yamaguchi2025",
+     "label": "Yamaguchi 2025 p.8",
+     "value": null,
+     "text": "Episode 2 SE along the trench, stall ~130 km S"
+    },
+    {
+     "cite": "metz2022",
+     "label": "Metz 2022 p.7",
+     "value": null,
+     "text": "A bilateral for 60 s, then unilateral S"
+    }
+   ]
+  },
+  {
+   "key": "duration",
+   "quantity": "Duration, whole sequence (18:32:52 clock)",
+   "unit": "s",
+   "compare": "agree",
+   "ours": {
+    "value": 230.0,
+    "lo": 200.0,
+    "hi": 275.0,
+    "source": "B1 joint (low)"
+   },
+   "published": [
+    {
+     "cite": "jia2022",
+     "label": "Jia 2022 p.6",
+     "value": 260,
+     "lo": null,
+     "hi": null,
+     "page": 6,
+     "quote": "The total duration of the whole sequence (E1 to E5) is about 260 s",
+     "note": "whole sequence on the 18:32:52 clock"
+    },
+    {
+     "cite": "metz2022",
+     "label": "Metz 2022 p.9 (lower bound)",
+     "value": 225,
+     "lo": null,
+     "hi": null,
+     "page": 9,
+     "quote": "a similar cumulative Mw 8.2–8.25 with a long duration of at least 225 s",
+     "note": "whole sequence, lower bound; abstract '>220 s'"
+    },
+    {
+     "cite": "yamaguchi2025",
+     "label": "Yamaguchi 2025 p.8 (model end)",
+     "value": 280,
+     "lo": null,
+     "hi": null,
+     "page": 8,
+     "quote": "in Episode 4 (145–280 s), the fast rupture propagated in a south-southwest direction along the trench",
+     "note": "whole sequence on the 18:32:52 clock; 280 s is also the preset model duration (p.4), so not an independent estimate; abstract: 'over 200 s'"
+    }
+   ]
+  },
+  {
+   "key": "centroid_time",
+   "quantity": "Centroid time (18:32:52 clock)",
+   "unit": "s",
+   "compare": "differ",
+   "ours": {
+    "value": -60.0,
+    "lo": null,
+    "hi": null,
+    "source": "A v0.5 FM (search bound)"
+   },
+   "published": [
+    {
+     "cite": "jia2022",
+     "label": "Jia 2022 p.6",
+     "value": 130,
+     "lo": null,
+     "hi": null,
+     "page": 6,
+     "quote": "the centroid time shift, 130 s, estimated from the half duration is anomalously long",
+     "note": "centroid time shift (from half duration), 18:32:52 clock"
+    }
+   ]
+  },
+  {
+   "key": "rupture_speed",
+   "quantity": "Rupture speed",
+   "unit": "km/s",
+   "compare": "na",
+   "ours": {
+    "value": null,
+    "text": "not estimated (no A FF; BP single array)",
+    "source": "-"
+   },
+   "published": [
+    {
+     "cite": "yamaguchi2025",
+     "label": "Yamaguchi 2025 Ep. 2 p.7",
+     "value": 3.2,
+     "lo": null,
+     "hi": null,
+     "page": 7,
+     "quote": "Adjusting for discrepancy between the strike direction and the actual rupture propagation direction, the rupture front velocity in Episode 2 is about 3.2 km/s.",
+     "note": "Episode 2; Episode 1 2-3 km/s along strike, 2.8-4.2 km/s actual (p.7)"
+    },
+    {
+     "cite": "yamaguchi2025",
+     "label": "Yamaguchi 2025 average p.7",
+     "value": 1.5,
+     "lo": null,
+     "hi": null,
+     "page": 7,
+     "quote": "The averaged rupture front velocity of the 2021 SSI earthquake is about 1.5 km/s",
+     "note": "whole sequence average, initial break to Episode 4 major slip"
+    },
+    {
+     "cite": "metz2022",
+     "label": "Metz 2022 A p.7",
+     "value": 1.5,
+     "lo": null,
+     "hi": null,
+     "page": 7,
+     "quote": "vrup (km/s) 1.5 1.2 1.5 2.1 1.2",
+     "note": "A 1.5, B 1.2 (slow shallow, simultaneous with A), BP 1.2"
+    },
+    {
+     "cite": "jia2022",
+     "label": "Jia 2022 E3 p.4",
+     "value": 1.0,
+     "lo": null,
+     "hi": null,
+     "page": 4,
+     "quote": "unilaterally propagates toward the south with a slow velocity (∼1 km/s) and a long fault length (∼180 km)",
+     "note": "E3"
+    }
+   ]
+  },
+  {
+   "key": "hf",
+   "quantity": "HF radiation extent",
+   "unit": "km",
+   "compare": "na",
+   "ours": {
+    "value": null,
+    "text": "SA BP max 286 km (p90 222 km) from the epicentre; power-weighted 84 km at az 161°",
+    "source": "BP"
+   },
+   "published": [
+    {
+     "cite": "metz2022",
+     "label": "Metz 2022 BP length p.7",
+     "value": 462,
+     "lo": null,
+     "hi": null,
+     "page": 7,
+     "quote": "Length (km) 150 ± 32 — 270 ± 56 — 178 ± 48 58 ± 11 462",
+     "note": "HF BP (0.5-2 Hz) rupture length, whole sequence; BP duration 300 s, 1.2 km/s"
+    }
+   ]
+  },
+  {
+   "key": "tsunami",
+   "quantity": "Tsunami source (far-field fit)",
+   "unit": "km",
+   "compare": "na",
+   "ours": {
+    "value": null,
+    "text": "no tsunami modelling",
+    "source": "-"
+   },
+   "published": [
+    {
+     "cite": "rabinovich2025",
+     "label": "Rabinovich 2025 p.5 (L, W 110 km, slip 2.5 m)",
+     "value": 380,
+     "lo": null,
+     "hi": null,
+     "page": 5,
+     "quote": "the best reproduction of the tsunami waveforms and observed periods was achieved for L = 380 km and W = 110 km",
+     "note": "tsunami source length fitted to two DARTs (Okada, GCMT geometry); not a seismic rupture length"
+    }
+   ]
+  }
+ ]
+}

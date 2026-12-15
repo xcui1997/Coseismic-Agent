@@ -1,0 +1,158 @@
+{
+ "schema": "b2_values.v1",
+ "event_id": "us7000srb1",
+ "generated": "2026-12-14",
+ "no_new_inversion": true,
+ "source_files": [
+  "public/data/wphase-v06-mechanism.json",
+  "public/data/b1-results-20261207.json",
+  "public/data/b1-joint-20261207.json",
+  "<project>/handoff/b_lit_redo_20261214/events/08_us7000srb1/lit.json"
+ ],
+ "published_basis": "agency products (USGS, JMA) and the Lagmay Zenodo report (page-anchored, not peer reviewed)",
+ "rows": [
+  {
+   "key": "Mw",
+   "quantity": "Mw",
+   "unit": "",
+   "compare": "agree",
+   "ours": {
+    "value": 7.87,
+    "source": "A v0.6 FM"
+   },
+   "published": [
+    {
+     "cite": "usgs",
+     "label": "USGS Mww (product)",
+     "value": 7.77
+    }
+   ]
+  },
+  {
+   "key": "dip",
+   "quantity": "Dip of the west-dipping plane",
+   "unit": "°",
+   "compare": "agree",
+   "ours": {
+    "value": 39.0,
+    "source": "A v0.6 FM (unresolved)"
+   },
+   "published": [
+    {
+     "cite": "usgs",
+     "label": "USGS FFM 161/45 (product)",
+     "value": 45
+    }
+   ]
+  },
+  {
+   "key": "depth",
+   "quantity": "Depth (ours: moment centroid)",
+   "unit": "km",
+   "compare": "agree",
+   "ours": {
+    "value": 56.3,
+    "lo": 56.3,
+    "hi": 57.5,
+    "source": "A FF"
+   },
+   "published": [
+    {
+     "cite": "jma",
+     "label": "JMA FF centroid (product)",
+     "value": 48
+    },
+    {
+     "cite": "lagmay",
+     "label": "Lagmay report, hypocentre (p.3)",
+     "value": 48,
+     "page": 3,
+     "quote": "mainshock occurred at a depth of approximately 48 km and was located near the center of the aftershock zone."
+    }
+   ]
+  },
+  {
+   "key": "peak_slip",
+   "quantity": "Peak slip",
+   "unit": "m",
+   "compare": "differ",
+   "ours": {
+    "value": 4.54,
+    "lo": 4.46,
+    "hi": 4.54,
+    "source": "A FF NP2–NP1"
+   },
+   "published": [
+    {
+     "cite": "jma",
+     "label": "JMA (product)",
+     "value": 8.45,
+     "lo": 8.4,
+     "hi": 8.5
+    },
+    {
+     "cite": "usgs",
+     "label": "USGS FFMs (product)",
+     "value": 8.75,
+     "lo": 8.5,
+     "hi": 9.0
+    }
+   ]
+  },
+  {
+   "key": "duration",
+   "quantity": "Duration",
+   "unit": "s",
+   "compare": "partial",
+   "ours": {
+    "value": 18.4,
+    "lo": 18.4,
+    "hi": 65.0,
+    "source": "B1 joint (main pulse–t95)"
+   },
+   "published": [
+    {
+     "cite": "jma",
+     "label": "JMA (product)",
+     "value": 30
+    }
+   ]
+  },
+  {
+   "key": "rupture_speed",
+   "quantity": "Rupture speed",
+   "unit": "km/s",
+   "compare": "na",
+   "ours": {
+    "value": null,
+    "text": "none (FF Vmax 3.125 fixed; BP no direction)"
+   },
+   "published": [
+    {
+     "cite": "usgs",
+     "label": "USGS 1.65–1.71 (product)",
+     "value": null
+    }
+   ]
+  },
+  {
+   "key": "uplift",
+   "quantity": "Coastal uplift",
+   "unit": "m",
+   "compare": "na",
+   "ours": {
+    "value": null,
+    "text": "not computed"
+   },
+   "published": [
+    {
+     "cite": "lagmay",
+     "label": "~2 m locally (p.3, report)",
+     "value": null,
+     "page": 3,
+     "quote": "Measurements and field observations suggest that coastal uplift locally approached approximately two meters"
+    }
+   ]
+  }
+ ]
+}

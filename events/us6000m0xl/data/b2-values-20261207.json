@@ -1,0 +1,396 @@
+{
+ "schema": "b2_values.v1",
+ "event_id": "us6000m0xl",
+ "generated": "2026-12-14",
+ "no_new_inversion": true,
+ "source_files": [
+  "public/data/ff-v06-rerun-summary.json",
+  "public/data/b1-final-20261207.json",
+  "public/data/b1-joint-20261207.json",
+  "<project>/handoff/b_lit_redo_20261214/events/28_us6000m0xl/lit.json"
+ ],
+ "counts": {
+  "agree": 4,
+  "partial": 3,
+  "differ": 1,
+  "na": 1
+ },
+ "note": "M0 row duplicates Mw and is excluded from the counts. Published values are page-anchored (page + quote) from lit.json; Kutschera values come from the EarthArXiv preprint version.",
+ "rows": [
+  {
+   "key": "Mw",
+   "quantity": "Mw",
+   "unit": "",
+   "compare": "agree",
+   "ours": {
+    "value": 7.54,
+    "lo": null,
+    "hi": null,
+    "source": "A v0.6 FM"
+   },
+   "published": [
+    {
+     "cite": "oku",
+     "label": "Okuwaki 2024",
+     "value": 7.5,
+     "lo": null,
+     "hi": null,
+     "page": 4,
+     "quote": "The total seismic moment is 2.5 × 1020 N m (MW 7.5).",
+     "access": "fulltext"
+    },
+    {
+     "cite": "xu",
+     "label": "Xu 2024",
+     "value": 7.49,
+     "lo": null,
+     "hi": null,
+     "page": 1,
+     "quote": "released a total seismic moment of 2.2 × 10<sup>20</sup> newton meters (N·m) (Mw 7.5)",
+     "access": "package",
+     "note": "Mw from M0 2.2e20 N m (IASPEI formula)"
+    }
+   ]
+  },
+  {
+   "key": "M0",
+   "quantity": "M0",
+   "unit": "1e20 N m",
+   "compare": "agree",
+   "ours": {
+    "value": 2.58,
+    "lo": null,
+    "hi": null,
+    "source": "A v0.6 FM"
+   },
+   "published": [
+    {
+     "cite": "oku",
+     "label": "Okuwaki 2024",
+     "value": 2.5,
+     "lo": null,
+     "hi": null,
+     "page": 4,
+     "quote": "The total seismic moment is 2.5 × 1020 N m (MW 7.5).",
+     "access": "fulltext"
+    },
+    {
+     "cite": "xu",
+     "label": "Xu 2024",
+     "value": 2.2,
+     "lo": null,
+     "hi": null,
+     "page": 1,
+     "quote": "released a total seismic moment of 2.2 × 10<sup>20</sup> newton meters (N·m) (Mw 7.5)",
+     "access": "package"
+    }
+   ]
+  },
+  {
+   "key": "dip",
+   "quantity": "Dip of SE-dipping plane",
+   "unit": "°",
+   "compare": "agree",
+   "ours": {
+    "value": 41.3,
+    "lo": null,
+    "hi": null,
+    "source": "A FF NP1 52/41 (lower objective, unresolved)"
+   },
+   "published": [
+    {
+     "cite": "kobayashi",
+     "label": "Enomoto 2025 (segments)",
+     "value": 50,
+     "lo": 40,
+     "hi": 60,
+     "page": 3,
+     "quote": "with dip angles ranging from 40◦ to 60◦",
+     "access": "package"
+    },
+    {
+     "cite": "xu",
+     "label": "Xu 2024 (hypocentral)",
+     "value": 40,
+     "lo": null,
+     "hi": null,
+     "page": 1,
+     "quote": "on a fault plane dipping 40° to the southeast",
+     "access": "package"
+    },
+    {
+     "cite": "oku",
+     "label": "Okuwaki 2024 (model plane)",
+     "value": 35,
+     "lo": null,
+     "hi": null,
+     "page": 3,
+     "quote": "a single model fault with a southeast‐dipping plane (55°/35°)",
+     "access": "fulltext"
+    }
+   ]
+  },
+  {
+   "key": "slip_depth",
+   "quantity": "Slip / source depth",
+   "unit": "km",
+   "compare": "agree",
+   "ours": {
+    "value": 11.1,
+    "lo": 10.9,
+    "hi": 12.0,
+    "source": "A FF centroid (NP1/NP2) to FM 12 km floor"
+   },
+   "published": [
+    {
+     "cite": "tsunami",
+     "label": "Kutschera 2024 (subevents, preprint)",
+     "value": 10,
+     "lo": 0,
+     "hi": 10,
+     "page": 6,
+     "quote": "We find that the subevent depths are well-constrained (≤10 km) for all subevents",
+     "access": "fulltext"
+    },
+    {
+     "cite": "kobayashi",
+     "label": "Enomoto 2025 (seg. #6 slip)",
+     "value": 9,
+     "lo": 0,
+     "hi": 9,
+     "page": 6,
+     "quote": "Most of the slip was concentrated within the top 9 km of Segment #6.",
+     "access": "package"
+    }
+   ]
+  },
+  {
+   "key": "peak_slip",
+   "quantity": "Peak slip",
+   "unit": "m",
+   "compare": "differ",
+   "ours": {
+    "value": 3.64,
+    "lo": 3.64,
+    "hi": 4.32,
+    "source": "A FF NP1 3.64 / NP2 4.03; B1 final 4.32"
+   },
+   "published": [
+    {
+     "cite": "kobayashi",
+     "label": "Enomoto 2025",
+     "value": 10,
+     "lo": null,
+     "hi": null,
+     "page": 1,
+     "quote": "The southwestward rupture broke large slip asperities (up to ∼ 10 m) on non‑planar fault segments offshore Monzen",
+     "access": "package"
+    },
+    {
+     "cite": "tsunami",
+     "label": "Kutschera 2024 (preprint)",
+     "value": 5.27,
+     "lo": null,
+     "hi": null,
+     "page": 6,
+     "quote": "The respective northeast rupture episode releases 40% of the seismic moment, translating into up to 5.27 m of offshore fault slip.",
+     "access": "fulltext"
+    }
+   ]
+  },
+  {
+   "key": "length",
+   "quantity": "Rupture extent",
+   "unit": "km",
+   "compare": "partial",
+   "ours": {
+    "value": 103.0,
+    "lo": 100.0,
+    "hi": 165,
+    "source": "A FF L80 100–103; B1 final L90 165"
+   },
+   "published": [
+    {
+     "cite": "xu",
+     "label": "Xu 2024 (85 SW + 60 NE)",
+     "value": 145,
+     "lo": 85,
+     "hi": 145,
+     "page": 3,
+     "quote": "extending to a distance of approximately −85 km while the northeast branch also endured for a similar duration, reaching a distance of approximately 60 km",
+     "access": "package"
+    },
+    {
+     "cite": "oku",
+     "label": "Okuwaki 2024 (E2+E3)",
+     "value": 125,
+     "lo": 0,
+     "hi": 125,
+     "page": 5,
+     "quote": "It extends from 0 to 65 km west of the hypocenter.",
+     "access": "fulltext"
+    },
+    {
+     "cite": "kobayashi",
+     "label": "Enomoto 2025 (aftershocks)",
+     "value": 160,
+     "lo": null,
+     "hi": null,
+     "page": 2,
+     "quote": "The mainshock rupture extended approximately 160 km, from the northwestern Noto Peninsula to offshore regions in the northeast",
+     "access": "package"
+    }
+   ]
+  },
+  {
+   "key": "direction",
+   "quantity": "Directivity",
+   "unit": "",
+   "compare": "partial",
+   "ours": {
+    "value": null,
+    "source": "B1 final: AU BP peaks span −128 to +85 km along strike (both sides); no BP direction inferred"
+   },
+   "published": [
+    {
+     "cite": "kobayashi",
+     "label": "Enomoto 2025",
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "page": 6,
+     "quote": "both the northeastward rupture on Segment #7 and the southwestward rupture on Segment #3 continued further propagation, resulting in a bilateral rupture pattern",
+     "access": "package"
+    },
+    {
+     "cite": "tsunami",
+     "label": "Kutschera 2024",
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "page": 6,
+     "quote": "Initially, rupture propagates towards the southwest (subevents E1, E2, and E4), lasting for about 30 seconds.",
+     "access": "fulltext"
+    },
+    {
+     "cite": "xu",
+     "label": "Xu 2024",
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "page": 1,
+     "quote": "These dual initiations resulted in a doublepincer rupture propagation",
+     "access": "package"
+    }
+   ]
+  },
+  {
+   "key": "duration",
+   "quantity": "Duration of main release",
+   "unit": "s",
+   "compare": "agree",
+   "ours": {
+    "value": 44.0,
+    "lo": 44.0,
+    "hi": 52.2,
+    "source": "A FF t95 44 s; B1 joint 52 s"
+   },
+   "published": [
+    {
+     "cite": "xu",
+     "label": "Xu 2024",
+     "value": 50,
+     "lo": null,
+     "hi": null,
+     "page": 1,
+     "quote": "a very complicated rupture history that lasted ~50 s",
+     "access": "package"
+    },
+    {
+     "cite": "kobayashi",
+     "label": "Enomoto 2025 (SW end, T0+48 s)",
+     "value": 48,
+     "lo": null,
+     "hi": null,
+     "page": 6,
+     "quote": "At approximately T0 + 48 s, the southwestern rupture terminated in the vicinity of the source region of the 2007 Noto earthquake",
+     "access": "package"
+    },
+    {
+     "cite": "oku",
+     "label": "Okuwaki 2024 (E2 end)",
+     "value": 36,
+     "lo": null,
+     "hi": null,
+     "page": 5,
+     "quote": "a major event (E2) occurs from 25 to 36 s after the origin time",
+     "access": "fulltext"
+    }
+   ]
+  },
+  {
+   "key": "rupture_speed",
+   "quantity": "Rupture speed",
+   "unit": "km/s",
+   "compare": "partial",
+   "ours": {
+    "value": null,
+    "source": "not estimated (A FF Vmax cap 3.125 km/s); B0 test forcing Vr >= 2.2 km/s worsened GNSS RMS 8.79 -> 12.70 cm"
+   },
+   "published": [
+    {
+     "cite": "kobayashi",
+     "label": "Enomoto 2025",
+     "value": 1.75,
+     "lo": 1.4,
+     "hi": 2.1,
+     "page": 1,
+     "quote": "propagated bilaterally along southwestern and northeastern fault segments with rupture speeds ranging from 1.4 to 2.1 km/s",
+     "access": "package"
+    },
+    {
+     "cite": "xu",
+     "label": "Xu 2024 (BP)",
+     "value": 2.25,
+     "lo": 2.1,
+     "hi": 2.4,
+     "page": 3,
+     "quote": "The average rupture speed of the northeast branch was 2.1 km/s, similar to the southwest speed of 2.4 km/s",
+     "access": "package"
+    },
+    {
+     "cite": "oku",
+     "label": "Okuwaki 2024 (apparent)",
+     "value": 3.4,
+     "lo": null,
+     "hi": null,
+     "page": 8,
+     "quote": "the apparent migration speed from E1 to E3 is roughly estimated to be ∼3.4 km/s",
+     "access": "fulltext"
+    }
+   ]
+  },
+  {
+   "key": "hf_location",
+   "quantity": "High-frequency radiation",
+   "unit": "",
+   "compare": "na",
+   "ours": {
+    "value": null,
+    "source": "AU BP power-weighted mean 5.9 km from epicentre, 7.4 km from A FF (pre-v0.6) centroid; not used for location"
+   },
+   "published": [
+    {
+     "cite": "xu",
+     "label": "Xu 2024",
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "page": 3,
+     "quote": "BP radiators were primarily located at the downdip edge of slip asperities",
+     "access": "package"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,434 @@
+{
+ "schema": "b2_values.v1",
+ "event_id": "us6000jlqa",
+ "generated": "2026-12-14",
+ "no_new_inversion": true,
+ "source_files": [
+  "public/data/wphase-v05-mechanism.json",
+  "public/data/b1-results-20261207.json",
+  "public/data/b1-joint-20261207.json",
+  "<project>/handoff/b_lit_redo_20261214/events/27_us6000jlqa/lit.json"
+ ],
+ "R1_pct_v05": 2.19,
+ "fm_planes": [
+  {
+   "strike": 269.0837202412255,
+   "dip": 53.43051431127919,
+   "rake": -7.867707080463286
+  },
+  {
+   "strike": 3.790349799144789,
+   "dip": 83.6882510343314,
+   "rake": -143.17086320076896
+  }
+ ],
+ "fm_centroid_depth_km": 6.0,
+ "M0_fm_Nm": 4.414564455780539e+20,
+ "L80_km": [
+  99.8,
+  103.4
+ ],
+ "ff_peak_slip_m": [
+  17.66,
+  20.04
+ ],
+ "joint_duration_s": 53.2,
+ "bp_reach_before_Tmain_km_W": [
+  110,
+  139
+ ],
+ "counts": {
+  "agree": 2,
+  "partial": 3,
+  "differ": 1,
+  "na": 2
+ },
+ "rows": [
+  {
+   "key": "Mw",
+   "quantity": "Mw",
+   "unit": "",
+   "compare": "agree",
+   "ours": {
+    "value": 7.7,
+    "lo": null,
+    "hi": null,
+    "source": "A v0.5 W-phase FM"
+   },
+   "published": [
+    {
+     "cite": "melgar2023",
+     "label": "Melgar 2023 p.5",
+     "value": 7.6,
+     "lo": null,
+     "hi": null,
+     "page": 5,
+     "quote": "the final model (shown in Figure 2) has a seismic moment of M0=3.64x10^20 N-m (Mw 7.6)"
+    },
+    {
+     "cite": "okuwaki2023",
+     "label": "Okuwaki 2023 p.7",
+     "value": 7.6,
+     "lo": null,
+     "hi": null,
+     "page": 7,
+     "quote": "the total seismic moment is 3.2 × 10^20 N m (MW 7.6)."
+    },
+    {
+     "cite": "barbot2023",
+     "label": "Barbot 2023 p.10 (geodetic)",
+     "value": 7.6,
+     "lo": null,
+     "hi": null,
+     "page": 10,
+     "quote": "we find a geodetic moment of 3.3 × 10^20 Nm corresponding to Mw=7.6."
+    },
+    {
+     "cite": "liuc2023",
+     "label": "Liu C. 2023 p.4",
+     "value": 7.7,
+     "lo": null,
+     "hi": null,
+     "page": 4,
+     "quote": "The computed seismic moment M0 = 5.0 × 10^20 N·m (MW 7.7), which is comparable with the GCMT solution"
+    },
+    {
+     "cite": "guo2025",
+     "label": "Guo 2025 p.3 (geodetic)",
+     "value": 7.7,
+     "lo": null,
+     "hi": null,
+     "page": 3,
+     "quote": "~6.5 × 1020 N·m and ~4.1 × 1020 N·m, respectively, corresponding to moment magnitudes of 7.8 and 7.7"
+    },
+    {
+     "cite": "chenk2024",
+     "label": "Chen K. 2024 p.3",
+     "value": 7.76,
+     "lo": null,
+     "hi": null,
+     "page": 3,
+     "quote": "the total moment released is 5.57 × 10^20 Nm (equivalent to Mw 7.76), consistent with the solution from Goldberg et al."
+    }
+   ]
+  },
+  {
+   "key": "dip",
+   "quantity": "Dip of the E–W plane",
+   "unit": "°",
+   "compare": "partial",
+   "ours": {
+    "value": 53.4,
+    "lo": null,
+    "hi": null,
+    "source": "A v0.5 FM NP1 269°"
+   },
+   "published": [
+    {
+     "cite": "chenk2024",
+     "label": "Chen K. 2024 p.2 (outer segments)",
+     "value": 50,
+     "lo": null,
+     "hi": null,
+     "page": 2,
+     "quote": "B1, B5 and B6, which only dip around 50°"
+    },
+    {
+     "cite": "barbot2023",
+     "label": "Barbot 2023 p.9 (assumed)",
+     "value": 60,
+     "lo": null,
+     "hi": null,
+     "page": 9,
+     "quote": "We assume a dip angle of 60◦ for the Çardak Fault, compatible with the distribution of aftershocks in this location."
+    },
+    {
+     "cite": "okuwaki2023",
+     "label": "Okuwaki 2023 p.7",
+     "value": 68.5,
+     "lo": 61,
+     "hi": 76,
+     "page": 7,
+     "quote": "the dip angle slightly shallows with depth from 76° to 61°"
+    },
+    {
+     "cite": "mai2023",
+     "label": "Mai 2023 p.6 (assumed)",
+     "value": 78,
+     "lo": null,
+     "hi": null,
+     "page": 6,
+     "quote": "The first fault is vertical, whereas the second mainshock fault dips 78° to the north."
+    },
+    {
+     "cite": "melgar2023",
+     "label": "Melgar 2023 p.3 (assumed)",
+     "value": 80,
+     "lo": null,
+     "hi": null,
+     "page": 3,
+     "quote": "For the EAFZ northwest of the junction with the SF, and for the SF itself, we used a northward trending dip of 80°."
+    }
+   ]
+  },
+  {
+   "key": "slip_depth",
+   "quantity": "Slip depth (ours: FF moment centroid; published: peak-slip depth)",
+   "unit": "km",
+   "compare": "na",
+   "ours": {
+    "value": 10.8,
+    "lo": 10.5,
+    "hi": 11.1,
+    "source": "A v0.5 FF, NP1–NP2"
+   },
+   "published": [
+    {
+     "cite": "barbot2023",
+     "label": "Barbot 2023 p.10 (0–7 km)",
+     "value": 3.5,
+     "lo": 0,
+     "hi": 7,
+     "page": 10,
+     "quote": "mostly confined to the Çardak fault with a maximum slip of 12 m from the surface to 7 km depth."
+    },
+    {
+     "cite": "liuj2025",
+     "label": "Liu J. 2025 p.5",
+     "value": 5,
+     "lo": null,
+     "hi": null,
+     "page": 5,
+     "quote": "The overall slip variations are consistent with previous results4,10, with the maximum slip at a depth of ~5 km."
+    }
+   ]
+  },
+  {
+   "key": "peak_slip",
+   "quantity": "Peak slip",
+   "unit": "m",
+   "compare": "differ",
+   "ours": {
+    "value": 20.04,
+    "lo": 17.66,
+    "hi": 20.04,
+    "source": "A v0.5 FF, NP2–NP1"
+   },
+   "published": [
+    {
+     "cite": "melgar2023",
+     "label": "Melgar 2023 p.5",
+     "value": 7,
+     "lo": null,
+     "hi": null,
+     "page": 5,
+     "quote": "The event has high peak slip, ~7 m and the total length of rupture is ~160 km."
+    },
+    {
+     "cite": "mai2023",
+     "label": "Mai 2023 p.7 (> 8 m)",
+     "value": 8,
+     "lo": null,
+     "hi": null,
+     "page": 7,
+     "quote": "with the maximum slip exceeding 8 m on segment 2-a (on which rupture nucleated, see Fig. S5c) along the Sürgü fault"
+    },
+    {
+     "cite": "guo2025",
+     "label": "Guo 2025 p.3",
+     "value": 10,
+     "lo": null,
+     "hi": null,
+     "page": 3,
+     "quote": "A more compact asperity with a peak slip of ~10 m is observed on the Çardak fault (ÇF) for the Ekinözü earthquake."
+    },
+    {
+     "cite": "liuc2023",
+     "label": "Liu C. 2023 p.4",
+     "value": 11,
+     "lo": null,
+     "hi": null,
+     "page": 4,
+     "quote": "The maximum slip is about 11 m, located on bF1, and the total rupture duration is ~65 s."
+    },
+    {
+     "cite": "chenk2024",
+     "label": "Chen K. 2024 p.3",
+     "value": 11,
+     "lo": null,
+     "hi": null,
+     "page": 3,
+     "quote": "Maximum slip is similar ~11 m, but the bulk of the slip, especially on Segments B3 and B4, is deeper"
+    },
+    {
+     "cite": "barbot2023",
+     "label": "Barbot 2023 p.10",
+     "value": 12,
+     "lo": null,
+     "hi": null,
+     "page": 10,
+     "quote": "mostly confined to the Çardak fault with a maximum slip of 12 m from the surface to 7 km depth."
+    }
+   ]
+  },
+  {
+   "key": "length",
+   "quantity": "Rupture length (ours: moment L80)",
+   "unit": "km",
+   "compare": "partial",
+   "ours": {
+    "value": 99.8,
+    "lo": 99.8,
+    "hi": 103.4,
+    "source": "A v0.5 FF L80, NP1–NP2"
+   },
+   "published": [
+    {
+     "cite": "okuwaki2023",
+     "label": "Okuwaki 2023 p.7",
+     "value": 80,
+     "lo": null,
+     "hi": null,
+     "page": 7,
+     "quote": "The rupture of the later MW 7.6 earthquake is much more confined, rupturing 80 km length and 20 km width over a single episode"
+    },
+    {
+     "cite": "provost2024",
+     "label": "Provost 2024 p.1 (surface rupture)",
+     "value": 140,
+     "lo": null,
+     "hi": null,
+     "page": 1,
+     "quote": "the ruptures extend over lengths of 310 km and 140 km for the Mw 7.8 and Mw 7.6 mainshocks, respectively"
+    },
+    {
+     "cite": "barbot2023",
+     "label": "Barbot 2023 p.1",
+     "value": 150,
+     "lo": null,
+     "hi": null,
+     "page": 1,
+     "quote": "The Mw 7.6 aftershock involved nearby left-lateral strike-slip faults of the East Anatolian Fault Zone, causing a 150 km-long rupture."
+    },
+    {
+     "cite": "mai2023",
+     "label": "Mai 2023 p.9",
+     "value": 150,
+     "lo": null,
+     "hi": null,
+     "page": 9,
+     "quote": "ruptured bilaterally for about 150 km."
+    },
+    {
+     "cite": "melgar2023",
+     "label": "Melgar 2023 p.5",
+     "value": 160,
+     "lo": null,
+     "hi": null,
+     "page": 5,
+     "quote": "The event has high peak slip, ~7 m and the total length of rupture is ~160 km."
+    },
+    {
+     "cite": "liuc2023",
+     "label": "Liu C. 2023 p.1",
+     "value": 160,
+     "lo": null,
+     "hi": null,
+     "page": 1,
+     "quote": "the second event ruptured ~160 km along the curved northern EAFZ strand"
+    }
+   ]
+  },
+  {
+   "key": "duration",
+   "quantity": "Duration",
+   "unit": "s",
+   "compare": "partial",
+   "ours": {
+    "value": 53.2,
+    "lo": 49.5,
+    "hi": 53.2,
+    "source": "B1 FF+BP joint"
+   },
+   "published": [
+    {
+     "cite": "chenk2024",
+     "label": "Chen K. 2024 p.3",
+     "value": 35,
+     "lo": null,
+     "hi": null,
+     "page": 3,
+     "quote": "But the ~35 s duration is significantly shorter than that of the first M7.8 event"
+    },
+    {
+     "cite": "mai2023",
+     "label": "Mai 2023 p.1",
+     "value": 35,
+     "lo": null,
+     "hi": null,
+     "page": 1,
+     "quote": "The second event also ruptured bilaterally with a duration of ∼35 s and more than 7 m surface offsets."
+    },
+    {
+     "cite": "liuc2023",
+     "label": "Liu C. 2023 p.4",
+     "value": 65,
+     "lo": null,
+     "hi": null,
+     "page": 4,
+     "quote": "The maximum slip is about 11 m, located on bF1, and the total rupture duration is ~65 s."
+    }
+   ]
+  },
+  {
+   "key": "rupture_speed",
+   "quantity": "Rupture speed",
+   "unit": "km/s",
+   "compare": "na",
+   "ours": {
+    "value": null,
+    "lo": null,
+    "hi": null,
+    "source": "not resolved: 3.125 vs 6.0 km/s objective +0.1 %"
+   },
+   "published": [
+    {
+     "cite": "melgar2023",
+     "label": "Melgar 2023 p.1 (west)",
+     "value": 4.8,
+     "lo": null,
+     "hi": null,
+     "page": 1,
+     "quote": "For the Mw 7.6 earthquake, we find super-shear rupture at 4.8 km/s westward but sub-shear eastward rupture at 2.8 km/s."
+    },
+    {
+     "cite": "melgar2023",
+     "label": "Melgar 2023 p.1 (east)",
+     "value": 2.8,
+     "lo": null,
+     "hi": null,
+     "page": 1,
+     "quote": "For the Mw 7.6 earthquake, we find super-shear rupture at 4.8 km/s westward but sub-shear eastward rupture at 2.8 km/s."
+    },
+    {
+     "cite": "chenk2024",
+     "label": "Chen K. 2024 p.3 (B2–B4)",
+     "value": 5.5,
+     "lo": 5.0,
+     "hi": 6.0,
+     "page": 3,
+     "quote": "reaches as high as 5.0–6.0 km/s, on segments B2, B3 and B4."
+    },
+    {
+     "cite": "liuc2023",
+     "label": "Liu C. 2023 p.4 (< 8 s)",
+     "value": 4.0,
+     "lo": null,
+     "hi": null,
+     "page": 4,
+     "quote": "The early (<8 s) bilateral rupture propagation had a high rupture velocity of ~4 km/s"
+    }
+   ]
+  }
+ ]
+}

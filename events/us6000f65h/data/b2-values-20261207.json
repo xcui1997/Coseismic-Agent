@@ -1,0 +1,442 @@
+{
+ "schema": "b2_values.v1",
+ "event_id": "us6000f65h",
+ "generated": "2026-12-14",
+ "no_new_inversion": true,
+ "source_files": [
+  "public/data/fm-v05-solution.json",
+  "public/data/b1-joint-20261207.json",
+  "public/data/bp-direction-text.json",
+  "<project>/handoff/b_lit_redo_20261214/events/34_us6000f65h/lit.json"
+ ],
+ "sources": [
+  "ours: page saved products (no A FF)",
+  "published: page-anchored lit.json (blit.v1)"
+ ],
+ "counts": {
+  "agree": 4,
+  "partial": 4,
+  "differ": 0,
+  "na": 1
+ },
+ "bp_speed_km_s": {
+  "from_origin": 1.79,
+  "after_10s_stall": 3.1
+ },
+ "rows": [
+  {
+   "key": "Mw",
+   "quantity": "Mw",
+   "unit": "",
+   "compare": "agree",
+   "ours": {
+    "value": 7.15,
+    "lo": null,
+    "hi": null,
+    "source": "A v0.5 FM"
+   },
+   "published": [
+    {
+     "cite": "okuwaki2022",
+     "label": "Okuwaki 2022 p.7 (preprint)",
+     "value": 7.3,
+     "lo": null,
+     "hi": null,
+     "page": 7,
+     "quote": "The total seismic moment of the finite-fault model is 1.3× 10^22 N m (MW 7.3) for the 2021 Haiti earthquake.",
+     "note": "FF total; the printed 1.3e22 N m is inconsistent with Mw 7.3 (~1.1e20 N m); Mw used"
+    },
+    {
+     "cite": "calais2022",
+     "label": "Calais 2022 p.22",
+     "value": 7.25,
+     "lo": null,
+     "hi": null,
+     "page": 22,
+     "quote": "corresponding to a depth of 6 km and [strike, dip, rake] = [265°, 60°, 51°], with a moment magnitude Mw = 7.25.",
+     "note": "FMNEAR regional linear finite source"
+    },
+    {
+     "cite": "raimbault2023",
+     "label": "Raimbault 2023 p.8",
+     "value": 7.2,
+     "lo": null,
+     "hi": null,
+     "page": 8,
+     "quote": "corresponds to a total seismic moment of 1 × 10^20 N·m, equivalent to a moment magnitude of Mw 7.2",
+     "note": "geodetic total; thrust Mw 7.19, RSF Mw 6.83"
+    },
+    {
+     "cite": "wen2023",
+     "label": "Wen 2023 p.7",
+     "value": 7.2,
+     "lo": null,
+     "hi": null,
+     "page": 7,
+     "quote": "The total seismic moment is 7.93 × 10^19 Nm, corresponding to the moment magnitude Mw7.2.",
+     "note": null
+    }
+   ]
+  },
+  {
+   "key": "dip",
+   "quantity": "Dip of the E-W north-dipping plane",
+   "unit": "deg",
+   "compare": "partial",
+   "ours": {
+    "value": 45,
+    "lo": null,
+    "hi": null,
+    "text": "300/45/90 or 120/45/90, R-IND2 indeterminate",
+    "source": "A v0.5 FM"
+   },
+   "published": [
+    {
+     "cite": "okuwaki2022",
+     "label": "Okuwaki 2022 p.7 (E1)",
+     "value": 63,
+     "lo": null,
+     "hi": null,
+     "page": 7,
+     "quote": "The resolved focal mechanisms suggest a fault plane striking along the east-west direction with a dipping angle of ∼63°.",
+     "note": "E1 thrust subevent"
+    },
+    {
+     "cite": "calais2022",
+     "label": "Calais 2022 p.22",
+     "value": 60,
+     "lo": null,
+     "hi": null,
+     "page": 22,
+     "quote": "[strike, dip, rake] = [265°, 60°, 51°]",
+     "note": "FMNEAR"
+    },
+    {
+     "cite": "raimbault2023",
+     "label": "Raimbault 2023 p.2",
+     "value": 66,
+     "lo": 62,
+     "hi": 70,
+     "page": 2,
+     "quote": "We show that the earthquake ruptured a north dipping fault (66 ± 4° dip)",
+     "note": "eastern thrust; Ravine du Sud fault 86 ± 2°"
+    },
+    {
+     "cite": "wen2023",
+     "label": "Wen 2023 p.1 (seg. 1)",
+     "value": 62,
+     "lo": null,
+     "hi": null,
+     "page": 1,
+     "quote": "the results show that the dips of the first, second and third faults are 62°, 76° and 76°, respectively",
+     "note": "segment 1 strike 269 (Table, p.5)"
+    },
+    {
+     "cite": "douilly2023",
+     "label": "Douilly 2023 p.12 (east)",
+     "value": 60,
+     "lo": null,
+     "hi": null,
+     "page": 12,
+     "quote": "a fault segment north of the EPG fault with a strike of N60°W ± 5° and a dip of ~60° towards the north.",
+     "note": "eastern aftershock zone"
+    }
+   ]
+  },
+  {
+   "key": "depth",
+   "quantity": "Centroid depth",
+   "unit": "km",
+   "compare": "agree",
+   "ours": {
+    "value": 10.0,
+    "lo": null,
+    "hi": null,
+    "source": "A v0.5 FM (class III)"
+   },
+   "published": [
+    {
+     "cite": "calais2022",
+     "label": "Calais 2022 p.22 (whole rupture)",
+     "value": 6,
+     "lo": null,
+     "hi": null,
+     "page": 22,
+     "quote": "The depth of 6 km should be interpreted as the optimal depth of seismic moment along strike for the whole rupture",
+     "note": "FMNEAR; hypocentre 19 km (p.5)"
+    },
+    {
+     "cite": "okuwaki2022",
+     "label": "Okuwaki 2022 p.7 (E1 only)",
+     "value": 20,
+     "lo": null,
+     "hi": null,
+     "page": 7,
+     "quote": "This episode of slip released 35% of the total seismic moment for about 10 seconds, centered at a depth of 20 km.",
+     "note": "E1 only; E1 migrates 12 to 25 km"
+    }
+   ]
+  },
+  {
+   "key": "peak_slip",
+   "quantity": "Peak slip",
+   "unit": "m",
+   "compare": "na",
+   "ours": {
+    "value": null,
+    "text": "no A FF (external-mechanism FF rejected)",
+    "source": "-"
+   },
+   "published": [
+    {
+     "cite": "raimbault2023",
+     "label": "Raimbault 2023 p.8",
+     "value": 2.95,
+     "lo": null,
+     "hi": null,
+     "page": 8,
+     "quote": "maximum coseismic slip of 2.95 m at a depth of 12 km on the north-dipping thrust and 2.61 m at a depth of 4 km",
+     "note": "thrust; RSF 2.61 m"
+    },
+    {
+     "cite": "wen2023",
+     "label": "Wen 2023 p.7",
+     "value": 3.0,
+     "lo": null,
+     "hi": null,
+     "page": 7,
+     "quote": "The peak slips of the three slip patches are about 3.0 m, 2.3 m, and 2.8 m, respectively.",
+     "note": null
+    },
+    {
+     "cite": "calais2022",
+     "label": "Calais 2022 p.6 (InSAR)",
+     "value": 2.3,
+     "lo": 1.9,
+     "hi": 2.3,
+     "page": 6,
+     "quote": "with slip reaching 1.9 m, dominated by reverse motion. A second patch ... with up to 2.3 m of purely strike-slip motion.",
+     "note": "InSAR slip model: 1.9 m reverse (east), 2.3 m strike-slip (Ravine du Sud)"
+    }
+   ]
+  },
+  {
+   "key": "length",
+   "quantity": "Westward extent (ours: EU BP reach)",
+   "unit": "km",
+   "compare": "partial",
+   "ours": {
+    "value": 44,
+    "lo": null,
+    "hi": null,
+    "source": "EU BP, W54-conditional"
+   },
+   "published": [
+    {
+     "cite": "calais2022",
+     "label": "Calais 2022 p.6 (kinematic)",
+     "value": 55,
+     "lo": 50,
+     "hi": 60,
+     "page": 6,
+     "quote": "rupture propagated unilaterally from the hypocenter westward over a distance of 50 to 60 km, at an average velocity of 2.8 km/s",
+     "note": "kinematic model; model plane 90 x 30 km (p.26) is the domain, not the rupture"
+    },
+    {
+     "cite": "wen2023",
+     "label": "Wen 2023 p.7 (slip area)",
+     "value": 65,
+     "lo": null,
+     "hi": null,
+     "page": 7,
+     "quote": "Our finite-fault joint inversion results revealed a slip area about 65 km long and 25 km wide",
+     "note": "slip area"
+    },
+    {
+     "cite": "okuwaki2022",
+     "label": "Okuwaki 2022 p.6 (BP)",
+     "value": 90,
+     "lo": null,
+     "hi": null,
+     "page": 6,
+     "quote": "The rupture front continued propagating westward till 90 km away from the epicenter lasting for a total of ∼30 s",
+     "note": "BP westward reach"
+    }
+   ]
+  },
+  {
+   "key": "direction",
+   "quantity": "Rupture direction",
+   "unit": "",
+   "compare": "agree",
+   "ours": {
+    "value": null,
+    "text": "westward after ~10 s at the epicentre (EU BP only)",
+    "source": "BP"
+   },
+   "published": [
+    {
+     "cite": "okuwaki2022",
+     "label": "Okuwaki 2022 p.6",
+     "value": null,
+     "text": "unilateral westward"
+    },
+    {
+     "cite": "calais2022",
+     "label": "Calais 2022 p.6",
+     "value": null,
+     "text": "unilateral westward"
+    },
+    {
+     "cite": "wen2023",
+     "label": "Wen 2023 p.7",
+     "value": null,
+     "text": "unilateral westward"
+    }
+   ]
+  },
+  {
+   "key": "duration",
+   "quantity": "Duration",
+   "unit": "s",
+   "compare": "agree",
+   "ours": {
+    "value": 30.0,
+    "lo": 30.0,
+    "hi": 54.4,
+    "source": "B1 FM+BP joint (low)"
+   },
+   "published": [
+    {
+     "cite": "okuwaki2022",
+     "label": "Okuwaki 2022 p.7 (FF end)",
+     "value": 25,
+     "lo": null,
+     "hi": null,
+     "page": 7,
+     "quote": "The moment release starts to decelerate after ∼20 s and ceases at ∼25 s.",
+     "note": "FF moment-rate end; FF window fixed at 30 s (p.6)"
+    },
+    {
+     "cite": "okuwaki2022",
+     "label": "Okuwaki 2022 p.6 (BP)",
+     "value": 30,
+     "lo": null,
+     "hi": null,
+     "page": 6,
+     "quote": "The rupture front continued propagating westward till 90 km away from the epicenter lasting for a total of ∼30 s",
+     "note": "BP"
+    },
+    {
+     "cite": "wen2023",
+     "label": "Wen 2023 p.7",
+     "value": 30,
+     "lo": null,
+     "hi": null,
+     "page": 7,
+     "quote": "The source time functions showed that the total rupture duration is 30 s",
+     "note": "inversion window 35 s (p.4)"
+    },
+    {
+     "cite": "calais2022",
+     "label": "Calais 2022 p.6 (main STF)",
+     "value": 20,
+     "lo": null,
+     "hi": null,
+     "page": 6,
+     "quote": "The source time function indicates a rupture duration of about 20 s, followed by a small, separated, and less-well constrained burst",
+     "note": "kinematic STF; later burst excluded"
+    }
+   ]
+  },
+  {
+   "key": "rupture_speed",
+   "quantity": "Rupture speed (ours: EU BP apparent)",
+   "unit": "km/s",
+   "compare": "partial",
+   "ours": {
+    "value": 1.8,
+    "lo": 1.8,
+    "hi": 3.1,
+    "source": "EU BP: from origin to after the 10 s stall"
+   },
+   "published": [
+    {
+     "cite": "calais2022",
+     "label": "Calais 2022 p.6 (kinematic)",
+     "value": 2.8,
+     "lo": null,
+     "hi": null,
+     "page": 6,
+     "quote": "westward over a distance of 50 to 60 km, at an average velocity of 2.8 km/s",
+     "note": "kinematic"
+    },
+    {
+     "cite": "calais2022",
+     "label": "Calais 2022 p.39 (BP)",
+     "value": 2.95,
+     "lo": null,
+     "hi": null,
+     "page": 39,
+     "quote": "best-fitting average rupture speed of 2.95 km/s.",
+     "note": "slowness-calibrated BP (Alaska array), Fig. S7 caption"
+    },
+    {
+     "cite": "okuwaki2022",
+     "label": "Okuwaki 2022 p.7 (E1)",
+     "value": 1.5,
+     "lo": 1,
+     "hi": 2,
+     "page": 7,
+     "quote": "The back-projection images suggest an apparent slow horizontal rupture speed of 1–2 km/s (along 268° azimuth)",
+     "note": "E1, BP apparent"
+    },
+    {
+     "cite": "okuwaki2022",
+     "label": "Okuwaki 2022 p.7 (E2)",
+     "value": 4.5,
+     "lo": 4,
+     "hi": 5,
+     "page": 7,
+     "quote": "The horizontal rupture speed of E2 is 4–5 km/s (along 268° azimuth), much faster than that of E1.",
+     "note": "E2"
+    },
+    {
+     "cite": "wen2023",
+     "label": "Wen 2023 p.8 (centroid speed)",
+     "value": 5.5,
+     "lo": null,
+     "hi": null,
+     "page": 8,
+     "quote": "The centroid rupture velocity reached 4.6 km/s and 5.5 km/s at 13 s and 14 s, respectively.",
+     "note": "centroid speed at the step-over; Vmax of the inversion 3.2 km/s (p.4)"
+    }
+   ]
+  },
+  {
+   "key": "hf",
+   "quantity": "Second HF episode, distance west of epicentre",
+   "unit": "km",
+   "compare": "partial",
+   "ours": {
+    "value": 44,
+    "lo": null,
+    "hi": null,
+    "text": "farthest west 44 km at 24 s",
+    "source": "EU BP"
+   },
+   "published": [
+    {
+     "cite": "okuwaki2022",
+     "label": "Okuwaki 2022 p.6 (BP)",
+     "value": 60,
+     "lo": null,
+     "hi": null,
+     "page": 6,
+     "quote": "Another episode of strong seismic radiation occurs 15 s later and is 60 km westward from the epicenter.",
+     "note": "BP episode 2, west of epicentre"
+    }
+   ]
+  }
+ ]
+}

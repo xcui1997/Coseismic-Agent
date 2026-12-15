@@ -1,0 +1,254 @@
+{
+ "schema": "b2_values.v1",
+ "event_id": "us70008fi4",
+ "generated": "2026-12-14",
+ "no_new_inversion": true,
+ "source_files": [
+  "public/data/b1-results-20261207.json",
+  "public/data/b1-joint-20261207.json",
+  "public/data/fm-v05-solution.json",
+  "public/data/wphase-v05-mechanism.json",
+  "<project>/handoff/b_lit_redo_20261214/events/24_us70008fi4/lit.json"
+ ],
+ "published_basis": "page-anchored full-text values from lit.json (blit.v1); USGS/GCMT product-level",
+ "counts": {
+  "agree": 4,
+  "partial": 3,
+  "differ": 0,
+  "na": 2
+ },
+ "lit_studies": [
+  "ye2021",
+  "vera2024",
+  "prytkov2021",
+  "prytkov2022",
+  "chebrov2024",
+  "usgs_products",
+  "gcmt",
+  "liu2026",
+  "demelo2026"
+ ],
+ "rows": [
+  {
+   "key": "Mw",
+   "quantity": "Mw",
+   "unit": "",
+   "compare": "agree",
+   "ours": {
+    "value": 7.52,
+    "source": "A v0.5 FM",
+    "M0_Nm": 2.400562043326902e+20
+   },
+   "published": [
+    {
+     "cite": "ye2021",
+     "label": "Ye 2021 (W-phase, p.2)",
+     "value": 7.48
+    },
+    {
+     "cite": "chebrov2024",
+     "label": "Chebrov 2024 (RSMT, p.4)",
+     "value": 7.4
+    },
+    {
+     "cite": null,
+     "label": "USGS Mww (product)",
+     "value": 7.5
+    }
+   ]
+  },
+  {
+   "key": "centroid_depth",
+   "quantity": "Centroid depth",
+   "unit": "km",
+   "compare": "agree",
+   "ours": {
+    "value": 50.0,
+    "source": "A v0.5 FM"
+   },
+   "published": [
+    {
+     "cite": "ye2021",
+     "label": "Ye 2021 (W-phase, p.2)",
+     "value": 50.5
+    },
+    {
+     "cite": "chebrov2024",
+     "label": "Chebrov 2024 (RSMT h, p.4)",
+     "value": 45
+    },
+    {
+     "cite": "gcmt",
+     "label": "GCMT (product)",
+     "value": 52.6
+    }
+   ]
+  },
+  {
+   "key": "plane",
+   "quantity": "Fault plane (strike/dip)",
+   "unit": "deg",
+   "compare": "partial",
+   "ours": {
+    "value": null,
+    "text": "FM 32/50 and 194/42; FF R1 1.7 % (unresolved)"
+   },
+   "published": [
+    {
+     "cite": "ye2021",
+     "label": "Ye 2021 preferred 198.8/52.6 (NW-dipping), p.2-3",
+     "value": null
+    },
+    {
+     "cite": "prytkov2022",
+     "label": "Prytkov 2022: NP1 202/47 NW-dipping (PARM within 1 sigma), p.10",
+     "value": null
+    },
+    {
+     "cite": "chebrov2024",
+     "label": "Chebrov 2024: aftershock cluster ~ SE-dipping plane, p.5",
+     "value": null
+    },
+    {
+     "cite": "prytkov2021",
+     "label": "Prytkov 2021: not determined, p.14",
+     "value": null
+    }
+   ]
+  },
+  {
+   "key": "slip_depth",
+   "quantity": "Slip depth (ours: FF moment centroid)",
+   "unit": "km",
+   "compare": "agree",
+   "ours": {
+    "value": 56.8,
+    "lo": 55.6,
+    "hi": 58.0,
+    "source": "A FF, NP1-NP2"
+   },
+   "published": [
+    {
+     "cite": "ye2021",
+     "label": "Ye 2021 primary patch (p.3)",
+     "value": 47,
+     "lo": 29,
+     "hi": 65
+    }
+   ]
+  },
+  {
+   "key": "peak_slip",
+   "quantity": "Peak slip",
+   "unit": "m",
+   "compare": "partial",
+   "ours": {
+    "value": 2.81,
+    "lo": 2.78,
+    "hi": 2.85,
+    "source": "A FF, NP1-NP2"
+   },
+   "published": [
+    {
+     "cite": "ye2021",
+     "label": "Ye 2021 (p.3)",
+     "value": 2.2
+    }
+   ]
+  },
+  {
+   "key": "extent",
+   "quantity": "Rupture extent (ours L80; published aftershock length)",
+   "unit": "km",
+   "compare": "partial",
+   "ours": {
+    "value": 58.5,
+    "lo": 54.0,
+    "hi": 63.0,
+    "source": "A FF L80"
+   },
+   "published": [
+    {
+     "cite": "ye2021",
+     "label": "Ye 2021 aftershocks NE (p.3)",
+     "value": 75
+    },
+    {
+     "cite": "prytkov2021",
+     "label": "Prytkov 2021 aftershock area (p.11)",
+     "value": 95
+    },
+    {
+     "cite": "chebrov2024",
+     "label": "Chebrov 2024 ellipse (p.5)",
+     "value": 110
+    }
+   ]
+  },
+  {
+   "key": "duration",
+   "quantity": "Duration of main release",
+   "unit": "s",
+   "compare": "agree",
+   "ours": {
+    "value": 20.8,
+    "lo": 20.8,
+    "hi": 50.2,
+    "source": "B1 joint (FF T_main to t95)"
+   },
+   "published": [
+    {
+     "cite": "ye2021",
+     "label": "Ye 2021 reliable first 25 s (p.3)",
+     "value": 25
+    },
+    {
+     "cite": "chebrov2024",
+     "label": "Chebrov 2024 agency tau (p.4)",
+     "value": 20,
+     "lo": 12,
+     "hi": 28
+    }
+   ]
+  },
+  {
+   "key": "rupture_speed",
+   "quantity": "Rupture speed",
+   "unit": "km/s",
+   "compare": "na",
+   "ours": {
+    "value": null,
+    "text": "A FF maximum 3.125 km/s is a fixed parameter; BP gives no speed"
+   },
+   "published": [
+    {
+     "cite": "vera2024",
+     "label": "Vera 2024 HF max speed 2.3 km/s (Fig. 3c, p.9)",
+     "value": 2.3
+    },
+    {
+     "cite": "ye2021",
+     "label": "Ye 2021 assumed 3.0 km/s (p.3)",
+     "value": 3.0
+    }
+   ]
+  },
+  {
+   "key": "hf_location",
+   "quantity": "HF radiation / directivity",
+   "unit": "",
+   "compare": "na",
+   "ours": {
+    "value": null,
+    "text": "pre-cutoff (10.4 s) BP peaks within 7 km of the epicentre; no directivity read"
+   },
+   "published": [
+    {
+     "cite": "vera2024",
+     "label": "Vera 2024: directivity 41 deg, HF length 47 km; strongest HF after 15 s E of the secondary patch (p.9)",
+     "value": null
+    }
+   ]
+  }
+ ]
+}

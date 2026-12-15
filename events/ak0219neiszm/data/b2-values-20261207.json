@@ -1,0 +1,221 @@
+{
+ "schema": "b2_values.v1",
+ "event_id": "ak0219neiszm",
+ "generated": "2026-12-14",
+ "no_new_inversion": true,
+ "source_files": [
+  "public/data/ff-v05-a-pair-summary.json",
+  "public/data/b1-results-20261207.json",
+  "public/data/b1-joint-20261207.json",
+  "<project>/handoff/b_lit_redo_20261214/events/02_ak0219neiszm/lit.json"
+ ],
+ "published_basis": "page-anchored values from lit.json (blit.v1); page = PDF page",
+ "rows": [
+  {
+   "key": "Mw",
+   "quantity": "Mw",
+   "unit": "",
+   "compare": "agree",
+   "ours": {
+    "value": 8.22,
+    "source": "A v0.5 FM"
+   },
+   "published": [
+    {
+     "cite": "ye2022",
+     "value": 8.14,
+     "lo": null,
+     "hi": null,
+     "page": 3,
+     "quote": "obtaining a solution with M0 = 2.06 × 10^21 N m (MW 8.14), 40.5 km centroid depth, and 33 s centroid time",
+     "label": "Ye 2022 W-phase (p.3)"
+    },
+    {
+     "cite": "ye2022",
+     "label": "Ye 2022 FF (p.8)",
+     "value": 8.1,
+     "page": 8,
+     "quote": "seismic moment M0 = 1.74 × 10^21 N m (MW = 8.1)"
+    }
+   ]
+  },
+  {
+   "key": "strike",
+   "quantity": "Strike of the shallow plane",
+   "unit": "°",
+   "compare": "partial",
+   "ours": {
+    "value": 254.7,
+    "source": "A FF NP2 (unresolved)"
+   },
+   "published": [
+    {
+     "cite": "ye2022",
+     "value": 237,
+     "lo": null,
+     "hi": null,
+     "page": 8,
+     "quote": "The faulting geometry has strike ϕ = 237° and dip δ = 14° with the average rake λ = 90°",
+     "label": "Ye 2022 (p.8)"
+    }
+   ]
+  },
+  {
+   "key": "depth",
+   "quantity": "Depth (ours: moment centroid)",
+   "unit": "km",
+   "compare": "agree",
+   "ours": {
+    "value": 32.4,
+    "lo": 28.6,
+    "hi": 36.2,
+    "source": "A FF NP1–NP2"
+   },
+   "published": [
+    {
+     "cite": "ye2022",
+     "value": 34.9,
+     "lo": null,
+     "hi": null,
+     "page": 8,
+     "quote": "The centroid time of the moment-rate function (MRF) is 28.2 s and the centroid depth of the slip distribution is 34.9 km.",
+     "label": "Ye 2022 centroid (p.8)"
+    },
+    {
+     "cite": "ye2022",
+     "value": 36,
+     "lo": 32,
+     "hi": 40,
+     "page": 8,
+     "quote": "a large-slip patch extending northeastward by ∼170-km along-strike, at depths from ∼32 to ∼40 km centered below the hypocenter",
+     "label": "Ye 2022 large slip (p.8)"
+    }
+   ]
+  },
+  {
+   "key": "peak_slip",
+   "quantity": "Peak slip",
+   "unit": "m",
+   "compare": "partial",
+   "ours": {
+    "value": 4.28,
+    "lo": 4.28,
+    "hi": 10.86,
+    "source": "A FF NP2–NP1"
+   },
+   "published": [
+    {
+     "cite": "ye2022",
+     "value": 12.9,
+     "lo": null,
+     "hi": null,
+     "page": 8,
+     "quote": "The peak slip is ∼12.9 m, with a substantial area having >7 m of slip (Figure 2c).",
+     "label": "Ye 2022 (p.8)"
+    }
+   ]
+  },
+  {
+   "key": "length",
+   "quantity": "Along-strike extent (ours: L80)",
+   "unit": "km",
+   "compare": "agree",
+   "ours": {
+    "value": 144.0,
+    "lo": 144.0,
+    "hi": 166.0,
+    "source": "A FF NP2–NP1"
+   },
+   "published": [
+    {
+     "cite": "ye2022",
+     "value": 170,
+     "lo": null,
+     "hi": null,
+     "page": 16,
+     "quote": "two large-slip patches distributed over a total of ∼170-km along-strike",
+     "label": "Ye 2022 (p.16)"
+    }
+   ]
+  },
+  {
+   "key": "duration",
+   "quantity": "Duration",
+   "unit": "s",
+   "compare": "partial",
+   "ours": {
+    "value": 86.0,
+    "lo": 86.0,
+    "hi": 105.0,
+    "source": "B1 BP+FF joint"
+   },
+   "published": [
+    {
+     "cite": "ye2022",
+     "value": 60,
+     "lo": 60,
+     "hi": 70,
+     "page": 8,
+     "quote": "The rupture duration is well resolved to be ∼60 s, with minor poorly resolved moment rate continuing out to 70 s.",
+     "label": "Ye 2022 (p.8)"
+    }
+   ]
+  },
+  {
+   "key": "direction",
+   "quantity": "Direction",
+   "unit": "",
+   "compare": "agree",
+   "ours": {
+    "value": null,
+    "text": "NE: FF centroid az 66°, BP centroid az 67°"
+   },
+   "published": [
+    {
+     "cite": "ye2022",
+     "value": null,
+     "label": "NE (p.3)"
+    },
+    {
+     "cite": "vera2024",
+     "value": null,
+     "label": "eastward HF (p.17)"
+    }
+   ]
+  },
+  {
+   "key": "rupture_speed",
+   "quantity": "Rupture speed",
+   "unit": "km/s",
+   "compare": "na",
+   "ours": {
+    "value": 2.13,
+    "source": "BP peak migration slope"
+   },
+   "published": [
+    {
+     "cite": "ye2022",
+     "value": null,
+     "label": "3.0 km/s imposed maximum (p.4), not measured"
+    }
+   ]
+  },
+  {
+   "key": "hf",
+   "quantity": "HF radiation",
+   "unit": "",
+   "compare": "agree",
+   "ours": {
+    "value": null,
+    "text": "BP extent 148 km NE; main cluster 43 km from peak slip"
+   },
+   "published": [
+    {
+     "cite": "vera2024",
+     "value": null,
+     "label": "eastward, encircling the slip area; balanced up-/down-dip (pp.17–18)"
+    }
+   ]
+  }
+ ]
+}

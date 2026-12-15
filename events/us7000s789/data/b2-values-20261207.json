@@ -1,0 +1,142 @@
+{
+ "schema": "b2_values.v1",
+ "event_id": "us7000s789",
+ "generated": "2026-12-14",
+ "no_new_inversion": true,
+ "source_files": [
+  "public/data/wphase-v06-mechanism.json",
+  "public/data/b1-results-20261207.json",
+  "public/data/b1-joint-20261207.json",
+  "<project>/handoff/b_lit_redo_20261214/events/30_us7000s789/lit.json"
+ ],
+ "published_basis": "agency products only (product-level, tier 3); no same-event study found (2026-12-14 search)",
+ "ff_centroid_km": [
+  234.0,
+  235.6
+ ],
+ "ff_peak_slip_m": [
+  2.05,
+  2.69
+ ],
+ "R1_pct": 5.54,
+ "counts": {
+  "agree": 2,
+  "partial": 2,
+  "differ": 0,
+  "na": 1
+ },
+ "rows": [
+  {
+   "key": "Mw",
+   "quantity": "Mw",
+   "unit": "",
+   "compare": "agree",
+   "ours": {
+    "value": 7.52,
+    "source": "A v0.6 FM",
+    "M0_Nm": 2.3855038232574873e+20
+   },
+   "published": [
+    {
+     "cite": "usgs_us7000s789",
+     "label": "USGS Mww (product)",
+     "value": 7.55
+    },
+    {
+     "cite": "gcmt_202603240437A",
+     "label": "GCMT (product)",
+     "value": 7.54
+    }
+   ]
+  },
+  {
+   "key": "mechanism",
+   "quantity": "Mechanism (planes)",
+   "unit": "deg",
+   "compare": "agree",
+   "ours": {
+    "value": null,
+    "text": "25/81/-103 and 261/16/-36",
+    "kagan_usgs": 0.9,
+    "kagan_gcmt": 2.5
+   },
+   "published": [
+    {
+     "cite": "usgs_us7000s789",
+     "label": "USGS 25/80/-102, 258/16/-38",
+     "value": null
+    },
+    {
+     "cite": "gcmt_202603240437A",
+     "label": "GCMT 23/81/-102, 258/15/-35",
+     "value": null
+    }
+   ]
+  },
+  {
+   "key": "centroid_depth",
+   "quantity": "Centroid depth (ours: FM; bar to FF moment centroid)",
+   "unit": "km",
+   "compare": "partial",
+   "ours": {
+    "value": 200.0,
+    "lo": 200.0,
+    "hi": 235.6,
+    "source": "A v0.6 FM / FF"
+   },
+   "published": [
+    {
+     "cite": "usgs_us7000s789",
+     "label": "USGS W-phase (product)",
+     "value": 250
+    },
+    {
+     "cite": "gcmt_202603240437A",
+     "label": "GCMT (product)",
+     "value": 248
+    }
+   ]
+  },
+  {
+   "key": "duration",
+   "quantity": "Duration of main release",
+   "unit": "s",
+   "compare": "partial",
+   "ours": {
+    "value": 19.6,
+    "lo": 19.0,
+    "hi": 26.0,
+    "source": "B1 BP+FF joint"
+   },
+   "published": [
+    {
+     "cite": "usgs_us7000s789",
+     "label": "USGS duration (product)",
+     "value": 29
+    },
+    {
+     "cite": "gcmt_202603240437A",
+     "label": "GCMT 2 x half duration (product)",
+     "value": 28.8
+    }
+   ]
+  },
+  {
+   "key": "hf_location",
+   "quantity": "HF radiation",
+   "unit": "",
+   "compare": "na",
+   "ours": {
+    "value": null,
+    "text": "AU BP (PSF pass) within ~25-29 km NNE of the epicentre until ~19 s"
+   },
+   "published": [
+    {
+     "cite": "earthscope_ngf_s789",
+     "label": "EarthScope lists a BP product; no readable number",
+     "value": null
+    }
+   ]
+  }
+ ]
+}

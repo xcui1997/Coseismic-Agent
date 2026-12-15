@@ -1,0 +1,202 @@
+{
+ "schema": "b2_values.v1",
+ "event_id": "us7000asvb",
+ "generated": "2026-12-14",
+ "no_new_inversion": true,
+ "source_files": [
+  "public/data/wphase-v06-mechanism.json",
+  "public/data/b1-results-20261207.json",
+  "public/data/b1-final-20261207.json",
+  "<project>/handoff/b_lit_redo_20261214/events/05_us7000asvb/lit.json"
+ ],
+ "published_rule": "tier 1/2 values are page-anchored in lit.json (page = PDF page); tier-3 values are abstract text, labelled (abstract)",
+ "counts": {
+  "agree": 3,
+  "partial": 2,
+  "differ": 0,
+  "na": 0
+ },
+ "rows": [
+  {
+   "key": "Mw",
+   "quantity": "Mw",
+   "unit": "",
+   "compare": "agree",
+   "ours": {
+    "value": 7.86,
+    "source": "A FM v0.6"
+   },
+   "published": [
+    {
+     "value": 7.83,
+     "lo": 7.82,
+     "hi": 7.84,
+     "page": 2,
+     "quote": "equivalent to Mw 7.82–7.84",
+     "cite": "zhao",
+     "label": "Zhao 2022 (p.2)"
+    },
+    {
+     "value": 7.79,
+     "lo": null,
+     "hi": null,
+     "page": 16,
+     "quote": "to Mw 7.79, a value consistent with the seismic moment magnitude of Mw 7.8",
+     "cite": "jiang2022",
+     "label": "Jiang 2022 preprint (p.16)"
+    }
+   ]
+  },
+  {
+   "key": "plane",
+   "quantity": "Fault dip (ours: v0.6 shallow plane)",
+   "unit": "°",
+   "compare": "partial",
+   "ours": {
+    "value": 17.4,
+    "lo": 17.4,
+    "hi": 20.8,
+    "source": "v0.6 NP2 / A FF NP2"
+   },
+   "published": [
+    {
+     "value": 26,
+     "lo": 25.5,
+     "hi": 26.5,
+     "page": 13,
+     "quote": "the inferred fault geometry requires a relatively steep dip angle (26◦ ±0.5◦ , Fig. 2(b)), steeper than the",
+     "cite": "jiang2022",
+     "label": "Jiang 2022 preprint (p.13)"
+    }
+   ],
+   "text_only": [
+    {
+     "cite": "zhao",
+     "label": "Zhao 2022 (p.10)",
+     "text": "Slab2 interface assumed, rake fixed 90°",
+     "value": null
+    }
+   ],
+   "ours_note": "FF plane unresolved (NP1 65/70 fits 4.7% better than NP2 235/21); B1 final NP1 78/70"
+  },
+  {
+   "key": "slip_depth",
+   "quantity": "Slip depth (ours: FF moment centroid)",
+   "unit": "km",
+   "compare": "agree",
+   "ours": {
+    "value": 32.5,
+    "lo": 30.1,
+    "hi": 34.8,
+    "source": "A FF NP2–NP1"
+   },
+   "published": [
+    {
+     "value": 35,
+     "lo": 30,
+     "hi": 40,
+     "page": 2,
+     "quote": "the coseismic slip concentrates between 30 and 40 km depth beneath the Shumagin Islands with a peak slip of 2.6 m",
+     "cite": "zhao",
+     "label": "Zhao 2022 (p.2)"
+    },
+    {
+     "value": 32,
+     "lo": null,
+     "hi": null,
+     "page": 16,
+     "quote": "the centroid focal depth is 32 km, which is deeper than the 28 km estimated by USGS",
+     "cite": "jiang2022",
+     "label": "Jiang 2022 preprint centroid (p.16)"
+    },
+    {
+     "cite": "bai",
+     "label": "Bai 2022 (abstract)",
+     "value": 32.5,
+     "lo": 25,
+     "hi": 40
+    },
+    {
+     "cite": "liu",
+     "label": "Liu 2020 (abstract)",
+     "value": 27.5,
+     "lo": 15,
+     "hi": 40
+    }
+   ],
+   "extra": {
+    "v06_wphase_centroid_km": 20.0,
+    "b1_final_centroid_km": 31.1
+   }
+  },
+  {
+   "key": "peak_slip",
+   "quantity": "Peak slip",
+   "unit": "m",
+   "compare": "partial",
+   "ours": {
+    "value": 3.6,
+    "lo": 2.52,
+    "hi": 4.13,
+    "source": "B1 final; bar A FF NP2–NP1"
+   },
+   "published": [
+    {
+     "value": 2.6,
+     "lo": null,
+     "hi": null,
+     "page": 2,
+     "quote": "with a peak slip of 2.6 m, and it does not reach the trench",
+     "cite": "zhao",
+     "label": "Zhao 2022 (p.2)"
+    },
+    {
+     "value": 1.8,
+     "lo": null,
+     "hi": null,
+     "page": 15,
+     "quote": "The fault slip distribution inverted from GNSS and three interferograms is shown in Fig. 5, with peak slip 1.8 m, and the average slip 0.7 m",
+     "cite": "jiang2022",
+     "label": "Jiang 2022 preprint (p.15)"
+    }
+   ]
+  },
+  {
+   "key": "length",
+   "quantity": "Along-strike extent (ours: L80)",
+   "unit": "km",
+   "compare": "agree",
+   "ours": {
+    "value": 119.0,
+    "lo": 114.0,
+    "hi": 124.0,
+    "source": "A FF NP2–NP1"
+   },
+   "published": [
+    {
+     "value": 112,
+     "lo": 110,
+     "hi": 114,
+     "page": 13,
+     "quote": "the coseismic rupture extended for 112±2 km to the WSW from the location of the USGS hypocenter",
+     "cite": "jiang2022",
+     "label": "Jiang 2022 preprint (p.13)"
+    },
+    {
+     "cite": "liu",
+     "label": "Liu 2020 (abstract)",
+     "value": 180
+    }
+   ],
+   "extra": {
+    "bp_along_p10_p90_km": [
+     -150,
+     11
+    ],
+    "b1_final_L90_km": 177,
+    "direction_ours": "WSW (BP and FF)",
+    "direction_published": "WSW (Jiang p.13), westward (Liu abstract)"
+   }
+  }
+ ]
+}

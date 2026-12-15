@@ -1,0 +1,297 @@
+{
+ "schema": "b2_values.v1",
+ "event_id": "us7000j36j",
+ "generated": "2026-12-14",
+ "no_new_inversion": true,
+ "source_files": [
+  "public/data/wphase-v06-mechanism.json",
+  "public/data/b1-results-20261207.json",
+  "public/data/b1-joint-20261207.json",
+  "<project>/handoff/b_lit_redo_20261214/events/18_us7000j36j/lit.json"
+ ],
+ "sources": [
+  "ours: page saved products (A FM v0.6, published A FF ZR pair, B1 joint)",
+  "published: lit.json (full text / product) and page studies text for agency catalogue values"
+ ],
+ "counts": {
+  "agree": 6,
+  "partial": 1,
+  "differ": 1,
+  "na": 1
+ },
+ "rows": [
+  {
+   "key": "Mw",
+   "quantity": "Mw",
+   "unit": "",
+   "compare": "agree",
+   "ours": {
+    "value": 7.65,
+    "lo": null,
+    "hi": null,
+    "source": "A v0.6 FM"
+   },
+   "published": [
+    {
+     "cite": "usgs2023_us7000j36j",
+     "label": "USGS Mww (product)",
+     "value": 7.6
+    },
+    {
+     "cite": "gcmt_202301091747A",
+     "label": "GCMT (product)",
+     "value": 7.64
+    },
+    {
+     "cite": "jma2023_us7000j36j",
+     "label": "JMA W-phase (product)",
+     "value": 7.6,
+     "lo": null,
+     "hi": null,
+     "page": 1,
+     "quote": "7.6 3.68×1020Nm 95.5°／ 41.5°／ 51.1° 322.6°／ 58.9°／119.1°"
+    },
+    {
+     "cite": "kuncoro2024",
+     "label": "Kuncoro 2024 p.1",
+     "value": 7.6,
+     "lo": 7.57,
+     "hi": 7.63,
+     "page": 1,
+     "quote": "a moment magnitude estimation Mw of 7.6 ± 0.03 at depth 35.50 ± 2 km"
+    },
+    {
+     "cite": "simanjuntak2024rs",
+     "label": "Simanjuntak preprint p.13",
+     "value": 7.72,
+     "lo": 7.7,
+     "hi": 7.74,
+     "page": 13,
+     "quote": "estimated moment magnitude Mw of 7.72 ± 0.02 and a depth of 108 ± 3 km"
+    }
+   ]
+  },
+  {
+   "key": "plane",
+   "quantity": "Nodal planes",
+   "unit": "",
+   "compare": "agree",
+   "ours": {
+    "value": null,
+    "text": "96/44/50 and 325/58/122; FF plane unresolved (R1 0.78%)",
+    "source": "A v0.6 FM / A FF"
+   },
+   "published": [
+    {
+     "cite": "geofon_gfz2023apzg",
+     "label": "GEOFON",
+     "value": null,
+     "text": "96/42/52, 322/57/119"
+    },
+    {
+     "cite": "jma2023_us7000j36j",
+     "label": "JMA W-phase",
+     "value": null,
+     "text": "95.5/41.5/51.1, 322.6/58.9/119.1"
+    },
+    {
+     "cite": "simanjuntak2024rs",
+     "label": "Simanjuntak preprint p.13",
+     "value": null,
+     "text": "102/46/61, 320/50/-116 (as printed)"
+    },
+    {
+     "cite": "kuncoro2024",
+     "label": "Kuncoro 2024 p.4",
+     "value": null,
+     "text": "319/15.5/101, 127/74.8/86.8 (differs)"
+    }
+   ]
+  },
+  {
+   "key": "depth",
+   "quantity": "Depth (ours: FF moment centroid)",
+   "unit": "km",
+   "compare": "agree",
+   "ours": {
+    "value": 104.8,
+    "lo": 104.8,
+    "hi": 104.8,
+    "source": "A FF"
+   },
+   "published": [
+    {
+     "cite": "gcmt_202301091747A",
+     "label": "GCMT centroid (product)",
+     "value": 92.4
+    },
+    {
+     "cite": "usgs2023_us7000j36j",
+     "label": "USGS Mww centroid (product)",
+     "value": 90.5
+    },
+    {
+     "cite": "geofon_gfz2023apzg",
+     "label": "GEOFON centroid (product)",
+     "value": 115
+    },
+    {
+     "cite": "jma2023_us7000j36j",
+     "label": "JMA W-phase (product)",
+     "value": 101,
+     "lo": null,
+     "hi": null,
+     "page": 1,
+     "quote": "W-phase の解析で求めた震源は南緯 7.4°、東経 130.1°、深さ 101km となった"
+    },
+    {
+     "cite": "simanjuntak2024rs",
+     "label": "Simanjuntak preprint p.13",
+     "value": 108,
+     "lo": 105,
+     "hi": 111,
+     "page": 13,
+     "quote": "Mw of 7.72 ± 0.02 and a depth of 108 ± 3 km"
+    }
+   ]
+  },
+  {
+   "key": "depth_kuncoro",
+   "quantity": "Depth, regional MT (ours: FF moment centroid)",
+   "unit": "km",
+   "compare": "differ",
+   "ours": {
+    "value": 104.8,
+    "lo": 104.8,
+    "hi": 104.8,
+    "source": "A FF"
+   },
+   "published": [
+    {
+     "cite": "kuncoro2024",
+     "label": "Kuncoro 2024 p.1",
+     "value": 35.5,
+     "lo": 33.5,
+     "hi": 37.5,
+     "page": 1,
+     "quote": "Mw of 7.6 ± 0.03 at depth 35.50 ± 2 km"
+    }
+   ]
+  },
+  {
+   "key": "peak_slip",
+   "quantity": "Peak slip",
+   "unit": "m",
+   "compare": "partial",
+   "ours": {
+    "value": 2.42,
+    "lo": 2.28,
+    "hi": 2.42,
+    "source": "A FF, NP1-NP2"
+   },
+   "published": [
+    {
+     "cite": "jma2023_us7000j36j",
+     "label": "JMA FF (product, 70 GPa)",
+     "value": 1.7,
+     "lo": null,
+     "hi": null,
+     "page": 1,
+     "quote": "最大すべり量は 1.7m であった（周辺の構造から剛性率を 70GPa として計算）"
+    }
+   ]
+  },
+  {
+   "key": "extent",
+   "quantity": "Rupture extent (ours: L80 to ~60 km patch)",
+   "unit": "km",
+   "compare": "agree",
+   "ours": {
+    "value": 46.0,
+    "lo": 45.0,
+    "hi": 60,
+    "source": "A FF"
+   },
+   "published": [
+    {
+     "cite": "jma2023_us7000j36j",
+     "label": "JMA FF main area (product)",
+     "value": 60,
+     "lo": null,
+     "hi": null,
+     "page": 1,
+     "quote": "主な破壊領域は走向方向に約 60km、傾斜方向に約 30km であった"
+    }
+   ]
+  },
+  {
+   "key": "duration",
+   "quantity": "Duration of main release",
+   "unit": "s",
+   "compare": "agree",
+   "ours": {
+    "value": 23.4,
+    "lo": 23.0,
+    "hi": 30.0,
+    "source": "B1 joint to A FF t95"
+   },
+   "published": [
+    {
+     "cite": "jma2023_us7000j36j",
+     "label": "JMA FF (product)",
+     "value": 20,
+     "lo": null,
+     "hi": null,
+     "page": 1,
+     "quote": "主な破壊継続時間は約 20 秒であった"
+    },
+    {
+     "cite": "gcmt_202301091747A",
+     "label": "GCMT 2 x half-duration (product)",
+     "value": 32.2
+    }
+   ]
+  },
+  {
+   "key": "centroid_time",
+   "quantity": "Moment-rate peak / centroid time",
+   "unit": "s",
+   "compare": "agree",
+   "ours": {
+    "value": 13.2,
+    "lo": 12.7,
+    "hi": 14.7,
+    "source": "FF moment-rate peak"
+   },
+   "published": [
+    {
+     "cite": "gcmt_202301091747A",
+     "label": "GCMT centroid time (product)",
+     "value": 12.3
+    }
+   ]
+  },
+  {
+   "key": "rupture_speed",
+   "quantity": "Rupture speed",
+   "unit": "km/s",
+   "compare": "na",
+   "ours": {
+    "value": null,
+    "text": "prescribed 3.125 km/s (6.0 km/s test flips the plane order); not estimated",
+    "source": "A FF"
+   },
+   "published": [
+    {
+     "cite": "jma2023_us7000j36j",
+     "label": "JMA FF (assumed)",
+     "value": 2.9,
+     "lo": null,
+     "hi": null,
+     "page": 1,
+     "quote": "最大破壊伝播速度は 2.9km/s とした"
+    }
+   ]
+  }
+ ]
+}

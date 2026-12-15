@@ -32,7 +32,7 @@ window.SCIENTIFIC_EXPLORATION = {
       "id": "zhao",
       "phase": "post",
       "title": "Aseismic slip and recent ruptures of persistent asperities along the Alaska-Aleutian subduction zone",
-      "authors": "B. Zhao & R. Bürgmann",
+      "authors": "B. Zhao, R. Bürgmann, D. Wang, J. Zhang, J. Yu & Q. Li",
       "journal": "Nature Communications",
       "date": "2022-06-02",
       "url": "https://doi.org/10.1038/s41467-022-30883-7"

@@ -71,8 +71,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2026-10-30",
       "url": "https://doi.org/10.1038/s43247-026-04197-1",
       "summary": {
-        "en": "The Mw 7.5 (this event) and Mw 7.6 (10 Oct 2025), ~15 km and 49 days apart within the Phoenix plate, lie along a structure consistent with a former oceanic transform; fracture zones remain lithosphere-scale weak zones reactivated by Scotia–Antarctic far-field stress; a seismic profile shows volcanic emplacement on the fracture zone, which acts as a tear fault in the slowly subducting Phoenix slab (abstract read 2026-12-05; full text not accessible).",
-        "zh": "本次 Mw 7.5 与 2025 年 10 月 10 日 Mw 7.6 相距约 15 km、49 天，位于 Phoenix 板块内与古洋中转换断层一致的构造上；断裂带仍是岩石圈尺度的薄弱带，被 Scotia—南极远场应力重新激活；地震剖面显示断裂带上的火山侵位，该构造是缓慢俯冲的 Phoenix 板片中的撕裂断层（2026-12-05 已读摘要；全文无法访问）。"
+        "en": "The Mw 7.5 (this event) and Mw 7.6 (10 Oct 2025), ~15 km and 49 days apart within the Phoenix plate, lie along a structure consistent with a former oceanic transform; fracture zones remain lithosphere-scale weak zones reactivated by Scotia–Antarctic far-field stress; a seismic profile shows volcanic emplacement on the fracture zone, which acts as a tear fault in the slowly subducting Phoenix slab (abstract read 2026-12-05; full text read 2026-12-14 as a verified reading package, see B2).",
+        "zh": "本次 Mw 7.5 与 2025 年 10 月 10 日 Mw 7.6 相距约 15 km、49 天，位于 Phoenix 板块内与古洋中转换断层一致的构造上；断裂带仍是岩石圈尺度的薄弱带，被 Scotia—南极远场应力重新激活；地震剖面显示断裂带上的火山侵位，该构造是缓慢俯冲的 Phoenix 板片中的撕裂断层（2026-12-05 已读摘要；2026-12-14 已读全文并建核验阅读包，见 B2）。"
       }
     },
     {

@@ -1,0 +1,378 @@
+{
+ "schema": "b2_values.v1",
+ "event_id": "us7000pn9s",
+ "generated": "2026-12-14",
+ "no_new_inversion": true,
+ "source_files": [
+  "public/data/b1-results-20261207.json (fm_v05, candidates.v05_NP1, bp_direction)",
+  "public/data/b1-final-20261207.json (final)",
+  "<project>/handoff/b_lit_redo_20261214/events/13_us7000pn9s/lit.json"
+ ],
+ "literature": "b_lit_redo_20261214 (tier 1 package inoue2025; tier 2 full text gap(preprint), lindsey2025, ulrich2026, latour2025(preprint), antoine2025(AAM); tier 3 abstract-level ye2025, surface, wei2025, li2025cee, luo2026, he)",
+ "counts": {
+  "agree": 2,
+  "partial": 5,
+  "differ": 0,
+  "na": 0
+ },
+ "rows": [
+  {
+   "key": "Mw",
+   "quantity": "Mw",
+   "unit": "",
+   "compare": "agree",
+   "ours": {
+    "value": 7.78,
+    "source": "A v0.5 FM"
+   },
+   "published": [
+    {
+     "cite": "ye2025",
+     "label": "Ye 2025 (abstract)",
+     "value": 7.8,
+     "lo": null,
+     "hi": null,
+     "page": null,
+     "quote": "an Mw 7.8 shallow strike-slip earthquake ruptured ∼480 km of the 1200 km long Sagaing fault",
+     "access": "failed"
+    },
+    {
+     "cite": "lindsey2025",
+     "label": "Lindsey 2025",
+     "value": 7.75,
+     "lo": null,
+     "hi": null,
+     "page": 2,
+     "quote": "corresponding to a moment magnitude (MW) of 7.75",
+     "access": "fulltext"
+    },
+    {
+     "cite": "ulrich2026",
+     "label": "Ulrich 2026",
+     "value": 7.81,
+     "lo": null,
+     "hi": null,
+     "page": 3,
+     "quote": "static slip model is 7.81",
+     "access": "fulltext"
+    },
+    {
+     "cite": "inoue2025",
+     "label": "Inoue 2025 (PDTI)",
+     "value": 8.0,
+     "lo": null,
+     "hi": null,
+     "page": 5,
+     "quote": "the seismic moment is 1.3 × 10^21 N m (MW 8.0)",
+     "access": "package"
+    }
+   ]
+  },
+  {
+   "key": "dip",
+   "quantity": "Fault dip (north / overall)",
+   "unit": "deg",
+   "compare": "partial",
+   "ours": {
+    "value": 89.8,
+    "source": "A v0.5 FM NP2; B1 final plane"
+   },
+   "published": [
+    {
+     "cite": "ye2025",
+     "label": "Ye 2025 LP MT (abstract)",
+     "value": 54.25,
+     "lo": 48.5,
+     "hi": 60,
+     "page": null,
+     "quote": "Long-period point-source moment tensors indicate eastward dip of 48.5°–60°",
+     "access": "failed"
+    },
+    {
+     "cite": "gap",
+     "label": "Li 2025 FP1 (preprint)",
+     "value": 70,
+     "lo": null,
+     "hi": null,
+     "page": 11,
+     "quote": "∼ 70◦ , while section FP2 has a steeper dip of ∼ 80◦",
+     "access": "fulltext"
+    },
+    {
+     "cite": "lindsey2025",
+     "label": "Lindsey 2025 north",
+     "value": 65,
+     "lo": null,
+     "hi": null,
+     "page": 2,
+     "quote": "65° in the north and a westward dip of 80° in the south",
+     "access": "fulltext"
+    },
+    {
+     "cite": "ulrich2026",
+     "label": "Ulrich 2026 north",
+     "value": 75,
+     "lo": 70,
+     "hi": 80,
+     "page": 3,
+     "quote": "a dip angle near 70–80",
+     "access": "fulltext"
+    }
+   ]
+  },
+  {
+   "key": "slip_depth",
+   "quantity": "Slip depth (ours: moment centroid)",
+   "unit": "km",
+   "compare": "partial",
+   "ours": {
+    "value": 17.5,
+    "source": "B1 final FF"
+   },
+   "published": [
+    {
+     "cite": "lindsey2025",
+     "label": "Lindsey 2025 (most slip 0–10 km)",
+     "value": 5,
+     "lo": 0,
+     "hi": 10,
+     "page": 2,
+     "quote": "occurred on the fault interface between 0 and 10 km deep",
+     "access": "fulltext"
+    }
+   ]
+  },
+  {
+   "key": "peak_slip",
+   "quantity": "Peak slip",
+   "unit": "m",
+   "compare": "partial",
+   "ours": {
+    "value": 8.43,
+    "lo": 8.43,
+    "hi": 10.94,
+    "source": "B1 final – A NP1"
+   },
+   "published": [
+    {
+     "cite": "ye2025",
+     "label": "Ye 2025 (abstract)",
+     "value": 7,
+     "lo": null,
+     "hi": null,
+     "page": null,
+     "quote": "has large slip of up to 7 m extending ∼85 km north of the epicenter near Mandalay",
+     "access": "failed"
+    },
+    {
+     "cite": "lindsey2025",
+     "label": "Lindsey 2025",
+     "value": 6.0,
+     "lo": null,
+     "hi": null,
+     "page": 2,
+     "quote": "The maximum slip of 6 m occurred just north of the epicenter",
+     "access": "fulltext"
+    },
+    {
+     "cite": "ulrich2026",
+     "label": "Ulrich 2026",
+     "value": 5.5,
+     "lo": null,
+     "hi": null,
+     "page": 3,
+     "quote": "peak slip of about 5.5 m near the earthquake hypocenter",
+     "access": "fulltext"
+    },
+    {
+     "cite": "gap",
+     "label": "Li 2025 (preprint)",
+     "value": 5,
+     "lo": null,
+     "hi": null,
+     "page": 11,
+     "quote": "∼ 5 m. To the south, slip decreases and becomes gradually shallower.",
+     "access": "fulltext"
+    },
+    {
+     "cite": "inoue2025",
+     "label": "Inoue 2025 (Fig. 2c)",
+     "value": 7.8,
+     "lo": null,
+     "hi": null,
+     "page": 4,
+     "quote": "(c) The potency density tensor distribution obtained by time integral of the potency-rate density tensors.",
+     "access": "package"
+    }
+   ]
+  },
+  {
+   "key": "length",
+   "quantity": "Rupture length (ours: L90 of B1 final)",
+   "unit": "km",
+   "compare": "partial",
+   "ours": {
+    "value": 325,
+    "source": "B1 final FF"
+   },
+   "published": [
+    {
+     "cite": "inoue2025",
+     "label": "Inoue 2025",
+     "value": 400,
+     "lo": null,
+     "hi": null,
+     "page": 1,
+     "quote": "We find that the earthquake ruptured a fault segment of 400 km length, in 80 s.",
+     "access": "package"
+    },
+    {
+     "cite": "gap",
+     "label": "Li 2025 (preprint)",
+     "value": 460,
+     "lo": null,
+     "hi": null,
+     "page": 8,
+     "quote": "The total rupture duration is ∼90 seconds over a rupture length of ∼460 km",
+     "access": "fulltext"
+    },
+    {
+     "cite": "ye2025",
+     "label": "Ye 2025 (abstract)",
+     "value": 480,
+     "lo": null,
+     "hi": null,
+     "page": null,
+     "quote": "ruptured ∼480 km of the 1200 km long Sagaing fault",
+     "access": "failed"
+    },
+    {
+     "cite": "ulrich2026",
+     "label": "Ulrich 2026",
+     "value": 480,
+     "lo": null,
+     "hi": null,
+     "page": 1,
+     "quote": "The 2025 M7.8 Mandalay earthquake ruptured ~480 km of the Sagaing Fault",
+     "access": "fulltext"
+    },
+    {
+     "cite": "lindsey2025",
+     "label": "Lindsey 2025",
+     "value": 510,
+     "lo": null,
+     "hi": null,
+     "page": 2,
+     "quote": "extending ~510 km along the fault",
+     "access": "fulltext"
+    }
+   ]
+  },
+  {
+   "key": "duration",
+   "quantity": "Duration",
+   "unit": "s",
+   "compare": "agree",
+   "ours": {
+    "value": 77.2,
+    "lo": 75.0,
+    "hi": 77.2,
+    "source": "B1 final FF (t95–T_main)"
+   },
+   "published": [
+    {
+     "cite": "ye2025",
+     "label": "Ye 2025 (abstract)",
+     "value": 80,
+     "lo": null,
+     "hi": null,
+     "page": null,
+     "quote": "during the ∼80 s rupture duration",
+     "access": "failed"
+    },
+    {
+     "cite": "inoue2025",
+     "label": "Inoue 2025",
+     "value": 80,
+     "lo": null,
+     "hi": null,
+     "page": 1,
+     "quote": "We find that the earthquake ruptured a fault segment of 400 km length, in 80 s.",
+     "access": "package"
+    },
+    {
+     "cite": "gap",
+     "label": "Li 2025 (preprint)",
+     "value": 90,
+     "lo": null,
+     "hi": null,
+     "page": 8,
+     "quote": "The total rupture duration is ∼90 seconds over a rupture length of ∼460 km",
+     "access": "fulltext"
+    },
+    {
+     "cite": "ulrich2026",
+     "label": "Ulrich 2026 (dynamic)",
+     "value": 90,
+     "lo": null,
+     "hi": null,
+     "page": 5,
+     "quote": "ultimately terminating after ~90 s",
+     "access": "fulltext"
+    }
+   ]
+  },
+  {
+   "key": "speed",
+   "quantity": "Southward speed (ours: AU BP slope, indicative)",
+   "unit": "km/s",
+   "compare": "partial",
+   "ours": {
+    "value": 4.19,
+    "source": "BP AU slope, not a calibrated speed"
+   },
+   "published": [
+    {
+     "cite": "ye2025",
+     "label": "Ye 2025 (abstract)",
+     "value": 5.5,
+     "lo": 5,
+     "hi": 6,
+     "page": null,
+     "quote": "Rupture expanded at a supershear velocity of 5–6 km/s southward, during the ∼80 s rupture duration.",
+     "access": "failed"
+    },
+    {
+     "cite": "gap",
+     "label": "Li 2025 BP (preprint)",
+     "value": 4.8,
+     "lo": null,
+     "hi": null,
+     "page": 8,
+     "quote": "sustained supershear rupture for additional ∼70 seconds with an average velocity of ∼4.8 km/s",
+     "access": "fulltext"
+    },
+    {
+     "cite": "inoue2025",
+     "label": "Inoue 2025",
+     "value": 5.0,
+     "lo": 4.6,
+     "hi": 5.4,
+     "page": 5,
+     "quote": "E2 is about 4.6–5.4 km/s, which is faster than the S-wave velocity around the source region (Table S1)",
+     "access": "package"
+    },
+    {
+     "cite": "li2025cee",
+     "label": "Li 2025 CEE dynamic (abstract)",
+     "value": 5.0,
+     "lo": 4.1,
+     "hi": 5.9,
+     "page": null,
+     "quote": "then transitions to sustained supershear (4.1‒5.9 km/s) over ~312 km in ~68 s",
+     "access": "failed"
+    }
+   ]
+  }
+ ]
+}

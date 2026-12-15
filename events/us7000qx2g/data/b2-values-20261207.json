@@ -1,0 +1,227 @@
+{
+ "schema": "b2_values.v1",
+ "event_id": "us7000qx2g",
+ "generated": "2026-12-14",
+ "no_new_inversion": true,
+ "source_files": [
+  "public/data/wphase-v05-mechanism.json",
+  "public/data/b1-results-20261207.json (A_np1, A_np2)",
+  "public/data/b1-joint-20261207.json (combined)",
+  "<project>/handoff/b_lit_redo_20261214/events/07_us7000qx2g/lit.json"
+ ],
+ "literature": "b_lit_redo_20261214: tier 1 package filippova2026 (strict exit 0); tier 2 fujii2026 (preprint, mainshock), dolgikh2026; tier 3 usgs_qx2g (product), liu2026, xiao2026",
+ "counts": {
+  "agree": 1,
+  "partial": 3,
+  "differ": 1,
+  "na": 0
+ },
+ "rows": [
+  {
+   "key": "Mw",
+   "quantity": "Mw",
+   "unit": "",
+   "compare": "agree",
+   "ours": {
+    "value": 7.82,
+    "source": "A v0.5 FM"
+   },
+   "published": [
+    {
+     "cite": "filippova2026",
+     "label": "Filippova 2026 (surface waves)",
+     "value": 7.7,
+     "lo": null,
+     "hi": null,
+     "page": 6,
+     "quote": "Results obtained for four study earthquakes in an instant point source approximation with normalized residual functions",
+     "access": "package"
+    },
+    {
+     "cite": "filippova2026",
+     "label": "USGS W-phase (Filippova Tab. 2)",
+     "value": 7.8,
+     "lo": null,
+     "hi": null,
+     "page": 5,
+     "quote": "Instant point source parameters of the study earthquakes according to main seismological agencies and currently available papers",
+     "access": "package"
+    },
+    {
+     "cite": "filippova2026",
+     "label": "GCMT (Filippova Tab. 2)",
+     "value": 7.9,
+     "lo": null,
+     "hi": null,
+     "page": 5,
+     "quote": "Instant point source parameters of the study earthquakes according to main seismological agencies and currently available papers",
+     "access": "package"
+    }
+   ]
+  },
+  {
+   "key": "dip",
+   "quantity": "Dip of the gently dipping plane",
+   "unit": "deg",
+   "compare": "partial",
+   "ours": {
+    "value": 22.3,
+    "source": "A v0.5 FM NP2 (FF plane unresolved)"
+   },
+   "published": [
+    {
+     "cite": "filippova2026",
+     "label": "Filippova 2026 preferred NP1",
+     "value": 25,
+     "lo": null,
+     "hi": null,
+     "page": 7,
+     "quote": "corresponding to both the nodal planes (NP) of the determined focal mechanisms",
+     "access": "package"
+    },
+    {
+     "cite": "filippova2026",
+     "label": "USGS W-phase (Tab. 2)",
+     "value": 18,
+     "lo": null,
+     "hi": null,
+     "page": 5,
+     "quote": "Instant point source parameters of the study earthquakes according to main seismological agencies and currently available papers",
+     "access": "package"
+    },
+    {
+     "cite": "filippova2026",
+     "label": "GCMT (Tab. 2)",
+     "value": 15,
+     "lo": null,
+     "hi": null,
+     "page": 5,
+     "quote": "Instant point source parameters of the study earthquakes according to main seismological agencies and currently available papers",
+     "access": "package"
+    }
+   ]
+  },
+  {
+   "key": "depth",
+   "quantity": "Centroid depth",
+   "unit": "km",
+   "compare": "partial",
+   "ours": {
+    "value": 20.0,
+    "lo": 20.0,
+    "hi": 29.3,
+    "source": "A FM 20 km – A FF moment centroid"
+   },
+   "published": [
+    {
+     "cite": "filippova2026",
+     "label": "Filippova 2026 (surface waves)",
+     "value": 40,
+     "lo": null,
+     "hi": null,
+     "page": 6,
+     "quote": "Results obtained for four study earthquakes in an instant point source approximation with normalized residual functions",
+     "access": "package"
+    },
+    {
+     "cite": "filippova2026",
+     "label": "USGS W-phase (Tab. 2)",
+     "value": 19.5,
+     "lo": null,
+     "hi": null,
+     "page": 5,
+     "quote": "Instant point source parameters of the study earthquakes according to main seismological agencies and currently available papers",
+     "access": "package"
+    },
+    {
+     "cite": "filippova2026",
+     "label": "GCMT (Tab. 2)",
+     "value": 24.9,
+     "lo": null,
+     "hi": null,
+     "page": 5,
+     "quote": "Instant point source parameters of the study earthquakes according to main seismological agencies and currently available papers",
+     "access": "package"
+    },
+    {
+     "cite": "filippova2026",
+     "label": "USGS centroid MT (Tab. 2)",
+     "value": 36,
+     "lo": null,
+     "hi": null,
+     "page": 5,
+     "quote": "Instant point source parameters of the study earthquakes according to main seismological agencies and currently available papers",
+     "access": "package"
+    }
+   ]
+  },
+  {
+   "key": "length",
+   "quantity": "Rupture length (ours: L80 of moment)",
+   "unit": "km",
+   "compare": "differ",
+   "ours": {
+    "value": 74.0,
+    "lo": 62.0,
+    "hi": 74.0,
+    "source": "A FF NP2–NP1"
+   },
+   "published": [
+    {
+     "cite": "filippova2026",
+     "label": "Filippova 2026 (L = 3 lmax)",
+     "value": 135,
+     "lo": null,
+     "hi": null,
+     "page": 9,
+     "quote": "Comparison of the obtained real rupture lengths and source durations with finite-fault models reported in USGS",
+     "access": "package"
+    },
+    {
+     "cite": "filippova2026",
+     "label": "USGS FFM (Filippova Tab. 5)",
+     "value": 120,
+     "lo": null,
+     "hi": null,
+     "page": 9,
+     "quote": "Comparison of the obtained real rupture lengths and source durations with finite-fault models reported in USGS",
+     "access": "package"
+    }
+   ]
+  },
+  {
+   "key": "duration",
+   "quantity": "Duration",
+   "unit": "s",
+   "compare": "partial",
+   "ours": {
+    "value": 37.0,
+    "lo": 37.0,
+    "hi": 53.1,
+    "source": "B1 BP+FF joint"
+   },
+   "published": [
+    {
+     "cite": "filippova2026",
+     "label": "Filippova 2026 (poorly resolved)",
+     "value": 22.5,
+     "lo": null,
+     "hi": null,
+     "page": 9,
+     "quote": "Comparison of the obtained real rupture lengths and source durations with finite-fault models reported in USGS",
+     "access": "package"
+    },
+    {
+     "cite": "filippova2026",
+     "label": "USGS FFM (Filippova Tab. 5)",
+     "value": 37,
+     "lo": null,
+     "hi": null,
+     "page": 9,
+     "quote": "Comparison of the obtained real rupture lengths and source durations with finite-fault models reported in USGS",
+     "access": "package"
+    }
+   ]
+  }
+ ]
+}

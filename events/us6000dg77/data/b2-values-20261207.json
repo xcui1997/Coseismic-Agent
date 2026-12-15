@@ -1,0 +1,232 @@
+{
+ "schema": "b2_values.v1",
+ "event_id": "us6000dg77",
+ "generated": "2026-12-14",
+ "no_new_inversion": true,
+ "source_files": [
+  "public/data/wphase-v06-mechanism.json",
+  "public/data/b1-results-20261207.json",
+  "public/data/b1-joint-20261207.json",
+  "<project>/handoff/b_lit_redo_20261214/events/11_us6000dg77/lit.json"
+ ],
+ "published_basis": "lit.json blit.v1: roger2023 full text (tier-1 Paper2Skill package, PDF pages), ye2021/gusman2022/robert2025 abstract-level",
+ "v06": {
+  "Mw": 7.694,
+  "M0_Nm": 4.377169727963642e+20,
+  "planes": [
+   [
+    86.0,
+    69.8,
+    84.1
+   ],
+   [
+    282.5,
+    21.0,
+    105.5
+   ]
+  ],
+  "depth_km": 12.0
+ },
+ "counts": {
+  "agree": 4,
+  "partial": 2,
+  "differ": 0,
+  "na": 2
+ },
+ "quantity_counts": {
+  "agree": 4,
+  "partial": 1,
+  "differ": 0,
+  "na": 2
+ },
+ "rows": [
+  {
+   "key": "Mw",
+   "quantity": "Mw",
+   "unit": "",
+   "compare": "agree",
+   "ours": {
+    "value": 7.69,
+    "source": "A v0.6 FM"
+   },
+   "published": [
+    {
+     "cite": "roger2023",
+     "label": "Roger 2023 p.5 (agencies)",
+     "value": 7.68,
+     "lo": 7.67,
+     "hi": 7.69,
+     "page": 5
+    },
+    {
+     "cite": "ye2021",
+     "label": "Ye 2021 (abstract)",
+     "value": 7.7,
+     "page": null
+    }
+   ]
+  },
+  {
+   "key": "dip",
+   "quantity": "Dip of the shallow plane",
+   "unit": "deg",
+   "compare": "partial",
+   "ours": {
+    "value": 21.0,
+    "source": "A v0.6 FM, shallow plane"
+   },
+   "published": [
+    {
+     "cite": "roger2023",
+     "label": "Roger 2023 p.4 (agency range)",
+     "value": 19,
+     "lo": 11,
+     "hi": 27,
+     "page": 4
+    }
+   ],
+   "note": "FF planes tie (R1 0.03 %), so only one of our planes is supported"
+  },
+  {
+   "key": "strike",
+   "quantity": "Strike of the shallow plane",
+   "unit": "deg",
+   "compare": "partial",
+   "ours": {
+    "value": 282.5,
+    "source": "A v0.6 FM, shallow plane"
+   },
+   "published": [
+    {
+     "cite": "roger2023",
+     "label": "Roger 2023 p.4 (agency range)",
+     "value": 263.5,
+     "lo": 246,
+     "hi": 281,
+     "page": 4
+    }
+   ]
+  },
+  {
+   "key": "depth",
+   "quantity": "Depth (ours: FF moment centroid)",
+   "unit": "km",
+   "compare": "agree",
+   "ours": {
+    "value": 15.2,
+    "lo": 15.0,
+    "hi": 15.5,
+    "source": "A FF v0.5, NP1–NP2"
+   },
+   "published": [
+    {
+     "cite": "roger2023",
+     "label": "Roger 2023 p.4 (agency depths)",
+     "value": 20.5,
+     "lo": 12,
+     "hi": 29,
+     "page": 4
+    },
+    {
+     "cite": "ye2021",
+     "label": "Ye 2021 slip depth (abstract)",
+     "value": 17.5,
+     "lo": 10,
+     "hi": 25,
+     "page": null
+    }
+   ]
+  },
+  {
+   "key": "peak_slip",
+   "quantity": "Peak slip",
+   "unit": "m",
+   "compare": "agree",
+   "ours": {
+    "value": 4.29,
+    "lo": 4.22,
+    "hi": 4.36,
+    "source": "A FF v0.5, NP1–NP2"
+   },
+   "published": [
+    {
+     "cite": "roger2023",
+     "label": "Roger 2023 p.5 (Gusman inversion)",
+     "value": 4.1,
+     "page": 5
+    },
+    {
+     "cite": "ye2021",
+     "label": "Ye 2021 (abstract)",
+     "value": 4.2,
+     "page": null
+    },
+    {
+     "cite": "gusman2022",
+     "label": "Gusman 2022 (abstract)",
+     "value": 4,
+     "page": null
+    }
+   ]
+  },
+  {
+   "key": "length",
+   "quantity": "Rupture length",
+   "unit": "km",
+   "compare": "na",
+   "ours": {
+    "value": 115,
+    "lo": 111.0,
+    "hi": 119.0,
+    "source": "A FF v0.5 L80"
+   },
+   "published": [
+    {
+     "cite": "roger2023",
+     "label": "Roger 2023 p.5 (scaling law)",
+     "value": 100,
+     "page": 5
+    }
+   ],
+   "note": "published length is prescribed by scaling, not inverted"
+  },
+  {
+   "key": "duration",
+   "quantity": "Duration",
+   "unit": "s",
+   "compare": "agree",
+   "ours": {
+    "value": 42.5,
+    "lo": 41.9,
+    "hi": 66.2,
+    "source": "B1 BP+FF joint"
+   },
+   "published": [
+    {
+     "cite": "ye2021",
+     "label": "Ye 2021 (abstract)",
+     "value": 50,
+     "page": null
+    }
+   ]
+  },
+  {
+   "key": "rupture_speed",
+   "quantity": "Rupture speed",
+   "unit": "km/s",
+   "compare": "na",
+   "ours": {
+    "value": null,
+    "source": "not resolved (FF max speed is a setting)"
+   },
+   "published": [
+    {
+     "cite": "gusman2022",
+     "label": "Gusman 2022 (abstract, assumed)",
+     "value": 1.0,
+     "page": null
+    }
+   ]
+  }
+ ]
+}

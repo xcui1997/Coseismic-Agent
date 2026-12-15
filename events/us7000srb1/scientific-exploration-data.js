@@ -60,7 +60,7 @@ window.SCIENTIFIC_EXPLORATION = {
       "phase": "post",
       "title": "Observations from the June 2026 Sarangani Earthquake Sequence and Historical Seismicity in Southern Mindanao",
       "authors": "A. M. F. Lagmay, A. A. Ybañez, M. J. Forneste, J. M. B. Grageda, C. Malaiba, A. Taladua, J. K. Suarez",
-      "journal": "NOAH Open File Reports 15(8), 77–84 (abstract read)",
+      "journal": "NOAH Open File Reports 15(8), 77–84 (full text read; report, not peer reviewed)",
       "date": "2026-08-18",
       "url": "https://doi.org/10.5281/zenodo.21989758"
     },

@@ -1,0 +1,269 @@
+{
+ "schema": "b2_values.v1",
+ "event_id": "us6000u43g",
+ "generated": "2026-12-14",
+ "no_new_inversion": true,
+ "source_files": [
+  "public/data/ff-v06-rerun-summary.json",
+  "<project>/handoff/b_lit_redo_20261214/events/36_us6000u43g/lit.json"
+ ],
+ "counts": {
+  "agree": 2,
+  "partial": 2,
+  "differ": 1,
+  "na": 3
+ },
+ "note": "All published values are tier 3: agency/catalogue products, news reports of agency products, and the Jia et al. (2026) abstract (full text 403). No page-anchored full-text extraction is claimed.",
+ "rows": [
+  {
+   "key": "Mw",
+   "quantity": "Mw",
+   "unit": "",
+   "compare": "agree",
+   "ours": {
+    "value": 6.96,
+    "lo": null,
+    "hi": null,
+    "source": "A v0.6 FM"
+   },
+   "published": [
+    {
+     "cite": "usgs_us6000u43g",
+     "label": "USGS Mww (product)",
+     "value": 6.96,
+     "lo": null,
+     "hi": null,
+     "quote": "Mww Mw 6.96",
+     "access": "product"
+    },
+    {
+     "cite": "gcmt_catalog",
+     "label": "GCMT Quick CMT",
+     "value": 7.0,
+     "lo": null,
+     "hi": null,
+     "quote": "25/44/−80 and 192/47/−99, Mw 7.0, centroid 12.8 km.",
+     "access": "product"
+    },
+    {
+     "cite": "itpcas2026",
+     "label": "ITP-CAS (web report)",
+     "value": 6.95,
+     "lo": null,
+     "hi": null,
+     "quote": "Normal faulting, ~9 km, ~16 s, Mw 6.95, peak slip 1.96 m.",
+     "access": "product"
+    }
+   ]
+  },
+  {
+   "key": "dip",
+   "quantity": "Dip",
+   "unit": "°",
+   "compare": "agree",
+   "ours": {
+    "value": 45.3,
+    "lo": 44.7,
+    "hi": 45.3,
+    "source": "A FM v0.6 planes 16/45, 196/45 (unresolved)"
+   },
+   "published": [
+    {
+     "cite": "gcmt_catalog",
+     "label": "GCMT (25/44, 192/47)",
+     "value": 45.5,
+     "lo": 44,
+     "hi": 47,
+     "quote": "25/44/−80 and 192/47/−99, Mw 7.0, centroid 12.8 km.",
+     "access": "product"
+    },
+    {
+     "cite": "usgs_us6000u43g",
+     "label": "USGS FFM v2 (192/50)",
+     "value": 50,
+     "lo": null,
+     "hi": null,
+     "quote": "192°/50°, rake −119°, Mw 6.95, Vr 1.98 km/s; peak slip 5.5 m at 6.6 km",
+     "access": "product"
+    },
+    {
+     "cite": "jia2026_era",
+     "label": "CENC NP I 26/53 (Jia 2026 abstract)",
+     "value": 53,
+     "lo": null,
+     "hi": null,
+     "quote": "The rupture geometry is consistent with nodal plane I of the CENC focal mechanism (strike 26°, dip 53°, rake −81°)",
+     "access": "abstract"
+    }
+   ]
+  },
+  {
+   "key": "slip_depth",
+   "quantity": "Slip / centroid depth",
+   "unit": "km",
+   "compare": "partial",
+   "ours": {
+    "value": 23.2,
+    "lo": 12.0,
+    "hi": 23.5,
+    "source": "FM 12 km floor to A FF centroid 23 km"
+   },
+   "published": [
+    {
+     "cite": "gcmt_catalog",
+     "label": "GCMT centroid",
+     "value": 12.8,
+     "lo": null,
+     "hi": null,
+     "quote": "centroid 12.8 km",
+     "access": "product"
+    },
+    {
+     "cite": "itpcas2026",
+     "label": "ITP-CAS (web report)",
+     "value": 9,
+     "lo": null,
+     "hi": null,
+     "quote": "~9 km",
+     "access": "product"
+    }
+   ]
+  },
+  {
+   "key": "peak_slip",
+   "quantity": "Peak slip",
+   "unit": "m",
+   "compare": "partial",
+   "ours": {
+    "value": 1.87,
+    "lo": 1.87,
+    "hi": 2.01,
+    "source": "A FF NP1 / NP2"
+   },
+   "published": [
+    {
+     "cite": "itpcas2026",
+     "label": "ITP-CAS (web report)",
+     "value": 1.96,
+     "lo": null,
+     "hi": null,
+     "quote": "peak slip 1.96 m",
+     "access": "product"
+    },
+    {
+     "cite": "stdaily_cea_figures2026",
+     "label": "CENC model (news)",
+     "value": 2.9,
+     "lo": null,
+     "hi": null,
+     "quote": "peak 2.9 m ~10 km SE",
+     "access": "product"
+    },
+    {
+     "cite": "usgs_us6000u43g",
+     "label": "USGS FFM v2",
+     "value": 5.5,
+     "lo": null,
+     "hi": null,
+     "quote": "peak slip 5.5 m at 6.6 km",
+     "access": "product"
+    }
+   ]
+  },
+  {
+   "key": "length",
+   "quantity": "Rupture length",
+   "unit": "km",
+   "compare": "na",
+   "ours": {
+    "value": 54.0,
+    "lo": null,
+    "hi": null,
+    "source": "A FF L80 (moment)"
+   },
+   "published": [
+    {
+     "cite": "jia2026_era",
+     "label": "Jia 2026 surface rupture (abstract)",
+     "value": 21.7,
+     "lo": null,
+     "hi": null,
+     "quote": "The rupture extends NNE for 21.7 km, from the northern bank of the Zhiru Qu to the northern bank of the Nuosuo Qu",
+     "access": "abstract"
+    }
+   ]
+  },
+  {
+   "key": "duration",
+   "quantity": "Duration",
+   "unit": "s",
+   "compare": "differ",
+   "ours": {
+    "value": 41.2,
+    "lo": 41.2,
+    "hi": 42.0,
+    "source": "A FF t95 NP1 / NP2"
+   },
+   "published": [
+    {
+     "cite": "itpcas2026",
+     "label": "ITP-CAS (web report)",
+     "value": 16,
+     "lo": null,
+     "hi": null,
+     "quote": "~16 s",
+     "access": "product"
+    },
+    {
+     "cite": "stdaily_cea_figures2026",
+     "label": "CENC model (news)",
+     "value": 22,
+     "lo": null,
+     "hi": null,
+     "quote": "26/53/−81; ~22 s, mainly bilateral, peak 2.9 m ~10 km SE",
+     "access": "product"
+    }
+   ]
+  },
+  {
+   "key": "rupture_speed",
+   "quantity": "Rupture speed",
+   "unit": "km/s",
+   "compare": "na",
+   "ours": {
+    "value": null,
+    "source": "not estimated"
+   },
+   "published": [
+    {
+     "cite": "usgs_us6000u43g",
+     "label": "USGS FFM v2",
+     "value": 1.98,
+     "lo": null,
+     "hi": null,
+     "quote": "Vr 1.98 km/s",
+     "access": "product"
+    }
+   ]
+  },
+  {
+   "key": "direction",
+   "quantity": "Directivity",
+   "unit": "",
+   "compare": "na",
+   "ours": {
+    "value": null,
+    "source": "BP has no interpretable frame (pP inside the first window)"
+   },
+   "published": [
+    {
+     "cite": "stdaily_cea_figures2026",
+     "label": "CENC model (news)",
+     "value": null,
+     "quote": "mainly bilateral",
+     "access": "product"
+    }
+   ]
+  }
+ ]
+}

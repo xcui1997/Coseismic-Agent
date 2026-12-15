@@ -1,0 +1,192 @@
+{
+ "schema": "b2_values.v1",
+ "event_id": "us6000u18k",
+ "generated": "2026-12-14",
+ "no_new_inversion": true,
+ "source_files": [
+  "public/data/b1-results-20261207.json",
+  "public/data/b1-joint-20261207.json",
+  "<project>/handoff/b_lit_redo_20261214/events/14_us6000u18k/lit.json"
+ ],
+ "published_basis": "lit.json page-anchored values (Kutoğlu 2026); USGS/GCMT/RSN are agency product level",
+ "rows": [
+  {
+   "key": "Mw",
+   "quantity": "Mw",
+   "unit": "",
+   "compare": "agree",
+   "ours": {
+    "value": 7.69,
+    "source": "A v0.5 FM"
+   },
+   "published": [
+    {
+     "cite": "usgs_event",
+     "label": "USGS Mww (product)",
+     "value": 7.65
+    },
+    {
+     "cite": "kutoglu2026",
+     "label": "Kutoğlu 2026 quoting USGS (p.4)",
+     "value": 7.7,
+     "lo": null,
+     "hi": null,
+     "page": 4,
+     "quote": "The USGS lists the 9 October 2026 mainshock as Mw 7.7 [15], which we use as the event designation."
+    },
+    {
+     "cite": "kutoglu2026",
+     "label": "Kutoğlu 2026 quoting GCMT (p.4)",
+     "value": 7.6,
+     "lo": null,
+     "hi": null,
+     "page": 4,
+     "quote": "The GCMT solution used in the stress analysis has Mw 7.6, a listed depth of 13 km and a nodal plane with strike/dip/rake of 287°/64°/−18°"
+    }
+   ]
+  },
+  {
+   "key": "strike",
+   "quantity": "Strike of the WNW plane",
+   "unit": "°",
+   "compare": "partial",
+   "ours": {
+    "value": 285,
+    "source": "A v0.5 FM NP1 (FF lean, R1 3.7%)"
+   },
+   "published": [
+    {
+     "cite": "gcmt_quick",
+     "label": "GCMT (product)",
+     "value": 287
+    },
+    {
+     "cite": "kutoglu2026",
+     "label": "Kutoğlu 2026 trace 110–124° (+180°) (p.19)",
+     "value": 297,
+     "lo": 290,
+     "hi": 304,
+     "page": 19
+    }
+   ]
+  },
+  {
+   "key": "depth",
+   "quantity": "Depth (ours: moment centroid)",
+   "unit": "km",
+   "compare": "agree",
+   "ours": {
+    "value": 9.3,
+    "lo": 9.3,
+    "hi": 15.8,
+    "source": "A FF NP1–NP2"
+   },
+   "published": [
+    {
+     "cite": "kutoglu2026",
+     "label": "Kutoğlu 2026 quoting GCMT (p.4)",
+     "value": 13,
+     "lo": null,
+     "hi": null,
+     "page": 4,
+     "quote": "The GCMT solution used in the stress analysis has Mw 7.6, a listed depth of 13 km"
+    }
+   ]
+  },
+  {
+   "key": "peak_slip",
+   "quantity": "Peak slip (Kutoğlu: surface contrast)",
+   "unit": "m",
+   "compare": "partial",
+   "ours": {
+    "value": 9.11,
+    "lo": 6.22,
+    "hi": 9.11,
+    "source": "A FF NP2–NP1"
+   },
+   "published": [
+    {
+     "cite": "usgs_ffm",
+     "label": "USGS FFM (product)",
+     "value": 11.06
+    },
+    {
+     "cite": "kutoglu2026",
+     "label": "Kutoğlu 2026 max contrast (p.13)",
+     "value": 7.81,
+     "lo": 7.65,
+     "hi": 7.97,
+     "page": 13,
+     "quote": "P12 has the largest estimate, 7.81 m, with a conditional 95% interval of 7.65–7.97 m."
+    }
+   ]
+  },
+  {
+   "key": "extent",
+   "quantity": "Extent",
+   "unit": "km",
+   "compare": "na",
+   "ours": {
+    "value": 114.0,
+    "lo": 106.0,
+    "hi": 114.0,
+    "source": "A FF L80"
+   },
+   "published": [
+    {
+     "cite": "kutoglu2026",
+     "label": "Kutoğlu 2026 onshore boundary (p.5)",
+     "value": null,
+     "lo": null,
+     "hi": null,
+     "page": 5,
+     "quote": "The interpreted boundary extends 37.29 km, and the profile intersections span 30.80 km along it.",
+     "numeric_value_not_comparable": 37.29
+    }
+   ]
+  },
+  {
+   "key": "duration",
+   "quantity": "Duration",
+   "unit": "s",
+   "compare": "partial",
+   "ours": {
+    "value": 48.0,
+    "lo": 48.0,
+    "hi": 49.3,
+    "source": "B1 joint (FF T_main–t95)"
+   },
+   "published": [
+    {
+     "cite": "usgs_ffm",
+     "label": "USGS 95% moment (product)",
+     "value": 38.2
+    },
+    {
+     "cite": "rsn_ucr",
+     "label": "RSN (agency report)",
+     "value": 35,
+     "lo": 30,
+     "hi": 40
+    }
+   ]
+  },
+  {
+   "key": "rupture_speed",
+   "quantity": "Rupture speed",
+   "unit": "km/s",
+   "compare": "na",
+   "ours": {
+    "value": null,
+    "text": "none"
+   },
+   "published": [
+    {
+     "cite": "usgs_ffm",
+     "label": "USGS Vr ~1.37 (product)",
+     "value": null
+    }
+   ]
+  }
+ ]
+}

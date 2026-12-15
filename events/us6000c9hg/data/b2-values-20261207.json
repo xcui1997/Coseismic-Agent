@@ -1,0 +1,418 @@
+{
+ "schema": "b2_values.v1",
+ "event_id": "us6000c9hg",
+ "generated": "2026-12-14",
+ "no_new_inversion": true,
+ "source_files": [
+  "public/data/wphase-v06-mechanism.json",
+  "public/data/b1-results-20261207.json",
+  "public/data/b1-joint-20261207.json",
+  "<project>/handoff/b_lit_redo_20261214/events/15_us6000c9hg/lit.json"
+ ],
+ "note": "Published values from lit.json with PDF page; jiang2022 values from the EarthArXiv preprint (not the peer-reviewed text); USGS values are the agency product as stated on the page. D-04: no feedback into A/B1.",
+ "fm_v06_nnw_plane": [
+  349,
+  47,
+  174
+ ],
+ "ff_R1_pct": 2.78,
+ "bp_centroid_to_ff_centroid_km": 5.2,
+ "rows": [
+  {
+   "key": "Mw",
+   "quantity": "Mw",
+   "unit": "",
+   "compare": "agree",
+   "ours": {
+    "value": 7.59,
+    "lo": null,
+    "hi": null,
+    "source": "A FM v0.6",
+    "FF_Mw": [
+     7.624,
+     7.629
+    ]
+   },
+   "published": [
+    {
+     "cite": "bai2023",
+     "label": "Bai 2023 (F1)",
+     "value": 7.5,
+     "lo": null,
+     "hi": null,
+     "page": 2,
+     "quote": "that of the intraslab rupture, M0 = 2.5 × 1020 Nm (MW 7.5)",
+     "access": "fulltext",
+     "peer_reviewed": true
+    },
+    {
+     "cite": "santellanes2025",
+     "label": "Santellanes 2025 (K3 strike-slip)",
+     "value": 7.6,
+     "lo": null,
+     "hi": null,
+     "page": 7,
+     "quote": "The resulting model prefers slip equivalent to an Mw 7.6 rupture occurring on the strike-slip geometry with a rupture duration of ∼40 s",
+     "access": "fulltext",
+     "peer_reviewed": true
+    },
+    {
+     "cite": "jiang2022",
+     "label": "Jiang 2022 (preprint)",
+     "value": 7.55,
+     "lo": null,
+     "hi": null,
+     "page": 18,
+     "quote": "The corresponding moment magnitude is Mw =7.55",
+     "access": "fulltext",
+     "peer_reviewed": false
+    },
+    {
+     "cite": "usgs_ffm2020",
+     "label": "USGS (product)",
+     "value": 7.57,
+     "lo": null,
+     "hi": null,
+     "page": null,
+     "access": "product",
+     "quote": null,
+     "note": "agency product as stated on the page (B2 studies row); not re-extracted"
+    }
+   ]
+  },
+  {
+   "key": "dip",
+   "quantity": "Dip of NNW plane",
+   "unit": "°",
+   "compare": "partial",
+   "ours": {
+    "value": 47,
+    "lo": 42,
+    "hi": 47,
+    "source": "A FM v0.6; FF v0.5 NP2",
+    "strike": 349
+   },
+   "published": [
+    {
+     "cite": "grapenthin2026",
+     "label": "Grapenthin 2026",
+     "value": 49,
+     "lo": null,
+     "hi": null,
+     "page": 16,
+     "quote": "a single strike-slip fault, striking ~350 degrees and dipping 49 degrees",
+     "access": "package",
+     "peer_reviewed": true
+    },
+    {
+     "cite": "bai2023",
+     "label": "Bai 2023 (F1)",
+     "value": 50,
+     "lo": null,
+     "hi": null,
+     "page": 2,
+     "quote": "A planar fault with strike 350° and dip 50° (eastward) was adopted from the long-period best double couple solution",
+     "access": "fulltext",
+     "peer_reviewed": true
+    },
+    {
+     "cite": "jiang2022",
+     "label": "Jiang 2022 (preprint)",
+     "value": 45,
+     "lo": null,
+     "hi": null,
+     "page": 18,
+     "quote": "rectangular dislocation source (length=66 km, width=28 km, top depth=19 km, bottom depth=39 km, dip=45◦ , strike=358◦ , strike slip=2 m)",
+     "access": "fulltext",
+     "peer_reviewed": false
+    },
+    {
+     "cite": "santellanes2025",
+     "label": "Santellanes 2025 (K3)",
+     "value": 85,
+     "lo": null,
+     "hi": null,
+     "page": 7,
+     "quote": "The necessary right-lateral strike-slip geometry is similar in strike (∼350◦ ) but much steeper in dip (∼85◦ )",
+     "access": "fulltext",
+     "peer_reviewed": true
+    },
+    {
+     "cite": "usgs_ffm2020",
+     "label": "USGS (product)",
+     "value": 56,
+     "lo": null,
+     "hi": null,
+     "page": null,
+     "access": "product",
+     "quote": null,
+     "note": "agency product as stated on the page (B2 studies row); not re-extracted"
+    }
+   ]
+  },
+  {
+   "key": "slip_depth",
+   "quantity": "Slip depth (ours: moment centroid)",
+   "unit": "km",
+   "compare": "agree",
+   "ours": {
+    "value": 27.4,
+    "lo": 26.9,
+    "hi": 27.8,
+    "source": "A FF NP2–NP1"
+   },
+   "published": [
+    {
+     "cite": "grapenthin2026",
+     "label": "Grapenthin 2026 (dominant slip)",
+     "value": 30,
+     "lo": 22,
+     "hi": 38,
+     "page": 16,
+     "quote": "with a maximum slip of 2.1 m and dominant slip released between 22-38 km depth",
+     "access": "package",
+     "peer_reviewed": true
+    },
+    {
+     "cite": "jiang2022",
+     "label": "Jiang 2022 (preprint, rupture zone)",
+     "value": 29,
+     "lo": 19,
+     "hi": 39,
+     "page": 19,
+     "quote": "Our model suggests that the rupture zone is located from 19 to 39 km at depth, beneath the slab interface",
+     "access": "fulltext",
+     "peer_reviewed": false
+    }
+   ]
+  },
+  {
+   "key": "peak_slip",
+   "quantity": "Peak slip",
+   "unit": "m",
+   "compare": "agree",
+   "ours": {
+    "value": 1.89,
+    "lo": 1.89,
+    "hi": 2.56,
+    "source": "A FF NP2–NP1"
+   },
+   "published": [
+    {
+     "cite": "grapenthin2026",
+     "label": "Grapenthin 2026",
+     "value": 2.1,
+     "lo": null,
+     "hi": null,
+     "page": 16,
+     "quote": "with a maximum slip of 2.1 m and dominant slip released between 22-38 km depth",
+     "access": "package",
+     "peer_reviewed": true
+    },
+    {
+     "cite": "usgs_ffm2020",
+     "label": "USGS (product)",
+     "value": 3.4,
+     "lo": null,
+     "hi": null,
+     "page": null,
+     "access": "product",
+     "quote": null,
+     "note": "agency product as stated on the page (B2 studies row); not re-extracted"
+    }
+   ]
+  },
+  {
+   "key": "length",
+   "quantity": "Rupture length (ours: L80)",
+   "unit": "km",
+   "compare": "agree",
+   "ours": {
+    "value": 91.0,
+    "lo": 87.0,
+    "hi": 91.0,
+    "source": "A FF NP2–NP1",
+    "peak_slip_along_km": -26.3
+   },
+   "published": [
+    {
+     "cite": "grapenthin2026",
+     "label": "Grapenthin 2026",
+     "value": 90,
+     "lo": null,
+     "hi": null,
+     "page": 5,
+     "quote": "the bulk of the rupture was released on a ~90 km long fault segment between 10 and 50 km depth",
+     "access": "package",
+     "peer_reviewed": true
+    },
+    {
+     "cite": "jiang2022",
+     "label": "Jiang 2022 (preprint, uniform rectangle)",
+     "value": 66,
+     "lo": null,
+     "hi": null,
+     "page": 18,
+     "quote": "rectangular dislocation source (length=66 km, width=28 km, top depth=19 km, bottom depth=39 km, dip=45◦ , strike=358◦ , strike slip=2 m)",
+     "access": "fulltext",
+     "peer_reviewed": false
+    }
+   ]
+  },
+  {
+   "key": "duration",
+   "quantity": "Duration of main release",
+   "unit": "s",
+   "compare": "agree",
+   "ours": {
+    "value": 38.8,
+    "lo": 38.8,
+    "hi": 53.9,
+    "source": "B1 FF+BP joint"
+   },
+   "published": [
+    {
+     "cite": "bai2023",
+     "label": "Bai 2023 (≤ 40 s)",
+     "value": 40,
+     "lo": null,
+     "hi": null,
+     "page": 2,
+     "quote": "The rupture of the two-faults completes within 40 s, at typical 2–3 km/s rupture speed.",
+     "access": "fulltext",
+     "peer_reviewed": true
+    },
+    {
+     "cite": "santellanes2025",
+     "label": "Santellanes 2025 (K3)",
+     "value": 40,
+     "lo": null,
+     "hi": null,
+     "page": 7,
+     "quote": "The resulting model prefers slip equivalent to an Mw 7.6 rupture occurring on the strike-slip geometry with a rupture duration of ∼40 s",
+     "access": "fulltext",
+     "peer_reviewed": true
+    }
+   ]
+  },
+  {
+   "key": "pulse_time",
+   "quantity": "Main moment pulse time",
+   "unit": "s",
+   "compare": "agree",
+   "ours": {
+    "value": 23.8,
+    "lo": 23.8,
+    "hi": 24.4,
+    "source": "A FF NP2–NP1 peak rate"
+   },
+   "published": [
+    {
+     "cite": "grapenthin2026",
+     "label": "Grapenthin 2026 (pulse 17–25 s)",
+     "value": 21,
+     "lo": 17,
+     "hi": 25,
+     "page": 6,
+     "quote": "The moment was released in one narrow pulse from about 17-25 s after the origin time",
+     "access": "package",
+     "peer_reviewed": true
+    },
+    {
+     "cite": "usgs_ffm2020",
+     "label": "USGS (product, ~20 s)",
+     "value": 20,
+     "lo": null,
+     "hi": null,
+     "page": null,
+     "access": "product",
+     "quote": null,
+     "note": "agency product as stated on the page (B2 studies row); not re-extracted"
+    }
+   ]
+  },
+  {
+   "key": "rupture_speed",
+   "quantity": "Rupture speed",
+   "unit": "km/s",
+   "compare": "na",
+   "ours": {
+    "value": null,
+    "lo": null,
+    "hi": null,
+    "source": "not measured (FF vmax 3.125 km/s is a prior)"
+   },
+   "published": [
+    {
+     "cite": "grapenthin2026",
+     "label": "Grapenthin 2026 (initial)",
+     "value": 1.25,
+     "lo": 1.0,
+     "hi": 1.5,
+     "page": 6,
+     "quote": "propagated south, initially slowly between 1-1.5 km/s at the hypocenter and eventually speeding up to 2.0-2.5 km/s",
+     "access": "package",
+     "peer_reviewed": true
+    },
+    {
+     "cite": "grapenthin2026",
+     "label": "Grapenthin 2026 (later)",
+     "value": 2.25,
+     "lo": 2.0,
+     "hi": 2.5,
+     "page": 6,
+     "quote": "propagated south, initially slowly between 1-1.5 km/s at the hypocenter and eventually speeding up to 2.0-2.5 km/s",
+     "access": "package",
+     "peer_reviewed": true
+    },
+    {
+     "cite": "bai2023",
+     "label": "Bai 2023",
+     "value": 2.5,
+     "lo": 2.0,
+     "hi": 3.0,
+     "page": 2,
+     "quote": "The rupture of the two-faults completes within 40 s, at typical 2–3 km/s rupture speed.",
+     "access": "fulltext",
+     "peer_reviewed": true
+    }
+   ]
+  },
+  {
+   "key": "slow_slip",
+   "quantity": "Delayed slow thrust slip (tsunami source)",
+   "unit": "N m",
+   "compare": "na",
+   "ours": {
+    "value": null,
+    "lo": null,
+    "hi": null,
+    "source": "outside the body-wave FF window"
+   },
+   "published": [
+    {
+     "cite": "grapenthin2026",
+     "label": "Grapenthin 2026 (megathrust, ~480 s delay)",
+     "value": 3.8e+20,
+     "lo": null,
+     "hi": null,
+     "page": 15,
+     "quote": "The seismic moment released by such a slip scenario is about 3.8×10^20 Nm, equivalent to Mw7.6.",
+     "access": "package",
+     "peer_reviewed": true
+    },
+    {
+     "cite": "bai2023",
+     "label": "Bai 2023 (F3, > 5 min)",
+     "value": 1.8e+20,
+     "lo": null,
+     "hi": null,
+     "page": 7,
+     "quote": "with a seismic moment of 1.8 × 1020 Nm on a third fault dipping 30° westward with strike of 190°",
+     "access": "fulltext",
+     "peer_reviewed": true
+    }
+   ]
+  }
+ ]
+}

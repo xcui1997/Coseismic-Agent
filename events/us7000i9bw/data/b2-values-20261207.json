@@ -1,0 +1,256 @@
+{
+ "schema": "b2_values.v1",
+ "event_id": "us7000i9bw",
+ "generated": "2026-12-14",
+ "no_new_inversion": true,
+ "source_files": [
+  "public/data/fm-v05-mechanism.json",
+  "public/data/b1-results-20261207.json",
+  "public/data/b1-joint-20261207.json",
+  "handoff/b_lit_redo_20261214/events/17_us7000i9bw/lit.json"
+ ],
+ "note": "Published values: full text page-anchored (p.N = PDF page) unless labelled abstract only / agency product. Mendoza 2026 fixes the GCMT geometry 303/12/102 and a 2.7 km/s rupture speed (not inferred).",
+ "R1_pct_v05": 0.69,
+ "counts": {
+  "agree": 4,
+  "partial": 4,
+  "differ": 0,
+  "na": 2
+ },
+ "M0_ours_Nm": 1.9610055647626068e+20,
+ "rows": [
+  {
+   "key": "Mw",
+   "quantity": "Mw",
+   "unit": "",
+   "compare": "agree",
+   "ours": {
+    "value": 7.46,
+    "source": "A v0.5 FM"
+   },
+   "published": [
+    {
+     "cite": "singh2023",
+     "label": "Singh 2023, SSN W-phase (p.5)",
+     "value": 7.56
+    },
+    {
+     "cite": "singh2023",
+     "label": "Singh 2023, USGS W-phase (p.5)",
+     "value": 7.55
+    },
+    {
+     "cite": "mendoza2026",
+     "label": "Mendoza 2026, P-wave FF (p.9)",
+     "value": 7.5
+    }
+   ]
+  },
+  {
+   "key": "dip",
+   "quantity": "Dip of the shallow NNE-dipping plane",
+   "unit": "°",
+   "compare": "partial",
+   "ours": {
+    "value": 36,
+    "source": "A v0.5 FM NP2"
+   },
+   "published": [
+    {
+     "cite": "singh2023",
+     "label": "Singh 2023, SSN W-phase (p.5)",
+     "value": 18
+    },
+    {
+     "cite": "singh2023",
+     "label": "Singh 2023, rapid FF (p.7)",
+     "value": 18
+    }
+   ]
+  },
+  {
+   "key": "centroid_depth",
+   "quantity": "Centroid depth (W-phase)",
+   "unit": "km",
+   "compare": "agree",
+   "ours": {
+    "value": 12.0,
+    "source": "A v0.5 FM"
+   },
+   "published": [
+    {
+     "cite": "singh2023",
+     "label": "Singh 2023, SSN W-phase (p.5)",
+     "value": 15.5
+    },
+    {
+     "cite": "singh2023",
+     "label": "Singh 2023, USGS W-phase (p.5)",
+     "value": 23.5
+    }
+   ]
+  },
+  {
+   "key": "slip_depth",
+   "quantity": "Slip depth (ours: FF moment centroid)",
+   "unit": "km",
+   "compare": "agree",
+   "ours": {
+    "value": 25.2,
+    "lo": 23.7,
+    "hi": 26.7,
+    "source": "A FF, both planes"
+   },
+   "published": [
+    {
+     "cite": "liu2023",
+     "label": "Liu 2023 (abstract only)",
+     "value": 20,
+     "lo": 10,
+     "hi": 30
+    }
+   ]
+  },
+  {
+   "key": "peak_slip",
+   "quantity": "Peak slip",
+   "unit": "m",
+   "compare": "partial",
+   "ours": {
+    "value": 2.39,
+    "lo": 2.39,
+    "hi": 3.22,
+    "source": "A FF, NP2–NP1"
+   },
+   "published": [
+    {
+     "cite": "mendoza2026",
+     "label": "Mendoza 2026 (p.8)",
+     "value": 3.9
+    },
+    {
+     "cite": "singh2023",
+     "label": "Singh 2023, rapid FF (p.8)",
+     "value": 1.3
+    },
+    {
+     "cite": "singh2023",
+     "label": "Singh 2023, quoting USGS FFM (p.9)",
+     "value": 3.2
+    },
+    {
+     "cite": "liu2023",
+     "label": "Liu 2023 (abstract only)",
+     "value": 2.9
+    }
+   ]
+  },
+  {
+   "key": "length",
+   "quantity": "Rupture length (ours: L80)",
+   "unit": "km",
+   "compare": "partial",
+   "ours": {
+    "value": 87.0,
+    "lo": 65.0,
+    "hi": 87.0,
+    "source": "A FF, NP1–NP2"
+   },
+   "published": [
+    {
+     "cite": "singh2023",
+     "label": "Singh 2023, USGS FFM D>0.15Dmax (p.18)",
+     "value": 90
+    },
+    {
+     "cite": "liu2023",
+     "label": "Liu 2023 (abstract only)",
+     "value": 80
+    }
+   ]
+  },
+  {
+   "key": "direction",
+   "quantity": "Rupture direction",
+   "unit": "",
+   "compare": "partial",
+   "ours": {
+    "value": null,
+    "text": "no BP direction (W79); FF NP2 peak slip 22 km WNW"
+   },
+   "published": [
+    {
+     "cite": "singh2023",
+     "label": "Singh 2023 (p.18)",
+     "value": null,
+     "text": "unilateral NW"
+    },
+    {
+     "cite": "mendoza2026",
+     "label": "Mendoza 2026 (p.9)",
+     "value": null,
+     "text": "second source ~30 km NW"
+    }
+   ]
+  },
+  {
+   "key": "duration",
+   "quantity": "Duration of main release",
+   "unit": "s",
+   "compare": "agree",
+   "ours": {
+    "value": 29.9,
+    "lo": 29.9,
+    "hi": 64.9,
+    "source": "B1 BP+FF joint"
+   },
+   "published": [
+    {
+     "cite": "singh2023",
+     "label": "Singh 2023, USGS MRF T (p.10)",
+     "value": 32
+    },
+    {
+     "cite": "mendoza2026",
+     "label": "Mendoza 2026 (p.9)",
+     "value": 30
+    }
+   ]
+  },
+  {
+   "key": "rupture_speed",
+   "quantity": "Rupture speed",
+   "unit": "km/s",
+   "compare": "na",
+   "ours": {
+    "value": null,
+    "text": "not measured (FF max 3.125 km/s is a bound)"
+   },
+   "published": [
+    {
+     "cite": "usgs_products",
+     "label": "USGS FFM (agency product)",
+     "value": 2.26
+    }
+   ]
+  },
+  {
+   "key": "hf",
+   "quantity": "High-frequency radiation",
+   "unit": "",
+   "compare": "na",
+   "ours": {
+    "value": null,
+    "text": "NA BP PSF borderline; pre-T_main centroid 17 km at 338°"
+   },
+   "published": [
+    {
+     "cite": "miao2025",
+     "label": "Miao 2025 (abstract only)",
+     "value": null,
+     "text": "DAS sub-events ~2, 10, 11.5 s"
+    }
+   ]
+  }
+ ]
+}

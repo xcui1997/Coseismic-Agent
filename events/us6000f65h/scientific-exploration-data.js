@@ -110,8 +110,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2022-01",
       "url": "https://doi.org/10.1029/2021GL096373",
       "summary": {
-        "en": "Teleseismic back-projection + multi-segment finite fault: E1 (0–10 s) blind thrust, E–W strike, dip ~63° N, > 1.3 m slip over ~40 × 30 km, 35 % of the moment, 12→25 km depth, apparent 1–2 km/s; E2 (12–25 s) vertical strike-slip starting ~60 km west, strike ~223°, 32 % of the moment, 4–5 km/s; total Mw 7.3; back-projection runs ~90 km west (full text read).",
-        "zh": "远场反投影 + 多段有限断层：E1（0–10 s）为东西走向、北倾约 63° 的隐伏逆冲，约 40 × 30 km 内滑动 > 1.3 m，占 35% 地震矩，深度 12→25 km，视速度 1–2 km/s；E2（12–25 s）为始于以西约 60 km 的直立走滑，走向约 223°，占 32%，速度 4–5 km/s；总 Mw 7.3；反投影向西约 90 km（已读全文）。"
+        "en": "Teleseismic back-projection + multi-segment finite fault: E1 (0–10 s) blind thrust, E–W strike, dip ~63° N, > 1.3 m slip over ~40 × 30 km, 35 % of the moment, 12→25 km depth, apparent 1–2 km/s; E2 (12–25 s) vertical strike-slip starting ~60 km west, strike ~223°, 32 % of the moment, 4–5 km/s; total Mw 7.3; back-projection runs ~90 km west (EarthArXiv preprint version read in full, tier-1 package; the typeset GRL version was not retrieved). Note: the preprint prints M0 1.3 × 10^22 N m, inconsistent with its Mw 7.3.",
+        "zh": "远场反投影 + 多段有限断层：E1（0–10 s）为东西走向、北倾约 63° 的隐伏逆冲，约 40 × 30 km 内滑动 > 1.3 m，占 35% 地震矩，深度 12→25 km，视速度 1–2 km/s；E2（12–25 s）为始于以西约 60 km 的直立走滑，走向约 223°，占 32%，速度 4–5 km/s；总 Mw 7.3；反投影向西约 90 km（已全文阅读 EarthArXiv 预印本版本，一级包；未获取 GRL 排版版）。注：预印本印出 M0 1.3 × 10^22 N m，与其 Mw 7.3 不符。"
       }
     },
     {
@@ -123,8 +123,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2022-03-10",
       "url": "https://doi.org/10.1126/science.abn1045",
       "summary": {
-        "en": "15 Raspberry Shake citizen stations; 633 relocated aftershocks in two clusters matching two slip areas; regional inversion 265/60/51, Mw 7.25, centroid ~6 km; kinematic model 90 × 30 km, Mw 7.24, rupturing westward; back-projection average 2.95 km/s; long-period two-source solution 273/48/52 then 254/59/−14; surface rupture only on the Ravine du Sud fault; no GNSS used (abstract + supplementary text read).",
-        "zh": "15 台 Raspberry Shake 公民台站；633 个重定位余震分为两簇，对应两个滑动区；区域反演 265/60/51、Mw 7.25、质心约 6 km；运动学模型 90 × 30 km、Mw 7.24、向西破裂；反投影平均速度 2.95 km/s；长周期双源 273/48/52 后接 254/59/−14；仅 Ravine du Sud 断层有地表破裂；未用 GNSS（已读摘要与补充材料）。"
+        "en": "15 Raspberry Shake citizen stations; 633 relocated aftershocks in two clusters matching two slip areas; regional inversion 265/60/51, Mw 7.25, centroid ~6 km; kinematic model 90 × 30 km, Mw 7.24, rupturing westward; back-projection average 2.95 km/s; long-period two-source solution 273/48/52 then 254/59/−14; surface rupture only on the Ravine du Sud fault; no GNSS used (HAL submitted manuscript + supplement read in full). The 90 × 30 km is the model domain; the rupture is 50–60 km westward at 2.8 km/s, ~20 s (p.6).",
+        "zh": "15 台 Raspberry Shake 公民台站；633 个重定位余震分为两簇，对应两个滑动区；区域反演 265/60/51、Mw 7.25、质心约 6 km；运动学模型 90 × 30 km、Mw 7.24、向西破裂；反投影平均速度 2.95 km/s；长周期双源 273/48/52 后接 254/59/−14；仅 Ravine du Sud 断层有地表破裂；未用 GNSS（已全文阅读 HAL 投稿稿及补充材料）。90 × 30 km 为模型范围；破裂为向西 50–60 km、2.8 km/s、约 20 秒（第 6 页）。"
       }
     },
     {
@@ -136,8 +136,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2022-06-07",
       "url": "https://doi.org/10.1029/2022GL098573",
       "summary": {
-        "en": "InSAR + pixel offsets: two sub-events either side of the Pic Macaya restraining bend, ~2.7 m peak reverse slip east of the bend and ~1.2 m left-lateral slip west of it; shallow afterslip in the first 4 days reached the surface (abstract read).",
-        "zh": "InSAR + 像素偏移：Pic Macaya 约束弯曲两侧两个子事件，弯曲以东逆冲滑动峰值约 2.7 m，以西左旋约 1.2 m；前 4 天浅部余滑达地表（已读摘要）。"
+        "en": "InSAR + pixel offsets: two sub-events either side of the Pic Macaya restraining bend, ~2.7 m peak reverse slip east of the bend and ~1.2 m left-lateral slip west of it; shallow afterslip in the first 4 days reached the surface (abstract only; full text HTTP 403).",
+        "zh": "InSAR + 像素偏移：Pic Macaya 约束弯曲两侧两个子事件，弯曲以东逆冲滑动峰值约 2.7 m，以西左旋约 1.2 m；前 4 天浅部余滑达地表（仅摘要；全文 HTTP 403）。"
       }
     },
     {
@@ -162,8 +162,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2022-10-28",
       "url": "https://doi.org/10.1785/0120220109",
       "summary": {
-        "en": "Sentinel-1/ALOS-2 InSAR and phase gradients: secondary faults up to 12 km from the EPGF moved during and after the event; ~2 cm shallow postseismic slip migrated along a ~40 km unruptured EPGF section east of the rupture over ~2 weeks; the rupture began mid-segment and ran ~80 km west (full text read).",
-        "zh": "Sentinel-1/ALOS-2 InSAR 与相位梯度：距 EPGF 12 km 内的次级断层在震时和震后活动；约 2 cm 浅部震后滑动在破裂以东约 40 km 未破裂段迁移约 2 周；破裂始于段中部并向西约 80 km（已读全文）。"
+        "en": "Sentinel-1/ALOS-2 InSAR and phase gradients: secondary faults up to 12 km from the EPGF moved during and after the event; ~2 cm shallow postseismic slip migrated along a ~40 km unruptured EPGF section east of the rupture over ~2 weeks; the rupture began mid-segment and ran west (abstract only; closed access — the earlier \"~80 km\" is not in the abstract and is withdrawn).",
+        "zh": "Sentinel-1/ALOS-2 InSAR 与相位梯度：距 EPGF 12 km 内的次级断层在震时和震后活动；约 2 cm 浅部震后滑动在破裂以东约 40 km 未破裂段迁移约 2 周；破裂始于段中部并向西（仅摘要；非开放获取——先前的“约 80 km”不在摘要中，已撤回）。"
       }
     },
     {
@@ -201,8 +201,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2023-03-23",
       "url": "https://doi.org/10.3390/rs15071730",
       "summary": {
-        "en": "Joint teleseismic + InSAR kinematic inversion on three segments (dips 62/76/76°): reverse-dominated segment 1, strike-slip segments 2–3, peak slip 3.0 m, surface rupture on segment 2, unilateral rupture with centroid speed 5.5 km/s through the step-over (abstract read).",
-        "zh": "远场 + InSAR 三段运动学联合反演（倾角 62/76/76°）：第 1 段以逆冲为主，第 2–3 段为走滑，峰值滑动 3.0 m，第 2 段破裂达地表，单侧破裂、质心速度 5.5 km/s 穿过阶区（已读摘要）。"
+        "en": "Joint teleseismic + InSAR kinematic inversion on three segments (dips 62/76/76°): reverse-dominated segment 1, strike-slip segments 2–3, peak slip 3.0 m, surface rupture on segment 2, unilateral rupture with centroid speed 5.5 km/s through the step-over (full text read): Mw 7.2 (7.93 × 10^19 N m), 65 × 25 km slip area, 30 s; 5.5 km/s is a centroid speed at the step-over (p.7–8).",
+        "zh": "远场 + InSAR 三段运动学联合反演（倾角 62/76/76°）：第 1 段以逆冲为主，第 2–3 段为走滑，峰值滑动 3.0 m，第 2 段破裂达地表，单侧破裂、质心速度 5.5 km/s 穿过阶区（已读全文）：Mw 7.2（7.93 × 10^19 N m），滑动区 65 × 25 km，30 秒；5.5 km/s 为阶区处的质心速度（第 7–8 页）。"
       }
     },
     {
@@ -214,8 +214,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2022-10-18",
       "url": "https://doi.org/10.5194/nhess-22-3361-2022",
       "summary": {
-        "en": "7,091 landslides covering > 80 km² (2010: ~25 km²); the larger area reflects magnitude, an inland rupture and climatic preconditioning (abstract read).",
-        "zh": "7,091 处滑坡、面积 > 80 km²（2010 年约 25 km²）；面积更大与震级、内陆破裂位置和气候预处理有关（已读摘要）。"
+        "en": "7,091 landslides covering > 80 km² (2010: ~25 km²); the larger area reflects magnitude, an inland rupture and climatic preconditioning (full text read at claim level; ground-effects study).",
+        "zh": "7,091 处滑坡、面积 > 80 km²（2010 年约 25 km²）；面积更大与震级、内陆破裂位置和气候预处理有关（已读全文，仅取结论；地表效应研究）。"
       }
     },
     {
@@ -253,8 +253,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2025-09-16",
       "url": "https://doi.org/10.1029/2025GL114939",
       "summary": {
-        "en": "Hanging-wall secondary faults kept slipping for weeks, some against the long-term stress; modelled as very weak frictional faults driven by coseismic stress changes (abstract read).",
-        "zh": "上盘次级断层持续滑动数周，部分与长期应力方向相反；模拟为受同震应力驱动、强度很低的摩擦断层（已读摘要）。"
+        "en": "Hanging-wall secondary faults kept slipping for weeks, some against the long-term stress; modelled as very weak frictional faults driven by coseismic stress changes (abstract only; full text HTTP 403).",
+        "zh": "上盘次级断层持续滑动数周，部分与长期应力方向相反；模拟为受同震应力驱动、强度很低的摩擦断层（仅摘要；全文 HTTP 403）。"
       }
     },
     {
@@ -266,8 +266,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2025-10",
       "url": "https://doi.org/10.1029/2024JB030932",
       "summary": {
-        "en": "Dynamic rupture models with 17 segments (north-dipping thrust + near-vertical Ravine du Sud fault): along-strike frictional-strength changes and lateral stress changes are needed to reproduce InSAR, rake and the multi-peak source time function (abstract read).",
-        "zh": "17 段动力学破裂模型（北倾逆冲 + 近直立 Ravine du Sud 断层）：需沿走向摩擦强度变化与横向应力变化，才能重现 InSAR、滑动角与多峰震源时间函数（已读摘要）。"
+        "en": "Dynamic rupture models with 17 segments (north-dipping thrust + near-vertical Ravine du Sud fault): along-strike frictional-strength changes and lateral stress changes are needed to reproduce InSAR, rake and the multi-peak source time function (EarthArXiv accepted-manuscript version read in full; preferred Model 5 reproduces the ~10 s STF trough).",
+        "zh": "17 段动力学破裂模型（北倾逆冲 + 近直立 Ravine du Sud 断层）：需沿走向摩擦强度变化与横向应力变化，才能重现 InSAR、滑动角与多峰震源时间函数（已全文阅读 EarthArXiv 接收稿版本；首选模型 5 重现约 10 秒的 STF 低谷）。"
       }
     },
     {
@@ -279,8 +279,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2025-11-16",
       "url": "https://doi.org/10.1016/j.tecto.2025.230982",
       "summary": {
-        "en": "5,341 relocated events and 73 focal mechanisms; off-rupture clusters near Anse-à-Veau/Miragoâne (probably on the south-dipping Jérémie–Malpasse system) and a fluid-driven-looking offshore Jérémie swarm (abstract read).",
-        "zh": "5,341 个重定位事件与 73 个震源机制；破裂外有 Anse-à-Veau/Miragoâne 丛集（可能位于南倾 Jérémie–Malpasse 系统）与疑似流体驱动的 Jérémie 海域震群（已读摘要）。"
+        "en": "5,341 relocated events and 73 focal mechanisms; off-rupture clusters near Anse-à-Veau/Miragoâne (probably on the south-dipping Jérémie–Malpasse system) and a fluid-driven-looking offshore Jérémie swarm (full text read; aftershock study, no mainshock source values).",
+        "zh": "5,341 个重定位事件与 73 个震源机制；破裂外有 Anse-à-Veau/Miragoâne 丛集（可能位于南倾 Jérémie–Malpasse 系统）与疑似流体驱动的 Jérémie 海域震群（已读全文；余震研究，无主震震源参数）。"
       }
     },
     {
@@ -292,8 +292,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2026-07-02",
       "url": "https://doi.org/10.1785/0220250412",
       "summary": {
-        "en": "Denoising + template matching triples the 2-year catalogue; a NE-dipping eastern cluster coincides with the hypocentre and the first reverse phase, western aftershocks match the strike-slip phase (abstract read).",
-        "zh": "去噪 + 模板匹配使两年目录事件数增至约 3 倍；东段北东倾丛集与震源及首个逆冲阶段一致，西段余震对应走滑阶段（已读摘要）。"
+        "en": "Denoising + template matching triples the 2-year catalogue; a NE-dipping eastern cluster coincides with the hypocentre and the first reverse phase, western aftershocks match the strike-slip phase (full text read at claim level; catalogue study).",
+        "zh": "去噪 + 模板匹配使两年目录事件数增至约 3 倍；东段北东倾丛集与震源及首个逆冲阶段一致，西段余震对应走滑阶段（已读全文，仅取结论；目录研究）。"
       }
     },
     {
@@ -305,8 +305,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2026-09",
       "url": "https://doi.org/10.1029/2026JB034613",
       "summary": {
-        "en": "Joint GNSS + InSAR kinematic model with internal block deformation: localised EPGF strain with along-strike geometry changes; compression in the Gulf of Gonâve (abstract read; no rates in the abstract).",
-        "zh": "GNSS + InSAR 联合运动学模型（允许块体内部变形）：EPGF 应变集中，几何沿走向变化；Gonâve 湾受挤压（已读摘要；摘要无速率数值）。"
+        "en": "Joint GNSS + InSAR kinematic model with internal block deformation: localised EPGF strain with along-strike geometry changes; compression in the Gulf of Gonâve (abstract only, full text HTTP 403; no rates in the abstract).",
+        "zh": "GNSS + InSAR 联合运动学模型（允许块体内部变形）：EPGF 应变集中，几何沿走向变化；Gonâve 湾受挤压（仅摘要，全文 HTTP 403；摘要无速率数值）。"
       }
     }
   ],

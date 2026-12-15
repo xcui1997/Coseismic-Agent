@@ -1,0 +1,175 @@
+{
+ "schema": "b2_values.v1",
+ "event_id": "us7000lff4",
+ "generated": "2026-12-14",
+ "no_new_inversion": true,
+ "source_files": [
+  "public/data/wphase-v06-mechanism.json",
+  "public/data/ff-rerun-v06-b1-metrics.json",
+  "public/data/b1-joint-20261207.json",
+  "<project>/handoff/b_lit_redo_20261214/events/20_us7000lff4/lit.json"
+ ],
+ "published_basis": "lit.json page-anchored values; USGS/GCMT/PHIVOLCS values are agency product / abstract-page level",
+ "rows": [
+  {
+   "key": "Mw",
+   "quantity": "Mw",
+   "unit": "",
+   "compare": "partial",
+   "ours": {
+    "value": 7.65,
+    "source": "A v0.6 FM"
+   },
+   "published": [
+    {
+     "cite": "usgs2023_us7000lff4",
+     "label": "USGS Mww (product)",
+     "value": 7.6
+    },
+    {
+     "cite": "usgs2023_us7000lff4",
+     "label": "USGS FFM (product)",
+     "value": 7.59
+    },
+    {
+     "cite": "phivolcs2025_ofr2501",
+     "label": "PHIVOLCS (abstract page)",
+     "value": 7.4
+    },
+    {
+     "cite": "varela2024",
+     "label": "Varela 2024 (p.1, catalogue)",
+     "value": 7.4,
+     "page": 1
+    }
+   ]
+  },
+  {
+   "key": "dip",
+   "quantity": "Dip of the west-dipping plane",
+   "unit": "°",
+   "compare": "partial",
+   "ours": {
+    "value": 18.6,
+    "source": "A v0.6 FM NP2 (unresolved)"
+   },
+   "published": [
+    {
+     "cite": "usgs2023_us7000lff4",
+     "label": "USGS FFM (product)",
+     "value": 17
+    },
+    {
+     "cite": "gcmt_202312021437A",
+     "label": "GCMT (product)",
+     "value": 22
+    }
+   ]
+  },
+  {
+   "key": "depth",
+   "quantity": "Depth (ours: moment centroid)",
+   "unit": "km",
+   "compare": "agree",
+   "ours": {
+    "value": 36.5,
+    "lo": 36.5,
+    "hi": 36.6,
+    "source": "A v0.6 FF"
+   },
+   "published": [
+    {
+     "cite": "gcmt_202312021437A",
+     "label": "GCMT centroid (product)",
+     "value": 30
+    },
+    {
+     "cite": "phivolcs2025_ofr2501",
+     "label": "PHIVOLCS slip depth (abstract page)",
+     "value": 28,
+     "lo": 16,
+     "hi": 40
+    }
+   ]
+  },
+  {
+   "key": "peak_slip",
+   "quantity": "Peak slip",
+   "unit": "m",
+   "compare": "partial",
+   "ours": {
+    "value": 2.31,
+    "lo": 2.31,
+    "hi": 2.76,
+    "source": "A v0.6 FF NP1–NP2"
+   },
+   "published": [
+    {
+     "cite": "usgs2023_us7000lff4",
+     "label": "USGS FFM (product)",
+     "value": 1.76
+    },
+    {
+     "cite": "phivolcs2025_ofr2501",
+     "label": "PHIVOLCS (abstract page)",
+     "value": 1.81
+    }
+   ]
+  },
+  {
+   "key": "extent",
+   "quantity": "Extent",
+   "unit": "km",
+   "compare": "na",
+   "ours": {
+    "value": 75.0,
+    "lo": 75.0,
+    "hi": 85.0,
+    "source": "A v0.6 FF L80"
+   },
+   "published": [
+    {
+     "cite": "steintoda2023",
+     "label": "mainshock + 2 aftershocks patch (p.1)",
+     "value": null
+    }
+   ]
+  },
+  {
+   "key": "duration",
+   "quantity": "Duration",
+   "unit": "s",
+   "compare": "agree",
+   "ours": {
+    "value": 25.7,
+    "lo": 25.7,
+    "hi": 57.0,
+    "source": "B1 joint (earlier FF)"
+   },
+   "published": [
+    {
+     "cite": "gcmt_202312021437A",
+     "label": "GCMT 2 × half duration (product)",
+     "value": 30.4
+    }
+   ]
+  },
+  {
+   "key": "uplift",
+   "quantity": "Coastal vertical deformation",
+   "unit": "cm",
+   "compare": "na",
+   "ours": {
+    "value": null,
+    "text": "not computed at Hinatuan"
+   },
+   "published": [
+    {
+     "cite": "varela2024",
+     "label": "Varela 2024 uplift 0–5, max 7.2 (pp.4–5)",
+     "value": null
+    }
+   ]
+  }
+ ]
+}

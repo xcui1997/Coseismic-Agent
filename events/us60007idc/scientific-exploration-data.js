@@ -97,8 +97,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2025-08-31",
       "url": "https://doi.org/10.26443/seismica.v4i2.1629",
       "summary": {
-        "en": "Abstract and full supplement read (main PDF not retrievable). Subshear for 20–30 s over 40–50 km, then supershear for ~40 s over ~200 km to the western end; unsegmented linear fault, shallow interseismic locking, low near-field acceleration and few aftershocks. Supplement: GPS offsets (largest LCSB E −153 mm), joint kinematic inversion average speed 2.9–3.1 km/s, M0 4.78e20 N m.",
-        "zh": "已读摘要与完整补充材料（主文 PDF 未能获取）。前 20–30 s、40–50 km 为亚剪切，随后约 40 s、约 200 km 为超剪切直至西端；断层线状、不分段，震间闭锁浅，近场加速度低、余震少。补充材料：GPS 位移（最大 LCSB 东向 −153 mm），联合运动学反演平均速度 2.9–3.1 km/s，M0 4.78e20 N m。"
+        "en": "Full text read (HAL copy of the Seismica article, 2026-12-14). Joint teleseismic, regional broadband/strong-motion and GPS kinematic inversion on a 405 × 32 km plane (N78°, dip 89° S), hypocentre 30 km W of USGS at 12 km; main slip 100–110 km W, 0–20 km deep, max ~4 m; secondary patch 180–230 km; STF 0–30 s, gap 35–55 s, surge 55–80 s. SEBP (AK, EU): ~3 km/s for 20–30 s over 40–50 km, then > 4 km/s for ~40 s over ~200 km. Supplement not re-read in this redo.",
+        "zh": "已读全文（Seismica 文章的 HAL 副本，2026-12-14）。远震、区域宽频/强震与 GPS 联合运动学反演，断层 405 × 32 km（N78°，南倾 89°），震源较 USGS 西移 30 km、深 12 km；主滑动区向西 100–110 km、深 0–20 km、最大约 4 m；180–230 km 处有次级滑动区；震源时间函数 0–30 秒、35–55 秒间断、55–80 秒再释放。SEBP（AK、EU）：前 20–30 秒、40–50 km 约 3 km/s，随后约 40 秒、约 200 km > 4 km/s。本次未重读补充材料。"
       }
     },
     {
@@ -110,8 +110,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2021-05-10",
       "url": "https://doi.org/10.6038/cjg2021O0214",
       "summary": {
-        "en": "Abstract read (paper in Chinese). Alaska/USArray P back-projection: unilateral westward rupture ~250 km over ~98 s (average ~2.55 km/s), instantaneous speed ~6 km/s at 53–62 s; rupture stopped near the Mid-Cayman ridge.",
-        "zh": "已读摘要（中文论文）。阿拉斯加/USArray P 波反投影：向西单侧破裂约 250 km、约 98 s（平均约 2.55 km/s），53–62 s 瞬时速度约 6 km/s；破裂止于中开曼洋脊附近。"
+        "en": "Abstract only (closed; Chinese abstract read). Alaska-array P back-projection (0.2–1.0 and 0.5–2.0 Hz): unilateral westward ~250 km over ~98 s (average ~2.55 km/s), ~6 km/s at 53–62 s; HF peaks at 5–15, 21–30 and 66–79 s; stopped near the mid-ocean ridge.",
+        "zh": "仅摘要（未开放；已读中文摘要）。阿拉斯加台网 P 波反投影（0.2–1.0 与 0.5–2.0 Hz）：向西单侧约 250 km、约 98 秒（平均约 2.55 km/s），53–62 秒约 6 km/s；高频能量峰在 5–15、21–30、66–79 秒；止于洋中脊附近。"
       }
     },
     {
@@ -123,8 +123,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2022-10-31",
       "url": "https://doi.org/10.1038/s41561-022-01055-5",
       "summary": {
-        "en": "Abstract read. Back-projection and Rayleigh Mach-wave survey of Mw ≥ 6.7 strike-slip events 2000–2020: at least 14% supershear, oceanic as frequent as continental. Whether the 2020 Caribbean event is in their list was not checked (event table not read).",
-        "zh": "已读摘要。2000–2020 年 Mw ≥ 6.7 走滑地震的反投影与瑞利马赫波普查：至少 14% 为超剪切，海洋与大陆同样常见。未核实 2020 加勒比地震是否在其列表中（未读事件表）。"
+        "en": "Main text closed (abstract read). SI read via the verified SI-only package: SI Table S5 lists the 2020 Caribbean event as supershear, Vr 4.6–5.6 km/s (Vr/Vs 1.14–1.38, SI p.11); SI Fig. S9 shows a bilateral AK back-projection.",
+        "zh": "正文未开放（已读摘要）。经已验证的仅补充材料包阅读 SI：表 S5 将 2020 加勒比地震列为超剪切，Vr 4.6–5.6 km/s（Vr/Vs 1.14–1.38，SI 第 11 页）；图 S9 为 AK 双侧反投影。"
       }
     },
     {
@@ -149,8 +149,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2022-01-15",
       "url": "https://doi.org/10.1007/s11069-021-05154-1",
       "summary": {
-        "en": "Abstract read. Coseismic seafloor deformation alone underpredicts the George Town gauge; ~2-min-period waves arriving ~11 min after origin imply a source ~150 km away, attributed to a triggered submarine landslide.",
-        "zh": "已读摘要。仅用同震海底形变低估 George Town 验潮记录；约 11 分钟到达、周期约 2 分钟的波指示约 150 km 外的源，被解释为触发的海底滑坡。"
+        "en": "Preprint full text read (Research Square, 2021; the Natural Hazards version of record was not read). COMCOT tsunami model driven by the USGS finite-fault product (no own source model); the 2-min-period George Town wave ~11 min after origin implies a source ~150 km away, attributed to a triggered submarine landslide.",
+        "zh": "已读预印本全文（Research Square，2021；未读 Natural Hazards 正式版）。用 USGS 有限断层产品驱动 COMCOT 海啸模拟（无自有震源模型）；震后约 11 分钟 George Town 周期约 2 分钟的波指示约 150 km 外的源，解释为触发的海底滑坡。"
       }
     },
     {
@@ -162,8 +162,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2026-03-02",
       "url": "https://doi.org/10.3390/jmse14050479",
       "summary": {
-        "en": "Abstract read. A different event (2025-02-08 Swan Islands transform, south of the spreading centre): subshear for ~20 s, then ~5–6 km/s over ~80–100 km; peak slip ~5.6 m, duration ~40 s. Regional comparison only.",
-        "zh": "已读摘要。另一次地震（2025-02-08 Swan Islands 转换断层，扩张中心以南）：约 20 s 亚剪切，随后约 80–100 km 以约 5–6 km/s 传播；峰值滑动约 5.6 m，持续约 40 s。仅作区域对照。"
+        "en": "Full text read. A different event: the 8 Feb 2025 Mw 7.6 Swan Islands transform earthquake (p.1); the 2020 event is only mentioned in the introduction (p.2). BP: subshear ~20 s, then ~5–6 km/s over ~80–100 km; FF peak slip ~5.6 m, ~40 s. Regional comparison only.",
+        "zh": "已读全文。另一次地震：2025-02-08 Swan Islands 转换断层 Mw 7.6（第 1 页）；2020 地震仅在引言提及（第 2 页）。BP：约 20 秒亚剪切，随后约 80–100 km 以约 5–6 km/s 传播；FF 峰值滑动约 5.6 m，约 40 秒。仅作区域对照。"
       }
     }
   ],

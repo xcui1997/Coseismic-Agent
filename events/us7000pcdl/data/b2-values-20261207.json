@@ -1,0 +1,357 @@
+{
+ "schema": "b2_values.v1",
+ "event_id": "us7000pcdl",
+ "generated": "2026-12-14",
+ "no_new_inversion": true,
+ "source_files": [
+  "public/data/wphase-v05-mechanism.json",
+  "public/data/b1-results-20261207.json",
+  "public/data/b1-joint-20261207.json",
+  "<project>/handoff/b_lit_redo_20261214/events/21_us7000pcdl/lit.json"
+ ],
+ "published_rule": "lit.json values with page anchors (zhang2026 tier-1 package; rodriguezperez2026 tier-2 full text); usgs_products and geofon2025 are agency-product text from the page studies table (page=None).",
+ "R1_pct_v05": 1.67,
+ "counts": {
+  "agree": 4,
+  "partial": 6,
+  "differ": 0,
+  "na": 0
+ },
+ "rows": [
+  {
+   "key": "Mw",
+   "quantity": "Mw",
+   "unit": "",
+   "compare": "agree",
+   "ours": {
+    "value": 7.665,
+    "M0_Nm": 3.959233109084802e+20,
+    "source": "A v0.5 W-phase FM"
+   },
+   "published": [
+    {
+     "cite": "rodriguezperez2026",
+     "label": "Rodríguez-Pérez 2026 FF (p.11)",
+     "value": 7.67,
+     "lo": null,
+     "hi": null,
+     "page": 11
+    },
+    {
+     "cite": "rodriguezperez2026",
+     "label": "Rodríguez-Pérez 2026 spectra (p.9)",
+     "value": 7.62,
+     "lo": null,
+     "hi": null,
+     "page": 9
+    },
+    {
+     "cite": "usgs_products",
+     "label": "USGS FFM (agency product)",
+     "value": 7.58,
+     "page": null
+    },
+    {
+     "cite": "geofon2025",
+     "label": "GEOFON (agency product)",
+     "value": 7.5,
+     "page": null
+    }
+   ]
+  },
+  {
+   "key": "strike",
+   "quantity": "Strike of E–W plane",
+   "unit": "°",
+   "compare": "agree",
+   "ours": {
+    "value": 79.6,
+    "source": "A v0.5 FM, E–W plane"
+   },
+   "published": [
+    {
+     "cite": "rodriguezperez2026",
+     "label": "Rodríguez-Pérez 2026 (Fig. 6, p.9)",
+     "value": 79,
+     "lo": null,
+     "hi": null,
+     "page": 9
+    },
+    {
+     "cite": "usgs_products",
+     "label": "USGS Mww (agency product)",
+     "value": 78,
+     "page": null
+    },
+    {
+     "cite": "geofon2025",
+     "label": "GEOFON (agency product)",
+     "value": 76,
+     "page": null
+    }
+   ]
+  },
+  {
+   "key": "dip",
+   "quantity": "Dip of E–W plane",
+   "unit": "°",
+   "compare": "partial",
+   "ours": {
+    "value": 53.7,
+    "source": "A v0.5 FM, E–W plane"
+   },
+   "published": [
+    {
+     "cite": "rodriguezperez2026",
+     "label": "Rodríguez-Pérez 2026 (Fig. 6, p.9)",
+     "value": 85,
+     "lo": null,
+     "hi": null,
+     "page": 9
+    },
+    {
+     "cite": "usgs_products",
+     "label": "USGS Mww (agency product)",
+     "value": 85,
+     "page": null
+    },
+    {
+     "cite": "geofon2025",
+     "label": "GEOFON (agency product)",
+     "value": 89,
+     "page": null
+    }
+   ]
+  },
+  {
+   "key": "depth",
+   "quantity": "Depth (ours: FF moment centroid)",
+   "unit": "km",
+   "compare": "agree",
+   "ours": {
+    "value": 15.3,
+    "lo": 15.1,
+    "hi": 15.6,
+    "wphase_centroid_km": 14.0,
+    "source": "A FF, both planes"
+   },
+   "published": [
+    {
+     "cite": "rodriguezperez2026",
+     "label": "Rodríguez-Pérez 2026 hypocentre (fixed, p.9)",
+     "value": 10,
+     "lo": null,
+     "hi": null,
+     "page": 9
+    },
+    {
+     "cite": "zhang2026",
+     "label": "Zhang 2026 assumed source depth (p.5)",
+     "value": 10,
+     "lo": null,
+     "hi": null,
+     "page": 5
+    },
+    {
+     "cite": "geofon2025",
+     "label": "GEOFON centroid (agency product)",
+     "value": 17,
+     "page": null
+    }
+   ]
+  },
+  {
+   "key": "peak_slip",
+   "quantity": "Peak slip",
+   "unit": "m",
+   "compare": "partial",
+   "ours": {
+    "value": 5.41,
+    "lo": 5.41,
+    "hi": 7.2,
+    "source": "A FF, E–W NP1 (N–S NP2 7.2)"
+   },
+   "published": [
+    {
+     "cite": "zhang2026",
+     "label": "Zhang 2026 (p.5)",
+     "value": 5.6,
+     "lo": null,
+     "hi": null,
+     "page": 5
+    },
+    {
+     "cite": "rodriguezperez2026",
+     "label": "Rodríguez-Pérez 2026 (p.11)",
+     "value": 14.8,
+     "lo": null,
+     "hi": null,
+     "page": 11
+    },
+    {
+     "cite": "usgs_products",
+     "label": "USGS FFM (agency product)",
+     "value": 15.7,
+     "page": null
+    }
+   ]
+  },
+  {
+   "key": "length",
+   "quantity": "Rupture length (ours: L80)",
+   "unit": "km",
+   "compare": "agree",
+   "ours": {
+    "value": 99.0,
+    "lo": 99.0,
+    "hi": 100.0,
+    "source": "A FF L80"
+   },
+   "published": [
+    {
+     "cite": "zhang2026",
+     "label": "Zhang 2026 BP (p.4)",
+     "value": 90,
+     "lo": 80,
+     "hi": 100,
+     "page": 4
+    },
+    {
+     "cite": "zhang2026",
+     "label": "Zhang 2026 FF arrest (p.6)",
+     "value": 120,
+     "lo": null,
+     "hi": null,
+     "page": 6
+    },
+    {
+     "cite": "rodriguezperez2026",
+     "label": "Rodríguez-Pérez 2026 Leff (p.11)",
+     "value": 79.68,
+     "lo": null,
+     "hi": null,
+     "page": 11
+    }
+   ]
+  },
+  {
+   "key": "direction",
+   "quantity": "Direction",
+   "unit": "",
+   "compare": "partial",
+   "ours": {
+    "value": null,
+    "text": "WSW: FF peak slip 23 km at 262°; EU BP to 132 km WSW by 45 s (support only)",
+    "source": "B1 joint"
+   },
+   "published": [
+    {
+     "cite": "zhang2026",
+     "label": "Zhang 2026",
+     "value": null,
+     "text": "unilateral westward",
+     "page": 4
+    },
+    {
+     "cite": "rodriguezperez2026",
+     "label": "Rodríguez-Pérez 2026",
+     "value": null,
+     "text": "bilateral",
+     "page": 14
+    }
+   ]
+  },
+  {
+   "key": "duration",
+   "quantity": "Duration",
+   "unit": "s",
+   "compare": "partial",
+   "ours": {
+    "value": 56.3,
+    "lo": 50.7,
+    "hi": 56.3,
+    "source": "B1 joint (FF T_main; t95)"
+   },
+   "published": [
+    {
+     "cite": "zhang2026",
+     "label": "Zhang 2026 BP (p.4)",
+     "value": 45,
+     "lo": 40,
+     "hi": 50,
+     "page": 4
+    },
+    {
+     "cite": "zhang2026",
+     "label": "Zhang 2026 FF (p.5)",
+     "value": 40,
+     "lo": null,
+     "hi": null,
+     "page": 5
+    },
+    {
+     "cite": "rodriguezperez2026",
+     "label": "Rodríguez-Pérez 2026 MRF (Fig. 6 read, p.9)",
+     "value": 50,
+     "lo": 45,
+     "hi": 50,
+     "page": 9
+    }
+   ]
+  },
+  {
+   "key": "rupture_speed",
+   "quantity": "Rupture speed, later stage (ours: EU BP apparent, support only)",
+   "unit": "km/s",
+   "compare": "partial",
+   "ours": {
+    "value": 5.5,
+    "source": "EU BP 27–45 s, not adopted"
+   },
+   "published": [
+    {
+     "cite": "zhang2026",
+     "label": "Zhang 2026 stage 2 (p.5)",
+     "value": 5.5,
+     "lo": 5,
+     "hi": 6,
+     "page": 5
+    },
+    {
+     "cite": "rodriguezperez2026",
+     "label": "Rodríguez-Pérez 2026 constant (p.11)",
+     "value": 2.5,
+     "lo": null,
+     "hi": null,
+     "page": 11
+    },
+    {
+     "cite": "usgs_products",
+     "label": "USGS FFM (agency product)",
+     "value": 1.86,
+     "page": null
+    }
+   ]
+  },
+  {
+   "key": "hf_location",
+   "quantity": "HF radiation",
+   "unit": "",
+   "compare": "partial",
+   "ours": {
+    "value": null,
+    "text": "BP power-weighted means 26–38 km WSW; EU peaks to 132 km by 45 s; no PSF-passing array",
+    "source": "B1 joint"
+   },
+   "published": [
+    {
+     "cite": "zhang2026",
+     "label": "Zhang 2026",
+     "value": null,
+     "text": "W of epicentre along the fault to 80–100 km; HF peak ~20 s",
+     "page": 4
+    }
+   ]
+  }
+ ]
+}

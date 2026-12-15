@@ -1,0 +1,195 @@
+{
+ "schema": "b2_values.v1",
+ "event_id": "us6000iitd",
+ "generated": "2026-12-14",
+ "no_new_inversion": true,
+ "source_files": [
+  "public/data/wphase-v05-mechanism.json (Mw, moment tensor -> 2|eps|)",
+  "public/data/b1-results-20261207.json (fm_v05, v05_NP1, v05_NP2)",
+  "public/data/b1-joint-20261207.json (combined, spatial_qc_frames_pre_pP)",
+  "<project>/handoff/b_lit_redo_20261214/events/16_us6000iitd/lit.json"
+ ],
+ "literature": "b_lit_redo_20261214: tier 1 package vera2024 (strict exit 0); tier 2 package rosler2024 (method); tier 3 usgs_event, gcmt_final (products), cummins2023 (no DOI), wang2026 (PDF 403)",
+ "ours_2eps_pct": 53.0,
+ "counts": {
+  "agree": 3,
+  "partial": 2,
+  "differ": 0,
+  "na": 3
+ },
+ "rows": [
+  {
+   "key": "Mw",
+   "quantity": "Mw",
+   "unit": "",
+   "compare": "agree",
+   "ours": {
+    "value": 7.58,
+    "source": "A v0.5 FM"
+   },
+   "published": [
+    {
+     "cite": null,
+     "label": "USGS Mww (agency product)",
+     "value": 7.59,
+     "access": "product"
+    },
+    {
+     "cite": null,
+     "label": "GCMT (agency product)",
+     "value": 7.57,
+     "access": "product"
+    },
+    {
+     "cite": "vera2024",
+     "label": "Vera 2024 Fig. 4",
+     "value": 7.6,
+     "lo": null,
+     "hi": null,
+     "page": 10,
+     "quote": "Event ID (for cross‐referencing to other figures, tables, and Supporting Information S1), moment magnitude",
+     "access": "package"
+    }
+   ]
+  },
+  {
+   "key": "depth",
+   "quantity": "Depth (ours: W-phase centroid – FF moment centroid)",
+   "unit": "km",
+   "compare": "agree",
+   "ours": {
+    "value": 100.0,
+    "lo": 100.0,
+    "hi": 119.4,
+    "source": "A FM / A FF"
+   },
+   "published": [
+    {
+     "cite": null,
+     "label": "USGS hypocentre (agency product)",
+     "value": 116,
+     "access": "product"
+    }
+   ]
+  },
+  {
+   "key": "length",
+   "quantity": "Rupture length (ours: L80 of moment)",
+   "unit": "km",
+   "compare": "partial",
+   "ours": {
+    "value": 62.0,
+    "lo": 62.0,
+    "hi": 116.0,
+    "source": "A FF NP2–NP1"
+   },
+   "published": [
+    {
+     "cite": "vera2024",
+     "label": "Vera 2024 HF length (Fig. 4, read from plot)",
+     "value": 70,
+     "lo": 60,
+     "hi": 80,
+     "page": 10,
+     "quote": "rupture length (colored by rupture time)",
+     "access": "package"
+    }
+   ]
+  },
+  {
+   "key": "direction",
+   "quantity": "Direction (azimuth)",
+   "unit": "deg",
+   "compare": "partial",
+   "ours": {
+    "value": 270.0,
+    "source": "BP QC centroid, PSF unresolved"
+   },
+   "published": [
+    {
+     "cite": "vera2024",
+     "label": "Vera 2024 HF directivity",
+     "value": 299,
+     "lo": null,
+     "hi": null,
+     "page": 10,
+     "quote": "rupture length (colored by rupture time), aspect ratio, directivity, and rupture speed (colored by hypocentral depth)",
+     "access": "package"
+    }
+   ]
+  },
+  {
+   "key": "duration",
+   "quantity": "Duration",
+   "unit": "s",
+   "compare": "na",
+   "ours": {
+    "value": 22.1,
+    "lo": 22.1,
+    "hi": 61.8,
+    "source": "B1 joint (FF T_main–t95)"
+   },
+   "published": [
+    {
+     "cite": "vera2024",
+     "label": "Vera 2024: no duration in the main text (SI not retrieved)",
+     "value": null
+    }
+   ]
+  },
+  {
+   "key": "speed",
+   "quantity": "Rupture speed",
+   "unit": "km/s",
+   "compare": "na",
+   "ours": {
+    "value": null,
+    "source": "not resolved (BP PSF unresolved; FF bound 3.125 km/s)"
+   },
+   "published": [
+    {
+     "cite": "vera2024",
+     "label": "Vera 2024 max. average speed (read from plot)",
+     "value": 2.2,
+     "lo": 2.1,
+     "hi": 2.3,
+     "page": 10,
+     "quote": "aspect ratio, directivity, and rupture speed (colored by hypocentral depth)",
+     "access": "package"
+    }
+   ]
+  },
+  {
+   "key": "ndc",
+   "quantity": "Non-DC size 2|eps|",
+   "unit": "%",
+   "compare": "na",
+   "ours": {
+    "value": 53.0,
+    "source": "saved A v0.5 FM tensor"
+   },
+   "published": [
+    {
+     "cite": "rosler2024",
+     "label": "Rösler 2024 size-only threshold",
+     "value": 61.7,
+     "lo": null,
+     "hi": null,
+     "page": 8,
+     "quote": "based only on their size must be placed at 2σ from their global average of 23.5% at 61.7%",
+     "access": "package"
+    },
+    {
+     "cite": "rosler2024",
+     "label": "Rösler 2024 GCMT mean, Mw > 6.5",
+     "value": 17.2,
+     "lo": null,
+     "hi": null,
+     "page": 7,
+     "quote": "earthquakes with Mw > 6.5 have, on average, smaller NDC components (17.2%), which are determined with greater precision",
+     "access": "package"
+    }
+   ]
+  }
+ ]
+}
