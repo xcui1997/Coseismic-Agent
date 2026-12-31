@@ -45,8 +45,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2026-06-02",
       "url": "https://doi.org/10.1029/2026gl122036",
       "summary": {
-        "en": "Abstract read; the full text was not retrieved. Northwestward rupture on a 303/63 fault, ending at a restraining bend.",
-        "zh": "已读摘要；未获得全文。303/63 断层上向北西的破裂，终止于挤压弯曲处。"
+        "en": "Full text reviewed: first motion, regional/teleseismic waveforms and relocated seismicity support northwestward rupture; the uniform finite-source model and CMT use distinct parameters.",
+        "zh": "已核对全文：初动、区域与远震波形及重定位地震支持向北西传播；均匀有限震源模型与矩张量采用不同参数。"
       }
     },
     {
@@ -118,20 +118,20 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "震前的重定位地震已勾画出连接断层，它属于浅部断层网络 [[biegel2024]]。这类断层的弯曲可能使破裂终止，从而限制地震大小。"
       },
       "finding": {
-        "en": "Most of our slip lies northwest of the epicentre on a northeast-dipping plane (319/49), which agrees with the direction and, within 19°, with the published fault. L80 is 51–55 km. We use one flat plane, so we cannot see a bend. No back-projection frame is usable, and the plane is not resolved (gap 2.67%, noise 2.15%).",
-        "zh": "我们的滑动大多位于震中西北、向北东倾的断层面上（319/49），与已发表的破裂方向一致，断层面相差 19°。L80 为 51–55 km。我们只用单一平面，因此无法识别弯曲。没有可用的反投影帧，节面也未分辨（差距 2.67%，噪声 2.15%）。"
+        "en": "Our saved finite-fault model has a 319°/49° plane and L80 of 51–55 km across seeds; plane selection remains unresolved. Final slip location alone does not determine propagation direction. The single planar model does not resolve a fault bend.",
+        "zh": "已保存的有限断层模型采用 319°/49° 节面，L80 在不同种子下为 51–55 km；节面尚未分辨。最终滑动位置本身不能确定传播方向，单平面模型也不能分辨断层弯曲。"
       },
       "approach": {
-        "en": "Compare a one-plane model with a model whose northwest end bends as the relocated aftershocks do.",
-        "zh": "比较单平面模型与北西端按重定位余震弯折的模型。"
+        "en": "Compare planar and geometrically bent fault models under matched data, then assess whether relocated aftershocks and independent directivity distinguish them.",
+        "zh": "在相同数据下比较平面与弯折断层模型，再评估重定位余震和独立方向性信息能否区分两者。"
       },
       "hypotheses": {
         "en": "H1: slip stops at the bend. H2: slip ends before the bend, or continues past it on another fault.",
         "zh": "H1：滑动止于弯曲处。H2：滑动在弯曲前已结束，或在另一断层上越过弯曲处。"
       },
       "test": {
-        "en": "H1 predicts that slip falls sharply at the bend and thrust aftershocks begin there. H2 predicts no match between the slip edge and the bend. InSAR offsets would help. Not yet run.",
-        "zh": "H1 预测滑动在弯曲处骤减，逆冲型余震由此开始。H2 预测滑动边缘与弯曲位置不符。InSAR 位移会有帮助。尚未进行。"
+        "en": "Compare fits and uncertainty for competing fault geometries and rupture ends. Satellite displacement measurements should be screened for ice cover and coherence; a suitable test is not yet run.",
+        "zh": "比较不同断层几何和破裂末端的拟合与不确定性；卫星位移需先筛查冰川覆盖和相干性。该检验尚未运行。"
       },
       "preSources": [
         "biegel2024",
@@ -183,8 +183,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "该区走滑与汇聚并存：约 37 mm/yr 由逆冲断裂吸收 [[elliott2013]]，并有局部滑动分配的报道 [[biegel2024]]。"
       },
       "finding": {
-        "en": "Our tensor is 35% non-double-couple, which is within the range of common artefacts, and its stability angle is 26°. The mean slip is right-lateral with a thrust part (rake 155°). This allows a mixed source but does not prove one.",
-        "zh": "我们的矩张量有 35% 非双力偶分量，处于常见假象范围内，稳定性角为 26°。平均滑动为右旋兼逆冲（滑动角 155°）。这允许混合震源，但不能证明其存在。"
+        "en": "Our moment tensor has a 35% non-double-couple component and 26° stability angle. The selected planar finite-fault model uses rake 155°; non-double-couple terms can reflect source or modelling effects.",
+        "zh": "本分析矩张量的非双力偶分量为 35%，稳定性角为 26°；所选平面有限断层模型的滑动角为 155°。非双力偶分量可能与震源或建模因素有关。"
       },
       "approach": {
         "en": "Fit two point sources with free mechanisms to the long-period waves and compare them with one source.",
@@ -195,8 +195,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "H1：先走滑，随后有逆冲子事件。H2：单一斜滑断层。"
       },
       "test": {
-        "en": "H1 predicts a later thrust source northwest of the epicentre that lowers the misfit beyond resampling noise. H2 predicts two sources with the same mechanism. Not yet run.",
-        "zh": "H1 预测震中西北有较晚的逆冲源，且误差下降超过重采样噪声。H2 预测两个源的机制相同。尚未进行。"
+        "en": "Compare one-source and two-source predictions with resampling and the same station coverage; assess whether any improvement exceeds the additional model complexity. Tests are planned.",
+        "zh": "在相同台站覆盖下比较单源与双源预测及重采样结果，评估拟合改善能否支持额外模型复杂度。检验计划中。"
       },
       "preSources": [
         "elliott2013",

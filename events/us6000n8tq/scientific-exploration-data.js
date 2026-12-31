@@ -45,8 +45,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2025-07",
       "url": "https://doi.org/10.1016/j.oceaneng.2025.121325",
       "summary": {
-        "en": "Title only. The title announces tsunami characteristics and a source estimate for this event.",
-        "zh": "仅见标题。标题表明该文研究本事件的海啸特征并估计震源。"
+        "en": "Publisher abstract reviewed: joint tsunami and teleseismic inversion gives Mw 7.05 and a 0.65 m peak slip.",
+        "zh": "已核对出版社摘要：海啸与远震联合反演得到 Mw 7.05、峰值滑动 0.65 m。"
       }
     },
     {
@@ -130,8 +130,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "H1：滑动发生在界面上。H2：滑动发生在板片内或上覆板块内的陡断层上。"
       },
       "test": {
-        "en": "H1 predicts a dip equal to the local slab dip and a broad uplift; H2 predicts a narrow uplift and a steep aftershock band. Not yet run.",
-        "zh": "H1 预测倾角等于局部板片倾角且隆升范围宽；H2 预测隆升窄、余震呈陡倾条带。尚未进行。"
+        "en": "Compare both planes with local slab geometry, relocated seismicity and suitable geodetic or tsunami observations, including their uncertainty. Tests are planned.",
+        "zh": "结合不确定性，将两个节面与局部板片几何、重定位地震及适用大地测量或海啸观测比较。检验计划中。"
       },
       "preSources": [
         "dougherty2014",
@@ -184,8 +184,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "H1：前震在板片内，并对界面加载。H2：两次事件都在界面上。"
       },
       "test": {
-        "en": "H1 predicts a foreshock below the interface with a mechanism unlike the mainshock; H2 predicts the same depth and mechanism. Not yet run.",
-        "zh": "H1 预测前震位于界面以下且机制与主震不同；H2 预测深度与机制相同。尚未进行。"
+        "en": "Compare depth, mechanism and stress-transfer predictions with location and model uncertainty. Tests are planned.",
+        "zh": "结合定位和模型不确定性，比较深度、机制与应力传递预测。检验计划中。"
       },
       "preSources": [
         "dougherty2014"
