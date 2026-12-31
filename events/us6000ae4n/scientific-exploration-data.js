@@ -134,16 +134,16 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "震源复杂性"
       },
       "title": {
-        "en": "Does the large non-double-couple part mean a composite source?",
-        "zh": "较大的非双力偶成分是否意味着复合震源？"
+        "en": "Does deviatoric 2|ε| reflect a composite source?",
+        "zh": "偏张量 2|ε| 是否反映复合震源？"
       },
       "background": {
         "en": "Bathymetry shows several fault systems at this margin [[collot1998]], so rupture on more than one fault is plausible.",
         "zh": "海底地形显示该边缘存在多组断层 [[collot1998]]，因此多条断层共同破裂是可能的。"
       },
       "finding": {
-        "en": "The W-phase tensor has a non-double-couple fraction of 56%. The selected one-plane FF model has a second moment-rate peak near 14 s; its 30–55 s tail varies between seeds. Tmain is 51.5 s and t95 is 46.8 s; FF and W-phase centroid depths are 18.6 and 38 km, respectively. A composite source is a hypothesis to test.",
-        "zh": "W-phase 矩张量的非双力偶比例为 56%。选定的单断层 FF 模型在约 14 秒有第二个矩率峰，30–55 秒尾部随种子变化；Tmain 为 51.5 秒，t95 为 46.8 秒。FF 与 W-phase 矩心深度分别为 18.6 和 38 km。复合震源是待检验的假设。"
+        "en": "The W-phase deviatoric 2|ε| is 56%. The selected one-plane FF model has a second moment-rate peak near 14 s; its 30–55 s tail varies between seeds. Tmain is 51.5 s and t95 is 46.8 s; FF and W-phase centroid depths are 18.6 and 38 km, respectively. A composite source is a hypothesis to test.",
+        "zh": "W-phase 偏张量 2|ε| 为 56%。选定的单断层 FF 模型在约 14 秒有第二个矩率峰，30–55 秒尾部随种子变化；Tmain 为 51.5 秒，t95 为 46.8 秒。FF 与 W-phase 矩心深度分别为 18.6 和 38 km。复合震源是待检验的假设。"
       },
       "approach": {
         "en": "Invert for two point sources with free mechanisms, then compare with one double couple using the same data.",

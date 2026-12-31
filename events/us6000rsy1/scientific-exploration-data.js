@@ -183,8 +183,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "该区走滑与汇聚并存：约 37 mm/yr 由逆冲断裂吸收 [[elliott2013]]，并有局部滑动分配的报道 [[biegel2024]]。"
       },
       "finding": {
-        "en": "Our moment tensor has a 35% non-double-couple component and 26° stability angle. The selected planar finite-fault model uses rake 155°; non-double-couple terms can reflect source or modelling effects.",
-        "zh": "本分析矩张量的非双力偶分量为 35%，稳定性角为 26°；所选平面有限断层模型的滑动角为 155°。非双力偶分量可能与震源或建模因素有关。"
+        "en": "Our deviatoric 2|ε| is 35% and 26° stability angle. The selected planar finite-fault model uses rake 155°; non-double-couple terms can reflect source or modelling effects.",
+        "zh": "本分析偏张量 2|ε| 为 35%，稳定性角为 26°；所选平面有限断层模型的滑动角为 155°。非双力偶分量可能与震源或建模因素有关。"
       },
       "approach": {
         "en": "Fit two point sources with free mechanisms to the long-period waves and compare them with one source.",

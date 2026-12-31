@@ -105,8 +105,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "2016 年东角近海约 30 km 处发生过 Mw 7.1 地震 [[koulali2017]]，层析成像覆盖该边缘至 70 km 深 [[eberhart2015]]。这些研究的摘要均未讨论跨越整个深度范围的单次破裂。"
       },
       "finding": {
-        "en": "The saved W-phase tensor has a 57.8% non-double-couple component. Its centroid is 44 km; the FF moment centroid is 22 km, and the shallow FF grid cannot represent a source near 70 km. A two-source inversion has not been run.",
-        "zh": "已保存 W-phase 矩张量的非双力偶分量为 57.8%，矩心深 44 km；FF 矩心深 22 km，浅部 FF 网格无法表示约 70 km 深的震源。双源反演尚未运行。"
+        "en": "The saved W-phase deviatoric 2|ε| is 57.8%. Its centroid is 44 km; the FF moment centroid is 22 km, and the shallow FF grid cannot represent a source near 70 km. A two-source inversion has not been run.",
+        "zh": "已保存 W-phase 偏张量 2|ε| 为 57.8%，矩心深 44 km；FF 矩心深 22 km，浅部 FF 网格无法表示约 70 km 深的震源。双源反演尚未运行。"
       },
       "approach": {
         "en": "Invert long-period data for two double couples at free depths, then rebuild the finite fault as two planes.",
