@@ -123,8 +123,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2023-10-20",
       "url": "https://doi.org/10.1785/0220230243",
       "summary": {
-        "en": "Abstract read. The 1962 and 2021 Acapulco earthquakes are listed as repeating large earthquakes with nearly identical waveforms.",
-        "zh": "已读摘要。1962 年与 2021 年阿卡普尔科地震被列为波形几乎相同的重复大地震。"
+        "en": "Acapulco section and Fig. 13 read. The 1962–2021 waveform comparison summarizes Iglesias et al. 2022, rather than an independent Acapulco result.",
+        "zh": "已读阿卡普尔科章节和图 13。1962 与 2021 年波形对比总结 Iglesias 等 2022 年结果，并非独立的阿卡普尔科证据。"
       }
     },
     {
@@ -277,24 +277,24 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "地震周期"
       },
       "title": {
-        "en": "How did offshore slow slip relate to the Acapulco earthquake?",
-        "zh": "海底慢滑动与阿卡普尔科地震有何关系？"
+        "en": "How might regional slow slip relate to the rupture area?",
+        "zh": "区域慢滑动与本次破裂区可能有什么关系？"
       },
       "background": {
         "en": "Slow slip and strain accumulation in the Guerrero gap were studied before this event [[radiguet2012]].",
         "zh": "震前已有关于格雷罗地震空区慢滑动与应变积累的研究 [[radiguet2012]]。"
       },
       "finding": {
-        "en": "Cruz-Atienza et al. report offshore deformation and discuss possible slow slip before the 2021 earthquake; this report has not inverted those records.",
-        "zh": "Cruz-Atienza 等报告海底形变并讨论 2021 年地震前可能的慢滑动；本报告尚未反演这些记录。"
+        "en": "The selected far-field model has M<sub>w</sub> 6.92, peak slip 0.7 m and moment-rate t95 31.3 s. The report has not inverted near-field deformation.",
+        "zh": "所选远场模型的 M<sub>w</sub> 为 6.92、峰值滑动 0.7 m、矩率 t95 为 31.3 秒；本报告尚未反演近场形变。"
       },
       "approach": {
-        "en": "Compare accessible seafloor time series, onshore GNSS and earthquake rates using consistent reference frames and independent time windows.",
-        "zh": "使用一致参考框架和独立时窗比较可获取的海底时间序列、陆上 GNSS 与地震活动率。"
+        "en": "Compare regional slow-slip estimates with the rupture area, using available land and seafloor deformation records, consistent reference frames and independent time windows.",
+        "zh": "在参考框架一致、时窗独立的条件下，利用可获取的陆地与海底形变记录，比较区域慢滑动估计与破裂区。"
       },
       "hypotheses": {
-        "en": "Offshore slow slip may change loading near the rupture, or the observed transients may have other causes.",
-        "zh": "海底慢滑动可能改变破裂区附近加载，也可能存在其他瞬态形变原因。"
+        "en": "H1: slow slip changes loading near the rupture. H2: the observed deformation has another source or is not resolved sufficiently to establish that relationship.",
+        "zh": "H1：慢滑动改变破裂区附近的加载。H2：观测形变来自其他过程，或分辨率不足以确定这种关系。"
       },
       "test": {
         "en": "Fit instrument drift and oceanographic signals, test alternative source geometries, and compare pre-event changes with other times. Proposed.",
@@ -305,6 +305,19 @@ window.SCIENTIFIC_EXPLORATION = {
       ],
       "postSources": [
         "cruzatienza2025"
+      ],
+      "researchHighlights": [
+        {
+          "sourceId": "cruzatienza2025",
+          "finding": {
+            "en": "The authors report offshore deformation and interpret a possible shallow slow-slip transient before the earthquake.",
+            "zh": "作者报告海底形变，并解释震前可能存在浅部慢滑动瞬态。"
+          },
+          "learning": {
+            "en": "A post-event observational comparison for the independently posed cycle question.",
+            "zh": "作为事后观测，与独立提出的地震周期问题对照。"
+          }
+        }
       ]
     }
   ],
