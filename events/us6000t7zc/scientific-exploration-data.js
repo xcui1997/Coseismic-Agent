@@ -19,8 +19,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2001-08",
       "url": "https://doi.org/10.1029/2001gl013183",
       "summary": {
-        "en": "Abstract read. The Caribbean plate moves at 20.5 ± 2 mm/yr relative to South America; west of 68°W the shear is shared between the Boconó fault (9–11 mm/yr) and an offshore system.",
-        "zh": "已读摘要。加勒比板块相对南美板块的速率为 20.5 ± 2 mm/年；西经 68° 以西的剪切由博科诺断层（9–11 mm/年）与近海断层系分担。"
+        "en": "Original GPS velocity and block-model sections: 22 stations in 1994–2000 constrain regional dextral shear; west of 68°W the model partitions it between Boconó and coastal structures, without identifying this event’s rupture.",
+        "zh": "原文 GPS 速度与块体模型章节：1994–2000 年 22 站约束区域右旋剪切；西经 68° 以西的模型将剪切分配给博科诺和沿岸构造，不能直接识别本次破裂。"
       }
     },
     {
@@ -284,8 +284,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "M 7.2 破裂了哪条断层？"
       },
       "background": {
-        "en": "The Boconó fault and the coastal faults both take up right-lateral motion near the epicentre [[perez2001]].",
-        "zh": "震中附近的博科诺断层与沿岸断层都承担右旋运动 [[perez2001]]。"
+        "en": "A regional GPS model partitions long-term right-lateral shear west of 68°W between the Boconó and coastal fault systems [[perez2001]]; the specific 2026 rupture requires event data.",
+        "zh": "区域 GPS 模型将西经 68° 以西的长期右旋剪切分配给博科诺与沿岸断层系 [[perez2001]]；2026 年具体破裂需要事件数据确定。"
       },
       "finding": {
         "en": "Our fit prefers an east–west plane by 14 %, but this preference comes from the combined signal, which the larger M 7.5 dominates. It says nothing reliable about the fault of the M 7.2.",

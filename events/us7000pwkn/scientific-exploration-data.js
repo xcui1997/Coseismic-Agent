@@ -32,8 +32,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2007-01-14",
       "url": "https://doi.org/10.1344/105.000000290",
       "summary": {
-        "en": "Abstract read. Seismic data off southernmost Chile show that accretion, tectonic erosion and wedge shape vary along the trench.",
-        "zh": "已读摘要。智利最南端近海的地震剖面显示，增生、构造侵蚀与增生楔形态沿海沟变化。"
+        "en": "Original pp. 295–296, 303–304: marine profiles show regional variation between accretion and erosion; proposed structural-domain boundaries are uncertain and do not image the 2025 fault at depth.",
+        "zh": "原刊第 295–296、303–304 页：海上剖面显示区域增生与侵蚀的变化；结构域边界仍不明确，也未成像 2025 年深部断层。"
       }
     },
     {
@@ -45,8 +45,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2007-11",
       "url": "https://doi.org/10.1029/2007gl031699",
       "summary": {
-        "en": "Abstract read. GPS velocities, transform azimuths, spreading data and earthquake slip vectors give motion estimates for the Scotia and South Sandwich plates.",
-        "zh": "已读摘要。用 GPS 速度、转换断层方位、扩张资料与地震滑动矢量估计斯科舍板块与南桑威奇板块的运动。"
+        "en": "Original pp. 2–5: GPS, fault azimuths and slip vectors constrain regional plate motions. The Elephant Island GPS site appears Scotia-like, with a large uncertainty ellipse and different implications from earlier geologic models.",
+        "zh": "原刊第 2–5 页：GPS、断层方位与滑动矢量约束区域板块运动。象岛 GPS 台站呈现类似斯科舍板块的运动，但误差椭圆较大，与早期地质模型解释不同。"
       }
     },
     {
@@ -114,8 +114,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "破裂是否从板块界面转到了更陡的断层？"
       },
       "background": {
-        "en": "The margin off southernmost Chile changes shape along the trench [[polonia2007]] and lies near a transpressional fracture zone [[klepeis1996]], so more than one fault type can be active.",
-        "zh": "智利最南端的大陆边缘沿海沟变化 [[polonia2007]]，又靠近压扭性断裂带 [[klepeis1996]]，因此可能有多种断层同时活动。"
+        "en": "Marine profiles indicate along-margin changes in accretion and erosion [[polonia2007]]; the wider boundary includes a transpressional fracture zone [[klepeis1996]]. These regional structures motivate testing more than one fault geometry.",
+        "zh": "海上剖面显示大陆边缘沿走向的增生与侵蚀变化 [[polonia2007]]；更广区域的板块边界包含压扭性断裂带 [[klepeis1996]]。这些区域构造提示可检验多种断层几何。"
       },
       "finding": {
         "en": "The selected FF uses one plane (313°/27°), so it cannot resolve a change of fault. The alternative plane is not resolved by the three-seed comparison. The W-phase point-source deviatoric 2|ε| is about 9%; the selected FF L80 is 66 km and reaches a model edge.",

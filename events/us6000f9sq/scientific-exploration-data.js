@@ -45,8 +45,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2002-07",
       "url": "https://doi.org/10.1029/2001jb000396",
       "summary": {
-        "en": "Abstract read. In the northern forearc over 95 % of trench sediment has been subducted. Convergence is 74 km/Myr, and extensional faulting near the trench slope break is attributed to gravity.",
-        "zh": "已读摘要。北部弧前超过 95% 的海沟沉积物已俯冲；汇聚速率 74 km/百万年；海沟坡折附近的伸展断层被归因于重力作用。"
+        "en": "Original sections 4.3–4.4 and 5.1, 5.4: marine seismic, gravity and bathymetry show a small prism and support an interpreted gravity-driven extensional regime in the northern forearc.",
+        "zh": "原文第 4.3–4.4、5.1、5.4 节：海上地震、重力与地形数据表明增生楔较小，并支持北部弧前局部重力驱动伸展的解释。"
       }
     },
     {
@@ -139,8 +139,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "将体波与 W 震相数据结合，在 5–25 km 之间的固定深度上扫描倾角。"
       },
       "hypotheses": {
-        "en": "H1: dips near 45°, as in a young normal fault. H2: one steep and one gentle plane.",
-        "zh": "H1：倾角接近 45°，类似新生正断层。H2：一陡一缓两个面。"
+        "en": "H1: two nodal planes dip near 45°. H2: one plane is steep and the other gentle. Compare both with the data and local geometry.",
+        "zh": "H1：两个节面倾角接近 45°。H2：一个面较陡、另一个较缓。结合数据与局部几何比较。"
       },
       "test": {
         "en": "Calculate first-motion polarities and body-wave synthetics for both mechanisms over the actual station take-off angles; assess depth–dip trade-offs and arrival quality.",
