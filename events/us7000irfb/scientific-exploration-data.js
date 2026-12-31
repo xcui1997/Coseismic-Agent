@@ -19,8 +19,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2011-06-07",
       "url": "https://doi.org/10.1111/j.1365-246x.2011.05057.x",
       "summary": {
-        "en": "Abstract read. The 2010 Mw 7.1 earthquake very near the San Cristobal trench is explained by an extremely shallow low-angle thrust next to two subducting seamounts.",
-        "zh": "已读摘要。2010 年紧邻圣克里斯托瓦尔海沟的 Mw 7.1 地震可由两座俯冲海山旁极浅的低角度逆冲解释。"
+        "en": "Original source and tsunami analysis: the separate 2010 Mw7.1 event is modeled as an extremely shallow low-angle thrust near two seamounts, with locally high tsunami runup.",
+        "zh": "原文震源与海啸分析：另一次 2010 年 Mw7.1 地震被建模为两座海山附近极浅、低角度逆冲，局部海啸爬高较大。"
       }
     },
     {
@@ -32,8 +32,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2017-02-04",
       "url": "https://doi.org/10.1002/2017gl072539",
       "summary": {
-        "en": "Abstract read. The 2016 Mw 7.9 earthquake began on a fault inside the slab and continued on the overlying megathrust; the region is described as highly susceptible to triggering.",
-        "zh": "已读摘要。2016 年 Mw 7.9 地震始于板片内断层，随后在上覆俯冲界面上继续破裂；作者认为该区极易被触发。"
+        "en": "Original methods and discussion: the separate 2016 Mw7.9 event is interpreted as intraslab-to-megathrust coseismic transfer; its combined radiation can appear near double-couple.",
+        "zh": "原文方法与讨论：另一次 2016 年 Mw7.9 地震被解释为板内破裂同震触发巨型逆冲；组合辐射可表现得接近双力偶。"
       }
     },
     {
@@ -127,8 +127,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "破裂的是板块内部的陡倾断层，而非板块界面吗？"
       },
       "background": {
-        "en": "The 2010 event near this trench was a low-angle thrust [[newman2011]]. For shallow, nearly vertical dip-slip sources, a wrong crustal model can even reverse the slip direction [[selby2005]].",
-        "zh": "2010 年该海沟附近的地震为低角度逆冲 [[newman2011]]。对浅部近直立倾滑震源，地壳模型不当甚至会使滑动方向相反 [[selby2005]]。"
+        "en": "A separate 2010 event near this trench was modeled as a low-angle thrust [[newman2011]]. For shallow near-vertical dip-slip sources, crustal-model errors can affect the inferred slip direction [[selby2005]].",
+        "zh": "该海沟附近另一次 2010 年事件被建模为缓倾逆冲 [[newman2011]]；浅源近直立倾滑事件的推断滑动方向可能受地壳模型误差影响 [[selby2005]]。"
       },
       "finding": {
         "en": "Our model has mainly normal slip on a steep plane (260°/82°). The gentle plane (10°/23°) fits 1.8 % worse and is not excluded. The mechanism belongs to our shallow, indeterminate class: it changes by 35° when stations are removed. The USGS planes differ by 15°.",

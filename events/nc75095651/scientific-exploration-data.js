@@ -19,8 +19,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2018-01-24",
       "url": "https://doi.org/10.1002/2017gl075899",
       "summary": {
-        "en": "Abstract read. Repeating earthquakes show creep at about 65% of the long-term rate on the easternmost Mendocino Fault Zone.",
-        "zh": "已读摘要。重复地震显示门多西诺断裂带最东段以约 65% 的长期速率蠕滑。"
+        "en": "Original methods and results: repeating earthquakes from 2008–2017 indicate easternmost Mendocino transform creep at ~65% of the long-term slip rate; the estimate is period- and location-specific.",
+        "zh": "原文方法与结果：2008–2017 年重复地震表明门多西诺转换断层最东段蠕滑约为长期滑动速率的 65%；该估计受时段与位置限制。"
       }
     },
     {
@@ -45,8 +45,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2003-05",
       "url": "https://doi.org/10.1029/2001jb000814",
       "summary": {
-        "en": "Abstract read. Errors in depth, mechanism and Earth structure can create false long-period energy; slow components are not common in oceanic transform earthquakes.",
-        "zh": "已读摘要。深度、机制与地球结构误差可造成虚假的长周期能量；大洋转换断层地震通常没有可检测的慢破裂分量。"
+        "en": "Original abstract and source-spectral analysis: depth, mechanism and Earth-structure assumptions can produce spurious long-period components in oceanic-transform models.",
+        "zh": "原文摘要与震源谱分析：深度、机制与地球结构假设可使海洋转换断层模型出现虚假的长周期成分。"
       }
     },
     {
@@ -231,8 +231,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "远场资料能否看到已报道的亚剪切到超剪切转变？"
       },
       "background": {
-        "en": "The easternmost segment creeps at about 65% of the long-term rate [[materna2018]]. A rupture entering a partly creeping segment near a triple junction may slow, stop or change speed.",
-        "zh": "最东段以约 65% 的长期速率蠕滑 [[materna2018]]。破裂进入三联点附近的部分蠕滑段时，可能减速、停止或改变速度。"
+        "en": "Repeating events in 2008–2017 indicate that the easternmost Mendocino segment crept at about 65% of its long-term rate [[materna2018]]. A rupture entering a partly creeping segment may slow, stop or change speed.",
+        "zh": "2008–2017 年重复地震显示，门多西诺最东段蠕滑约为长期速率的 65% [[materna2018]]。破裂进入部分蠕滑段后可能减速、停止或变速。"
       },
       "finding": {
         "en": "Our slip lies on both sides of the epicentre and is stronger in the east. All speed caps from 2 to 5 km/s fit within the seed noise (0.86%), so we cannot test a speed change. No back-projection frame is usable. The moment rate has several pulses; the selected model has Tmain 44.9 s and t95 41.9 s.",

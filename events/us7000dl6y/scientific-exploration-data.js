@@ -58,8 +58,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2022-08",
       "url": "https://doi.org/10.1029/2022jb024887",
       "summary": {
-        "en": "Full text read. March Mw 7.0 starts near a repeater patch; March and May events together are compared with the 1978 source area.",
-        "zh": "已读全文。三月 Mw 7.0 事件起始于重复地震块体附近；论文将三月与五月两次事件共同与 1978 年震源区比较。"
+        "en": "Original sections 4.1–4.2: 52 March apparent moment-rate functions are inverted on a prescribed fault. The author separately corrected reversed plotting polarity in parts of Figures S11/S12.",
+        "zh": "原文第 4.1–4.2 节：在预设断层上反演三月事件的 52 条视矩率；作者另更正补充图 S11/S12 中部分目标波形绘图极性。"
       }
     },
     {

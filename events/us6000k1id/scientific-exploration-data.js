@@ -19,8 +19,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "1987-02",
       "url": "https://doi.org/10.1029/tc006i001p00053",
       "summary": {
-        "en": "Abstract read. Seismicity (1964–1985) and focal mechanisms give a south-dipping Wadati–Benioff zone west of 144°E and a folded, doubly subducted Solomon plate farther east.",
-        "zh": "已读摘要。1964–1985 年地震活动与震源机制显示：144°E 以西为向南倾的和达—贝尼奥夫带，以东为褶皱的双向俯冲所罗门板块。"
+        "en": "Publisher abstract: seismicity west of 144°E indicates a south-dipping zone; the proposed Solomon-lithosphere fold lies west of 149°E. These are regional interpretations.",
+        "zh": "出版方摘要：144°E 以西的地震活动显示南倾带；推断的所罗门岩石圈褶皱位于 149°E 以西。这些是区域解释。"
       }
     },
     {
@@ -32,8 +32,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2013-07",
       "url": "https://doi.org/10.1080/08120099.2013.824505",
       "summary": {
-        "en": "Abstract read. Hypocentres, gravity, geology and a 3-D slab map suggest underthrust Australian continental crust beneath the Finisterre Terrane, together with slab stagnation.",
-        "zh": "已读摘要。震源、重力、地质与三维板片图表明澳大利亚陆壳伸入 Finisterre 地体之下，并存在板片滞留。"
+        "en": "Original data and interpretation: seismicity, gravity, geology and a 3-D slab map motivate a proposed underthrust Australian continental block and along-arc structural variation.",
+        "zh": "原文数据与解释：地震活动、重力、地质及三维板片图支持提出的澳大利亚大陆底冲块体及沿弧构造变化。"
       }
     },
     {
@@ -127,8 +127,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "约 70 km 深处破裂的是两个陡倾面中的哪一个？"
       },
       "background": {
-        "en": "West of 144°E the seismic zone dips south; the Solomon plate fold farther east plunges west at a low angle [[cooper1987]]. The fault plane would show how the slab is cut.",
-        "zh": "144°E 以西的地震带向南倾；以东的所罗门板块褶皱以低角度向西倾伏 [[cooper1987]]。确定断层面可说明板片如何被切割。"
+        "en": "West of 144°E a regional seismic zone dips south; a proposed Solomon plate fold west of 149°E plunges gently west [[cooper1987]]. The relation to this event requires local comparison.",
+        "zh": "区域地震带在 144°E 以西向南倾；拟议的所罗门板片褶皱位于 149°E 以西、向西缓伏 [[cooper1987]]。其与本事件的关系需进行当地比较。"
       },
       "finding": {
         "en": "The mechanism is mainly strike-slip and agrees with the USGS planes (mean difference 17°). The fit slightly prefers strike 61°, dip 87°, but the gap to the other plane (2.94%) barely exceeds the seed noise (2.62%), so the plane is not resolved. No back-projection frame is usable.",
