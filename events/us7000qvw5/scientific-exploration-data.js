@@ -54,12 +54,12 @@ window.SCIENTIFIC_EXPLORATION = {
       "phase": "post",
       "title": "M7.4 earthquake shakes Kamchatka: largest aftershock of the M8.8 earthquake",
       "authors": "J. Hubbard and K. Bradley",
-      "journal": "Temblor (magazine, not peer reviewed)",
+      "journal": "Earthquake Insights (non-peer-reviewed report)",
       "date": "2025-09-13",
       "url": "https://doi.org/10.62481/b32675e0",
       "summary": {
-        "en": "Title only. The title calls the event the largest aftershock of the M8.8.",
-        "zh": "仅读标题。标题称其为 M8.8 的最大余震。"
+        "en": "Title and citation verified at Earthquake Insights; article body is paid and has not been read.",
+        "zh": "已核实 Earthquake Insights 的标题与引用信息；正文为付费内容，本次未读取。"
       }
     },
     {

@@ -71,8 +71,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2022-09-07",
       "url": "https://doi.org/10.1785/0220220124",
       "summary": {
-        "en": "Abstract read. Rupture propagated down-dip to the north-east; average slip is 260 cm over about 184 km²; the event seems to repeat the 11 May 1962 earthquake.",
-        "zh": "已读摘要。破裂向东北下倾方向传播；约 184 km² 上平均滑动 260 cm；该事件似为 1962 年 5 月 11 日地震的重复。"
+        "en": "Abstract read. Reports down-dip northeast rupture, significant-slip area about 184 km² and average slip 2.60 m; their common threshold is not specified in the abstract.",
+        "zh": "已读摘要。报告向东北下倾破裂、显著滑动区约 184 km²、平均滑动 2.60 m；摘要未说明两者是否采用同一面积阈值。"
       }
     },
     {
@@ -97,8 +97,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2025-09-12",
       "url": "https://doi.org/10.1126/sciadv.adu8259",
       "summary": {
-        "en": "Abstract read. Sea-floor and land geodesy show a shallow slow slip event that migrated from the trench to the hypocentre before the earthquake.",
-        "zh": "已读摘要。海底与陆地大地测量显示，震前有一次浅部慢滑动从海沟迁移到震源。"
+        "en": "Published text and supplement read. The coseismic model uses 15 GNSS offsets and InSAR; ocean-bottom tilt is a comparison.",
+        "zh": "已读发表正文及补充材料。同震模型使用 15 站 GNSS 位移与 InSAR；海底倾斜用于对照。"
       }
     },
     {
@@ -268,6 +268,43 @@ window.SCIENTIFIC_EXPLORATION = {
             "zh": "若可分辨，远震脉冲宽度应显示同样的规律。"
           }
         }
+      ]
+    },
+    {
+      "id": "slow-slip-context",
+      "category": {
+        "en": "Earthquake cycle",
+        "zh": "地震周期"
+      },
+      "title": {
+        "en": "How did offshore slow slip relate to the Acapulco earthquake?",
+        "zh": "海底慢滑动与阿卡普尔科地震有何关系？"
+      },
+      "background": {
+        "en": "Slow slip and strain accumulation in the Guerrero gap were studied before this event [[radiguet2012]].",
+        "zh": "震前已有关于格雷罗地震空区慢滑动与应变积累的研究 [[radiguet2012]]。"
+      },
+      "finding": {
+        "en": "Cruz-Atienza et al. report offshore deformation and discuss possible slow slip before the 2021 earthquake; this report has not inverted those records.",
+        "zh": "Cruz-Atienza 等报告海底形变并讨论 2021 年地震前可能的慢滑动；本报告尚未反演这些记录。"
+      },
+      "approach": {
+        "en": "Compare accessible seafloor time series, onshore GNSS and earthquake rates using consistent reference frames and independent time windows.",
+        "zh": "使用一致参考框架和独立时窗比较可获取的海底时间序列、陆上 GNSS 与地震活动率。"
+      },
+      "hypotheses": {
+        "en": "Offshore slow slip may change loading near the rupture, or the observed transients may have other causes.",
+        "zh": "海底慢滑动可能改变破裂区附近加载，也可能存在其他瞬态形变原因。"
+      },
+      "test": {
+        "en": "Fit instrument drift and oceanographic signals, test alternative source geometries, and compare pre-event changes with other times. Proposed.",
+        "zh": "拟合仪器漂移与海洋信号，检验备选震源几何，并与其他时段的震前变化比较。拟议。"
+      },
+      "preSources": [
+        "radiguet2012"
+      ],
+      "postSources": [
+        "cruzatienza2025"
       ]
     }
   ],

@@ -71,8 +71,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2026-10-13",
       "url": "https://doi.org/10.1029/2026gl122178",
       "summary": {
-        "en": "Abstract read. Relocation with pP–sP depth phases and a seismic reflection line. The mainshock began on the interface or inside the plate, and aftershocks activated steeper structures.",
-        "zh": "已读摘要。用 pP–sP 深度震相重新定位，并结合一条反射地震剖面。主震起始于界面或板块内部，余震激活更陡的构造。"
+        "en": "Published full text, sections 3–6: pP and sP constrain mainshock initiation near 25 km; the authors consider interface-hosted and intraslab alternatives. The steep SFZ structure is inferred, not directly imaged at depth.",
+        "zh": "已核对出版版全文第 3–6 节：pP 与 sP 约束主震起裂深约 25 km；作者保留界面与板内两种解释。陡倾 SFZ 构造为推断，深部没有直接成像。"
       }
     },
     {
@@ -156,12 +156,12 @@ window.SCIENTIFIC_EXPLORATION = {
         {
           "sourceId": "vuan2026",
           "finding": {
-            "en": "Aftershocks mark steeper structures; the mainshock began on the interface or inside the plate.",
-            "zh": "余震标出更陡的构造；主震起始于界面或板块内部。"
+            "en": "Vuan et al. locate initiation near 25 km and discuss both interface and intraslab sources. Aftershock geometry supports a steeper structure, whose deep continuation is inferred.",
+            "zh": "Vuan 等定位起裂深度约 25 km，并讨论界面和板内震源两种方案；余震几何支持较陡构造，其深部延伸为推断。"
           },
           "learning": {
-            "en": "Aftershock geometry gives the steeper fault to test.",
-            "zh": "余震几何可提供待检验的陡断层。"
+            "en": "Compare both alternatives while accounting for location uncertainty and the extrapolated interface; the reflection section does not image the deep steep fault.",
+            "zh": "比较两种方案时应考虑定位误差和外推界面；反射剖面未直接成像深部陡断层。"
           }
         }
       ]
@@ -207,12 +207,12 @@ window.SCIENTIFIC_EXPLORATION = {
         {
           "sourceId": "vuan2026",
           "finding": {
-            "en": "pP–sP phases were used to refine depths because station coverage is limited.",
-            "zh": "由于台站覆盖有限，用 pP–sP 震相改进深度。"
+            "en": "The paper estimates initiation near 25 km using depth phases; relocated seismicity spans approximately 15–35 km.",
+            "zh": "论文利用深度震相估计起裂深度约 25 km；重定位地震主要分布在约 15–35 km 深。"
           },
           "learning": {
-            "en": "The same phases can test our 12 km depth.",
-            "zh": "同样的震相可检验我们的 12 km 深度。"
+            "en": "Initiation depth and moment centroid are distinct; test initiation with observed pP/sP before interpreting the difference from our 12 km centroid.",
+            "zh": "起裂深度与矩心深度不同；解释它与本分析 12 km 矩心之差前，需用观测 pP/sP 检验起裂深度。"
           }
         }
       ]
