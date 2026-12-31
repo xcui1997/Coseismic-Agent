@@ -19,8 +19,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2008-05",
       "url": "https://doi.org/10.1029/2007jb004981",
       "summary": {
-        "en": "Abstract read. Geodetic and coral data give a patchy pattern of coupling: strong beneath the Mentawai islands, low below the Batu islands near the equator, where the locked zone is only a few tens of kilometres wide.",
-        "zh": "已读摘要。大地测量与珊瑚资料显示耦合不均匀：明打威群岛之下强，赤道附近的巴图群岛之下低，闭锁带宽仅几十公里。"
+        "en": "Original methods and inversion: GPS and coral data constrain a spatially variable pre-2004 Sumatran coupling model; it is not a direct 2023 measurement.",
+        "zh": "原刊方法与反演：GPS 和珊瑚资料约束 2004 年前空间不均匀的苏门答腊耦合模型，并非对 2023 年的直接测量。"
       }
     },
     {
@@ -32,8 +32,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2014-09",
       "url": "https://doi.org/10.1002/2014jb011200",
       "summary": {
-        "en": "Abstract read. Coral records give Mw 8.6–8.8 for 1797 and 8.8–8.9 for 1833. The 2007 earthquakes released only a fraction of the moment of the earlier sequence, and coupling changed after 1797.",
-        "zh": "已读摘要。珊瑚记录给出 1797 年 Mw 8.6–8.8、1833 年 8.8–8.9。2007 年地震只释放了此前序列矩的一部分；1797 年后耦合发生变化。"
+        "en": "Original abstract and pp. 7258–7260: coral records reconstruct the 1797–1833 Mentawai rupture sequence and intervening coupling changes.",
+        "zh": "原刊摘要及第 7258–7260 页：珊瑚记录重建明打威 1797–1833 年破裂序列及其间耦合变化。"
       }
     },
     {
@@ -101,8 +101,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "这次地震是否止于强弱耦合的边界？"
       },
       "background": {
-        "en": "Coupling before the event was strong beneath the Mentawai islands and low near the equator [[chlieh2008]].",
-        "zh": "震前明打威群岛之下耦合强，赤道附近耦合低 [[chlieh2008]]。"
+        "en": "A pre-2004 geodetic and coral model inferred strong coupling beneath the Mentawai islands and lower coupling near the Batu islands [[chlieh2008]].",
+        "zh": "基于 2004 年前大地测量与珊瑚资料的模型推断，明打威群岛下方耦合强，巴图群岛附近耦合较低 [[chlieh2008]]。"
       },
       "finding": {
         "en": "The rupture is compact (L80 28 km, 24–33 km between seeds) and slip is low (0.7–1.1 m). The two planes fit equally well, and no back-projection frame is usable, so we cannot say in which direction the rupture stopped.",
@@ -153,8 +153,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "地震矩与机制对深度和断层几何有多敏感？"
       },
       "background": {
-        "en": "The interface can only be compared with coupling models if the moment is reliable. Coupling here changes over short distances [[chlieh2008]].",
-        "zh": "只有地震矩可靠，才能与耦合模型比较。此处耦合在短距离内变化 [[chlieh2008]]。"
+        "en": "Comparing slip with a historical coupling map requires spatially resolved fault geometry and uncertainties [[chlieh2008]].",
+        "zh": "将滑动与历史耦合图进行空间比较，需要可分辨的断层几何与不确定度 [[chlieh2008]]。"
       },
       "finding": {
         "en": "Our W-phase tensor has Mw 6.97 and two nodal planes dipping 73° and 17°. The selected FF uses the steep plane and has Mw 6.98; the two-plane comparison is unresolved.",

@@ -19,8 +19,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2008-08",
       "url": "https://doi.org/10.1111/j.1365-246x.2008.03838.x",
       "summary": {
-        "en": "Abstract read. High moment release and down-dip extension at 100–200 km depth east of Roma suggest a slab rupture front moving east at about 100 km per million years.",
-        "zh": "已读摘要。罗马岛以东 100–200 km 深处的高矩释放与下倾拉张，提示板片撕裂前缘以约每百万年 100 km 向东推进。"
+        "en": "Original pp. 659, 665 and 669–670: Damar moment release motivates a regional eastward slab-front hypothesis and a narrow zone of slab-parallel pressure axes.",
+        "zh": "原刊第 659、665、669–670 页：达马尔区域的矩释放支持讨论向东推进的板片前缘，并显示压轴平行板片的狭窄区域。"
       }
     },
     {
@@ -45,8 +45,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2010-03",
       "url": "https://doi.org/10.1016/j.tecto.2009.08.027",
       "summary": {
-        "en": "Title and metadata read. A study of the seismic response to slab rupture beneath the Savu Sea, west of this event.",
-        "zh": "已读题名与元数据。关于本事件以西萨武海之下板片撕裂地震响应的研究。"
+        "en": "Original pp. 112 and 117–118: CMT seismicity reveals regional contrasts, including down-dip compression beneath the Savu/Flores region.",
+        "zh": "原刊第 112、117–118 页：CMT 地震活动显示区域差异，包括萨武／弗洛勒斯地区板片沿倾向受压。"
       }
     },
     {
@@ -88,12 +88,12 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "这次地震是否记录了撕裂前缘之前班达板片的拉伸？"
       },
       "background": {
-        "en": "Down-dip extension at 100–200 km depth has been linked to a slab rupture front moving east from Roma; farther ahead, a narrow zone shows unusual compression [[sandiford2008]]. The slab response farther west has also been studied [[ely2010]].",
-        "zh": "100–200 km 深处的下倾拉张被认为与由罗马岛向东推进的板片撕裂前缘有关；更前方有一狭窄带显示异常挤压 [[sandiford2008]]。更西侧的板片响应也有研究 [[ely2010]]。"
+        "en": "A regional study proposed an eastward slab-rupture front near Roma and a narrow zone of slab-parallel pressure axes farther east [[sandiford2008]]. A separate study examined the Savu Sea slab to the west [[ely2010]].",
+        "zh": "区域研究提出罗马岛附近向东推进的板片撕裂前缘，以及更东侧压轴平行板片的狭窄区域 [[sandiford2008]]。另一项研究分析了西侧萨武海板片 [[ely2010]]。"
       },
       "finding": {
-        "en": "The mechanism has a steep tension axis and a nearly horizontal north–south pressure axis. This fits stretching along a steep slab, but we have not compared it with the local slab dip. The source is compact (L80 27–36 km, about 15 s). The two planes fit equally well (+0.0 %, noise 2.7 %), so the fault itself is unknown. No back-projection was possible.",
-        "zh": "机制的张轴较陡，压轴近水平、近南北向。这与陡倾板片的拉伸相容，但尚未与当地板片倾角比较。震源紧凑（L80 27–36 km，约 15 秒）。两个节面拟合同样好（+0.0%，噪声 2.7%），因此断层面未知。无法做反投影。"
+        "en": "The mechanism has a steep tension axis and a nearly horizontal north–south pressure axis. Whether the tension axis follows the local slab dip has not been tested. The source has L80 27–36 km and Tmain about 15 s. The two planes fit equally well (+0.0 %, noise 2.7 %), so the fault itself is unknown. No back-projection was possible.",
+        "zh": "机制的张轴较陡，压轴近水平、近南北向；张轴是否沿当地板片下倾方向尚未检验。震源 L80 为 27–36 km，Tmain 约 15 秒。两个节面拟合同样好（+0.0%，噪声 2.7%），断层面未知。无法做反投影。"
       },
       "approach": {
         "en": "Compare the tension axis with the slab dip at this point, and relocate the aftershocks to find the fault plane.",

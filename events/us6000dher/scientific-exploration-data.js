@@ -58,8 +58,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2022-04",
       "url": "https://doi.org/10.1016/j.epsl.2022.117439",
       "summary": {
-        "en": "Title only. The title links fluids and seamount subduction to the mechanism of this event.",
-        "zh": "仅见标题。标题将流体与海山俯冲同本事件的机制联系起来。"
+        "en": "Publisher abstract: regional P/S tomography is interpreted in terms of interplate coupling and the 2021 event; no event-specific slip distribution is supplied in the abstract.",
+        "zh": "出版社摘要：区域 P/S 层析成像用于讨论板间耦合及 2021 年事件；摘要未给出本事件的滑动分布。"
       }
     },
     {
