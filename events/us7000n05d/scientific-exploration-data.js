@@ -45,8 +45,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2010-09",
       "url": "https://doi.org/10.1029/2009jb007106",
       "summary": {
-        "en": "Abstract read. The 2005 rupture had two patches of large slip, possibly linked to the two layers of the double seismic zone and to fluid from dehydration.",
-        "zh": "已读摘要。2005 年破裂有两个大滑动区，可能与双地震带的两层以及脱水流体有关。"
+        "en": "Original sections 4.3–5: two major 2005 slip patches appear in seven tested models, but their orientation varies with the model; the selected model has a later western patch. The 2010 correction has not been reviewed.",
+        "zh": "原文第 4.3–5 节：2005 年的七种模型均出现两个主要滑动区，但排列方向随模型变化；选定模型中西侧滑动区较晚。2010 年勘误尚未取得。"
       }
     },
     {
@@ -167,8 +167,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "数据能否分辨破裂方向与速度？"
       },
       "background": {
-        "en": "The 2005 rupture moved between two patches in a nearly east–west line [[kuge2010]], so direction can reflect structure inside the slab.",
-        "zh": "2005 年破裂在近东西向排列的两个滑动区之间传播 [[kuge2010]]，因此方向可能反映板片内部结构。"
+        "en": "For the separate 2005 earthquake, most tested models place two slip patches near east–west to southeast–northwest; the selected model has later western slip, but orientation varies with velocity and source assumptions [[kuge2010]].",
+        "zh": "对于另一次 2005 年地震，多数模型中两个滑动区大致沿东西至东南—西北排列，选定模型的西侧滑动较晚；排列方向随速度和震源假设变化 [[kuge2010]]。"
       },
       "finding": {
         "en": "We cannot test this yet. The only back-projection array (North America) fails the resolution check, and the slip is short along strike (L80 37 km). Speed caps of 4–6 km/s fit similarly, so no rupture speed is measured.",
