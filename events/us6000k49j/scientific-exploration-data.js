@@ -19,8 +19,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "1996-03-15",
       "url": "https://doi.org/10.1126/science.271.5255.1566",
       "summary": {
-        "en": "Abstract read. Tomography shows a continuous slab from the surface to the lower mantle below Java, deflected where it enters the lower mantle, and slab material to at least 1500 km depth.",
-        "zh": "已读摘要。层析成像显示爪哇之下的板片从地表连续至下地幔，在进入下地幔处偏折；板片物质至少延伸到 1500 km。"
+        "en": "Original pp. 1566–1570: regional tomography images the Java slab to the lower mantle with a local deflection; this is a structural model, not the 2023 source mechanism.",
+        "zh": "原刊第 1566–1570 页：区域层析成像显示爪哇板片延伸向下地幔并局部偏折；这是构造模型，不是 2023 年震源机制。"
       }
     },
     {
@@ -32,8 +32,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2012-12-05",
       "url": "https://doi.org/10.1093/gji/ggs054",
       "summary": {
-        "en": "Abstract read. Slab folds in the transition zone concentrate deep earthquakes; synforms show in-plane compression, antiforms in-plane extension or a mixture.",
-        "zh": "已读摘要。地幔过渡带中的板片褶皱使深震集中；向形处为板片面内挤压，背形处为面内拉张或两者混合。"
+        "en": "Original methods and regional examples: slab synforms commonly show in-plane compression; antiforms show extension or mixed mechanisms. These are regional interpreted trends.",
+        "zh": "原文方法和区域实例：板片向形常见面内挤压；背形可表现拉张或混合机制。这些是区域解释趋势。"
       }
     },
     {
@@ -45,8 +45,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2014-12-12",
       "url": "https://doi.org/10.1002/2014gl061916",
       "summary": {
-        "en": "Abstract read. Scaled durations of 600 intermediate-depth and deep earthquakes show no depth dependence, but differ between subduction zones.",
-        "zh": "已读摘要。600 次中深源与深源地震的归一化持续时间不随深度变化，但在不同俯冲带之间有差异。"
+        "en": "Original methods and sections 3–4: 642 retained source time functions were corrected for magnitude and velocity; moment–duration scaling shows no systematic depth trend, while scaled duration varies by region.",
+        "zh": "原文方法及第 3–4 节：642 个保留的震源时间函数经震级和速度校正；矩—持续时间标度无系统性深度变化，归一化持续时间有区域差异。"
       }
     },
     {
@@ -101,8 +101,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "这次约 595 km 深的正断层地震反映板片褶皱还是板片拉力？"
       },
       "background": {
-        "en": "The slab is deflected where it enters the lower mantle below Java [[widiyantoro1996]]. Elsewhere, slab antiforms show in-plane extension and synforms show compression [[myhill2012]].",
-        "zh": "爪哇之下的板片在进入下地幔处偏折 [[widiyantoro1996]]。在其他地区，板片背形处为面内拉张，向形处为挤压 [[myhill2012]]。"
+        "en": "Tomography interprets a deflection where the slab enters the lower mantle below Java [[widiyantoro1996]]. Other regional examples associate synforms with in-plane compression and antiforms with extension or mixed mechanisms [[myhill2012]].",
+        "zh": "层析模型解释爪哇下方板片在进入下地幔处发生偏折 [[widiyantoro1996]]。其他区域实例显示向形常伴面内挤压，背形可表现拉张或混合机制 [[myhill2012]]。"
       },
       "finding": {
         "en": "We also find a normal mechanism (290/63/280), and its two planes agree with the USGS planes (mean difference 4°). The finite-fault centroid is 596 km deep, but the W-phase centroid is at 540 km. The fault plane is not resolved. One event cannot show a bend.",
@@ -154,8 +154,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "深源地震的源时间过程能被约束到什么程度？"
       },
       "background": {
-        "en": "A global study of 600 events found that scaled durations do not depend on depth but differ between subduction zones [[poli2014]]. Reliable durations are therefore needed for each region.",
-        "zh": "对 600 次地震的全球研究发现，归一化持续时间不随深度变化，但在俯冲带之间有差异 [[poli2014]]。因此需要各区域可靠的持续时间。"
+        "en": "A global study retained 642 source time functions and found no systematic depth trend in moment–duration scaling; corrected durations differ among subduction zones [[poli2014]].",
+        "zh": "一项全球研究保留 642 个震源时间函数，发现矩—持续时间标度无系统性深度趋势；经校正的持续时间在不同俯冲带间存在差异 [[poli2014]]。"
       },
       "finding": {
         "en": "The main pulse ends at 11–12 s, but t95 is 25–28 s because of a weak tail. Speed caps of 4–6 km/s fit better and shorten t95 to 18–24 s. A cap is not a measured speed, and no back-projection frame is usable.",

@@ -32,8 +32,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2005-05",
       "url": "https://doi.org/10.1029/2004jb003308",
       "summary": {
-        "en": "Abstract read. Gravity and topography indicate that the Pacific plate loses much of its elastic strength between the outer rise and the Kermadec trench axis.",
-        "zh": "已读摘要。重力与地形表明，太平洋板块从外缘隆起到克马德克海沟轴部丧失了大部分弹性强度。"
+        "en": "Original sections 5–6: regional ship-track gravity and bathymetry admittance suggests lower effective flexural rigidity near the Kermadec trench; loading history and the plate model affect the estimate.",
+        "zh": "原文第 5–6 节：区域航迹重力与地形导纳显示克马德克海沟附近的有效挠曲刚度较低；估计受加载历史与板块模型影响。"
       }
     },
     {
@@ -101,8 +101,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "这是弯曲太平洋板块内的拉张还是挤压？"
       },
       "background": {
-        "en": "The Pacific plate weakens strongly as it bends into the trench [[billen2005]]. Oblique compression inside the plate is also known here: the 1986 event combined strike-slip and thrust motion [[lundgren1989]].",
-        "zh": "太平洋板块弯入海沟时强度明显降低 [[billen2005]]。此处板块内也有斜向挤压：1986 年地震兼有走滑与逆冲 [[lundgren1989]]。"
+        "en": "Regional gravity–topography modelling suggests lower effective flexural rigidity toward the trench [[billen2005]]. The separate 1986 Kermadec event combined strike-slip and thrust motion inside the plate [[lundgren1989]].",
+        "zh": "区域重力—地形模型提示海沟附近有效挠曲刚度降低 [[billen2005]]。另一次 1986 年克马德克事件在板块内部兼有走滑与逆冲 [[lundgren1989]]。"
       },
       "finding": {
         "en": "Our solution (322°/78°, rake −108°) has mainly normal slip; the USGS solution (206°/88°, rake 66°) has a reverse part. The planes differ by 48°. Our mechanism is in the shallow, indeterminate class and has deviatoric 2|ε| of 46 %. The fit prefers the gentle plane (198°/21°), but this has little meaning while the mechanism is uncertain.",

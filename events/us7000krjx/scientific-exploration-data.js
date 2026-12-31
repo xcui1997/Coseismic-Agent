@@ -19,8 +19,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "1996-03-15",
       "url": "https://doi.org/10.1126/science.271.5255.1566",
       "summary": {
-        "en": "Abstract read. Tomography shows the Sunda slab reaching at least 1500 km depth. It is continuous below Java but seems detached beneath Sumatra.",
-        "zh": "已读摘要。层析成像显示巽他板片至少达 1500 km 深。它在爪哇之下连续，在苏门答腊之下似已拆离。"
+        "en": "Original pp. 1566–1570: regional tomography images a continuous Java slab toward the lower mantle with a local deflection; the model is not a 2023 rupture measurement.",
+        "zh": "原刊第 1566–1570 页：区域层析成像显示爪哇板片连续延伸向下地幔并局部偏折；模型并非 2023 年破裂观测。"
       }
     },
     {
@@ -45,8 +45,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2011-03-11",
       "url": "https://doi.org/10.1029/2011gl046807",
       "summary": {
-        "en": "Abstract read. Back-projection of teleseismic P waves from recent deep earthquakes: rupture velocities are below 60 % of the shear-wave speed, except at 530–610 km depth.",
-        "zh": "已读摘要。用远震 P 波反投影研究近年深震：除 530–610 km 深度外，破裂速度低于剪切波速度的 60%。"
+        "en": "Original methods and discussion: teleseismic P back-projection of selected deep earthquakes gives speeds below 60% of shear velocity outside 530–610 km; this is a sample result, not a universal cap.",
+        "zh": "原文方法与讨论：对选定深震进行远震 P 波反投影，530–610 km 以外的速度低于剪切波速的 60%；这是样本结果，并非普适速度上限。"
       }
     },
     {
@@ -153,8 +153,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "破裂是否如该深度的推测那样缓慢？"
       },
       "background": {
-        "en": "Rupture below 60 % of the shear-wave speed was reported outside 530–610 km depth [[suzuki2011]]; this event is at about 500 km.",
-        "zh": "530–610 km 以外的深震被报道破裂速度低于剪切波速度的 60% [[suzuki2011]]；本事件约在 500 km。"
+        "en": "A selected deep-earthquake back-projection sample reported speeds below 60% of shear velocity outside 530–610 km [[suzuki2011]]; our event is at about 500 km.",
+        "zh": "一组选定深震的反投影结果显示，530–610 km 以外的破裂速度低于剪切波速的 60% [[suzuki2011]]；本事件约在 500 km。"
       },
       "finding": {
         "en": "A 2 km/s cap fits 12.9 % worse and 6 km/s 3.1 % better than our 3.125 km/s model (noise 2.0 %). A cap is not a measured speed, the source is compact (L80 31 km), and there is no back-projection.",
