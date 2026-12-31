@@ -19,8 +19,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2019-03-04",
       "url": "https://doi.org/10.1029/2018gl080997",
       "summary": {
-        "en": "Abstract read. The two 2018 deep earthquakes ruptured at 4.1 km/s (Mw 8.2) and 2.5 km/s (Mw 7.9); at least two mechanisms are proposed for deep rupture in the region.",
-        "zh": "已读摘要。2018 年两次深震的破裂速度分别为 4.1 km/s（Mw 8.2）与 2.5 km/s（Mw 7.9）；作者提出该区深震破裂至少有两种机制。"
+        "en": "Original pp. 1, 4 and 10–12: P-wave directivity fits give 4.1 and 2.5 km/s for separate 2018 events using a 1-D unilateral horizontal rupture approximation.",
+        "zh": "原刊第 1、4、10–12 页：两个独立 2018 年事件的 P 波方向性拟合给出 4.1 和 2.5 km/s，采用一维水平单侧破裂近似。"
       }
     },
     {
@@ -32,8 +32,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "1997-07-10",
       "url": "https://doi.org/10.1029/96jb03185",
       "summary": {
-        "en": "Abstract read. Waveforms and aftershocks indicate rupture on the near-vertical plane of the 1994 deep Tonga earthquake; rupture ended 10–20 km outside the previously active seismic zone.",
-        "zh": "已读摘要。波形与余震表明 1994 年汤加深震沿近直立节面破裂；破裂止于原有地震活动带之外 10–20 km。"
+        "en": "Original accessible text and abstract: waveforms and aftershocks support a near-vertical fault for the separate 1994 Tonga earthquake, with rupture beyond the previous seismic zone.",
+        "zh": "可访问原文与摘要：波形和余震支持另一次 1994 年汤加地震的近直立断层，破裂超出先前地震活动带。"
       }
     },
     {
@@ -45,8 +45,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2010-09",
       "url": "https://doi.org/10.1029/2009jb007071",
       "summary": {
-        "en": "Abstract read. Synthetic tests show that differences in rupture duration between stations can identify the fault plane of deep earthquakes when stations surround the event; earlier work found only subhorizontal planes at 100–300 km in Tonga and Middle America.",
-        "zh": "已读摘要。合成检验表明，若台站环绕震源，各台破裂持续时间的差异可识别深震断层面；此前研究在汤加与中美洲 100–300 km 深处只识别出近水平断层面。"
+        "en": "Reproduced abstract: 120 synthetic events vary source, noise and station distribution to assess directivity and fault-plane resolution.",
+        "zh": "可读摘要：120 个合成事件改变震源、噪声与台站分布，评估方向性及断层面分辨率。"
       }
     },
     {
@@ -126,8 +126,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "本次破裂是像 2018 年 M<sub>w</sub> 8.2 地震那样快，还是像 M<sub>w</sub> 7.9 地震那样慢？"
       },
       "background": {
-        "en": "The two 2018 earthquakes ruptured at 4.1 and 2.5 km/s, although they occurred in the same region within days [[fan2019]].",
-        "zh": "2018 年两次地震发生在同一区域、相隔数日，破裂速度却分别为 4.1 与 2.5 km/s [[fan2019]]。"
+        "en": "For two separate 2018 events, P-wave directivity fits estimate 4.1 and 2.5 km/s using a 1-D unilateral horizontal rupture model [[fan2019]].",
+        "zh": "对另两次 2018 年地震，P 波方向性拟合给出 4.1 与 2.5 km/s，采用一维水平单侧破裂模型 [[fan2019]]。"
       },
       "finding": {
         "en": "Relative to the three-seed A-grid mean, 2 and 2.5 km/s caps worsen total objective by 12.03% and 4.82%; data misfit changes +0.78% and +0.21%. The selected FF has L80 28 km, Tmain 14.9 s and t95 25.3 s. Caps are not observed speeds.",

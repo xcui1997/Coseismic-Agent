@@ -45,8 +45,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2010-09",
       "url": "https://doi.org/10.1029/2009jb007071",
       "summary": {
-        "en": "Abstract read. Synthetic tests show that differences in rupture duration between stations can identify the fault plane of deep earthquakes when stations surround the event; earlier work found only subhorizontal planes at 100–300 km in Tonga and Middle America.",
-        "zh": "已读摘要。合成检验表明，若台站环绕震源，各台破裂持续时间的差异可识别深震断层面；此前研究在汤加与中美洲 100–300 km 深处只识别出近水平断层面。"
+        "en": "Reproduced abstract: 120 synthetic deep earthquakes vary source, noise and station geometry to evaluate fault-plane resolution; earlier 100–300 km subhorizontal results refer to selected Tonga and Middle America events.",
+        "zh": "可读摘要：120 个合成深震改变震源、噪声和台站几何以评估断层面分辨率；此前 100–300 km 的近水平结果仅对应选定汤加和中美洲地震。"
       }
     },
     {

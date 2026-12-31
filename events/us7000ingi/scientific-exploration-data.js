@@ -19,8 +19,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2021-04-09",
       "url": "https://doi.org/10.1029/2020gl091331",
       "summary": {
-        "en": "Abstract read. Geodynamic models suggest that a relic slab from the Vanuatu Trench collides with the Tonga slab and controls its steeper dip and transition-zone earthquakes; about two-thirds of global deep-focus earthquakes occur here.",
-        "zh": "已读摘要。地球动力学模型表明，来自瓦努阿图海沟的残留板片与汤加板片碰撞，控制其较陡倾角与过渡带地震；全球约三分之二的深源地震发生于此。"
+        "en": "Original methods and results: 2-D time-dependent geodynamic simulations associate an inferred relic-slab interaction with Tonga slab geometry and stress; this is a regional model.",
+        "zh": "原文方法与结果：二维随时间变化的地球动力学模拟将推断的残余板片相互作用与汤加板片几何和应力联系起来；这是区域模型。"
       }
     },
     {
@@ -32,8 +32,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2012-08-01",
       "url": "https://doi.org/10.1785/0120110272",
       "summary": {
-        "en": "Abstract read. Among similar deep earthquakes at 480–650 km depth, only one pair appears to re-rupture the same fault; the other pairs are offset or do not overlap.",
-        "zh": "已读摘要。在 480–650 km 深处的相似深震中，只有一对似乎在同一断层上重复破裂；其余地震对相互错开或不重叠。"
+        "en": "Original abstract and relocation analysis: one deep doublet appears to repeat with <0.4 km separation and overlapping assumed circular rupture areas; most similar pairs are offset or nonoverlapping.",
+        "zh": "原文摘要与相对定位分析：一个深震双震的间距小于 0.4 km、假设圆形破裂区重叠，可能为重复地震；多数相似震对错开或不重叠。"
       }
     },
     {
@@ -45,8 +45,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2012-03-27",
       "url": "https://doi.org/10.1111/j.1365-246x.2012.05419.x",
       "summary": {
-        "en": "Abstract read. W-phase solutions for 815 earthquakes agree well with Global CMT; when a large earthquake occurs shortly before the target, its synthetics are subtracted before the inversion.",
-        "zh": "已读摘要。815 次地震的 W 震相解与 Global CMT 吻合良好；若目标地震前不久有另一大地震，则先减去其合成波形再反演。"
+        "en": "Original section 4.5, p. 20: earlier-event synthetics are subtracted sequentially for the separate 2009 Vanuatu sequence before subsequent W-phase inversions.",
+        "zh": "原文第 4.5 节、第 20 页：对另一次 2009 年瓦努阿图序列，依次减去先前事件合成波形，再反演后续 W 震相。"
       }
     },
     {
@@ -112,8 +112,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "M 6.8 地震与本次地震是否破裂了同一断层的相邻部分？"
       },
       "background": {
-        "en": "Most similar deep earthquakes in this slab are offset from each other or do not overlap [[yu2012]]. Whether two large events 12 min apart share a fault is a separate question.",
-        "zh": "该板片中多数相似深震相互错开或不重叠 [[yu2012]]。相隔 12 分钟的两次大地震是否同属一条断层，是另一个问题。"
+        "en": "Most similar deep-earthquake pairs in a historical Tonga–Fiji sample are offset or have nonoverlapping estimated rupture areas; one pair may repeat on the same fault [[yu2012]]. The 2022 pair requires its own test.",
+        "zh": "汤加—斐济历史深震样本中，多数相似震对相互错开或估计破裂区不重叠；其中一对可能重复破裂同一断层 [[yu2012]]。2022 年震对需要单独检验。"
       },
       "finding": {
         "en": "The retained FF has L80 26 km, Tmain 12.7 s and t95 25.3 s. The eleven-frame near-slip statistic is from an earlier reference-clock selection, not the current continuous BP figure; the M6.8 has not been relocated here.",
