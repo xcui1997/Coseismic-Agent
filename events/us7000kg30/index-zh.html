@@ -5,12 +5,12 @@
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <meta content="us7000kg30 的远场震源报告。" name="description"/>
 <title>2023 年 M7.2 2023 Sand Point, Alaska Earthquake | 地震破裂分析</title>
-<link href="../../assets/style.css?v=273ef50976" rel="stylesheet"/>
+<link href="../../assets/style.css?v=ed1b75075a" rel="stylesheet"/>
 <script>document.documentElement.classList.add("js");</script>
-<script defer="" src="../../assets/tabs.js?v=273ef50976"></script>
-<link href="../../assets/scientific-exploration.css?v=273ef50976" rel="stylesheet"/><script defer="" src="scientific-exploration-data.js?v=273ef50976"></script><script defer="" src="../../assets/scientific-exploration.js?v=273ef50976"></script></head>
+<script defer="" src="../../assets/tabs.js?v=ed1b75075a"></script>
+<link href="../../assets/scientific-exploration.css?v=ed1b75075a" rel="stylesheet"/><script defer="" src="scientific-exploration-data.js?v=ed1b75075a"></script><script defer="" src="../../assets/scientific-exploration.js?v=ed1b75075a"></script></head>
 <body>
-<header class="site-header"><div class="wrap header-inner"><a class="brand" href="../../index-zh.html?v=273ef50976">EARTHQUAKE <span>RESEARCH</span></a><div class="header-actions"><span class="header-note">事件报告 · 研究结果</span><nav aria-label="选择语言" class="language-switch"><a aria-current="page" href="index-zh.html?v=273ef50976" lang="zh-CN">中文</a><a href="index.html?v=273ef50976" lang="en">English</a></nav></div></div></header>
+<header class="site-header"><div class="wrap header-inner"><a class="brand" href="../../index-zh.html?v=ed1b75075a">EARTHQUAKE <span>RESEARCH</span></a><div class="header-actions"><span class="header-note">事件报告 · 研究结果</span><nav aria-label="选择语言" class="language-switch"><a aria-current="page" href="index-zh.html?v=ed1b75075a" lang="zh-CN">中文</a><a href="index.html?v=ed1b75075a" lang="en">English</a></nav></div></div></header>
 <main id="top">
 <section class="hero wrap">
 <div class="eyebrow">EVENT REPORT <span> / </span> US7000KG30</div>
@@ -38,7 +38,7 @@
 <div class="section-head"><p class="kicker">OVERVIEW</p><h2>事件概览</h2></div>
 <div class="section-body">
 <p class="lead">自有 W-phase M<sub>w</sub> 7.16（57/71/83 · 257/20/109）。B1：最大滑动 1.1–2.3 m，持续时间约 15 秒（15–20 秒）；断层面未分辨。未使用任何参考机制或模型作为输入（D-04）。</p>
-<div class="status-note"><strong>当前进展</strong><span>A、B1、B2 与科学问题已完成。C 尚未运行。</span></div>
+<div class="status-note"><strong>当前进展</strong><span>已展示 A、B1、B2 和两组 NP1 GNSS 联合试验。</span></div>
 </div>
 </section>
 <div aria-labelledby="tab-automatic" id="panel-automatic" role="tabpanel" tabindex="0">
@@ -100,7 +100,7 @@
 <section class="section stage-section" id="nearfield">
 <div class="section-head"><div class="stage-marker small">C</div><p class="kicker">JOINT INVERSION</p><h2>近场联合反演</h2></div>
 <div class="section-body">
-<div class="empty-state"><span aria-hidden="true" class="empty-mark">—</span><div><h3>尚未生成</h3><p>本事件尚未进行近场联合反演。</p></div></div>
+<p class="slot-summary">C8 全部台站加权 RMS 4.97 → 4.88 mm。C6 训练 6 站，比较按地理位置选出的 2 个非盲留出站：6.20 → 6.14 mm。三种模型均采用同一陡倾 NP1 网格。</p><figure><img alt="配对滑动与 GNSS 地图" loading="lazy" src="figures/sandpoint2023-joint-map.png"/><figcaption>同一 NP1 几何与滑动色标。黑箭头为 USGS ITRF2014 台站阶跃，蓝箭头为预测；1 cm 位移按 20 km 显示。红色三角为 C6 非盲留出站，C8 中参与训练；插图放大滑动。</figcaption></figure><figure><img alt="观测与预测 ENU 阶跃" loading="lazy" src="figures/sandpoint2023-joint-stations.png"/><figcaption>误差条为 USGS 形式误差；反演采用分量权重，并非完整协方差。红色站名为 C6 留出站。</figcaption></figure><figure><img alt="代表性观测与预测波形" loading="lazy" src="figures/sandpoint2023-joint-waveforms.png"/><figcaption>Ctrl 与 C8：每类展示单道 NRMSE 改变量最接近中位数的训练波形；时间相对各自拟合窗。</figcaption></figure><div class="metrics"><div><span>C8 全站 RMS</span><b>4.97 → 4.88 mm</b></div><div><span>C6 留出站 RMS</span><b>6.20 → 6.14 mm</b></div><div><span>P 波 NRMSE：ctrl → C8</span><b>0.654 → 0.655</b></div><div><span>NP2 远场正演 RMS</span><b>5.09 mm</b></div></div><p class="figure-links"><a href="data/sandpoint2023-joint-models.zip">模型产品</a> · <a href="data/sandpoint2023-joint-metrics.json">指标与来源</a> · <a href="https://earthquake.usgs.gov/monitoring/gps/Alaska_ITRF2014/offsets">USGS 台站模型阶跃</a> · <a href="https://earthquake.usgs.gov/monitoring/gps/Alaska_ITRF2014/ac12">USGS 台站信息</a></p><details class="aux"><summary>辅助图与说明</summary><div class="details-body"><p>USGS ITRF2014 数值是台站模型阶跃，并非直接分离的瞬时同震位移。200 km 内 12 站中有 8 站满足预设震前后日解覆盖；AC28、AV34、AV40 和 AV38 因附近日解缺失被排除；C6 在查看数据后留出北侧 AC41 和西侧 AB06。U/N/E 相对权重为 0.5/1/1。</p></div></details><details><summary>波形权衡与观测时间窗</summary><div class="details-body"><p>汇总训练波形 NRMSE，ctrl → C6：P 0.654 → 0.652, SH 0.672 → 0.680, Rayleigh 0.394 → 0.388, Love 0.892 → 0.890；ctrl → C8：P 0.654 → 0.655, SH 0.672 → 0.676, Rayleigh 0.394 → 0.392, Love 0.892 → 0.892。ctrl / C6 / C8 的矩率 t95 分别为 18.8 / 33.3 / 20.6 秒；静态位移不直接决定持续时间。</p><p>固定模型下，以 7 月 17–18 日与 9–15 日日解中位差代替阶跃，全站 RMS 为 4.42 / 4.37 / 4.33 mm；未重新反演。这些数据来自相同台站，可能含早期震后形变。</p></div></details><details><summary>另一节面的静态正演对照</summary><div class="details-body"><p>已保存的缓倾 NP2 远场模型（256.83°/19.64°）正演同一 8 站的 RMS 为 5.09 mm，陡倾 NP1 远场 ctrl 为 4.97 mm。此处未对 NP2 开展联合反演；两者几何、网格及已保存滑动均不同，差异不能仅归因于倾角。Filippova 等结合区域板片几何优选缓倾面 <sup class="cite"><a href="#cite-filippova2025">4</a></sup>。</p></div></details>
 </div>
 </section>
 </div>
