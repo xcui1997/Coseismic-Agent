@@ -19,8 +19,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2007-05",
       "url": "https://doi.org/10.1029/2006jb004677",
       "summary": {
-        "en": "Abstract read. Directivity of 82 earthquakes at 100 km depth or more identifies 25 fault planes. Between 100 and 300 km all of them are subhorizontal and ruptures propagate subhorizontally.",
-        "zh": "已读摘要。对 82 次深度不小于 100 km 的地震做方向性分析，识别出 25 个断层面；100–300 km 深处全部近水平，破裂也沿近水平方向传播。"
+        "en": "Full-text sections 4–5.3: of 82 deep events, 31 are at 100–300 km and nine of those have identified fault planes; all nine are subhorizontal.",
+        "zh": "正文第 4–5.3 节：82 个深源事件中，31 个位于 100–300 km 深处，其中 9 个识别出断层面，且均为近水平。"
       }
     },
     {
@@ -32,8 +32,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2017-01-06",
       "url": "https://doi.org/10.1126/sciadv.1601755",
       "summary": {
-        "en": "Abstract read. The Tonga double seismic zone extends to about 300 km depth, with an upper plane in downdip compression and a lower plane in downdip tension about 30 km apart.",
-        "zh": "已读摘要。汤加双地震带延伸到约 300 km 深，上层沿倾向挤压，下层沿倾向拉张，两层相距约 30 km。"
+        "en": "Original pp. 1–4: the Tonga double seismic zone extends to about 300 km, with upper downdip compression and lower downdip tension separated by roughly 30 km.",
+        "zh": "原刊第 1–4 页：汤加双地震带延伸至约 300 km，上层沿倾向挤压、下层沿倾向拉张，两层间隔约 30 km。"
       }
     },
     {
@@ -126,8 +126,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "距震中 60 km 以外的台阵能量来自什么？"
       },
       "background": {
-        "en": "Ruptures at this depth in Tonga–Kermadec propagate subhorizontally, usually away from the top of the slab [[warren2007]]. A rupture longer than 60 km would be a strong case.",
-        "zh": "该区这一深度的破裂沿近水平方向传播，通常背离板片顶面 [[warren2007]]。若破裂长于 60 km，将是很强的例证。"
+        "en": "For intermediate-depth earthquakes with identified planes, ruptures in one Tonga–Kermadec study generally propagated subhorizontally and away from the slab top [[warren2007]].",
+        "zh": "在一项汤加—克马德克研究中，已识别断层面的中深源地震破裂通常近水平传播并背离板片顶面 [[warren2007]]。"
       },
       "finding": {
         "en": "The selected FF has L80 34 km and Tmain 17 s. In an earlier reference-clock analysis, 11 of 29 selected BP frames were beyond the old grid; this is not a measurement from the current continuous-peak display.",

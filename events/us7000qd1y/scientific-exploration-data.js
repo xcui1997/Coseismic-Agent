@@ -19,8 +19,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2021-03-26",
       "url": "https://doi.org/10.1126/sciadv.abf7590",
       "summary": {
-        "en": "Abstract read. The Mw 7.8 thrust earthquake of July 2020 was followed in October by an Mw 7.6 strike-slip earthquake in the Shumagin Gap. Stress modelling favours the strike-slip event if coupling in the gap is low.",
-        "zh": "已读摘要。2020 年 7 月 Mw 7.8 逆冲地震之后，10 月在舒马金空区发生 Mw 7.6 走滑地震。应力模拟表明，空区耦合低时有利于该走滑地震发生。"
+        "en": "Full-text Results and modeled stresses: the 2020 strike-slip event is favored in a model with a weakly coupled Shumagin gap adjacent to a locked region.",
+        "zh": "正文结果与应力模拟：在闭锁区毗邻弱耦合舒马金空区的模型中，2020 年走滑地震受到促进。"
       }
     },
     {
@@ -178,8 +178,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "滑动是否全部在板片内，还是有一部分到达板块界面？"
       },
       "background": {
-        "en": "In 2020 the strike-slip event broke the slab at 19–39 km depth, within the depth range of the megathrust slip of the M 7.8 event [[jiang2022]]. Low coupling favours such strike-slip events [[herman2021]].",
-        "zh": "2020 年走滑地震在 19–39 km 深处破裂板片，与 M 7.8 地震的界面滑动处于同一深度范围 [[jiang2022]]。低耦合有利于此类走滑地震 [[herman2021]]。"
+        "en": "In 2020 the strike-slip event broke the slab at 19–39 km depth, overlapping the depth range of the M7.8 megathrust slip [[jiang2022]]. A weakly coupled gap in the modeled geometry favors the 2020 strike-slip fault [[herman2021]].",
+        "zh": "2020 年走滑地震在 19–39 km 深处破裂板片，与 M7.8 界面滑动的深度范围重叠 [[jiang2022]]。在论文给定的几何模型中，弱耦合空区有利于 2020 年走滑断层活动 [[herman2021]]。"
       },
       "finding": {
         "en": "Our slip centroid is at 32.5 km, while the point-source fit prefers 20 km. This spread is too large to place the slip above or below the interface.",

@@ -19,8 +19,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2015-08",
       "url": "https://doi.org/10.1002/2014jb011853",
       "summary": {
-        "en": "Abstract read. Local network in central Vanuatu: the seismogenic interface reaches about 45 km depth; a double seismic zone lies 20–30 km below it.",
-        "zh": "已读摘要。瓦努阿图中部当地台网：孕震界面延伸至约 45 km；其下 20–30 km 有双地震带。"
+        "en": "Original pp. 5606, 5611 and 5619: the Santo–Malekula small-earthquake network mapped a shallow interface and a seismic layer 20–30 km below it.",
+        "zh": "原刊第 5606、5611、5619 页：桑托—马莱库拉小震台网描绘了浅部界面及其下 20–30 km 的地震层。"
       }
     },
     {
@@ -32,8 +32,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2009-06",
       "url": "https://doi.org/10.1029/2007jb005249",
       "summary": {
-        "en": "Abstract read. GPS velocities along the arc: trench-normal convergence from 27 to 170 mm/yr; the central arc has a locked zone about 50 km wide.",
-        "zh": "已读摘要。沿弧 GPS 速度：垂直海沟的汇聚为 27–170 mm/年；中段闭锁带宽约 50 km。"
+        "en": "Full-text methods and Table 2: interseismic GPS velocities relative to Australia vary along the arc; they are not 2024 coseismic offsets.",
+        "zh": "正文方法与表 2：相对澳大利亚的震间 GPS 速度沿弧变化，并非 2024 年同震位移。"
       }
     },
     {
@@ -153,12 +153,12 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "板片是沿垂直于海沟的直立断层破裂，还是沿近水平断层破裂？"
       },
       "background": {
-        "en": "In central Vanuatu the interface is seismogenic to about 45 km depth, and bending earthquakes occur 20–30 km below it [[baillard2015]]. Convergence changes strongly along the arc [[bergeot2009]], which could shear the slab across its strike.",
-        "zh": "瓦努阿图中部界面孕震带延伸至约 45 km 深，弯曲地震发生在其下 20–30 km [[baillard2015]]。汇聚速率沿弧变化很大 [[bergeot2009]]，可能使板片在垂直走向的方向上受剪。"
+        "en": "A Santo–Malekula local survey mapped a shallow seismogenic interface to about 45 km and a lower seismic layer 20–30 km below it [[baillard2015]]. GPS velocities vary along the arc [[bergeot2009]]; these are regional context for Efate.",
+        "zh": "桑托—马莱库拉地方震调查描绘了约 45 km 深的浅部孕震界面及其下 20–30 km 的地震层 [[baillard2015]]。GPS 速度沿弧变化 [[bergeot2009]]；这些是埃法特地区的区域背景。"
       },
       "finding": {
-        "en": "We cannot tell. The kept plane strikes 252° and dips 87°; the gently dipping plane is only 1.7 % worse, within the 3.2 % noise. The source is compact (L80 27 km, about 15 s) and centred at 50–51 km depth, so both planes predict similar body waves.",
-        "zh": "我们无法判断。保留的节面走向 252°、倾角 87°；缓倾节面仅差 1.7%，在 3.2% 噪声内。震源紧凑（L80 27 km，约 15 秒），矩心深 50–51 km，因此两节面预测的体波相近。"
+        "en": "The plane is unresolved. The kept plane strikes 252° and dips 87°; the gently dipping plane is only 1.7 % worse, within the 3.2 % seed noise. The source has L80 27 km, Tmain 15.1 s and moment centroid depth 50–51 km.",
+        "zh": "断层面尚未分辨。保留的节面走向 252°、倾角 87°；缓倾节面仅差 1.7%，在 3.2% 种子噪声内。震源 L80 为 27 km、Tmain 为 15.1 秒，矩心深 50–51 km。"
       },
       "approach": {
         "en": "Compare the two planes with relocated local aftershocks and suitable GNSS or InSAR observations when the underlying data and metadata are available.",
@@ -218,8 +218,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "破裂是否为双侧？对这样小的震源能否测得？"
       },
       "background": {
-        "en": "The double seismic zone below the interface shows that the slab here can break at several depths [[baillard2015]], so extent in depth and along strike must be separated.",
-        "zh": "界面之下的双地震带表明此处板片可在多个深度破裂 [[baillard2015]]，因此须区分深度方向与沿走向的范围。"
+        "en": "A local survey north of Efate mapped a shallow double seismic zone [[baillard2015]]; its geometry at this event remains to be checked.",
+        "zh": "埃法特以北的地方震调查描绘了浅部双地震带 [[baillard2015]]；其在本事件处的几何仍需检验。"
       },
       "finding": {
         "en": "Our slip lies on both sides of the hypocentre, which is compatible with a bilateral rupture. But no back-projection array passes the resolution check, and the rupture is hardly longer than the detail our data can resolve. No direction is claimed.",
