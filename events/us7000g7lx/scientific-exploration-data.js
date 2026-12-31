@@ -123,8 +123,8 @@ window.SCIENTIFIC_EXPLORATION = {
             "zh": "发表的 2021 年解给出一个节面 82°/54°/57°、Mw 7.4。"
           },
           "learning": {
-            "en": "Compare independent mechanisms while keeping focal and centroid depths distinct.",
-            "zh": "比较独立机制，同时区分焦深与矩心深度。"
+            "en": "Compare separately produced mechanisms while keeping focal and centroid depths distinct.",
+            "zh": "比较另行反演的机制，同时区分焦深与矩心深度。"
           }
         }
       ]
