@@ -200,20 +200,20 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "海啸风险"
       },
       "title": {
-        "en": "How do source geometry and coastal propagation shape the observed tsunami?",
-        "zh": "震源几何与近岸传播如何影响实测海啸？"
+        "en": "How do candidate source geometries and bathymetry affect tsunami waveforms?",
+        "zh": "候选震源几何与水深如何分别影响海啸波形？"
       },
       "background": {
-        "en": "Before this earthquake, southern Vanuatu tsunami scenarios were compared using several source models and ocean observations [[v72_roger2023]].",
-        "zh": "震前的瓦努阿图南段研究已比较不同震源模型与海啸观测 [[v72_roger2023]]。"
+        "en": "Before this earthquake, tsunami scenarios and observations were studied in a neighboring southern Vanuatu region, including the separate 2021 Matthew earthquake [[v72_roger2023]].",
+        "zh": "震前研究已比较瓦努阿图南部相邻区域的海啸情景与观测，包括另一场 2021 年 Matthew 地震 [[v72_roger2023]]。"
       },
       "finding": {
-        "en": "PTWC reported 0.08 m at Lenakel and 0.04 m at Maré relative to normal tide [[v72_ptwc]]. IISEE compared simulated and observed waveforms [[v72_iisee]].",
-        "zh": "PTWC 报告 Lenakel 和 Maré 相对正常潮位的最大水位分别为 0.08 m 和 0.04 m [[v72_ptwc]]；IISEE 对比了模拟和实测波形 [[v72_iisee]]。"
+        "en": "The catalogue hypocentre is 48 km deep. The 63° and 28° candidate planes fit the available seismic data similarly, leaving the source plane unresolved.",
+        "zh": "目录震源深度为 48 km；63° 与 28° 候选节面对现有地震数据的拟合相近，震源面尚未分辨。"
       },
       "approach": {
-        "en": "Forward-model seafloor displacement from the competing fault geometries and propagate through the same bathymetry; compare tide-gauge and DART waveforms.",
-        "zh": "对候选断层几何正演海底形变，在相同水深模型中传播，比较验潮站和 DART 波形。"
+        "en": "Forward-model each candidate plane and depth using a common bathymetry; separately vary coastal bathymetry and compare full DART and tide-gauge waveforms.",
+        "zh": "以统一水深模型正演各候选节面与深度，再单独改变近岸水深，比较 DART 与验潮站完整波形。"
       },
       "hypotheses": {
         "en": "Different source depths and planes change vertical seafloor displacement; coastal bathymetry and station location also change the recorded amplitudes.",
@@ -229,6 +229,30 @@ window.SCIENTIFIC_EXPLORATION = {
       "postSources": [
         "v72_ptwc",
         "v72_iisee"
+      ],
+      "researchHighlights": [
+        {
+          "sourceId": "v72_ptwc",
+          "finding": {
+            "en": "At 13:54 UTC on 7 December, PTWC reported early sea-level heights above normal tide of 0.08 m at Lenakel and 0.04 m at Maré.",
+            "zh": "12 月 7 日 13:54 UTC，PTWC 报告 Lenakel 和 Maré 的早期水位高于正常潮位分别 0.08 和 0.04 m。"
+          },
+          "learning": {
+            "en": "These are early station observations, not necessarily the final maxima or inundation heights.",
+            "zh": "这是早期台站观测，不一定是最终最大值或淹没高度。"
+          }
+        },
+        {
+          "sourceId": "v72_iisee",
+          "finding": {
+            "en": "The 8 December IISEE forward scenario uses USGS W-phase NP1 and assumes a 30 × 15 km fault with 1.8 m uniform slip.",
+            "zh": "12 月 8 日 IISEE 正演情景使用 USGS W-phase NP1，并假设 30 × 15 km 断层和 1.8 m 均匀滑动。"
+          },
+          "learning": {
+            "en": "The parameters are scenario inputs; the W-phase-based model is not an independent mechanism validation.",
+            "zh": "这些参数是情景输入；基于 W-phase 的模型不能作为独立的机制验证。"
+          }
+        }
       ]
     }
   ],
