@@ -1,0 +1,30 @@
+{
+  "event_id": "us6000slss",
+  "status": "Data screening only; no near-field joint inversion was run.",
+  "target": {"origin_utc": "2026-04-01T22:48:13.063Z", "magnitude_mw": 7.4, "usgs_epicentre_deg": [1.0931, 126.2354]},
+  "later_nearby_event": {
+    "event_id": "us6000slwy", "origin_utc": "2026-04-02T03:23:52.561Z", "magnitude_mw": 6.3,
+    "epicentre_deg": [1.1667, 126.4787], "separation_km_approx": 28,
+    "source": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-04-01T22%3A48%3A13&endtime=2026-04-03&latitude=1.0931&longitude=126.2354&maxradiuskm=300&minmagnitude=5.8&orderby=time-asc",
+    "note": "Observations spanning both events may contain both contributions; the magnitude of this effect requires evaluation."
+  },
+  "gnss_candidates": [
+    {
+      "station": "BTNG00IDN", "latitude_deg": 1.438922, "longitude_deg": 125.190431, "distance_km": 122.37,
+      "operator": "Pacific GPS Facility, University of Hawaii",
+      "source": "https://www.sonel.org/spip.php?idStation=3405&page=gps",
+      "coverage": "SONEL 2026 RINEX list contains some days from 006 to 056 and does not list day 091 or 092; absence in SONEL does not prove absence at the operator.",
+      "list_sha256": "703839fa0ace96396fdcd331408c6a3f3f54fcf37ad01895465b121b89571fb5",
+      "policy": "https://www.sonel.org/-Data-policy,88-.html"
+    },
+    {
+      "station": "CBIT00IDN", "latitude_deg": 1.443130, "longitude_deg": 125.186750, "distance_km": 122.90,
+      "operator": "Badan Informasi Geospasial (BIG)",
+      "source": "https://www.sonel.org/spip.php?idStation=3215&page=gps",
+      "coverage": "SONEL marks this station survey; event-window coverage, errors, reference frame and access terms have not been established."
+    }
+  ],
+  "search_scope": "No station with first/last dates spanning the event appears within 500 km in the local NGL holdings snapshot; this is not a complete Indonesian station inventory. The two Bitung stations are close together.",
+  "insar": "Targeted literature search did not find an event-matched processed LOS raster with acquisition times, viewing geometry, reference, error model and verified reuse terms. This does not establish that none exists.",
+  "needed": "Document event-window GNSS or LOS data and uncertainties. If the interval spans both earthquakes, assess their respective contributions."
+}
