@@ -19,8 +19,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2011-04",
       "url": "https://doi.org/10.1029/2011gl048432",
       "summary": {
-        "en": "Abstract read. Tomography of the 7 April 2011 M 7.1 intraslab source: low velocities suggest fluids, and the fault fits a reactivated, oceanward-dipping outer-slope fault.",
-        "zh": "已读摘要。2011 年 4 月 7 日 M 7.1 板内地震震源区层析成像：低速区提示流体，断层符合重新活动的、向洋倾斜的外坡断层。"
+        "en": "Original sections 2–4: tomography and 121 relocated aftershocks of the separate April 2011 M7.1 event support a reactivated oceanward-dipping fault. The authors could not distinguish overpressured fluids from serpentine using seismic velocities alone.",
+        "zh": "原文第 2–4 节：另一次 2011 年 4 月 M7.1 地震的层析成像及 121 个重定位余震支持向洋倾的旧断层再活动；作者无法仅凭地震波速区分超压流体与蛇纹石。"
       }
     },
     {
@@ -32,8 +32,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2001-02-10",
       "url": "https://doi.org/10.1029/2000jb900386",
       "summary": {
-        "en": "Abstract read. 1106 focal mechanisms beneath northeastern Japan: low-angle thrusts and, below them, down-dip compression events at 40–70 km depth.",
-        "zh": "已读摘要。日本东北之下 1106 个震源机制：40–70 km 深处有低角逆冲，其下为下倾压缩型地震。"
+        "en": "Original pp. 2177–2191: 1,106 small-event mechanisms distinguish interface and slab layers; downdip compression predominates in the upper slab plane in the studied region, with spatial variation.",
+        "zh": "原刊第 2177–2191 页：1106 个小地震机制区分界面与板内地震层；研究区域上层以倾向压缩为主，但存在空间变化。"
       }
     },
     {
@@ -114,8 +114,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "是否有一条向洋倾斜的旧外缘隆起断层在板片内再次破裂？"
       },
       "background": {
-        "en": "The 2011 M 7.1 intraslab event nearby on the same margin was explained by such a fault [[nakajima2011]]. Down-dip compression at these depths [[igarashi2001]] would load it in a reverse sense.",
-        "zh": "同一边缘的 2011 年 M 7.1 板内地震即以此类断层解释 [[nakajima2011]]。这一深度的下倾压缩 [[igarashi2001]] 可使其以逆断方式受力。"
+        "en": "The separate 2011 M7.1 intraslab event was interpreted as reactivation of an oceanward-dipping fault [[nakajima2011]]. Regional small-event mechanisms show downdip compression in much of the upper slab [[igarashi2001]]; local stresses for this event need their own constraints.",
+        "zh": "另一次 2011 年 M7.1 板内地震被解释为向洋倾斜的旧断层再活动 [[nakajima2011]]。区域小地震机制显示上层板片多为倾向压缩 [[igarashi2001]]；本事件的局部应力仍需另行约束。"
       },
       "finding": {
         "en": "The selected A model dips west at 35° (strike 195°). Three-seed comparison of both planes is unresolved: the other plane is 0.7% lower in mean objective against 1.5% seed noise.",

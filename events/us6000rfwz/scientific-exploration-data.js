@@ -19,8 +19,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2000-12",
       "url": "https://doi.org/10.1111/j.1440-1738.2000.00304.x",
       "summary": {
-        "en": "Abstract read. GPS data from 1991–1996 support oblique convergence shared between the Philippine Trench and the left-lateral Philippine Fault.",
-        "zh": "已读摘要。1991–1996 年 GPS 资料支持斜向汇聚由菲律宾海沟与左旋菲律宾断层分担。"
+        "en": "Original pp. 584–597: 1991–1996 GPS, earthquake slip vectors and structural studies support regional shear partitioning. The author notes additional fault branches and collision structures in southern Mindanao–Molucca; the model does not identify this event’s fault.",
+        "zh": "原刊第 584–597 页：1991–1996 年 GPS、地震滑动矢量及构造研究支持区域剪切分配；作者指出南棉兰老—马鲁古还存在断层分支与碰撞构造，模型不能识别本次发震断层。"
       }
     },
     {
