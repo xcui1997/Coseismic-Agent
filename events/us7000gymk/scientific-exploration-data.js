@@ -19,8 +19,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2021-10-01",
       "url": "https://doi.org/10.1785/0320210035",
       "summary": {
-        "en": "Abstract read. The 2021 Mw 7.7 thrust earthquake ruptured the megathrust at 10–25 km depth in the strong bend of the plate boundary; paired thrust and normal-faulting sequences have repeatedly occurred to the west.",
-        "zh": "已读摘要。2021 年 Mw 7.7 逆冲地震在板块边界急弯处 10–25 km 深度破裂了俯冲界面；其西侧多次发生逆冲与正断层成对的地震序列。"
+        "en": "Original pp. 154–156 and conclusions: the separate 2021 Mw7.7 event has ~50 s modeled rupture and slip mainly 10–25 km on a curved SLAB2-conforming megathrust.",
+        "zh": "原刊第 154–156 页及结论：另一次 2021 年 Mw7.7 地震的模型破裂约 50 秒，滑动主要在 10–25 km，采用符合 SLAB2 的弯曲板块界面。"
       }
     },
     {
@@ -126,8 +126,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "对 7.0 级逆冲地震，36 秒的持续时间是否真实？"
       },
       "background": {
-        "en": "The largest 1980 earthquake near the Loyalty Islands (M<sub>s</sub> 7.2) had a body-wave source time of 11 s [[vidale1983]]. The M<sub>w</sub> 7.7 event of 2021 lasted about 50 s [[ye2021]].",
-        "zh": "1980 年洛亚蒂群岛附近最大地震（M<sub>s</sub> 7.2）的体波震源时间为 11 秒 [[vidale1983]]；2021 年 M<sub>w</sub> 7.7 地震持续约 50 秒 [[ye2021]]。"
+        "en": "The largest 1980 Loyalty Islands earthquake (Ms 7.2) had an 11 s body-wave source time [[vidale1983]]. A model of the separate 2021 Mw7.7 event has ~50 s rupture [[ye2021]].",
+        "zh": "1980 年洛亚蒂群岛最大地震（Ms 7.2）的体波震源时间为 11 秒 [[vidale1983]]；另一次 2021 年 Mw7.7 地震的模型破裂约 50 秒 [[ye2021]]。"
       },
       "finding": {
         "en": "The selected FF has Tmain 35.9 s, t95 32.1 s and peak slip 1.3 m. An A-grid onset cap of 24.1 s gives t95 22.5 s and raises data misfit by 2.03%.",

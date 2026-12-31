@@ -32,8 +32,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2015-06-15",
       "url": "https://doi.org/10.1093/gji/ggv200",
       "summary": {
-        "en": "Abstract read. Twenty years of GPS: the New Guinea Highlands and the Papuan Peninsula are distinct blocks; the active boundary with the South Bismarck block lies north of Lae.",
-        "zh": "已读摘要。二十年 GPS：新几内亚高地与巴布亚半岛为不同块体；与南俾斯麦块体的活动边界位于莱城以北。"
+        "en": "Original GPS and block-model analysis: 1993–2014 velocities support separate Highlands and Papuan Peninsula blocks, with their proposed boundary in the Aure fold-and-thrust belt.",
+        "zh": "原文 GPS 与块体模型分析：1993–2014 年速度支持高地和巴布亚半岛为不同块体，其拟议边界位于 Aure 褶皱逆冲带。"
       }
     },
     {
@@ -127,8 +127,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "偏张量 2|ε| 为 36% 是否反映两条断层？"
       },
       "background": {
-        "en": "Separate blocks meet here [[koulali2015]], so slip on more than one fault is plausible.",
-        "zh": "不同块体在此交会 [[koulali2015]]，因此多条断层滑动是可能的。"
+        "en": "Regional GPS block models infer distinct Highlands and Papuan Peninsula motion [[koulali2015]]. Multiple source mechanisms are a hypothesis for this event.",
+        "zh": "区域 GPS 块体模型推断高地与巴布亚半岛运动不同 [[koulali2015]]；本事件存在多个震源机制仍是假设。"
       },
       "finding": {
         "en": "The W-phase deviatoric 2|ε| is 36%; its sensitivity to the uncertain depth needs testing. One plane gives 1.2–1.9 m of slip, against 4.3 m in the USGS model. Our plane is unresolved, and M<sub>w</sub> 7.11 is 0.1 above USGS.",

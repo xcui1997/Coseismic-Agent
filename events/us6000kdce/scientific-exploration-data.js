@@ -32,8 +32,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2014-02-14",
       "url": "https://doi.org/10.1093/gji/ggu013",
       "summary": {
-        "en": "Abstract read. Body-waveform modelling of outer-rise earthquakes worldwide: shallow normal faulting at the top of the plate is separated in depth from deeper thrust faulting.",
-        "zh": "已读摘要。全球外缘隆起地震的体波模拟：板块顶部的浅部正断层与更深的逆冲在深度上分开。"
+        "en": "Original abstract, methods and results: in analyzed outer-rise regions, shallow normal events lie above deeper thrust events; individual event depths require their own constraint.",
+        "zh": "原文摘要、方法与结果：所分析外隆起区的浅部正断层事件位于较深逆冲事件之上；单次事件深度需另行约束。"
       }
     },
     {
@@ -45,8 +45,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "1996-10-15",
       "url": "https://doi.org/10.1029/96gl02892",
       "summary": {
-        "en": "Abstract read. Long single-frequency waves after P in two great subduction earthquakes come from the trench and are explained by oscillation of the water column.",
-        "zh": "已读摘要。两次俯冲带大地震 P 波后的长时间单频波来自海沟，可用水层振荡解释。"
+        "en": "Original pp. 2999–3002: water-column oscillations localized near trenches follow P/Pdiff in separate 1995 Chile and 1994 Kurile earthquakes; excitation depends on geometry and spectrum.",
+        "zh": "原刊第 2999–3002 页：另两次 1995 年智利与 1994 年千岛地震中，海沟附近水柱振荡跟随 P/Pdiff；激发取决于几何和频谱。"
       }
     },
     {
@@ -165,8 +165,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "本事件是否与一天前的 M7.7 位于同一断层？"
       },
       "background": {
-        "en": "Outer-rise normal faults are confined to the top of the bending plate [[craig2014]].",
-        "zh": "外缘隆起正断层局限于弯曲板块顶部 [[craig2014]]。"
+        "en": "In analyzed outer-rise regions, normal-faulting events occur in the upper part of the bending plate and deeper events can be thrusting [[craig2014]].",
+        "zh": "在已分析的外隆起区域，正断层地震位于弯曲板块上部，较深处可发生逆冲事件 [[craig2014]]。"
       },
       "finding": {
         "en": "Our W-phase centroid is 6 km and FF moment centroid 25 km; the plane is unresolved. An M6.5 event occurred 1135 s later. Its magnitude-derived moment ratio is 0.126; the effect on long-period records and actual waveform bias remain to be checked.",
