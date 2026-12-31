@@ -1,0 +1,33 @@
+{
+  "event": "58_us7000t1bu",
+  "review_date": "2026-12-31",
+  "sources": [
+    {
+      "id": "noaa2026",
+      "url": "https://nctr.pmel.noaa.gov/mexico20260717/",
+      "kind": "NOAA Center for Tsunami Research event report",
+      "finding": "Puerto Chiapas/Madero maximum tsunami peak 40 cm arrived approximately 56 min after earthquake; DART 43413 tsunami signal ~1 cm about 70 min after origin. NOAA model fitted one DART record only, using source combination 0.6 cs18b + 0.4 cs18a; coast gauges used in comparisons."
+    },
+    {
+      "id": "adriano2018",
+      "url": "https://doi.org/10.1007/s00024-017-1760-2",
+      "kind": "peer-reviewed 2018 pre-event research",
+      "finding": "2017 Mw8.2 normal-fault event, six coastal gauges and three DART gauges used for tsunami source inversion. Distinct earthquake, useful regional method, not a result for the 2026 event."
+    }
+  ],
+  "data": {
+    "raw_dart_station": "43413",
+    "url": "https://www.ndbc.noaa.gov/data/dart/Jul/4341372026.txt.gz",
+    "sha256": "b780ccc0fea5ebb32277e64b0195ac1a344af9c1e133a6c6726eb646cca6ccf0",
+    "status": "Original water column height and 48 h window acquired internally; 24 duplicate time stamps and mixed NDBC modes retained. Tide correction, QC, and inversion not done."
+  },
+  "own_FF": {
+    "run": "A",
+    "Tmain_s": 15.0,
+    "t95_s": 41.6,
+    "Mw": 7.285,
+    "L80_km": 37,
+    "peak_slip_m": 3.06
+  },
+  "scope": "No joint tsunami or GNSS inversion performed here; NOAA unit-source inverse is external and not independent of DART 43413."
+}

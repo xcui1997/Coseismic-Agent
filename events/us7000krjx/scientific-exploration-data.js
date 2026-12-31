@@ -55,11 +55,11 @@ window.SCIENTIFIC_EXPLORATION = {
       "title": "The new insight of tectonic setting in Sunda–Banda transition zone using tomography seismic. Case study: 7.1 M deep earthquake 29 August 2023",
       "authors": "M. U. Hasanah, P. Supendi, A. D. Nugraha, S. Widiyantoro and F. Syaifuddin",
       "journal": "Open Geosciences, 16, 20220710",
-      "date": "2024-01-01",
+      "date": "2024-11-09",
       "url": "https://doi.org/10.1515/geo-2022-0710",
       "summary": {
-        "en": "Abstract read. Attributes the event to slab pull, with downward and oblique-normal movement. The abstract gives no fault plane or depth.",
-        "zh": "已读摘要。将本事件归因于板片拖曳，运动为向下与斜向正断。摘要未给出断层面或深度。"
+        "en": "Full text: 1964–2020 P arrivals yield regional tomography; the 2023 event is compared with the imaged high-velocity anomaly.",
+        "zh": "全文：用 1964–2020 年 P 波到时进行区域层析，将 2023 年事件与高速异常比较。"
       }
     },
     {
@@ -105,8 +105,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "爪哇之下板片连续 [[widiyantoro1996]]，班达弧的地震活动达 600 km [[cardwell1978]]。应力类型取决于 500 km 处的板片倾角。"
       },
       "finding": {
-        "en": "Our mechanism has two normal-faulting planes dipping 44° and 46°, so its pressure axis is nearly vertical. In a steep slab this means down-dip compression, not extension. We have not measured the slab dip here.",
-        "zh": "本分析机制的两个正断层节面倾角为 44° 与 46°，压力轴近于垂直。若板片陡倾，这表示沿倾向压缩而非拉张。此处板片倾角尚未测量。"
+        "en": "Our nodal planes dip 44° and 46° with near-normal rake, placing the P axis close to vertical. Its relation to slab geometry requires the local dip; a focal-mechanism axis alone is not a direct measurement of the full stress field.",
+        "zh": "本分析两个节面倾角分别为 44° 与 46°、滑动角接近正断，P 轴接近垂直；需要局部板片倾角才能比较二者方向。单次机制轴不是完整应力场的直接测量。"
       },
       "approach": {
         "en": "Rotate the moment tensors of nearby deep earthquakes into the local slab frame.",
@@ -132,12 +132,12 @@ window.SCIENTIFIC_EXPLORATION = {
         {
           "sourceId": "hasanah2024",
           "finding": {
-            "en": "Explains the event by slab pull and oblique-normal movement.",
-            "zh": "用板片拖曳与斜向正断运动解释本事件。"
+            "en": "The study associates the event with a regional high-velocity anomaly and proposes slab pull and phase transformation as possible explanations.",
+            "zh": "该研究将事件与区域高速异常联系起来，并提出板片拖曳和相变等可能解释。"
           },
           "learning": {
-            "en": "“Normal” is relative to the surface; in a steep slab the same mechanism can be compression along the dip.",
-            "zh": "“正断”是相对地表而言；在陡倾板片中，同一机制可以是沿倾向的压缩。"
+            "en": "Test the mechanism against independently estimated local slab geometry and material properties.",
+            "zh": "结合独立估计的局部板片几何和物质性质，检验可能机制。"
           }
         }
       ]

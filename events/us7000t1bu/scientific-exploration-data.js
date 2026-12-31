@@ -61,6 +61,32 @@ window.SCIENTIFIC_EXPLORATION = {
         "en": "Product data read: Mww 7.3, 15.5 km; finite fault peak slip 2.85 m. Comparison only.",
         "zh": "已读产品数据：Mww 7.3, 15.5 km；有限断层最大滑动 2.85 m。仅作对照。"
       }
+    },
+    {
+      "id": "adriano2018",
+      "phase": "pre",
+      "title": "Tsunami Source Inversion Using Tide Gauge and DART Tsunami Waveforms of the 2017 Mw8.2 Mexico Earthquake",
+      "authors": "B. Adriano et al.",
+      "journal": "Pure and Applied Geophysics, 175, 35–48",
+      "date": "2017-12-16",
+      "url": "https://doi.org/10.1007/s00024-017-1760-2",
+      "summary": {
+        "en": "Pre-event study of a different, 2017 normal-fault earthquake; combines six coastal and three offshore tsunami records.",
+        "zh": "震前研究：对另一场 2017 年正断地震联合使用 6 个沿岸和 3 个远海海啸记录。"
+      }
+    },
+    {
+      "id": "noaa2026",
+      "phase": "post",
+      "title": "Puerto Madero, Mexico Tsunami, July 17, 2026",
+      "authors": "NOAA Pacific Marine Environmental Laboratory, Center for Tsunami Research",
+      "journal": "Tsunami event report",
+      "date": "2026",
+      "url": "https://nctr.pmel.noaa.gov/mexico20260717/",
+      "summary": {
+        "en": "Event report includes DART and coastal observations and a tsunami source estimated from one DART record.",
+        "zh": "事件报告包含 DART 与沿岸观测，以及由单个 DART 记录估计的海啸震源。"
+      }
     }
   ],
   "questions": [
@@ -138,6 +164,56 @@ window.SCIENTIFIC_EXPLORATION = {
       ],
       "postSources": [
         "usgs_us7000t1bu"
+      ]
+    },
+    {
+      "id": "tsunami-source-geometry",
+      "category": {
+        "en": "Tsunami hazard",
+        "zh": "海啸风险"
+      },
+      "title": {
+        "en": "How does fault geometry control coastal and offshore tsunami signals?",
+        "zh": "断层几何如何控制沿岸与远海海啸信号？"
+      },
+      "background": {
+        "en": "A pre-event study used coastal gauges and offshore DART stations to constrain tsunami generation by the 2017 Mexico normal-fault earthquake [[adriano2018]].",
+        "zh": "震前研究使用沿岸潮位站与远海 DART 记录约束 2017 年墨西哥正断地震的海啸震源 [[adriano2018]]。"
+      },
+      "finding": {
+        "en": "For this event, our two reverse-fault planes are not resolved by the far-field fits; each predicts a different pattern of seafloor displacement.",
+        "zh": "本次事件的两个逆断层面在远场拟合中尚未分辨；两种几何预测的海底位移形态不同。"
+      },
+      "approach": {
+        "en": "Simulate tsunami propagation for both planes and compare with tide gauges and DART records.",
+        "zh": "分别模拟两个断层面的海啸传播，并与潮位站和 DART 记录比较。"
+      },
+      "hypotheses": {
+        "en": "H1: the interface geometry better explains offshore and coastal waveforms. H2: the steeper geometry does so. H3: the available observations do not distinguish them.",
+        "zh": "H1：界面几何更能解释远海和沿岸波形。H2：陡倾几何更符合。H3：现有观测无法区分两者。"
+      },
+      "test": {
+        "en": "Detide and quality-check each gauge, then evaluate travel time and waveform fit for both sources with bathymetry sensitivity. Proposed test.",
+        "zh": "对各台站去潮并质控，结合水深模型敏感性比较两种震源的到时与波形拟合。检验计划中。"
+      },
+      "preSources": [
+        "adriano2018"
+      ],
+      "postSources": [
+        "noaa2026"
+      ],
+      "researchHighlights": [
+        {
+          "sourceId": "noaa2026",
+          "finding": {
+            "en": "NOAA inverted DART 43413 and compared its model with coastal tide-gauge records.",
+            "zh": "NOAA 反演 DART 43413，并将模型与沿岸潮位记录比较。"
+          },
+          "learning": {
+            "en": "Use independent coast gauges to evaluate the DART-fitted model and alternative rupture planes.",
+            "zh": "使用独立沿岸潮位站检验 DART 拟合模型及不同破裂面。"
+          }
+        }
       ]
     }
   ],
