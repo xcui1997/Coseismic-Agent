@@ -61,6 +61,19 @@ window.SCIENTIFIC_EXPLORATION = {
         "en": "Product data read: Mww 7.1, 630.5 km. Comparison only.",
         "zh": "已读产品数据：Mww 7.1, 630.5 km。仅作对照。"
       }
+    },
+    {
+      "id": "geoscope2024mindanao",
+      "phase": "post",
+      "title": "Mindanao, Philippines, 11 July 2024: near-real-time SCARDEC solution",
+      "authors": "GEOSCOPE / IPGP",
+      "journal": "SCARDEC event page",
+      "date": "2024-07-11",
+      "url": "https://geoscope.ipgp.fr/index.php/en/catalog/earthquake-description?seis=us7000myfa",
+      "summary": {
+        "en": "Same-event SCARDEC Mw 7.1, solution depth 638 km; uses teleseismic body waves.",
+        "zh": "同事件 SCARDEC Mw 7.1、震源解深度 638 km，使用远震体波。"
+      }
     }
   ],
   "questions": [
@@ -75,12 +88,12 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "640 km 处的破裂是缓慢，还是仅仅分辨不清？"
       },
       "background": {
-        "en": "Deep earthquakes outside 530–610 km depth were reported to rupture below 60 % of the shear-wave speed [[suzuki2011]].",
-        "zh": "530–610 km 以外的深震被报道破裂速度低于剪切波速度的 60% [[suzuki2011]]。"
+        "en": "Suzuki and Yagi found speeds below 60% of shear-wave speed outside 530–610 km in their analyzed deep-event sample; this is a testable prior rather than a universal depth law [[suzuki2011]].",
+        "zh": "Suzuki 与 Yagi 的深震样本在 530–610 km 以外给出低于剪切波速度 60% 的破裂速度；这是可检验的先验，不是普适深度规律 [[suzuki2011]]。"
       },
       "finding": {
-        "en": "Caps of 2 and 2.5 km/s fit 12.2 % and 4.1 % worse than our 3.125 km/s model; 5 and 6 km/s fit about 5 % better, with no upper bound. We keep the model: peak slip 0.4–0.8 m, selected FF Tmain 15.0 s and t95 25.9 s. A cap is not a rupture speed.",
-        "zh": "与 3.125 km/s 模型相比，2 与 2.5 km/s 上限拟合差 12.2% 与 4.1%；5 与 6 km/s 好约 5%，无上界。保留该模型：最大滑动 0.4–0.8 m，选定 FF 模型的 Tmain 为 15.0 秒、t95 为 25.9 秒。上限不等于破裂速度。"
+        "en": "Relative to the three-seed A-grid mean, caps of 2 and 2.5 km/s worsen total objective by 12.15% and 4.10%, while 5 and 6 km/s improve it by 4.46% and 4.93%; data misfit changes +1.32%, +0.44%, −1.06% and −1.42%. The selected model has Tmain 15.0 s and t95 25.9 s. Caps are not measured speeds.",
+        "zh": "相对三个种子的 A 网格均值，2 和 2.5 km/s 上限使总目标函数变差 12.15% 和 4.10%，5 和 6 km/s 上限使其改善 4.46% 和 4.93%；数据误差分别变化 +1.32%、+0.44%、−1.06% 和 −1.42%。所选模型 Tmain 为 15.0 秒、t95 为 25.9 秒。上限不是测得速度。"
       },
       "approach": {
         "en": "Measure pulse widths against azimuth and take-off angle, and test a stationary source first.",
@@ -91,14 +104,15 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "H1：慢破裂，低于剪切波速度的 60%。H2：快破裂。H3：紧凑震源；高上限较好只因约束放宽。"
       },
       "test": {
-        "en": "Synthetic tests with the real stations: only H1 should fit worse at high caps, and only H2 should give a clear directional change in pulse width. Not yet run.",
-        "zh": "用真实台站做合成检验：只有 H1 在高上限下拟合变差，只有 H2 给出明显的脉宽方向变化。尚未进行。"
+        "en": "Invert slow, fast and compact synthetic sources with actual station geometry, noise and depth phases; measure how often each produces the observed cap preference and pulse-width pattern.",
+        "zh": "用实际台站几何、噪声与深度震相反演慢、快及紧凑震源的合成数据，统计各情景产生当前上限偏好与脉宽形态的频率。"
       },
       "preSources": [
         "suzuki2011"
       ],
       "postSources": [
-        "usgs_us7000myfa"
+        "usgs_us7000myfa",
+        "geoscope2024mindanao"
       ]
     },
     {
@@ -124,12 +138,12 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "比较深度震相与直达 P，区分垂向与水平破裂扩展。"
       },
       "hypotheses": {
-        "en": "H1: slip on the steep plane, growing mainly up or down. H2: slip on the gentle plane, growing horizontally. H3: too compact to tell.",
-        "zh": "H1：陡倾面滑动，主要向上或向下扩展。H2：缓倾面滑动，水平扩展。H3：震源过于紧凑，无法判断。"
+        "en": "H1: slip on the steep plane. H2: slip on the gentle plane. H3: the source is too compact for the available data to distinguish them; rupture direction within either plane remains to be estimated.",
+        "zh": "H1：沿陡倾面滑动。H2：沿缓倾面滑动。H3：震源相对现有数据过于紧凑，无法区分；两面内的破裂方向均有待估计。"
       },
       "test": {
-        "en": "H1 predicts different pulse widths for pP and P at one station; H2 predicts a change with azimuth; H3 predicts neither. Not yet run.",
-        "zh": "H1 预测同一台站 pP 与 P 脉宽不同；H2 预测随方位变化；H3 两者都不预测。尚未进行。"
+        "en": "Simulate P and depth-phase waveforms for plausible rupture directions on both planes and compare held-out stations; evaluate resolution before choosing a plane.",
+        "zh": "对两个节面上的可能破裂方向模拟 P 与深度震相，并比较留出台站；选择节面前评估分辨率。"
       },
       "preSources": [
         "zhangq2017",

@@ -61,6 +61,58 @@ window.SCIENTIFIC_EXPLORATION = {
         "en": "Product data read: Mww 7.1, 50.5 km; finite fault peak slip 2.39 m. Comparison only.",
         "zh": "已读产品数据：Mww 7.1, 50.5 km；有限断层最大滑动 2.39 m。仅作对照。"
       }
+    },
+    {
+      "id": "v72_roger2023",
+      "phase": "pre",
+      "title": "Potential tsunami hazard of the southern Vanuatu subduction zone: tectonics, case study of the Matthew Island tsunami of 10 February 2021 and implication in regional hazard assessment",
+      "authors": "J. Roger, B. Pelletier, A. Gusman, W. Power, X. Wang, D. Burbidge and M. Duphil",
+      "journal": "Natural Hazards and Earth System Sciences, 23, 393–414",
+      "date": "2023-02-02",
+      "url": "https://doi.org/10.5194/nhess-23-393-2023",
+      "summary": {
+        "en": "A pre-event study compares source scenarios and tsunami observations for the 2021 southern Vanuatu earthquake.",
+        "zh": "震前研究比较了 2021 年瓦努阿图南段地震的震源情景与海啸观测。"
+      }
+    },
+    {
+      "id": "v72_iisee",
+      "phase": "post",
+      "title": "Vanuatu Earthquake on Dec. 7, 2023: Tsunami Simulation",
+      "authors": "Y. Fujii and K. Satake",
+      "journal": "IISEE technical simulation, updated 8 December 2023",
+      "date": "2023-12-08",
+      "url": "https://iisee.kenken.go.jp/staff/fujii/Vanuatu2023/tsunami.html",
+      "summary": {
+        "en": "An event-specific forward simulation and observed tsunami waveforms; source geometry and average slip were assumed.",
+        "zh": "本事件的海啸正演和实测波形；震源几何与平均滑动为假设输入。"
+      }
+    },
+    {
+      "id": "v72_ptwc",
+      "phase": "post",
+      "title": "Tsunami observations, 7 December 2023 Vanuatu earthquake",
+      "authors": "Pacific Tsunami Warning Center",
+      "journal": "GTS bulletin archived by GDACS, 13:59 UTC",
+      "date": "2023-12-07",
+      "url": "https://www.gdacs.org/gts.aspx?eventid=1404543&eventtype=EQ",
+      "summary": {
+        "en": "Early maximum sea-level heights relative to normal tide at Lenakel, Maré and Vanuatu.",
+        "zh": "Lenakel、Maré 与 Vanuatu 站相对正常潮位的初期最大水位。"
+      }
+    },
+    {
+      "id": "v72_scardec",
+      "phase": "post",
+      "title": "Vanuatu Islands, 2023/12/07 12:56:30 UTC: SCARDEC earthquake description",
+      "authors": "GEOSCOPE",
+      "journal": "SCARDEC event product",
+      "date": "2023-12-07",
+      "url": "https://geoscope.ipgp.fr/index.php/en/catalog/earthquake-description?seis=us7000lgwp",
+      "summary": {
+        "en": "Event-matched teleseismic body-wave source product: M<sub>w</sub> 7.0 and depth 39 km.",
+        "zh": "本事件远震体波震源产品：M<sub>w</sub> 7.0，深度 39 km。"
+      }
     }
   ],
   "questions": [
@@ -79,8 +131,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "在瓦努阿图中段，发震界面止于约 45 km，另一地震带深 20–30 km [[baillard2015]]。南段汇聚更快 [[calmant2003]]，可能不同。"
       },
       "finding": {
-        "en": "Our depths are 49 km (finite fault) and 50 km (W phase), at the lower limit seen in central Vanuatu. The planes dip 63° and 28° and fit equally well (gap 0.9 %, noise 1.6 %), so interface slip is possible but not shown.",
-        "zh": "本分析深度为 49 km（有限断层）与 50 km（W-phase），接近中段观测到的下限。两节面倾角 63° 与 28°，拟合相当（差 0.9%，噪声 1.6%），因此界面滑动可能但未证实。"
+        "en": "The catalogue hypocentre is 48 km; our FF moment centroid is 48.6 km and our W-phase point centroid is 50 km. The 63° and 28° planes fit similarly; the central Vanuatu depth limit is regional context, not a local interface depth.",
+        "zh": "目录震源深度 48 km；本次 FF 矩心深度 48.6 km、W-phase 点源矩心深度 50 km。63° 与 28° 两节面拟合相近；瓦努阿图中段深度下限仅为区域背景，并非本地界面深度。"
       },
       "approach": {
         "en": "Fix the depth with pP and sP, then place both planes and the aftershocks on a local slab model.",
@@ -91,8 +143,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "H1：沿缓倾节面的界面滑动。H2：沿陡倾节面的板片内滑动。H3：上覆板块或地幔楔内滑动。"
       },
       "test": {
-        "en": "H1 needs a hypocentre within about 5 km of the interface and a gentle plane parallel to it. H2 puts it clearly below, H3 clearly above. Not yet run.",
-        "zh": "H1 要求震源距界面约 5 km 内且缓倾节面与之平行。H2 要求其明显在界面之下，H3 要求明显在其上。尚未进行。"
+        "en": "Compare relocated hypocentre and aftershocks, with their uncertainties, to local slab geometry and both candidate planes; test depth phases. Proposed.",
+        "zh": "考虑定位不确定度，将重定位震源和余震与本地板片几何、两个候选节面比较，并检验深度震相。拟议。"
       },
       "preSources": [
         "baillard2015",
@@ -100,7 +152,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "baillard2018"
       ],
       "postSources": [
-        "usgs_us7000lgwp"
+        "usgs_us7000lgwp",
+        "v72_scardec"
       ]
     },
     {
@@ -138,6 +191,44 @@ window.SCIENTIFIC_EXPLORATION = {
       ],
       "postSources": [
         "usgs_us7000lgwp"
+      ]
+    },
+    {
+      "id": "tsunami-source-geometry",
+      "category": {
+        "en": "Tsunami hazard",
+        "zh": "海啸风险"
+      },
+      "title": {
+        "en": "How do source geometry and coastal propagation shape the observed tsunami?",
+        "zh": "震源几何与近岸传播如何影响实测海啸？"
+      },
+      "background": {
+        "en": "Before this earthquake, southern Vanuatu tsunami scenarios were compared using several source models and ocean observations [[v72_roger2023]].",
+        "zh": "震前的瓦努阿图南段研究已比较不同震源模型与海啸观测 [[v72_roger2023]]。"
+      },
+      "finding": {
+        "en": "PTWC reported 0.08 m at Lenakel and 0.04 m at Maré relative to normal tide [[v72_ptwc]]. IISEE compared simulated and observed waveforms [[v72_iisee]].",
+        "zh": "PTWC 报告 Lenakel 和 Maré 相对正常潮位的最大水位分别为 0.08 m 和 0.04 m [[v72_ptwc]]；IISEE 对比了模拟和实测波形 [[v72_iisee]]。"
+      },
+      "approach": {
+        "en": "Forward-model seafloor displacement from the competing fault geometries and propagate through the same bathymetry; compare tide-gauge and DART waveforms.",
+        "zh": "对候选断层几何正演海底形变，在相同水深模型中传播，比较验潮站和 DART 波形。"
+      },
+      "hypotheses": {
+        "en": "Different source depths and planes change vertical seafloor displacement; coastal bathymetry and station location also change the recorded amplitudes.",
+        "zh": "震源深度和节面影响海底垂向形变；近岸水深与台站位置也影响记录振幅。"
+      },
+      "test": {
+        "en": "Compare arrival times and full waveforms using common tide removal, gauge timing and bathymetry; vary source and coastal settings separately. Proposed.",
+        "zh": "统一去潮、台站时间与水深，比较到时和完整波形；分别测试震源和近岸条件的影响。拟议。"
+      },
+      "preSources": [
+        "v72_roger2023"
+      ],
+      "postSources": [
+        "v72_ptwc",
+        "v72_iisee"
       ]
     }
   ],

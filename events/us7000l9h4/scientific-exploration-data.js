@@ -61,6 +61,45 @@ window.SCIENTIFIC_EXPLORATION = {
         "en": "Product data read: Mww 7.1, 23.5 km; finite fault peak slip 6.07 m. Comparison only.",
         "zh": "已读产品数据：Mww 7.1, 23.5 km；有限断层最大滑动 6.07 m。仅作对照。"
       }
+    },
+    {
+      "id": "pride2023banda",
+      "phase": "post",
+      "title": "BDS/GNSS detected November 8, 2023 Banda Sea Mw7.1 earthquake",
+      "authors": "BIG / Wuhan University PRIDE group",
+      "journal": "Institutional online report, reprinted from BIG",
+      "date": "2023-11-14",
+      "url": "https://pride.whu.edu.cn/newsDetails.shtml?newsinfoid=20231114200753032m0EpCTDRITqBy&newskindid=20180202103705270YaoiorNkoG8OM",
+      "summary": {
+        "en": "CUAL, CSAU and CBNG real-time GNSS waveforms; its event time differs from reviewed USGS and static offsets were not provided.",
+        "zh": "CUAL、CSAU 与 CBNG 实时 GNSS 波形；文中事件时刻与审核后的 USGS 不同，未提供静态位移。"
+      }
+    },
+    {
+      "id": "gusman2019palu",
+      "phase": "pre",
+      "title": "Source Model for the Tsunami Inside Palu Bay Following the 2018 Palu Earthquake, Indonesia",
+      "authors": "A. R. Gusman et al.",
+      "journal": "Geophysical Research Letters",
+      "date": "2019-08-02",
+      "url": "https://doi.org/10.1029/2019GL082717",
+      "summary": {
+        "en": "For the separate 2018 Palu event, models examine earthquake seafloor deformation and local landslide contributions to tsunami.",
+        "zh": "对于独立的 2018 年帕卢事件，模型检验地震海底形变与局部滑坡对海啸的贡献。"
+      }
+    },
+    {
+      "id": "patton2023banda",
+      "phase": "post",
+      "title": "Earthquake Report: Banda Sea",
+      "authors": "Jay Patton",
+      "journal": "Earthquake report, not peer reviewed",
+      "date": "2023-11-10",
+      "url": "https://earthjay.com/?p=11546",
+      "summary": {
+        "en": "Event commentary reports a Damar tide-gauge signal; raw data and attribution to each source have not been checked.",
+        "zh": "事件评论报告达马尔潮位站信号；原始记录及其与各震源的对应关系尚未核实。"
+      }
     }
   ],
   "questions": [
@@ -79,8 +118,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "班达盆地内预期有多条走滑断层活动 [[mccaffrey1988]]。"
       },
       "finding": {
-        "en": "An M6.7 about 0.2° away began 58 s earlier. The existing ak135 screen predicts no direct P/S arrival inside the 36 saved body-wave windows; coda, other phases and long-period windows remain to be checked. The possible effect on Mw, slip and duration is unquantified. A second M6.7 occurred about 8 h later.",
-        "zh": "距约 0.2° 的 M6.7 早 58 秒发生。既有 ak135 筛查预测其直达 P/S 均不落入 36 条已保存体波窗；尾波、其他震相及长周期时窗仍需检查。对 Mw、滑动和持续时间的可能影响尚未量化。另一次 M6.7 约在 8 小时后发生。"
+        "en": "The M6.7 occurred 58.2 s before the M7.1 and appears in the saved W-phase, FF body and surface-wave windows. The catalogue-derived moment ratio is 0.251; its actual effect on Mw and slip has not been measured.",
+        "zh": "M6.7 比 M7.1 早 58.2 秒，位于保存的 W-phase、FF 体波与面波时间窗内。由目录震级估算的矩比为 0.251；对 Mw 与滑动的实际影响尚未测量。"
       },
       "approach": {
         "en": "Invert both events together: two point sources for the W phase and two fault planes for the body waves.",
@@ -91,15 +130,16 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "H1：两次独立地震，本分析矩偏高。H2：M6.7 在体波中可清楚分开，影响很小。H3：两者为同一破裂的两个阶段。"
       },
       "test": {
-        "en": "H1 predicts a drop in Mw above 0.03 in the two-source fit, H2 less. H3 predicts continuous moment release between them and touching aftershock zones. Not yet run.",
-        "zh": "H1 预测双源拟合使 Mw 降低超过 0.03，H2 小于此值。H3 预测两者之间矩释放连续且余震区相接。尚未进行。"
+        "en": "Fit both origins jointly and compare held-out waveforms with a single-source fit; use synchronized GNSS records if obtained to constrain the time histories.",
+        "zh": "联合拟合两个发震时刻，并与单源拟合的留出波形比较；如取得同步 GNSS 原始记录，可用于约束时间历程。"
       },
       "preSources": [
         "mccaffrey1988"
       ],
       "postSources": [
         "bradley2023",
-        "usgs_us7000l9h4"
+        "usgs_us7000l9h4",
+        "pride2023banda"
       ],
       "researchHighlights": [
         {
@@ -111,6 +151,17 @@ window.SCIENTIFIC_EXPLORATION = {
           "learning": {
             "en": "The sequence must be modelled as several sources, not as one mainshock.",
             "zh": "该序列应按多个震源模拟，而非单一主震。"
+          }
+        },
+        {
+          "sourceId": "pride2023banda",
+          "finding": {
+            "en": "Three real-time GNSS station waveforms were reported for the sequence.",
+            "zh": "该序列报告了三个实时 GNSS 台站波形。"
+          },
+          "learning": {
+            "en": "Raw records and consistent event timing would help separate the two sources; the published PGD is not a static offset.",
+            "zh": "原始记录与一致时刻可帮助分离两个震源；已发表 PGD 不是静态位移。"
           }
         }
       ]
@@ -142,8 +193,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "H1：北东向断层左旋滑动。H2：北西向断层右旋滑动。H3：两条断层都滑动。"
       },
       "test": {
-        "en": "H1 and H2 predict one aftershock trend, near 50° or 140°; H3 predicts both. Repeat the plane test with the M6.7 modelled. Not yet run.",
-        "zh": "H1 与 H2 预测单一余震走向，约 50° 或 140°；H3 预测两者并存。并在模拟 M6.7 后重做节面检验。尚未进行。"
+        "en": "Compare relocated seismicity and waveform fits for both planes while modeling the earlier event; multiple seismicity trends need not uniquely identify both faults.",
+        "zh": "模拟前震的同时比较重定位地震活动和两节面的波形拟合；多条地震活动趋势不一定唯一确定两条断层。"
       },
       "preSources": [
         "mccaffrey1988",
@@ -151,6 +202,56 @@ window.SCIENTIFIC_EXPLORATION = {
       ],
       "postSources": [
         "usgs_us7000l9h4"
+      ]
+    },
+    {
+      "id": "offshore-tsunami-risk",
+      "category": {
+        "en": "Earthquake risk",
+        "zh": "地震风险"
+      },
+      "title": {
+        "en": "Can the strike-slip sequence produce a local sea-level signal?",
+        "zh": "走滑地震序列能否产生当地海平面信号？"
+      },
+      "background": {
+        "en": "For the unrelated 2018 Palu earthquake, tsunami models explored earthquake deformation and landslides as different contributing mechanisms [[gusman2019palu]].",
+        "zh": "对独立的 2018 年帕卢地震，海啸模型曾检验地震形变及滑坡等不同贡献机制 [[gusman2019palu]]。"
+      },
+      "finding": {
+        "en": "Our model is dominantly strike-slip and the two close events can overlap; coastal waves depend on vertical deformation and local bathymetry.",
+        "zh": "本分析以走滑为主，两个近时事件可能重叠；沿岸海浪取决于垂直形变和当地海底地形。"
+      },
+      "approach": {
+        "en": "Collect continuous local tide-gauge observations and compare arrival times and waveforms with earthquake-only and landslide scenarios for both events.",
+        "zh": "收集当地连续潮位数据，分别模拟两次地震及滑坡情景，比较到时和波形。"
+      },
+      "hypotheses": {
+        "en": "H1: earthquake seafloor deformation explains the signal. H2: local slope failure or coastal resonance is also needed.",
+        "zh": "H1：地震海底形变可以解释信号。H2：还需局部滑坡或沿岸共振。"
+      },
+      "test": {
+        "en": "Use multiple gauges and pre-event bathymetry, test timing and amplitude, and compare against instrument uncertainty and pre-event tides.",
+        "zh": "使用多个潮位站及震前海底地形，检验时间和幅值，并与仪器误差和震前潮汐比较。"
+      },
+      "preSources": [
+        "gusman2019palu"
+      ],
+      "postSources": [
+        "patton2023banda"
+      ],
+      "researchHighlights": [
+        {
+          "sourceId": "patton2023banda",
+          "finding": {
+            "en": "A non-peer-reviewed event report describes a Damar tide-gauge signal.",
+            "zh": "一份非同行评审事件报告描述了达马尔潮位站信号。"
+          },
+          "learning": {
+            "en": "Obtain the continuous gauge record before assigning the signal to an individual earthquake or source.",
+            "zh": "应先取得连续潮位记录，再将信号归属到具体地震或震源。"
+          }
+        }
       ]
     }
   ],

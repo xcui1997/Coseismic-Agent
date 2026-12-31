@@ -74,6 +74,19 @@ window.SCIENTIFIC_EXPLORATION = {
         "en": "Product data read: Mww 7.1, 25.5 km. Comparison only.",
         "zh": "已读产品数据：Mww 7.1, 25.5 km。仅作对照。"
       }
+    },
+    {
+      "id": "earthscope2023loyalty",
+      "phase": "post",
+      "title": "Back Projections for Mww 7.1 Southeast of Loyalty Islands, 20 May 2023",
+      "authors": "EarthScope Consortium",
+      "journal": "EarthScope Data Products, DOI 10.17611/DP/21186704",
+      "date": "2023-05-20",
+      "url": "https://doi.org/10.17611/DP/21186704",
+      "summary": {
+        "en": "Same-event AU and NA BP summaries; waveform inputs may overlap our analysis.",
+        "zh": "本事件 AU 与 NA 反投影总结图；波形输入可能与本分析重叠。"
+      }
     }
   ],
   "questions": [
@@ -92,8 +105,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "板块弯曲在外缘隆起产生浅部正断层 [[craig2014]]。在海沟附近，水层还会在 P 波后产生长时间振荡 [[ihmle1996]]。"
       },
       "finding": {
-        "en": "The selected FF model has Tmain 34.7 s and t95 34.2 s, with L80 65 km. It has three separate pulses. Both 45° planes fit equally well. No back-projection frame precedes pP, so nothing independent supports the late moment.",
-        "zh": "选定 FF 模型的 Tmain 为 34.7 秒、t95 为 34.2 秒，L80 为 65 km。它有三个分开的脉冲。两个 45° 节面拟合相当。没有早于 pP 的反投影帧，因此晚期矩没有独立支持。"
+        "en": "The selected FF has Tmain 34.7 s, t95 34.2 s and L80 65 km, with three pulses. The saved BP selection has no usable frame before pP; it does not independently confirm the late FF pulse.",
+        "zh": "所选 FF 的 Tmain 为 34.7 秒、t95 为 34.2 秒、L80 为 65 km，有三个脉冲。保存的 BP 选择中 pP 前没有可用帧，因此不能独立确认 FF 的晚期脉冲。"
       },
       "approach": {
         "en": "Fit the same waveforms with a water layer in the Green’s functions, and with one or two fault planes.",
@@ -104,8 +117,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "H1：一条长正断层。H2：两条倾向相反的正断层先后破裂。H3：水层波被映射为晚期滑动。"
       },
       "test": {
-        "en": "H3 predicts that the late moment vanishes with a water layer. H2 predicts a clear misfit gain for two planes and two aftershock trends; H1 predicts neither. Not yet run.",
-        "zh": "H3 预测加入水层后晚期矩消失。H2 预测双断层面明显降低误差并出现两条余震带；H1 两者都不预测。尚未进行。"
+        "en": "Compare one- and two-source fits with and without a water layer, on held-out stations and with synthetic resolution tests; a single outcome need not uniquely identify a cause.",
+        "zh": "在有无水层条件下比较单源和双源模型的留出台站拟合，并做合成分辨率检验；单项结果未必唯一确定原因。"
       },
       "preSources": [
         "craig2014",
@@ -113,7 +126,8 @@ window.SCIENTIFIC_EXPLORATION = {
       ],
       "postSources": [
         "roger2025b",
-        "usgs_us6000kdce"
+        "usgs_us6000kdce",
+        "earthscope2023loyalty"
       ],
       "researchHighlights": [
         {
@@ -125,6 +139,17 @@ window.SCIENTIFIC_EXPLORATION = {
           "learning": {
             "en": "Fault geometry is uncertain for the whole sequence, so both dips should be kept here too.",
             "zh": "整个序列的断层几何都不确定，因此本事件也应保留两种倾向。"
+          }
+        },
+        {
+          "sourceId": "earthscope2023loyalty",
+          "finding": {
+            "en": "The external AU and NA summaries emphasize early energy with different spatial patterns.",
+            "zh": "外部 AU 与 NA 总结图突出早期能量，但空间形态不同。"
+          },
+          "learning": {
+            "en": "Compare the full array and phase responses before interpreting late FF pulses.",
+            "zh": "解释 FF 晚期脉冲前需比较完整阵列及震相响应。"
           }
         }
       ]
@@ -144,8 +169,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "外缘隆起正断层局限于弯曲板块顶部 [[craig2014]]。"
       },
       "finding": {
-        "en": "Our depths disagree (W-phase 6 km, finite fault 25 km) and the plane is unresolved. An M6.5 19 min later lies in our long-period windows; it could raise Mw 7.17 by at most 0.03.",
-        "zh": "本分析深度不一致（W-phase 6 km，有限断层 25 km），节面未分辨。19 分钟后的 M6.5 位于长周期窗内，最多使 Mw 7.17 偏高 0.03。"
+        "en": "Our W-phase centroid is 6 km and FF moment centroid 25 km; the plane is unresolved. An M6.5 event occurred 1135 s later within some long-period windows. Its magnitude-derived moment ratio is 0.126; actual waveform bias has not been quantified.",
+        "zh": "本分析 W-phase 矩心为 6 km、FF 矩心为 25 km，节面未分辨。1135 秒后发生的 M6.5 位于部分长周期窗内；按震级估算的矩比为 0.126，实际波形偏差尚未量化。"
       },
       "approach": {
         "en": "Relocate the sequence together and use depth phases to fix the depths.",
@@ -156,8 +181,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "H1：M7.7 断层的再破裂或延伸。H2：相邻的外缘隆起断层。H3：位于弯曲正断层之下的更深断层。"
       },
       "test": {
-        "en": "Relative locations with errors below 5 km separate H1 from H2; pP and sP delays separate H3. Not yet run.",
-        "zh": "误差小于 5 km 的相对定位可区分 H1 与 H2；pP 与 sP 时差可区分 H3。尚未进行。"
+        "en": "Relocate the sequence and compare depth-phase arrivals against synthetic models for both events, propagating errors and possible overlap; separation below 5 km alone does not prove common faulting.",
+        "zh": "联合重定位序列，并比较两次事件的深度震相与合成模型，同时传播误差和可能的窗重叠；相距小于 5 km 本身不能证明同一断层。"
       },
       "preSources": [
         "craig2014",
