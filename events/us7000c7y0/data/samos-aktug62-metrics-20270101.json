@@ -1,0 +1,2040 @@
+{
+  "status": "CONDITIONAL_DIAGNOSTIC",
+  "event": "us7000c7y0",
+  "source": "Aktuğ et al. 2021 Table3 pp727–728; 62 E/N stations ITRF2014, 29 campaigns. No Sakkas GNSS included. Optional single ARIA A131 dataset; common frame/observations are not independent.",
+  "folds": "West/east spatial blocks chosen after inspecting dataset; 0.05 degree guard; not blind. Native per-pixel spatial covariance not modeled.",
+  "timing": "GNSS campaign 5–8 Nov 2020 and continuous GNSS with mixed pre/post windows; ARIA image pair 24–30 Oct; offsets may include different amounts of postseismic deformation.",
+  "reference": "Profiled GNSS E and N weighted common offsets are explicit hypotheses; fixedframe case tests no adjustment. Single ARIA constant determined from training pixels only.",
+  "geometry_comparison": "All experiments fix our south-dipping edge1 NP1 ~94.1/45 degrees; Aktug et al. reported a north-dipping ~288/46 degree uniform-slip model. Different planes are not compared by these runs; no plane selection can be inferred.",
+  "baseline": {
+    "model": {
+      "stats": {
+        "strike": 94.1,
+        "dip": 45.0,
+        "Mw": 7.002,
+        "peak_slip_m": 1.27,
+        "t50_s": 22.6,
+        "t95_s": 40.4,
+        "L80mom_km": 58.0,
+        "edge_pct": {
+          "first_col": 1.1,
+          "last_col": 2.0,
+          "top_row": 3.1,
+          "bottom_row": 7.0
+        },
+        "grid": "21x20 cells of 4.88x3.92 km",
+        "centroid_lat": 37.826,
+        "centroid_lon": 26.673,
+        "centroid_depth_km": 29.6
+      },
+      "times": {
+        "T_main_s": 44.9,
+        "t90_s": 37.8,
+        "t95_s": 40.4,
+        "peak_rate_time_s": 4.0
+      }
+    },
+    "farfield": {
+      "body": {
+        "P": {
+          "records": 33,
+          "positive_weight_records": 33,
+          "median_cc": 0.8480383121424547,
+          "median_nrmse": 0.5760876582736075,
+          "pooled_nrmse": 0.7922177654921688,
+          "median_amplitude_ratio_syn_obs_L2": 0.8268914400756265
+        },
+        "SH": {
+          "records": 28,
+          "positive_weight_records": 28,
+          "median_cc": 0.5843608300601466,
+          "median_nrmse": 0.9091270972733562,
+          "pooled_nrmse": 0.9544067799792478,
+          "median_amplitude_ratio_syn_obs_L2": 0.21967438113356536
+        }
+      },
+      "surf": {
+        "Love": {
+          "records": 21,
+          "positive_weight_records": 21,
+          "median_cc": 0.8391002114688985,
+          "median_nrmse": 0.614549440239372,
+          "pooled_nrmse": 0.647776702919148,
+          "median_amplitude_ratio_syn_obs_L2": 0.8052675452174741
+        },
+        "Rayleigh": {
+          "records": 37,
+          "positive_weight_records": 37,
+          "median_cc": 0.8651884359073816,
+          "median_nrmse": 0.5111646130300067,
+          "pooled_nrmse": 0.5168275622746241,
+          "median_amplitude_ratio_syn_obs_L2": 0.7448401077032686
+        }
+      }
+    }
+  },
+  "published_reference": {
+    "citation": "Aktug et al. 2021, DOI 10.3906/yer-2101-18",
+    "data_independence": "The paper used these same 62 GNSS observations; this is a same-data published model, not independent validation.",
+    "uniform_slip_model": {
+      "strike_deg": 288,
+      "dip_deg": 46,
+      "dip_direction": "north",
+      "length_km": 43.1,
+      "width_km": 16,
+      "slip_m": 1.42
+    },
+    "distributed_slip_model": {
+      "fault_grid_km": "43 x 30",
+      "most_slip_depth_km": "shallower than 12.5",
+      "slip_over_1m_depth_km": "shallower than 7.5"
+    },
+    "comparison_limits": "Uniform length, distributed fault grid and our moment L80/centroid are distinct metrics; direct numerical equality is not implied."
+  },
+  "cases": {
+    "west_gps": {
+      "fold": "west",
+      "reference": "weighted E/N common translation fitted on training only",
+      "model": {
+        "stats": {
+          "strike": 94.1,
+          "dip": 45.0,
+          "Mw": 7.007,
+          "peak_slip_m": 1.82,
+          "t50_s": 21.7,
+          "t95_s": 38.8,
+          "L80mom_km": 40.0,
+          "edge_pct": {
+            "first_col": 0.9,
+            "last_col": 0.8,
+            "top_row": 13.9,
+            "bottom_row": 7.7
+          },
+          "grid": "21x20 cells of 4.88x3.92 km",
+          "centroid_lat": 37.858,
+          "centroid_lon": 26.704,
+          "centroid_depth_km": 25.8
+        },
+        "times": {
+          "T_main_s": 42.8,
+          "t90_s": 36.2,
+          "t95_s": 38.8,
+          "peak_rate_time_s": 30.5
+        }
+      },
+      "farfield": {
+        "body": {
+          "P": {
+            "records": 33,
+            "positive_weight_records": 33,
+            "median_cc": 0.8173468219656799,
+            "median_nrmse": 0.5794275407896226,
+            "pooled_nrmse": 0.8030446653066072,
+            "median_amplitude_ratio_syn_obs_L2": 0.7678781280055337
+          },
+          "SH": {
+            "records": 28,
+            "positive_weight_records": 28,
+            "median_cc": 0.42689715935442896,
+            "median_nrmse": 0.9542774635896111,
+            "pooled_nrmse": 0.9815944273855884,
+            "median_amplitude_ratio_syn_obs_L2": 0.2709351544846423
+          }
+        },
+        "surf": {
+          "Love": {
+            "records": 21,
+            "positive_weight_records": 21,
+            "median_cc": 0.8457420214469342,
+            "median_nrmse": 0.6432785705845863,
+            "pooled_nrmse": 0.6384939781914607,
+            "median_amplitude_ratio_syn_obs_L2": 0.8314113135488045
+          },
+          "Rayleigh": {
+            "records": 37,
+            "positive_weight_records": 37,
+            "median_cc": 0.8819072090234492,
+            "median_nrmse": 0.48036124744449515,
+            "pooled_nrmse": 0.49057419267047425,
+            "median_amplitude_ratio_syn_obs_L2": 0.8178594183501756
+          }
+        }
+      },
+      "baseline_gnss": {
+        "reference_N_E_cm": [
+          0.09318662899333763,
+          0.14804324573990446
+        ],
+        "train": {
+          "n": 36,
+          "north_rms_cm": 3.2117827186607193,
+          "east_rms_cm": 1.7559127621132282,
+          "pooled_NE_rms_cm": 2.588317779952816,
+          "weighted_NE_rms_cm": 2.0301256425449123
+        },
+        "holdout": {
+          "n": 24,
+          "north_rms_cm": 8.026426111881495,
+          "east_rms_cm": 1.7934667213935243,
+          "pooled_NE_rms_cm": 5.815498216414443,
+          "weighted_NE_rms_cm": 5.562833889429408
+        }
+      },
+      "joint_gnss": {
+        "reference_N_E_cm": [
+          0.24394755829045095,
+          0.14678840490595998
+        ],
+        "train": {
+          "n": 36,
+          "north_rms_cm": 2.5078641513726927,
+          "east_rms_cm": 1.422237170406656,
+          "pooled_NE_rms_cm": 2.0386443008316344,
+          "weighted_NE_rms_cm": 1.5089166957270939
+        },
+        "holdout": {
+          "n": 24,
+          "north_rms_cm": 6.758809764876486,
+          "east_rms_cm": 1.758009777837201,
+          "pooled_NE_rms_cm": 4.938223760460888,
+          "weighted_NE_rms_cm": 4.802189360747656
+        }
+      },
+      "baseline_sar": {
+        "reference_cm": -1.585463905063693,
+        "train": {
+          "n": 149,
+          "rms_cm": 2.147006055947305
+        },
+        "holdout": {
+          "n": 55,
+          "rms_cm": 9.617697240981341
+        }
+      },
+      "joint_sar": {
+        "reference_cm": -1.4741089141990933,
+        "train": {
+          "n": 149,
+          "rms_cm": 3.3437180752654707
+        },
+        "holdout": {
+          "n": 55,
+          "rms_cm": 8.761069758109358
+        }
+      },
+      "sar_was_inverted": false,
+      "gnss_native_closure_max_cm": 7.922954519123948e-07,
+      "gnss_loss_recomputed": 0.10972537477909,
+      "gnss_loss_native_reported": 0.109725378,
+      "insar_native_check": null,
+      "native_coefficients_log_order": {
+        "moment error coefficient": [
+          0.4604767,
+          0.4604767
+        ],
+        "slip smoothness penalization coefficient": [
+          0.00170028454,
+          0.00170028454
+        ],
+        "time smoothness penalization coefficient": [
+          0.0736695677,
+          0.0736695677
+        ],
+        "static data penalization coefficient": [
+          1.5737108,
+          0.0
+        ],
+        "insar data penalization coefficient": []
+      },
+      "alt_station_coordinates_fixed_model": {
+        "station_prediction_changes": {
+          "CHIO": {
+            "role": "holdout",
+            "prediction_change_N_E_mm": [
+              -0.017535153805526837,
+              0.04477812303581408
+            ]
+          },
+          "SAMU": {
+            "role": "train",
+            "prediction_change_N_E_mm": [
+              -0.23768185209808834,
+              -0.3015287121934962
+            ]
+          }
+        },
+        "alternate_location_gnss_scores": {
+          "reference_N_E_cm": [
+            0.2496257997685382,
+            0.15872174652234983
+          ],
+          "train": {
+            "n": 36,
+            "north_rms_cm": 2.5068671654374786,
+            "east_rms_cm": 1.4194962865958742,
+            "pooled_NE_rms_cm": 2.037075439546608,
+            "weighted_NE_rms_cm": 1.5065897422373367
+          },
+          "holdout": {
+            "n": 24,
+            "north_rms_cm": 6.759703680243863,
+            "east_rms_cm": 1.7620885533458026,
+            "pooled_NE_rms_cm": 4.9395622232407765,
+            "weighted_NE_rms_cm": 4.803563485396333
+          }
+        },
+        "interpretation": "Forward-only sensitivity at another same-name location; not a relocated inversion or proof of identity."
+      },
+      "training_station_weight_share_percent": {
+        "AHMB": 0.9863284382014571,
+        "ASKE": 1.4959476618708865,
+        "AYD1": 2.5791652095749935,
+        "AYDN": 0.9896568650701476,
+        "BAL1": 2.7699707990588585,
+        "BAN1": 2.688113838713346,
+        "BOZD": 0.9296144180332964,
+        "BSYL": 2.0114821155699256,
+        "BURS": 2.7699707990588585,
+        "BZKY": 1.215843977024666,
+        "CTAL": 0.9711671468152753,
+        "DATC": 2.4230048160265074,
+        "DEI1": 2.7699707990588585,
+        "DIDI": 2.7699707990588585,
+        "DIDM": 0.9896568650701476,
+        "DNZ1": 2.7699707990588585,
+        "GORA": 2.0289656867858836,
+        "HARC": 2.7699707990588585,
+        "HZUR": 1.32916359847459,
+        "IZMI": 2.7699707990588585,
+        "ILPN": 1.2273163677752723,
+        "KALY": 2.3553533525457593,
+        "KIKA": 2.5791652095749935,
+        "KUSD": 1.1216470418872138,
+        "MUG1": 2.7699707990588585,
+        "NRDR": 0.8214748360025838,
+        "ORHL": 1.1762472439032319,
+        "PAMU": 0.9499655595928657,
+        "RODO": 1.9135606267273984,
+        "SALH": 2.497308249229482,
+        "SAMU": 33.278147838166134,
+        "SASA": 1.4950395211608951,
+        "TRAZ": 1.1941800546731336,
+        "USK1": 2.669635332859729,
+        "YAM2": 1.1531109371404549,
+        "YEN1": 2.7699707990588585
+      },
+      "gnss_holdout_excluding_SAMO": {
+        "samo_was_in_holdout": true,
+        "baseline": {
+          "n": 23,
+          "north_rms_cm": 2.913530809080598,
+          "east_rms_cm": 1.250574111625254,
+          "pooled_NE_rms_cm": 2.24194083152624,
+          "weighted_NE_rms_cm": 1.687350711486545
+        },
+        "joint": {
+          "n": 23,
+          "north_rms_cm": 1.475053625257362,
+          "east_rms_cm": 1.1620981652459148,
+          "pooled_NE_rms_cm": 1.3278281784652728,
+          "weighted_NE_rms_cm": 1.0120213730161491
+        }
+      },
+      "SAMO": {
+        "station": "SAMO",
+        "role": "holdout",
+        "observed_N_E_cm": [
+          -37.2,
+          -5.9
+        ],
+        "formal_stderr_N_E_cm": [
+          0.37,
+          0.37
+        ],
+        "baseline_prediction_after_train_reference_N_E_cm": [
+          -0.44506609620673965,
+          0.5207499669865003
+        ],
+        "joint_prediction_after_train_reference_N_E_cm": [
+          -4.853234891768526,
+          0.6660872477409802
+        ],
+        "joint_residual_N_E_cm": [
+          32.34676510823148,
+          6.56608724774098
+        ]
+      }
+    },
+    "east_gps": {
+      "fold": "east",
+      "reference": "weighted E/N common translation fitted on training only",
+      "model": {
+        "stats": {
+          "strike": 94.1,
+          "dip": 45.0,
+          "Mw": 7.01,
+          "peak_slip_m": 5.11,
+          "t50_s": 17.3,
+          "t95_s": 37.2,
+          "L80mom_km": 31.0,
+          "edge_pct": {
+            "first_col": 0.1,
+            "last_col": 0.1,
+            "top_row": 11.8,
+            "bottom_row": 0.1
+          },
+          "grid": "21x20 cells of 4.88x3.92 km",
+          "centroid_lat": 38.016,
+          "centroid_lon": 26.717,
+          "centroid_depth_km": 8.2
+        },
+        "times": {
+          "T_main_s": 42.4,
+          "t90_s": 32.9,
+          "t95_s": 37.2,
+          "peak_rate_time_s": 8.8
+        }
+      },
+      "farfield": {
+        "body": {
+          "P": {
+            "records": 33,
+            "positive_weight_records": 33,
+            "median_cc": 0.41849559912319056,
+            "median_nrmse": 0.9559103908192793,
+            "pooled_nrmse": 1.0528149245544365,
+            "median_amplitude_ratio_syn_obs_L2": 0.6377488096900077
+          },
+          "SH": {
+            "records": 28,
+            "positive_weight_records": 28,
+            "median_cc": 0.14479140813364447,
+            "median_nrmse": 1.0155785116183793,
+            "pooled_nrmse": 1.0297095389566506,
+            "median_amplitude_ratio_syn_obs_L2": 0.3310734317588765
+          }
+        },
+        "surf": {
+          "Love": {
+            "records": 21,
+            "positive_weight_records": 21,
+            "median_cc": 0.8412012670033286,
+            "median_nrmse": 0.5835252598015421,
+            "pooled_nrmse": 0.6115731273506074,
+            "median_amplitude_ratio_syn_obs_L2": 0.8944686082089172
+          },
+          "Rayleigh": {
+            "records": 37,
+            "positive_weight_records": 37,
+            "median_cc": 0.9095036045516498,
+            "median_nrmse": 0.45009988222600333,
+            "pooled_nrmse": 0.46720131433353185,
+            "median_amplitude_ratio_syn_obs_L2": 1.101299450310283
+          }
+        }
+      },
+      "baseline_gnss": {
+        "reference_N_E_cm": [
+          -0.5956961249389598,
+          -0.36404959823124433
+        ],
+        "train": {
+          "n": 22,
+          "north_rms_cm": 8.321515273416486,
+          "east_rms_cm": 1.7455697971910655,
+          "pooled_NE_rms_cm": 6.0122637318471615,
+          "weighted_NE_rms_cm": 5.64493145456743
+        },
+        "holdout": {
+          "n": 38,
+          "north_rms_cm": 3.4655360894617715,
+          "east_rms_cm": 1.9513601293287297,
+          "pooled_NE_rms_cm": 2.812271923347369,
+          "weighted_NE_rms_cm": 2.120500370026225
+        }
+      },
+      "joint_gnss": {
+        "reference_N_E_cm": [
+          -1.0637958785266848,
+          0.11795317716400745
+        ],
+        "train": {
+          "n": 22,
+          "north_rms_cm": 2.9359338492154126,
+          "east_rms_cm": 1.2369944592165067,
+          "pooled_NE_rms_cm": 2.2527608460621344,
+          "weighted_NE_rms_cm": 2.090361141415118
+        },
+        "holdout": {
+          "n": 38,
+          "north_rms_cm": 7.700936971388709,
+          "east_rms_cm": 4.3160175744731575,
+          "pooled_NE_rms_cm": 6.242292765501417,
+          "weighted_NE_rms_cm": 4.666960358995264
+        }
+      },
+      "baseline_sar": {
+        "reference_cm": 8.401434987197216,
+        "train": {
+          "n": 34,
+          "rms_cm": 2.940036612642628
+        },
+        "holdout": {
+          "n": 167,
+          "rms_cm": 9.870779122095989
+        }
+      },
+      "joint_sar": {
+        "reference_cm": 0.4405665187462417,
+        "train": {
+          "n": 34,
+          "rms_cm": 0.9306238252685508
+        },
+        "holdout": {
+          "n": 167,
+          "rms_cm": 7.2358058604026905
+        }
+      },
+      "sar_was_inverted": false,
+      "gnss_native_closure_max_cm": 1.157884728542058e-06,
+      "gnss_loss_recomputed": 0.05542858042657476,
+      "gnss_loss_native_reported": 0.0554285832,
+      "insar_native_check": null,
+      "native_coefficients_log_order": {
+        "moment error coefficient": [
+          0.4604767,
+          0.4604767
+        ],
+        "slip smoothness penalization coefficient": [
+          0.00170028454,
+          0.00170028454
+        ],
+        "time smoothness penalization coefficient": [
+          0.0736695677,
+          0.0736695677
+        ],
+        "static data penalization coefficient": [
+          4.62742758,
+          0.0
+        ],
+        "insar data penalization coefficient": []
+      },
+      "alt_station_coordinates_fixed_model": {
+        "station_prediction_changes": {
+          "CHIO": {
+            "role": "train",
+            "prediction_change_N_E_mm": [
+              0.0386341569941262,
+              -0.08752292641210802
+            ]
+          },
+          "SAMU": {
+            "role": "holdout",
+            "prediction_change_N_E_mm": [
+              -0.3689015649000904,
+              -0.02016998643534329
+            ]
+          }
+        },
+        "alternate_location_gnss_scores": {
+          "reference_N_E_cm": [
+            -1.064058597031044,
+            0.11856737400851086
+          ],
+          "train": {
+            "n": 22,
+            "north_rms_cm": 2.9358280065552025,
+            "east_rms_cm": 1.2369049546084425,
+            "pooled_NE_rms_cm": 2.2526673024227084,
+            "weighted_NE_rms_cm": 2.0902285491155084
+          },
+          "holdout": {
+            "n": 38,
+            "north_rms_cm": 7.7014016053777326,
+            "east_rms_cm": 4.315994823255459,
+            "pooled_NE_rms_cm": 6.242571505464819,
+            "weighted_NE_rms_cm": 4.669552035134489
+          }
+        },
+        "interpretation": "Forward-only sensitivity at another same-name location; not a relocated inversion or proof of identity."
+      },
+      "training_station_weight_share_percent": {
+        "ANDR": 4.232653136841923,
+        "ASTY": 4.122733128094296,
+        "AYVL": 6.914641164301886,
+        "CANA": 6.914641164301886,
+        "CESM": 6.914641164301886,
+        "CHIO": 6.914641164301886,
+        "CKOY": 3.502920543231338,
+        "DMRC": 3.927108488526146,
+        "GBHC": 2.440679873521267,
+        "IKAR": 5.166741857881922,
+        "KBR1": 5.454701092662532,
+        "KBR3": 2.899920025111761,
+        "KBR4": 2.1074692393229166,
+        "KBR5": 1.5860115985389969,
+        "LESV": 5.489816054267472,
+        "MNTS": 5.658693500328703,
+        "MYKN": 6.029658839059929,
+        "NAXO": 7.140480526513446,
+        "PRKV": 4.734179802214514,
+        "SAMO": 4.232653136841923,
+        "UZUN": 2.102885847801105,
+        "ZEYT": 1.5121286520322812
+      },
+      "gnss_holdout_excluding_SAMO": {
+        "samo_was_in_holdout": false,
+        "baseline": {
+          "n": 38,
+          "north_rms_cm": 3.4655360894617715,
+          "east_rms_cm": 1.9513601293287297,
+          "pooled_NE_rms_cm": 2.812271923347369,
+          "weighted_NE_rms_cm": 2.120500370026225
+        },
+        "joint": {
+          "n": 38,
+          "north_rms_cm": 7.700936971388709,
+          "east_rms_cm": 4.3160175744731575,
+          "pooled_NE_rms_cm": 6.242292765501417,
+          "weighted_NE_rms_cm": 4.666960358995264
+        }
+      },
+      "SAMO": {
+        "station": "SAMO",
+        "role": "train",
+        "observed_N_E_cm": [
+          -37.2,
+          -5.9
+        ],
+        "formal_stderr_N_E_cm": [
+          0.37,
+          0.37
+        ],
+        "baseline_prediction_after_train_reference_N_E_cm": [
+          -1.1339488501390371,
+          0.008657123015351487
+        ],
+        "joint_prediction_after_train_reference_N_E_cm": [
+          -25.308062467928433,
+          -3.52924504870021
+        ],
+        "joint_residual_N_E_cm": [
+          11.89193753207157,
+          2.3707549512997903
+        ]
+      }
+    },
+    "west_joint": {
+      "fold": "west",
+      "reference": "weighted E/N common translation fitted on training only",
+      "model": {
+        "stats": {
+          "strike": 94.1,
+          "dip": 45.0,
+          "Mw": 7.004,
+          "peak_slip_m": 1.57,
+          "t50_s": 18.1,
+          "t95_s": 41.6,
+          "L80mom_km": 63.0,
+          "edge_pct": {
+            "first_col": 2.6,
+            "last_col": 0.5,
+            "top_row": 7.1,
+            "bottom_row": 0.5
+          },
+          "grid": "21x20 cells of 4.88x3.92 km",
+          "centroid_lat": 37.918,
+          "centroid_lon": 26.606,
+          "centroid_depth_km": 19.8
+        },
+        "times": {
+          "T_main_s": 45.1,
+          "t90_s": 39.5,
+          "t95_s": 41.6,
+          "peak_rate_time_s": 9.6
+        }
+      },
+      "farfield": {
+        "body": {
+          "P": {
+            "records": 33,
+            "positive_weight_records": 33,
+            "median_cc": 0.8245434784256607,
+            "median_nrmse": 0.5902754631118406,
+            "pooled_nrmse": 0.8047140324982638,
+            "median_amplitude_ratio_syn_obs_L2": 0.7060708398643014
+          },
+          "SH": {
+            "records": 28,
+            "positive_weight_records": 28,
+            "median_cc": 0.39394784719270365,
+            "median_nrmse": 0.9388661890894496,
+            "pooled_nrmse": 0.987311701127058,
+            "median_amplitude_ratio_syn_obs_L2": 0.24685823450312425
+          }
+        },
+        "surf": {
+          "Love": {
+            "records": 21,
+            "positive_weight_records": 21,
+            "median_cc": 0.8130319721686766,
+            "median_nrmse": 0.6432116060656565,
+            "pooled_nrmse": 0.6343799173108473,
+            "median_amplitude_ratio_syn_obs_L2": 0.8370786617574973
+          },
+          "Rayleigh": {
+            "records": 37,
+            "positive_weight_records": 37,
+            "median_cc": 0.8886268702973865,
+            "median_nrmse": 0.46023893524320436,
+            "pooled_nrmse": 0.48954819752077416,
+            "median_amplitude_ratio_syn_obs_L2": 0.8601066756645532
+          }
+        }
+      },
+      "baseline_gnss": {
+        "reference_N_E_cm": [
+          0.09318662899333763,
+          0.14804324573990446
+        ],
+        "train": {
+          "n": 36,
+          "north_rms_cm": 3.2117827186607193,
+          "east_rms_cm": 1.7559127621132282,
+          "pooled_NE_rms_cm": 2.588317779952816,
+          "weighted_NE_rms_cm": 2.0301256425449123
+        },
+        "holdout": {
+          "n": 24,
+          "north_rms_cm": 8.026426111881495,
+          "east_rms_cm": 1.7934667213935243,
+          "pooled_NE_rms_cm": 5.815498216414443,
+          "weighted_NE_rms_cm": 5.562833889429408
+        }
+      },
+      "joint_gnss": {
+        "reference_N_E_cm": [
+          0.3975903797892335,
+          0.05290614386832227
+        ],
+        "train": {
+          "n": 36,
+          "north_rms_cm": 2.79811894581294,
+          "east_rms_cm": 1.6720288332183186,
+          "pooled_NE_rms_cm": 2.3049023899105503,
+          "weighted_NE_rms_cm": 1.6882990382355136
+        },
+        "holdout": {
+          "n": 24,
+          "north_rms_cm": 7.677258153961678,
+          "east_rms_cm": 1.2563577501696266,
+          "pooled_NE_rms_cm": 5.500851186815652,
+          "weighted_NE_rms_cm": 5.330929368673459
+        }
+      },
+      "baseline_sar": {
+        "reference_cm": -1.585463905063693,
+        "train": {
+          "n": 149,
+          "rms_cm": 2.147006055947305
+        },
+        "holdout": {
+          "n": 55,
+          "rms_cm": 9.617697240981341
+        }
+      },
+      "joint_sar": {
+        "reference_cm": -2.649846253344997,
+        "train": {
+          "n": 149,
+          "rms_cm": 1.0506073289987385
+        },
+        "holdout": {
+          "n": 55,
+          "rms_cm": 8.080420678723806
+        }
+      },
+      "sar_was_inverted": true,
+      "gnss_native_closure_max_cm": 4.410062430793005e-07,
+      "gnss_loss_recomputed": 0.12276969645451756,
+      "gnss_loss_native_reported": 0.122769699,
+      "insar_native_check": {
+        "closure_max_cm": 5.267164642219768e-07,
+        "loss_recomputed": 0.2463758317407474,
+        "loss_native_reported": 0.246375814
+      },
+      "native_coefficients_log_order": {
+        "moment error coefficient": [
+          0.4604767,
+          0.4604767
+        ],
+        "slip smoothness penalization coefficient": [
+          0.00170028454,
+          0.00170028454
+        ],
+        "time smoothness penalization coefficient": [
+          0.0736695677,
+          0.0736695677
+        ],
+        "static data penalization coefficient": [
+          1.5737108,
+          0.0
+        ],
+        "insar data penalization coefficient": [
+          0.342946678,
+          0.0
+        ]
+      },
+      "alt_station_coordinates_fixed_model": {
+        "station_prediction_changes": {
+          "CHIO": {
+            "role": "holdout",
+            "prediction_change_N_E_mm": [
+              0.046826885040873734,
+              0.019364575917235616
+            ]
+          },
+          "SAMU": {
+            "role": "train",
+            "prediction_change_N_E_mm": [
+              0.10861628518756383,
+              -0.43951497402058504
+            ]
+          }
+        },
+        "alternate_location_gnss_scores": {
+          "reference_N_E_cm": [
+            0.39499552666812415,
+            0.07030044868378081
+          ],
+          "train": {
+            "n": 36,
+            "north_rms_cm": 2.7983925361150717,
+            "east_rms_cm": 1.6675722920901417,
+            "pooled_NE_rms_cm": 2.303453725987491,
+            "weighted_NE_rms_cm": 1.686838494546316
+          },
+          "holdout": {
+            "n": 24,
+            "north_rms_cm": 7.676977414910466,
+            "east_rms_cm": 1.2616858742986115,
+            "pooled_NE_rms_cm": 5.501265012451684,
+            "weighted_NE_rms_cm": 5.331188718614673
+          }
+        },
+        "interpretation": "Forward-only sensitivity at another same-name location; not a relocated inversion or proof of identity."
+      },
+      "training_station_weight_share_percent": {
+        "AHMB": 0.9863284382014571,
+        "ASKE": 1.4959476618708865,
+        "AYD1": 2.5791652095749935,
+        "AYDN": 0.9896568650701476,
+        "BAL1": 2.7699707990588585,
+        "BAN1": 2.688113838713346,
+        "BOZD": 0.9296144180332964,
+        "BSYL": 2.0114821155699256,
+        "BURS": 2.7699707990588585,
+        "BZKY": 1.215843977024666,
+        "CTAL": 0.9711671468152753,
+        "DATC": 2.4230048160265074,
+        "DEI1": 2.7699707990588585,
+        "DIDI": 2.7699707990588585,
+        "DIDM": 0.9896568650701476,
+        "DNZ1": 2.7699707990588585,
+        "GORA": 2.0289656867858836,
+        "HARC": 2.7699707990588585,
+        "HZUR": 1.32916359847459,
+        "IZMI": 2.7699707990588585,
+        "ILPN": 1.2273163677752723,
+        "KALY": 2.3553533525457593,
+        "KIKA": 2.5791652095749935,
+        "KUSD": 1.1216470418872138,
+        "MUG1": 2.7699707990588585,
+        "NRDR": 0.8214748360025838,
+        "ORHL": 1.1762472439032319,
+        "PAMU": 0.9499655595928657,
+        "RODO": 1.9135606267273984,
+        "SALH": 2.497308249229482,
+        "SAMU": 33.278147838166134,
+        "SASA": 1.4950395211608951,
+        "TRAZ": 1.1941800546731336,
+        "USK1": 2.669635332859729,
+        "YAM2": 1.1531109371404549,
+        "YEN1": 2.7699707990588585
+      },
+      "gnss_holdout_excluding_SAMO": {
+        "samo_was_in_holdout": true,
+        "baseline": {
+          "n": 23,
+          "north_rms_cm": 2.913530809080598,
+          "east_rms_cm": 1.250574111625254,
+          "pooled_NE_rms_cm": 2.24194083152624,
+          "weighted_NE_rms_cm": 1.687350711486545
+        },
+        "joint": {
+          "n": 23,
+          "north_rms_cm": 2.0163451561737764,
+          "east_rms_cm": 1.0973903485659964,
+          "pooled_NE_rms_cm": 1.6232549654862063,
+          "weighted_NE_rms_cm": 1.2250149978985896
+        }
+      },
+      "SAMO": {
+        "station": "SAMO",
+        "role": "holdout",
+        "observed_N_E_cm": [
+          -37.2,
+          -5.9
+        ],
+        "formal_stderr_N_E_cm": [
+          0.37,
+          0.37
+        ],
+        "baseline_prediction_after_train_reference_N_E_cm": [
+          -0.44506609620673965,
+          0.5207499669865003
+        ],
+        "joint_prediction_after_train_reference_N_E_cm": [
+          -0.8536504287057767,
+          -2.7087107871617957
+        ],
+        "joint_residual_N_E_cm": [
+          36.346349571294226,
+          3.1912892128382047
+        ]
+      }
+    },
+    "east_joint": {
+      "fold": "east",
+      "reference": "weighted E/N common translation fitted on training only",
+      "model": {
+        "stats": {
+          "strike": 94.1,
+          "dip": 45.0,
+          "Mw": 7.011,
+          "peak_slip_m": 7.91,
+          "t50_s": 14.6,
+          "t95_s": 32.2,
+          "L80mom_km": 21.0,
+          "edge_pct": {
+            "first_col": 0.0,
+            "last_col": 0.0,
+            "top_row": 8.9,
+            "bottom_row": 0.1
+          },
+          "grid": "21x20 cells of 4.88x3.92 km",
+          "centroid_lat": 38.011,
+          "centroid_lon": 26.744,
+          "centroid_depth_km": 8.6
+        },
+        "times": {
+          "T_main_s": 37.0,
+          "t90_s": 28.3,
+          "t95_s": 32.2,
+          "peak_rate_time_s": 9.9
+        }
+      },
+      "farfield": {
+        "body": {
+          "P": {
+            "records": 33,
+            "positive_weight_records": 33,
+            "median_cc": 0.4479990275116269,
+            "median_nrmse": 0.9921160793759638,
+            "pooled_nrmse": 1.112601844822693,
+            "median_amplitude_ratio_syn_obs_L2": 0.750890976397885
+          },
+          "SH": {
+            "records": 28,
+            "positive_weight_records": 28,
+            "median_cc": 0.3778718686106176,
+            "median_nrmse": 0.9771814446622689,
+            "pooled_nrmse": 1.0165449300532616,
+            "median_amplitude_ratio_syn_obs_L2": 0.3732166665526817
+          }
+        },
+        "surf": {
+          "Love": {
+            "records": 21,
+            "positive_weight_records": 21,
+            "median_cc": 0.8532759974132704,
+            "median_nrmse": 0.6083944285440394,
+            "pooled_nrmse": 0.6144520284507792,
+            "median_amplitude_ratio_syn_obs_L2": 0.9203400850302251
+          },
+          "Rayleigh": {
+            "records": 37,
+            "positive_weight_records": 37,
+            "median_cc": 0.9280042555515348,
+            "median_nrmse": 0.40491591826858575,
+            "pooled_nrmse": 0.4458584012095559,
+            "median_amplitude_ratio_syn_obs_L2": 1.090315393572575
+          }
+        }
+      },
+      "baseline_gnss": {
+        "reference_N_E_cm": [
+          -0.5956961249389598,
+          -0.36404959823124433
+        ],
+        "train": {
+          "n": 22,
+          "north_rms_cm": 8.321515273416486,
+          "east_rms_cm": 1.7455697971910655,
+          "pooled_NE_rms_cm": 6.0122637318471615,
+          "weighted_NE_rms_cm": 5.64493145456743
+        },
+        "holdout": {
+          "n": 38,
+          "north_rms_cm": 3.4655360894617715,
+          "east_rms_cm": 1.9513601293287297,
+          "pooled_NE_rms_cm": 2.812271923347369,
+          "weighted_NE_rms_cm": 2.120500370026225
+        }
+      },
+      "joint_gnss": {
+        "reference_N_E_cm": [
+          -0.7486116016031961,
+          0.2366957536364735
+        ],
+        "train": {
+          "n": 22,
+          "north_rms_cm": 2.800903349912549,
+          "east_rms_cm": 1.3127738789358148,
+          "pooled_NE_rms_cm": 2.187285398932604,
+          "weighted_NE_rms_cm": 2.0225609863726888
+        },
+        "holdout": {
+          "n": 38,
+          "north_rms_cm": 7.205687903173425,
+          "east_rms_cm": 4.518469451760777,
+          "pooled_NE_rms_cm": 6.014087808821683,
+          "weighted_NE_rms_cm": 4.324163677129701
+        }
+      },
+      "baseline_sar": {
+        "reference_cm": 8.401434987197216,
+        "train": {
+          "n": 34,
+          "rms_cm": 2.940036612642628
+        },
+        "holdout": {
+          "n": 167,
+          "rms_cm": 9.870779122095989
+        }
+      },
+      "joint_sar": {
+        "reference_cm": -0.8959285141674928,
+        "train": {
+          "n": 34,
+          "rms_cm": 0.7326263215180822
+        },
+        "holdout": {
+          "n": 167,
+          "rms_cm": 5.114268344772473
+        }
+      },
+      "sar_was_inverted": true,
+      "gnss_native_closure_max_cm": 9.139957839465751e-07,
+      "gnss_loss_recomputed": 0.053630773209320706,
+      "gnss_loss_native_reported": 0.0536307767,
+      "insar_native_check": {
+        "closure_max_cm": 2.628938707838202e-07,
+        "loss_recomputed": 0.21358747633196848,
+        "loss_native_reported": 0.213587463
+      },
+      "native_coefficients_log_order": {
+        "moment error coefficient": [
+          0.4604767,
+          0.4604767
+        ],
+        "slip smoothness penalization coefficient": [
+          0.00170028454,
+          0.00170028454
+        ],
+        "time smoothness penalization coefficient": [
+          0.0736695677,
+          0.0736695677
+        ],
+        "static data penalization coefficient": [
+          4.62742758,
+          0.0
+        ],
+        "insar data penalization coefficient": [
+          1.11516964,
+          0.0
+        ]
+      },
+      "alt_station_coordinates_fixed_model": {
+        "station_prediction_changes": {
+          "CHIO": {
+            "role": "train",
+            "prediction_change_N_E_mm": [
+              0.01140599310163859,
+              -0.03308250878908736
+            ]
+          },
+          "SAMU": {
+            "role": "holdout",
+            "prediction_change_N_E_mm": [
+              -0.0010820176106918211,
+              -0.18746669352551315
+            ]
+          }
+        },
+        "alternate_location_gnss_scores": {
+          "reference_N_E_cm": [
+            -0.7486891641975825,
+            0.23692791192161627
+          ],
+          "train": {
+            "n": 22,
+            "north_rms_cm": 2.8008748135657946,
+            "east_rms_cm": 1.312699589562011,
+            "pooled_NE_rms_cm": 2.18724483468398,
+            "weighted_NE_rms_cm": 2.0224958282150136
+          },
+          "holdout": {
+            "n": 38,
+            "north_rms_cm": 7.205683946384053,
+            "east_rms_cm": 4.518216240536864,
+            "pooled_NE_rms_cm": 6.013990319722336,
+            "weighted_NE_rms_cm": 4.321768859209797
+          }
+        },
+        "interpretation": "Forward-only sensitivity at another same-name location; not a relocated inversion or proof of identity."
+      },
+      "training_station_weight_share_percent": {
+        "ANDR": 4.232653136841923,
+        "ASTY": 4.122733128094296,
+        "AYVL": 6.914641164301886,
+        "CANA": 6.914641164301886,
+        "CESM": 6.914641164301886,
+        "CHIO": 6.914641164301886,
+        "CKOY": 3.502920543231338,
+        "DMRC": 3.927108488526146,
+        "GBHC": 2.440679873521267,
+        "IKAR": 5.166741857881922,
+        "KBR1": 5.454701092662532,
+        "KBR3": 2.899920025111761,
+        "KBR4": 2.1074692393229166,
+        "KBR5": 1.5860115985389969,
+        "LESV": 5.489816054267472,
+        "MNTS": 5.658693500328703,
+        "MYKN": 6.029658839059929,
+        "NAXO": 7.140480526513446,
+        "PRKV": 4.734179802214514,
+        "SAMO": 4.232653136841923,
+        "UZUN": 2.102885847801105,
+        "ZEYT": 1.5121286520322812
+      },
+      "gnss_holdout_excluding_SAMO": {
+        "samo_was_in_holdout": false,
+        "baseline": {
+          "n": 38,
+          "north_rms_cm": 3.4655360894617715,
+          "east_rms_cm": 1.9513601293287297,
+          "pooled_NE_rms_cm": 2.812271923347369,
+          "weighted_NE_rms_cm": 2.120500370026225
+        },
+        "joint": {
+          "n": 38,
+          "north_rms_cm": 7.205687903173425,
+          "east_rms_cm": 4.518469451760777,
+          "pooled_NE_rms_cm": 6.014087808821683,
+          "weighted_NE_rms_cm": 4.324163677129701
+        }
+      },
+      "SAMO": {
+        "station": "SAMO",
+        "role": "train",
+        "observed_N_E_cm": [
+          -37.2,
+          -5.9
+        ],
+        "formal_stderr_N_E_cm": [
+          0.37,
+          0.37
+        ],
+        "baseline_prediction_after_train_reference_N_E_cm": [
+          -1.1339488501390371,
+          0.008657123015351487
+        ],
+        "joint_prediction_after_train_reference_N_E_cm": [
+          -25.938117559348882,
+          -5.990296615279886
+        ],
+        "joint_residual_N_E_cm": [
+          11.26188244065112,
+          -0.09029661527988608
+        ]
+      }
+    },
+    "west_joint_fixedframe": {
+      "fold": "west",
+      "reference": "fixed source ITRF2014 reference; no GPS translation",
+      "model": {
+        "stats": {
+          "strike": 94.1,
+          "dip": 45.0,
+          "Mw": 7.005,
+          "peak_slip_m": 1.59,
+          "t50_s": 16.4,
+          "t95_s": 40.7,
+          "L80mom_km": 65.0,
+          "edge_pct": {
+            "first_col": 2.7,
+            "last_col": 0.6,
+            "top_row": 7.7,
+            "bottom_row": 1.1
+          },
+          "grid": "21x20 cells of 4.88x3.92 km",
+          "centroid_lat": 37.915,
+          "centroid_lon": 26.602,
+          "centroid_depth_km": 20.2
+        },
+        "times": {
+          "T_main_s": 43.4,
+          "t90_s": 38.5,
+          "t95_s": 40.7,
+          "peak_rate_time_s": 9.5
+        }
+      },
+      "farfield": {
+        "body": {
+          "P": {
+            "records": 33,
+            "positive_weight_records": 33,
+            "median_cc": 0.8147941670293581,
+            "median_nrmse": 0.597849781371105,
+            "pooled_nrmse": 0.8128637536000206,
+            "median_amplitude_ratio_syn_obs_L2": 0.7290751185566666
+          },
+          "SH": {
+            "records": 28,
+            "positive_weight_records": 28,
+            "median_cc": 0.40346497900433587,
+            "median_nrmse": 0.9404858197327964,
+            "pooled_nrmse": 0.9872290902330042,
+            "median_amplitude_ratio_syn_obs_L2": 0.2596239960889998
+          }
+        },
+        "surf": {
+          "Love": {
+            "records": 21,
+            "positive_weight_records": 21,
+            "median_cc": 0.8282471813445482,
+            "median_nrmse": 0.6234052659097733,
+            "pooled_nrmse": 0.6234745197099539,
+            "median_amplitude_ratio_syn_obs_L2": 0.8447639323399556
+          },
+          "Rayleigh": {
+            "records": 37,
+            "positive_weight_records": 37,
+            "median_cc": 0.8948662277534085,
+            "median_nrmse": 0.45561269059924836,
+            "pooled_nrmse": 0.4730997780004369,
+            "median_amplitude_ratio_syn_obs_L2": 0.8743943351615303
+          }
+        }
+      },
+      "baseline_gnss": {
+        "reference_N_E_cm": [
+          0.0,
+          0.0
+        ],
+        "train": {
+          "n": 36,
+          "north_rms_cm": 3.2412828015986643,
+          "east_rms_cm": 1.8004079511541353,
+          "pooled_NE_rms_cm": 2.6217725864878436,
+          "weighted_NE_rms_cm": 2.0342108592513317
+        },
+        "holdout": {
+          "n": 24,
+          "north_rms_cm": 8.026862168445668,
+          "east_rms_cm": 1.7620989458425749,
+          "pooled_NE_rms_cm": 5.811002881007881,
+          "weighted_NE_rms_cm": 5.55239275239031
+        }
+      },
+      "joint_gnss": {
+        "reference_N_E_cm": [
+          0.0,
+          0.0
+        ],
+        "train": {
+          "n": 36,
+          "north_rms_cm": 2.8506511303822357,
+          "east_rms_cm": 1.6682336985551178,
+          "pooled_NE_rms_cm": 2.3355101734037045,
+          "weighted_NE_rms_cm": 1.7029115642316157
+        },
+        "holdout": {
+          "n": 24,
+          "north_rms_cm": 7.479615923102072,
+          "east_rms_cm": 1.3058304781872156,
+          "pooled_NE_rms_cm": 5.368884781539119,
+          "weighted_NE_rms_cm": 5.190063310475991
+        }
+      },
+      "baseline_sar": {
+        "reference_cm": -1.585463905063693,
+        "train": {
+          "n": 149,
+          "rms_cm": 2.147006055947305
+        },
+        "holdout": {
+          "n": 55,
+          "rms_cm": 9.617697240981341
+        }
+      },
+      "joint_sar": {
+        "reference_cm": -2.642383473574765,
+        "train": {
+          "n": 149,
+          "rms_cm": 1.048537480343487
+        },
+        "holdout": {
+          "n": 55,
+          "rms_cm": 7.833257864816226
+        }
+      },
+      "sar_was_inverted": true,
+      "gnss_native_closure_max_cm": 3.706733746611235e-07,
+      "gnss_loss_recomputed": 0.1246640969422852,
+      "gnss_loss_native_reported": 0.124664098,
+      "insar_native_check": {
+        "closure_max_cm": 6.61907953336538e-07,
+        "loss_recomputed": 0.24589043565608362,
+        "loss_native_reported": 0.245890424
+      },
+      "native_coefficients_log_order": {
+        "moment error coefficient": [
+          0.4604767,
+          0.4604767
+        ],
+        "slip smoothness penalization coefficient": [
+          0.00170028454,
+          0.00170028454
+        ],
+        "time smoothness penalization coefficient": [
+          0.0736695677,
+          0.0736695677
+        ],
+        "static data penalization coefficient": [
+          1.4388392,
+          0.0
+        ],
+        "insar data penalization coefficient": [
+          0.342946678,
+          0.0
+        ]
+      },
+      "alt_station_coordinates_fixed_model": {
+        "station_prediction_changes": {
+          "CHIO": {
+            "role": "holdout",
+            "prediction_change_N_E_mm": [
+              0.055473157130230266,
+              0.03518672234237408
+            ]
+          },
+          "SAMU": {
+            "role": "train",
+            "prediction_change_N_E_mm": [
+              0.17478745494990733,
+              -0.45987763516212476
+            ]
+          }
+        },
+        "alternate_location_gnss_scores": {
+          "reference_N_E_cm": [
+            0.0,
+            0.0
+          ],
+          "train": {
+            "n": 36,
+            "north_rms_cm": 2.8507107767544104,
+            "east_rms_cm": 1.6680549621965708,
+            "pooled_NE_rms_cm": 2.335482743418621,
+            "weighted_NE_rms_cm": 1.7017629876924816
+          },
+          "holdout": {
+            "n": 24,
+            "north_rms_cm": 7.47959545831847,
+            "east_rms_cm": 1.3058991355909184,
+            "pooled_NE_rms_cm": 5.368878876098593,
+            "weighted_NE_rms_cm": 5.190056162200946
+          }
+        },
+        "interpretation": "Forward-only sensitivity at another same-name location; not a relocated inversion or proof of identity."
+      },
+      "training_station_weight_share_percent": {
+        "AHMB": 0.9863284382014571,
+        "ASKE": 1.4959476618708865,
+        "AYD1": 2.5791652095749935,
+        "AYDN": 0.9896568650701476,
+        "BAL1": 2.7699707990588585,
+        "BAN1": 2.688113838713346,
+        "BOZD": 0.9296144180332964,
+        "BSYL": 2.0114821155699256,
+        "BURS": 2.7699707990588585,
+        "BZKY": 1.215843977024666,
+        "CTAL": 0.9711671468152753,
+        "DATC": 2.4230048160265074,
+        "DEI1": 2.7699707990588585,
+        "DIDI": 2.7699707990588585,
+        "DIDM": 0.9896568650701476,
+        "DNZ1": 2.7699707990588585,
+        "GORA": 2.0289656867858836,
+        "HARC": 2.7699707990588585,
+        "HZUR": 1.32916359847459,
+        "IZMI": 2.7699707990588585,
+        "ILPN": 1.2273163677752723,
+        "KALY": 2.3553533525457593,
+        "KIKA": 2.5791652095749935,
+        "KUSD": 1.1216470418872138,
+        "MUG1": 2.7699707990588585,
+        "NRDR": 0.8214748360025838,
+        "ORHL": 1.1762472439032319,
+        "PAMU": 0.9499655595928657,
+        "RODO": 1.9135606267273984,
+        "SALH": 2.497308249229482,
+        "SAMU": 33.278147838166134,
+        "SASA": 1.4950395211608951,
+        "TRAZ": 1.1941800546731336,
+        "USK1": 2.669635332859729,
+        "YAM2": 1.1531109371404549,
+        "YEN1": 2.7699707990588585
+      },
+      "gnss_holdout_excluding_SAMO": {
+        "samo_was_in_holdout": true,
+        "baseline": {
+          "n": 23,
+          "north_rms_cm": 2.965370255260919,
+          "east_rms_cm": 1.2366324375316549,
+          "pooled_NE_rms_cm": 2.2718583292474124,
+          "weighted_NE_rms_cm": 1.705987292563692
+        },
+        "joint": {
+          "n": 23,
+          "north_rms_cm": 2.1253554447533975,
+          "east_rms_cm": 1.101349200081475,
+          "pooled_NE_rms_cm": 1.692646718465347,
+          "weighted_NE_rms_cm": 1.278238775497088
+        }
+      },
+      "SAMO": {
+        "station": "SAMO",
+        "role": "holdout",
+        "observed_N_E_cm": [
+          -37.2,
+          -5.9
+        ],
+        "formal_stderr_N_E_cm": [
+          0.37,
+          0.37
+        ],
+        "baseline_prediction_after_train_reference_N_E_cm": [
+          -0.5382527252000773,
+          0.3727067212465958
+        ],
+        "joint_prediction_after_train_reference_N_E_cm": [
+          -2.0037277266406788,
+          -2.2907997680453875
+        ],
+        "joint_residual_N_E_cm": [
+          35.19627227335933,
+          3.609200231954613
+        ]
+      }
+    },
+    "west_joint_equal": {
+      "fold": "west",
+      "reference": "weighted E/N common translation fitted on training only",
+      "model": {
+        "stats": {
+          "strike": 94.1,
+          "dip": 45.0,
+          "Mw": 7.003,
+          "peak_slip_m": 1.62,
+          "t50_s": 17.4,
+          "t95_s": 41.7,
+          "L80mom_km": 66.0,
+          "edge_pct": {
+            "first_col": 3.1,
+            "last_col": 0.2,
+            "top_row": 7.7,
+            "bottom_row": 0.6
+          },
+          "grid": "21x20 cells of 4.88x3.92 km",
+          "centroid_lat": 37.916,
+          "centroid_lon": 26.565,
+          "centroid_depth_km": 20.3
+        },
+        "times": {
+          "T_main_s": 44.8,
+          "t90_s": 39.6,
+          "t95_s": 41.7,
+          "peak_rate_time_s": 9.5
+        }
+      },
+      "farfield": {
+        "body": {
+          "P": {
+            "records": 33,
+            "positive_weight_records": 33,
+            "median_cc": 0.8130597910259928,
+            "median_nrmse": 0.6102832028378173,
+            "pooled_nrmse": 0.8111147497601048,
+            "median_amplitude_ratio_syn_obs_L2": 0.674139409739841
+          },
+          "SH": {
+            "records": 28,
+            "positive_weight_records": 28,
+            "median_cc": 0.39356005539212924,
+            "median_nrmse": 0.9281833122643555,
+            "pooled_nrmse": 0.9976977940045088,
+            "median_amplitude_ratio_syn_obs_L2": 0.2825092639536396
+          }
+        },
+        "surf": {
+          "Love": {
+            "records": 21,
+            "positive_weight_records": 21,
+            "median_cc": 0.8159417256240438,
+            "median_nrmse": 0.6252153277120104,
+            "pooled_nrmse": 0.6316233606988918,
+            "median_amplitude_ratio_syn_obs_L2": 0.8026904196442831
+          },
+          "Rayleigh": {
+            "records": 37,
+            "positive_weight_records": 37,
+            "median_cc": 0.887800486259482,
+            "median_nrmse": 0.46402302701183373,
+            "pooled_nrmse": 0.48781871058897486,
+            "median_amplitude_ratio_syn_obs_L2": 0.839360392609409
+          }
+        }
+      },
+      "baseline_gnss": {
+        "reference_N_E_cm": [
+          1.0680165063649358,
+          0.6084572252375637
+        ],
+        "train": {
+          "n": 36,
+          "north_rms_cm": 3.060270403423743,
+          "east_rms_cm": 1.6944759058880818,
+          "pooled_NE_rms_cm": 2.4735100098550795,
+          "weighted_NE_rms_cm": 2.151702935375242
+        },
+        "holdout": {
+          "n": 24,
+          "north_rms_cm": 8.08649625640604,
+          "east_rms_cm": 1.9604906485964857,
+          "pooled_NE_rms_cm": 5.883661499784941,
+          "weighted_NE_rms_cm": 5.686670932787793
+        }
+      },
+      "joint_gnss": {
+        "reference_N_E_cm": [
+          0.7285350101173714,
+          0.3974812534571158
+        ],
+        "train": {
+          "n": 36,
+          "north_rms_cm": 2.7272054067794147,
+          "east_rms_cm": 1.421690419943297,
+          "pooled_NE_rms_cm": 2.1747244631131344,
+          "weighted_NE_rms_cm": 1.7533140758203976
+        },
+        "holdout": {
+          "n": 24,
+          "north_rms_cm": 7.602625637240784,
+          "east_rms_cm": 1.4530343133192714,
+          "pooled_NE_rms_cm": 5.473172082792302,
+          "weighted_NE_rms_cm": 5.324183313601328
+        }
+      },
+      "baseline_sar": {
+        "reference_cm": -1.585463905063693,
+        "train": {
+          "n": 149,
+          "rms_cm": 2.147006055947305
+        },
+        "holdout": {
+          "n": 55,
+          "rms_cm": 9.617697240981341
+        }
+      },
+      "joint_sar": {
+        "reference_cm": -2.5879509373006044,
+        "train": {
+          "n": 149,
+          "rms_cm": 1.137644608854173
+        },
+        "holdout": {
+          "n": 55,
+          "rms_cm": 7.842682822471145
+        }
+      },
+      "sar_was_inverted": true,
+      "gnss_native_closure_max_cm": 5.153204005736711e-07,
+      "gnss_loss_recomputed": 0.1832409928381209,
+      "gnss_loss_native_reported": 0.183240995,
+      "insar_native_check": {
+        "closure_max_cm": 3.8977382088578594e-07,
+        "loss_recomputed": 0.26678677084705615,
+        "loss_native_reported": 0.266786754
+      },
+      "native_coefficients_log_order": {
+        "moment error coefficient": [
+          0.4604767,
+          0.4604767
+        ],
+        "slip smoothness penalization coefficient": [
+          0.00170028454,
+          0.00170028454
+        ],
+        "time smoothness penalization coefficient": [
+          0.0736695677,
+          0.0736695677
+        ],
+        "static data penalization coefficient": [
+          1.18386412,
+          0.0
+        ],
+        "insar data penalization coefficient": [
+          0.342946678,
+          0.0
+        ]
+      },
+      "alt_station_coordinates_fixed_model": {
+        "station_prediction_changes": {
+          "CHIO": {
+            "role": "holdout",
+            "prediction_change_N_E_mm": [
+              0.052420075556003365,
+              0.02215801038048304
+            ]
+          },
+          "SAMU": {
+            "role": "train",
+            "prediction_change_N_E_mm": [
+              0.1128651221909216,
+              -0.37454985375536154
+            ]
+          }
+        },
+        "alternate_location_gnss_scores": {
+          "reference_N_E_cm": [
+            0.7282214958890634,
+            0.3985216697175474
+          ],
+          "train": {
+            "n": 36,
+            "north_rms_cm": 2.727363431266961,
+            "east_rms_cm": 1.420841777503195,
+            "pooled_NE_rms_cm": 2.1745462334600667,
+            "weighted_NE_rms_cm": 1.7484615245240518
+          },
+          "holdout": {
+            "n": 24,
+            "north_rms_cm": 7.6025808336074086,
+            "east_rms_cm": 1.4536604023086457,
+            "pooled_NE_rms_cm": 5.473224090825026,
+            "weighted_NE_rms_cm": 5.32423016571382
+          }
+        },
+        "interpretation": "Forward-only sensitivity at another same-name location; not a relocated inversion or proof of identity."
+      },
+      "training_station_weight_share_percent": {
+        "AHMB": 2.7777777777777777,
+        "ASKE": 2.7777777777777777,
+        "AYD1": 2.7777777777777777,
+        "AYDN": 2.7777777777777777,
+        "BAL1": 2.7777777777777777,
+        "BAN1": 2.7777777777777777,
+        "BOZD": 2.7777777777777777,
+        "BSYL": 2.7777777777777777,
+        "BURS": 2.7777777777777777,
+        "BZKY": 2.7777777777777777,
+        "CTAL": 2.7777777777777777,
+        "DATC": 2.7777777777777777,
+        "DEI1": 2.7777777777777777,
+        "DIDI": 2.7777777777777777,
+        "DIDM": 2.7777777777777777,
+        "DNZ1": 2.7777777777777777,
+        "GORA": 2.7777777777777777,
+        "HARC": 2.7777777777777777,
+        "HZUR": 2.7777777777777777,
+        "IZMI": 2.7777777777777777,
+        "ILPN": 2.7777777777777777,
+        "KALY": 2.7777777777777777,
+        "KIKA": 2.7777777777777777,
+        "KUSD": 2.7777777777777777,
+        "MUG1": 2.7777777777777777,
+        "NRDR": 2.7777777777777777,
+        "ORHL": 2.7777777777777777,
+        "PAMU": 2.7777777777777777,
+        "RODO": 2.7777777777777777,
+        "SALH": 2.7777777777777777,
+        "SAMU": 2.7777777777777777,
+        "SASA": 2.7777777777777777,
+        "TRAZ": 2.7777777777777777,
+        "USK1": 2.7777777777777777,
+        "YAM2": 2.7777777777777777,
+        "YEN1": 2.7777777777777777
+      },
+      "gnss_holdout_excluding_SAMO": {
+        "samo_was_in_holdout": true,
+        "baseline": {
+          "n": 23,
+          "north_rms_cm": 2.5182727511768297,
+          "east_rms_cm": 1.3971111302975372,
+          "pooled_NE_rms_cm": 2.036371424829098,
+          "weighted_NE_rms_cm": 1.6235982156186983
+        },
+        "joint": {
+          "n": 23,
+          "north_rms_cm": 1.7868186835422544,
+          "east_rms_cm": 1.2206214284586359,
+          "pooled_NE_rms_cm": 1.5301368696080877,
+          "weighted_NE_rms_cm": 1.2034962662236595
+        }
+      },
+      "SAMO": {
+        "station": "SAMO",
+        "role": "holdout",
+        "observed_N_E_cm": [
+          -37.2,
+          -5.9
+        ],
+        "formal_stderr_N_E_cm": [
+          0.37,
+          0.37
+        ],
+        "baseline_prediction_after_train_reference_N_E_cm": [
+          0.5297637811648586,
+          0.9811639464841595
+        ],
+        "joint_prediction_after_train_reference_N_E_cm": [
+          -0.954097959354644,
+          -1.8498980593926135
+        ],
+        "joint_residual_N_E_cm": [
+          36.24590204064536,
+          4.050101940607387
+        ]
+      }
+    },
+    "full62_joint": {
+      "fold": "full",
+      "reference": "weighted E/N common translation fitted on training only",
+      "model": {
+        "stats": {
+          "strike": 94.1,
+          "dip": 45.0,
+          "Mw": 7.007,
+          "peak_slip_m": 3.21,
+          "t50_s": 13.4,
+          "t95_s": 34.8,
+          "L80mom_km": 41.0,
+          "edge_pct": {
+            "first_col": 0.8,
+            "last_col": 0.7,
+            "top_row": 4.0,
+            "bottom_row": 0.4
+          },
+          "grid": "21x20 cells of 4.88x3.92 km",
+          "centroid_lat": 37.982,
+          "centroid_lon": 26.713,
+          "centroid_depth_km": 12.0
+        },
+        "times": {
+          "T_main_s": 38.5,
+          "t90_s": 30.6,
+          "t95_s": 34.8,
+          "peak_rate_time_s": 9.5
+        }
+      },
+      "farfield": {
+        "body": {
+          "P": {
+            "records": 33,
+            "positive_weight_records": 33,
+            "median_cc": 0.6627965493449026,
+            "median_nrmse": 0.8087865523708083,
+            "pooled_nrmse": 0.9881862889481628,
+            "median_amplitude_ratio_syn_obs_L2": 0.6889436171216908
+          },
+          "SH": {
+            "records": 28,
+            "positive_weight_records": 28,
+            "median_cc": 0.3559705980564689,
+            "median_nrmse": 0.9421621139635084,
+            "pooled_nrmse": 0.9631890617040539,
+            "median_amplitude_ratio_syn_obs_L2": 0.32219696944114706
+          }
+        },
+        "surf": {
+          "Love": {
+            "records": 21,
+            "positive_weight_records": 21,
+            "median_cc": 0.8533658393093221,
+            "median_nrmse": 0.5549085035797947,
+            "pooled_nrmse": 0.598393208899004,
+            "median_amplitude_ratio_syn_obs_L2": 0.8940395679605612
+          },
+          "Rayleigh": {
+            "records": 37,
+            "positive_weight_records": 37,
+            "median_cc": 0.9292545519054488,
+            "median_nrmse": 0.38312770732930707,
+            "pooled_nrmse": 0.41928463429463564,
+            "median_amplitude_ratio_syn_obs_L2": 1.0022095102099688
+          }
+        }
+      },
+      "baseline_gnss": {
+        "reference_N_E_cm": [
+          -0.09471975394097715,
+          0.035687574428047465
+        ],
+        "train": {
+          "n": 62,
+          "north_rms_cm": 5.603250194844623,
+          "east_rms_cm": 1.7727540854315607,
+          "pooled_NE_rms_cm": 4.155662991235008,
+          "weighted_NE_rms_cm": 3.4534443469064837
+        },
+        "holdout": {
+          "n": 0,
+          "north_rms_cm": null,
+          "east_rms_cm": null,
+          "pooled_NE_rms_cm": null,
+          "weighted_NE_rms_cm": null
+        }
+      },
+      "joint_gnss": {
+        "reference_N_E_cm": [
+          -0.21955971311994343,
+          -0.254672718181538
+        ],
+        "train": {
+          "n": 62,
+          "north_rms_cm": 3.8483126192844623,
+          "east_rms_cm": 1.9156893328996607,
+          "pooled_NE_rms_cm": 3.039685480105597,
+          "weighted_NE_rms_cm": 2.42828082734995
+        },
+        "holdout": {
+          "n": 0,
+          "north_rms_cm": null,
+          "east_rms_cm": null,
+          "pooled_NE_rms_cm": null,
+          "weighted_NE_rms_cm": null
+        }
+      },
+      "baseline_sar": {
+        "reference_cm": 0.9779554850732652,
+        "train": {
+          "n": 222,
+          "rms_cm": 4.608498243730769
+        },
+        "holdout": {
+          "n": 0,
+          "rms_cm": null
+        }
+      },
+      "joint_sar": {
+        "reference_cm": -1.6845847837667551,
+        "train": {
+          "n": 222,
+          "rms_cm": 1.7101959621699308
+        },
+        "holdout": {
+          "n": 0,
+          "rms_cm": null
+        }
+      },
+      "sar_was_inverted": true,
+      "gnss_native_closure_max_cm": 9.086790750956197e-07,
+      "gnss_loss_recomputed": 0.06488385698731354,
+      "gnss_loss_native_reported": 0.064883858,
+      "insar_native_check": {
+        "closure_max_cm": 2.513487881827814e-06,
+        "loss_recomputed": 0.18430419392285885,
+        "loss_native_reported": 0.184304193
+      },
+      "native_coefficients_log_order": {
+        "moment error coefficient": [
+          0.4604767,
+          0.4604767
+        ],
+        "slip smoothness penalization coefficient": [
+          0.00170028454,
+          0.00170028454
+        ],
+        "time smoothness penalization coefficient": [
+          0.0736695677,
+          0.0736695677
+        ],
+        "static data penalization coefficient": [
+          4.05825377,
+          0.0
+        ],
+        "insar data penalization coefficient": [
+          0.694501996,
+          0.0
+        ]
+      },
+      "alt_station_coordinates_fixed_model": {
+        "station_prediction_changes": {
+          "CHIO": {
+            "role": "train",
+            "prediction_change_N_E_mm": [
+              0.04885288720771985,
+              -0.007173782857933242
+            ]
+          },
+          "SAMU": {
+            "role": "train",
+            "prediction_change_N_E_mm": [
+              0.6306577225295484,
+              -0.569319916362887
+            ]
+          }
+        },
+        "alternate_location_gnss_scores": {
+          "reference_N_E_cm": [
+            -0.22965412030252103,
+            -0.23836280702158708
+          ],
+          "train": {
+            "n": 62,
+            "north_rms_cm": 3.8476312578498133,
+            "east_rms_cm": 1.912092186814082,
+            "pooled_NE_rms_cm": 3.0381213625576575,
+            "weighted_NE_rms_cm": 2.42519700141819
+          },
+          "holdout": {
+            "n": 0,
+            "north_rms_cm": null,
+            "east_rms_cm": null,
+            "pooled_NE_rms_cm": null,
+            "weighted_NE_rms_cm": null
+          }
+        },
+        "interpretation": "Forward-only sensitivity at another same-name location; not a relocated inversion or proof of identity."
+      },
+      "training_station_weight_share_percent": {
+        "AHMB": 0.688316636990152,
+        "ANDR": 1.1832729459375768,
+        "ASKE": 1.0439582028171603,
+        "ASTY": 1.152543904751525,
+        "AYD1": 1.7998896255428254,
+        "AYDN": 0.6906394044375778,
+        "AYVL": 1.9330447253916567,
+        "BAL1": 1.9330447253916567,
+        "BAN1": 1.8759202367558023,
+        "BOZD": 0.6487383361722994,
+        "BSYL": 1.4037277559182946,
+        "BURS": 1.9330447253916567,
+        "BZKY": 0.8484857629132013,
+        "CANA": 1.9330447253916567,
+        "CESM": 1.9330447253916567,
+        "CHIO": 1.9330447253916567,
+        "CKOY": 0.9792702063149012,
+        "CTAL": 0.6777362170253848,
+        "DATC": 1.6909119333712868,
+        "DEI1": 1.9330447253916567,
+        "DIDI": 1.9330447253916567,
+        "DIDM": 0.6906394044375778,
+        "DMRC": 1.097855430152708,
+        "DNZ1": 1.9330447253916567,
+        "GBHC": 0.6823121032277303,
+        "GORA": 1.4159287961355778,
+        "HARC": 1.9330447253916567,
+        "HZUR": 0.9275667036226056,
+        "IZMI": 1.9330447253916567,
+        "IKAR": 1.4444051192998242,
+        "ILPN": 0.8564918561310888,
+        "KALY": 1.6437008563841509,
+        "KBR1": 1.524906488307116,
+        "KBR3": 0.8106964592089414,
+        "KBR4": 0.5891603338767951,
+        "KBR5": 0.44338256781765034,
+        "KIKA": 1.7998896255428254,
+        "KUSD": 0.782749731083054,
+        "LESV": 1.5347231642126122,
+        "MNTS": 1.5819342411997488,
+        "MUG1": 1.9330447253916567,
+        "MYKN": 1.6856406482711164,
+        "NAXO": 1.9961799738500556,
+        "NRDR": 0.573272324501147,
+        "ORHL": 0.8208528881806821,
+        "PAMU": 0.6629405316830935,
+        "PRKV": 1.3234788441332548,
+        "RODO": 1.3353925165815264,
+        "SALH": 1.7427651369069708,
+        "SAMO": 1.1832729459375768,
+        "SAMU": 23.223402994438544,
+        "SASA": 1.043324450067868,
+        "SFRH": 0.4109252140960377,
+        "SIGA": 0.1642308225290111,
+        "TRAZ": 0.8333674335621651,
+        "TURG": 0.6098159206438941,
+        "USK1": 1.8630248740012243,
+        "UZUN": 0.5878790091348284,
+        "YAM2": 0.804707044416544,
+        "YEN1": 1.9330447253916567,
+        "YENF": 1.0734629640421207,
+        "ZEYT": 0.4227279833428217
+      },
+      "gnss_holdout_excluding_SAMO": {
+        "samo_was_in_holdout": false,
+        "baseline": {
+          "n": 0,
+          "north_rms_cm": null,
+          "east_rms_cm": null,
+          "pooled_NE_rms_cm": null,
+          "weighted_NE_rms_cm": null
+        },
+        "joint": {
+          "n": 0,
+          "north_rms_cm": null,
+          "east_rms_cm": null,
+          "pooled_NE_rms_cm": null,
+          "weighted_NE_rms_cm": null
+        }
+      },
+      "SAMO": {
+        "station": "SAMO",
+        "role": "train",
+        "observed_N_E_cm": [
+          -37.2,
+          -5.9
+        ],
+        "formal_stderr_N_E_cm": [
+          0.37,
+          0.37
+        ],
+        "baseline_prediction_after_train_reference_N_E_cm": [
+          -0.6329724791410545,
+          0.4083942956746433
+        ],
+        "joint_prediction_after_train_reference_N_E_cm": [
+          -17.121725251785804,
+          -3.0864676671458464
+        ],
+        "joint_residual_N_E_cm": [
+          20.0782747482142,
+          2.813532332854154
+        ]
+      }
+    }
+  }
+}
