@@ -58,8 +58,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2022-08",
       "url": "https://doi.org/10.1029/2022jb024887",
       "summary": {
-        "en": "Abstract read. The March event began in the slip area of an emerging repeating sequence near the down-dip edge of the 2011 rupture; the two 2021 earthquakes broke the western part of the 1978 source area.",
-        "zh": "已读摘要。三月地震始于 2011 年破裂区下倾边缘附近新出现的重复地震滑动区；2021 年两次地震破裂了 1978 年震源区的西部。"
+        "en": "Full text read. March Mw 7.0 starts near a repeater patch; March and May events together are compared with the 1978 source area.",
+        "zh": "已读全文。三月 Mw 7.0 事件起始于重复地震块体附近；论文将三月与五月两次事件共同与 1978 年震源区比较。"
       }
     },
     {

@@ -123,8 +123,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2025-03-05",
       "url": "https://doi.org/10.1093/gji/ggaf084",
       "summary": {
-        "en": "Abstract read. Left-lateral transpressive fault dipping NNW; slip up to 3.5 m at 10–20 km depth; bilateral rupture inferred from the hypocentre position.",
-        "zh": "已读摘要。向 NNW 倾的左旋压扭断层；10–20 km 深处滑动达 3.5 m；由震源位置推断双侧破裂。"
+        "en": "Full text read. Static InSAR model: 3.5 m mainshock peak at 10–20 km; bilateral tendency inferred from slip and hypocentre.",
+        "zh": "已读全文。静态 InSAR 模型：主震 10–20 km 深峰值 3.5 m；由滑动与震源位置推测双侧趋势。"
       }
     },
     {
@@ -201,8 +201,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2024-08-10",
       "url": "https://doi.org/10.3390/rs16162937",
       "summary": {
-        "en": "Abstract read. Blind fault in the Maidan system; strike 241–222°, dip 62° (shallow) to 56° (deep); no surface rupture of the main fault.",
-        "zh": "已读摘要。迈丹断裂系中的盲断层；走向 241–222°，倾角由浅部 62° 至深部 56°；主断层未破裂至地表。"
+        "en": "Full text read. Blind nonplanar mainshock model, strike 241–222°, dip 62° shallow and 56° deep.",
+        "zh": "已读全文。主震盲断层非平面模型：走向 241–222°，浅部倾角 62°、深部 56°。"
       }
     },
     {
