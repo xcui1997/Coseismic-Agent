@@ -75,12 +75,12 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "破裂的是陡倾的东西向节面，还是缓倾节面？"
       },
       "background": {
-        "en": "Studies of 100–300 km deep earthquakes in Tonga and Middle America found only subhorizontal fault planes. Synthetic tests suggest that this is not a bias of the method [[warren2010]].",
-        "zh": "对汤加与中美洲 100–300 km 深地震的研究只识别出近水平断层面；合成检验表明这并非方法偏差 [[warren2010]]。"
+        "en": "Tests on 120 synthetic deep earthquakes suggest that station coverage controls how well rupture direction and fault plane are resolved [[warren2010]].",
+        "zh": "对 120 个合成深震的检验表明，台站覆盖对破裂方向和断层面的分辨能力很重要 [[warren2010]]。"
       },
       "finding": {
-        "en": "Our model uses the steep plane (275°/81°). The gentle plane (19°/32°) fits 3.1 % worse, which we do not count as resolved (noise 2.6 %). All 10 usable back-projection frames lie within 12 km of the slip, so the source is compact and its direction is not claimed.",
-        "zh": "本分析模型采用陡倾节面（275°/81°）。缓倾节面（19°/32°）拟合差 3.1%，本分析不视为可分辨（噪声 2.6%）。10 个可用反投影帧都在滑动区 12 km 内，因此震源紧凑，不声称方向。"
+        "en": "Our selected FF uses the steep plane (275°/81°); three-seed comparison leaves the alternative unresolved. Ten historical, strictly selected AU BP frames lie within 12 km of slip, but they do not establish the full rupture extent.",
+        "zh": "所选 FF 使用陡面（275°/81°），三种子比较未分辨另一节面。历史严格筛选的 10 个 AU BP 帧距滑动区不超过 12 km，但不能确定完整破裂范围。"
       },
       "approach": {
         "en": "Measure the P-pulse duration at all distances and azimuths, and compare it with synthetic pulses for both planes.",
@@ -91,8 +91,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "H1：沿横切板片的陡面破裂。H2：沿缓倾面破裂。H3：震源过于紧凑，无法区分。"
       },
       "test": {
-        "en": "H1 allows pulse lengths that change with take-off angle through vertical rupture; H2 predicts change mainly with azimuth. H3 predicts no change above the noise. Not yet run.",
-        "zh": "H1 允许垂向破裂使脉冲长度随离源角变化；H2 预测主要随方位变化；H3 预测变化不超过噪声。尚未进行。"
+        "en": "Forward-model both planes at the actual station take-off angles and azimuths; compare pulse-duration patterns while testing attenuation, noise and station-coverage sensitivity. Not yet run.",
+        "zh": "按实际台站离源角和方位正演两个节面，比较脉冲时长分布，并检验衰减、噪声和台站覆盖的影响；尚未运行。"
       },
       "preSources": [
         "warren2010",
@@ -113,12 +113,12 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "地震发生在板片上部还是下部？"
       },
       "background": {
-        "en": "The seismic zone here is only about 20 km thick [[pascal1978]], so the position inside the slab needs a depth error well below 20 km.",
-        "zh": "该区地震带仅厚约 20 km [[pascal1978]]，因此判定板片内位置要求深度误差远小于 20 km。"
+        "en": "Regional relocations describe a narrow intermediate-depth seismic zone in parts of the New Hebrides arc [[pascal1978]]; local slab geometry and its uncertainty matter for this event.",
+        "zh": "区域重定位研究表明，新赫布里底群岛弧部分地区存在较窄的中深地震带 [[pascal1978]]；判定本事件位置需要当地板片几何及其不确定度。"
       },
       "finding": {
-        "en": "Our depths disagree: the slip centroid is at 132 km (131–133 km) and the W-phase depth is 110 km, while the USGS moment tensor gives 150.5 km. The spread is twice the thickness of the seismic zone.",
-        "zh": "本分析的深度不一致：滑动矩心在 132 km（131–133 km），W 震相深度为 110 km，而 USGS 矩张量为 150.5 km。差异达地震带厚度的两倍。"
+        "en": "The selected FF moment centroid is 131.7 km; W-phase gives 110 km and USGS Mww gives 150.5 km. These use different data and source descriptions; their spread is not a confidence interval.",
+        "zh": "所选 FF 矩心深 131.7 km，W-phase 为 110 km，USGS Mww 为 150.5 km；它们使用不同数据和震源表示，其差异不是置信区间。"
       },
       "approach": {
         "en": "Pick pP and sP at many stations and relocate the event together with nearby earthquakes.",
@@ -129,8 +129,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "H1：靠近板片顶部，位于水化地壳或最上部地幔。H2：位于板片内部。"
       },
       "test": {
-        "en": "Relative depth to earthquakes near the slab top separates them: less than about 10 km for H1, more for H2. Not yet run.",
-        "zh": "与板片顶部附近地震的相对深度可区分：H1 小于约 10 km，H2 更大。尚未进行。"
+        "en": "Relocate the event and surrounding seismicity, model depth phases, then compare with a local slab model while propagating location and interface uncertainty. Not yet run.",
+        "zh": "联合重定位本震与周边地震、正演深度震相，并与当地板片模型比较，同时考虑定位和界面不确定度；尚未运行。"
       },
       "preSources": [
         "pascal1978",

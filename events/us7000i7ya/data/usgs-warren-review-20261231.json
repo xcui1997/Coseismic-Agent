@@ -1,0 +1,32 @@
+{
+  "event_id": "us7000i7ya",
+  "references": {
+    "usgs": {
+      "event_query": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000i7ya&format=geojson",
+      "retrieved_utc": "2026-12-31",
+      "response_sha256": "38d46de5f92e5b95c440ca6cc51dee62b6a52ca13cf67e12b03f652076132b26",
+      "mww_product": {"id": "urn:usgs-product:us:moment-tensor:us_7000i7ya_mww:1668898991040", "mw": 7.0, "centroid_depth_km": 150.5, "steep_plane_strike_dip_rake": [276.96, 79.17, -55.05]},
+      "ff_steep_product": {"id": "urn:usgs-product:us:finite-fault:us7000i7ya_2:1663185749361", "plane_strike_dip_rake": [277.0, 79.0, -55.0], "mw": 7.0231, "peak_slip_m": 1.385, "p_records": 22, "sh_records": 15, "surface_records": 0},
+      "ff_shallow_product": {"id": "urn:usgs-product:us:finite-fault:us7000i7ya_1:1663185699857", "plane_strike_dip_rake": [22.0, 36.0, -162.0], "mw": 7.0195, "peak_slip_m": 1.3059}
+    },
+    "warren2010": {
+      "doi": "10.1029/2009JB007071",
+      "access": "abstract checked, full text not obtained",
+      "scope": "120 synthetic events under varied depth, source, noise and station coverage; tests concern deep-event directivity, not this 2022 earthquake.",
+      "finding": "The simulations suggest that previous subhorizontal-plane observations are not explained by a systematic plane-orientation bias under the tested conditions; station coverage is important."
+    }
+  },
+  "our_model": {
+    "name": "B1 selected A NP1; no new inversion",
+    "b1_summary_sha256": "33184ff8dd4c3b4f2c77c4460cb6171b3cc3eb5cb0ee758014915096577bb25f",
+    "fm_mechanism_sha256": "a8a4876e1db0ad78715ad8c8e4b97a6bcbb405e040bad164c02b200b56f40389",
+    "wphase_steep_plane": [274.670381, 81.343465, -59.065274],
+    "mw": 7.069,
+    "ff_centroid_depth_km": 131.7,
+    "fm_centroid_depth_km": 110.0,
+    "ff_peak_slip_m": 1.33,
+    "bp_historical_usable_frames": 10,
+    "bp_historical_max_distance_km": 11.6
+  },
+  "limitations": "Different inversion data and grids are not a common uncertainty model; no independently preferred nodal plane is established. The historical 10 BP frames are a gate-selected subset, not evidence that the full rupture was compact."
+}
