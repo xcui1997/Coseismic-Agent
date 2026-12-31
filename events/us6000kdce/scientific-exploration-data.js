@@ -58,8 +58,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2025-03-18",
       "url": "https://doi.org/10.5194/egusphere-egu25-7571",
       "summary": {
-        "en": "Abstract read. Mainly about the Mw 7.7 outer-rise event of 19 May 2023. It calls this Mw 7.1 an aftershock “~1 hour” later; catalogue origin times give about 22.9 h.",
-        "zh": "已读摘要。主要研究 2023 年 5 月 19 日 Mw 7.7 外缘隆起地震。称本次 Mw 7.1 为约 1 小时后的余震；目录发震时刻给出约 22.9 小时。"
+        "en": "Conference abstract. The conference abstract discusses the earlier M7.7 and mentions an M7.1 about one hour later without an event ID; this report’s event occurred approximately 22.9 hours later. The identity of the abstract’s M7.1 is therefore unresolved.",
+        "zh": "会议摘要。会议摘要讨论此前的 M7.7，并提到约一小时后的 M7.1，但未给出事件编号；本报告事件发生在约 22.9 小时后，因此摘要所指 M7.1 的身份尚不明确。"
       }
     },
     {
@@ -137,8 +137,8 @@ window.SCIENTIFIC_EXPLORATION = {
             "zh": "用于 Mw 7.7 的各有限断层源都不能完全拟合海啸记录。"
           },
           "learning": {
-            "en": "Fault geometry is uncertain for the whole sequence, so both dips should be kept here too.",
-            "zh": "整个序列的断层几何都不确定，因此本事件也应保留两种倾向。"
+            "en": "The earlier event’s tsunami mismatch motivates testing alternative sources; it does not select a fault plane for this event.",
+            "zh": "此前事件的海啸拟合差异提示检验不同震源，但不能据此为本事件选定断层面。"
           }
         },
         {

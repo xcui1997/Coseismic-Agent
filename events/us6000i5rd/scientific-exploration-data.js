@@ -45,8 +45,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2017-07",
       "url": "https://doi.org/10.1002/2016jb013924",
       "summary": {
-        "en": "Abstract read. Rupture along dip affects P and the depth phases in opposite ways, which can resolve the fault plane; the method can fail for along-strike rupture and very shallow events.",
-        "zh": "已读摘要。沿倾向破裂对 P 波与深度震相的影响相反，可用于分辨断层面；沿走向破裂或极浅地震时方法可能失效。"
+        "en": "Original sections 3–9: forward tests and eight moderate dip-slip events examine P and depth-phase directivity. Plane resolution is conditional on geometry and source parameters; along-strike, very shallow or complex multifault ruptures can fail.",
+        "zh": "原文第 3–9 节：正演及 8 次中等规模倾滑地震检验 P 波与深度震相方向性；节面分辨取决于几何和震源参数，沿走向、极浅或复杂多断层破裂可能失效。"
       }
     },
     {

@@ -45,8 +45,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2017-07",
       "url": "https://doi.org/10.1002/2016jb013924",
       "summary": {
-        "en": "Abstract read. Rupture along dip affects P and the depth phases in opposite ways, which can resolve the fault plane; the method can fail for along-strike rupture and very shallow events.",
-        "zh": "已读摘要。沿倾向破裂对 P 波与深度震相的影响相反，可用于分辨断层面；沿走向破裂或极浅地震时方法可能失效。"
+        "en": "Original sections 3–9: forward tests and eight moderate dip-slip events examine P and depth-phase directivity. Plane resolution is conditional on geometry and source parameters; along-strike, very shallow or complex multifault ruptures can fail.",
+        "zh": "原文第 3–9 节：正演及 8 次中等规模倾滑地震检验 P 波与深度震相方向性；节面分辨取决于几何和震源参数，沿走向、极浅或复杂多断层破裂可能失效。"
       }
     },
     {
@@ -96,8 +96,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "本分析模型采用西倾节面（167°/49°）。东倾节面（334°/42°）更接近界面，不能排除：1.7% 的差异小于 4.5% 的噪声。滑动矩心 32 km，W 震相 20 km，USGS 为 45.5 km。"
       },
       "approach": {
-        "en": "Fix the depth with pP and sP, then compare P with the depth phases for along-dip rupture on each plane [[he2017]].",
-        "zh": "用 pP 与 sP 确定深度，再针对各节面的沿倾向破裂比较 P 波与深度震相 [[he2017]]。"
+        "en": "Estimate depth and its uncertainty with pP and sP, then test P and depth-phase directivity on each plane [[he2017]].",
+        "zh": "用 pP 与 sP 估计深度及其不确定性，再检验各节面的 P 波与深度震相方向性 [[he2017]]。"
       },
       "hypotheses": {
         "en": "H1: thrust slip on the interface. H2: reverse faulting inside the slab. H3: reverse faulting in the upper plate.",
