@@ -45,8 +45,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2025-04",
       "url": "https://doi.org/10.1029/2024jb030926",
       "summary": {
-        "en": "Abstract read. The M7.4 began 1 h 47 min before the M8.1, near the down-dip edge of the M8.1 slip (20–55 km depth). The full text could not be retrieved.",
-        "zh": "已读摘要。M7.4 比 M8.1 早 1 小时 47 分，起始于 M8.1 滑动区（20–55 km 深）下倾边缘附近。未能取得全文。"
+        "en": "Full text, pp. 5–7. The Mw 7.4 joint P/SH plus one GNSS model has Mw 7.45, moment centroid 39 km and peak slip about 2.5 m; larger-slip (>1 m) depths are 30–45 km.",
+        "zh": "全文第 5–7 页。Mw 7.4 体波与单站 GNSS 联合模型给出 Mw 7.45、矩心深度 39 km、最大滑动约 2.5 m；大于 1 m 的滑动位于 30–45 km 深。"
       }
     },
     {
@@ -58,8 +58,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2023-12",
       "url": "https://doi.org/10.1016/j.epsl.2023.118465",
       "summary": {
-        "en": "Abstract read. The 2021 M8.1 probably broke the same asperity as the 1976 Mw 7.9 event, but the slip differs. The abstract gives no number for the M7.4.",
-        "zh": "已读摘要。2021 年 M8.1 可能再次破裂了 1976 年 Mw 7.9 的凹凸体，但滑动分布不同。摘要未给出 M7.4 的数值。"
+        "en": "Full text, pp. 3–5. Foreshock P/SH finite-fault model: moment centroid ~55 km deep and ~50 × 30 km area above ~1 m slip.",
+        "zh": "全文第 3–5 页。前震 P/SH 有限断层模型：矩心深度约 55 km，滑动大于约 1 m 的区域约 50 × 30 km。"
       }
     },
     {
@@ -71,8 +71,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2022-04-01",
       "url": "https://doi.org/10.5194/nhess-22-1073-2022",
       "summary": {
-        "en": "Abstract read. The first tsunami had most energy at periods of 5–17 min. The two epicentres are about 55 km apart.",
-        "zh": "已读摘要。第一次海啸的能量主要在 5–17 分钟周期。两次地震震中相距约 55 km。"
+        "en": "Full text, sections 1–6. For the first event, tide-gauge spectral energy lies mainly at periods 5–17 min; this is tsunami wave period, not earthquake rupture duration.",
+        "zh": "全文第 1–6 节。首次事件的验潮谱能量主要分布在 5–17 分钟周期；这是海啸波周期，不是地震破裂持续时间。"
       }
     },
     {
@@ -222,23 +222,23 @@ window.SCIENTIFIC_EXPLORATION = {
         {
           "sourceId": "ye2025",
           "finding": {
-            "en": "The M7.4 began near the down-dip edge of the M8.1 slip, which lies at 20–55 km depth along the mantle/slab contact.",
-            "zh": "M7.4 起始于 M8.1 滑动区下倾边缘附近；后者位于 20–55 km 深的地幔/板片接触面。"
+            "en": "Ye et al. jointly model the Mw 7.4 body waves and RAUL GNSS: moment centroid 39 km and slip >1 m mainly at 30–45 km depth. The later Mw 8.1 model is separate.",
+            "zh": "Ye 等将 Mw 7.4 体波与 RAUL GNSS 联合建模：矩心 39 km，滑动超过 1 m 的区域主要位于 30–45 km 深；后发 Mw 8.1 为另一模型。"
           },
           "learning": {
-            "en": "Our 40–43 km centroid can be compared with a slab model at this place.",
-            "zh": "可将我们 40–43 km 的矩心深度与该处板片模型比较。"
+            "en": "Our FF centroid is 43 km; compare geometry, fault parameterization and shared waveforms before interpreting the 4 km difference.",
+            "zh": "我们的 FF 矩心为 43 km；解释 4 km 差异前需比较断层几何、参数化和可能共用的波形。"
           }
         },
         {
           "sourceId": "lythgoe2023",
           "finding": {
-            "en": "Up-dip aftershocks dip more steeply than the slab and are placed inside the plate.",
-            "zh": "上倾侧余震的断层面比板片更陡，被认为在板块内部。"
+            "en": "Lythgoe et al. place the Mw 7.4 slip centroid at ~55 km in their teleseismic model; they also interpret steep up-dip aftershock mechanisms as within the plate.",
+            "zh": "Lythgoe 等的远场模型将 Mw 7.4 滑动矩心置于约 55 km 深，并将较陡的上倾侧余震机制解释为板内事件。"
           },
           "learning": {
-            "en": "Aftershock dips can separate interface and in-slab faulting.",
-            "zh": "余震倾角可区分界面与板内断层。"
+            "en": "The centroid estimate differs from both our FF and Ye et al.; compare the underlying fault geometry, data and depth assumptions.",
+            "zh": "该矩心深度与我们的 FF 和 Ye 等结果均不同；应比较断层几何、数据和深度假设。"
           }
         }
       ]

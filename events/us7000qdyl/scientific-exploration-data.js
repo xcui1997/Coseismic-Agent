@@ -58,8 +58,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2026-07",
       "url": "https://doi.org/10.1016/j.eqrea.2026.100457",
       "summary": {
-        "en": "Abstract read. This M7.4 lay 40 km northeast of the M8.8 hypocentre and was followed by afterslip on the interface that probably helped to trigger the M8.8.",
-        "zh": "已读摘要。本次 M7.4 位于 M8.8 震源东北 40 km，其后界面上的余滑可能促使 M8.8 发生。"
+        "en": "Accepted manuscript, PDF pp. 1, 6–7 and 10–12: the 20 July Mw 7.4 was followed by expanding seismicity and a PETT GNSS signal consistent with afterslip. Both square-root and logarithmic migration curves fit; the ~220 s rupture belongs to the 29 July Mw 8.8.",
+        "zh": "已核对接收稿 PDF 第 1、6–7、10–12 页：7 月 20 日 Mw 7.4 后地震活动扩展，PETT GNSS 信号与余滑解释相符。平方根和对数迁移曲线均可拟合；约 220 秒破裂属于 7 月 29 日 Mw 8.8。"
       }
     },
     {
@@ -196,12 +196,12 @@ window.SCIENTIFIC_EXPLORATION = {
         {
           "sourceId": "mach2026",
           "finding": {
-            "en": "Afterslip on the interface followed the M7.4 and probably helped to trigger the M8.8.",
-            "zh": "M7.4 之后界面发生余滑，可能促使 M8.8 发生。"
+            "en": "After the Mw 7.4, seismicity expanded and PETT trench-normal displacement evolved. The authors favour an afterslip-driven interpretation, while both logarithmic and square-root migration functions fit.",
+            "zh": "Mw 7.4 后地震活动扩展、PETT 沟法向位移发生变化。作者倾向余滑驱动的解释，但对数和平方根迁移函数均能拟合。"
           },
           "learning": {
-            "en": "This is a post-event sequence interpretation; test its predictions against independently available geodetic and seismic observations.",
-            "zh": "这是震后的序列解释；可用独立可得的大地测量与地震观测检验其预测。"
+            "en": "Test interface geometry and competing migration mechanisms using geodetic records and independently located seismicity. The later Mw 8.8 rupture duration is not a measurement of this Mw 7.4.",
+            "zh": "使用大地测量记录与独立定位的地震检验界面几何及不同迁移机制。后发 Mw 8.8 的持续时间不是本次 Mw 7.4 的测量值。"
           }
         }
       ]
