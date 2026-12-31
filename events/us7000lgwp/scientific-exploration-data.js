@@ -19,8 +19,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2003-06",
       "url": "https://doi.org/10.1029/2001jb000644",
       "summary": {
-        "en": "Original GPS and kinematic analysis: central and southern segment convergence rates are ~30–40 and 89–124 mm/yr, respectively; these are long-term regional rates.",
-        "zh": "原文 GPS 与运动学分析：中段与南段汇聚速率分别约为 30–40 和 89–124 mm/yr，代表长期区域运动。"
+        "en": "Original abstract and section 3.1: studied central- and southern-segment GPS rates are ~30–40 and 89–124 mm/yr. Farther south beyond the Loyalty Ridge collision, Matthew and Hunter sites show about 48 and 42 mm/yr; regional rates do not directly measure this event’s rupture.",
+        "zh": "原文摘要和第 3.1 节：研究的中段与南段 GPS 汇聚速率约为 30–40 和 89–124 mm/yr；洛亚尔蒂海岭碰撞区更南侧的 Matthew 和 Hunter 台站约为 48 和 42 mm/yr。区域速率不是本事件破裂速度。"
       }
     },
     {

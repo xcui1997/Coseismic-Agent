@@ -45,8 +45,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2012-05-30",
       "url": "https://doi.org/10.1146/annurev-earth-040809-152540",
       "summary": {
-        "en": "Abstract read. A review of New Guinea tectonics; it states that the mantle structure beneath New Guinea still has to be resolved.",
-        "zh": "已读摘要。新几内亚构造综述；指出其下地幔结构仍待查明。"
+        "en": "Original review pp. 503–505 and 512: relocated seismicity and velocities indicate a north-dipping slab beneath Finisterre to about 250 km, continuing toward New Britain; its full three-dimensional evolution and mantle connections remain debated.",
+        "zh": "原文综述第 503–505、512 页：重定位地震与速度显示 Finisterre 下方北倾板片延伸至约 250 km，并向新不列颠延续；其完整三维演化及地幔联系仍有争议。"
       }
     },
     {
@@ -88,8 +88,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "本次地震位于菲尼斯特雷—休恩平缓板片内，还是另一块体内？"
       },
       "background": {
-        "en": "Two groups of deep events were mapped: one flat near 100 km in the north, one at 125–175 km in the south [[abers1991]]. The mantle structure remains open [[baldwin2012]].",
-        "zh": "已圈定两组较深地震：北侧约 100 km 处近水平的一组，南侧 125–175 km 的一组 [[abers1991]]。地幔结构仍未查明 [[baldwin2012]]。"
+        "en": "The regional model maps one seismic zone that flattens near 100 km beneath Finisterre–Huon and another group at 125–175 km below the Papuan Peninsula [[abers1991]]. Detailed three-dimensional slab geometry and evolution remain debated [[baldwin2012]].",
+        "zh": "区域模型显示 Finisterre–Huon 下方一条地震带在约 100 km 处变平，巴布亚半岛下另有一组 125–175 km 深的地震 [[abers1991]]。板片详细三维几何及演化仍有争议 [[baldwin2012]]。"
       },
       "finding": {
         "en": "The FF moment centroid is 65.9 km, W-phase point centroid 80 km and USGS Mww centroid 100.5 km; the FF grid is centred on the 73 km catalogue hypocentre. Different source definitions and grid constraints matter.",

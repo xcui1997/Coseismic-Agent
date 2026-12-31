@@ -19,8 +19,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2009-10",
       "url": "https://doi.org/10.1029/2008jb006000",
       "summary": {
-        "en": "Abstract read. GPS: westernmost Turkey extends at about 20 mm/yr; the strain is spread out rather than carried by a few rigid blocks.",
-        "zh": "已读摘要。GPS：土耳其最西部以约 20 mm/yr 拉张；应变分布广泛，而非由少数刚性块体承担。"
+        "en": "Original abstract, GPS methods and sections 5–7: campaign and continuous GPS show about 20 mm/yr total extension across westernmost Turkey, increasing toward the Aegean; it is a regional rate, not slip on the 2020 fault.",
+        "zh": "原文摘要、GPS 方法及第 5–7 节：流动与连续 GPS 显示土耳其最西部整体拉张约 20 mm/yr，并向爱琴海岸增强；这是区域速率，不是 2020 年断层滑动速率。"
       }
     },
     {
