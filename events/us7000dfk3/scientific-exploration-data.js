@@ -19,8 +19,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2013-01",
       "url": "https://doi.org/10.1029/2012jb009711",
       "summary": {
-        "en": "Abstract read. Two large 2011 earthquakes broke the Pacific plate seaward of a coupled megathrust. The authors suggest they may have advanced a future large megathrust event.",
-        "zh": "已读摘要。2011 年两次大地震发生在耦合逆冲界面向海一侧的太平洋板块内。作者认为它们可能促进未来的大型界面地震。"
+        "en": "Original pp. 1, 6, 10–11: the separate 2011 normal/thrust doublet ruptured the Pacific plate seaward of the trench; stress models explore interaction with a coupled interface.",
+        "zh": "原刊第 1、6、10–11 页：另一次 2011 年正断／逆断双震破裂海沟外侧太平洋板块；应力模型探讨与耦合界面的相互作用。"
       }
     },
     {
@@ -32,8 +32,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2007-10",
       "url": "https://doi.org/10.1029/2006tc002044",
       "summary": {
-        "en": "Abstract read. Earthquake catalogues map stress and margin-parallel motion in the upper plate, with a major segmentation linked to the Louisville Seamount Chain.",
-        "zh": "已读摘要。用地震目录刻画上覆板块的应力与平行边缘运动，主要分段与路易斯维尔海山链有关。"
+        "en": "Original sections 1–2 and 6: regional upper-plate seismicity and stress segmentation; not a 2021 source model.",
+        "zh": "原文第 1–2、6 节：区域上覆板块地震活动与应力分段；不是 2021 年震源模型。"
       }
     },
     {
@@ -207,8 +207,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "H1：滑动位于板块界面。H2：滑动位于太平洋板块内部的断层。"
       },
       "test": {
-        "en": "H1 predicts aftershocks along the slab surface and a fault dip equal to the slab dip. H2 predicts aftershocks that cut across the slab. Not yet run.",
-        "zh": "H1 预测余震沿板片表面分布，断层倾角等于板片倾角。H2 预测余震切穿板片。尚未进行。"
+        "en": "Compare relocated aftershocks and each nodal plane with local slab geometry and its uncertainty. Interface slip should be near and consistent with the surface; an intraslab fault can be parallel or oblique to it. Not yet run.",
+        "zh": "结合局部板片几何及其不确定度，比较重定位余震与两个节面。界面滑动应接近并符合板片表面；板内断层可以平行或斜交该表面。尚未运行。"
       },
       "preSources": [
         "todd2013",

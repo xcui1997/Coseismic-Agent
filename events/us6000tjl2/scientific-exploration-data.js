@@ -32,8 +32,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2019-01",
       "url": "https://doi.org/10.1029/2018jb016804",
       "summary": {
-        "en": "Abstract read. 69 focal mechanisms in the Cauca cluster are varied; stress axes rotate with the slab shape, and pre-existing faults of various orientations could slip.",
-        "zh": "已读摘要。考卡地震丛 69 个震源机制类型多样；应力轴随板片形态旋转，不同走向的既有断层均可能滑动。"
+        "en": "Original methods, discussion and conclusions: 69 small-to-moderate Cauca events have varied mechanisms; a homogeneous stress tensor does not fit all events, while regional average axes rotate with slab shape.",
+        "zh": "原文方法、讨论与结论：69 个考卡小至中等地震机制多样，单一均匀应力张量不能拟合全部事件；区域平均应力轴随板片几何旋转。"
       }
     },
     {
@@ -127,8 +127,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "这次 116 km 深的地震是否向西南破裂，并在晚期才释放大部分矩？"
       },
       "background": {
-        "en": "The nearby Cauca cluster forms an approximately 20 km thick intraslab seismic zone [[chang2017]], and its stress field permits slip on faults of varied orientations [[chang2019]].",
-        "zh": "邻近考卡地震丛形成约 20 km 厚的板内地震带 [[chang2017]]，其应力场允许不同走向的断层滑动 [[chang2019]]。"
+        "en": "The nearby Cauca cluster forms an approximately 20 km thick intraslab seismic zone [[chang2017]]. Its 69 small-to-moderate focal mechanisms imply heterogeneous stress and a regional average that rotates with slab geometry [[chang2019]].",
+        "zh": "邻近考卡地震丛形成约 20 km 厚的板内地震带 [[chang2017]]；69 个小至中等地震机制显示应力不均，区域平均应力轴随板片形态旋转 [[chang2019]]。"
       },
       "finding": {
         "en": "The fit prefers the plane striking 228° beyond the noise. Moment release starts weakly, grows after about 30 s and is strongest near the southwest end of the grid; the selected FF model has Tmain 58.0 s and t95 56.2 s. No back-projection array passes the resolution check, so its southwestward drift is support only. Slip at the grid edge means the length and the late peak may change with a larger grid.",

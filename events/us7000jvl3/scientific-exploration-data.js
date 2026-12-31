@@ -45,8 +45,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2026-07-13",
       "url": "https://doi.org/10.12962/j24604682.v21i3.10585",
       "summary": {
-        "en": "Full text read. Mw 7.06 at 20 km, the shallow edge of the depth search; reverse faulting with planes 135/78/89 and 321/12/96. No fault plane is chosen.",
-        "zh": "已读全文。Mw 7.06，深度 20 km（位于搜索范围浅端）；逆断层，节面 135/78/89 与 321/12/96。未选定断层面。"
+        "en": "Original pp. 93–96, Tables I and V: Mw 7.06 at 20 km, the shallow edge of the 20–40 km search; planes 135/78/89 and 321/12/96. The PDF prints 2025 and a different DOI; Crossref registers the cited DOI in 2026.",
+        "zh": "原刊第 93–96 页、表 I 与 V：Mw 7.06、深 20 km（20–40 km 搜索的浅端）；节面为 135/78/89 和 321/12/96。PDF 印刷为 2025 年且 DOI 不同；Crossref 于 2026 年登记所引 DOI。"
       }
     },
     {
