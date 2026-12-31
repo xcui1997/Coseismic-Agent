@@ -32,8 +32,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2005-05",
       "url": "https://doi.org/10.1029/2004jb003308",
       "summary": {
-        "en": "Abstract read. Gravity and topography along trench-parallel ship tracks indicate that flexural rigidity of the Pacific plate falls by 3–5 orders of magnitude from the outer rise to the Kermadec trench axis.",
-        "zh": "已读摘要。平行海沟测线的重力与地形表明，太平洋板块的挠曲刚度从外缘隆起到克马德克海沟轴部降低 3–5 个数量级。"
+        "en": "Original sections 5 and 6: ship-track gravity–topography admittance suggests lower flexural rigidity toward the trench; estimates depend on track geometry, loading history and plate model.",
+        "zh": "原文第 5、6 节：航迹重力—地形导纳提示挠曲刚度向海沟降低；估计受航迹几何、加载历史及板块模型影响。"
       }
     },
     {
@@ -75,8 +75,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "这次走滑地震破裂的是哪个节面？"
       },
       "background": {
-        "en": "Strike-slip faults are known in the southern Kermadec forearc wedge [[collot1998]], and the incoming Pacific plate is weakened near the trench [[billen2005]].",
-        "zh": "已知克马德克南段弧前增生楔内有走滑断层 [[collot1998]]，俯冲的太平洋板块在海沟附近弱化 [[billen2005]]。"
+        "en": "Strike-slip faults occur in the southern Kermadec forearc [[collot1998]]; regional gravity–topography modelling suggests incoming-plate flexural weakening near the trench [[billen2005]], without identifying this event’s fault plane.",
+        "zh": "克马德克南段弧前存在走滑断层 [[collot1998]]；区域重力—地形模型提示入俯板块靠近海沟时挠曲强度降低 [[billen2005]]，但不能据此识别本次断层面。"
       },
       "finding": {
         "en": "The selected model strikes 119° and dips 64°. Across three seeds, the other plane has a 1.70% higher mean objective, while same-plane seed variation is 0.47%. The historical BP display has one usable frame near the epicentre; it does not determine the rupture plane.",

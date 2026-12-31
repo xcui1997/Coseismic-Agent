@@ -19,8 +19,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2006-11",
       "url": "https://doi.org/10.1029/2006gl027710",
       "summary": {
-        "en": "Abstract read. Seismic and geodetic data place the 2005 Tarapacá rupture on a nearly horizontal plane at about 98 km depth, between the planes of the double seismic zone.",
-        "zh": "已读摘要。地震与大地测量资料表明 2005 年塔拉帕卡地震在约 98 km 深处沿近水平面破裂，位于双地震带两层之间。"
+        "en": "Original pp. 1–2, 5: the 2005 Tarapacá hypocentre is relocated to ~98 km; its 21-day aftershock distribution gives a ~60 × 30 km upper bound, not a direct slip-area measurement.",
+        "zh": "原刊第 1–2、5 页：2005 年塔拉帕卡震源重定位至约 98 km；21 日余震分布给出约 60 × 30 km 的上限，并非直接测得的滑动面积。"
       }
     },
     {
@@ -32,8 +32,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2007-01",
       "url": "https://doi.org/10.1029/2006gl028193",
       "summary": {
-        "en": "Abstract read. Relocated aftershocks and strong-motion waveforms both identify a plane dipping 15° west; slip is compact, about 50 km by 40 km.",
-        "zh": "已读摘要。重新定位的余震与强震波形都指向西倾 15° 的断层面；滑动紧凑，约 50 km × 40 km。"
+        "en": "Original pp. 1 and 3–4: the 90–115 km source depths are estimates from different agencies. The 2005 joint inversion uses a 15°/35° west-dipping geometry and a ~50 × 40 km main-slip area; constant 15° fits most stations.",
+        "zh": "原刊第 1、3–4 页：90–115 km 是不同机构给出的震源深度范围。2005 年联合反演采用西倾 15°／35° 几何，主要滑动区约 50 × 40 km；固定 15° 对多数台站也能拟合。"
       }
     },
     {
@@ -114,8 +114,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "破裂向下延伸了多深？"
       },
       "background": {
-        "en": "The 2005 Tarapacá rupture stayed between 90 and 115 km depth on a low-angle plane [[delouis2007]].",
-        "zh": "2005 年塔拉帕卡地震沿低角度面破裂，限于 90–115 km 深度 [[delouis2007]]。"
+        "en": "For the separate 2005 Tarapacá earthquake, a low-angle west-dipping fault model gives a compact ~50 × 40 km main-slip area [[delouis2007]]; agency source depths span 90–115 km, not the rupture-depth bounds.",
+        "zh": "对于另一次 2005 年塔拉帕卡地震，缓倾向西的断层模型给出约 50 × 40 km 的紧凑主滑动区 [[delouis2007]]；不同机构震源深度为 90–115 km，并非破裂深度边界。"
       },
       "finding": {
         "en": "Our slip centroid is at 139 km (132–139 km across seeds), below the 127 km hypocentre, on the kept steep plane (strike 345°, dip 67°). Three seeds do not resolve the plane (4.12 % difference, 7.24 % noise). A deeper grid was not tested, so we give no lower limit of slip.",

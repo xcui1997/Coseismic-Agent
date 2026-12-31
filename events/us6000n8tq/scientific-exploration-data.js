@@ -19,8 +19,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2016-10",
       "url": "https://doi.org/10.1002/2016jb013080",
       "summary": {
-        "en": "Abstract read. Over 100 GPS sites show heterogeneous coupling on the Nazca megathrust: deep coupling in central and southern Peru, and creeping segments where fracture zones and ridges subduct.",
-        "zh": "已读摘要。100 多个 GPS 站显示纳斯卡巨型逆冲断层耦合不均：秘鲁中部与南部耦合较深，断裂带与海岭俯冲处为蠕滑段。"
+        "en": "Original sections 5 and 6.2.4: GPS interseismic inversions infer heterogeneous coupling and two ~100–150 km high-coupling regions in southern Peru, with sparse coastal sites and postseismic effects limiting the model.",
+        "zh": "原文第 5、6.2.4 节：GPS 震间反演显示耦合不均，秘鲁南部存在两个约 100–150 km 高耦合区；沿海台站稀少及震后效应限制模型。"
       }
     },
     {
@@ -114,8 +114,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "远场波形能否证实滑动发生在板块界面？"
       },
       "background": {
-        "en": "The slab bends smoothly from flat to normal dip near the epicentre [[dougherty2014]], so the local interface dip changes over short distances. The megathrust is strongly coupled in southern Peru [[villegas2016]].",
-        "zh": "震中附近板片由平板平滑弯曲为正常倾斜 [[dougherty2014]]，局部界面倾角在短距离内变化。秘鲁南部的巨型逆冲断层耦合强 [[villegas2016]]。"
+        "en": "The slab bends from flat to normal dip in southern Peru [[dougherty2014]]. GPS interseismic models infer localized high-coupling regions and lower coupling near some entering ridges or fracture zones [[villegas2016]].",
+        "zh": "秘鲁南部板片由平板过渡至正常倾角 [[dougherty2014]]。GPS 震间模型推断局部高耦合区，以及一些入俯海岭或破裂带附近的低耦合区 [[villegas2016]]。"
       },
       "finding": {
         "en": "Our kept model uses the gently dipping plane (strike 321°, dip 20°), as expected for the interface. However, the steep plane has a 1.1 % lower mean misfit over three seeds. This is within the 2.9 % noise, so our waveforms do not confirm the interface.",
