@@ -58,8 +58,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2025-08-30",
       "url": "https://doi.org/10.1038/s41467-025-63480-5",
       "summary": {
-        "en": "Abstract read. The rupture spans an exceptional depth range with distinct asperities and passes the ~650 °C isotherm. The abstract gives no plane or slip value; the full text could not be retrieved.",
-        "zh": "已读摘要。破裂跨越很大的深度范围，含多个凹凸体，并越过约 650 °C 等温线。摘要未给出断层面或滑动数值；未能取得全文。"
+        "en": "Full article reviewed: seismic directivity gives an approximately 78 km down-dip extent; both planes fit the GNSS data closely. Thermal models suggest the rupture extended beyond the 650 °C isotherm.",
+        "zh": "已核对全文：地震方向性给出约 78 km 沿倾向范围；两节面对 GNSS 均拟合较好。热模型显示破裂可能超出 650 °C 等温线。"
       }
     },
     {
@@ -122,16 +122,16 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "滑动矩心深 139 km（各种子 132–139 km），低于 127 km 的震源，位于保留的陡倾节面（走向 345°，倾角 67°）。三个种子不能分辨节面（差 4.12 %，噪声 7.24 %）。尚未检验更深的网格，因此不给出滑动的下界。"
       },
       "approach": {
-        "en": "Extend the grid well below the hypocentre on both planes, then add local aftershocks and geodetic offsets.",
-        "zh": "在两个节面上将网格延伸到震源以下更深处，再加入当地余震与大地测量位移。"
+        "en": "Test deeper grids on both planes and compare waveform fits, aftershocks and suitable geodetic observations.",
+        "zh": "在两个节面上检验更深的网格，比较波形拟合、余震和适用的大地测量观测。"
       },
       "hypotheses": {
         "en": "H1: steep rupture with separate deep asperities. H2: compact rupture on the low-angle plane, as in 2005.",
         "zh": "H1：陡倾破裂，深部有分离的凹凸体。H2：像 2005 年那样沿低角度面的紧凑破裂。"
       },
       "test": {
-        "en": "H1 predicts aftershocks and slip over a large depth range and a better fit with the deeper grid. H2 predicts a thin depth range and no gain. Not yet run.",
-        "zh": "H1 预测余震与滑动跨越很大深度，且更深网格改善拟合。H2 预测深度范围很窄且无改善。尚未进行。"
+        "en": "Assess depth resolution and repeat-seed sensitivity, then compare predicted observations for alternative geometries. Tests are planned.",
+        "zh": "评估深度分辨率与重复种子敏感性，再比较不同几何的观测预测。检验计划中。"
       },
       "preSources": [
         "delouis2007",
@@ -146,8 +146,8 @@ window.SCIENTIFIC_EXPLORATION = {
         {
           "sourceId": "jia2025",
           "finding": {
-            "en": "Rupture began in the cold slab core and went beyond the ~650 °C isotherm.",
-            "zh": "破裂始于板片冷核，并越过约 650 °C 等温线。"
+            "en": "A directivity analysis estimates about 78 km down dip; thermal modelling suggests rupture extended beyond the 650 °C isotherm.",
+            "zh": "方向性分析估计沿倾向约 78 km；热模型显示破裂可能超出 650 °C 等温线。"
           },
           "learning": {
             "en": "The depth range is the key quantity. We can test it with a deeper grid on both planes.",
@@ -163,8 +163,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "破裂方向"
       },
       "title": {
-        "en": "Did the rupture run only to the southeast?",
-        "zh": "破裂是否只向东南传播？"
+        "en": "Can the data resolve rupture direction and speed?",
+        "zh": "数据能否分辨破裂方向与速度？"
       },
       "background": {
         "en": "The 2005 rupture moved between two patches in a nearly east–west line [[kuge2010]], so direction can reflect structure inside the slab.",
@@ -179,12 +179,12 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "去除深度震相后，测量各方位 P 与 SH 波脉冲宽度。"
       },
       "hypotheses": {
-        "en": "H1: one-sided rupture to the southeast. H2: mostly down-dip rupture. H3: no clear direction.",
-        "zh": "H1：向东南单侧破裂。H2：主要沿下倾方向破裂。H3：无明显方向。"
+        "en": "H1: rupture is mainly unilateral. H2: rupture propagates mainly down dip. H3: the available data do not resolve a direction.",
+        "zh": "H1：破裂以单侧传播为主。H2：破裂主要向下倾方向传播。H3：现有数据无法分辨方向。"
       },
       "test": {
-        "en": "H1 predicts the shortest pulses to the southeast. H2 predicts a change with take-off angle rather than azimuth. H3 predicts neither. Not yet run.",
-        "zh": "H1 预测东南方位脉冲最短。H2 预测脉冲随离源角而非方位变化。H3 预测两者皆无。尚未进行。"
+        "en": "Forward-model competing directions and compare pulse durations across azimuth and take-off angle, including depth-phase effects. Tests are planned.",
+        "zh": "正演不同传播方向，比较方位与出射角相关的脉冲持续时间，并考虑深度震相。检验计划中。"
       },
       "preSources": [
         "kuge2010"

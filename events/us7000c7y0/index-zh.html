@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
-<meta content="us7000c7y0 的远场震源报告。" name="description"/>
+<meta content="us7000c7y0 的远场、GNSS 联合候选与雷达对照。" name="description"/>
 <title>2020 年 M7 13 km NNE of Néon Karlovásion, Greece | 地震破裂分析</title>
-<link href="../../assets/style.css?v=b8f49eaa32" rel="stylesheet"/>
+<link href="../../assets/style.css?v=356f1e4ecf" rel="stylesheet"/>
 <script>document.documentElement.classList.add("js");</script>
-<script defer="" src="../../assets/tabs.js?v=b8f49eaa32"></script>
-<link href="../../assets/scientific-exploration.css?v=b8f49eaa32" rel="stylesheet"/><script defer="" src="scientific-exploration-data.js?v=b8f49eaa32"></script><script defer="" src="../../assets/scientific-exploration.js?v=b8f49eaa32"></script></head>
+<script defer="" src="../../assets/tabs.js?v=356f1e4ecf"></script>
+<link href="../../assets/scientific-exploration.css?v=356f1e4ecf" rel="stylesheet"/><script defer="" src="scientific-exploration-data.js?v=356f1e4ecf"></script><script defer="" src="../../assets/scientific-exploration.js?v=356f1e4ecf"></script></head>
 <body>
-<header class="site-header"><div class="wrap header-inner"><a class="brand" href="../../index-zh.html?v=b8f49eaa32">EARTHQUAKE <span>RESEARCH</span></a><div class="header-actions"><span class="header-note">事件报告 · 研究结果</span><nav aria-label="选择语言" class="language-switch"><a aria-current="page" href="index-zh.html?v=b8f49eaa32" lang="zh-CN">中文</a><a href="index.html?v=b8f49eaa32" lang="en">English</a></nav></div></div></header>
+<header class="site-header"><div class="wrap header-inner"><a class="brand" href="../../index-zh.html?v=356f1e4ecf">EARTHQUAKE <span>RESEARCH</span></a><div class="header-actions"><span class="header-note">事件报告 · 研究结果</span><nav aria-label="选择语言" class="language-switch"><a aria-current="page" href="index-zh.html?v=356f1e4ecf" lang="zh-CN">中文</a><a href="index.html?v=356f1e4ecf" lang="en">English</a></nav></div></div></header>
 <main id="top">
 <section class="hero wrap">
 <div class="eyebrow">EVENT REPORT <span> / </span> US7000C7Y0</div>
@@ -38,7 +38,7 @@
 <div class="section-head"><p class="kicker">OVERVIEW</p><h2>事件概览</h2></div>
 <div class="section-body">
 <p class="lead">自有 W-phase M<sub>w</sub> 7.00（94/45/-90 · 274/45/-90）。B1：最大滑动 1.0–1.7 m，持续时间约 44 秒（40–45 秒）；断层面未分辨。未使用任何参考机制或模型作为输入（D-04）。</p>
-<div class="status-note"><strong>当前进展</strong><span>A、B1、B2 与科学问题已完成。C 尚未运行。</span></div>
+<div class="status-note"><strong>当前进展</strong><span>A、B1、B2 与科学探索已展示；C 新增两个配对 GNSS 联合候选及 ARIA 对照。</span></div>
 </div>
 </section>
 <div aria-labelledby="tab-automatic" id="panel-automatic" role="tabpanel" tabindex="0">
@@ -100,7 +100,7 @@
 <section class="section stage-section" id="nearfield">
 <div class="section-head"><div class="stage-marker small">C</div><p class="kicker">JOINT INVERSION</p><h2>近场联合反演</h2></div>
 <div class="section-body">
-<div class="empty-state"><span aria-hidden="true" class="empty-mark">—</span><div><h3>尚未生成</h3><p>本事件尚未进行近场联合反演。</p></div></div>
+<p class="slot-summary">采用 C7 原生权重，七站 GNSS RMS 从 2.87 降至 1.49 cm，P 波 NRMSE 从 0.792 增至 0.901；C 对照为 edge1 种子 −7，与 B1 选定的 edge1_s13 几何相同但模型不同；SAMO 三维残差仍为 23.80 cm。ARIA InSAR 是已事先查看的外部对照，未输入反演。<sup class="cite"><a href="#cite-sakkas2021">5</a></sup></p><figure><img alt="配对滑动与 GNSS 位移地图" loading="lazy" src="figures/samos-gnss-slip-20261231.png"/><figcaption>PyGMT 地图：断层几何与滑动色标一致；方块为真实子断层中心。黑线为 GNSS 水平观测，蓝线为预测；三角为台站、五角星为震中。10 cm 的矢量在地图上显示为 7.5 km。CHIO/U 几乎重合。</figcaption></figure><figure><img alt="ARIA 观测与预测雷达视线向位移地图" loading="lazy" src="figures/samos-aria-comparison-20261231.png"/><figcaption>NASA/JPL ARIA Sentinel-1 A131（2020 年 10 月 24–30 日），连通区 1 按固定 0.02° 间距采样；朝向卫星为正。每个预测单独拟合一个常数；色标截断于 ±12 cm，统计使用原值。222 点存在空间相关，分析前已查看，未用于联合反演。</figcaption></figure><div class="metrics"><div><span>7 站 RMS（C7 权重）</span><b>2.87 → 1.49 cm</b></div><div><span>SAMO 三维残差</span><b>39.95 → 23.80 cm</b></div><div><span>P 波 NRMSE</span><b>0.792 → 0.901</b></div><div><span>ARIA RMS / 零形变模型</span><b>3.24 / 3.58 cm</b></div></div><p class="figure-links"><a href="data/samos-joint-models-20261231.zip">已保存模型、观测与来源</a> · <a href="data/samos-joint-metrics-20261231.json">GNSS 和波形指标</a> · <a href="data/samos-aria-metrics-20261231.json">ARIA 对照指标</a> · <a href="https://aria-share.jpl.nasa.gov/20201030-Samos-Izmir-EQ/">NASA/JPL ARIA 事件数据</a></p><details class="aux"><summary>辅助图与说明 · 1</summary><div class="details-body"><p>C6 训练六站并排除 SAMO：共同权重 RMS 从 1.72 降至 0.33 cm，事先看过的 SAMO 三维残差从 39.95 变为 38.87 cm。C7 使用全部七站，并将论文估计的早期震后位移不确定度平方叠加；七站逆方差加权 RMS 为 2.87 → 1.49 cm。两次联合反演的台站和权重归一化不同。若采用包含 SAMO 原始形式误差的 C6 共同评价权重，七站基线 → C7 RMS 则为 5.00 → 2.91 cm；两组数值对 SAMO 误差的假设不同，不应混用。完整权重和精度见指标 JSON。</p><figure><img alt="远场与七站联合反演的代表性波形拟合" loading="lazy" src="figures/samos-joint-waveforms-20261231.png"/><figcaption>训练波形：各波型选取单道 NRMSE 改变量最接近该类中位数的记录。横轴为拟合窗内时间，并非破裂时间。</figcaption></figure></div></details><details><summary>数据、几何与时间定义</summary><div class="details-body"><p>Sakkas 表 2 提供 7 站 ITRF2014 坐标与三分量位移。SAMO 在地震中断记，震后均值取自 11 月 2–3 日。C 层对照为 edge1 种子 −7（峰值 1.27 m、t95 40.44 s）；B1 所选 edge1_s13 种子 −13（峰值 1.18 m、t95 39.94 s）为独立保存的解，二者几何完全一致。C 层三个对照采用相同 21 × 20 NP1 单元、走向 94.09°、倾角 45.04°、名义滑动角 −90.18° 与破裂速度 2.5 km/s；子断层滑动角可在相同范围内变化。以一致的矩率重建得到基线、C6、C7 的 t95 分别为 40.44、44.43、39.99 秒；它们是震源矩分位时间，并非雷达或 BP 持续时间，静态 GNSS 不直接约束时间。</p></div></details><details><summary>波形与雷达对照</summary><div class="details-body"><p>基线 → C7 的汇总波形 NRMSE：P 0.792 → 0.901、SH 0.954 → 0.958、Rayleigh 0.517 → 0.442、Love 0.648 → 0.605；均为训练波形。ARIA 视线向在拟合一个常数后 RMS 为 4.61 → 3.24 cm，零形变加常数为 3.58 cm。该雷达产品未输入反演，但设计试验时已查看；空间相关与自由参考常数限制了将 RMS 当作独立证据的解释。Sakkas 论文的 InSAR 本身以 GNSS 定参考，应考虑共享信息。</p></div></details>
 </div>
 </section>
 </div>

@@ -110,28 +110,28 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "破裂长度"
       },
       "title": {
-        "en": "Was the rupture about 40 km or about 135 km long?",
-        "zh": "破裂长度约为 40 km 还是 135 km？"
+        "en": "How well is the rupture extent resolved?",
+        "zh": "破裂范围能够被约束到什么程度？"
       },
       "background": {
         "en": "GPS modelling suggests that large Kamchatka earthquakes have small locked cores inside larger rupture zones [[burgmann2005]]. A compact core and a long rupture could then both be true.",
         "zh": "GPS 模拟表明，堪察加大地震在较大的破裂区内只有较小的闭锁核心 [[burgmann2005]]。因此紧凑核心与较长破裂可能同时成立。"
       },
       "finding": {
-        "en": "In our model 80 % of the moment lies within 34–41 km along strike. The surface-wave study gives 135 km, a different measure. One usable back-projection frame cannot settle it. An M6.6 came 21 min before this event, an M6.6 19 min after and an M6.5 34 min after. They lie in our W-phase and surface-wave windows and may bias our M<sub>w</sub> (7.40) and FF model metrics (Tmain 21.8 s; t95 47.4 s).",
-        "zh": "模型中 80 % 的矩沿走向集中在 34–41 km 内；面波研究给出 135 km，两者定义不同。唯一可用的反投影帧无法判定。本事件前 21 分钟有 M6.6，后 19 分钟有 M6.6，后 34 分钟有 M6.5，均在 W 震相与面波时窗内，可能影响 M<sub>w</sub>（7.40）与FF 模型指标（Tmain 21.8 秒；t95 47.4 秒）。"
+        "en": "The selected FF has along-strike L80 of 34–41 km across seeds, Tmain 21.8 s and t95 47.4 s. Nearby earthquakes fall within the W-phase and surface-wave analysis windows and may affect the model.",
+        "zh": "所选 FF 各种子的沿走向 L80 为 34–41 km，Tmain 为 21.8 秒、t95 为 47.4 秒。附近地震落在 W 震相与面波分析窗口内，可能影响模型。"
       },
       "approach": {
-        "en": "Compute the published length measure from our slip model, and repeat the inversion with body waves only.",
-        "zh": "用我们的滑动模型计算该文定义的长度，并仅用体波重复反演。"
+        "en": "Compare source-extent definitions and repeat the inversion with body waves, with and without neighbouring-event contamination tests.",
+        "zh": "比较震源尺度定义，并使用体波重复反演，检验邻近事件的影响。"
       },
       "hypotheses": {
-        "en": "H1: a compact rupture; the long value comes from definition or from the other earthquakes. H2: a long rupture with weak slip outside the core.",
-        "zh": "H1：破裂紧凑，较长的数值来自定义或其他地震的影响。H2：破裂较长，核心以外滑动较弱。"
+        "en": "H1: the seismic moment is concentrated in a compact region. H2: weaker slip extends outside the main region. H3: neighbouring signals bias the estimate.",
+        "zh": "H1：地震矩集中在紧凑区域。H2：较弱滑动延伸到主区域之外。H3：邻近信号使估计产生偏差。"
       },
       "test": {
-        "en": "H1 predicts a short length from both measures when only body waves are used. H2 predicts surface-wave amplitudes that vary with azimuth and need more than 100 km. Not yet run.",
-        "zh": "H1 预测仅用体波时两种定义都给出较短长度。H2 预测面波振幅随方位变化，且需要超过 100 km 的长度。尚未进行。"
+        "en": "Compare matched moment-fraction extents and synthetic recovery under the same station coverage and neighbouring-event windows. Tests are planned.",
+        "zh": "在相同台站覆盖和邻近事件窗口下，比较统一矩分位范围与合成恢复。检验计划中。"
       },
       "preSources": [
         "burgmann2005"
@@ -161,28 +161,28 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "前震与板块界面"
       },
       "title": {
-        "en": "Did this foreshock slip on the interface that broke nine days later?",
-        "zh": "这次前震是否发生在九天后破裂的板块界面上？"
+        "en": "Did the earthquake rupture the shallow plate interface?",
+        "zh": "这次地震是否破裂了浅部板块界面？"
       },
       "background": {
         "en": "The interface here dips about 15° and is locked to the south [[burgmann2005]]. In 1997, foreshocks lay outside the main slip areas [[zobin2001]].",
         "zh": "此处界面倾角约 15°，南侧闭锁 [[burgmann2005]]。1997 年的前震位于主滑动区之外 [[zobin2001]]。"
       },
       "finding": {
-        "en": "Our kept model uses the steep plane (strike 45°, dip 65°), but three seeds do not resolve the plane (4.79 % difference, 4.26 % noise). The shallow plane matches the published choice within 5°. Our result neither supports nor rejects interface slip.",
-        "zh": "保留模型采用陡倾节面（走向 45°，倾角 65°），但三个种子不能分辨节面（差 4.79 %，噪声 4.26 %）。缓倾节面与已发表选择相差约 5°。我们的结果既不支持也不否定界面滑动。"
+        "en": "The selected model uses a steep plane (strike 45°, dip 65°), but three-seed plane comparison is unresolved (4.79% objective difference against 4.26% seed noise).",
+        "zh": "所选模型采用陡倾面（走向 45°、倾角 65°），但三种子节面比较未分辨（目标函数差 4.79%，种子噪声 4.26%）。"
       },
       "approach": {
-        "en": "Relocate the aftershocks of the first nine days, and model GPS offsets on both planes.",
-        "zh": "重新定位最初九天的余震，并用两个节面模拟 GPS 位移。"
+        "en": "Compare both planes with seismic waveforms, relocated local events and suitable geodetic observations when available.",
+        "zh": "用地震波形、重定位局地地震和可用的大地测量观测比较两个节面。"
       },
       "hypotheses": {
         "en": "H1: slip on the shallow interface. H2: slip on a steep fault above or below it.",
         "zh": "H1：滑动位于缓倾界面。H2：滑动位于其上方或下方的陡倾断层。"
       },
       "test": {
-        "en": "H1 predicts aftershocks on a surface dipping gently northwest; H2 predicts a steep band dipping southeast. Not yet run.",
-        "zh": "H1 预测余震沿向西北缓倾的面分布；H2 预测余震沿向东南陡倾的条带分布。尚未进行。"
+        "en": "Evaluate station coverage, location uncertainty and synthetic recovery for the shallow and steep alternatives. Tests are planned.",
+        "zh": "针对浅倾和陡倾备选方案评估台站覆盖、定位不确定性与合成恢复。检验计划中。"
       },
       "preSources": [
         "burgmann2005",
@@ -200,8 +200,8 @@ window.SCIENTIFIC_EXPLORATION = {
             "zh": "M7.4 之后界面发生余滑，可能促使 M8.8 发生。"
           },
           "learning": {
-            "en": "If the M7.4 was on the interface, its slip and the afterslip should not overlap much.",
-            "zh": "若 M7.4 位于界面，其滑动区与余滑区应少有重叠。"
+            "en": "This is a post-event sequence interpretation; test its predictions against independently available geodetic and seismic observations.",
+            "zh": "这是震后的序列解释；可用独立可得的大地测量与地震观测检验其预测。"
           }
         }
       ]
