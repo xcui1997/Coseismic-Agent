@@ -131,8 +131,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "2012 年的两个震源相隔约 20 秒，震级相近，为 Mw 7.1 与 7.2 [[harada2013]]。"
       },
       "finding": {
-        "en": "Probably not at a similar size. The main pulse ends at about 18 s, and the small later moment, up to 50 s, is not required: a model that stops at 18 s fits as well. The non-double-couple part is only 3.5 %. A small second source was not tested.",
-        "zh": "可能没有规模相近的第二震源。主脉冲约在 18 秒结束，直至 50 秒的少量晚期矩并非必需：在 18 秒停止的模型拟合同样好。非双力偶成分仅 3.5%。较小的第二震源未检验。"
+        "en": "The selected A model has Tmain 18.3 s and t95 50.0 s. An 18.3 s subfault-onset cap yields t95 18.2 s and data-misfit change +0.11% relative to the three-seed A-grid control mean. The non-double-couple fraction is 3.5%; a second source has not been tested.",
+        "zh": "所选 A 模型的 Tmain 为 18.3 秒、t95 为 50.0 秒。18.3 秒子断层起始时间上限得到 t95 18.2 秒，相对三种子 A 网格对照均值的数据误差变化 +0.11%。非双力偶比例为 3.5%；第二震源尚未检验。"
       },
       "approach": {
         "en": "Fit two point sources with free depth, delay and mechanism, and compare with one source over resampled stations.",

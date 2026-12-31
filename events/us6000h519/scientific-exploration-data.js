@@ -118,8 +118,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "同一边缘的 2011 年 M 7.1 板内地震即以此类断层解释 [[nakajima2011]]。这一深度的下倾压缩 [[igarashi2001]] 可使其以逆断方式受力。"
       },
       "finding": {
-        "en": "The kept model lies on a plane that dips west at 35° (strike 195°). The published fault dips east-southeast and matches our other plane. Three seeds give that other plane a slightly lower objective (−0.7 %), within the 1.5 % noise, so our data allow both faults.",
-        "zh": "保留模型位于西倾 35° 的节面（走向 195°）。发表的断层向东南东倾，对应我们的另一节面。三种子下该节面的目标函数略低（−0.7%），在 1.5% 噪声内，因此我们的数据对两条断层都允许。"
+        "en": "The selected A model dips west at 35° (strike 195°). Three-seed comparison of both planes is unresolved: the other plane is 0.7% lower in mean objective against 1.5% seed noise.",
+        "zh": "所选 A 模型走向 195°、向西倾 35°。两节面三种子比较未分辨：另一节面平均目标函数低 0.7%，种子噪声为 1.5%。"
       },
       "approach": {
         "en": "Relocate the aftershocks with onshore and seafloor stations and fit a plane to them, then repeat the inversion on that plane only.",
@@ -130,8 +130,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "H1：东南东倾的既有断层破裂。H2：西倾的共轭断层破裂。H3：两个断面都有滑动。"
       },
       "test": {
-        "en": "Aftershocks on one plane decide between H1 and H2. H3 predicts two crossing clouds and a two-plane fit better than either single plane by more than the noise. Not yet run.",
-        "zh": "余震集中于单一断面即可区分 H1 与 H2。H3 预测两组相交的余震分布，且双断面拟合优于任一单断面并超过噪声。尚未进行。"
+        "en": "Compare relocated seismicity, matched waveforms and suitable near-field observations against both planes; assess complex geometry only where identifiable. Tests are planned.",
+        "zh": "对照两个节面比较重定位地震、相同波形与适用近场观测；仅在可识别时评估复杂几何。检验计划中。"
       },
       "preSources": [
         "nakajima2011",
@@ -150,8 +150,8 @@ window.SCIENTIFIC_EXPLORATION = {
             "zh": "报告东南东倾断层破裂，断层由重定位余震建立。"
           },
           "learning": {
-            "en": "The aftershocks, not the teleseismic waveforms, fix the plane; our result does not contradict it.",
-            "zh": "确定断面的是余震而非远震波形；我们的结果与之不矛盾。"
+            "en": "Aftershock geometry provides an additional comparison for the fault plane.",
+            "zh": "余震几何为断层面提供额外的对照。"
           }
         },
         {
@@ -174,28 +174,28 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "破裂过程"
       },
       "title": {
-        "en": "Was there a second rupture near the hypocentre about 12 s after the start?",
-        "zh": "起始后约 12 秒，震源附近是否发生第二次破裂？"
+        "en": "Can the observations distinguish delayed rupture from depth phases?",
+        "zh": "观测能否区分延迟破裂与深度震相？"
       },
       "background": {
         "en": "Reactivated faults in the slab can be part of a wider fault system [[nakajima2011]], so a rupture may start again on a neighbouring fault.",
         "zh": "板片内重新活动的断层可能属于更大的断层系统 [[nakajima2011]]，因此破裂可能在相邻断层上再次开始。"
       },
       "finding": {
-        "en": "Our main pulse ends at about 22 s. Later moment, up to 41 s, is not required: a model that stops at 22 s fits as well. The usable back-projection frames mostly lie near the slip (27 of 45 within 25 km), but the drift follows the array direction, so no direction is claimed. A delayed rupture at the hypocentre was not tested.",
-        "zh": "主脉冲约在 22 秒结束。直至 41 秒的晚期矩并非必需：在 22 秒停止的模型拟合同样好。可用反投影帧多位于滑动区附近（45 帧中 27 帧在 25 km 内），但漂移沿台阵方向，因此不声称方向。震源处的延迟破裂未检验。"
+        "en": "The selected A model has Tmain 21.6 s and t95 40.5 s. A 21.6 s subfault-onset cap yields t95 19.9 s and data-misfit change −0.79% relative to the three-seed A-grid control mean. A delayed rupture at the hypocentre has not been tested.",
+        "zh": "所选 A 模型的 Tmain 为 21.6 秒、t95 为 40.5 秒。21.6 秒子断层起始时间上限得到 t95 19.9 秒，相对三种子 A 网格对照均值的数据误差变化 −0.79%。震源处延迟破裂尚未检验。"
       },
       "approach": {
-        "en": "Allow each subfault near the hypocentre to slip twice, and compare the objective with the single-slip model over three seeds.",
-        "zh": "允许震源附近各子断层滑动两次，并在三个种子下与单次滑动模型比较目标函数。"
+        "en": "Compare alternative source-time histories with phase-aware synthetic waveforms and matched station coverage.",
+        "zh": "在相同台站覆盖下，用考虑震相的合成波形比较不同源时间过程。"
       },
       "hypotheses": {
-        "en": "H1: a second rupture near the hypocentre at about 12 s. H2: one continuous rupture. H3: the second signal is a surface reflection such as pP.",
-        "zh": "H1：约 12 秒时震源附近发生第二次破裂。H2：单次连续破裂。H3：第二个信号是 pP 等地表反射震相。"
+        "en": "H1: a later rupture episode is present. H2: one continuous rupture suffices. H3: part of the later signal is a depth phase.",
+        "zh": "H1：存在较晚的破裂阶段。H2：一次连续破裂即可解释观测。H3：部分晚期信号为深度震相。"
       },
       "test": {
-        "en": "H1 predicts a gain above the noise and a constant delay at all distances. H3 is a real risk, because pP follows P by about 12 s here; its delay changes with distance. H2 predicts no gain. Not yet run.",
-        "zh": "H1 预测改善超过噪声，且各震中距时差不变。H3 是真实风险：此处 pP 比 P 晚约 12 秒，其时差随震中距变化。H2 预测无改善。尚未进行。"
+        "en": "Compare predictions across stations, distances and suitable near-field data using realistic P and depth-phase travel times. Tests are planned.",
+        "zh": "用实际 P 波与深度震相走时，在不同台站、距离及适用近场资料中比较预测。检验计划中。"
       },
       "preSources": [
         "nakajima2011"

@@ -117,8 +117,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "2011 年第一次事件后数分钟内板片中即有余震，数小时内界面附近也有余震 [[todd2013]]，因此该区可能出现早期触发滑动。"
       },
       "finding": {
-        "en": "The main pulse lasts 14.5 s, but 95 % of the moment is reached only at 36 s. Ending the source at 25 s raises the data misfit by 1.3 %. Four array frames before pP lie near the epicentre and do not cover the late part.",
-        "zh": "主脉冲持续 14.5 秒，但 95% 的矩到 36 秒才释放完。将震源截止在 25 秒会使数据误差增加 1.3%。pP 之前的 4 个台阵帧靠近震中，未覆盖晚期部分。"
+        "en": "The selected A model has Tmain 14.5 s and t95 35.8 s. A 25.1 s subfault-onset cap yields t95 28.8 s and data-misfit change +1.28% relative to the three-seed A-grid control mean.",
+        "zh": "所选 A 模型的 Tmain 为 14.5 秒、t95 为 35.8 秒。25.1 秒子断层起始时间上限得到 t95 28.8 秒，相对三种子 A 网格对照均值的数据误差变化 +1.28%。"
       },
       "approach": {
         "en": "Add a second point source at 30–45 s and search its position and mechanism with P and SH waves.",

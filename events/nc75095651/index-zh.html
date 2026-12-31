@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
-<meta content="nc75095651 的远场震源报告。" name="description"/>
+<meta content="nc75095651 的远场及 GNSS 联合震源报告。" name="description"/>
 <title>2024 年 M7 2024 Offshore Cape Mendocino, California Earthquake | 地震破裂分析</title>
-<link href="../../assets/style.css?v=b8f49eaa32" rel="stylesheet"/>
+<link href="../../assets/style.css?v=303ff17c90" rel="stylesheet"/>
 <script>document.documentElement.classList.add("js");</script>
-<script defer="" src="../../assets/tabs.js?v=b8f49eaa32"></script>
-<link href="../../assets/scientific-exploration.css?v=b8f49eaa32" rel="stylesheet"/><script defer="" src="scientific-exploration-data.js?v=b8f49eaa32"></script><script defer="" src="../../assets/scientific-exploration.js?v=b8f49eaa32"></script></head>
+<script defer="" src="../../assets/tabs.js?v=303ff17c90"></script>
+<link href="../../assets/scientific-exploration.css?v=303ff17c90" rel="stylesheet"/><script defer="" src="scientific-exploration-data.js?v=303ff17c90"></script><script defer="" src="../../assets/scientific-exploration.js?v=303ff17c90"></script></head>
 <body>
-<header class="site-header"><div class="wrap header-inner"><a class="brand" href="../../index-zh.html?v=b8f49eaa32">EARTHQUAKE <span>RESEARCH</span></a><div class="header-actions"><span class="header-note">事件报告 · 研究结果</span><nav aria-label="选择语言" class="language-switch"><a aria-current="page" href="index-zh.html?v=b8f49eaa32" lang="zh-CN">中文</a><a href="index.html?v=b8f49eaa32" lang="en">English</a></nav></div></div></header>
+<header class="site-header"><div class="wrap header-inner"><a class="brand" href="../../index-zh.html?v=303ff17c90">EARTHQUAKE <span>RESEARCH</span></a><div class="header-actions"><span class="header-note">事件报告 · 研究结果</span><nav aria-label="选择语言" class="language-switch"><a aria-current="page" href="index-zh.html?v=303ff17c90" lang="zh-CN">中文</a><a href="index.html?v=303ff17c90" lang="en">English</a></nav></div></div></header>
 <main id="top">
 <section class="hero wrap">
 <div class="eyebrow">EVENT REPORT <span> / </span> NC75095651</div>
@@ -38,7 +38,7 @@
 <div class="section-head"><p class="kicker">OVERVIEW</p><h2>事件概览</h2></div>
 <div class="section-body">
 <p class="lead">自有 W-phase M<sub>w</sub> 7.17（283/90/129 · 13/39/0）。B1：最大滑动 1.1–1.6 m，持续时间约 45 秒（40–45 秒）；拟合偏好 NP1。未使用任何参考机制或模型作为输入（D-04）。</p>
-<div class="status-note"><strong>当前进展</strong><span>A、B1、B2 与科学问题已完成。C 尚未运行。</span></div>
+<div class="status-note"><strong>当前进展</strong><span>A、B1 和 B2 已展示；C 新增 GNSS 联合条件反演。</span></div>
 </div>
 </section>
 <div aria-labelledby="tab-automatic" id="panel-automatic" role="tabpanel" tabindex="0">
@@ -100,7 +100,7 @@
 <section class="section stage-section" id="nearfield">
 <div class="section-head"><div class="stage-marker small">C</div><p class="kicker">JOINT INVERSION</p><h2>近场联合反演</h2></div>
 <div class="section-body">
-<div class="empty-state"><span aria-hidden="true" class="empty-mark">—</span><div><h3>尚未生成</h3><p>本事件尚未进行近场联合反演。</p></div></div>
+<p class="slot-summary">在 B1 选定的 NP1 几何和相同远场记录上加入 36 个 USGS GNSS 站：加权 RMS 在训练站由 0.337 降至 0.241 cm，在事先已查看的 12 个留出站由 0.340 降至 0.201 cm。最大滑动为 1.48 m，模型 t95 为 40.7 秒。</p><figure><img alt="联合模型地理投影及 GNSS 位移" loading="lazy" src="figures/cape_joint_map.png"/><figcaption>黑色和红色箭头分别为观测及预测水平位移，比例相同。圆点为训练站、三角形为事先已查看的留出站；五角星为震中。近直立断层的地图投影很窄。</figcaption></figure><figure><img alt="同几何远场与联合滑动分布" loading="lazy" src="figures/cape_joint_slip.png"/><figcaption>保存的远场对照与 36 站联合解采用相同的断层几何与滑动色标。</figcaption></figure><div class="metrics"><div><span>GNSS 训练 RMS</span><b>0.337 → 0.241 cm</b></div><div><span>12 站留出 RMS</span><b>0.340 → 0.201 cm</b></div><div><span>NP1 峰值滑动</span><b>1.47 → 1.48 m</b></div><div><span>模型 t95</span><b>42.0 → 40.7 s</b></div></div><p class="figure-links"><a href="data/cape-gnss-joint-20261231.json">指标与各站预测</a> · <a href="data/cape-gnss-models-20261231.zip">保存的模型产品</a> · <a href="https://earthquake.usgs.gov/monitoring/gps/Pacific_Northwest_ITRF2014/offsets">USGS GNSS 模型阶跃</a> · <a href="https://pubs.usgs.gov/publication/70192458">USGS 时间序列方法</a></p><details class="aux"><summary>辅助图与说明 · 2</summary><div class="details-body"><p>P 与 SH 训练 NRMSE 仍较高（0.949 和 0.908）；应结合波形判断 GNSS 拟合的改善。本结果未使用 InSAR 作为反演输入。</p><figure><img alt="GNSS 与波形拟合" loading="lazy" src="figures/cape_joint_fits.png"/><figcaption>波形指标使用所有正权重训练记录；GNSS 指标使用相同的报告权重。12 个留出站在比较前已被查看。</figcaption></figure><figure><img alt="代表性波形拟合" loading="lazy" src="figures/cape_joint_waveforms.png"/><figcaption>每类震相选择远场对照 NRMSE 中位数对应的一条训练记录；没有额外时移或增益。</figcaption></figure></div></details><details><summary>数据选择与敏感性</summary><div class="details-body"><p>采用 USGS ITRF2014 长时间序列模型阶跃及其分量形式误差构造相对权重。36 个训练站具有震前后可用日解；另 12 个空间分组站未进入反演，用于非盲条件预测检验。两个站震前后日解覆盖不足，从主要拟合中排除；将它们保留的 38 站敏感性试验在同一批 12 个留出站得到 0.201 cm RMS。形式误差未包含 GNSS 参考框架与时间模型的选择差异。</p><p>36 站反演保持对照模型的几何、远场记录、滤波、时间窗、优化器和随机种子。独立静态正演与求解器输出闭合；模型哈希及逐站预测见结果 JSON。所示 t95 是标量地震矩分位时间。</p></div></details>
 </div>
 </section>
 </div>

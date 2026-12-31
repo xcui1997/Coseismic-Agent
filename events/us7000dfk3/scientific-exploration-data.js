@@ -144,8 +144,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "震前认为该处板块界面处于耦合状态 [[todd2013]]。"
       },
       "finding": {
-        "en": "Our main slip is compact (L80 41–58 km across seeds). Only two Australian back-projection frames are usable before the depth phases, both within 4 km of the slip, so late radiation in this M7.4 is not constrained. Cutting the source at 24 s raises the data misfit by 2.13 % and fails our rule; cutting it at 42 s is allowed. Some later moment is therefore likely, but its place is not resolved.",
-        "zh": "主要滑动紧凑（各种子 L80 为 41–58 km）。深度震相到达前只有两个可用的澳大利亚台阵反投影帧，都在滑动区 4 km 内，因此无法约束本次 M7.4 的晚期辐射。震源截断在 24 秒使拟合差增加 2.13 %，不符合规则；截断在 42 秒则允许。因此可能有较晚的矩释放，但位置不可分辨。"
+        "en": "The selected FF has L80 41–58 km across seeds, Tmain 24.4 s and t95 59.7 s. Original A-grid subfault-onset caps of 24.4 / 42.0 s produce t95 24.3 / 42.7 s and data-misfit changes +2.13% / +1.21% relative to the three-seed A-grid control mean.",
+        "zh": "所选 FF 的种子间 L80 为 41–58 km，Tmain 为 24.4 秒、t95 为 59.7 秒。原 A 网格中，子断层起始时间上限 24.4 / 42.0 秒得到 t95 24.3 / 42.7 秒，相对三种子 A 网格对照均值的数据误差变化 +2.13% / +1.21%。"
       },
       "approach": {
         "en": "Back-project the depth phases together with P, and repeat with a second array that passes the resolution check.",

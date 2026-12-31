@@ -117,8 +117,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "该区大震既发生在界面上 [[ellis2015]]，也发生在板片内 [[ye2017]]，因此较晚的独立震源可能在另一条断层上。"
       },
       "finding": {
-        "en": "The main pulse lasts 15 s, but 95 % of the moment is reached only at 42 s. Ending the source at 28 s raises the data misfit by 1.1 %. No array passes the resolution test. An M 6.4 aftershock 31 minutes later lies in the surface-wave windows, with 4.5 % of the moment.",
-        "zh": "主脉冲持续 15 秒，但 95% 的矩到 42 秒才释放完。将震源截止在 28 秒会使数据误差增加 1.1%。没有台阵通过分辨率检验。31 分钟后的 M 6.4 余震落在面波窗口内，其矩为主震的 4.5%。"
+        "en": "The selected A model has Tmain 15.0 s and t95 41.6 s. A 28.3 s subfault-onset cap yields t95 28.3 s and data-misfit change +1.11% relative to the three-seed A-grid control mean. An M 6.4 aftershock 31 minutes later lies in the surface-wave windows.",
+        "zh": "所选 A 模型的 Tmain 为 15.0 秒、t95 为 41.6 秒。28.3 秒子断层起始时间上限得到 t95 28.3 秒，相对三种子 A 网格对照均值的数据误差变化 +1.11%。31 分钟后的 M 6.4 余震落在面波窗口内。"
       },
       "approach": {
         "en": "Fit the body waves alone with and without a late subevent, using synthetic tests for water-layer reverberations.",

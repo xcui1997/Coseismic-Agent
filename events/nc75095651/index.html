@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
-<meta content="Far-field source report for nc75095651." name="description"/>
+<meta content="Far-field and GNSS joint source report for nc75095651." name="description"/>
 <title>2024 M7 2024 Offshore Cape Mendocino, California Earthquake | Rupture Analysis</title>
-<link href="../../assets/style.css?v=b8f49eaa32" rel="stylesheet"/>
+<link href="../../assets/style.css?v=303ff17c90" rel="stylesheet"/>
 <script>document.documentElement.classList.add("js");</script>
-<script defer="" src="../../assets/tabs.js?v=b8f49eaa32"></script>
-<link href="../../assets/scientific-exploration.css?v=b8f49eaa32" rel="stylesheet"/><script defer="" src="scientific-exploration-data.js?v=b8f49eaa32"></script><script defer="" src="../../assets/scientific-exploration.js?v=b8f49eaa32"></script></head>
+<script defer="" src="../../assets/tabs.js?v=303ff17c90"></script>
+<link href="../../assets/scientific-exploration.css?v=303ff17c90" rel="stylesheet"/><script defer="" src="scientific-exploration-data.js?v=303ff17c90"></script><script defer="" src="../../assets/scientific-exploration.js?v=303ff17c90"></script></head>
 <body>
-<header class="site-header"><div class="wrap header-inner"><a class="brand" href="../../index.html?v=b8f49eaa32">EARTHQUAKE <span>RESEARCH</span></a><div class="header-actions"><span class="header-note">Event report · Research results</span><nav aria-label="Select language" class="language-switch"><a href="index-zh.html?v=b8f49eaa32" lang="zh-CN">中文</a><a aria-current="page" href="index.html?v=b8f49eaa32" lang="en">English</a></nav></div></div></header>
+<header class="site-header"><div class="wrap header-inner"><a class="brand" href="../../index.html?v=303ff17c90">EARTHQUAKE <span>RESEARCH</span></a><div class="header-actions"><span class="header-note">Event report · Research results</span><nav aria-label="Select language" class="language-switch"><a href="index-zh.html?v=303ff17c90" lang="zh-CN">中文</a><a aria-current="page" href="index.html?v=303ff17c90" lang="en">English</a></nav></div></div></header>
 <main id="top">
 <section class="hero wrap">
 <div class="eyebrow">EVENT REPORT <span> / </span> NC75095651</div>
@@ -38,7 +38,7 @@
 <div class="section-head"><p class="kicker">OVERVIEW</p><h2>Event overview</h2></div>
 <div class="section-body">
 <p class="lead">Own W-phase M<sub>w</sub> 7.17 (283/90/129 · 13/39/0). B1: peak slip 1.1–1.6 m, duration ≈ 45 s (40–45 s); fit prefers NP1. No reference mechanism or model is used as input (D-04).</p>
-<div class="status-note"><strong>Progress</strong><span>A, B1, B2 and the research questions are complete. C has not been run.</span></div>
+<div class="status-note"><strong>Progress</strong><span>A, B1 and B2 are available; C now includes conditional GNSS joint inversions.</span></div>
 </div>
 </section>
 <div aria-labelledby="tab-automatic" id="panel-automatic" role="tabpanel" tabindex="0">
@@ -100,7 +100,7 @@
 <section class="section stage-section" id="nearfield">
 <div class="section-head"><div class="stage-marker small">C</div><p class="kicker">JOINT INVERSION</p><h2>Near-field joint inversion</h2></div>
 <div class="section-body">
-<div class="empty-state"><span aria-hidden="true" class="empty-mark">—</span><div><h3>Not yet available</h3><p>No near-field joint inversion has been run for this event.</p></div></div>
+<p class="slot-summary">The B1-selected NP1 geometry was rerun with 36 USGS GNSS stations and the same teleseismic records. Weighted GNSS RMS changes from 0.337 to 0.241 cm on training sites and from 0.340 to 0.201 cm on 12 previously inspected holdout sites. Peak slip is 1.48 m; model t95 is 40.7 s.</p><figure><img alt="Joint-model geographic projection and GNSS vectors" loading="lazy" src="figures/cape_joint_map.png"/><figcaption>Black and red arrows show observed and predicted horizontal GNSS displacement on the same scale. Circles are training sites, triangles are previously inspected holdout sites; the star is the epicentre. The steep fault projects to a narrow line.</figcaption></figure><figure><img alt="Matched far-field and joint slip distributions" loading="lazy" src="figures/cape_joint_slip.png"/><figcaption>Saved far-field control and 36-site joint solution use the same fault geometry and slip colour scale.</figcaption></figure><div class="metrics"><div><span>GNSS training RMS</span><b>0.337 → 0.241 cm</b></div><div><span>12-site held-out RMS</span><b>0.340 → 0.201 cm</b></div><div><span>NP1 peak slip</span><b>1.47 → 1.48 m</b></div><div><span>Model t95</span><b>42.0 → 40.7 s</b></div></div><p class="figure-links"><a href="data/cape-gnss-joint-20261231.json">Metrics and station predictions</a> · <a href="data/cape-gnss-models-20261231.zip">Saved model products</a> · <a href="https://earthquake.usgs.gov/monitoring/gps/Pacific_Northwest_ITRF2014/offsets">USGS GNSS model steps</a> · <a href="https://pubs.usgs.gov/publication/70192458">USGS time-series method</a></p><details class="aux"><summary>Supporting figures and notes · 2</summary><div class="details-body"><p>P and SH training NRMSE remain high (0.949 and 0.908); the better GNSS fit should be considered together with the waveforms. InSAR is not an inversion input for this result.</p><figure><img alt="GNSS and waveform fits" loading="lazy" src="figures/cape_joint_fits.png"/><figcaption>Waveform scores use all positive-weight training records; GNSS scores use identical reporting weights. The 12 holdout sites were inspected before this comparison.</figcaption></figure><figure><img alt="Representative waveform fits" loading="lazy" src="figures/cape_joint_waveforms.png"/><figcaption>One training record per phase at the median far-field control NRMSE. No new time shift or gain is applied.</figcaption></figure></div></details><details><summary>Data selection and sensitivity</summary><div class="details-body"><p>USGS ITRF2014 long-time-series model steps are used as observations, with relative weights from their component formal uncertainties. Thirty-six stations have usable daily solutions around the event; 12 spatially blocked stations were excluded from inversion for a conditional, non-blind prediction check. Two additional sites lack sufficient near-event daily coverage and are omitted from the main fit. A 38-site sensitivity retaining those sites gives a 0.201 cm RMS on the same 12 holdouts. GNSS frame and temporal-model choices are not represented by the formal errors.</p><p>The 36-station run preserves the control geometry, remote records, filters, windows, optimizer and seed. Independently recomputed static predictions match the solver output; the saved-product JSON records model hashes and each station. The displayed t95 is a scalar-moment quantile, not an independently measured rupture stop.</p></div></details>
 </div>
 </section>
 </div>
