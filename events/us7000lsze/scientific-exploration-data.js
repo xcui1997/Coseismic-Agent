@@ -240,28 +240,28 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "断层几何"
       },
       "title": {
-        "en": "Why does our far-field mechanism miss the oblique slip seen by InSAR?",
-        "zh": "为什么我们的远场机制没有给出 InSAR 观测到的斜滑？"
+        "en": "How well can the far-field data resolve oblique fault motion?",
+        "zh": "远场资料对断层斜向运动的分辨能力如何？"
       },
       "background": {
         "en": "The boundary fault north of the Kepingtage belt was known as a north-dipping thrust [[allen1999]] in a zone of active convergence [[zubovich2010]].",
         "zh": "震前已知柯坪塔格带北侧的边界断裂为向北倾的逆冲断裂 [[allen1999]]，所在区域正在汇聚 [[zubovich2010]]。"
       },
       "finding": {
-        "en": "Our result disagrees with the geodetic fault. We find almost pure thrust on a south-dipping plane (90/71/98). Published faults strike about 222–241°, dip 45–67° (mostly described as northwest) and also slip left-laterally; they are 25–49° from our closest plane. Our tensor is unstable (40°) at a shallow centroid of 6 km, and the plane is not resolved.",
-        "zh": "我们的结果与大地测量断层不一致。我们得到向南倾断层面上的近纯逆冲（90/71/98）。已发表断层走向约 222–241°，倾角 45–67°（多数描述为向北西倾），并有左旋分量，与我们最接近的节面相差 25–49°。我们的矩张量在 6 km 浅质心处不稳定（40°），节面也未分辨。"
+        "en": "The selected plane is 90°/71°/98°; the tensor has 40° quadrant instability and a 6 km point-source centroid. The three-seed plane comparison is unresolved.",
+        "zh": "所选节面为 90°/71°/98°；矩张量象限稳定性为 40°，点源矩心深 6 km。三种子比较未能分辨节面。"
       },
       "approach": {
-        "en": "Repeat the far-field inversion with the centroid fixed at 10–16 km and on a geodetic plane. This is a test outside model A.",
-        "zh": "把质心固定在 10–16 km，并采用大地测量断层面，重复远场反演。这是 A 模型之外的检验。"
+        "en": "Repeat the mechanism search across centroid depths and test both fault planes against seismic data; compare predicted surface deformation where observations are available.",
+        "zh": "在不同矩心深度重复机制搜索，用地震数据检验两个节面，并在观测可用时比较预测地表形变。"
       },
       "hypotheses": {
-        "en": "H1: the shallow centroid makes the tensor unstable and hides the strike-slip part. H2: a second fault with a different mechanism changes the total tensor.",
-        "zh": "H1：过浅的质心使矩张量不稳定，掩盖了走滑分量。H2：另一条机制不同的断层改变了总矩张量。"
+        "en": "H1: the recovered mechanism depends strongly on source depth or station coverage. H2: a more complex source is required by the data.",
+        "zh": "H1：求得的震源机制明显依赖震源深度或台站覆盖。H2：数据要求更复杂的震源。"
       },
       "test": {
-        "en": "H1 predicts that a deeper centroid turns the mechanism toward the geodetic one without a worse fit. H2 predicts a remaining misfit that only a second source removes. Not yet run.",
-        "zh": "H1 预测加深质心后机制转向大地测量结果且拟合不变差。H2 预测仍有残差，只有加入第二个震源才能消除。尚未进行。"
+        "en": "Compare depth and station-subset stability, held-out waveform fits and surface-deformation predictions; test additional source complexity only where supported. Tests are planned.",
+        "zh": "比较不同深度与台站子集下的稳定性、留出波形拟合和地表形变预测；仅在数据支持时检验更复杂的震源。检验计划中。"
       },
       "preSources": [
         "allen1999",
@@ -308,8 +308,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "破裂过程"
       },
       "title": {
-        "en": "Did the two rupture branches start at different times?",
-        "zh": "两个破裂分支是否先后启动？"
+        "en": "Did rupture develop differently on the two sides of the epicentre?",
+        "zh": "震中两侧的破裂演化是否不同？"
       },
       "background": {
         "en": "Earthquakes on this boundary were known at mid-crustal depths [[allen1999]]. How large ruptures grow on the Maidan fault was already a research topic [[wu2020]].",
@@ -324,12 +324,12 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "比较 0.5–1 Hz 与 1 Hz 以上两个频带的区域 S 波反投影，并用相同台站的合成破裂作对照。"
       },
       "hypotheses": {
-        "en": "H1: the west-southwest branch started about 6 s after the east-northeast branch. H2: both started together, and frequency-dependent imaging makes them look different.",
-        "zh": "H1：西南西分支比东北东分支晚约 6 秒启动。H2：两者同时启动，差异来自随频率变化的成像。"
+        "en": "H1: the two sides begin or evolve at different times. H2: frequency-dependent imaging can produce an apparent difference for a more symmetric source.",
+        "zh": "H1：两侧破裂开始或演化时间不同。H2：对于更对称的震源，频率相关成像也可能产生表观差异。"
       },
       "test": {
-        "en": "A synthetic rupture with equal starts should show no delay. A delay that remains in both bands and in near-field records supports H1. Not yet run.",
-        "zh": "同时启动的合成破裂不应出现延迟。若两个频带与近场记录中均有延迟，则支持 H1。尚未进行。"
+        "en": "Use matched-station synthetic recovery tests and compare frequency bands and suitable near-field records for persistent differences. Tests are planned.",
+        "zh": "以相同台站开展合成恢复检验，并比较不同频段与适用近场记录中的稳定差异。检验计划中。"
       },
       "preSources": [
         "allen1999",

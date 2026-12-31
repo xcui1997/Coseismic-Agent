@@ -149,8 +149,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "滑动与持续时间"
       },
       "title": {
-        "en": "Why is our slip a third of the published values and our duration longer?",
-        "zh": "为什么本分析的滑动只有发表值的约三分之一，而持续时间更长？"
+        "en": "How robust are the slip concentration and source duration?",
+        "zh": "滑动集中程度和震源持续时间有多稳健？"
       },
       "background": {
         "en": "The 1962 earthquakes at Acapulco had source areas small enough to be mapped from the tide gauge with about 5 km uncertainty [[ortiz2000]]. A compact source would also be expected here.",
@@ -165,12 +165,12 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "在缓倾节面上检验起始时间约束与不同平滑，并比较所得矩率过程。"
       },
       "hypotheses": {
-        "en": "H1: the source is compact and short, and our late moment is unmodelled wave propagation. H2: a weak late part exists that near-field models do not include.",
-        "zh": "H1：震源紧凑且短，晚期矩来自未模拟的波传播效应。H2：确有较弱的晚期破裂，而近场模型未包含。"
+        "en": "H1: the rupture is compact and the late moment reflects propagation or modelling effects. H2: weak late release is required by the observations.",
+        "zh": "H1：破裂较集中，晚期矩反映传播或建模影响。H2：观测要求存在较弱的晚期释放。"
       },
       "test": {
-        "en": "H1 predicts that an 18 s model on the gentle plane fits as well and has more than 2 m of slip; H2 predicts a worse fit at many azimuths. Not yet run.",
-        "zh": "H1 预测缓倾节面上 18 秒模型拟合同样好且滑动超过 2 m；H2 预测多个方位拟合变差。尚未进行。"
+        "en": "Compare repeat-seed fits and moment-rate histories across geometry, onset constraints and smoothing, including held-out waveforms where available. Tests are planned.",
+        "zh": "比较不同几何、起始时间约束和平滑设置下的重复种子拟合与矩率过程，并在可用时检验留出波形。检验计划中。"
       },
       "preSources": [
         "ortiz2000",
@@ -190,8 +190,8 @@ window.SCIENTIFIC_EXPLORATION = {
             "zh": "近场数据给出 10–20 km 深处两个滑动块体，最大滑动 2.3 m，持续约 18 秒。"
           },
           "learning": {
-            "en": "Use the 18 s limit as a hypothesis to test, not as an input.",
-            "zh": "把 18 秒上限作为待检验的假设，而非输入。"
+            "en": "Compare the source-time histories using a common end criterion, and test whether the shallow plane changes the inferred slip.",
+            "zh": "使用相同结束判据比较源时间过程，并检验浅倾节面是否改变滑动结果。"
           }
         },
         {
@@ -201,8 +201,8 @@ window.SCIENTIFIC_EXPLORATION = {
             "zh": "仅用远震 P 与 SH 波得到 2.67 m 与约 24 秒。"
           },
           "learning": {
-            "en": "The low slip is therefore not a limit of teleseismic data as such; plane and smoothing need testing.",
-            "zh": "因此滑动偏低并非远震数据本身的限制；应检验节面与平滑。"
+            "en": "A second teleseismic model supports testing the effect of geometry, depth and smoothing on the inferred slip.",
+            "zh": "另一远震模型提示应检验几何、深度和平滑对滑动结果的影响。"
           }
         }
       ]
@@ -214,28 +214,28 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "破裂速度与方向"
       },
       "title": {
-        "en": "Was the rupture fast and directed down-dip to the north-east?",
-        "zh": "破裂是否快速，并向东北下倾方向传播？"
+        "en": "Can the available data resolve rupture speed and direction?",
+        "zh": "现有资料能否分辨破裂速度和方向？"
       },
       "background": {
         "en": "Rupture along dip changes P and the depth phases in opposite ways, but the method can fail for very shallow events [[he2017]].",
         "zh": "沿倾向破裂对 P 波与深度震相的影响相反，但对极浅地震该方法可能失效 [[he2017]]。"
       },
       "finding": {
-        "en": "Speed caps of 4 km/s and more fit worse than our best cap by more than the seed noise (0.5 %); lower caps fit equally well. This differs from the published preference for about 4 km/s, but a cap is not a measured speed. No back-projection frame is usable, so direction is untested.",
-        "zh": "4 km/s 及以上的速度上限比最佳上限拟合更差，差异超过种子噪声（0.5%）；较低上限拟合相当。这与发表研究偏好约 4 km/s 不同，但上限不是实测速度。没有可用的反投影帧，因此方向未检验。"
+        "en": "On the selected steep plane, speed caps of 4 km/s and above have worse objective values than the best tested cap by more than the 0.5% seed noise; lower caps fit similarly. The caps do not directly measure rupture speed.",
+        "zh": "在所选陡倾面上，4 km/s 及以上速度上限的目标函数比最佳测试上限更差，差异超过 0.5% 种子噪声；较低上限拟合相近。上限并不直接测量破裂速度。"
       },
       "approach": {
         "en": "Repeat the cap scan on the gentle plane, then measure P-wave pulse widths against azimuth.",
         "zh": "在缓倾节面上重做速度上限扫描，再测量 P 波脉冲宽度随方位的变化。"
       },
       "hypotheses": {
-        "en": "H1: fast rupture to the north-east. H2: slow or bilateral rupture. H3: the cap preference depends on the assumed plane.",
-        "zh": "H1：向东北快速破裂。H2：慢速或双侧破裂。H3：对上限的偏好取决于所设节面。"
+        "en": "H1: the rupture is fast and directional. H2: rupture is slower or bilateral. H3: the preferred cap changes with fault geometry.",
+        "zh": "H1：破裂快速并具有方向性。H2：破裂较慢或为双侧。H3：偏好的速度上限随断层几何变化。"
       },
       "test": {
-        "en": "H1 predicts short pulses to the north-east and long ones to the south-west; H2 predicts little change. H3 predicts that the preferred cap changes with the plane. Not yet run.",
-        "zh": "H1 预测东北方位脉冲短、西南方位脉冲长；H2 预测变化很小；H3 预测偏好的上限随节面改变。尚未进行。"
+        "en": "Compare cap scans on both planes and azimuthal pulse-width predictions, with synthetic recovery tests. Tests are planned.",
+        "zh": "比较两节面的速度上限扫描、方位相关脉冲宽度预测与合成恢复检验。检验计划中。"
       },
       "preSources": [
         "he2017"
