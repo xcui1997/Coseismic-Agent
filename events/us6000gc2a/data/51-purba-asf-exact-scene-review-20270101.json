@@ -1,0 +1,40 @@
+{
+  "event": "us6000gc2a",
+  "event_origin_utc": "2021-12-14T03:20:23.809Z",
+  "date": "2027-01-01",
+  "paper": {
+    "id": "purba2024",
+    "doi": "10.15243/jdmlm.2024.121.6819",
+    "url": "https://pdfs.semanticscholar.org/2a1f/f5a50551abcc05db56eb9915685fbaa867f4.pdf",
+    "access": "Full text Table 1 and two immediately following scene IDs, p. 6822",
+    "reported_orbit": "ascending for both scenes"
+  },
+  "metadata": {
+    "source": "Alaska Satellite Facility Search API exact granule_list, processingLevel=SLC",
+    "base_url": "https://api.daac.asf.alaska.edu/services/search/param",
+    "records": [
+      {
+        "sceneName": "S1A_IW_SLC__1SDV_20211202T212817_20211202T212845_040835_04D91C_FF76",
+        "startTime": "2021-12-02T21:28:17Z",
+        "stopTime": "2021-12-02T21:28:45Z",
+        "flightDirection": "DESCENDING",
+        "pathNumber": 163,
+        "processingLevel": "SLC"
+      },
+      {
+        "sceneName": "S1A_IW_SLC__1SDV_20211214T212817_20211214T212845_041010_04DF26_7F82",
+        "startTime": "2021-12-14T21:28:17Z",
+        "stopTime": "2021-12-14T21:28:45Z",
+        "flightDirection": "DESCENDING",
+        "pathNumber": 163,
+        "processingLevel": "SLC"
+      }
+    ]
+  },
+  "interpretation": [
+    "Exact scene identifiers in the paper return descending path 163 in ASF, a direct conflict with its Table 1 orbit labels.",
+    "The post-event acquisition starts at 21:28:17 UTC, after the 03:20:23.809 UTC mainshock. This independently checks scene timing, not whether any particular processing output was generated from them.",
+    "One LOS measures a combination of horizontal and vertical displacements; the paper labels cannot be used alone to recover vertical displacement.",
+    "The numerical processed raster, reference and uncertainties were not independently obtained here."
+  ]
+}

@@ -71,8 +71,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2024-10-01",
       "url": "https://doi.org/10.15243/jdmlm.2024.121.6819",
       "summary": {
-        "en": "Full text, Table 1 and pp. 6823–6825: the authors interpret a 2–14 December Sentinel-1A pair as land uplift and subsidence. A single viewing geometry does not independently determine vertical displacement; scene IDs and orbit direction require confirmation.",
-        "zh": "全文表 1 及第 6823–6825 页：作者将 12 月 2–14 日 Sentinel-1A 影像对解释为地表抬升和沉降；单一观测方向不能独立确定垂直位移，景号和轨道方向仍需核实。"
+        "en": "Original Table 1 lists two Sentinel-1A scenes as ascending; ASF metadata for those exact scene IDs says descending (path 163). The pair spans the earthquake; a single LOS cannot independently resolve vertical motion.",
+        "zh": "原文表 1 将两景 Sentinel-1A 标为升轨；ASF 对同一完整景号的元数据标为降轨（轨道 163）。影像对跨越主震，单一视线向不能独立确定垂直运动。"
       }
     },
     {
