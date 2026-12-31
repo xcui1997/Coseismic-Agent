@@ -42,11 +42,11 @@ window.SCIENTIFIC_EXPLORATION = {
       "title": "Investigation of the Mw 7.3 earthquake in Tonga Islands, Pacific Ocean, 11 November 2022",
       "authors": "A. Pırtı, M. A. Yücel and R. Gürsel Hoşbaş",
       "journal": "Baltica, 59–65",
-      "date": "2024",
+      "date": "2024-05-30",
       "url": "https://doi.org/10.5200/baltica.2024.1.6",
       "summary": {
-        "en": "Abstract read. Reverse faulting in the outer rise about 75 km east of the Tonga Trench; a model of about 50 × 35 km assumes a west-dipping plane.",
-        "zh": "已读摘要。汤加海沟以东约 75 km 外缘隆起的逆断；约 50 × 35 km 的模型假定断面西倾。"
+        "en": "Full paper: same event and one TONG GNSS station. Event time is internally inconsistent by 12 hours; the 50 × 35 km model assumes west dip and its independent provenance is unclear.",
+        "zh": "全文：同一事件与一个 TONG GNSS 台站。文中事件时间前后相差 12 小时；50 × 35 km 模型假设西倾，其是否为独立结果不明。"
       }
     },
     {
@@ -91,8 +91,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "H1（弯曲）：中性深度以下为挤压，以上为拉张。H2（耦合）：挤压也延伸到浅部。H3：旧断层在局部应力下滑动。"
       },
       "test": {
-        "en": "H1 predicts normal mechanisms above and reverse ones below one depth; H2 reverse mechanisms at all depths, becoming more frequent with time; H3 no depth pattern. Not yet run.",
-        "zh": "H1 预测某一深度以上为正断、以下为逆断；H2 预测各深度均为逆断，且随时间增多；H3 预测无深度规律。尚未进行。"
+        "en": "Estimate focal mechanisms versus depth, with catalog completeness and uncertainty, and compare bending and coupling stress models; neither mechanism alone uniquely diagnoses coupling.",
+        "zh": "估计随深度变化的机制并考虑目录完整性及不确定度，再比较弯曲与耦合应力模型；单个机制不能唯一确定耦合。"
       },
       "preSources": [
         "christensen1988",
@@ -110,8 +110,8 @@ window.SCIENTIFIC_EXPLORATION = {
             "zh": "描述太平洋板块外缘隆起的逆断；模型尺寸以断面西倾为前提。"
           },
           "learning": {
-            "en": "The dip direction is an assumption there and unresolved here, so the published size cannot confirm our plane.",
-            "zh": "倾向在该文中是假定，在我们这里也未分辨，因此发表的尺寸不能证实我们的节面。"
+            "en": "The model assumes west dip and its independent provenance is unclear; its reported dimensions do not resolve our fault plane.",
+            "zh": "该模型假设西倾且是否独立不明；其尺度不能确定本分析的断层面。"
           }
         }
       ]
