@@ -131,8 +131,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "2012 年的两个震源相隔约 20 秒，震级相近，为 Mw 7.1 与 7.2 [[harada2013]]。"
       },
       "finding": {
-        "en": "The selected A model has Tmain 18.3 s and t95 50.0 s. An 18.3 s subfault-onset cap yields t95 18.2 s and data-misfit change +0.11% relative to the three-seed A-grid control mean. The non-double-couple fraction is 3.5%; a second source has not been tested.",
-        "zh": "所选 A 模型的 Tmain 为 18.3 秒、t95 为 50.0 秒。18.3 秒子断层起始时间上限得到 t95 18.2 秒，相对三种子 A 网格对照均值的数据误差变化 +0.11%。非双力偶比例为 3.5%；第二震源尚未检验。"
+        "en": "The selected A model has Tmain 18.3 s and t95 50.0 s. An 18.3 s subfault-onset cap yields t95 18.2 s and data-misfit change +0.11% relative to the three-seed A-grid control mean. The deviatoric 2|ε| is 3.5%; a second source has not been tested.",
+        "zh": "所选 A 模型的 Tmain 为 18.3 秒、t95 为 50.0 秒。18.3 秒子断层起始时间上限得到 t95 18.2 秒，相对三种子 A 网格对照均值的数据误差变化 +0.11%。偏张量 2|ε|为 3.5%；第二震源尚未检验。"
       },
       "approach": {
         "en": "Fit two point sources with free depth, delay and mechanism, and compare with one source over resampled stations.",
