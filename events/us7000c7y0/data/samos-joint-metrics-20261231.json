@@ -17,19 +17,6 @@
         "exact_CDF_mass_fraction": 1.0000000000000004,
         "latest_model_support_s": 57.84144383016459,
         "definition": "Analytically integrated asymmetric-cosine rise/fall convolved with continuous uniform[0,max(dx,dy)/vrupt] subfault display box; fractional t_rup retained. This is saved-model STF reconstruction, not a BP radiation duration or a new inversion."
-      },
-      "summary": {
-        "averaged misfit error": 0.1599682043474569,
-        "moment error": 1.46891716e-05,
-        "slip smoothness penalization": 3.73604226,
-        "time smoothness penalization": 0.174676612,
-        "objective function value": 0.179195642,
-        "total moment of the inversion": 4.01044686e+26,
-        "moment error coefficient": 0.4604767,
-        "slip smoothness penalization coefficient": 0.00170028454,
-        "time smoothness penalization coefficient": 0.0736695677,
-        "Amount of variables:": 2100.0,
-        "Amount of data values:": 5216.0
       }
     },
     "b1_selected_edge1_s13": {
@@ -45,19 +32,6 @@
         "exact_CDF_mass_fraction": 1.0000000000000009,
         "latest_model_support_s": 52.978963830164595,
         "definition": "Analytically integrated asymmetric-cosine rise/fall convolved with continuous uniform[0,max(dx,dy)/vrupt] subfault display box; fractional t_rup retained. This is saved-model STF reconstruction, not a BP radiation duration or a new inversion."
-      },
-      "summary": {
-        "averaged misfit error": 0.16012412233755133,
-        "moment error": 3.58575417e-05,
-        "slip smoothness penalization": 3.51208973,
-        "time smoothness penalization": 0.162495404,
-        "objective function value": 0.178683579,
-        "total moment of the inversion": 4.00420227e+26,
-        "moment error coefficient": 0.4673026,
-        "slip smoothness penalization coefficient": 0.00167834002,
-        "time smoothness penalization coefficient": 0.0778373927,
-        "Amount of variables:": 2100.0,
-        "Amount of data values:": 5216.0
       }
     },
     "joint_train6": {
@@ -74,21 +48,6 @@
         "latest_model_support_s": 57.88037683016459,
         "definition": "Analytically integrated asymmetric-cosine rise/fall convolved with continuous uniform[0,max(dx,dy)/vrupt] subfault display box; fractional t_rup retained. This is saved-model STF reconstruction, not a BP radiation duration or a new inversion."
       },
-      "summary": {
-        "averaged misfit error": 0.16626407409177743,
-        "moment error": 0.000126093029,
-        "slip smoothness penalization": 5.2146883,
-        "time smoothness penalization": 0.179549694,
-        "static data penalization": 0.061698135,
-        "objective function value": 0.18841593,
-        "total moment of the inversion": 4.07819216e+26,
-        "moment error coefficient": 0.4604767,
-        "slip smoothness penalization coefficient": 0.00170028454,
-        "time smoothness penalization coefficient": 0.0736695677,
-        "static data penalization coefficient": 0.0,
-        "Amount of variables:": 2100.0,
-        "Amount of data values:": 5216.0
-      },
       "native_static_closure_max_cm": 3.816066458384171e-07
     },
     "joint_train7": {
@@ -104,21 +63,6 @@
         "exact_CDF_mass_fraction": 1.0000000000000004,
         "latest_model_support_s": 60.983410830164594,
         "definition": "Analytically integrated asymmetric-cosine rise/fall convolved with continuous uniform[0,max(dx,dy)/vrupt] subfault display box; fractional t_rup retained. This is saved-model STF reconstruction, not a BP radiation duration or a new inversion."
-      },
-      "summary": {
-        "averaged misfit error": 0.18000534916541608,
-        "moment error": 0.000198800422,
-        "slip smoothness penalization": 8.09282494,
-        "time smoothness penalization": 0.16554381,
-        "static data penalization": 0.0401088558,
-        "objective function value": 0.206052542,
-        "total moment of the inversion": 4.08334729e+26,
-        "moment error coefficient": 0.4604767,
-        "slip smoothness penalization coefficient": 0.00170028454,
-        "time smoothness penalization coefficient": 0.0736695677,
-        "static data penalization coefficient": 0.0,
-        "Amount of variables:": 2100.0,
-        "Amount of data values:": 5216.0
       },
       "native_static_closure_max_cm": 3.594395172612508e-07
     }
@@ -924,5 +868,6 @@
     "C_control_solution_sha256": "34c8cdbd0c800b6fee400886dab65743674fc166459df89327c1a9999a2252bd",
     "B1_selected_solution_sha256": "1f64a1f84c1c2d3bd175fdb1f05ba63c9a79f4507c274d7f76b6ccbc5e122252",
     "geometry_sha256": "4e5e081421e15bfe730daad98f00e9f6e0783653fba0417accabc75a42904cc4"
-  }
+  },
+  "objective_note": "Native final modelling_summary resets the static-data coefficient while printing; its printed objective is not the complete joint inversion objective. These final summaries are omitted. GNSS and waveform fit metrics are computed from saved predictions and observations; static data did enter the joint solver during annealing."
 }
