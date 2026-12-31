@@ -19,8 +19,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2021-03-26",
       "url": "https://doi.org/10.1126/sciadv.abf7590",
       "summary": {
-        "en": "Abstract read. The Mw 7.8 thrust earthquake of July 2020 was followed in October by an Mw 7.6 strike-slip earthquake in the Shumagin Gap. Stress modelling favours the strike-slip event if coupling in the gap is low.",
-        "zh": "已读摘要。2020 年 7 月 Mw 7.8 逆冲地震之后，10 月在舒马金空区发生 Mw 7.6 走滑地震。应力模拟表明，空区耦合低时有利于该走滑地震发生。"
+        "en": "Original pp. 1, 3 and 7: the 2020 stress model depends on receiver-fault dip and modeled postseismic slip; it is not a trigger calculation for the 2023 event.",
+        "zh": "原刊第 1、3、7 页：2020 年应力模型依赖接收断层倾角与建模的震后滑移，并非 2023 年事件的触发计算。"
       }
     },
     {
@@ -45,8 +45,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2022-01-18",
       "url": "https://doi.org/10.1029/2021gl096974",
       "summary": {
-        "en": "Abstract read. In the weakly coupled Shumagin Gap the megathrust near and below the Moho is a 3–5 km thick reflection band. Its heterogeneity could account for repeated M 7 events and the patchy 2020 rupture.",
-        "zh": "已读摘要。在弱耦合的舒马金空区，莫霍面附近及以下的巨型逆冲断层表现为 3–5 km 厚的反射带，其非均匀性可解释多次 M 7 级地震与 2020 年的斑块状破裂。"
+        "en": "Original sections 3–6: 2011 wide-angle and reflection profiles image a 3–5 km reflection band, interpreted as structural heterogeneity with a possible fluid contribution.",
+        "zh": "原文第 3–6 节：2011 年广角与反射剖面成像 3–5 km 厚反射带，解释为结构非均匀性并可能有流体贡献。"
       }
     },
     {
@@ -71,8 +71,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2025-09-17",
       "url": "https://doi.org/10.1029/2025gl115790",
       "summary": {
-        "en": "Abstract read. Local tomography infers regions of high pore-fluid pressure along the plate interface that bound the 2020, 2021 and 2023 rupture zones.",
-        "zh": "已读摘要。地方震层析成像推断板块界面上存在高孔隙流体压力区，它们围限了 2020、2021 与 2023 年的破裂区。"
+        "en": "Original sections 2–3 and Fig. 4: velocity anomalies support an elevated pore-pressure interpretation. The paper uses the USGS 2024 model for the 2023 rupture extent.",
+        "zh": "原文第 2–3 节及图 4：速度异常支持高孔隙压力的解释；论文使用 USGS 2024 产品表示 2023 年破裂范围。"
       }
     },
     {
@@ -105,8 +105,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "2020 年的两次地震使用了两类断层：倾角 26° 的巨型逆冲断层段，以及板片内垂直海沟的断层 [[jiang2022]]。"
       },
       "finding": {
-        "en": "Our lower-misfit plane is steep (strike 57°, dip 71°). It is 3.9 % better than the plane dipping about 20°. The seed noise is 2.7 %, and by our rule this is not resolved. The slip depth of 26 km allows either fault.",
-        "zh": "我们拟合较好的是陡面（走向 57°、倾角 71°），比倾角约 20° 的面好 3.9%；种子噪声为 2.7%，按我们的规则属于未分辨。26 km 的滑动深度对两种断层都成立。"
+        "en": "The far-field comparison favors the steep plane (57°/71°) by 3.9%, within the 2.7% seed-noise decision rule. Eight-station GNSS joint inversion on NP1 changes weighted RMS from 4.97 to 4.88 mm; NP2 has a 5.09 mm forward RMS from its saved far-field model, without a joint inversion.",
+        "zh": "远场比较偏好陡面（57°/71°）3.9%，按 2.7% 种子噪声的判定规则尚未分辨。NP1 的 8 站 GNSS 联合反演加权 RMS 为 4.97 → 4.88 mm；NP2 已存远场模型的正演 RMS 为 5.09 mm，尚未对该面联合反演。"
       },
       "approach": {
         "en": "Compare aftershock depths, GNSS offsets and tsunami records with both planes.",
@@ -117,8 +117,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "H1：滑动发生在缓倾界面上。H2：滑动发生在板片内或上覆板块内的陡断层上。"
       },
       "test": {
-        "en": "H1 predicts aftershocks along a dip near 20–26°; H2 predicts a steep band and a narrower uplift. Three seeds per plane were run; the other data are not yet used.",
-        "zh": "H1 预测余震沿约 20–26° 的倾角分布；H2 预测陡倾条带与更窄的隆升。每个面已算三个种子；其他数据尚未使用。"
+        "en": "Compare relocated aftershocks with both planes and local slab geometry, and evaluate suitable tsunami records. NP1 and NP2 use different saved grids and slip models, so the existing GNSS RMS difference is not an isolated dip test.",
+        "zh": "将重定位余震与两个面及局部板片几何比较，并评估适用的海啸记录。NP1 和 NP2 的已存网格与滑动模型不同，现有 GNSS RMS 差异不是单独的倾角检验。"
       },
       "preSources": [
         "jiang2022",
@@ -169,8 +169,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "H1：滑动止于界面高流体压力区。H2：滑动因其他原因停止，或不在界面上。"
       },
       "test": {
-        "en": "H1 predicts slip edges next to the imaged high-pressure regions on several sides; H2 predicts no match beyond chance. Not yet run.",
-        "zh": "H1 预测滑动边缘在多个方向上与成像的高压区相邻；H2 预测吻合不超过随机水平。尚未进行。"
+        "en": "Compare slip edges with velocity anomalies interpreted as elevated pore pressure, including spatial resolution, slab geometry and uncertainty. Not yet run.",
+        "zh": "将滑动边界与解释为高孔隙压力的速度异常比较，并考虑空间分辨率、板片几何及不确定度。尚未运行。"
       },
       "preSources": [
         "shillington2022",
@@ -183,8 +183,8 @@ window.SCIENTIFIC_EXPLORATION = {
         {
           "sourceId": "moser2025",
           "finding": {
-            "en": "Inferred high-fluid-pressure regions bound the 2023 rupture zone.",
-            "zh": "推断的高流体压力区围限了 2023 年破裂区。"
+            "en": "Velocity anomalies interpreted as high pore pressure lie near edges of the 2023 rupture extent; the plotted 2023 model is from USGS.",
+            "zh": "解释为高孔隙压力的速度异常靠近 2023 年破裂范围边界；图中的 2023 年模型来自 USGS。"
           },
           "learning": {
             "en": "The rupture zone must first be located on the correct fault before the match can be tested.",
