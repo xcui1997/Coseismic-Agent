@@ -1,0 +1,37 @@
+{
+  "event_id": "us7000t1bu",
+  "status": "Data screening only; no near-field joint inversion was run.",
+  "target": {"origin_utc": "2026-07-17T14:48:39.881Z", "magnitude_mw": 7.3, "usgs_epicentre_deg": [14.571, -92.9624]},
+  "nearby_event": {
+    "event_id": "us7000t1cc", "origin_utc": "2026-07-17T15:20:06.584Z", "magnitude_mw": 6.4,
+    "epicentre_deg": [14.203, -93.1389], "separation_km_approx": 45,
+    "source": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-07-17T14%3A48%3A39&endtime=2026-07-19&latitude=14.571&longitude=-92.9624&maxradiuskm=300&minmagnitude=5.8&orderby=time-asc",
+    "note": "Measurements spanning both may contain contributions from each earthquake."
+  },
+  "stations": [
+    {
+      "station": "MTP1", "latitude_deg": 14.7914, "longitude_deg": -92.3680, "distance_km_approx": 68,
+      "source": "https://geodesy.unr.edu/NGLStationPages/stations/MTP1.sta",
+      "coverage": "NGL IGS20 daily positions contain no records July 9–25, and the NGL 2026 five-minute archive does not include event day 198. Absence in NGL is not proof of absence at the operator.",
+      "provider": "FAA, per NGL RINEX attribution"
+    },
+    {
+      "station": "CN25", "latitude_deg": 16.2320, "longitude_deg": -92.1352, "distance_km_approx": 205,
+      "source": "https://geodesy.unr.edu/NGLStationPages/stations/CN25.sta",
+      "original_network": "https://www.unavco.org/data/gps-gnss/data-operations/sets.html?filter=314",
+      "original_station_doi": "10.7283/T57W69G7",
+      "coverage": "NGL daily solutions include July 9–25; the five-minute archive includes event day 198 and samples between the mainshock and Mw 6.4. A robust isolated-event offset has not been established.",
+      "time_scale_and_uncertainty": "https://geodesy.unr.edu/gps_timeseries/readmes/README_kenv.txt",
+      "access": "EarthScope lists original CN25 data public; cite both original data provider and NGL processing."
+    },
+    {
+      "station": "ICHS", "latitude_deg": 16.7706, "longitude_deg": -93.1931, "distance_km_approx": 246,
+      "source": "https://geodesy.unr.edu/NGLStationPages/stations/ICHS.sta",
+      "coverage": "NGL daily data in the checked window end July 18; original high-rate event-window coverage and terms have not been verified.",
+      "provider": "INEGI, per NGL RINEX attribution"
+    }
+  ],
+  "insar": "Targeted search found no event-matched processed LOS raster with documented acquisition dates, geometry, errors, reference and reuse terms; this is not a claim that none exists.",
+  "tsunami": {"source": "https://nctr.pmel.noaa.gov/mexico20260717/", "note": "NOAA DART and tide-gauge products are tsunami observations, not GNSS or an InSAR raster."},
+  "needed": "Near-source event-window GNSS or LOS observations and uncertainties; account for the later earthquake where windows overlap."
+}
