@@ -1,0 +1,4535 @@
+{
+  "JOINT_RESULTS": {
+    "event": "us7000dl6y",
+    "source": "NGL IGS20 daily positions, original stations GSI",
+    "window": "2021-03-21..27 minus 2021-03-13..19 arithmetic means, event day excluded; physical motion can include early postseismic/other events",
+    "reference": "J154 Iwasaki: subtract its observation difference and its full subfault GF from each other station; shared reference induces correlated uncertainty not modeled by the equal component weights",
+    "weights_UNE": [
+      0,
+      1,
+      1
+    ],
+    "holdout_sites": [
+      "G184",
+      "J163",
+      "J198",
+      "J940"
+    ],
+    "holdout_rule": "geographic extrema N/S/E/W frozen before this study read the 2021 daily offsets; prior external viewing unknown; 11 train, 4 held out",
+    "models": {
+      "NP1_ctrl": {
+        "run_source": "NP1_ctrl",
+        "solution_sha256": "206eab1f5d869a52f1c7e6b103471a90b19bec3df13d04e5cb1677d9ca1a9ff5",
+        "strike": 23.091024748510165,
+        "dip": 71.05504949417904,
+        "Mw": 7.079606088801139,
+        "peak_slip_m": 1.50159302,
+        "peak_slip_depth_km": 49.912907,
+        "stf": {
+          "scalar_M0_Nm": 5.2409393412999995e+19,
+          "t05_s": 5.025342824153686,
+          "t50_s": 8.31587105244399,
+          "t95_s": 12.648499699501928,
+          "t95_minus_t05_s": 7.623156875348242,
+          "exact_CDF_mass_fraction": 0.9999999999999996,
+          "latest_model_support_s": 44.03258186983272,
+          "definition": "Analytically integrated asymmetric-cosine rise/fall convolved with continuous uniform[0,max(dx,dy)/vrupt] subfault display box; fractional t_rup retained. This is saved-model STF reconstruction, not a BP radiation duration or a new inversion."
+        },
+        "reference_rotation_prediction_max_abs_horizontal_mm": 0.018132205677436897,
+        "geodetic": {
+          "all15": {
+            "n_stations": 15,
+            "horizontal_component_RMS_mm": 3.5237955328867483
+          },
+          "train11": {
+            "n_stations": 11,
+            "horizontal_component_RMS_mm": 4.08970534088804
+          },
+          "held4_predefined": {
+            "n_stations": 4,
+            "horizontal_component_RMS_mm": 0.7540618071019254
+          }
+        },
+        "waveforms": {
+          "P": {
+            "records": 47,
+            "pooled_nrmse": 0.567313547556676
+          },
+          "SH": {
+            "records": 31,
+            "pooled_nrmse": 0.7769322375140156
+          },
+          "Rayleigh": {
+            "records": 43,
+            "pooled_nrmse": 0.36880862884988536
+          },
+          "Love": {
+            "records": 26,
+            "pooled_nrmse": 0.7757148394194606
+          }
+        }
+      },
+      "NP1_C11": {
+        "run_source": "NP1_C11",
+        "solution_sha256": "e6315f2216825cc476bb4319a545adb50bc306901d14febb4da4ccdcd018317d",
+        "strike": 23.091024748510165,
+        "dip": 71.05504949417904,
+        "Mw": 7.07684259644739,
+        "peak_slip_m": 1.72886932,
+        "peak_slip_depth_km": 49.912907,
+        "stf": {
+          "scalar_M0_Nm": 5.19115378348e+19,
+          "t05_s": 5.148280726466053,
+          "t50_s": 8.382204826960317,
+          "t95_s": 34.34464064430318,
+          "t95_minus_t05_s": 29.19635991783713,
+          "exact_CDF_mass_fraction": 0.9999999999999996,
+          "latest_model_support_s": 45.95489486983272,
+          "definition": "Analytically integrated asymmetric-cosine rise/fall convolved with continuous uniform[0,max(dx,dy)/vrupt] subfault display box; fractional t_rup retained. This is saved-model STF reconstruction, not a BP radiation duration or a new inversion."
+        },
+        "native_static_closure_max_cm": 6.635212157490855e-08,
+        "static_objective_check": {
+          "native_penalty": 0.0618252829,
+          "reconstructed": 0.061825287883058605,
+          "difference": 4.9830586046351044e-09,
+          "U_weight_zero_perturbation_check": true,
+          "max_observation_cm": 1.4185714285872564
+        },
+        "reference_rotation_prediction_max_abs_horizontal_mm": 0.017099426390059236,
+        "geodetic": {
+          "all15": {
+            "n_stations": 15,
+            "horizontal_component_RMS_mm": 0.8327367098118958
+          },
+          "train11": {
+            "n_stations": 11,
+            "horizontal_component_RMS_mm": 0.8770358695487858
+          },
+          "held4_predefined": {
+            "n_stations": 4,
+            "horizontal_component_RMS_mm": 0.6965352354328502
+          }
+        },
+        "waveforms": {
+          "P": {
+            "records": 47,
+            "pooled_nrmse": 0.5947274598095729
+          },
+          "SH": {
+            "records": 31,
+            "pooled_nrmse": 0.7739581290128489
+          },
+          "Rayleigh": {
+            "records": 43,
+            "pooled_nrmse": 0.34319783113544916
+          },
+          "Love": {
+            "records": 26,
+            "pooled_nrmse": 0.7740181951211469
+          }
+        }
+      },
+      "NP1_C15": {
+        "run_source": "NP1_C15",
+        "solution_sha256": "16815fb37a0dfa4ca7ac75a918ff94ec1475123459f6b809ca390c556c503681",
+        "strike": 23.091024748510165,
+        "dip": 71.05504949417904,
+        "Mw": 7.0764476690242955,
+        "peak_slip_m": 1.64839233,
+        "peak_slip_depth_km": 49.912907,
+        "stf": {
+          "scalar_M0_Nm": 5.1840777159e+19,
+          "t05_s": 5.010065467755447,
+          "t50_s": 8.26634916949148,
+          "t95_s": 20.506675606831735,
+          "t95_minus_t05_s": 15.496610139076289,
+          "exact_CDF_mass_fraction": 0.9999999999999999,
+          "latest_model_support_s": 44.02090086983272,
+          "definition": "Analytically integrated asymmetric-cosine rise/fall convolved with continuous uniform[0,max(dx,dy)/vrupt] subfault display box; fractional t_rup retained. This is saved-model STF reconstruction, not a BP radiation duration or a new inversion."
+        },
+        "native_static_closure_max_cm": 1.1514457431971437e-07,
+        "static_objective_check": {
+          "native_penalty": 0.0579619035,
+          "reconstructed": 0.057961903757205356,
+          "difference": 2.572053542371222e-10,
+          "U_weight_zero_perturbation_check": true,
+          "max_observation_cm": 1.4185714285872564
+        },
+        "reference_rotation_prediction_max_abs_horizontal_mm": 0.017205404249838324,
+        "geodetic": {
+          "all15": {
+            "n_stations": 15,
+            "horizontal_component_RMS_mm": 0.8222310061612996
+          },
+          "train11": {
+            "n_stations": 11,
+            "horizontal_component_RMS_mm": 0.8631761035992302
+          },
+          "held4_predefined": {
+            "n_stations": 4,
+            "horizontal_component_RMS_mm": 0.6973439912129286
+          }
+        },
+        "waveforms": {
+          "P": {
+            "records": 47,
+            "pooled_nrmse": 0.5880475364669485
+          },
+          "SH": {
+            "records": 31,
+            "pooled_nrmse": 0.7660360771837849
+          },
+          "Rayleigh": {
+            "records": 43,
+            "pooled_nrmse": 0.3525497244756653
+          },
+          "Love": {
+            "records": 26,
+            "pooled_nrmse": 0.7739900324312778
+          }
+        }
+      },
+      "NP2_ctrl": {
+        "run_source": "NP2_ctrl",
+        "solution_sha256": "1f372e0d384698b7dbf3726483233b44c7892d3eacb9868d8521b40a70a401a6",
+        "strike": 192.33358331217678,
+        "dip": 19.25907987962781,
+        "Mw": 7.080207064864039,
+        "peak_slip_m": 1.1816687000000001,
+        "peak_slip_depth_km": 43.964298,
+        "stf": {
+          "scalar_M0_Nm": 5.25182924565e+19,
+          "t05_s": 5.015074317635659,
+          "t50_s": 8.65045029554446,
+          "t95_s": 13.852046164374375,
+          "t95_minus_t05_s": 8.836971846738717,
+          "exact_CDF_mass_fraction": 0.9999999999999996,
+          "latest_model_support_s": 49.82089686983272,
+          "definition": "Analytically integrated asymmetric-cosine rise/fall convolved with continuous uniform[0,max(dx,dy)/vrupt] subfault display box; fractional t_rup retained. This is saved-model STF reconstruction, not a BP radiation duration or a new inversion."
+        },
+        "reference_rotation_prediction_max_abs_horizontal_mm": 0.017861414400383024,
+        "geodetic": {
+          "all15": {
+            "n_stations": 15,
+            "horizontal_component_RMS_mm": 3.962865072335533
+          },
+          "train11": {
+            "n_stations": 11,
+            "horizontal_component_RMS_mm": 4.6076240055221875
+          },
+          "held4_predefined": {
+            "n_stations": 4,
+            "horizontal_component_RMS_mm": 0.7127946731257981
+          }
+        },
+        "waveforms": {
+          "P": {
+            "records": 47,
+            "pooled_nrmse": 0.6027424006688404
+          },
+          "SH": {
+            "records": 31,
+            "pooled_nrmse": 0.7952531834799428
+          },
+          "Rayleigh": {
+            "records": 43,
+            "pooled_nrmse": 0.37503511893921426
+          },
+          "Love": {
+            "records": 26,
+            "pooled_nrmse": 0.7790064002724301
+          }
+        }
+      },
+      "NP2_C11": {
+        "run_source": "NP2_C11",
+        "solution_sha256": "3362133869bebb93dc9bedef87affca61dc75b0ad3f6d6eb8bd2fd45b6e5712a",
+        "strike": 192.33358331217678,
+        "dip": 19.25907987962781,
+        "Mw": 7.074349939764074,
+        "peak_slip_m": 0.98881462,
+        "peak_slip_depth_km": 41.071407,
+        "stf": {
+          "scalar_M0_Nm": 5.1466532561e+19,
+          "t05_s": 5.649864264430218,
+          "t50_s": 9.434960165221824,
+          "t95_s": 39.6962280421913,
+          "t95_minus_t05_s": 34.04636377776108,
+          "exact_CDF_mass_fraction": 0.9999999999999993,
+          "latest_model_support_s": 46.40159286983272,
+          "definition": "Analytically integrated asymmetric-cosine rise/fall convolved with continuous uniform[0,max(dx,dy)/vrupt] subfault display box; fractional t_rup retained. This is saved-model STF reconstruction, not a BP radiation duration or a new inversion."
+        },
+        "native_static_closure_max_cm": 4.8751878534147863e-08,
+        "static_objective_check": {
+          "native_penalty": 0.0693053678,
+          "reconstructed": 0.06930536729886862,
+          "difference": 5.011313863878541e-10,
+          "U_weight_zero_perturbation_check": true,
+          "max_observation_cm": 1.4185714285872564
+        },
+        "reference_rotation_prediction_max_abs_horizontal_mm": 0.014884935479301531,
+        "geodetic": {
+          "all15": {
+            "n_stations": 15,
+            "horizontal_component_RMS_mm": 0.9144397928929315
+          },
+          "train11": {
+            "n_stations": 11,
+            "horizontal_component_RMS_mm": 0.9831461389751411
+          },
+          "held4_predefined": {
+            "n_stations": 4,
+            "horizontal_component_RMS_mm": 0.6911335590882584
+          }
+        },
+        "waveforms": {
+          "P": {
+            "records": 47,
+            "pooled_nrmse": 0.6767726163983563
+          },
+          "SH": {
+            "records": 31,
+            "pooled_nrmse": 0.8173108768611006
+          },
+          "Rayleigh": {
+            "records": 43,
+            "pooled_nrmse": 0.33152816503064225
+          },
+          "Love": {
+            "records": 26,
+            "pooled_nrmse": 0.7753941456475931
+          }
+        }
+      },
+      "NP2_C15": {
+        "run_source": "NP2_C15_retry_1",
+        "solution_sha256": "0dae8e53c82469d102129cf6038b7450d0a57d3f69a44523a9d4b4db6fd350e2",
+        "strike": 192.33358331217678,
+        "dip": 19.25907987962781,
+        "Mw": 7.07429607922723,
+        "peak_slip_m": 1.03538223,
+        "peak_slip_depth_km": 42.517853,
+        "stf": {
+          "scalar_M0_Nm": 5.14569592506e+19,
+          "t05_s": 5.370366975152368,
+          "t50_s": 9.309595704789897,
+          "t95_s": 38.248001572272315,
+          "t95_minus_t05_s": 32.87763459711995,
+          "exact_CDF_mass_fraction": 0.9999999999999996,
+          "latest_model_support_s": 49.02090086983272,
+          "definition": "Analytically integrated asymmetric-cosine rise/fall convolved with continuous uniform[0,max(dx,dy)/vrupt] subfault display box; fractional t_rup retained. This is saved-model STF reconstruction, not a BP radiation duration or a new inversion."
+        },
+        "native_static_closure_max_cm": 3.907938661562582e-08,
+        "static_objective_check": {
+          "native_penalty": 0.0700032339,
+          "reconstructed": 0.07000323312660715,
+          "difference": 7.733928497621889e-10,
+          "U_weight_zero_perturbation_check": true,
+          "max_observation_cm": 1.4185714285872564
+        },
+        "reference_rotation_prediction_max_abs_horizontal_mm": 0.014740475051484014,
+        "geodetic": {
+          "all15": {
+            "n_stations": 15,
+            "horizontal_component_RMS_mm": 0.993045864235508
+          },
+          "train11": {
+            "n_stations": 11,
+            "horizontal_component_RMS_mm": 1.080186876886894
+          },
+          "held4_predefined": {
+            "n_stations": 4,
+            "horizontal_component_RMS_mm": 0.699510676856227
+          }
+        },
+        "waveforms": {
+          "P": {
+            "records": 47,
+            "pooled_nrmse": 0.6682637286725293
+          },
+          "SH": {
+            "records": 31,
+            "pooled_nrmse": 0.8052371044579143
+          },
+          "Rayleigh": {
+            "records": 43,
+            "pooled_nrmse": 0.3353972432850539
+          },
+          "Love": {
+            "records": 26,
+            "pooled_nrmse": 0.773843211421506
+          }
+        }
+      }
+    },
+    "stations": [
+      {
+        "station": "J550",
+        "lat": 38.3011666852,
+        "lon": 141.50075986579998,
+        "observed_EN_mm": [
+          2.037571428630258,
+          -1.7122859135270119
+        ],
+        "role": "train",
+        "NP1_ctrl_pred_EN_mm": [
+          -7.55243024030798,
+          -11.317180847122062
+        ],
+        "NP1_C11_pred_EN_mm": [
+          1.045542862974638,
+          -1.4377002971619972
+        ],
+        "NP1_C15_pred_EN_mm": [
+          0.9410265599702466,
+          -1.2502963424082336
+        ],
+        "NP2_ctrl_pred_EN_mm": [
+          -4.245449695389272,
+          -15.22229506241672
+        ],
+        "NP2_C11_pred_EN_mm": [
+          2.3473087418271863,
+          -3.040142043442386
+        ],
+        "NP2_C15_pred_EN_mm": [
+          2.4489346427229677,
+          -2.9725293401030815
+        ]
+      },
+      {
+        "station": "S054",
+        "lat": 38.266807639,
+        "lon": 141.4777651348,
+        "observed_EN_mm": [
+          1.2852857141751883,
+          -2.3898575454950333
+        ],
+        "role": "train",
+        "NP1_ctrl_pred_EN_mm": [
+          -7.135759166319576,
+          -10.958168792208426
+        ],
+        "NP1_C11_pred_EN_mm": [
+          2.0861532547935817,
+          -3.1392426675615264
+        ],
+        "NP1_C15_pred_EN_mm": [
+          1.8906217248561605,
+          -3.1634975742194427
+        ],
+        "NP2_ctrl_pred_EN_mm": [
+          -4.649983283111373,
+          -15.200940343092327
+        ],
+        "NP2_C11_pred_EN_mm": [
+          1.8383838427026973,
+          -3.692780295277514
+        ],
+        "NP2_C15_pred_EN_mm": [
+          1.7910133148051393,
+          -3.978744573490063
+        ]
+      },
+      {
+        "station": "J163",
+        "lat": 39.8512298223,
+        "lon": 141.1648873446,
+        "observed_EN_mm": [
+          -0.6307142853074765,
+          -1.1118575930595398
+        ],
+        "role": "predefined_holdout",
+        "NP1_ctrl_pred_EN_mm": [
+          0.3279483563098756,
+          -1.38711716067287
+        ],
+        "NP1_C11_pred_EN_mm": [
+          0.2909944080800792,
+          -1.2813991012729853
+        ],
+        "NP1_C15_pred_EN_mm": [
+          0.27416745650391644,
+          -1.2587245124193815
+        ],
+        "NP2_ctrl_pred_EN_mm": [
+          0.2758224259586884,
+          -1.2769669222694147
+        ],
+        "NP2_C11_pred_EN_mm": [
+          0.24640638000409373,
+          -0.9517452357050276
+        ],
+        "NP2_C15_pred_EN_mm": [
+          0.22212198480764633,
+          -0.896791729937625
+        ]
+      },
+      {
+        "station": "J940",
+        "lat": 37.4448687779,
+        "lon": 140.4640617847,
+        "observed_EN_mm": [
+          1.757857142820285,
+          2.0272862166166306
+        ],
+        "role": "predefined_holdout",
+        "NP1_ctrl_pred_EN_mm": [
+          0.3247173184138166,
+          1.425228519183665
+        ],
+        "NP1_C11_pred_EN_mm": [
+          0.5504815408248971,
+          1.5020934925102427
+        ],
+        "NP1_C15_pred_EN_mm": [
+          0.5266388985071345,
+          1.4988332259247314
+        ],
+        "NP2_ctrl_pred_EN_mm": [
+          0.42516043562994016,
+          1.4254560230380728
+        ],
+        "NP2_C11_pred_EN_mm": [
+          1.0135382162931137,
+          1.7369613023945334
+        ],
+        "NP2_C15_pred_EN_mm": [
+          0.9709693846196676,
+          1.697705645135959
+        ]
+      },
+      {
+        "station": "J933",
+        "lat": 38.628405858,
+        "lon": 140.2205408789,
+        "observed_EN_mm": [
+          9.01542857172899,
+          -1.169285736978054
+        ],
+        "role": "train",
+        "NP1_ctrl_pred_EN_mm": [
+          8.311094640927863,
+          -0.6492249046517752
+        ],
+        "NP1_C11_pred_EN_mm": [
+          8.135664987718297,
+          -0.9764822280983645
+        ],
+        "NP1_C15_pred_EN_mm": [
+          8.174947961147872,
+          -1.009949760065782
+        ],
+        "NP2_ctrl_pred_EN_mm": [
+          9.075382220153992,
+          -0.9212193152497162
+        ],
+        "NP2_C11_pred_EN_mm": [
+          8.385996920929932,
+          -1.3138262284708446
+        ],
+        "NP2_C15_pred_EN_mm": [
+          8.493453438788135,
+          -1.3817422653481126
+        ]
+      },
+      {
+        "station": "S065",
+        "lat": 39.1578570979,
+        "lon": 141.8352046919,
+        "observed_EN_mm": [
+          0.7122857141439454,
+          1.575143076479435
+        ],
+        "role": "train",
+        "NP1_ctrl_pred_EN_mm": [
+          -0.44059166515726733,
+          1.3615192852701572
+        ],
+        "NP1_C11_pred_EN_mm": [
+          -0.39553220259237104,
+          1.2577446232925649
+        ],
+        "NP1_C15_pred_EN_mm": [
+          -0.4001278174788194,
+          1.2630847733008352
+        ],
+        "NP2_ctrl_pred_EN_mm": [
+          -0.005480288512484735,
+          1.353878158470303
+        ],
+        "NP2_C11_pred_EN_mm": [
+          0.14480207660832517,
+          1.599218137050473
+        ],
+        "NP2_C15_pred_EN_mm": [
+          0.14884354652596593,
+          1.6424626721319227
+        ]
+      },
+      {
+        "station": "J173",
+        "lat": 38.8153265926,
+        "lon": 140.99062976660002,
+        "observed_EN_mm": [
+          14.185714285872564,
+          -9.891143068671227
+        ],
+        "role": "train",
+        "NP1_ctrl_pred_EN_mm": [
+          18.531102061584303,
+          -10.874146249319292
+        ],
+        "NP1_C11_pred_EN_mm": [
+          16.148567305186646,
+          -10.300318888895724
+        ],
+        "NP1_C15_pred_EN_mm": [
+          15.960719025689531,
+          -10.398119508719672
+        ],
+        "NP2_ctrl_pred_EN_mm": [
+          19.043349032178117,
+          -12.054272071261405
+        ],
+        "NP2_C11_pred_EN_mm": [
+          16.19302129959065,
+          -9.916329379917554
+        ],
+        "NP2_C15_pred_EN_mm": [
+          15.83272440442138,
+          -10.30169525710207
+        ]
+      },
+      {
+        "station": "J198",
+        "lat": 37.9636029229,
+        "lon": 140.09355734459996,
+        "observed_EN_mm": [
+          3.5388571428711657,
+          2.907572314143181
+        ],
+        "role": "predefined_holdout",
+        "NP1_ctrl_pred_EN_mm": [
+          3.398806509391215,
+          1.9770389565117976
+        ],
+        "NP1_C11_pred_EN_mm": [
+          3.8223013010261093,
+          1.9153190136128442
+        ],
+        "NP1_C15_pred_EN_mm": [
+          3.816736182465636,
+          1.9273710534442365
+        ],
+        "NP2_ctrl_pred_EN_mm": [
+          3.762102705348418,
+          2.028806669773342
+        ],
+        "NP2_C11_pred_EN_mm": [
+          4.569345542014758,
+          1.9114020363838793
+        ],
+        "NP2_C15_pred_EN_mm": [
+          4.585519411834175,
+          1.9292688045408257
+        ]
+      },
+      {
+        "station": "G184",
+        "lat": 39.7358308152,
+        "lon": 141.9671557533,
+        "observed_EN_mm": [
+          -0.5384285709624237,
+          0.03528594970703125
+        ],
+        "role": "predefined_holdout",
+        "NP1_ctrl_pred_EN_mm": [
+          -0.6481012701103721,
+          0.5253613965147428
+        ],
+        "NP1_C11_pred_EN_mm": [
+          -0.5970578936587335,
+          0.4836960217271979
+        ],
+        "NP1_C15_pred_EN_mm": [
+          -0.5960087476528594,
+          0.49728227069901554
+        ],
+        "NP2_ctrl_pred_EN_mm": [
+          -0.5932198709972331,
+          0.5374714215377868
+        ],
+        "NP2_C11_pred_EN_mm": [
+          -0.47277262643260926,
+          0.6092865221566562
+        ],
+        "NP2_C15_pred_EN_mm": [
+          -0.46027518703214154,
+          0.6306305192533159
+        ]
+      },
+      {
+        "station": "G179",
+        "lat": 38.257741324,
+        "lon": 140.75475004600003,
+        "observed_EN_mm": [
+          12.489142857248225,
+          2.202000468969345
+        ],
+        "role": "train",
+        "NP1_ctrl_pred_EN_mm": [
+          12.74444161039339,
+          3.5285148098294865
+        ],
+        "NP1_C11_pred_EN_mm": [
+          13.98199342130895,
+          2.6595309392412485
+        ],
+        "NP1_C15_pred_EN_mm": [
+          14.030352091539786,
+          2.665683493482567
+        ],
+        "NP2_ctrl_pred_EN_mm": [
+          14.104223854375935,
+          3.558174689834215
+        ],
+        "NP2_C11_pred_EN_mm": [
+          15.218650587518843,
+          2.2483241634738524
+        ],
+        "NP2_C15_pred_EN_mm": [
+          15.600877038086642,
+          2.4443502589005197
+        ]
+      },
+      {
+        "station": "S070",
+        "lat": 37.636183477,
+        "lon": 140.9835985236,
+        "observed_EN_mm": [
+          1.3102857139983826,
+          0.4098569042980671
+        ],
+        "role": "train",
+        "NP1_ctrl_pred_EN_mm": [
+          -0.4693120756459193,
+          0.605889425305569
+        ],
+        "NP1_C11_pred_EN_mm": [
+          -0.38440948804273967,
+          0.5866858997683515
+        ],
+        "NP1_C15_pred_EN_mm": [
+          -0.40235383737931757,
+          0.5910056354009949
+        ],
+        "NP2_ctrl_pred_EN_mm": [
+          -0.3641564017244787,
+          0.47113303325155675
+        ],
+        "NP2_C11_pred_EN_mm": [
+          0.29710579557772315,
+          1.0871760474946472
+        ],
+        "NP2_C15_pred_EN_mm": [
+          0.1829158583639376,
+          0.9488952012828668
+        ]
+      },
+      {
+        "station": "J910",
+        "lat": 39.2353559179,
+        "lon": 141.31171868119998,
+        "observed_EN_mm": [
+          2.8725714284973947,
+          -5.97828533500433
+        ],
+        "role": "train",
+        "NP1_ctrl_pred_EN_mm": [
+          3.0431778805946785,
+          -6.656955513360547
+        ],
+        "NP1_C11_pred_EN_mm": [
+          2.660769349178617,
+          -5.980909504958093
+        ],
+        "NP1_C15_pred_EN_mm": [
+          2.5515575630976968,
+          -5.859129468614502
+        ],
+        "NP2_ctrl_pred_EN_mm": [
+          2.762720647146467,
+          -6.439424317299681
+        ],
+        "NP2_C11_pred_EN_mm": [
+          2.5456512022591444,
+          -5.08760047303087
+        ],
+        "NP2_C15_pred_EN_mm": [
+          2.3387777795744396,
+          -4.773282724714102
+        ]
+      },
+      {
+        "station": "J175",
+        "lat": 38.6826785612,
+        "lon": 141.44943689590002,
+        "observed_EN_mm": [
+          11.691571429309988,
+          -7.299000397324562
+        ],
+        "role": "train",
+        "NP1_ctrl_pred_EN_mm": [
+          10.421666405680138,
+          -9.61175621219513
+        ],
+        "NP1_C11_pred_EN_mm": [
+          11.070452443201145,
+          -7.623764594103585
+        ],
+        "NP1_C15_pred_EN_mm": [
+          11.277866795796488,
+          -7.610813104841241
+        ],
+        "NP2_ctrl_pred_EN_mm": [
+          9.323812868036999,
+          -6.441128804650655
+        ],
+        "NP2_C11_pred_EN_mm": [
+          12.467721491533359,
+          -8.403913467209845
+        ],
+        "NP2_C15_pred_EN_mm": [
+          12.119437890646175,
+          -9.148885074112545
+        ]
+      },
+      {
+        "station": "J803",
+        "lat": 38.288976112,
+        "lon": 140.19995094119997,
+        "observed_EN_mm": [
+          7.6721428572197325,
+          0.6417147815227509
+        ],
+        "role": "train",
+        "NP1_ctrl_pred_EN_mm": [
+          6.680077600618643,
+          1.4787335363810217
+        ],
+        "NP1_C11_pred_EN_mm": [
+          7.018415225313496,
+          1.1786856467438998
+        ],
+        "NP1_C15_pred_EN_mm": [
+          7.0509612975003115,
+          1.1815281835035105
+        ],
+        "NP2_ctrl_pred_EN_mm": [
+          7.393351401783814,
+          1.4567680331211765
+        ],
+        "NP2_C11_pred_EN_mm": [
+          7.821230489974651,
+          0.8938710704434725
+        ],
+        "NP2_C15_pred_EN_mm": [
+          7.927698361227968,
+          0.9074766804454648
+        ]
+      },
+      {
+        "station": "J936",
+        "lat": 37.8334914742,
+        "lon": 140.44683046980003,
+        "observed_EN_mm": [
+          4.166428571352299,
+          3.759428858757019
+        ],
+        "role": "train",
+        "NP1_ctrl_pred_EN_mm": [
+          2.8862528153418947,
+          2.48741308579229
+        ],
+        "NP1_C11_pred_EN_mm": [
+          3.461041085343834,
+          2.5720926923538663
+        ],
+        "NP1_C15_pred_EN_mm": [
+          3.435070974000716,
+          2.5836522361089953
+        ],
+        "NP2_ctrl_pred_EN_mm": [
+          3.2306382286995228,
+          2.5883147166849545
+        ],
+        "NP2_C11_pred_EN_mm": [
+          4.516216714799493,
+          2.8858427090244767
+        ],
+        "NP2_C15_pred_EN_mm": [
+          4.46070056892738,
+          2.8972553098750904
+        ]
+      }
+    ],
+    "normalization_note": "training subsets can have different maximum-observation normalization and initial static coefficients, report both",
+    "note": "All four waveform families are used as training data. NP1 and NP2 geometry and separately optimized far-field models differ, so fit difference cannot be attributed only to plane.",
+    "window_event_sequence": "The 2021-02-13 Fukushima M7.3 preceded this event by about 35 days and the 2021-05-01 Miyagi M6.8 followed about 42 days later. Pre-event drift and early post-event motion can contribute to daily offsets without establishing attribution. https://www.jishin.go.jp/main/chousa/21apr/index-e.htm",
+    "non_independent_note": "All stations use common J154 reference, inducing correlated observation errors. Equal E/N weights do not model covariance; this experiment defined holdouts from geometry before reading the 2021 offsets, but prior external access is unknown.",
+    "status": "complete"
+  },
+  "CANDIDATE_PLAN": {
+    "event": "us7000dl6y",
+    "origin_utc": "2021-03-20T09:09:45Z",
+    "event_center_deg": [
+      38.475,
+      141.607
+    ],
+    "observation_type": "NGL IGS20 daily positions of GSI-operated GNSS stations, previously downloaded for other pilots; reused, no new external downloads",
+    "selection_scope": "Only existing local daily file station positions, within 160 km; first two nearest, then spatial farthest-point selection to 15. Filename presence only; no 2021 window offsets read when list frozen. This is a convenience sample, not exhaustive GEONET coverage. Earlier viewing by other analyses cannot be excluded.",
+    "preselection_reference": "J154, GSI 950154; not assumed fixed or independent; subtract observations and GF",
+    "selected": [
+      {
+        "station": "J550",
+        "latitude_deg": 38.3012,
+        "longitude_deg": 141.5007,
+        "distance_km": 21.432
+      },
+      {
+        "station": "S054",
+        "latitude_deg": 38.2668,
+        "longitude_deg": 141.4778,
+        "distance_km": 25.745
+      },
+      {
+        "station": "J163",
+        "latitude_deg": 39.8512,
+        "longitude_deg": 141.1649,
+        "distance_km": 157.701
+      },
+      {
+        "station": "J940",
+        "latitude_deg": 37.4449,
+        "longitude_deg": 140.464,
+        "distance_km": 152.186
+      },
+      {
+        "station": "J933",
+        "latitude_deg": 38.6284,
+        "longitude_deg": 140.2205,
+        "distance_km": 121.769
+      },
+      {
+        "station": "S065",
+        "latitude_deg": 39.1579,
+        "longitude_deg": 141.8352,
+        "distance_km": 78.467
+      },
+      {
+        "station": "J173",
+        "latitude_deg": 38.8153,
+        "longitude_deg": 140.9906,
+        "distance_km": 65.555
+      },
+      {
+        "station": "J198",
+        "latitude_deg": 37.9636,
+        "longitude_deg": 140.0935,
+        "distance_km": 143.927
+      },
+      {
+        "station": "G184",
+        "latitude_deg": 39.7358,
+        "longitude_deg": 141.9671,
+        "distance_km": 143.596
+      },
+      {
+        "station": "G179",
+        "latitude_deg": 38.2578,
+        "longitude_deg": 140.7547,
+        "distance_km": 78.132
+      },
+      {
+        "station": "S070",
+        "latitude_deg": 37.6362,
+        "longitude_deg": 140.9836,
+        "distance_km": 108.067
+      },
+      {
+        "station": "J910",
+        "latitude_deg": 39.2354,
+        "longitude_deg": 141.3117,
+        "distance_km": 88.334
+      },
+      {
+        "station": "J175",
+        "latitude_deg": 38.6827,
+        "longitude_deg": 141.4494,
+        "distance_km": 26.853
+      },
+      {
+        "station": "J803",
+        "latitude_deg": 38.289,
+        "longitude_deg": 140.1999,
+        "distance_km": 124.379
+      },
+      {
+        "station": "J936",
+        "latitude_deg": 37.8335,
+        "longitude_deg": 140.4468,
+        "distance_km": 124.012
+      }
+    ],
+    "candidate_count": 27,
+    "heldout_extreme_NSEW": [
+      "J163",
+      "J940",
+      "G184",
+      "J198"
+    ],
+    "time_windows": {
+      "pre": "2021-03-13..2021-03-19",
+      "post": "2021-03-21..2021-03-27",
+      "event_day": "2021-03-20 excluded",
+      "sensitivity": "post 1, 3, 7, 14 days and independent earlier 7-day pre-window 2021-03-06..12; physical postseismic motion and February 13 event tails remain potential contributors"
+    },
+    "error_model": "U weight zero; E/N equal weights initially; shared reference induces correlation not modeled by weights",
+    "file_shas": {
+      "J550": "df69af85a0b72976091a8954ece48b5df81a130f4bc8fa7099e59b5ff278a7a5",
+      "S054": "5e5f2a644403d9d6b72fb523d636e0e4010af1a384d6b4b868f9c4d7f6869476",
+      "J163": "b94c73293ba0ab2e242e1078c8bd11a4078589cafd8675c989a36ad2121271fd",
+      "J940": "5aa2f0e67262e0581ff84c300eb00de6b99aa9dfc691bba7d178d47320b6a3fd",
+      "J933": "0ba83126256340bd5f8430395f8fe42298992f42423783de177b568920388bfd",
+      "S065": "903a66d28c72e1d9b9259e2cd9bd2a9cb7d4882e76b5be2edb2343962993a645",
+      "J173": "bb1bff0f24079c178bfa6ad218c86260c6b24028710680bca69e44524d7c9d27",
+      "J198": "88c3ad447fbaad7f5667030e5dfaee10e1aad6cad0d31ffbd41deb2d87558793",
+      "G184": "d5500959dcc964f24e75a86a084484ffa08bf4fcc3bc3d578fbb948ce37444c7",
+      "G179": "f6abf87ed214c0291a06dec7e3810b1a443641220e89892be0ab394c4c866abd",
+      "S070": "7a61bc360cfb3fca26efb2ace1254392c462665260aa218dd85bc07aedf9fd19",
+      "J910": "1fdb96857d1f1fc3853ad7300ff98011e431ce10f4e62e36abe68937ba5801da",
+      "J175": "a782374920feb18fa7cf526d931cb6e6b81b80a3d851aa0778c66dbde5c5e794",
+      "J803": "5df16ad0da3c53f49045e83b3067abd07ab7852a0d6823ee5ac88a960fde1d63",
+      "J936": "29d61d4a1ff62be0787ef51b2629b63a2f86408549a69afa7109306ff3e92ff4",
+      "J154": "bd7fce7636d017120a1fa4d66f8f01362665739b4d6fedd435b520d589f96070"
+    }
+  },
+  "DAILY_AUDIT": {
+    "event": "us7000dl6y",
+    "note": "7-day averages relative to J154; 2021-03-20 excluded. Same 7-day calendar dates as GSI Figure 7, but different GNSS solution and reference. Daily offsets may contain early postseismic motion; preweek estimates regional drift/noise, not a cause attribution. Data source and errors correlated across stations.",
+    "source_gsi": "https://cais.gsi.go.jp/YOCHIREN/report/kaihou106/03_03.pdf",
+    "stations": [
+      {
+        "station": "J550",
+        "pre": [
+          "2021-03-13",
+          "2021-03-14",
+          "2021-03-15",
+          "2021-03-16",
+          "2021-03-17",
+          "2021-03-18",
+          "2021-03-19"
+        ],
+        "prior_week": [
+          "2021-03-06",
+          "2021-03-07",
+          "2021-03-08",
+          "2021-03-09",
+          "2021-03-10",
+          "2021-03-11",
+          "2021-03-12"
+        ],
+        "post7": [
+          "2021-03-21",
+          "2021-03-22",
+          "2021-03-23",
+          "2021-03-24",
+          "2021-03-25",
+          "2021-03-26",
+          "2021-03-27"
+        ],
+        "post14": [
+          "2021-03-21",
+          "2021-03-22",
+          "2021-03-23",
+          "2021-03-24",
+          "2021-03-25",
+          "2021-03-26",
+          "2021-03-27",
+          "2021-03-28",
+          "2021-03-29",
+          "2021-03-30",
+          "2021-03-31",
+          "2021-04-01",
+          "2021-04-02",
+          "2021-04-03"
+        ],
+        "coverage_pass": true,
+        "lat_deg": 38.3011666852,
+        "lon_deg": 141.50075986579998,
+        "ENU_absolute_mm": [
+          3.1551428571248152,
+          -3.8357144221663475,
+          8.743428571420964
+        ],
+        "pre_scatter_ENU_mm": [
+          1.28167206637111,
+          0.7225688503131338,
+          2.1936925056923138
+        ],
+        "post_scatter_ENU_mm": [
+          1.060234857178742,
+          1.1390276441768894,
+          4.5927206793006095
+        ],
+        "post1_absolute_mm": [
+          0.908571428567484,
+          -3.4311432391405106,
+          6.604142857142392
+        ],
+        "post3_absolute_mm": [
+          2.664571428553586,
+          -3.63180972635746,
+          6.9854761904792895
+        ],
+        "preweek_change_absolute_mm": [
+          0.716142857143609,
+          -2.03628558665514,
+          6.212857142870121
+        ],
+        "post14_absolute_mm": [
+          3.7808571428428195,
+          -3.443358466029167,
+          11.621857142856129
+        ],
+        "ENU_relative_mm": [
+          2.037571428630258,
+          -1.7122859135270119,
+          7.942714285704255
+        ],
+        "post1_relative_mm": [
+          0.6411428570345379,
+          -1.9131433218717575,
+          3.9104285714302023
+        ],
+        "post3_relative_mm": [
+          1.9031428571310016,
+          -0.9998101741075516,
+          3.9397619047605303
+        ],
+        "preweek_change_relative_mm": [
+          0.6997142860001304,
+          -1.234571449458599,
+          3.28914285715598
+        ],
+        "post14_relative_mm": [
+          2.3806428571475635,
+          -1.8245726823806763,
+          10.232357142854198
+        ]
+      },
+      {
+        "station": "S054",
+        "pre": [
+          "2021-03-13",
+          "2021-03-14",
+          "2021-03-15",
+          "2021-03-16",
+          "2021-03-17",
+          "2021-03-18",
+          "2021-03-19"
+        ],
+        "prior_week": [
+          "2021-03-06",
+          "2021-03-07",
+          "2021-03-08",
+          "2021-03-09",
+          "2021-03-10",
+          "2021-03-11",
+          "2021-03-12"
+        ],
+        "post7": [
+          "2021-03-21",
+          "2021-03-22",
+          "2021-03-23",
+          "2021-03-24",
+          "2021-03-25",
+          "2021-03-26",
+          "2021-03-27"
+        ],
+        "post14": [
+          "2021-03-21",
+          "2021-03-22",
+          "2021-03-23",
+          "2021-03-24",
+          "2021-03-25",
+          "2021-03-26",
+          "2021-03-27",
+          "2021-03-28",
+          "2021-03-29",
+          "2021-03-30",
+          "2021-03-31",
+          "2021-04-01",
+          "2021-04-02",
+          "2021-04-03"
+        ],
+        "coverage_pass": true,
+        "lat_deg": 38.266807639,
+        "lon_deg": 141.4777651348,
+        "ENU_absolute_mm": [
+          2.4028571426697454,
+          -4.513286054134369,
+          8.546571428581728
+        ],
+        "pre_scatter_ENU_mm": [
+          0.7234161352452932,
+          1.0507307011267406,
+          4.470245140822648
+        ],
+        "post_scatter_ENU_mm": [
+          0.7786173337499277,
+          0.8469015052453551,
+          3.406602678554508
+        ],
+        "post1_absolute_mm": [
+          0.8252857141997083,
+          -4.889572039246559,
+          10.322428571441833
+        ],
+        "post3_absolute_mm": [
+          1.7749523810834944,
+          -4.572572186589241,
+          8.759428571437411
+        ],
+        "preweek_change_absolute_mm": [
+          0.9655714288783201,
+          -1.1898577213287354,
+          4.8267142857127965
+        ],
+        "post14_absolute_mm": [
+          3.1382857139305997,
+          -3.886857070028782,
+          10.322642857119035
+        ],
+        "ENU_relative_mm": [
+          1.2852857141751883,
+          -2.3898575454950333,
+          7.74585714286502
+        ],
+        "post1_relative_mm": [
+          0.5578571426667622,
+          -3.371572121977806,
+          7.628714285729643
+        ],
+        "post3_relative_mm": [
+          1.01352380966091,
+          -1.9405726343393326,
+          5.713714285718652
+        ],
+        "preweek_change_relative_mm": [
+          0.9491428577348415,
+          -0.3881435841321945,
+          1.9029999999986558
+        ],
+        "post14_relative_mm": [
+          1.7380714282353438,
+          -2.268071286380291,
+          8.933142857117105
+        ]
+      },
+      {
+        "station": "J163",
+        "pre": [
+          "2021-03-13",
+          "2021-03-14",
+          "2021-03-15",
+          "2021-03-16",
+          "2021-03-17",
+          "2021-03-18",
+          "2021-03-19"
+        ],
+        "prior_week": [
+          "2021-03-06",
+          "2021-03-07",
+          "2021-03-08",
+          "2021-03-09",
+          "2021-03-10",
+          "2021-03-11",
+          "2021-03-12"
+        ],
+        "post7": [
+          "2021-03-21",
+          "2021-03-22",
+          "2021-03-23",
+          "2021-03-24",
+          "2021-03-25",
+          "2021-03-26",
+          "2021-03-27"
+        ],
+        "post14": [
+          "2021-03-21",
+          "2021-03-22",
+          "2021-03-23",
+          "2021-03-24",
+          "2021-03-25",
+          "2021-03-26",
+          "2021-03-27",
+          "2021-03-28",
+          "2021-03-29",
+          "2021-03-30",
+          "2021-03-31",
+          "2021-04-01",
+          "2021-04-02",
+          "2021-04-03"
+        ],
+        "coverage_pass": true,
+        "lat_deg": 39.8512298223,
+        "lon_deg": 141.1648873446,
+        "ENU_absolute_mm": [
+          0.4868571431870805,
+          -3.2352861016988754,
+          -0.6285714285638733
+        ],
+        "pre_scatter_ENU_mm": [
+          1.6085850629307146,
+          1.668600316733035,
+          6.015166909773171
+        ],
+        "post_scatter_ENU_mm": [
+          1.1566802867703994,
+          1.2582499345441025,
+          5.478877074728703
+        ],
+        "post1_absolute_mm": [
+          -0.0787142853369005,
+          -3.715142607688904,
+          2.120428571430466
+        ],
+        "post3_absolute_mm": [
+          0.16161904795808368,
+          -4.054476507008076,
+          -2.0842380952217354
+        ],
+        "preweek_change_absolute_mm": [
+          1.5591428568768606,
+          -2.620142884552479,
+          8.603714285754904
+        ],
+        "post14_absolute_mm": [
+          1.4151428572404257,
+          -2.3372862488031387,
+          -0.4337857142786561
+        ],
+        "ENU_relative_mm": [
+          -0.6307142853074765,
+          -1.1118575930595398,
+          -1.4292857142805815
+        ],
+        "post1_relative_mm": [
+          -0.3461428568698466,
+          -2.1971426904201508,
+          -0.5732857142817238
+        ],
+        "post3_relative_mm": [
+          -0.5998095234645007,
+          -1.4224769547581673,
+          -5.1299523809404945
+        ],
+        "preweek_change_relative_mm": [
+          1.542714285733382,
+          -1.818428747355938,
+          5.6800000000407636
+        ],
+        "post14_relative_mm": [
+          0.014928571545169689,
+          -0.7185004651546478,
+          -1.823285714280587
+        ]
+      },
+      {
+        "station": "J940",
+        "pre": [
+          "2021-03-13",
+          "2021-03-14",
+          "2021-03-15",
+          "2021-03-16",
+          "2021-03-17",
+          "2021-03-18",
+          "2021-03-19"
+        ],
+        "prior_week": [
+          "2021-03-06",
+          "2021-03-07",
+          "2021-03-08",
+          "2021-03-09",
+          "2021-03-10",
+          "2021-03-11",
+          "2021-03-12"
+        ],
+        "post7": [
+          "2021-03-21",
+          "2021-03-22",
+          "2021-03-23",
+          "2021-03-24",
+          "2021-03-25",
+          "2021-03-26",
+          "2021-03-27"
+        ],
+        "post14": [
+          "2021-03-21",
+          "2021-03-22",
+          "2021-03-23",
+          "2021-03-24",
+          "2021-03-25",
+          "2021-03-26",
+          "2021-03-27",
+          "2021-03-28",
+          "2021-03-29",
+          "2021-03-30",
+          "2021-03-31",
+          "2021-04-01",
+          "2021-04-02",
+          "2021-04-03"
+        ],
+        "coverage_pass": true,
+        "lat_deg": 37.4448687779,
+        "lon_deg": 140.4640617847,
+        "ENU_absolute_mm": [
+          2.875428571314842,
+          -0.09614229202270508,
+          -3.80700000005163
+        ],
+        "pre_scatter_ENU_mm": [
+          2.379011139123153,
+          1.0897640762322067,
+          9.161430014181954
+        ],
+        "post_scatter_ENU_mm": [
+          1.125264244042407,
+          0.888435742393563,
+          6.775793698020836
+        ],
+        "post1_absolute_mm": [
+          3.0869999995957187,
+          0.0011431984603404999,
+          -0.6052857143004076
+        ],
+        "post3_absolute_mm": [
+          2.781999999569962,
+          -0.23719016462564468,
+          -6.7586190476731645
+        ],
+        "preweek_change_absolute_mm": [
+          -0.5787142849840166,
+          -1.6569998115301132,
+          6.647142857161725
+        ],
+        "post14_absolute_mm": [
+          3.0727142852811085,
+          0.9314999915659428,
+          -3.2279285714480466
+        ],
+        "ENU_relative_mm": [
+          1.757857142820285,
+          2.0272862166166306,
+          -4.607714285768338
+        ],
+        "post1_relative_mm": [
+          2.8195714280627726,
+          1.5191431157290936,
+          -3.2990000000125974
+        ],
+        "post3_relative_mm": [
+          2.0205714281473774,
+          2.3948093876242638,
+          -9.804333333391924
+        ],
+        "preweek_change_relative_mm": [
+          -0.5951428561274952,
+          -0.8552856743335724,
+          3.7234285714475845
+        ],
+        "post14_relative_mm": [
+          1.6724999995858525,
+          2.5502857752144337,
+          -4.617428571449977
+        ]
+      },
+      {
+        "station": "J933",
+        "pre": [
+          "2021-03-13",
+          "2021-03-14",
+          "2021-03-15",
+          "2021-03-16",
+          "2021-03-17",
+          "2021-03-18",
+          "2021-03-19"
+        ],
+        "prior_week": [
+          "2021-03-06",
+          "2021-03-07",
+          "2021-03-08",
+          "2021-03-09",
+          "2021-03-10",
+          "2021-03-11",
+          "2021-03-12"
+        ],
+        "post7": [
+          "2021-03-21",
+          "2021-03-22",
+          "2021-03-23",
+          "2021-03-24",
+          "2021-03-25",
+          "2021-03-26",
+          "2021-03-27"
+        ],
+        "post14": [
+          "2021-03-21",
+          "2021-03-22",
+          "2021-03-23",
+          "2021-03-24",
+          "2021-03-25",
+          "2021-03-26",
+          "2021-03-27",
+          "2021-03-28",
+          "2021-03-29",
+          "2021-03-30",
+          "2021-03-31",
+          "2021-04-01",
+          "2021-04-02",
+          "2021-04-03"
+        ],
+        "coverage_pass": true,
+        "lat_deg": 38.628405858,
+        "lon_deg": 140.2205408789,
+        "ENU_absolute_mm": [
+          10.133000000223547,
+          -3.2927142456173897,
+          0.7212857142917528
+        ],
+        "pre_scatter_ENU_mm": [
+          1.5214702788532333,
+          1.7289571862889643,
+          4.549797410465055
+        ],
+        "post_scatter_ENU_mm": [
+          0.9733807800230755,
+          1.027561522174386,
+          5.982684637873835
+        ],
+        "post1_absolute_mm": [
+          10.834857142981491,
+          -4.088571295142174,
+          12.396142857141967
+        ],
+        "post3_absolute_mm": [
+          9.539523809507955,
+          -3.2852375879883766,
+          1.0124761904535262
+        ],
+        "preweek_change_absolute_mm": [
+          1.0208571429757285,
+          -0.2148570492863655,
+          2.1195714285795475
+        ],
+        "post14_absolute_mm": [
+          10.887214285730806,
+          -2.2614281624555588,
+          1.2147142856520077
+        ],
+        "ENU_relative_mm": [
+          9.01542857172899,
+          -1.169285736978054,
+          -0.07942857142495541
+        ],
+        "post1_relative_mm": [
+          10.567428571448545,
+          -2.5705713778734207,
+          9.702428571429778
+        ],
+        "post3_relative_mm": [
+          8.77809523808537,
+          -0.6532380357384682,
+          -2.033238095265233
+        ],
+        "preweek_change_relative_mm": [
+          1.0044285718322499,
+          0.5868570879101753,
+          -0.8041428571345932
+        ],
+        "post14_relative_mm": [
+          9.48700000003555,
+          -0.6426423788070679,
+          -0.17478571434992318
+        ]
+      },
+      {
+        "station": "S065",
+        "pre": [
+          "2021-03-13",
+          "2021-03-14",
+          "2021-03-15",
+          "2021-03-16",
+          "2021-03-17",
+          "2021-03-18",
+          "2021-03-19"
+        ],
+        "prior_week": [
+          "2021-03-06",
+          "2021-03-07",
+          "2021-03-08",
+          "2021-03-09",
+          "2021-03-10",
+          "2021-03-11",
+          "2021-03-12"
+        ],
+        "post7": [
+          "2021-03-21",
+          "2021-03-22",
+          "2021-03-23",
+          "2021-03-24",
+          "2021-03-25",
+          "2021-03-26",
+          "2021-03-27"
+        ],
+        "post14": [
+          "2021-03-21",
+          "2021-03-22",
+          "2021-03-23",
+          "2021-03-24",
+          "2021-03-25",
+          "2021-03-26",
+          "2021-03-27",
+          "2021-03-28",
+          "2021-03-29",
+          "2021-03-30",
+          "2021-03-31",
+          "2021-04-01",
+          "2021-04-02",
+          "2021-04-03"
+        ],
+        "coverage_pass": true,
+        "lat_deg": 39.1578570979,
+        "lon_deg": 141.8352046919,
+        "ENU_absolute_mm": [
+          1.8298571426385024,
+          -0.5482854321599007,
+          0.40771428572838886
+        ],
+        "pre_scatter_ENU_mm": [
+          3.806284977993521,
+          1.5175451259818966,
+          6.1726717068059616
+        ],
+        "post_scatter_ENU_mm": [
+          1.973453354612644,
+          1.9099763393021936,
+          8.062140714768391
+        ],
+        "post1_absolute_mm": [
+          -1.1549999999260763,
+          0.9368574246764183,
+          -14.932999999984986
+        ],
+        "post3_absolute_mm": [
+          0.28366666674628505,
+          -0.6664758548140526,
+          -3.9336666666827114
+        ],
+        "preweek_change_absolute_mm": [
+          1.0238571426270937,
+          -2.4239998310804367,
+          1.7774285714153848
+        ],
+        "post14_absolute_mm": [
+          2.700714285765571,
+          0.024857930839061737,
+          2.0477142857373565
+        ],
+        "ENU_relative_mm": [
+          0.7122857141439454,
+          1.575143076479435,
+          -0.39299999998831936
+        ],
+        "post1_relative_mm": [
+          -1.4224285714590224,
+          2.4548573419451714,
+          -17.626714285697176
+        ],
+        "post3_relative_mm": [
+          -0.4777619046762993,
+          1.9655236974358559,
+          -6.9793809524014705
+        ],
+        "preweek_change_relative_mm": [
+          1.007428571483615,
+          -1.6222856938838959,
+          -1.146285714298756
+        ],
+        "post14_relative_mm": [
+          1.3005000000703149,
+          1.6436437144875526,
+          0.6582142857354256
+        ]
+      },
+      {
+        "station": "J173",
+        "pre": [
+          "2021-03-13",
+          "2021-03-14",
+          "2021-03-15",
+          "2021-03-16",
+          "2021-03-17",
+          "2021-03-18",
+          "2021-03-19"
+        ],
+        "prior_week": [
+          "2021-03-06",
+          "2021-03-07",
+          "2021-03-08",
+          "2021-03-09",
+          "2021-03-10",
+          "2021-03-11",
+          "2021-03-12"
+        ],
+        "post7": [
+          "2021-03-21",
+          "2021-03-22",
+          "2021-03-23",
+          "2021-03-24",
+          "2021-03-25",
+          "2021-03-26",
+          "2021-03-27"
+        ],
+        "post14": [
+          "2021-03-21",
+          "2021-03-22",
+          "2021-03-23",
+          "2021-03-24",
+          "2021-03-25",
+          "2021-03-26",
+          "2021-03-27",
+          "2021-03-28",
+          "2021-03-29",
+          "2021-03-30",
+          "2021-03-31",
+          "2021-04-01",
+          "2021-04-02",
+          "2021-04-03"
+        ],
+        "coverage_pass": true,
+        "lat_deg": 38.8153265926,
+        "lon_deg": 140.99062976660002,
+        "ENU_absolute_mm": [
+          15.30328571436712,
+          -12.014571577310562,
+          -9.083857142840657
+        ],
+        "pre_scatter_ENU_mm": [
+          1.88337364476802,
+          0.7963382907645034,
+          9.66893790641262
+        ],
+        "post_scatter_ENU_mm": [
+          1.5810256917821728,
+          0.7287922696177139,
+          2.4445833611331373
+        ],
+        "post1_absolute_mm": [
+          11.89157142869135,
+          -12.593143619596958,
+          -10.155714285701833
+        ],
+        "post3_absolute_mm": [
+          14.403571428715622,
+          -12.611810117959976,
+          -9.11138095237618
+        ],
+        "preweek_change_absolute_mm": [
+          2.3041428570422795,
+          -1.2972848489880562,
+          8.686857142848226
+        ],
+        "post14_absolute_mm": [
+          16.337571428721276,
+          -10.918214917182922,
+          -9.402499999993097
+        ],
+        "ENU_relative_mm": [
+          14.185714285872564,
+          -9.891143068671227,
+          -9.884571428557365
+        ],
+        "post1_relative_mm": [
+          11.624142857158404,
+          -11.075143702328205,
+          -12.849428571414023
+        ],
+        "post3_relative_mm": [
+          13.642142857293038,
+          -9.979810565710068,
+          -12.15709523809494
+        ],
+        "preweek_change_relative_mm": [
+          2.287714285898801,
+          -0.49557071179151535,
+          5.763142857134085
+        ],
+        "post14_relative_mm": [
+          14.93735714302602,
+          -9.299429133534431,
+          -10.791999999995028
+        ]
+      },
+      {
+        "station": "J198",
+        "pre": [
+          "2021-03-13",
+          "2021-03-14",
+          "2021-03-15",
+          "2021-03-16",
+          "2021-03-17",
+          "2021-03-18",
+          "2021-03-19"
+        ],
+        "prior_week": [
+          "2021-03-06",
+          "2021-03-07",
+          "2021-03-08",
+          "2021-03-09",
+          "2021-03-10",
+          "2021-03-11",
+          "2021-03-12"
+        ],
+        "post7": [
+          "2021-03-21",
+          "2021-03-22",
+          "2021-03-23",
+          "2021-03-24",
+          "2021-03-25",
+          "2021-03-26",
+          "2021-03-27"
+        ],
+        "post14": [
+          "2021-03-21",
+          "2021-03-22",
+          "2021-03-23",
+          "2021-03-24",
+          "2021-03-25",
+          "2021-03-26",
+          "2021-03-27",
+          "2021-03-28",
+          "2021-03-29",
+          "2021-03-30",
+          "2021-03-31",
+          "2021-04-01",
+          "2021-04-02",
+          "2021-04-03"
+        ],
+        "coverage_pass": true,
+        "lat_deg": 37.9636029229,
+        "lon_deg": 140.09355734459996,
+        "ENU_absolute_mm": [
+          4.656428571365723,
+          0.7841438055038452,
+          1.2549999999578176
+        ],
+        "pre_scatter_ENU_mm": [
+          2.459094393917504,
+          0.45401772282403585,
+          3.578679544983268
+        ],
+        "post_scatter_ENU_mm": [
+          1.3239853617412174,
+          0.7093763123797479,
+          3.97908322176511
+        ],
+        "post1_absolute_mm": [
+          2.675714285601316,
+          0.3071436658501625,
+          1.2175714285831418
+        ],
+        "post3_absolute_mm": [
+          4.324047618979421,
+          0.5658101290464401,
+          1.9752380952127169
+        ],
+        "preweek_change_absolute_mm": [
+          1.8402857143655638,
+          -1.4317147433757782,
+          4.058571428572577
+        ],
+        "post14_absolute_mm": [
+          5.722499999933461,
+          1.5472862869501114,
+          2.5192857142428693
+        ],
+        "ENU_relative_mm": [
+          3.5388571428711657,
+          2.907572314143181,
+          0.4542857142411094
+        ],
+        "post1_relative_mm": [
+          2.40828571406837,
+          1.8251435831189156,
+          -1.476142857129048
+        ],
+        "post3_relative_mm": [
+          3.5626190475568364,
+          3.1978096812963486,
+          -1.0704761905060423
+        ],
+        "preweek_change_relative_mm": [
+          1.8238571432220851,
+          -0.6300006061792374,
+          1.1348571428584364
+        ],
+        "post14_relative_mm": [
+          4.322285714238205,
+          3.1660720705986023,
+          1.1297857142409384
+        ]
+      },
+      {
+        "station": "G184",
+        "pre": [
+          "2021-03-13",
+          "2021-03-14",
+          "2021-03-15",
+          "2021-03-16",
+          "2021-03-17",
+          "2021-03-18",
+          "2021-03-19"
+        ],
+        "prior_week": [
+          "2021-03-06",
+          "2021-03-07",
+          "2021-03-08",
+          "2021-03-09",
+          "2021-03-10",
+          "2021-03-11",
+          "2021-03-12"
+        ],
+        "post7": [
+          "2021-03-21",
+          "2021-03-22",
+          "2021-03-23",
+          "2021-03-24",
+          "2021-03-25",
+          "2021-03-26",
+          "2021-03-27"
+        ],
+        "post14": [
+          "2021-03-21",
+          "2021-03-22",
+          "2021-03-23",
+          "2021-03-24",
+          "2021-03-25",
+          "2021-03-26",
+          "2021-03-27",
+          "2021-03-28",
+          "2021-03-29",
+          "2021-03-30",
+          "2021-03-31",
+          "2021-04-01",
+          "2021-04-02",
+          "2021-04-03"
+        ],
+        "coverage_pass": true,
+        "lat_deg": 39.7358308152,
+        "lon_deg": 141.9671557533,
+        "ENU_absolute_mm": [
+          0.5791428575321333,
+          -2.0881425589323044,
+          3.036428571419947
+        ],
+        "pre_scatter_ENU_mm": [
+          0.8578931280576695,
+          1.481725495604197,
+          7.206496761357011
+        ],
+        "post_scatter_ENU_mm": [
+          1.9468719233045895,
+          1.9444744928872129,
+          4.585304268865615
+        ],
+        "post1_absolute_mm": [
+          -2.796428571400611,
+          -5.292286165058613,
+          6.518714285711269
+        ],
+        "post3_absolute_mm": [
+          0.7379047619906487,
+          -2.272285521030426,
+          2.9157142857130225
+        ],
+        "preweek_change_absolute_mm": [
+          0.9585714287823066,
+          -0.8840002119541168,
+          1.7707142857261715
+        ],
+        "post14_absolute_mm": [
+          1.3413571432465687,
+          -0.9660003706812859,
+          1.944999999992092
+        ],
+        "ENU_relative_mm": [
+          -0.5384285709624237,
+          0.03528594970703125,
+          2.2357142857032386
+        ],
+        "post1_relative_mm": [
+          -3.063857142933557,
+          -3.7742862477898598,
+          3.824999999999079
+        ],
+        "post3_relative_mm": [
+          -0.02352380943193566,
+          0.3597140312194824,
+          -0.13000000000573664
+        ],
+        "preweek_change_relative_mm": [
+          0.942142857638828,
+          -0.08228607475757599,
+          -1.1529999999879692
+        ],
+        "post14_relative_mm": [
+          -0.05885714244868723,
+          0.652785412967205,
+          0.5554999999901611
+        ]
+      },
+      {
+        "station": "G179",
+        "pre": [
+          "2021-03-13",
+          "2021-03-14",
+          "2021-03-15",
+          "2021-03-16",
+          "2021-03-17",
+          "2021-03-18",
+          "2021-03-19"
+        ],
+        "prior_week": [
+          "2021-03-06",
+          "2021-03-07",
+          "2021-03-08",
+          "2021-03-09",
+          "2021-03-10",
+          "2021-03-11",
+          "2021-03-12"
+        ],
+        "post7": [
+          "2021-03-21",
+          "2021-03-22",
+          "2021-03-23",
+          "2021-03-24",
+          "2021-03-25",
+          "2021-03-26",
+          "2021-03-27"
+        ],
+        "post14": [
+          "2021-03-21",
+          "2021-03-22",
+          "2021-03-23",
+          "2021-03-24",
+          "2021-03-25",
+          "2021-03-26",
+          "2021-03-27",
+          "2021-03-28",
+          "2021-03-29",
+          "2021-03-30",
+          "2021-03-31",
+          "2021-04-01",
+          "2021-04-02",
+          "2021-04-03"
+        ],
+        "coverage_pass": true,
+        "lat_deg": 38.257741324,
+        "lon_deg": 140.75475004600003,
+        "ENU_absolute_mm": [
+          13.606714285742783,
+          0.07857196033000946,
+          -6.126857142874087
+        ],
+        "pre_scatter_ENU_mm": [
+          1.8870699510452293,
+          0.6039435092264905,
+          4.988733334794313
+        ],
+        "post_scatter_ENU_mm": [
+          1.4418534038009956,
+          0.9103426326833757,
+          3.4132935567778926
+        ],
+        "post1_absolute_mm": [
+          13.944999999694119,
+          -0.3447141498327255,
+          -9.41457142857871
+        ],
+        "post3_absolute_mm": [
+          13.160333332962182,
+          -0.5597136914730072,
+          -8.881238095256094
+        ],
+        "preweek_change_absolute_mm": [
+          1.8572857143226429,
+          -1.6348576173186302,
+          5.0132857143125875
+        ],
+        "post14_absolute_mm": [
+          14.120785713657824,
+          1.2058569118380547,
+          -6.200285714271558
+        ],
+        "ENU_relative_mm": [
+          12.489142857248225,
+          2.202000468969345,
+          -6.927571428590795
+        ],
+        "post1_relative_mm": [
+          13.677571428161173,
+          1.1732857674360275,
+          -12.1082857142909
+        ],
+        "post3_relative_mm": [
+          12.398904761539598,
+          2.0722858607769012,
+          -11.926952380974853
+        ],
+        "preweek_change_relative_mm": [
+          1.8408571431791643,
+          -0.8331434801220894,
+          2.089571428598447
+        ],
+        "post14_relative_mm": [
+          12.720571427962568,
+          2.8246426954865456,
+          -7.589785714273489
+        ]
+      },
+      {
+        "station": "S070",
+        "pre": [
+          "2021-03-13",
+          "2021-03-14",
+          "2021-03-15",
+          "2021-03-16",
+          "2021-03-17",
+          "2021-03-18",
+          "2021-03-19"
+        ],
+        "prior_week": [
+          "2021-03-06",
+          "2021-03-07",
+          "2021-03-08",
+          "2021-03-09",
+          "2021-03-10",
+          "2021-03-11",
+          "2021-03-12"
+        ],
+        "post7": [
+          "2021-03-21",
+          "2021-03-22",
+          "2021-03-23",
+          "2021-03-24",
+          "2021-03-25",
+          "2021-03-26",
+          "2021-03-27"
+        ],
+        "post14": [
+          "2021-03-21",
+          "2021-03-22",
+          "2021-03-23",
+          "2021-03-24",
+          "2021-03-25",
+          "2021-03-26",
+          "2021-03-27",
+          "2021-03-28",
+          "2021-03-29",
+          "2021-03-30",
+          "2021-03-31",
+          "2021-04-01",
+          "2021-04-02",
+          "2021-04-03"
+        ],
+        "coverage_pass": true,
+        "lat_deg": 37.636183477,
+        "lon_deg": 140.9835985236,
+        "ENU_absolute_mm": [
+          2.4278571424929396,
+          -1.7135716043412685,
+          -1.8768571428608993
+        ],
+        "pre_scatter_ENU_mm": [
+          1.9039863445288139,
+          1.0227696540515194,
+          4.504087180918153
+        ],
+        "post_scatter_ENU_mm": [
+          1.6118427786117497,
+          0.728348797886159,
+          2.852693138572505
+        ],
+        "post1_absolute_mm": [
+          1.6399999997247505,
+          -2.199571579694748,
+          -4.310000000018022
+        ],
+        "post3_absolute_mm": [
+          3.141999999570544,
+          -2.1622376516461372,
+          -1.620333333349322
+        ],
+        "preweek_change_absolute_mm": [
+          0.5717142860248714,
+          -0.584285706281662,
+          5.809285714306611
+        ],
+        "post14_absolute_mm": [
+          2.530785713588557,
+          -1.062643714249134,
+          -1.6850000000090404
+        ],
+        "ENU_relative_mm": [
+          1.3102857139983826,
+          0.4098569042980671,
+          -2.6775714285776075
+        ],
+        "post1_relative_mm": [
+          1.3725714281918044,
+          -0.6815716624259949,
+          -7.0037142857302115
+        ],
+        "post3_relative_mm": [
+          2.3805714281479595,
+          0.4697619006037712,
+          -4.666047619068081
+        ],
+        "preweek_change_relative_mm": [
+          0.5552857148813928,
+          0.21742843091487885,
+          2.8855714285924705
+        ],
+        "post14_relative_mm": [
+          1.130571427893301,
+          0.5561420693993568,
+          -3.0745000000109712
+        ]
+      },
+      {
+        "station": "J910",
+        "pre": [
+          "2021-03-13",
+          "2021-03-14",
+          "2021-03-15",
+          "2021-03-16",
+          "2021-03-17",
+          "2021-03-18",
+          "2021-03-19"
+        ],
+        "prior_week": [
+          "2021-03-06",
+          "2021-03-07",
+          "2021-03-08",
+          "2021-03-09",
+          "2021-03-10",
+          "2021-03-11",
+          "2021-03-12"
+        ],
+        "post7": [
+          "2021-03-21",
+          "2021-03-22",
+          "2021-03-23",
+          "2021-03-24",
+          "2021-03-25",
+          "2021-03-26",
+          "2021-03-27"
+        ],
+        "post14": [
+          "2021-03-21",
+          "2021-03-22",
+          "2021-03-23",
+          "2021-03-24",
+          "2021-03-25",
+          "2021-03-26",
+          "2021-03-27",
+          "2021-03-28",
+          "2021-03-29",
+          "2021-03-30",
+          "2021-03-31",
+          "2021-04-01",
+          "2021-04-02",
+          "2021-04-03"
+        ],
+        "coverage_pass": true,
+        "lat_deg": 39.2353559179,
+        "lon_deg": 141.31171868119998,
+        "ENU_absolute_mm": [
+          3.9901428569919517,
+          -8.101713843643665,
+          -5.601571428542229
+        ],
+        "pre_scatter_ENU_mm": [
+          1.9176691953484026,
+          2.205748269670274,
+          3.912971067033884
+        ],
+        "post_scatter_ENU_mm": [
+          0.8334687985121255,
+          1.6649116998685105,
+          3.7199292747944352
+        ],
+        "post1_absolute_mm": [
+          3.6428571428359646,
+          -7.097000256180763,
+          -7.413714285689821
+        ],
+        "post3_absolute_mm": [
+          3.213857142782217,
+          -7.499000057578087,
+          -8.497047619016485
+        ],
+        "preweek_change_absolute_mm": [
+          1.7550000001165245,
+          -2.212999388575554,
+          4.877142857168337
+        ],
+        "post14_absolute_mm": [
+          5.0452142857011495,
+          -7.611356675624847,
+          -3.0052142857357467
+        ],
+        "ENU_relative_mm": [
+          2.8725714284973947,
+          -5.97828533500433,
+          -6.402285714258937
+        ],
+        "post1_relative_mm": [
+          3.3754285713030185,
+          -5.57900033891201,
+          -10.10742857140201
+        ],
+        "post3_relative_mm": [
+          2.4524285713596328,
+          -4.867000505328178,
+          -11.542761904735244
+        ],
+        "preweek_change_relative_mm": [
+          1.7385714289730458,
+          -1.411285251379013,
+          1.9534285714541966
+        ],
+        "post14_relative_mm": [
+          3.6450000000058935,
+          -5.9925708919763565,
+          -4.3947142857376775
+        ]
+      },
+      {
+        "station": "J175",
+        "pre": [
+          "2021-03-13",
+          "2021-03-14",
+          "2021-03-15",
+          "2021-03-16",
+          "2021-03-17",
+          "2021-03-18",
+          "2021-03-19"
+        ],
+        "prior_week": [
+          "2021-03-06",
+          "2021-03-07",
+          "2021-03-08",
+          "2021-03-09",
+          "2021-03-10",
+          "2021-03-11",
+          "2021-03-12"
+        ],
+        "post7": [
+          "2021-03-21",
+          "2021-03-22",
+          "2021-03-23",
+          "2021-03-24",
+          "2021-03-25",
+          "2021-03-26",
+          "2021-03-27"
+        ],
+        "post14": [
+          "2021-03-21",
+          "2021-03-22",
+          "2021-03-23",
+          "2021-03-24",
+          "2021-03-25",
+          "2021-03-26",
+          "2021-03-27",
+          "2021-03-28",
+          "2021-03-29",
+          "2021-03-30",
+          "2021-03-31",
+          "2021-04-01",
+          "2021-04-02",
+          "2021-04-03"
+        ],
+        "coverage_pass": true,
+        "lat_deg": 38.6826785612,
+        "lon_deg": 141.44943689590002,
+        "ENU_absolute_mm": [
+          12.809142857804545,
+          -9.422428905963898,
+          -10.903285714263689
+        ],
+        "pre_scatter_ENU_mm": [
+          2.8117430452844108,
+          0.7107999879668152,
+          3.849169471332143
+        ],
+        "post_scatter_ENU_mm": [
+          2.574982644446157,
+          1.549476834085792,
+          3.654844931892482
+        ],
+        "post1_absolute_mm": [
+          8.690571429724514,
+          -11.404428631067276,
+          -12.734428571420153
+        ],
+        "post3_absolute_mm": [
+          10.77590476234036,
+          -10.419094935059547,
+          -14.01676190474177
+        ],
+        "preweek_change_absolute_mm": [
+          0.15899999925750308,
+          -1.921284943819046,
+          3.055428571414609
+        ],
+        "post14_absolute_mm": [
+          14.215142857210594,
+          -8.708000183105469,
+          -8.439857142832352
+        ],
+        "ENU_relative_mm": [
+          11.691571429309988,
+          -7.299000397324562,
+          -11.703999999980397
+        ],
+        "post1_relative_mm": [
+          8.423142858191568,
+          -9.886428713798523,
+          -15.428142857132343
+        ],
+        "post3_relative_mm": [
+          10.014476190917776,
+          -7.787095382809639,
+          -17.06247619046053
+        ],
+        "preweek_change_relative_mm": [
+          0.14257142811402446,
+          -1.1195708066225052,
+          0.13171428570046828
+        ],
+        "post14_relative_mm": [
+          12.814928571515338,
+          -7.089214399456978,
+          -9.829357142834283
+        ]
+      },
+      {
+        "station": "J803",
+        "pre": [
+          "2021-03-13",
+          "2021-03-14",
+          "2021-03-15",
+          "2021-03-16",
+          "2021-03-17",
+          "2021-03-18",
+          "2021-03-19"
+        ],
+        "prior_week": [
+          "2021-03-06",
+          "2021-03-07",
+          "2021-03-08",
+          "2021-03-09",
+          "2021-03-10",
+          "2021-03-11",
+          "2021-03-12"
+        ],
+        "post7": [
+          "2021-03-21",
+          "2021-03-22",
+          "2021-03-23",
+          "2021-03-24",
+          "2021-03-25",
+          "2021-03-26",
+          "2021-03-27"
+        ],
+        "post14": [
+          "2021-03-21",
+          "2021-03-22",
+          "2021-03-23",
+          "2021-03-24",
+          "2021-03-25",
+          "2021-03-26",
+          "2021-03-27",
+          "2021-03-28",
+          "2021-03-29",
+          "2021-03-30",
+          "2021-03-31",
+          "2021-04-01",
+          "2021-04-02",
+          "2021-04-03"
+        ],
+        "coverage_pass": true,
+        "lat_deg": 38.288976112,
+        "lon_deg": 140.19995094119997,
+        "ENU_absolute_mm": [
+          8.78971428571429,
+          -1.4817137271165848,
+          -4.020857142904788
+        ],
+        "pre_scatter_ENU_mm": [
+          1.1785282387467466,
+          0.6762653118314341,
+          6.4831425213699765
+        ],
+        "post_scatter_ENU_mm": [
+          1.5080053523968053,
+          1.0954160497588403,
+          5.648160547598547
+        ],
+        "post1_absolute_mm": [
+          5.672857142856813,
+          -2.612571232020855,
+          -1.6925714286344373
+        ],
+        "post3_absolute_mm": [
+          8.067523809523358,
+          -2.41957139223814,
+          -4.048571428597825
+        ],
+        "preweek_change_absolute_mm": [
+          0.9625714285723674,
+          -0.9877150878310204,
+          6.28657142863176
+        ],
+        "post14_absolute_mm": [
+          9.769214285713979,
+          -0.30385609716176987,
+          -3.1853571428541727
+        ],
+        "ENU_relative_mm": [
+          7.6721428572197325,
+          0.6417147815227509,
+          -4.821571428621496
+        ],
+        "post1_relative_mm": [
+          5.405428571323867,
+          -1.094571314752102,
+          -4.386285714346627
+        ],
+        "post3_relative_mm": [
+          7.306095238100774,
+          0.21242816001176834,
+          -7.094285714316584
+        ],
+        "preweek_change_relative_mm": [
+          0.9461428574288888,
+          -0.18600095063447952,
+          3.362857142917619
+        ],
+        "post14_relative_mm": [
+          8.369000000018723,
+          1.314929686486721,
+          -4.574857142856104
+        ]
+      },
+      {
+        "station": "J936",
+        "pre": [
+          "2021-03-13",
+          "2021-03-14",
+          "2021-03-15",
+          "2021-03-16",
+          "2021-03-17",
+          "2021-03-18",
+          "2021-03-19"
+        ],
+        "prior_week": [
+          "2021-03-06",
+          "2021-03-07",
+          "2021-03-08",
+          "2021-03-09",
+          "2021-03-10",
+          "2021-03-11",
+          "2021-03-12"
+        ],
+        "post7": [
+          "2021-03-21",
+          "2021-03-22",
+          "2021-03-23",
+          "2021-03-24",
+          "2021-03-25",
+          "2021-03-26",
+          "2021-03-27"
+        ],
+        "post14": [
+          "2021-03-21",
+          "2021-03-22",
+          "2021-03-23",
+          "2021-03-24",
+          "2021-03-25",
+          "2021-03-26",
+          "2021-03-27",
+          "2021-03-28",
+          "2021-03-29",
+          "2021-03-30",
+          "2021-03-31",
+          "2021-04-01",
+          "2021-04-02",
+          "2021-04-03"
+        ],
+        "coverage_pass": true,
+        "lat_deg": 37.8334914742,
+        "lon_deg": 140.44683046980003,
+        "ENU_absolute_mm": [
+          5.283999999846856,
+          1.6360003501176834,
+          -0.19900000000916407
+        ],
+        "pre_scatter_ENU_mm": [
+          2.285651110553372,
+          1.599406311628474,
+          8.602405145412938
+        ],
+        "post_scatter_ENU_mm": [
+          1.1009208264712331,
+          1.6392927707578395,
+          8.915769117260167
+        ],
+        "post1_absolute_mm": [
+          7.044999999379797,
+          1.3924287632107735,
+          5.274571428572017
+        ],
+        "post3_absolute_mm": [
+          5.473999999594525,
+          0.9250952862203121,
+          4.712571428569845
+        ],
+        "preweek_change_absolute_mm": [
+          0.24357142865483183,
+          -0.946857500821352,
+          0.5845714285612758
+        ],
+        "post14_absolute_mm": [
+          6.509285713036661,
+          2.134572248905897,
+          1.7170714285725808
+        ],
+        "ENU_relative_mm": [
+          4.166428571352299,
+          3.759428858757019,
+          -0.9997142857258723
+        ],
+        "post1_relative_mm": [
+          6.777571427846851,
+          2.9104286804795265,
+          2.580857142859827
+        ],
+        "post3_relative_mm": [
+          4.712571428171941,
+          3.5570948384702206,
+          1.6668571428510859
+        ],
+        "preweek_change_relative_mm": [
+          0.2271428575113532,
+          -0.14514336362481117,
+          -2.339142857152865
+        ],
+        "post14_relative_mm": [
+          5.109071427341405,
+          3.753358032554388,
+          0.3275714285706499
+        ]
+      },
+      {
+        "station": "J154",
+        "pre": [
+          "2021-03-13",
+          "2021-03-14",
+          "2021-03-15",
+          "2021-03-16",
+          "2021-03-17",
+          "2021-03-18",
+          "2021-03-19"
+        ],
+        "prior_week": [
+          "2021-03-06",
+          "2021-03-07",
+          "2021-03-08",
+          "2021-03-09",
+          "2021-03-10",
+          "2021-03-11",
+          "2021-03-12"
+        ],
+        "post7": [
+          "2021-03-21",
+          "2021-03-22",
+          "2021-03-23",
+          "2021-03-24",
+          "2021-03-25",
+          "2021-03-26",
+          "2021-03-27"
+        ],
+        "post14": [
+          "2021-03-21",
+          "2021-03-22",
+          "2021-03-23",
+          "2021-03-24",
+          "2021-03-25",
+          "2021-03-26",
+          "2021-03-27",
+          "2021-03-28",
+          "2021-03-29",
+          "2021-03-30",
+          "2021-03-31",
+          "2021-04-01",
+          "2021-04-02",
+          "2021-04-03"
+        ],
+        "coverage_pass": true,
+        "lat_deg": 40.5776356067,
+        "lon_deg": 139.9281280897,
+        "ENU_absolute_mm": [
+          1.117571428494557,
+          -2.1234285086393356,
+          0.8007142857167082
+        ],
+        "pre_scatter_ENU_mm": [
+          0.6399124569215582,
+          1.062121337893613,
+          3.7173709667944186
+        ],
+        "post_scatter_ENU_mm": [
+          0.8917879845587803,
+          1.6721921666232118,
+          4.141284261351758
+        ],
+        "post1_absolute_mm": [
+          0.2674285715329461,
+          -1.517999917268753,
+          2.69371428571219
+        ],
+        "post3_absolute_mm": [
+          0.7614285714225844,
+          -2.6319995522499084,
+          3.045714285718759
+        ],
+        "preweek_change_absolute_mm": [
+          0.01642857114347862,
+          -0.8017141371965408,
+          2.9237142857141407
+        ],
+        "post14_absolute_mm": [
+          1.400214285695256,
+          -1.618785783648491,
+          1.3895000000019309
+        ],
+        "ENU_relative_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "post1_relative_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "post3_relative_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "preweek_change_relative_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "post14_relative_mm": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    ]
+  },
+  "F5_VS_NGL_CHECK": {
+    "event": "us7000dl6y",
+    "source": "GSI F5 single station daily position service, https://terras.gsi.go.jp/pos_main.php; NGL IGS20. Both process overlapping original GEONET observations and do not independently validate the underlying station.",
+    "window": "2021-03-21..27 minus 2021-03-13..19, event day excluded",
+    "stations": {
+      "J154": {
+        "GSI_code": "950154",
+        "GSI_F5_absolute_ENU_mm": [
+          2.0702686970343667,
+          -1.9836526776739671,
+          -1.2635890140535977
+        ],
+        "NGL_IGS20_absolute_ENU_mm": [
+          1.117571428494557,
+          -2.1234285086393356,
+          0.8007142857167082
+        ],
+        "GSI_minus_NGL_absolute_ENU_mm": [
+          0.9526972685398096,
+          0.1397758309653685,
+          -2.064303299770306
+        ],
+        "GSI_lat_lon_deg": [
+          40.577635656999995,
+          139.92812818
+        ],
+        "NGL_lat_lon_deg": [
+          40.5776356067,
+          139.9281280897
+        ],
+        "GSI_file_sha256": "a8b853ecaf7e33dc5359701faf8f9114ca905d72221b45796d1aff9926b2327a"
+      },
+      "J175": {
+        "GSI_code": "950175",
+        "GSI_F5_absolute_ENU_mm": [
+          13.57204141630188,
+          -8.647954823104433,
+          -13.267210853090464
+        ],
+        "NGL_IGS20_absolute_ENU_mm": [
+          12.809142857804545,
+          -9.422428905963898,
+          -10.903285714263689
+        ],
+        "GSI_minus_NGL_absolute_ENU_mm": [
+          0.7628985584973353,
+          0.7744740828594647,
+          -2.363925138826776
+        ],
+        "GSI_lat_lon_deg": [
+          38.68267861928571,
+          141.44943691285715
+        ],
+        "NGL_lat_lon_deg": [
+          38.6826785612,
+          141.44943689590002
+        ],
+        "GSI_file_sha256": "9be38b30f89fe2b0014e2a3aa1f45aa8c572583433500ed2c2242c38ce1b4994"
+      }
+    },
+    "GSI_relative_ENU_mm": [
+      11.501772719267514,
+      -6.664302145430466,
+      -12.003621839036867
+    ],
+    "NGL_relative_ENU_mm": [
+      11.691571429309988,
+      -7.299000397324562,
+      -11.703999999980397
+    ],
+    "GSI_minus_NGL_relative_ENU_mm": [
+      -0.18979871004247428,
+      0.634698251894096,
+      -0.29962183905647066
+    ]
+  },
+  "GRADIENT_F5_CHECK": {
+    "note": "Different processing of common GEONET observations; not independent station validation. J154 reference; event day excluded.",
+    "stations": {
+      "J550": {
+        "GSI_code": "960550",
+        "GSI_F5_relative_ENU_mm": [
+          1.9786903620778213,
+          -1.5526582423753934,
+          10.834997380029739
+        ],
+        "NGL_IGS20_relative_ENU_mm": [
+          2.037571428630258,
+          -1.7122859135270119,
+          7.942714285704255
+        ],
+        "GSI_minus_NGL_relative_ENU_mm": [
+          -0.058881066552436856,
+          0.15962767115161847,
+          2.8922830943254834
+        ],
+        "GSI_lat_lon_deg": [
+          38.30116673857143,
+          141.50075991428568
+        ],
+        "NGL_lat_lon_deg": [
+          38.3011666852,
+          141.50075986579998
+        ],
+        "GSI_file_sha256": "364f98473bbbccb0d9bde72206ef10204068c7b7fa154998a7db59eb14258856"
+      },
+      "J173": {
+        "GSI_code": "950173",
+        "GSI_F5_relative_ENU_mm": [
+          14.055197047511614,
+          -9.22975329205296,
+          -9.82196500880481
+        ],
+        "NGL_IGS20_relative_ENU_mm": [
+          14.185714285872564,
+          -9.891143068671227,
+          -9.884571428557365
+        ],
+        "GSI_minus_NGL_relative_ENU_mm": [
+          -0.13051723836094986,
+          0.6613897766182664,
+          0.0626064197525551
+        ],
+        "GSI_lat_lon_deg": [
+          38.81532665785714,
+          140.9906298042857
+        ],
+        "NGL_lat_lon_deg": [
+          38.8153265926,
+          140.99062976660002
+        ],
+        "GSI_file_sha256": "008490ca026d2421ec4142f5e33ac7de75c087659ddcf181dce4af062d3b1b8b"
+      }
+    }
+  },
+  "WINDOW_DIAGNOSTIC": {
+    "description": "Changes relative to the seven-day post minus pre estimate, except preweek = prior seven-day to the chosen pre seven-day drift; date support differs and does not uniquely identify postseismic or coseismic motion.",
+    "windows": {
+      "preweek_change_relative_mm": {
+        "n": 15,
+        "RMS_horizontal_component_mm": 1.1054969781063542,
+        "largest_station": "J163",
+        "max_vector_norm_mm": 2.3846698883946904
+      },
+      "post1_relative_mm": {
+        "n": 15,
+        "RMS_horizontal_component_mm": 1.676123489138331,
+        "largest_station": "G184",
+        "max_vector_norm_mm": 4.570626849795271
+      },
+      "post3_relative_mm": {
+        "n": 15,
+        "RMS_horizontal_component_mm": 0.578694223518437,
+        "largest_station": "J175",
+        "max_vector_norm_mm": 1.7466783199815323
+      },
+      "post14_relative_mm": {
+        "n": 15,
+        "RMS_horizontal_component_mm": 0.5318243291508729,
+        "largest_station": "J175",
+        "max_vector_norm_mm": 1.1427779459917264
+      }
+    }
+  },
+  "GF_PREFLIGHT": {
+    "NP1": {
+      "model": "[local path omitted]",
+      "strike": 23.091024748510165,
+      "dip": 71.05504949417904,
+      "fault_depth_km": [
+        12.58320875503587,
+        73.41679124496414
+      ],
+      "velocity_layer_boundaries_km": [
+        0.0,
+        0.14199999,
+        13.04099999,
+        23.90499899,
+        34.08199899,
+        230.08199899,
+        266.08199899,
+        374.08199899,
+        410.08199899,
+        443.41499898999996,
+        543.41499899,
+        576.7479989899999,
+        610.0809989899999,
+        680.0809989899999,
+        705.3309989899999,
+        705.3309989899999
+      ],
+      "gf_shape": [
+        16,
+        225,
+        6
+      ],
+      "all_gf_finite": true,
+      "GF_relative_reference": "J154: raw GF station minus raw GF J154, same differencing as observations; frame-component approximations and datum differences remain",
+      "FN_vs_okada_correlation_UNE": [
+        0.9963852912955289,
+        0.9971968464861569,
+        0.9957748191858526
+      ],
+      "FN_vs_Okada_absolute_horizontal_component_RMS_mm": 1.4013905998863116,
+      "FN_vs_Okada_max_horizontal_abs_diff_mm": 3.4995111558464465,
+      "baseline_horizontal_rms_mm": 3.523795532886748,
+      "zero_model_horizontal_rms_mm": 5.52778004987256,
+      "NGL_J154_reference_ENU_mm": [
+        1.117571428494557,
+        -2.1234285086393356,
+        0.8007142857167082
+      ],
+      "station_metrics": [
+        {
+          "name": "J550",
+          "relative_observed_UNE_mm": [
+            0.0,
+            -1.7122859135270119,
+            2.037571428630258
+          ],
+          "relative_FN_UNE_mm": [
+            24.766065934207,
+            -11.317180847122062,
+            -7.55243024030798
+          ]
+        },
+        {
+          "name": "S054",
+          "relative_observed_UNE_mm": [
+            0.0,
+            -2.3898575454950333,
+            1.2852857141751883
+          ],
+          "relative_FN_UNE_mm": [
+            19.6387721041818,
+            -10.958168792208426,
+            -7.135759166319574
+          ]
+        },
+        {
+          "name": "J163",
+          "relative_observed_UNE_mm": [
+            0.0,
+            -1.1118575930595398,
+            -0.6307142853074765
+          ],
+          "relative_FN_UNE_mm": [
+            -0.5759336788579041,
+            -1.3871171606728694,
+            0.3279483563098752
+          ]
+        },
+        {
+          "name": "J940",
+          "relative_observed_UNE_mm": [
+            0.0,
+            2.0272862166166306,
+            1.757857142820285
+          ],
+          "relative_FN_UNE_mm": [
+            -0.40237983573204195,
+            1.4252285191836647,
+            0.3247173184138159
+          ]
+        },
+        {
+          "name": "J933",
+          "relative_observed_UNE_mm": [
+            0.0,
+            -1.169285736978054,
+            9.01542857172899
+          ],
+          "relative_FN_UNE_mm": [
+            -1.9402543727918462,
+            -0.6492249046517755,
+            8.311094640927866
+          ]
+        },
+        {
+          "name": "S065",
+          "relative_observed_UNE_mm": [
+            0.0,
+            1.575143076479435,
+            0.7122857141439454
+          ],
+          "relative_FN_UNE_mm": [
+            -0.613945602417606,
+            1.3615192852701568,
+            -0.440591665157268
+          ]
+        },
+        {
+          "name": "J173",
+          "relative_observed_UNE_mm": [
+            0.0,
+            -9.891143068671227,
+            14.185714285872564
+          ],
+          "relative_FN_UNE_mm": [
+            -10.566358562391951,
+            -10.87414624931929,
+            18.5311020615843
+          ]
+        },
+        {
+          "name": "J198",
+          "relative_observed_UNE_mm": [
+            0.0,
+            2.907572314143181,
+            3.5388571428711657
+          ],
+          "relative_FN_UNE_mm": [
+            -0.8216506596469237,
+            1.977038956511799,
+            3.398806509391214
+          ]
+        },
+        {
+          "name": "G184",
+          "relative_observed_UNE_mm": [
+            0.0,
+            0.03528594970703125,
+            -0.5384285709624237
+          ],
+          "relative_FN_UNE_mm": [
+            -0.3790493869292879,
+            0.525361396514743,
+            -0.6481012701103719
+          ]
+        },
+        {
+          "name": "G179",
+          "relative_observed_UNE_mm": [
+            0.0,
+            2.202000468969345,
+            12.489142857248225
+          ],
+          "relative_FN_UNE_mm": [
+            -5.5566694260985505,
+            3.528514809829488,
+            12.744441610393393
+          ]
+        },
+        {
+          "name": "S070",
+          "relative_observed_UNE_mm": [
+            0.0,
+            0.4098569042980671,
+            1.3102857139983826
+          ],
+          "relative_FN_UNE_mm": [
+            -0.4387368758149668,
+            0.6058894253055692,
+            -0.46931207564591965
+          ]
+        },
+        {
+          "name": "J910",
+          "relative_observed_UNE_mm": [
+            0.0,
+            -5.97828533500433,
+            2.8725714284973947
+          ],
+          "relative_FN_UNE_mm": [
+            -3.532184004544487,
+            -6.656955513360547,
+            3.043177880594674
+          ]
+        },
+        {
+          "name": "J175",
+          "relative_observed_UNE_mm": [
+            0.0,
+            -7.299000397324562,
+            11.691571429309988
+          ],
+          "relative_FN_UNE_mm": [
+            -17.98362951357096,
+            -9.611756212195127,
+            10.421666405680142
+          ]
+        },
+        {
+          "name": "J803",
+          "relative_observed_UNE_mm": [
+            0.0,
+            0.6417147815227509,
+            7.6721428572197325
+          ],
+          "relative_FN_UNE_mm": [
+            -1.6088529273398224,
+            1.4787335363810217,
+            6.680077600618648
+          ]
+        },
+        {
+          "name": "J936",
+          "relative_observed_UNE_mm": [
+            0.0,
+            3.759428858757019,
+            4.166428571352299
+          ],
+          "relative_FN_UNE_mm": [
+            -1.0992466930754827,
+            2.487413085792292,
+            2.8862528153418947
+          ]
+        },
+        {
+          "name": "J154",
+          "relative_observed_UNE_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relative_FN_UNE_mm": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    "NP2": {
+      "model": "[local path omitted]",
+      "strike": 192.33358331217678,
+      "dip": 19.25907987962781,
+      "fault_depth_km": [
+        32.3927321415545,
+        53.60726785844551
+      ],
+      "velocity_layer_boundaries_km": [
+        0.0,
+        0.14199999,
+        13.04099999,
+        23.90499899,
+        34.08199899,
+        230.08199899,
+        266.08199899,
+        374.08199899,
+        410.08199899,
+        443.41499898999996,
+        543.41499899,
+        576.7479989899999,
+        610.0809989899999,
+        680.0809989899999,
+        705.3309989899999,
+        705.3309989899999
+      ],
+      "gf_shape": [
+        16,
+        225,
+        6
+      ],
+      "all_gf_finite": true,
+      "GF_relative_reference": "J154: raw GF station minus raw GF J154, same differencing as observations; frame-component approximations and datum differences remain",
+      "FN_vs_okada_correlation_UNE": [
+        0.9982122959954629,
+        0.9980027966533459,
+        0.9946657070355189
+      ],
+      "FN_vs_Okada_absolute_horizontal_component_RMS_mm": 1.5872000534581359,
+      "FN_vs_Okada_max_horizontal_abs_diff_mm": 3.853452706390641,
+      "baseline_horizontal_rms_mm": 3.9628650723355348,
+      "zero_model_horizontal_rms_mm": 5.52778004987256,
+      "NGL_J154_reference_ENU_mm": [
+        1.117571428494557,
+        -2.1234285086393356,
+        0.8007142857167082
+      ],
+      "station_metrics": [
+        {
+          "name": "J550",
+          "relative_observed_UNE_mm": [
+            0.0,
+            -1.7122859135270119,
+            2.037571428630258
+          ],
+          "relative_FN_UNE_mm": [
+            31.528025437517254,
+            -15.222295062416727,
+            -4.2454496953892695
+          ]
+        },
+        {
+          "name": "S054",
+          "relative_observed_UNE_mm": [
+            0.0,
+            -2.3898575454950333,
+            1.2852857141751883
+          ],
+          "relative_FN_UNE_mm": [
+            25.486868394533882,
+            -15.200940343092338,
+            -4.649983283111369
+          ]
+        },
+        {
+          "name": "J163",
+          "relative_observed_UNE_mm": [
+            0.0,
+            -1.1118575930595398,
+            -0.6307142853074765
+          ],
+          "relative_FN_UNE_mm": [
+            -0.5132884585828891,
+            -1.276966922269413,
+            0.275822425958689
+          ]
+        },
+        {
+          "name": "J940",
+          "relative_observed_UNE_mm": [
+            0.0,
+            2.0272862166166306,
+            1.757857142820285
+          ],
+          "relative_FN_UNE_mm": [
+            -0.44766141141435795,
+            1.425456023038072,
+            0.42516043562994
+          ]
+        },
+        {
+          "name": "J933",
+          "relative_observed_UNE_mm": [
+            0.0,
+            -1.169285736978054,
+            9.01542857172899
+          ],
+          "relative_FN_UNE_mm": [
+            -2.0632218572298493,
+            -0.9212193152497159,
+            9.075382220153987
+          ]
+        },
+        {
+          "name": "S065",
+          "relative_observed_UNE_mm": [
+            0.0,
+            1.575143076479435,
+            0.7122857141439454
+          ],
+          "relative_FN_UNE_mm": [
+            -0.573251125363167,
+            1.3538781584702997,
+            -0.005480288512483555
+          ]
+        },
+        {
+          "name": "J173",
+          "relative_observed_UNE_mm": [
+            0.0,
+            -9.891143068671227,
+            14.185714285872564
+          ],
+          "relative_FN_UNE_mm": [
+            -11.449803393965068,
+            -12.054272071261407,
+            19.043349032178114
+          ]
+        },
+        {
+          "name": "J198",
+          "relative_observed_UNE_mm": [
+            0.0,
+            2.907572314143181,
+            3.5388571428711657
+          ],
+          "relative_FN_UNE_mm": [
+            -0.8744813077456813,
+            2.028806669773342,
+            3.7621027053484135
+          ]
+        },
+        {
+          "name": "G184",
+          "relative_observed_UNE_mm": [
+            0.0,
+            0.03528594970703125,
+            -0.5384285709624237
+          ],
+          "relative_FN_UNE_mm": [
+            -0.3813067006429284,
+            0.5374714215377869,
+            -0.5932198709972327
+          ]
+        },
+        {
+          "name": "G179",
+          "relative_observed_UNE_mm": [
+            0.0,
+            2.202000468969345,
+            12.489142857248225
+          ],
+          "relative_FN_UNE_mm": [
+            -6.3619551740796965,
+            3.5581746898342175,
+            14.104223854375915
+          ]
+        },
+        {
+          "name": "S070",
+          "relative_observed_UNE_mm": [
+            0.0,
+            0.4098569042980671,
+            1.3102857139983826
+          ],
+          "relative_FN_UNE_mm": [
+            -0.5200429393289429,
+            0.4711330332515552,
+            -0.36415640172447794
+          ]
+        },
+        {
+          "name": "J910",
+          "relative_observed_UNE_mm": [
+            0.0,
+            -5.97828533500433,
+            2.8725714284973947
+          ],
+          "relative_FN_UNE_mm": [
+            -3.201584017173297,
+            -6.439424317299681,
+            2.762720647146468
+          ]
+        },
+        {
+          "name": "J175",
+          "relative_observed_UNE_mm": [
+            0.0,
+            -7.299000397324562,
+            11.691571429309988
+          ],
+          "relative_FN_UNE_mm": [
+            -9.885175190031251,
+            -6.441128804650655,
+            9.323812868037004
+          ]
+        },
+        {
+          "name": "J803",
+          "relative_observed_UNE_mm": [
+            0.0,
+            0.6417147815227509,
+            7.6721428572197325
+          ],
+          "relative_FN_UNE_mm": [
+            -1.7374706181968973,
+            1.4567680331211763,
+            7.3933514017838124
+          ]
+        },
+        {
+          "name": "J936",
+          "relative_observed_UNE_mm": [
+            0.0,
+            3.759428858757019,
+            4.166428571352299
+          ],
+          "relative_FN_UNE_mm": [
+            -1.198335107807866,
+            2.5883147166849554,
+            3.230638228699521
+          ]
+        },
+        {
+          "name": "J154",
+          "relative_observed_UNE_mm": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "relative_FN_UNE_mm": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    }
+  },
+  "REFERENCE_PROJECTION_AUDIT": {
+    "NP1": {
+      "max_abs_obs_horizontal_mm": 0.07149114737269557,
+      "max_abs_prediction_horizontal_mm": 0.018132205677436897,
+      "stations": [
+        {
+          "station": "J550",
+          "observation_current_minus_local_NE_mm": [
+            -0.055018510913523055,
+            0.014936158892447704
+          ],
+          "prediction_current_minus_local_NE_mm": [
+            -0.013902575620691193,
+            -0.013824204717589605
+          ]
+        },
+        {
+          "station": "S054",
+          "observation_current_minus_local_NE_mm": [
+            -0.05420817227300878,
+            0.015745195973936088
+          ],
+          "prediction_current_minus_local_NE_mm": [
+            -0.01369529481896059,
+            -0.013641549629090921
+          ]
+        },
+        {
+          "station": "J163",
+          "observation_current_minus_local_NE_mm": [
+            -0.04319937446711508,
+            -0.004838010904258283
+          ],
+          "prediction_current_minus_local_NE_mm": [
+            -0.010886666140040857,
+            -0.01078465611788093
+          ]
+        },
+        {
+          "station": "J940",
+          "observation_current_minus_local_NE_mm": [
+            -0.018657137858074657,
+            0.040629487396687924
+          ],
+          "prediction_current_minus_local_NE_mm": [
+            -0.004675207210351473,
+            -0.005612945957611248
+          ]
+        },
+        {
+          "station": "J933",
+          "observation_current_minus_local_NE_mm": [
+            -0.010167574120107048,
+            0.024919749891462395
+          ],
+          "prediction_current_minus_local_NE_mm": [
+            -0.002542790803289341,
+            -0.0035215838459462523
+          ]
+        },
+        {
+          "station": "S065",
+          "observation_current_minus_local_NE_mm": [
+            -0.06682368924693138,
+            -0.0022975193472487554
+          ],
+          "prediction_current_minus_local_NE_mm": [
+            -0.016930668285692757,
+            -0.01643642525734762
+          ]
+        },
+        {
+          "station": "J173",
+          "observation_current_minus_local_NE_mm": [
+            -0.03708188380568522,
+            0.012853760125539182
+          ],
+          "prediction_current_minus_local_NE_mm": [
+            -0.009331898698097252,
+            -0.009698463054081952
+          ]
+        },
+        {
+          "station": "J198",
+          "observation_current_minus_local_NE_mm": [
+            -0.005748632267828846,
+            0.03674840991403805
+          ],
+          "prediction_current_minus_local_NE_mm": [
+            -0.0014361722783079456,
+            -0.002647115258731514
+          ]
+        },
+        {
+          "station": "G184",
+          "observation_current_minus_local_NE_mm": [
+            -0.07149114737269557,
+            -0.012620451035286528
+          ],
+          "prediction_current_minus_local_NE_mm": [
+            -0.018132205677436897,
+            -0.017382373653465344
+          ]
+        },
+        {
+          "station": "G179",
+          "observation_current_minus_local_NE_mm": [
+            -0.02881701615553922,
+            0.024297126986838613
+          ],
+          "prediction_current_minus_local_NE_mm": [
+            -0.0072381834926527056,
+            -0.007892874016934837
+          ]
+        },
+        {
+          "station": "S070",
+          "observation_current_minus_local_NE_mm": [
+            -0.03683525421503564,
+            0.03152197582207128
+          ],
+          "prediction_current_minus_local_NE_mm": [
+            -0.009269307234658908,
+            -0.00971014217150512
+          ]
+        },
+        {
+          "station": "J910",
+          "observation_current_minus_local_NE_mm": [
+            -0.04836175592885006,
+            0.002638282317148466
+          ],
+          "prediction_current_minus_local_NE_mm": [
+            -0.012202010488935322,
+            -0.012196542388704934
+          ]
+        },
+        {
+          "station": "J175",
+          "observation_current_minus_local_NE_mm": [
+            -0.05321011529712116,
+            0.00953288605874647
+          ],
+          "prediction_current_minus_local_NE_mm": [
+            -0.013440098515653531,
+            -0.01340093466236314
+          ]
+        },
+        {
+          "station": "J803",
+          "observation_current_minus_local_NE_mm": [
+            -0.009450688033382448,
+            0.030398186166788133
+          ],
+          "prediction_current_minus_local_NE_mm": [
+            -0.0023631082135300296,
+            -0.0034413478904593564
+          ]
+        },
+        {
+          "station": "J936",
+          "observation_current_minus_local_NE_mm": [
+            -0.018055769713360093,
+            0.03461436089959591
+          ],
+          "prediction_current_minus_local_NE_mm": [
+            -0.004523878579378304,
+            -0.005475150012200225
+          ]
+        }
+      ]
+    },
+    "NP2": {
+      "max_abs_obs_horizontal_mm": 0.07149114737269557,
+      "max_abs_prediction_horizontal_mm": 0.017861414400383024,
+      "stations": [
+        {
+          "station": "J550",
+          "observation_current_minus_local_NE_mm": [
+            -0.055018510913523055,
+            0.014936158892447704
+          ],
+          "prediction_current_minus_local_NE_mm": [
+            -0.013697171324061896,
+            -0.012630100787838217
+          ]
+        },
+        {
+          "station": "S054",
+          "observation_current_minus_local_NE_mm": [
+            -0.05420817227300878,
+            0.015745195973936088
+          ],
+          "prediction_current_minus_local_NE_mm": [
+            -0.013493061521666072,
+            -0.012445802707239384
+          ]
+        },
+        {
+          "station": "J163",
+          "observation_current_minus_local_NE_mm": [
+            -0.04319937446711508,
+            -0.004838010904258283
+          ],
+          "prediction_current_minus_local_NE_mm": [
+            -0.01072708560649574,
+            -0.010138101212185946
+          ]
+        },
+        {
+          "station": "J940",
+          "observation_current_minus_local_NE_mm": [
+            -0.018657137858074657,
+            0.040629487396687924
+          ],
+          "prediction_current_minus_local_NE_mm": [
+            -0.004607825188233106,
+            -0.004530235782998215
+          ]
+        },
+        {
+          "station": "J933",
+          "observation_current_minus_local_NE_mm": [
+            -0.010167574120107048,
+            0.024919749891462395
+          ],
+          "prediction_current_minus_local_NE_mm": [
+            -0.0025063622824461618,
+            -0.002847644690485013
+          ]
+        },
+        {
+          "station": "S065",
+          "observation_current_minus_local_NE_mm": [
+            -0.06682368924693138,
+            -0.0022975193472487554
+          ],
+          "prediction_current_minus_local_NE_mm": [
+            -0.01667858291357155,
+            -0.015364525099469395
+          ]
+        },
+        {
+          "station": "J173",
+          "observation_current_minus_local_NE_mm": [
+            -0.03708188380568522,
+            0.012853760125539182
+          ],
+          "prediction_current_minus_local_NE_mm": [
+            -0.009195674775188678,
+            -0.00881709937791797
+          ]
+        },
+        {
+          "station": "J198",
+          "observation_current_minus_local_NE_mm": [
+            -0.005748632267828846,
+            0.03674840991403805
+          ],
+          "prediction_current_minus_local_NE_mm": [
+            -0.001415662432853737,
+            -0.0018290798717074397
+          ]
+        },
+        {
+          "station": "G184",
+          "observation_current_minus_local_NE_mm": [
+            -0.07149114737269557,
+            -0.012620451035286528
+          ],
+          "prediction_current_minus_local_NE_mm": [
+            -0.017861414400383024,
+            -0.016426872020366412
+          ]
+        },
+        {
+          "station": "G179",
+          "observation_current_minus_local_NE_mm": [
+            -0.02881701615553922,
+            0.024297126986838613
+          ],
+          "prediction_current_minus_local_NE_mm": [
+            -0.0071331206284397375,
+            -0.006935839076713246
+          ]
+        },
+        {
+          "station": "S070",
+          "observation_current_minus_local_NE_mm": [
+            -0.03683525421503564,
+            0.03152197582207128
+          ],
+          "prediction_current_minus_local_NE_mm": [
+            -0.009134019750165479,
+            -0.008508108033921102
+          ]
+        },
+        {
+          "station": "J910",
+          "observation_current_minus_local_NE_mm": [
+            -0.04836175592885006,
+            0.002638282317148466
+          ],
+          "prediction_current_minus_local_NE_mm": [
+            -0.012022527826850982,
+            -0.011324135058874418
+          ]
+        },
+        {
+          "station": "J175",
+          "observation_current_minus_local_NE_mm": [
+            -0.05321011529712116,
+            0.00953288605874647
+          ],
+          "prediction_current_minus_local_NE_mm": [
+            -0.013241764890589147,
+            -0.012328151931289
+          ]
+        },
+        {
+          "station": "J803",
+          "observation_current_minus_local_NE_mm": [
+            -0.009450688033382448,
+            0.030398186166788133
+          ],
+          "prediction_current_minus_local_NE_mm": [
+            -0.0023292711895483986,
+            -0.002678626521695482
+          ]
+        },
+        {
+          "station": "J936",
+          "observation_current_minus_local_NE_mm": [
+            -0.018055769713360093,
+            0.03461436089959591
+          ],
+          "prediction_current_minus_local_NE_mm": [
+            -0.004458705186312639,
+            -0.004503880879968003
+          ]
+        }
+      ]
+    }
+  },
+  "EDGE_SUPPORT_DIAGNOSTIC": {
+    "NP1_ctrl": {
+      "outer_ring_moment_fraction": 0.00977478916733518,
+      "edge_sides_moment_fraction": {
+        "updip": 0.0014821543418346832,
+        "downdip": 0.002335155151206978,
+        "strike_start": 0.004703112437452091,
+        "strike_end": 0.0016789100248997386
+      },
+      "side_definition": "outermost cell row/column; corner cells are counted on two sides",
+      "peak_index_zero_based_dip_strike": [
+        9,
+        7
+      ],
+      "peak_center_distance_to_boundary_km": {
+        "updip": 41.66026788703487,
+        "downdip": 24.119102460914924,
+        "strike_start": 39.86628505936351,
+        "strike_end": 39.86628505936351
+      },
+      "note": "Model-domain sensitivity indicator; not a physical rupture boundary or proof of truncation."
+    },
+    "NP1_C11": {
+      "outer_ring_moment_fraction": 0.05999441609514781,
+      "edge_sides_moment_fraction": {
+        "updip": 0.02731410663487355,
+        "downdip": 0.012411048311654823,
+        "strike_start": 0.02731216352156566,
+        "strike_end": 0.0030941877990815804
+      },
+      "side_definition": "outermost cell row/column; corner cells are counted on two sides",
+      "peak_index_zero_based_dip_strike": [
+        9,
+        7
+      ],
+      "peak_center_distance_to_boundary_km": {
+        "updip": 41.66026788703487,
+        "downdip": 24.119102460914924,
+        "strike_start": 39.86628505936351,
+        "strike_end": 39.86628505936351
+      },
+      "note": "Model-domain sensitivity indicator; not a physical rupture boundary or proof of truncation."
+    },
+    "NP1_C15": {
+      "outer_ring_moment_fraction": 0.041189081819721494,
+      "edge_sides_moment_fraction": {
+        "updip": 0.028594650972408275,
+        "downdip": 0.004532987155637251,
+        "strike_start": 0.010186117028693598,
+        "strike_end": 0.00522341577113084
+      },
+      "side_definition": "outermost cell row/column; corner cells are counted on two sides",
+      "peak_index_zero_based_dip_strike": [
+        9,
+        6
+      ],
+      "peak_center_distance_to_boundary_km": {
+        "updip": 41.66026788703487,
+        "downdip": 24.119102460914924,
+        "strike_start": 34.55078038478171,
+        "strike_end": 45.181789733945315
+      },
+      "note": "Model-domain sensitivity indicator; not a physical rupture boundary or proof of truncation."
+    },
+    "NP2_ctrl": {
+      "outer_ring_moment_fraction": 0.012246297907204695,
+      "edge_sides_moment_fraction": {
+        "updip": 0.00245038977812525,
+        "downdip": 0.005425617278703689,
+        "strike_start": 0.0015421472654900846,
+        "strike_end": 0.0037318406165306136
+      },
+      "side_definition": "outermost cell row/column; corner cells are counted on two sides",
+      "peak_index_zero_based_dip_strike": [
+        8,
+        7
+      ],
+      "peak_center_distance_to_boundary_km": {
+        "updip": 37.27497653050489,
+        "downdip": 28.504393817444914,
+        "strike_start": 39.86628505936351,
+        "strike_end": 39.86628505936351
+      },
+      "note": "Model-domain sensitivity indicator; not a physical rupture boundary or proof of truncation."
+    },
+    "NP2_C11": {
+      "outer_ring_moment_fraction": 0.11449215923019446,
+      "edge_sides_moment_fraction": {
+        "updip": 0.003961231966780837,
+        "downdip": 0.026633414799712058,
+        "strike_start": 0.011087503307584637,
+        "strike_end": 0.08512289985356025
+      },
+      "side_definition": "outermost cell row/column; corner cells are counted on two sides",
+      "peak_index_zero_based_dip_strike": [
+        6,
+        7
+      ],
+      "peak_center_distance_to_boundary_km": {
+        "updip": 28.504393817444914,
+        "downdip": 37.27497653050489,
+        "strike_start": 39.86628505936351,
+        "strike_end": 39.86628505936351
+      },
+      "note": "Model-domain sensitivity indicator; not a physical rupture boundary or proof of truncation."
+    },
+    "NP2_C15": {
+      "outer_ring_moment_fraction": 0.09260465661784002,
+      "edge_sides_moment_fraction": {
+        "updip": 0.0028114609395290518,
+        "downdip": 0.031720691307288384,
+        "strike_start": 0.01035634455982329,
+        "strike_end": 0.06278813377341816
+      },
+      "side_definition": "outermost cell row/column; corner cells are counted on two sides",
+      "peak_index_zero_based_dip_strike": [
+        7,
+        8
+      ],
+      "peak_center_distance_to_boundary_km": {
+        "updip": 32.8896851739749,
+        "downdip": 32.8896851739749,
+        "strike_start": 45.181789733945315,
+        "strike_end": 34.55078038478171
+      },
+      "note": "Model-domain sensitivity indicator; not a physical rupture boundary or proof of truncation."
+    }
+  },
+  "SPATIOTEMPORAL_DIAGNOSTIC": {
+    "event": "us7000dl6y",
+    "definition": "Moment-weighted cell centres in fixed time intervals from the analytic saved-model source-time functions, with box convolution. These are moment centroids, not tracked rupture-front velocities, not independent observations, and not proof of two rupture episodes.",
+    "models": {
+      "NP1_ctrl": [
+        {
+          "window_s": [
+            0,
+            5
+          ],
+          "moment_fraction": 0.04841524491589143,
+          "moment_weighted_lat": 38.452864938239955,
+          "moment_weighted_lon": 141.65899484915775,
+          "centroid_from_hypocenter_km": 0.997506228670886,
+          "centroid_azimuth_deg": 81.259795556717
+        },
+        {
+          "window_s": [
+            5,
+            10
+          ],
+          "moment_fraction": 0.7404466787789147,
+          "moment_weighted_lat": 38.45091195747348,
+          "moment_weighted_lon": 141.6628776966255,
+          "centroid_from_hypocenter_km": 1.3264922281994023,
+          "centroid_azimuth_deg": 92.81590201218204
+        },
+        {
+          "window_s": [
+            10,
+            20
+          ],
+          "moment_fraction": 0.19410131356645116,
+          "moment_weighted_lat": 38.44824680399167,
+          "moment_weighted_lon": 141.6675158371778,
+          "centroid_from_hypocenter_km": 1.7670805307138087,
+          "centroid_azimuth_deg": 101.7858909178007
+        },
+        {
+          "window_s": [
+            20,
+            40
+          ],
+          "moment_fraction": 0.01634441584639563,
+          "moment_weighted_lat": 38.37642800990475,
+          "moment_weighted_lon": 141.61044687505697,
+          "centroid_from_hypocenter_km": 8.94593561497963,
+          "centroid_azimuth_deg": 201.33861323224522
+        },
+        {
+          "window_s": [
+            40,
+            80
+          ],
+          "moment_fraction": 0.0006923468923500536,
+          "moment_weighted_lat": 38.11103104498695,
+          "moment_weighted_lon": 141.55620760914158,
+          "centroid_from_hypocenter_km": 38.631188378917564,
+          "centroid_azimuth_deg": 191.98793184640172
+        }
+      ],
+      "NP1_C11": [
+        {
+          "window_s": [
+            0,
+            5
+          ],
+          "moment_fraction": 0.03941892154115618,
+          "moment_weighted_lat": 38.438702922944564,
+          "moment_weighted_lon": 141.6553492586401,
+          "centroid_from_hypocenter_km": 1.5696653036348696,
+          "centroid_azimuth_deg": 154.82016372024324
+        },
+        {
+          "window_s": [
+            5,
+            10
+          ],
+          "moment_fraction": 0.691294675751384,
+          "moment_weighted_lat": 38.424200206053285,
+          "moment_weighted_lon": 141.6528822896876,
+          "centroid_from_hypocenter_km": 3.0639980971487155,
+          "centroid_azimuth_deg": 171.5065968197521
+        },
+        {
+          "window_s": [
+            10,
+            20
+          ],
+          "moment_fraction": 0.1891903518712989,
+          "moment_weighted_lat": 38.402452360992434,
+          "moment_weighted_lon": 141.65511164414104,
+          "centroid_from_hypocenter_km": 5.482843061927282,
+          "centroid_azimuth_deg": 173.2187434043714
+        },
+        {
+          "window_s": [
+            20,
+            40
+          ],
+          "moment_fraction": 0.06458970123356737,
+          "moment_weighted_lat": 38.321063771532025,
+          "moment_weighted_lon": 141.5369803490921,
+          "centroid_from_hypocenter_km": 17.413110934646728,
+          "centroid_azimuth_deg": 213.78177682121287
+        },
+        {
+          "window_s": [
+            40,
+            80
+          ],
+          "moment_fraction": 0.015506349602596092,
+          "moment_weighted_lat": 38.11378738391093,
+          "moment_weighted_lon": 141.56110395454076,
+          "centroid_from_hypocenter_km": 38.244730385526516,
+          "centroid_azimuth_deg": 191.45329252656455
+        }
+      ],
+      "NP1_C15": [
+        {
+          "window_s": [
+            0,
+            5
+          ],
+          "moment_fraction": 0.049305438003796435,
+          "moment_weighted_lat": 38.43146628428904,
+          "moment_weighted_lon": 141.65291408254848,
+          "centroid_from_hypocenter_km": 2.2699505245527196,
+          "centroid_azimuth_deg": 168.43007981821268
+        },
+        {
+          "window_s": [
+            5,
+            10
+          ],
+          "moment_fraction": 0.7120046516246231,
+          "moment_weighted_lat": 38.41045924769736,
+          "moment_weighted_lon": 141.6498845942311,
+          "centroid_from_hypocenter_km": 4.559705894886566,
+          "centroid_azimuth_deg": 177.6017200498267
+        },
+        {
+          "window_s": [
+            10,
+            20
+          ],
+          "moment_fraction": 0.18803707124358202,
+          "moment_weighted_lat": 38.37779707878157,
+          "moment_weighted_lon": 141.64322333148058,
+          "centroid_from_hypocenter_km": 8.190680570311175,
+          "centroid_azimuth_deg": 182.737377761309
+        },
+        {
+          "window_s": [
+            20,
+            40
+          ],
+          "moment_fraction": 0.049696956472530744,
+          "moment_weighted_lat": 38.420401559455215,
+          "moment_weighted_lon": 141.55062178247863,
+          "centroid_from_hypocenter_km": 9.151918145654761,
+          "centroid_azimuth_deg": 247.87002587457056
+        },
+        {
+          "window_s": [
+            40,
+            80
+          ],
+          "moment_fraction": 0.0009558826554703187,
+          "moment_weighted_lat": 38.711709317013266,
+          "moment_weighted_lon": 141.90657246909896,
+          "centroid_from_hypocenter_km": 36.649067526683,
+          "centroid_azimuth_deg": 37.905894149925516
+        }
+      ],
+      "NP2_ctrl": [
+        {
+          "window_s": [
+            0,
+            5
+          ],
+          "moment_fraction": 0.049156779009326,
+          "moment_weighted_lat": 38.48920185789471,
+          "moment_weighted_lon": 141.6371736441512,
+          "centroid_from_hypocenter_km": 4.284740873886022,
+          "centroid_azimuth_deg": 347.6233423022941
+        },
+        {
+          "window_s": [
+            5,
+            10
+          ],
+          "moment_fraction": 0.6439219435211258,
+          "moment_weighted_lat": 38.47134884247093,
+          "moment_weighted_lon": 141.64521726416586,
+          "centroid_from_hypocenter_km": 2.2139551224460523,
+          "centroid_azimuth_deg": 354.38394203990424
+        },
+        {
+          "window_s": [
+            10,
+            20
+          ],
+          "moment_fraction": 0.2835514325219581,
+          "moment_weighted_lat": 38.454723719470906,
+          "moment_weighted_lon": 141.62865373870068,
+          "centroid_from_hypocenter_km": 1.7006108465375662,
+          "centroid_azimuth_deg": 282.1531181936303
+        },
+        {
+          "window_s": [
+            20,
+            40
+          ],
+          "moment_fraction": 0.019423377909088095,
+          "moment_weighted_lat": 38.43701761601885,
+          "moment_weighted_lon": 141.58248627152267,
+          "centroid_from_hypocenter_km": 5.915779281220048,
+          "centroid_azimuth_deg": 254.25182107597203
+        },
+        {
+          "window_s": [
+            40,
+            80
+          ],
+          "moment_fraction": 0.003946467038505191,
+          "moment_weighted_lat": 38.21595791540807,
+          "moment_weighted_lon": 141.2892657196714,
+          "centroid_from_hypocenter_km": 40.81335196209112,
+          "centroid_azimuth_deg": 230.27331102829004
+        }
+      ],
+      "NP2_C11": [
+        {
+          "window_s": [
+            0,
+            5
+          ],
+          "moment_fraction": 0.022487350556190274,
+          "moment_weighted_lat": 38.467483208606104,
+          "moment_weighted_lon": 141.66279633566495,
+          "centroid_from_hypocenter_km": 2.2099792624426167,
+          "centroid_azimuth_deg": 36.59490907047188
+        },
+        {
+          "window_s": [
+            5,
+            10
+          ],
+          "moment_fraction": 0.5448651533550399,
+          "moment_weighted_lat": 38.46650814408742,
+          "moment_weighted_lon": 141.69155190722395,
+          "centroid_from_hypocenter_km": 4.174347542499674,
+          "centroid_azimuth_deg": 66.46444283410514
+        },
+        {
+          "window_s": [
+            10,
+            20
+          ],
+          "moment_fraction": 0.23578019599982558,
+          "moment_weighted_lat": 38.45740933448405,
+          "moment_weighted_lon": 141.73005155698658,
+          "centroid_from_hypocenter_km": 7.2181432923235125,
+          "centroid_azimuth_deg": 84.76030785063712
+        },
+        {
+          "window_s": [
+            20,
+            40
+          ],
+          "moment_fraction": 0.1533794138295848,
+          "moment_weighted_lat": 38.266606872056975,
+          "moment_weighted_lon": 141.45153317626836,
+          "centroid_from_hypocenter_km": 26.74304291762967,
+          "centroid_azimuth_deg": 219.93618200646443
+        },
+        {
+          "window_s": [
+            40,
+            80
+          ],
+          "moment_fraction": 0.04348788625936176,
+          "moment_weighted_lat": 38.207093330520514,
+          "moment_weighted_lon": 141.33264358051812,
+          "centroid_from_hypocenter_km": 38.66411372102055,
+          "centroid_azimuth_deg": 225.53598374322186
+        }
+      ],
+      "NP2_C15": [
+        {
+          "window_s": [
+            0,
+            5
+          ],
+          "moment_fraction": 0.034085853337242164,
+          "moment_weighted_lat": 38.44575871723909,
+          "moment_weighted_lon": 141.65425911937214,
+          "centroid_from_hypocenter_km": 0.8567431915683167,
+          "centroid_azimuth_deg": 138.06063679100384
+        },
+        {
+          "window_s": [
+            5,
+            10
+          ],
+          "moment_fraction": 0.5515937308172978,
+          "moment_weighted_lat": 38.43891068028197,
+          "moment_weighted_lon": 141.6783774508759,
+          "centroid_from_hypocenter_km": 3.0207923954122777,
+          "centroid_azimuth_deg": 117.54670789257608
+        },
+        {
+          "window_s": [
+            10,
+            20
+          ],
+          "moment_fraction": 0.2600862118629673,
+          "moment_weighted_lat": 38.43567755101418,
+          "moment_weighted_lon": 141.71768731630064,
+          "centroid_from_hypocenter_km": 6.357379088903021,
+          "centroid_azimuth_deg": 106.01610307835813
+        },
+        {
+          "window_s": [
+            20,
+            40
+          ],
+          "moment_fraction": 0.12970119969356855,
+          "moment_weighted_lat": 38.29890073074334,
+          "moment_weighted_lon": 141.43397183839988,
+          "centroid_from_hypocenter_km": 25.213737742784446,
+          "centroid_azimuth_deg": 227.8588072957855
+        },
+        {
+          "window_s": [
+            40,
+            80
+          ],
+          "moment_fraction": 0.024533004288926484,
+          "moment_weighted_lat": 38.233327448928904,
+          "moment_weighted_lon": 141.29297304955196,
+          "centroid_from_hypocenter_km": 39.347002241736135,
+          "centroid_azimuth_deg": 232.12245667504965
+        }
+      ]
+    }
+  },
+  "PUBLISHED_COMPARISON": {
+    "event_id": "us7000dl6y",
+    "comparison": "Independent GSI analyses are external comparisons. The GEONET stations overlap the GNSS observations in this pilot, so the geodetic constraints are not independent datasets.",
+    "gsi_updated_uniform_model": {
+      "url": "https://www.gsi.go.jp/cais/topic210322-index.html",
+      "date_updated": "2021-04-08",
+      "observation": "GNSS surface displacements",
+      "method": "MCMC single rectangle; moment-area scaling constraint; 60 GPa rigidity; position denotes upper-left corner; width and length unconstrained to be equal",
+      "parameters": {
+        "upper_left_lon_deg": 142.084,
+        "upper_left_lat_deg": 38.479,
+        "upper_edge_depth_km": 39.6,
+        "length_km": 39.9,
+        "width_km": 42.0,
+        "strike_deg": 200.0,
+        "dip_deg": 25.9,
+        "rake_deg": 87.7,
+        "uniform_slip_m": 0.71,
+        "Mw": 7.15
+      },
+      "limitations": "This uniform fault has a different geometry and definition from the spatially distributed kinematic models here. Uniform slip is not peak slip; rectangle length is not L80."
+    },
+    "gsi_distributed_model": {
+      "url": "https://www.gsi.go.jp/cais/topic210322-index.html",
+      "method": "GNSS only; 10 km by 10 km subfaults along a fixed slab interface; Laplacian regularization with ABIC; assumed rigidity 60 GPa",
+      "Mw_rounded": 7.2,
+      "moment_Nm": 7.43e+19,
+      "limitation": "This is a static geodetic model and does not determine rupture time or an STF; 7.2 refers to the distributed model, not the uniform rectangle model."
+    },
+    "yoshida2022": {
+      "doi": "https://doi.org/10.1029/2022JB024887",
+      "observations": "Regional S-wave apparent-moment-rate deconvolution and relocated repeating earthquakes; not the same observations as this far-field plus static-GNSS pilot.",
+      "fault_assumption": "Fixed 190-degree strike and 25-degree dip in the regional wave inversion.",
+      "result": "Initial southeast propagation and later southern slip; compare spatially to the saved model, without treating time-window moment centroids as independently observed fronts."
+    }
+  },
+  "STF_C11_DIAGNOSTIC": {
+    "note": "Normalized analytic source-time functions for saved models; vertical lines are each model t95. Static GNSS does not directly determine timing. Not a BP equivalent STF.",
+    "models": {
+      "NP1 · far field": {
+        "t95_s": 12.648499699501928,
+        "moment_fraction_after_20s": 0.017036762738742883,
+        "moment_fraction_after_30s": 0.007795448838418206
+      },
+      "NP1 · joint 11": {
+        "t95_s": 34.34464064430318,
+        "moment_fraction_after_20s": 0.080096050836161,
+        "moment_fraction_after_30s": 0.06259324274117761
+      },
+      "NP2 · far field": {
+        "t95_s": 13.852046164374375,
+        "moment_fraction_after_20s": 0.023369844947590424,
+        "moment_fraction_after_30s": 0.011366776602425022
+      },
+      "NP2 · joint 11": {
+        "t95_s": 39.6962280421913,
+        "moment_fraction_after_20s": 0.19686730008894404,
+        "moment_fraction_after_30s": 0.18147331484951768
+      }
+    }
+  },
+  "STF_C15_DIAGNOSTIC": {
+    "note": "Normalized analytic source-time functions for saved models; vertical lines are each model t95. Static GNSS does not directly determine timing. Not a BP equivalent STF.",
+    "models": {
+      "NP1 · far field": {
+        "t95_s": 12.648499699501928,
+        "moment_fraction_after_20s": 0.017036762738742883,
+        "moment_fraction_after_30s": 0.007795448838418206
+      },
+      "NP1 · joint 15": {
+        "t95_s": 20.506675606831735,
+        "moment_fraction_after_20s": 0.05065283912799834,
+        "moment_fraction_after_30s": 0.014082884274472462
+      },
+      "NP2 · far field": {
+        "t95_s": 13.852046164374375,
+        "moment_fraction_after_20s": 0.023369844947590424,
+        "moment_fraction_after_30s": 0.011366776602425022
+      },
+      "NP2 · joint 15": {
+        "t95_s": 38.248001572272315,
+        "moment_fraction_after_20s": 0.15423420398249266,
+        "moment_fraction_after_30s": 0.12461201818604106
+      }
+    }
+  },
+  "WAVEFORM_SELECTION_C11": [
+    {
+      "plane": "NP1",
+      "family": "P",
+      "station": "IU.KBS",
+      "channel": "BHZ",
+      "selection": "NP1 trace closest to median NRMSE change; same trace shown for NP2",
+      "farfield_nrmse": 0.483270907443949,
+      "joint_nrmse": 0.5192203867169471
+    },
+    {
+      "plane": "NP1",
+      "family": "SH",
+      "station": "IU.RAR",
+      "channel": "BHT",
+      "selection": "NP1 trace closest to median NRMSE change; same trace shown for NP2",
+      "farfield_nrmse": 0.8625078969509546,
+      "joint_nrmse": 0.874470486717799
+    },
+    {
+      "plane": "NP1",
+      "family": "Rayleigh",
+      "station": "II.RAYN",
+      "channel": "BHZ",
+      "selection": "NP1 trace closest to median NRMSE change; same trace shown for NP2",
+      "farfield_nrmse": 0.4620866341000323,
+      "joint_nrmse": 0.4321466756039072
+    },
+    {
+      "plane": "NP1",
+      "family": "Love",
+      "station": "IU.KIP",
+      "channel": "BHT",
+      "selection": "NP1 trace closest to median NRMSE change; same trace shown for NP2",
+      "farfield_nrmse": 0.6475655695672257,
+      "joint_nrmse": 0.6453175336798561
+    },
+    {
+      "plane": "NP2",
+      "family": "P",
+      "station": "IU.KBS",
+      "channel": "BHZ",
+      "selection": "NP1 trace closest to median NRMSE change; same trace shown for NP2",
+      "farfield_nrmse": 0.5502019114146203,
+      "joint_nrmse": 0.6474745252489613
+    },
+    {
+      "plane": "NP2",
+      "family": "SH",
+      "station": "IU.RAR",
+      "channel": "BHT",
+      "selection": "NP1 trace closest to median NRMSE change; same trace shown for NP2",
+      "farfield_nrmse": 0.7653507852464139,
+      "joint_nrmse": 0.8091685173088802
+    },
+    {
+      "plane": "NP2",
+      "family": "Rayleigh",
+      "station": "II.RAYN",
+      "channel": "BHZ",
+      "selection": "NP1 trace closest to median NRMSE change; same trace shown for NP2",
+      "farfield_nrmse": 0.42737659443576537,
+      "joint_nrmse": 0.32164807418906727
+    },
+    {
+      "plane": "NP2",
+      "family": "Love",
+      "station": "IU.KIP",
+      "channel": "BHT",
+      "selection": "NP1 trace closest to median NRMSE change; same trace shown for NP2",
+      "farfield_nrmse": 0.6657904883391422,
+      "joint_nrmse": 0.7024669903102844
+    }
+  ],
+  "WAVEFORM_SELECTION_C15": [
+    {
+      "plane": "NP1",
+      "family": "P",
+      "station": "II.AAK",
+      "channel": "BHZ",
+      "selection": "NP1 trace closest to median NRMSE change; same trace shown for NP2",
+      "farfield_nrmse": 0.4591786689188266,
+      "joint_nrmse": 0.48509101412208117
+    },
+    {
+      "plane": "NP1",
+      "family": "SH",
+      "station": "US.RLMT",
+      "channel": "BHT",
+      "selection": "NP1 trace closest to median NRMSE change; same trace shown for NP2",
+      "farfield_nrmse": 0.5418994381859338,
+      "joint_nrmse": 0.553056753314689
+    },
+    {
+      "plane": "NP1",
+      "family": "Rayleigh",
+      "station": "II.TAU",
+      "channel": "BHZ",
+      "selection": "NP1 trace closest to median NRMSE change; same trace shown for NP2",
+      "farfield_nrmse": 0.6131348955307281,
+      "joint_nrmse": 0.5888318491805452
+    },
+    {
+      "plane": "NP1",
+      "family": "Love",
+      "station": "IU.JOHN",
+      "channel": "BHT",
+      "selection": "NP1 trace closest to median NRMSE change; same trace shown for NP2",
+      "farfield_nrmse": 1.027942180575052,
+      "joint_nrmse": 1.0238016986885066
+    },
+    {
+      "plane": "NP2",
+      "family": "P",
+      "station": "II.AAK",
+      "channel": "BHZ",
+      "selection": "NP1 trace closest to median NRMSE change; same trace shown for NP2",
+      "farfield_nrmse": 0.5188328680355392,
+      "joint_nrmse": 0.5897682243843728
+    },
+    {
+      "plane": "NP2",
+      "family": "SH",
+      "station": "US.RLMT",
+      "channel": "BHT",
+      "selection": "NP1 trace closest to median NRMSE change; same trace shown for NP2",
+      "farfield_nrmse": 0.5464882543786787,
+      "joint_nrmse": 0.5947689411191086
+    },
+    {
+      "plane": "NP2",
+      "family": "Rayleigh",
+      "station": "II.TAU",
+      "channel": "BHZ",
+      "selection": "NP1 trace closest to median NRMSE change; same trace shown for NP2",
+      "farfield_nrmse": 0.6736709128798657,
+      "joint_nrmse": 0.6488966435354192
+    },
+    {
+      "plane": "NP2",
+      "family": "Love",
+      "station": "IU.JOHN",
+      "channel": "BHT",
+      "selection": "NP1 trace closest to median NRMSE change; same trace shown for NP2",
+      "farfield_nrmse": 1.0252728360042005,
+      "joint_nrmse": 1.0102851691587253
+    }
+  ],
+  "BETWEEN_PLANE_INPUT_CHECK": {
+    "waveforms_body.txt": true,
+    "waveforms_surf.txt": true,
+    "wavelets_body.txt": true,
+    "wavelets_surf.txt": true,
+    "Wavelets_tele_body.txt": true,
+    "Wavelets_surf_tele.txt": true,
+    "channels_body.txt": true,
+    "channels_surf.txt": true,
+    "filtro_tele.txt": true,
+    "surf_filter.txt": true,
+    "instrumental_response.txt": true,
+    "body_wave_weight.txt": true,
+    "tele_waves.json": true,
+    "surf_waves.json": true,
+    "tensor_info.json": true,
+    "sampling_filter.json": true,
+    "velmodel_data.json": true,
+    "vel_model.txt": true
+  },
+  "NP2_C15_RETRY_AUDIT": {
+    "first_attempt": "NP2_C15",
+    "first_exit_code": "not captured due to output-only polling",
+    "first_end_marker": false,
+    "retry": "NP2_C15_retry_1",
+    "same_input_hashes": true,
+    "one_cpu": 12,
+    "reason": "first run exited without END marker or Solucion.txt; stderr empty; cause unknown",
+    "resources_on_retry_start": "/data 805 GB available, /nfs 40 TB available, MemAvailable 439 GiB"
+  }
+}
