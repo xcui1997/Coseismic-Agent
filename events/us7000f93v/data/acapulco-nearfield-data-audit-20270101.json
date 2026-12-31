@@ -1,0 +1,206 @@
+{
+  "event_id": "us7000f93v",
+  "event_origin_UTC": "2021-09-08T01:47:47.437Z",
+  "status": "data screening only; no joint inversion or model generated",
+  "selection": "Before inspecting offsets, 15 candidates were selected from NGL holdings within 300 km using nearest plus geographic maximin; four extremal holdouts were fixed. Actual date coverage and underlying public source status were then checked. Seven have original station data marked public by the EarthScope TLALOCNet directory and complete NGL 7-day pre/post coverage; two are preselected holdouts. This is a conservative verified subset, not a claim that the other stations are restricted.",
+  "reference": {
+    "station": "TECO",
+    "distance_km": 490.026,
+    "processing": "Same-day station position minus reference before estimating changes; TECO motion is not assumed zero. Shared reference induces correlation between stations."
+  },
+  "weekly_method": "UTC 2021-09-01 to 09-07 versus 09-09 to 09-15; exclude 09-08. Difference of mean daily ENU positions, mm. Standard errors assume independent days and omit interstation/common-mode covariance; they are descriptive, not a full error budget.",
+  "thirty_day_method": "UTC days -30..-1 linearly fitted and evaluated on day -1, days +1..+30 fitted A+B log(t) and evaluated at day +1; reference differenced daily. Same function types as supplementary figure S1, but other stations, processing and daily clock; not a reproduction of paper results.",
+  "nearby_station": "TNMQ, 124.289 km; remaining verified stations 270.685–295.127 km",
+  "stations": [
+    {
+      "station": "TNMQ",
+      "distance_km": 124.289,
+      "preselected_holdout": false,
+      "weekly_delta_ENU_mm": [
+        -2.56,
+        -0.53,
+        6.1
+      ],
+      "weekly_naive_se_ENU_mm": [
+        1.21,
+        0.96,
+        6.37
+      ],
+      "pre_linear_post_log_delta_ENU_mm": [
+        0.48,
+        0.03,
+        -6.81
+      ],
+      "regression_days_before_after": [
+        30,
+        30
+      ]
+    },
+    {
+      "station": "TNCN",
+      "distance_km": 295.127,
+      "preselected_holdout": true,
+      "weekly_delta_ENU_mm": [
+        -1.7,
+        -0.4,
+        3.41
+      ],
+      "weekly_naive_se_ENU_mm": [
+        1.33,
+        1.22,
+        5.7
+      ],
+      "pre_linear_post_log_delta_ENU_mm": [
+        -1.08,
+        -0.89,
+        -7.03
+      ],
+      "regression_days_before_after": [
+        30,
+        30
+      ]
+    },
+    {
+      "station": "TNNP",
+      "distance_km": 293.094,
+      "preselected_holdout": true,
+      "weekly_delta_ENU_mm": [
+        -0.86,
+        0.59,
+        1.57
+      ],
+      "weekly_naive_se_ENU_mm": [
+        1.31,
+        1.1,
+        6.37
+      ],
+      "pre_linear_post_log_delta_ENU_mm": [
+        0.57,
+        -0.26,
+        -2.33
+      ],
+      "regression_days_before_after": [
+        30,
+        30
+      ]
+    },
+    {
+      "station": "TNNX",
+      "distance_km": 273.525,
+      "preselected_holdout": false,
+      "weekly_delta_ENU_mm": [
+        -1.99,
+        -0.55,
+        4.52
+      ],
+      "weekly_naive_se_ENU_mm": [
+        1.25,
+        1.24,
+        5.78
+      ],
+      "pre_linear_post_log_delta_ENU_mm": [
+        0.65,
+        0.67,
+        -3.29
+      ],
+      "regression_days_before_after": [
+        30,
+        30
+      ]
+    },
+    {
+      "station": "TNIF",
+      "distance_km": 270.685,
+      "preselected_holdout": false,
+      "weekly_delta_ENU_mm": [
+        -2.61,
+        0.41,
+        4.52
+      ],
+      "weekly_naive_se_ENU_mm": [
+        1.67,
+        1.24,
+        6.49
+      ],
+      "pre_linear_post_log_delta_ENU_mm": [
+        -1.66,
+        -0.29,
+        -6.97
+      ],
+      "regression_days_before_after": [
+        30,
+        30
+      ]
+    },
+    {
+      "station": "TNGF",
+      "distance_km": 271.616,
+      "preselected_holdout": false,
+      "weekly_delta_ENU_mm": [
+        -1.69,
+        -1.77,
+        5.75
+      ],
+      "weekly_naive_se_ENU_mm": [
+        1.69,
+        1.09,
+        6.06
+      ],
+      "pre_linear_post_log_delta_ENU_mm": [
+        -0.12,
+        -2.16,
+        -0.62
+      ],
+      "regression_days_before_after": [
+        30,
+        30
+      ]
+    },
+    {
+      "station": "UTON",
+      "distance_km": 277.372,
+      "preselected_holdout": false,
+      "weekly_delta_ENU_mm": [
+        -2.5,
+        -1.4,
+        5.02
+      ],
+      "weekly_naive_se_ENU_mm": [
+        1.54,
+        1.24,
+        5.4
+      ],
+      "pre_linear_post_log_delta_ENU_mm": [
+        -1.42,
+        -1.24,
+        -1.17
+      ],
+      "regression_days_before_after": [
+        30,
+        30
+      ]
+    }
+  ],
+  "interpretation": "Station offsets are small and modelled estimates depend on window choice; shared TECO and temporal correlation require a covariance treatment. These seven mainly remote stations do not alone establish the needed near-field coverage. Preserve the absence of a near-field joint model; a stronger test needs publicly usable event-window ENU displacements and coordinates nearer the rupture, with timing, frame, uncertainties and covariance or identifiable raw series.",
+  "paper": {
+    "citation": "Cruz-Atienza et al. 2025 Science Advances, Fig. S1 and Data and materials availability",
+    "url": "https://usuarios.geofisica.unam.mx/cruz/Papers/Cruz-Atienza_etal_SciAdv_2025_With-Supplement.pdf",
+    "pdf_pages": "22, 24–25",
+    "scope": "Paper’s 15 depicted GNSS stations are not these seven NGL stations. Supplementary Fig S1 uses 30-day pre-linear/post-log fits; paper states GPS raw data available on request from SSN. The separately released Zenodo seafloor data are not GNSS."
+  },
+  "sources": [
+    {
+      "name": "EarthScope TLALOCNet public station listing",
+      "url": "https://www.unavco.org/data/gps-gnss/data-operations/sets.html?filter=226"
+    },
+    {
+      "name": "NGL IGS20 station daily positions",
+      "url": "https://geodesy.unr.edu/NGLStationPages/stations/TNMQ.sta"
+    },
+    {
+      "name": "NGL IGS20 reference station",
+      "url": "https://geodesy.unr.edu/NGLStationPages/stations/TECO.sta"
+    }
+  ],
+  "provenance_note": "Diagnostic numbers derived from publicly available daily series; series themselves are not included in this small report. NGL and original network citation apply."
+}
