@@ -84,8 +84,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2025-04-23",
       "url": "https://doi.org/10.1029/2025gl115391",
       "summary": {
-        "en": "Full text read. Offshore tsunami and GNSS jointly give 2.4 m peak slip and a 40 × 20 km area above one-quarter of peak.",
-        "zh": "已读全文。海啸与 GNSS 联合结果的峰值滑动为 2.4 m，超过峰值四分之一的面积约 40 × 20 km。"
+        "en": "Original section 3.1 and Fig. 3: tsunami plus land GNSS inversion gives peak slip ~2.4 m; the 40×20 km area exceeds one-quarter of peak slip and is not an uplift area or L80.",
+        "zh": "原文第 3.1 节及图 3：海啸与陆上 GNSS 联合反演峰值滑动约 2.4 m；40×20 km 为超过峰值四分之一的滑动区，不是隆起面积或 L80。"
       }
     },
     {
@@ -110,8 +110,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2025-05-22",
       "url": "https://doi.org/10.1029/2025gl115401",
       "summary": {
-        "en": "Full text read. Fourteen land strong-motion stations constrain 4.2 m peak slip and approximately 12 s termination; ocean-bottom records are a forward comparison.",
-        "zh": "已读全文。14 个陆上强震站约束峰值滑动 4.2 m、约 12 秒终止；海底记录用于正演对照。"
+        "en": "Original abstract, section 3.1 and Fig. 2: land strong-motion inversion gives a 4.2 m slip peak and ~12 s stopping time; offshore data provide EGF checks.",
+        "zh": "原文摘要、第 3.1 节与图 2：陆上强震动反演得到 4.2 m 滑动峰值和约 12 秒停止时间；海底资料用于 EGF 对照。"
       }
     },
     {
@@ -149,8 +149,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2026-12-09",
       "url": "https://doi.org/10.1007/s11069-026-08543-6",
       "summary": {
-        "en": "Abstract read. Mw 7.04, maximum slip about 0.73 m, in a compact central patch.",
-        "zh": "已读摘要。Mw 7.04，最大滑动约 0.73 m，位于断层中部的紧凑区。"
+        "en": "Original sections 2–4.3 and Fig. 2: 18 offshore pressure gauges plus radar yield a 0.73 m maximum on a smoothed 5×5 grid using fixed USGS geometry; pressure gauges alone give 0.84 m.",
+        "zh": "原文第 2–4.3 节及图 2：18 个海底压力计联合雷达，在固定 USGS 几何的平滑 5×5 网格上得到最大滑动 0.73 m；仅压力计得到 0.84 m。"
       }
     },
     {
@@ -312,8 +312,8 @@ window.SCIENTIFIC_EXPLORATION = {
         {
           "sourceId": "wang2026",
           "finding": {
-            "en": "Pressure gauges and radar: 0.73 m.",
-            "zh": "压力计与雷达：0.73 m。"
+            "en": "Pressure gauges plus radar give 0.73 m peak slip on the fixed USGS geometry and a smoothed 5×5 grid.",
+            "zh": "压力计与雷达在固定 USGS 几何的平滑 5×5 网格上得到 0.73 m 峰值滑动。"
           },
           "learning": {
             "en": "Compare its fault area and smoothing before reading this as low slip.",

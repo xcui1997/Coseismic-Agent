@@ -19,8 +19,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2015-08",
       "url": "https://doi.org/10.1002/2014jb011853",
       "summary": {
-        "en": "Abstract read. A 10-month local network shows that the interplate seismogenic zone reaches about 45 km depth, with a double seismic zone 20–30 km below it; convergence is 25–43 mm/yr in the central section.",
-        "zh": "已读摘要。10 个月的本地台网观测显示，板间发震带延伸至约 45 km 深，其下 20–30 km 有双地震带；中段汇聚速率为 25–43 mm/yr。"
+        "en": "Original pp. 5606, 5611 and 5619: central-interface seismicity declines below about 45 km; the lower layer of a double seismic zone lies 20–30 km below the interface.",
+        "zh": "原刊第 5606、5611、5619 页：中段界面地震活动在约 45 km 以下显著减少；双地震带下层位于界面下 20–30 km。"
       }
     },
     {
@@ -88,8 +88,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "本次地震破裂的是板块界面还是板内断层？"
       },
       "background": {
-        "en": "Here the interface is seismogenic down to about 45 km, and the plate below it has its own double seismic zone [[baillard2015]]. Both settings can produce reverse faulting at these depths.",
-        "zh": "此处界面在约 45 km 以浅可发震，其下板块另有双地震带 [[baillard2015]]。在这些深度，两种环境都可能产生逆断层地震。"
+        "en": "The central Vanuatu network finds that interface seismicity decreases below ~45 km and a lower intraslab seismic layer lies 20–30 km below the interface [[baillard2015]]. These regional observations motivate testing both settings.",
+        "zh": "瓦努阿图中段台网发现界面地震活动在约 45 km 以下减少，板内地震下层位于界面下 20–30 km [[baillard2015]]。这些区域观测提示应检验两种位置。"
       },
       "finding": {
         "en": "Our model uses the west-dipping plane (167°/49°). The east-dipping plane (334°/42°), which is closer to an interface, is not excluded: the difference of 1.7 % is below the noise of 4.5 %. Slip centroid 32 km, W-phase 20 km, USGS 45.5 km.",

@@ -19,8 +19,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2003-06",
       "url": "https://doi.org/10.1029/2001jb000644",
       "summary": {
-        "en": "Abstract read. GPS shows four segments along the New Hebrides trench. Convergence is 30–40 mm/yr in the centre and 89–124 mm/yr in the south.",
-        "zh": "已读摘要。GPS 显示新赫布里底海沟分为四段。汇聚速率中段为 30–40 mm/yr，南段为 89–124 mm/yr。"
+        "en": "Original GPS and kinematic analysis: central and southern segment convergence rates are ~30–40 and 89–124 mm/yr, respectively; these are long-term regional rates.",
+        "zh": "原文 GPS 与运动学分析：中段与南段汇聚速率分别约为 30–40 和 89–124 mm/yr，代表长期区域运动。"
       }
     },
     {
@@ -32,8 +32,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2015-08",
       "url": "https://doi.org/10.1002/2014jb011853",
       "summary": {
-        "en": "Abstract read. Ten months of local recording in central Vanuatu: the seismogenic interface reaches about 45 km depth, with a double seismic zone 20–30 km below it.",
-        "zh": "已读摘要。瓦努阿图中段十个月的局部观测：发震界面达约 45 km 深，其下 20–30 km 处有双地震带。"
+        "en": "Original pp. 5606, 5611 and 5619: central-interface seismicity declines below about 45 km; the lower layer of a double seismic zone lies 20–30 km below the interface.",
+        "zh": "原刊第 5606、5611、5619 页：中段界面地震活动在约 45 km 以下显著减少；双地震带的下层位于界面下 20–30 km。"
       }
     },
     {
@@ -127,8 +127,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "这次 48 km 深的逆冲地震破裂了板块界面还是板片内部？"
       },
       "background": {
-        "en": "In central Vanuatu the seismic interface ends near 45 km and a second zone lies 20–30 km deeper [[baillard2015]]. The south converges faster [[calmant2003]] and may differ.",
-        "zh": "在瓦努阿图中段，发震界面止于约 45 km，另一地震带深 20–30 km [[baillard2015]]。南段汇聚更快 [[calmant2003]]，可能不同。"
+        "en": "In central Vanuatu, interface seismicity decreases strongly below about 45 km, with a lower intraslab seismic layer 20–30 km below the interface [[baillard2015]]. Southern convergence is faster [[calmant2003]], so local geometry may differ.",
+        "zh": "瓦努阿图中段的界面地震活动在约 45 km 以下显著减少，板内地震下层位于界面下 20–30 km [[baillard2015]]。南段汇聚更快 [[calmant2003]]，当地几何可能不同。"
       },
       "finding": {
         "en": "The catalogue hypocentre is 48 km; our FF moment centroid is 48.6 km and our W-phase point centroid is 50 km. The 63° and 28° planes fit similarly; the central Vanuatu depth limit is regional context, not a local interface depth.",
