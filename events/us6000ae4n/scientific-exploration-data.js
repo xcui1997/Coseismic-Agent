@@ -45,8 +45,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2021-12-01",
       "url": "https://doi.org/10.1121/10.0008939",
       "summary": {
-        "en": "Abstract read. T-waves from this earthquake were recorded near Ascension Island, 15 127 km away. A 3-D sound model confirms horizontal diffraction at the Drake Passage. No source parameter is given.",
-        "zh": "已读摘要。本次地震的 T 波在 15 127 km 外的阿森松岛附近被记录到。三维声传播模型证实其在德雷克海峡发生水平衍射。未给出震源参数。"
+        "en": "Full text, pp. 2 and 5: T waves recorded 15,127 km away; 3-D propagation models diffraction at Drake Passage. Receiver arrival azimuth is not rupture direction; hydrophone data were supplied under restricted access.",
+        "zh": "全文第 2、5 页：T 波在 15,127 km 外记录；三维传播模拟显示德雷克海峡的衍射。接收端到波方位并非破裂方向；水听器数据为受限提供。"
       }
     },
     {
@@ -79,8 +79,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "已知克马德克南段弧前增生楔内有走滑断层 [[collot1998]]，俯冲的太平洋板块在海沟附近弱化 [[billen2005]]。"
       },
       "finding": {
-        "en": "Our kept model uses strike 119° and dip 64°. Three seeds fit the other plane 1.70 % worse. This exceeds this event's seed noise (0.47 %) but not the median noise of the 62 events (2.02 %), so it is only a weak preference of the fit. The single usable back-projection frame, at the epicentre, cannot test it.",
-        "zh": "保留模型的走向为 119°、倾角 64°。三个种子对另一节面的拟合差 1.70 %，超过本事件的种子噪声（0.47 %），但低于 62 个事件的噪声中位数（2.02 %），因此只是拟合的弱偏好。唯一可用的反投影帧位于震中，无法检验。"
+        "en": "The selected model strikes 119° and dips 64°. Across three seeds, the other plane has a 1.70% higher mean objective, while same-plane seed variation is 0.47%. The historical BP display has one usable frame near the epicentre; it does not determine the rupture plane.",
+        "zh": "选定模型走向 119°、倾角 64°；三种子下另一节面的平均目标函数高 1.70%，同一节面种子变化为 0.47%。历史 BP 图只有一个震中附近可用帧，无法判定破裂面。"
       },
       "approach": {
         "en": "Relocate the aftershocks with regional New Zealand stations and compare their trend with the two strikes.",
@@ -91,8 +91,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "H1：沿走向约 119° 的节面破裂。H2：沿走向约 211° 的节面破裂。H3：两个节面都有滑动。"
       },
       "test": {
-        "en": "H1 and H2 predict aftershock trends about 90° apart; H3 predicts two trends. Not yet run.",
-        "zh": "H1 与 H2 预测的余震走向相差约 90°；H3 预测出现两个走向。尚未进行。"
+        "en": "Compare relocated aftershocks with both nodal-plane trends, allowing for location errors and potential off-fault activity. A multi-fault hypothesis requires further evidence. Not yet run.",
+        "zh": "将重定位余震与两个节面走向比较，并考虑定位误差和离断层活动；多断层假说还需其他证据。尚未运行。"
       },
       "preSources": [
         "collot1998",
@@ -106,12 +106,12 @@ window.SCIENTIFIC_EXPLORATION = {
         {
           "sourceId": "oliveira2021",
           "finding": {
-            "en": "T-waves crossed from the Pacific into the Atlantic; the abstract gives no fault plane.",
-            "zh": "T 波由太平洋传入大西洋；摘要未给出断层面。"
+            "en": "Observed T waves and 3-D propagation modelling document long-range propagation and diffraction [[oliveira2021]].",
+            "zh": "T 波观测和三维传播模拟揭示远距离传播与衍射 [[oliveira2021]]。"
           },
           "learning": {
-            "en": "Hydroacoustic records are independent of our seismic data. Whether they carry source information for this event is still to be tested.",
-            "zh": "水声记录独立于我们的地震资料。它们能否提供本事件的震源信息仍待检验。"
+            "en": "The receiver arrival azimuth is controlled by the propagation path and does not identify the earthquake rupture plane.",
+            "zh": "接收端到波方位受到传播路径影响，不能直接识别地震破裂面。"
           }
         },
         {
@@ -142,8 +142,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "海底地形显示该边缘存在多组断层 [[collot1998]]，因此多条断层共同破裂是可能的。"
       },
       "finding": {
-        "en": "Our moment tensor has a 56 % non-double-couple part, below our 61.7 % threshold for a source effect. The one-plane model has a later moment-rate peak at 14 s, but its 30–55 s tail changes with the seed. The selected FF model has Tmain 51.5 s and t95 46.8 s. Depth also differs: 38 km in the point source and 18.6 km in the fault model. A composite source is possible but not shown.",
-        "zh": "矩张量的非双力偶成分为 56 %，低于我们判定震源效应的 61.7 % 阈值。单一断层模型在 14 秒有第二个矩率峰，但 30–55 秒的尾部随种子变化，选定 FF 模型的 Tmain 为 51.5 秒，t95 为 46.8 秒。深度也不同：点源为 38 km，断层模型为 18.6 km。复合震源可能存在，但尚未证实。"
+        "en": "The W-phase tensor has a non-double-couple fraction of 56%. The selected one-plane FF model has a second moment-rate peak near 14 s; its 30–55 s tail varies between seeds. Tmain is 51.5 s and t95 is 46.8 s; FF and W-phase centroid depths are 18.6 and 38 km, respectively. A composite source is a hypothesis to test.",
+        "zh": "W-phase 矩张量的非双力偶比例为 56%。选定的单断层 FF 模型在约 14 秒有第二个矩率峰，30–55 秒尾部随种子变化；Tmain 为 51.5 秒，t95 为 46.8 秒。FF 与 W-phase 矩心深度分别为 18.6 和 38 km。复合震源是待检验的假设。"
       },
       "approach": {
         "en": "Invert for two point sources with free mechanisms, then compare with one double couple using the same data.",
@@ -154,8 +154,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "H1：两个机制不同的子事件。H2：单一双力偶，非双力偶成分来自噪声或结构误差。"
       },
       "test": {
-        "en": "H1 predicts a clear misfit drop and stable subevent mechanisms when stations are resampled. H2 predicts a similar non-double-couple part in synthetics of one double couple. Not yet run.",
-        "zh": "H1 预测拟合差明显下降，且台站重采样时子事件机制稳定。H2 预测单一双力偶的合成数据也出现相近的非双力偶成分。尚未进行。"
+        "en": "Compare one- and two-source inversions using station resampling, held-out waveforms and synthetics with varied depth and structure. Not yet run.",
+        "zh": "用台站重采样、留出波形以及不同深度和结构的合成数据比较单源与双源反演。尚未运行。"
       },
       "preSources": [
         "collot1998"

@@ -1,0 +1,954 @@
+{
+  "source": {
+    "product": "NGL IGS20 daily positions",
+    "NGL_citation": "https://doi.org/10.1029/2018EO104623",
+    "GSI_raw_citation": "https://doi.org/10.57499/GSI_GNSS_2025_001",
+    "GSI_F51_crosscheck": "https://doi.org/10.57499/GSI_GNSS_2026_001",
+    "example_site": "https://geodesy.unr.edu/NGLStationPages/stations/J547.sta",
+    "time_support": "NGL IGS20 daily-position Apr21 minus mean Apr10\u201319; event day excluded. Matches the day choice of Kubo 2026 but this is NGL processing, not Kubo 111-station GSI F5.1 set.",
+    "selection": "15 geo-spaced sites selected before downloading offsets from NGL candidates within180 km; all pass April10\u201319 and April21 coverage",
+    "attribution": "NGL requests Blewitt 2018 and original station operator; all 15 NGL attribution records identify GSI Japan; same-site GSI/NGL data are not double counted",
+    "Kubo_comparison": "Kubo 2026, https://doi.org/10.1029/2026GL125272, used 111 GSI F5.1 sites and a prescribed curved interface, peak 1.9 m; this is not that data set or geometry."
+  },
+  "method": {
+    "C11_holdout_sites": [
+      "G184",
+      "J172",
+      "J904",
+      "S062"
+    ],
+    "holdout_rule": "geographic northern/southern/eastern/western extrema of fixed15 selection; chosen after daily offsets inspected, not blind",
+    "weights_UNE": [
+      0,
+      1,
+      1
+    ],
+    "vertical_exclusion": "U observation intentionally set to zero and zero weight; U synthetic remains computed. Kubo uses horizontal, and two GSI/NGL same-site vertical comparisons disagree.",
+    "weight_note": "Equal unit horizontal weights; these are relative objective weights, not a full measurement covariance. U=0 is a placeholder and receives zero weight.",
+    "geometry": "all three use identical ctrl fault geometry, waveform inputs, and seed -7",
+    "waveform_role": "all P, SH, Rayleigh and Love traces are training data"
+  },
+  "models": {
+    "far_field_ctrl": {
+      "solution_sha256": "ea07b5901bb692d8417e866273cb604af35d39c2d96e8b2c36dab12eacc7dc61",
+      "Mw": 7.508140007194165,
+      "peak_slip_m": 3.73720703,
+      "stf": {
+        "scalar_M0_Nm": 2.3025549895000002e+20,
+        "t05_s": 4.8657624629201575,
+        "t50_s": 10.715192127682545,
+        "t95_s": 39.45276947581937,
+        "t95_minus_t05_s": 34.587007012899214,
+        "exact_CDF_mass_fraction": 0.999999999999999,
+        "latest_model_support_s": 60.66750247330421,
+        "definition": "Analytically integrated asymmetric-cosine rise/fall convolved with continuous uniform[0,max(dx,dy)/vrupt] subfault display box; fractional t_rup retained. This is saved-model STF reconstruction, not a BP radiation duration or a new inversion."
+      }
+    },
+    "joint_train11": {
+      "solution_sha256": "23084ce51542097ed751b809149c98197d5eaad70c362b64d9c61fe5a2495422",
+      "Mw": 7.5171674871279075,
+      "peak_slip_m": 5.89091003,
+      "stf": {
+        "scalar_M0_Nm": 2.3754791926599995e+20,
+        "t05_s": 4.907380478072289,
+        "t50_s": 10.773478275746221,
+        "t95_s": 36.56764315325051,
+        "t95_minus_t05_s": 31.660262675178217,
+        "exact_CDF_mass_fraction": 0.9999999999999992,
+        "latest_model_support_s": 63.05388847330421,
+        "definition": "Analytically integrated asymmetric-cosine rise/fall convolved with continuous uniform[0,max(dx,dy)/vrupt] subfault display box; fractional t_rup retained. This is saved-model STF reconstruction, not a BP radiation duration or a new inversion."
+      },
+      "native_static_closure_max_cm": 1.0892382817928592e-07,
+      "native_max_horizontal_observation_cm": 7.838290000017878,
+      "native_zero_weighted_U_perturbation_test": {
+        "static_misfit": 0.059468389948193014,
+        "vertical_perturbed": 0.059468389948193014,
+        "native_reported_static_penalty": 0.0594683923,
+        "native_vs_reconstructed_abs_difference": 2.3518069852679346e-09
+      }
+    },
+    "joint_train15": {
+      "solution_sha256": "bcf8fca688f3698f9c91960f538dd1d006842b8b8415ac412eb8095026fab911",
+      "Mw": 7.5164054200280415,
+      "peak_slip_m": 6.1397723399999995,
+      "stf": {
+        "scalar_M0_Nm": 2.3692349472099998e+20,
+        "t05_s": 4.92672326674848,
+        "t50_s": 10.855937445720885,
+        "t95_s": 41.51041193155248,
+        "t95_minus_t05_s": 36.583688664804,
+        "exact_CDF_mass_fraction": 0.9999999999999992,
+        "latest_model_support_s": 64.96750147330421,
+        "definition": "Analytically integrated asymmetric-cosine rise/fall convolved with continuous uniform[0,max(dx,dy)/vrupt] subfault display box; fractional t_rup retained. This is saved-model STF reconstruction, not a BP radiation duration or a new inversion."
+      },
+      "native_static_closure_max_cm": 2.3200470611328683e-07,
+      "native_max_horizontal_observation_cm": 7.838290000017878,
+      "native_zero_weighted_U_perturbation_test": {
+        "static_misfit": 0.054850066425762345,
+        "vertical_perturbed": 0.054850066425762345,
+        "native_reported_static_penalty": 0.0548500679,
+        "native_vs_reconstructed_abs_difference": 1.4742376555632042e-09
+      }
+    }
+  },
+  "gnss_horizontal": {
+    "far_field_ctrl": {
+      "all15": {
+        "horizontal_RMS_mm": 7.777735897856157,
+        "north_RMS_mm": 3.8771216130237125,
+        "east_RMS_mm": 10.293409512470834,
+        "n_stations": 15,
+        "normalization": "mean over two nonzero horizontal component weights only"
+      },
+      "train11": {
+        "horizontal_RMS_mm": 8.102583691436555,
+        "north_RMS_mm": 4.065043888171008,
+        "east_RMS_mm": 10.713502841774524,
+        "n_stations": 11,
+        "normalization": "mean over two nonzero horizontal component weights only"
+      },
+      "held4_conditional": {
+        "horizontal_RMS_mm": 6.804909040684062,
+        "north_RMS_mm": 3.305702651945303,
+        "east_RMS_mm": 9.038025452547096,
+        "n_stations": 4,
+        "normalization": "mean over two nonzero horizontal component weights only"
+      }
+    },
+    "joint_train11": {
+      "all15": {
+        "horizontal_RMS_mm": 4.193548808088512,
+        "north_RMS_mm": 2.3893487802666,
+        "east_RMS_mm": 5.427956854828496,
+        "n_stations": 15,
+        "normalization": "mean over two nonzero horizontal component weights only"
+      },
+      "train11": {
+        "horizontal_RMS_mm": 4.661304862480851,
+        "north_RMS_mm": 2.391097344444617,
+        "east_RMS_mm": 6.14314085231367,
+        "n_stations": 11,
+        "normalization": "mean over two nonzero horizontal component weights only"
+      },
+      "held4_conditional": {
+        "horizontal_RMS_mm": 2.489095260152014,
+        "north_RMS_mm": 2.384533617382613,
+        "east_RMS_mm": 2.5894381351549285,
+        "n_stations": 4,
+        "normalization": "mean over two nonzero horizontal component weights only"
+      }
+    },
+    "joint_train15": {
+      "all15": {
+        "horizontal_RMS_mm": 4.299307271653694,
+        "north_RMS_mm": 2.3533185064314934,
+        "east_RMS_mm": 5.606244557587166,
+        "n_stations": 15,
+        "normalization": "mean over two nonzero horizontal component weights only"
+      },
+      "train11": {
+        "horizontal_RMS_mm": 4.79026874236692,
+        "north_RMS_mm": 2.3654500054617627,
+        "east_RMS_mm": 6.348070220142184,
+        "n_stations": 11,
+        "normalization": "mean over two nonzero horizontal component weights only"
+      },
+      "held4_conditional": {
+        "horizontal_RMS_mm": 2.4923495128262956,
+        "north_RMS_mm": 2.3196297591945974,
+        "east_RMS_mm": 2.653851911548524,
+        "n_stations": 4,
+        "normalization": "mean over two nonzero horizontal component weights only"
+      }
+    }
+  },
+  "stations": [
+    {
+      "name": "S064",
+      "location_lat_lon": [
+        39.996826466,
+        141.9297959575
+      ],
+      "observed_EN_mm": [
+        78.38290000017878,
+        -14.070000499486923
+      ],
+      "three_day_window_EN_mm": [
+        81.23156666715659,
+        -15.216333791613579
+      ],
+      "pre_scatter_EN_mm": [
+        1.7655839732855187,
+        1.3252980521101143
+      ],
+      "post_formal_sigma_EN_mm": [
+        0.9179999999999999,
+        1.1150000000000002
+      ],
+      "U_not_used": true,
+      "C11_role": "training",
+      "C15_role": "training",
+      "far_field_ctrl_pred_EN_mm": [
+        54.12805920833995,
+        -6.221974413492562
+      ],
+      "joint_train11_pred_EN_mm": [
+        64.54803515013002,
+        -12.501488414289984
+      ],
+      "joint_train15_pred_EN_mm": [
+        64.2353104141515,
+        -12.691722781671615
+      ]
+    },
+    {
+      "name": "J547",
+      "location_lat_lon": [
+        39.5961056604,
+        141.67532806919996
+      ],
+      "observed_EN_mm": [
+        37.99220000018977,
+        4.519299603998661
+      ],
+      "three_day_window_EN_mm": [
+        39.59553333334043,
+        5.547966808080673
+      ],
+      "pre_scatter_EN_mm": [
+        1.7239301867922987,
+        2.7531308282523845
+      ],
+      "post_formal_sigma_EN_mm": [
+        0.955,
+        1.142
+      ],
+      "U_not_used": true,
+      "C11_role": "training",
+      "C15_role": "training",
+      "far_field_ctrl_pred_EN_mm": [
+        25.973195180180845,
+        4.997745556665669
+      ],
+      "joint_train11_pred_EN_mm": [
+        33.429859789238286,
+        5.536163664111981
+      ],
+      "joint_train15_pred_EN_mm": [
+        33.31098763423209,
+        5.363367231876401
+      ]
+    },
+    {
+      "name": "S062",
+      "location_lat_lon": [
+        40.7944868978,
+        141.3991802919
+      ],
+      "observed_EN_mm": [
+        14.122300000011023,
+        -10.703098960220814
+      ],
+      "three_day_window_EN_mm": [
+        15.43963333334375,
+        -11.652765795588493
+      ],
+      "pre_scatter_EN_mm": [
+        0.7185935414257886,
+        1.3046375975180053
+      ],
+      "post_formal_sigma_EN_mm": [
+        0.739,
+        0.995
+      ],
+      "U_not_used": true,
+      "C11_role": "previously_inspected_conditional_holdout",
+      "C15_role": "training",
+      "far_field_ctrl_pred_EN_mm": [
+        11.946478721713964,
+        -6.623476484077402
+      ],
+      "joint_train11_pred_EN_mm": [
+        12.371811941548799,
+        -8.037530163619316
+      ],
+      "joint_train15_pred_EN_mm": [
+        12.177738172821638,
+        -7.907966011976615
+      ]
+    },
+    {
+      "name": "J172",
+      "location_lat_lon": [
+        38.9028367868,
+        141.57265550249997
+      ],
+      "observed_EN_mm": [
+        4.588400000102411,
+        1.7767995595932007
+      ],
+      "three_day_window_EN_mm": [
+        6.890399999974761,
+        2.4711331352591515
+      ],
+      "pre_scatter_EN_mm": [
+        2.3322672897565058,
+        0.9657278780263172
+      ],
+      "post_formal_sigma_EN_mm": [
+        0.8109999999999999,
+        0.99
+      ],
+      "U_not_used": true,
+      "C11_role": "previously_inspected_conditional_holdout",
+      "C15_role": "training",
+      "far_field_ctrl_pred_EN_mm": [
+        5.673459921503644,
+        2.9307852089391693
+      ],
+      "joint_train11_pred_EN_mm": [
+        7.072597555132537,
+        3.975851809495344
+      ],
+      "joint_train15_pred_EN_mm": [
+        7.041549757336424,
+        3.9178205114049804
+      ]
+    },
+    {
+      "name": "J904",
+      "location_lat_lon": [
+        40.1067317893,
+        141.04647624250003
+      ],
+      "observed_EN_mm": [
+        20.04629999964891,
+        -4.757599905133247
+      ],
+      "three_day_window_EN_mm": [
+        21.69996666634688,
+        -4.882932640612125
+      ],
+      "pre_scatter_EN_mm": [
+        1.451886592573824,
+        1.2532723606088747
+      ],
+      "post_formal_sigma_EN_mm": [
+        1.057,
+        1.168
+      ],
+      "U_not_used": true,
+      "C11_role": "previously_inspected_conditional_holdout",
+      "C15_role": "training",
+      "far_field_ctrl_pred_EN_mm": [
+        14.4464172833576,
+        -1.8694678709898453
+      ],
+      "joint_train11_pred_EN_mm": [
+        17.07849626406037,
+        -3.00867732067547
+      ],
+      "joint_train15_pred_EN_mm": [
+        16.860214037951117,
+        -3.0094521984325158
+      ]
+    },
+    {
+      "name": "J158",
+      "location_lat_lon": [
+        40.4051894159,
+        141.7131482665
+      ],
+      "observed_EN_mm": [
+        34.87399999994523,
+        -18.616100773215294
+      ],
+      "three_day_window_EN_mm": [
+        36.765666666497054,
+        -19.40010115504265
+      ],
+      "pre_scatter_EN_mm": [
+        2.383025994167517,
+        1.19876521201293
+      ],
+      "post_formal_sigma_EN_mm": [
+        0.7240000000000001,
+        0.9700000000000001
+      ],
+      "U_not_used": true,
+      "C11_role": "training",
+      "C15_role": "training",
+      "far_field_ctrl_pred_EN_mm": [
+        27.14296874707585,
+        -10.976769719509466
+      ],
+      "joint_train11_pred_EN_mm": [
+        29.2333017469355,
+        -14.727224753877987
+      ],
+      "joint_train15_pred_EN_mm": [
+        28.84762305509524,
+        -14.573076772526194
+      ]
+    },
+    {
+      "name": "J910",
+      "location_lat_lon": [
+        39.2353544166,
+        141.3117220364
+      ],
+      "observed_EN_mm": [
+        13.498499999968772,
+        4.326799884438515
+      ],
+      "three_day_window_EN_mm": [
+        15.056500000127926,
+        3.718799911439419
+      ],
+      "pre_scatter_EN_mm": [
+        0.9207252274161035,
+        1.12207829583599
+      ],
+      "post_formal_sigma_EN_mm": [
+        0.856,
+        1.143
+      ],
+      "U_not_used": true,
+      "C11_role": "training",
+      "C15_role": "training",
+      "far_field_ctrl_pred_EN_mm": [
+        9.983479930766922,
+        3.280859872228254
+      ],
+      "joint_train11_pred_EN_mm": [
+        12.652034644906392,
+        4.178427951767903
+      ],
+      "joint_train15_pred_EN_mm": [
+        12.572873663782481,
+        4.096174968663585
+      ]
+    },
+    {
+      "name": "J166",
+      "location_lat_lon": [
+        39.5965526584,
+        141.17214093539997
+      ],
+      "observed_EN_mm": [
+        20.707900000161317,
+        2.6965998113155365
+      ],
+      "three_day_window_EN_mm": [
+        21.77556666674718,
+        2.1716002374887466
+      ],
+      "pre_scatter_EN_mm": [
+        1.503874437004134,
+        1.4777788614061953
+      ],
+      "post_formal_sigma_EN_mm": [
+        0.737,
+        0.9510000000000001
+      ],
+      "U_not_used": true,
+      "C11_role": "training",
+      "C15_role": "training",
+      "far_field_ctrl_pred_EN_mm": [
+        13.882699435777479,
+        1.849950363666061
+      ],
+      "joint_train11_pred_EN_mm": [
+        17.366121113902203,
+        1.913162381399733
+      ],
+      "joint_train15_pred_EN_mm": [
+        17.212447071846302,
+        1.834755196600708
+      ]
+    },
+    {
+      "name": "J170",
+      "location_lat_lon": [
+        39.2534960617,
+        141.7980994764
+      ],
+      "observed_EN_mm": [
+        18.93170000002442,
+        6.367200054228306
+      ],
+      "three_day_window_EN_mm": [
+        19.588033333377552,
+        4.886533133685589
+      ],
+      "pre_scatter_EN_mm": [
+        2.256632400039453,
+        0.9845541273805498
+      ],
+      "post_formal_sigma_EN_mm": [
+        0.8019999999999999,
+        1.0790000000000002
+      ],
+      "U_not_used": true,
+      "C11_role": "training",
+      "C15_role": "training",
+      "far_field_ctrl_pred_EN_mm": [
+        14.659443055841358,
+        6.564311493134256
+      ],
+      "joint_train11_pred_EN_mm": [
+        18.8783211021303,
+        8.763522174701526
+      ],
+      "joint_train15_pred_EN_mm": [
+        18.875918222786307,
+        8.655924561919992
+      ]
+    },
+    {
+      "name": "J160",
+      "location_lat_lon": [
+        40.0485844069,
+        141.46196821720002
+      ],
+      "observed_EN_mm": [
+        38.32929999998669,
+        -8.236099034547806
+      ],
+      "three_day_window_EN_mm": [
+        40.96530000015264,
+        -7.786432281136513
+      ],
+      "pre_scatter_EN_mm": [
+        1.971128557253573,
+        1.9151803029282253
+      ],
+      "post_formal_sigma_EN_mm": [
+        0.762,
+        0.982
+      ],
+      "U_not_used": true,
+      "C11_role": "training",
+      "C15_role": "training",
+      "far_field_ctrl_pred_EN_mm": [
+        24.727775572176633,
+        -2.9721030658194265
+      ],
+      "joint_train11_pred_EN_mm": [
+        29.560724807925666,
+        -5.2586648703303895
+      ],
+      "joint_train15_pred_EN_mm": [
+        29.235538482124,
+        -5.285920950134359
+      ]
+    },
+    {
+      "name": "J899",
+      "location_lat_lon": [
+        40.5799703653,
+        141.1060350056
+      ],
+      "observed_EN_mm": [
+        12.759600000038063,
+        -7.553399540483952
+      ],
+      "three_day_window_EN_mm": [
+        15.515933333404064,
+        -9.283733554184437
+      ],
+      "pre_scatter_EN_mm": [
+        1.0439491473286895,
+        2.339395899296151
+      ],
+      "post_formal_sigma_EN_mm": [
+        0.8109999999999999,
+        1.0579999999999998
+      ],
+      "U_not_used": true,
+      "C11_role": "training",
+      "C15_role": "training",
+      "far_field_ctrl_pred_EN_mm": [
+        12.01997311311894,
+        -4.497366774175239
+      ],
+      "joint_train11_pred_EN_mm": [
+        13.2162874967587,
+        -5.853781796959886
+      ],
+      "joint_train15_pred_EN_mm": [
+        13.0171710794656,
+        -5.777760623389998
+      ]
+    },
+    {
+      "name": "J159",
+      "location_lat_lon": [
+        40.2911344591,
+        141.29370350659997
+      ],
+      "observed_EN_mm": [
+        26.946200000111276,
+        -8.41440074145794
+      ],
+      "three_day_window_EN_mm": [
+        28.755200000091463,
+        -9.569399990141392
+      ],
+      "pre_scatter_EN_mm": [
+        1.1869715713118885,
+        1.6384210045216212
+      ],
+      "post_formal_sigma_EN_mm": [
+        0.7919999999999999,
+        1.075
+      ],
+      "U_not_used": true,
+      "C11_role": "training",
+      "C15_role": "training",
+      "far_field_ctrl_pred_EN_mm": [
+        18.104134468848002,
+        -4.531332588319331
+      ],
+      "joint_train11_pred_EN_mm": [
+        20.721284245165734,
+        -6.5236908122151425
+      ],
+      "joint_train15_pred_EN_mm": [
+        20.439311222363152,
+        -6.474591220927882
+      ]
+    },
+    {
+      "name": "G184",
+      "location_lat_lon": [
+        39.7358298642,
+        141.9671590324
+      ],
+      "observed_EN_mm": [
+        67.50590000001466,
+        1.9749999046325684
+      ],
+      "three_day_window_EN_mm": [
+        72.54323333381762,
+        1.4899997040629387
+      ],
+      "pre_scatter_EN_mm": [
+        1.3827366945952164,
+        1.7605194992480464
+      ],
+      "post_formal_sigma_EN_mm": [
+        0.895,
+        1.0859999999999999
+      ],
+      "U_not_used": true,
+      "C11_role": "previously_inspected_conditional_holdout",
+      "C15_role": "training",
+      "far_field_ctrl_pred_EN_mm": [
+        50.49198285494731,
+        6.1456558505140535
+      ],
+      "joint_train11_pred_EN_mm": [
+        64.54322308969037,
+        4.757837355162068
+      ],
+      "joint_train15_pred_EN_mm": [
+        64.63861702004706,
+        4.438730725981442
+      ]
+    },
+    {
+      "name": "J163",
+      "location_lat_lon": [
+        39.8512281746,
+        141.16489008960002
+      ],
+      "observed_EN_mm": [
+        25.813899999775458,
+        -2.245199866592884
+      ],
+      "three_day_window_EN_mm": [
+        28.966233332994307,
+        -2.5842003524303436
+      ],
+      "pre_scatter_EN_mm": [
+        2.2232222586061496,
+        1.5345032021787306
+      ],
+      "post_formal_sigma_EN_mm": [
+        0.809,
+        0.985
+      ],
+      "U_not_used": true,
+      "C11_role": "training",
+      "C15_role": "training",
+      "far_field_ctrl_pred_EN_mm": [
+        16.177001321350627,
+        0.009451139748948706
+      ],
+      "joint_train11_pred_EN_mm": [
+        19.801003446253837,
+        -0.7250612806295181
+      ],
+      "joint_train15_pred_EN_mm": [
+        19.589631498010366,
+        -0.7770845876553993
+      ]
+    },
+    {
+      "name": "J167",
+      "location_lat_lon": [
+        39.4581399769,
+        141.95530605559998
+      ],
+      "observed_EN_mm": [
+        34.79350000043269,
+        8.69350042194128
+      ],
+      "three_day_window_EN_mm": [
+        37.64783333372179,
+        7.418833673000336
+      ],
+      "pre_scatter_EN_mm": [
+        1.384113775805544,
+        1.3184878537994964
+      ],
+      "post_formal_sigma_EN_mm": [
+        1.0050000000000001,
+        1.141
+      ],
+      "U_not_used": true,
+      "C11_role": "training",
+      "C15_role": "training",
+      "far_field_ctrl_pred_EN_mm": [
+        28.77215549139621,
+        10.284185504093555
+      ],
+      "joint_train11_pred_EN_mm": [
+        37.47608269761297,
+        13.19412749705933
+      ],
+      "joint_train15_pred_EN_mm": [
+        37.61673273603697,
+        13.027304375523599
+      ]
+    }
+  ],
+  "waveforms": {
+    "far_field_ctrl": {
+      "P": {
+        "records": 49,
+        "pooled_nrmse": 0.6264454506305233
+      },
+      "SH": {
+        "records": 32,
+        "pooled_nrmse": 0.7509512878441013
+      },
+      "Rayleigh": {
+        "records": 45,
+        "pooled_nrmse": 0.32217854578986005
+      },
+      "Love": {
+        "records": 28,
+        "pooled_nrmse": 0.5657919031428558
+      }
+    },
+    "joint_train11": {
+      "P": {
+        "records": 49,
+        "pooled_nrmse": 0.6391519779336026
+      },
+      "SH": {
+        "records": 32,
+        "pooled_nrmse": 0.7449236373169719
+      },
+      "Rayleigh": {
+        "records": 45,
+        "pooled_nrmse": 0.37657011967045095
+      },
+      "Love": {
+        "records": 28,
+        "pooled_nrmse": 0.5836012151751715
+      }
+    },
+    "joint_train15": {
+      "P": {
+        "records": 49,
+        "pooled_nrmse": 0.6378968995527856
+      },
+      "SH": {
+        "records": 32,
+        "pooled_nrmse": 0.7461547945696579
+      },
+      "Rayleigh": {
+        "records": 45,
+        "pooled_nrmse": 0.36008926438363303
+      },
+      "Love": {
+        "records": 28,
+        "pooled_nrmse": 0.5804312057932665
+      }
+    }
+  },
+  "window_sensitivity": {
+    "definition": "Retrospective same-station mean Apr21\u201323 minus the same ten pre-days, using fixed models, not refit or independent.",
+    "models": {
+      "far_field_ctrl": {
+        "all15": {
+          "horizontal_RMS_mm": 9.322447656175223,
+          "north_RMS_mm": 4.456691949669093,
+          "east_RMS_mm": 12.407818400911923,
+          "n_stations": 15,
+          "normalization": "mean over two nonzero horizontal component weights only"
+        },
+        "train11": {
+          "horizontal_RMS_mm": 9.53087107379265,
+          "north_RMS_mm": 4.687220652856588,
+          "east_RMS_mm": 12.637443151284584,
+          "n_stations": 11,
+          "normalization": "mean over two nonzero horizontal component weights only"
+        },
+        "held4_conditional": {
+          "horizontal_RMS_mm": 8.723644835360842,
+          "north_RMS_mm": 3.7503711509482884,
+          "east_RMS_mm": 11.753241027783384,
+          "n_stations": 4,
+          "normalization": "mean over two nonzero horizontal component weights only"
+        }
+      },
+      "joint_train11": {
+        "all15": {
+          "horizontal_RMS_mm": 5.525193767239988,
+          "north_RMS_mm": 3.0362480349181036,
+          "east_RMS_mm": 7.199772927082573,
+          "n_stations": 15,
+          "normalization": "mean over two nonzero horizontal component weights only"
+        },
+        "train11": {
+          "horizontal_RMS_mm": 5.998122454184044,
+          "north_RMS_mm": 3.1443503312456955,
+          "east_RMS_mm": 7.878325135786714,
+          "n_stations": 11,
+          "normalization": "mean over two nonzero horizontal component weights only"
+        },
+        "held4_conditional": {
+          "horizontal_RMS_mm": 3.942216690960781,
+          "north_RMS_mm": 2.7168779362306026,
+          "east_RMS_mm": 4.868338438995679,
+          "n_stations": 4,
+          "normalization": "mean over two nonzero horizontal component weights only"
+        }
+      },
+      "joint_train15": {
+        "all15": {
+          "horizontal_RMS_mm": 5.631380137462132,
+          "north_RMS_mm": 3.0037345557808943,
+          "east_RMS_mm": 7.375802547764806,
+          "n_stations": 15,
+          "normalization": "mean over two nonzero horizontal component weights only"
+        },
+        "train11": {
+          "horizontal_RMS_mm": 6.12922553067091,
+          "north_RMS_mm": 3.119075414189135,
+          "east_RMS_mm": 8.08740871801698,
+          "n_stations": 11,
+          "normalization": "mean over two nonzero horizontal component weights only"
+        },
+        "held4_conditional": {
+          "horizontal_RMS_mm": 3.9511128851545223,
+          "north_RMS_mm": 2.660891457317139,
+          "east_RMS_mm": 4.913475624732951,
+          "n_stations": 4,
+          "normalization": "mean over two nonzero horizontal component weights only"
+        }
+      }
+    }
+  },
+  "datum_sensitivity": {
+    "definition": "Fixed-model horizontal residuals after fitting one common N/E shift on training11 only; apply that shift to held4. This can absorb genuine broad deformation and is not proof of frame error or an independent test.",
+    "models": {
+      "far_field_ctrl": {
+        "fitted_NE_mm": [
+          -2.7562507316439295,
+          8.859892225085424
+        ],
+        "train11": {
+          "horizontal_RMS_mm": 4.754425129163907,
+          "north_RMS_mm": 2.9879196302894044,
+          "east_RMS_mm": 6.023408744272771,
+          "n_stations": 11,
+          "normalization": "mean over two nonzero horizontal component weights only"
+        },
+        "held4_conditional": {
+          "horizontal_RMS_mm": 5.327184563242887,
+          "north_RMS_mm": 1.2586203712897546,
+          "east_RMS_mm": 7.4278977848837595,
+          "n_stations": 4,
+          "normalization": "mean over two nonzero horizontal component weights only"
+        },
+        "all15": {
+          "horizontal_RMS_mm": 4.9136932673261215,
+          "north_RMS_mm": 2.639959618931809,
+          "east_RMS_mm": 6.428014954956275,
+          "n_stations": 15,
+          "normalization": "mean over two nonzero horizontal component weights only"
+        }
+      },
+      "joint_train11": {
+        "fitted_NE_mm": [
+          -1.8661174927818245,
+          4.195149432713896
+        ],
+        "train11": {
+          "horizontal_RMS_mm": 3.3446862918896585,
+          "north_RMS_mm": 1.494975589681577,
+          "east_RMS_mm": 4.487638662878888,
+          "n_stations": 11,
+          "normalization": "mean over two nonzero horizontal component weights only"
+        },
+        "held4_conditional": {
+          "horizontal_RMS_mm": 2.6272487858805933,
+          "north_RMS_mm": 0.6332610178961995,
+          "east_RMS_mm": 3.661127264796346,
+          "n_stations": 4,
+          "normalization": "mean over two nonzero horizontal component weights only"
+        },
+        "all15": {
+          "horizontal_RMS_mm": 3.1692894580578024,
+          "north_RMS_mm": 1.3213263593407265,
+          "east_RMS_mm": 4.282859791076988,
+          "n_stations": 15,
+          "normalization": "mean over two nonzero horizontal component weights only"
+        }
+      },
+      "joint_train15": {
+        "fitted_NE_mm": [
+          -1.811742734376485,
+          4.370559538265313
+        ],
+        "train11": {
+          "horizontal_RMS_mm": 3.42849433681224,
+          "north_RMS_mm": 1.5208359519596675,
+          "east_RMS_mm": 4.603933627055687,
+          "n_stations": 11,
+          "normalization": "mean over two nonzero horizontal component weights only"
+        },
+        "held4_conditional": {
+          "horizontal_RMS_mm": 2.6836520070197905,
+          "north_RMS_mm": 0.6133133885517151,
+          "east_RMS_mm": 3.745373529701132,
+          "n_stations": 4,
+          "normalization": "mean over two nonzero horizontal component weights only"
+        },
+        "all15": {
+          "horizontal_RMS_mm": 3.246621423081899,
+          "north_RMS_mm": 1.3403227265802045,
+          "east_RMS_mm": 4.391427594557523,
+          "n_stations": 15,
+          "normalization": "mean over two nonzero horizontal component weights only"
+        }
+      }
+    }
+  },
+  "objective_note": "Native final modelling_summary resets the static-data coefficient in its print path; its printed objective is not the complete joint objective and is omitted. Reported native static penalties are separately reconstructed diagnostics, not full objectives."
+}

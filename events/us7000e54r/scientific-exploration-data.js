@@ -217,6 +217,32 @@ window.SCIENTIFIC_EXPLORATION = {
         "en": "Product data read: Mww 7.3, 23.5 km; finite fault peak slip 3.99 m. Comparison only.",
         "zh": "已读产品数据：Mww 7.3, 23.5 km；有限断层最大滑动 3.99 m。仅作对照。"
       }
+    },
+    {
+      "id": "li2021maduognss",
+      "phase": "post",
+      "title": "Coseismic deformation and slip distribution of the 2021 Maduo earthquake from GNSS observations",
+      "authors": "Z. Li, K. Ding, P. Zhang et al.",
+      "journal": "Geomatics and Information Science of Wuhan University, 46, 1489–1497",
+      "date": "2021-10",
+      "url": "https://doi.org/10.13203/j.whugis20210301",
+      "summary": {
+        "en": "Full text and Table 2 read. Twenty-one ITRF2014 three-component offsets; uniform geometry and distributed-slip models.",
+        "zh": "已读全文和表 2：21 站 ITRF2014 三分量位移、均匀几何及分布滑动模型。"
+      }
+    },
+    {
+      "id": "wei2022maduo",
+      "phase": "post",
+      "title": "Simultaneous Rupture Propagation Through Fault Bifurcation of the 2021 Mw7.4 Maduo Earthquake",
+      "authors": "S. Wei, H. Zeng, Q. Shi et al.",
+      "journal": "Geophysical Research Letters, 49, e2022GL100283",
+      "date": "2022-11-08",
+      "url": "https://doi.org/10.1029/2022GL100283",
+      "summary": {
+        "en": "Full text read. Segmented geodetic–seismic inversion and path-calibrated back-projection show bilateral rupture and simultaneous eastern-branch propagation.",
+        "zh": "已读全文。分段大地测量—地震联合反演及路径校准反投影显示双侧破裂与东端分支同时传播。"
+      }
     }
   ],
   "questions": [
@@ -323,7 +349,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zhang2022",
         "chen2022",
         "xu2023",
-        "li2022b"
+        "li2022b",
+        "wei2022maduo"
       ],
       "researchHighlights": [
         {
@@ -368,6 +395,17 @@ window.SCIENTIFIC_EXPLORATION = {
           "learning": {
             "en": "The slow western start is a specific, testable difference between models.",
             "zh": "西侧缓慢起始是各模型间具体且可检验的差别。"
+          }
+        },
+        {
+          "sourceId": "wei2022maduo",
+          "finding": {
+            "en": "Path-calibrated BP gives about 2.4 km/s west and 2.5 km/s east; the model includes simultaneous eastern branches.",
+            "zh": "路径校准 BP 给出向西约 2.4 km/s、向东约 2.5 km/s；模型包含东端分支同时破裂。"
+          },
+          "learning": {
+            "en": "Compare path-calibrated array results and segmented-source synthetics before interpreting speed differences.",
+            "zh": "解释速度差异前，应比较路径校准后的台阵结果与分段震源合成试验。"
           }
         }
       ]

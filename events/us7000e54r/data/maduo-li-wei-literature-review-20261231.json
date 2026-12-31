@@ -1,0 +1,24 @@
+{
+  "event_id": "us7000e54r",
+  "event_utc": "2021-05-21T18:04:13.565Z",
+  "li2021": {
+    "url": "https://ch.whu.edu.cn/article/doi/10.13203/j.whugis20210301",
+    "accessible_article_preview": "https://ch.whu.edu.cn/cn/article/pdf/preview/10.13203/j.whugis20210301.pdf",
+    "scope": "Full published text and Table 2 read in accessible preview.",
+    "data": "Table 2: 21 station three-component offsets, each the difference between the mean of three pre-event and three post-event ITRF2014 daily solutions; original 30-s sampling was processed at 300 s. Coordinates are rounded to 0.01 degrees.",
+    "example": "QHAJ Table 2 East -0.493 m, North -0.317 m, Up +0.005 m. High-rate Table 1 is a different product.",
+    "uniform_geometry_fit": {"strike_deg":278.49,"dip_deg":64.38,"rake_deg":-10.90,"length_km":138.72,"width_km":4.82,"top_depth_km":4.34,"meaning":"Uniform-slip geometry fit, not moment-weighted L80, earthquake hypocentre, or maximum-slip depth."},
+    "distributed_model": "Expanded to about 180 x 30 km, 62 x 10 subfaults; reported maximum slip 4.2 m and Mw 7.45.",
+    "independence": "The 20-station C trial uses this article's Table 2; it is not independent of this study's GPS offsets. QHAH is excluded from C owing to the conflicting station-location descriptions documented in C provenance."
+  },
+  "wei2022": {
+    "doi":"10.1029/2022GL100283",
+    "url":"https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2022GL100283",
+    "scope":"Full article text read.",
+    "data_and_method":"Geodesy, high-rate GPS, regional and teleseismic waveforms, multi-array back-projection; ten segmented finite-fault planes.",
+    "result":"Near 2.5 km/s overall, with calibrated back-projection speeds around 2.4 km/s west and 2.5 km/s east; simultaneous rupture on eastern bifurcated branches.",
+    "data_availability":"Paper identifies seismic and geodetic datasets at https://doi.org/10.21979/N9/NOKYXP. This review did not retrieve or independently validate its files.",
+    "comparison":"Their inferred rupture speeds are not the same physical quantity as a tested upper bound on rupture speed. Their segmented solution is not the C single-plane solution; data overlap is not established."
+  },
+  "our_results": {"farfield":"A/B1 FF fit favors NP2 ~12 degrees; this preference is a fit comparison.","joint":"NP1 joint20 candidate uses the Li Table 2 offsets; its 18.3 m peak is concentrated near a model boundary, and model-parameter sensitivity remains relevant.","model_product":"maduo-gnss-trial-20261231.json"}
+}
