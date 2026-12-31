@@ -118,20 +118,20 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "智利最南端的大陆边缘沿海沟变化 [[polonia2007]]，又靠近压扭性断裂带 [[klepeis1996]]，因此可能有多种断层同时活动。"
       },
       "finding": {
-        "en": "Our model assumes one plane (strike 313°, dip 27°), so it cannot show a change of fault. The other plane fits 4.91 % worse, less than twice the seed noise (2.92 %), and is not ruled out. Our moment tensor has only a 9 % non-double-couple part, much lower than the 44–93 % of the published total tensor. Slip reaches the southeast edge of our grid, so our length (L80 66 km) may be too short.",
-        "zh": "我们的模型假定单一断层面（走向 313°，倾角 27°），因此不能显示断层转换。另一节面的拟合差 4.91 %，不到种子噪声（2.92 %）的两倍，不能排除。我们矩张量的非双力偶成分只有 9 %，远低于已发表总矩张量的 44–93 %。滑动到达网格东南边缘，因此我们的长度（L80 为 66 km）可能偏短。"
+        "en": "The selected FF uses one plane (313°/27°), so it cannot resolve a change of fault. The alternative plane is not resolved by the three-seed comparison. The W-phase point-source non-DC fraction is about 9%; the selected FF L80 is 66 km and reaches a model edge.",
+        "zh": "所选 FF 使用单一断层面（313°/27°），不能分辨断层转换；三种子比较未分辨另一节面。W-phase 点源非双力偶分量约 9%，所选 FF 的 L80 为 66 km，滑动接近模型边界。"
       },
       "approach": {
-        "en": "Run a two-fault model: an interface with the local slab dip, then a steeper fault. Compare it with one plane at equal numbers of parameters.",
-        "zh": "建立双断层模型：先沿与当地板片倾角一致的界面，再沿更陡的断层，并在参数数目相同的条件下与单一断层面比较。"
+        "en": "First check single-plane fits and depth sensitivity. Consider a two-fault inversion only if usable event-matched near-field observations and identifiability checks support it.",
+        "zh": "先检查单断层拟合和深度敏感性；仅在存在可用的事件匹配近场观测、且可辨识性检查支持时，考虑双断层反演。"
       },
       "hypotheses": {
-        "en": "H1: rupture changes fault after about 4–7 s. H2: one plane explains the data within noise.",
-        "zh": "H1：约 4–7 秒后破裂转换断层。H2：单一断层面可在噪声范围内解释数据。"
+        "en": "H1: rupture transfers between faults. H2: a single plane explains the available observations.",
+        "zh": "H1：破裂在断层之间转换。H2：单一断层面可以解释现有观测。"
       },
       "test": {
-        "en": "H1 predicts that the two-fault model fits better by more than twice the seed noise, and that P-wave polarity or shape changes after the first seconds at near-nodal stations. H2 predicts neither. Not yet run.",
-        "zh": "H1 预测双断层模型的改善超过种子噪声的两倍，且近节面台站的 P 波极性或波形在最初数秒后改变。H2 预测两者皆无。尚未进行。"
+        "en": "If applicable, compare fixed-data single- and two-fault predictions, including held-out observations and geometry sensitivity. The test has not been run.",
+        "zh": "若条件适用，比较固定数据下单断层和双断层的预测，包括留出观测和几何敏感性；该检验尚未运行。"
       },
       "preSources": [
         "polonia2007",
@@ -145,12 +145,12 @@ window.SCIENTIFIC_EXPLORATION = {
         {
           "sourceId": "yamaguchi2026",
           "finding": {
-            "en": "All 20 models change from interface-type to steeper reverse faulting; features after 36 s are not robust.",
-            "zh": "20 个模型都从界面型转为更陡的逆断层；36 秒后的特征不稳健。"
+            "en": "The 20 published models indicate a change from interface-type to steeper reverse faulting. Their total finite-source non-DC fraction is 44–93%, a different representation from our W-phase point tensor.",
+            "zh": "论文的 20 个模型显示破裂从界面型转为更陡的逆断层；其有限震源总矩张量的非双力偶分量为 44–93%，与本分析的 W-phase 点源张量表示不同。"
           },
           "learning": {
-            "en": "Report only features shared by a model set. Our duration (43–47 s) includes the part they call uncertain.",
-            "zh": "只报告模型组共有的特征。我们的持续时间（43–47 秒）包含其认为不确定的部分。"
+            "en": "The paper compares a 36 s episode across models. Our FF t95 is 43.0 s and Tmain is 46.2 s; they are different duration measures.",
+            "zh": "论文比较了不同模型的 36 秒破裂阶段；本 FF 的 t95 为 43.0 秒、Tmain 为 46.2 秒，三者定义不同。"
           }
         },
         {
@@ -173,16 +173,16 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "震源深度"
       },
       "title": {
-        "en": "Is the main slip near 12 km or near 24 km depth?",
-        "zh": "主要滑动在约 12 km 还是约 24 km 深处？"
+        "en": "How deep are the point-source and finite-fault centroids?",
+        "zh": "点源与有限断层矩心有多深？"
       },
       "background": {
-        "en": "The wedge and the plate contact vary along this trench [[polonia2007]], so depth decides whether slip can lie on the interface.",
-        "zh": "该海沟的增生楔与板块接触面沿走向变化 [[polonia2007]]，因此深度决定滑动能否位于界面上。"
+        "en": "The wedge and plate contact vary along the trench [[polonia2007]]; depth and geometry jointly constrain where rupture could lie.",
+        "zh": "该海沟的增生楔与板块接触面沿走向变化 [[polonia2007]]；深度与几何共同约束破裂位置。"
       },
       "finding": {
-        "en": "Our point source and fault model both give about 12 km. The USGS moment tensor gives 23.5 km [[usgs_us7000pwkn]]. The agreement of our two values is not independent proof, because the point source sets up the fault model. No back-projection is possible: too few stations.",
-        "zh": "我们的点源与断层模型都给出约 12 km；USGS 矩张量为 23.5 km [[usgs_us7000pwkn]]。两者一致并非独立证据，因为断层模型以点源为起点。台站太少，无法做反投影。"
+        "en": "Our W-phase centroid is at its 12 km search floor; the selected FF moment centroid is 11.9 km, while USGS Mww gives 23.5 km [[usgs_us7000pwkn]]. These are not independent estimates of peak-slip depth.",
+        "zh": "本 W-phase 矩心位于 12 km 搜索下限；所选 FF 矩心为 11.9 km，USGS Mww 为 23.5 km [[usgs_us7000pwkn]]。这些数值不是独立的峰滑动深度估计。"
       },
       "approach": {
         "en": "Measure pP and sP delays on our own records and compare them with synthetics that include the water layer.",
@@ -193,8 +193,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "H1：矩心深约 12 km。H2：矩心深约 24 km。"
       },
       "test": {
-        "en": "H2 predicts pP and sP delays about twice those of H1. Not yet run.",
-        "zh": "H2 预测的 pP 与 sP 延迟约为 H1 的两倍。尚未进行。"
+        "en": "Model depth-phase delays at the recorded distances with an appropriate water layer and compare candidate source depths. Depth phases constrain initiation depth and do not by themselves fix the moment centroid. Not yet run.",
+        "zh": "在实际台站距离下、考虑水层正演深度震相并比较候选震源深度；深度震相约束起裂深度，不能单独确定矩心。尚未运行。"
       },
       "preSources": [
         "polonia2007"
