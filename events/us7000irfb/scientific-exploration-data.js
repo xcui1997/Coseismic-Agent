@@ -45,8 +45,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2005-10",
       "url": "https://doi.org/10.1029/2005jb003721",
       "summary": {
-        "en": "Abstract read. For a shallow, nearly vertical dip-slip source, the wrong crustal structure can reverse the slip direction obtained from surface waves.",
-        "zh": "已读摘要。对近直立的浅部倾滑震源，若地壳结构不当，面波得到的滑动方向可能相反。"
+        "en": "Original sections 2–7: for a shallow near-vertical dip-slip source within or just below a thick low-velocity sediment layer, the assumed structure can reverse long-period Rayleigh-wave polarity and the inferred slip direction. The example is the 2001 North Sea event.",
+        "zh": "原文第 2–7 节：浅部近直立倾滑震源位于厚低速沉积层中或其下方时，结构模型可能使长周期瑞利波极性及反演滑动方向反转；示例为 2001 年北海事件。"
       }
     },
     {
@@ -127,8 +127,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "破裂的是板块内部的陡倾断层，而非板块界面吗？"
       },
       "background": {
-        "en": "A separate 2010 event near this trench was modeled as a low-angle thrust [[newman2011]]. For shallow near-vertical dip-slip sources, crustal-model errors can affect the inferred slip direction [[selby2005]].",
-        "zh": "该海沟附近另一次 2010 年事件被建模为缓倾逆冲 [[newman2011]]；浅源近直立倾滑事件的推断滑动方向可能受地壳模型误差影响 [[selby2005]]。"
+        "en": "A separate 2010 event near this trench was modeled as a low-angle thrust [[newman2011]]. A North Sea example shows that thick, slow sediments can affect surface-wave polarity for shallow, near-vertical dip-slip sources [[selby2005]].",
+        "zh": "该海沟附近另一次 2010 年事件被建模为缓倾逆冲 [[newman2011]]。北海实例显示，厚低速沉积层可能影响浅部近直立倾滑震源的面波极性 [[selby2005]]。"
       },
       "finding": {
         "en": "Our model has mainly normal slip on a steep plane (260°/82°). The gentle plane (10°/23°) fits 1.8 % worse and is not excluded. The mechanism belongs to our shallow, indeterminate class: it changes by 35° when stations are removed. The USGS planes differ by 15°.",
