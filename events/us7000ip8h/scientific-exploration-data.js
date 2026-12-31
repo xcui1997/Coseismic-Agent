@@ -61,6 +61,19 @@ window.SCIENTIFIC_EXPLORATION = {
         "en": "Product data read: Mww 7.0, 580.5 km. Comparison only.",
         "zh": "已读产品数据：Mww 7.0, 580.5 km。仅作对照。"
       }
+    },
+    {
+      "id": "geoscope2022fiji12",
+      "phase": "post",
+      "title": "Fiji Islands, 12 November 2022: SCARDEC solution",
+      "authors": "GEOSCOPE / IPGP",
+      "journal": "SCARDEC event page",
+      "date": "2022-11-12",
+      "url": "https://geoscope.ipgp.fr/index.php/en/catalog/earthquake-description?seis=us7000ip8h",
+      "summary": {
+        "en": "Same-event SCARDEC body-wave solution: Mw 7.0 and depth 601 km.",
+        "zh": "同事件 SCARDEC 体波解：Mw 7.0、深度 601 km。"
+      }
     }
   ],
   "questions": [
@@ -79,8 +92,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "1994 年汤加深震沿近直立面破裂，波形与余震结论一致 [[mcguire1997]]。各台脉冲长度的差异可识别深震断层面 [[warren2010]]。"
       },
       "finding": {
-        "en": "We cannot tell. Our model uses the flat plane (240°/13°), but the steep plane (54°/77°) has a slightly lower three-seed mean (0.4 %), far inside the noise of 7.5 %. All 10 usable back-projection frames lie within 3 km of the slip.",
-        "zh": "本分析无法区分。模型采用平缓节面（240°/13°），但陡倾节面（54°/77°）三种子均值略低（0.4%），远小于 7.5% 的噪声。10 个可用反投影帧都在滑动区 3 km 内。"
+        "en": "The retained model uses the 13° plane; the 77° plane has a 0.44% lower three-seed mean objective, within 7.48% seed variability. The ten-frame near-slip count comes from an earlier reference-clock selection, not the current BP display.",
+        "zh": "保留模型采用 13° 节面；77° 节面的三种子平均目标函数低 0.44%，小于 7.48% 的种子变化。10 帧邻近滑动统计来自早期参考时钟选择，并非当前 BP 图的新测量。"
       },
       "approach": {
         "en": "Measure P and S pulse durations and compare aftershock positions with both planes.",
@@ -91,8 +104,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "H1：沿陡面破裂，与 1994 年相同。H2：沿平缓面破裂。H3：过于紧凑，无法区分。"
       },
       "test": {
-        "en": "H1 predicts aftershocks spread in depth; H2 predicts a spread in map view at nearly constant depth. H3 predicts pulse lengths equal within the noise. Not yet run.",
-        "zh": "H1 预测余震沿深度展布；H2 预测余震在近等深面上展布；H3 预测脉冲长度在噪声内相同。尚未进行。"
+        "en": "Compare relocated seismicity with both planes and test unilateral, bilateral and compact synthetic sources at the actual station geometry.",
+        "zh": "将重定位地震活动与两个节面比较，并按实际台站几何检验单侧、双侧和紧凑震源合成。"
       },
       "preSources": [
         "mcguire1997",
@@ -117,26 +130,27 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "2018 年两次地震发生在同一区域、相隔数日，破裂速度却分别为 4.1 与 2.5 km/s [[fan2019]]。"
       },
       "finding": {
-        "en": "Caps of 2.5 km/s or less fit worse than the best cap by more than the noise, and higher caps fit slightly better. This is a weak lower limit on the cap, not a rupture speed: the source is compact (L80 28 km) and seed noise is large (7.5 %).",
-        "zh": "2.5 km/s 及以下的上限比最佳上限拟合更差，差异超过噪声；更高上限拟合略好。这只是对上限的弱下界，并非破裂速度：震源紧凑（L80 28 km），种子噪声较大（7.5%）。"
+        "en": "Relative to the three-seed A-grid mean, 2 and 2.5 km/s caps worsen total objective by 12.03% and 4.82%; data misfit changes +0.78% and +0.21%. The selected FF has L80 28 km, Tmain 14.9 s and t95 25.3 s. Caps are not observed speeds.",
+        "zh": "相对三种子 A 网格均值，2 与 2.5 km/s 上限使总目标函数变差 12.03% 和 4.82%；数据误差变化 +0.78% 和 +0.21%。所选 FF 的 L80 为 28 km、Tmain 14.9 秒、t95 25.3 秒。上限不是观测破裂速度。"
       },
       "approach": {
-        "en": "Reduce the seed noise with more seeds, then test caps against synthetic sources of known speed.",
-        "zh": "增加种子数以降低噪声，再用已知速度的合成震源检验上限。"
+        "en": "Estimate inversion variability with additional seeds, then test known-speed synthetic sources with the actual station geometry and noise.",
+        "zh": "用更多种子估计反演变化，再以实际台站几何及噪声检验已知速度的合成震源。"
       },
       "hypotheses": {
         "en": "H1: above 3.5 km/s. H2: near 2.5 km/s. H3: the preference for high caps only reflects a looser constraint.",
         "zh": "H1：高于 3.5 km/s。H2：约 2.5 km/s。H3：对高上限的偏好只反映约束放宽。"
       },
       "test": {
-        "en": "Synthetic slow sources should not prefer high caps if H1 holds; if they do, H3 explains our result. H2 predicts longer pulses opposite to the rupture direction. Not yet run.",
-        "zh": "若 H1 成立，合成慢速震源不应偏好高上限；若仍偏好，则 H3 可解释本结果。H2 预测破裂反方向的脉冲更长。尚未进行。"
+        "en": "Compare the recovery distributions for slow, fast and compact synthetic sources, including depth phases and model error.",
+        "zh": "比较慢、快及紧凑合成震源的恢复分布，并纳入深度震相和模型误差。"
       },
       "preSources": [
         "fan2019"
       ],
       "postSources": [
-        "usgs_us7000ip8h"
+        "usgs_us7000ip8h",
+        "geoscope2022fiji12"
       ]
     }
   ],

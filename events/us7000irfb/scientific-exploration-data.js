@@ -74,6 +74,45 @@ window.SCIENTIFIC_EXPLORATION = {
         "en": "Product data read: Mww 7.0, 13.5 km; finite fault peak slip 2.32 m. Comparison only.",
         "zh": "已读产品数据：Mww 7.0, 13.5 km；有限断层最大滑动 2.32 m。仅作对照。"
       }
+    },
+    {
+      "id": "geoscope2022solomon",
+      "phase": "post",
+      "title": "Solomon Islands, 22 November 2022: SCARDEC solution",
+      "authors": "GEOSCOPE / IPGP",
+      "journal": "SCARDEC event page",
+      "date": "2022-11-22",
+      "url": "https://geoscope.ipgp.fr/index.php/en/catalog/earthquake-description?seis=us7000irfb",
+      "summary": {
+        "en": "Same-event body-wave SCARDEC solution: Mw 7.0, depth 15 km.",
+        "zh": "同事件 SCARDEC 体波解：Mw 7.0、深度 15 km。"
+      }
+    },
+    {
+      "id": "ptwc2022solomon",
+      "phase": "post",
+      "title": "Final tsunami threat message, 22 November 2022",
+      "authors": "Pacific Tsunami Warning Center",
+      "journal": "PTWC message via GDACS",
+      "date": "2022-11-22",
+      "url": "https://www.gdacs.org/gts_single.aspx?eventid=1347295&eventtype=EQ&gtsname=WEPA40PHEB220351",
+      "summary": {
+        "en": "Honiara maximum 0.03 m relative to normal tide at 02:57 UTC, period 6 min; one station, not a continuous time series.",
+        "zh": "霍尼亚拉 02:57 UTC 相对正常潮位最大 0.03 m、周期 6 分钟；一个台站，不是连续时间序列。"
+      }
+    },
+    {
+      "id": "solomonneoc2022",
+      "phase": "post",
+      "title": "Earthquake situation report number 1",
+      "authors": "Solomon Islands National Emergency Operations Centre",
+      "journal": "Situation report, p. 1",
+      "date": "2022-11-23",
+      "url": "https://solomons.gov.sb/wp-content/uploads/2022/11/SLB_NEOC_EQ1122-_Situation-Report-Number-01_231122_Final.pdf",
+      "summary": {
+        "en": "Reports a 0.3 m Honiara wave-height increase; its definition relative to the PTWC 0.03 m observation is unresolved.",
+        "zh": "报告霍尼亚拉波高增加 0.3 m；其与 PTWC 0.03 m 观测的定义关系尚未厘清。"
+      }
     }
   ],
   "questions": [
@@ -143,14 +182,65 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "H1：真实的第二个子事件。H2：倾斜海底上的水层多次反射。"
       },
       "test": {
-        "en": "H1 predicts a delay that changes smoothly with azimuth and a matching S pulse. H2 predicts a delay tied to water depth and no S pulse. Not yet run.",
-        "zh": "H1 预测延迟随方位平滑变化，且 S 波有对应脉冲；H2 预测延迟取决于水深，S 波无对应脉冲。尚未进行。"
+        "en": "Model P and S observations for both source and water-layer hypotheses at the actual stations, and compare held-out waveforms and phase delays.",
+        "zh": "根据实际台站分别对震源与水层假设模拟 P、S 观测，比较留出波形与震相延迟。"
       },
       "preSources": [
         "lundgren1989"
       ],
       "postSources": [
         "usgs_us7000irfb"
+      ]
+    },
+    {
+      "id": "honiara-coastal-wave",
+      "category": {
+        "en": "Earthquake risk",
+        "zh": "地震风险"
+      },
+      "title": {
+        "en": "How sensitive are local coastal waves to fault geometry?",
+        "zh": "当地沿岸海浪对断层几何有多敏感？"
+      },
+      "background": {
+        "en": "The 2010 Solomon Islands earthquake showed that a shallow rupture near the trench can generate tsunami waves [[newman2011]].",
+        "zh": "2010 年所罗门群岛地震显示，海沟附近的浅源破裂可以产生海啸 [[newman2011]]。"
+      },
+      "finding": {
+        "en": "Our model admits different fault planes and source depths, producing different seafloor-deformation scenarios.",
+        "zh": "本分析允许不同节面与震源深度，对应不同的海底形变情景。"
+      },
+      "approach": {
+        "en": "Obtain continuous Honiara and other local sea-level records, remove tides and compare arrival times with simulations from both planes.",
+        "zh": "取得霍尼亚拉及其他当地连续海平面记录，去潮后比较两节面模拟的到时。"
+      },
+      "hypotheses": {
+        "en": "H1: earthquake seafloor deformation explains the coastal signal. H2: local bathymetry or another source substantially modifies it.",
+        "zh": "H1：地震海底形变可以解释沿岸信号。H2：局部海底地形或其他震源显著改变信号。"
+      },
+      "test": {
+        "en": "Compare several gauges and bathymetry variants with documented instrument response and error, including the differing Honiara reports.",
+        "zh": "使用多个潮位站与海底地形变体，纳入仪器响应和误差，并核对霍尼亚拉报告之间的差异。"
+      },
+      "preSources": [
+        "newman2011"
+      ],
+      "postSources": [
+        "ptwc2022solomon",
+        "solomonneoc2022"
+      ],
+      "researchHighlights": [
+        {
+          "sourceId": "ptwc2022solomon",
+          "finding": {
+            "en": "PTWC reports a 0.03 m Honiara maximum above normal tide.",
+            "zh": "PTWC 报告霍尼亚拉相对正常潮位的最大高度为 0.03 m。"
+          },
+          "learning": {
+            "en": "Continuous tide data and consistent amplitude definitions are needed before using the measurement in inversion.",
+            "zh": "将观测用于反演之前需要连续潮位数据及一致的振幅定义。"
+          }
+        }
       ]
     }
   ],

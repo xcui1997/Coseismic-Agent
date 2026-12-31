@@ -61,6 +61,19 @@ window.SCIENTIFIC_EXPLORATION = {
         "en": "Product data read: Mww 7.0, 45.5 km; finite fault peak slip 1.34 m. Comparison only.",
         "zh": "已读产品数据：Mww 7.0, 45.5 km；有限断层最大滑动 1.34 m。仅作对照。"
       }
+    },
+    {
+      "id": "earthscope2023vanuatujan",
+      "phase": "post",
+      "title": "Back Projections for Mw 7.0 Vanuatu, 8 January 2023",
+      "authors": "EarthScope Consortium",
+      "journal": "EarthScope Data Products, DOI 10.17611/DP/20748992",
+      "date": "2023-01-08",
+      "url": "https://doi.org/10.17611/DP/20748992",
+      "summary": {
+        "en": "Same-event AU and NA BP summary images with different array sizes and selection.",
+        "zh": "本事件 AU 与 NA 反投影总结图，台阵规模和选取标准不同。"
+      }
     }
   ],
   "questions": [
@@ -91,8 +104,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "H1：界面上的逆冲滑动。H2：板片内逆断层。H3：上覆板块内逆断层。"
       },
       "test": {
-        "en": "Depth relative to the local interface separates them: on it (H1), more than 10 km below (H2) or above (H3). H1 also needs the gentle dip of the interface. Not yet run.",
-        "zh": "相对当地界面的深度可区分：位于界面（H1），低于界面 10 km 以上（H2）或高于界面（H3）。H1 还要求与界面一致的缓倾角。尚未进行。"
+        "en": "Compare relocated-event uncertainty and both fault planes with several local slab-interface models; depth relative to an uncertain interface alone cannot uniquely identify the fault.",
+        "zh": "将重定位误差范围及两个节面与多种当地板块界面模型比较；仅依据相对不确定界面的深度不能唯一确定断层。"
       },
       "preSources": [
         "baillard2015",
@@ -117,8 +130,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "桑托与马勒库拉的抬升珊瑚礁显示出独立块体；1965 年破裂的一端与 1973–1974 年破裂的南端位于块体边界附近 [[taylor1980]]。"
       },
       "finding": {
-        "en": "Our slip is compact: L80 is 26 km and the peak is 1.2 m (1.0–1.4 m). The selected FF model has Tmain 15.7 s and t95 26.4 s. No back-projection frame is usable, and the model was not compared with the block boundary.",
-        "zh": "本分析滑动区紧凑：L80 为 26 km，最大滑动 1.2 m（1.0–1.4 m）。选定 FF 模型的 Tmain 为 15.7 秒、t95 为 26.4 秒。没有可用的反投影帧，模型也未与块体边界比较。"
+        "en": "The retained FF has L80 26 km, Tmain 15.7 s and t95 26.4 s. No BP frame met our saved selection; the slip model was not compared with the mapped block boundary.",
+        "zh": "保留 FF 的 L80 为 26 km、Tmain 15.7 秒、t95 26.4 秒。本流程保存条件下没有选入 BP 帧；滑动模型尚未与已绘块体边界比较。"
       },
       "approach": {
         "en": "Relocate the aftershocks and plot them with the slip, the ridge and the block boundary.",
@@ -129,15 +142,29 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "H1：俯冲海岭使破裂止于边界。H2：破裂尺度与其无关。"
       },
       "test": {
-        "en": "H1 predicts slip and aftershocks that end sharply at the boundary; H2 predicts that they cross it or end elsewhere. Not yet run.",
-        "zh": "H1 预测滑动与余震在边界处骤然终止；H2 预测它们越过边界或止于别处。尚未进行。"
+        "en": "Compare the mapped boundary with ensembles of relocated aftershocks, fault geometry and array-resolution simulations; an apparent stopping point can have several causes.",
+        "zh": "将边界与多组重定位余震、断层几何及阵列分辨率模拟比较；表观停止位置可能有多种原因。"
       },
       "preSources": [
         "taylor1980",
         "baillard2015"
       ],
       "postSources": [
-        "usgs_us7000j2yw"
+        "usgs_us7000j2yw",
+        "earthscope2023vanuatujan"
+      ],
+      "researchHighlights": [
+        {
+          "sourceId": "earthscope2023vanuatujan",
+          "finding": {
+            "en": "External AU and NA arrays show southwest-extended cumulative energy with different shapes.",
+            "zh": "外部 AU 和 NA 阵列显示形态不同、向西南延伸的累计能量。"
+          },
+          "learning": {
+            "en": "Inspect point-spread functions and phase times before testing whether the observed pattern reaches the segment boundary.",
+            "zh": "检验能量分布是否达到分段边界前，应先检查点扩散函数与震相时刻。"
+          }
+        }
       ]
     }
   ],
