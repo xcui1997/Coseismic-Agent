@@ -32,8 +32,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2018-11",
       "url": "https://doi.org/10.1029/2018gc007685",
       "summary": {
-        "en": "Abstract read. P-wave tomography: the Philippine Sea slab reaches 450–600 km depth with an overturned dip along the southern Philippine Trench.",
-        "zh": "已读摘要。P 波层析成像：沿菲律宾海沟南段，菲律宾海板片达 450–600 km 深，且倾向倒转。"
+        "en": "Original sections 3–5: P tomography traces the Philippine Sea slab to 450–600 km in three regional profiles; one profile has limited resolution.",
+        "zh": "原文第 3–5 节：P 波层析在三条区域剖面将菲律宾海板片追踪至 450–600 km；另有一条剖面分辨率有限。"
       }
     },
     {
@@ -45,8 +45,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2017-05",
       "url": "https://doi.org/10.1002/2017jb013991",
       "summary": {
-        "en": "Abstract read. Numerical models of a plate that subducts on both sides reproduce the asymmetric shape of the Molucca Sea plate and the bending of the Halmahera and Sangihe arcs.",
-        "zh": "已读摘要。双侧俯冲板块的数值模型再现了马鲁古海板块的不对称形态以及哈马黑拉弧与桑义赫弧的弯曲。"
+        "en": "Original sections 3–4: numerical 3-D double-subduction experiments vary slab geometry and boundary conditions; they are scenarios, not an individual event image.",
+        "zh": "原文第 3–4 节：三维双向俯冲数值实验改变板片几何与边界条件；是模拟情景而非单次事件成像。"
       }
     },
     {
@@ -88,8 +88,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "这次 80 km 深的地震发生在哪条板片内？"
       },
       "background": {
-        "en": "The Philippine Sea slab [[fan2018]], the Molucca Sea plate [[zhangq2017]] and a subducted piece of arc [[lallemand1998]] may all lie near this hypocentre.",
-        "zh": "菲律宾海板片 [[fan2018]]、马鲁古海板块 [[zhangq2017]] 与俯冲的岛弧段 [[lallemand1998]] 都可能位于本震源附近。"
+        "en": "Regional tomography and numerical reconstructions describe Philippine Sea and Molucca slab systems [[fan2018]] [[zhangq2017]]; a marine study proposes subducted arc material [[lallemand1998]]. Their local geometry at this ~80 km hypocentre needs testing.",
+        "zh": "区域层析与数值重建描述菲律宾海和马鲁古板片系统 [[fan2018]] [[zhangq2017]]；海上研究还提出岛弧物质俯冲 [[lallemand1998]]。这些结构在本次约 80 km 震源处的几何需检验。"
       },
       "finding": {
         "en": "Our FF moment centroid is at 82.1 km and the W-phase centroid at 90 km. The mechanism is reverse, with nodal planes dipping 67° and 25°; the far-field fit does not resolve the plane.",

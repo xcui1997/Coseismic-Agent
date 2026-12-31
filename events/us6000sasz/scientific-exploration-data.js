@@ -19,8 +19,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2017-12-08",
       "url": "https://doi.org/10.1007/s12583-017-0813-x",
       "summary": {
-        "en": "Abstract read. Slabs mapped from tomography: flat, detached bodies at 450–700 km beneath the South China Sea are read as northern proto-South China Sea lithosphere; a southern slab lies at 800–900 km.",
-        "zh": "已读摘要。由层析成像圈定板片：南海之下 450–700 km 的近水平拆离体被解释为古南海北部岩石圈；南部板片位于 800–900 km。"
+        "en": "Publisher abstract: tomography anomalies at 450–700 km and 800–900 km are interpreted as separate northern and southern proto-South China Sea remnants.",
+        "zh": "出版方摘要：450–700 km 与 800–900 km 的层析异常被分别解释为原南海北、南部残余板片。"
       }
     },
     {
@@ -32,8 +32,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2015-09",
       "url": "https://doi.org/10.1016/j.tecto.2015.07.003",
       "summary": {
-        "en": "Title and metadata read. A review of mantle structure and tectonic history in Southeast Asia; no abstract was available, so nothing more is claimed.",
-        "zh": "已读题名与元数据。关于东南亚地幔结构与构造演化的研究；无可用摘要，不作进一步引述。"
+        "en": "Accepted manuscript pp. 2–3, 30–31: UU-P07 interpretation places an inferred proto-South China Sea remnant below ~700 km and discusses poor upper-mantle resolution and competing reconstructions.",
+        "zh": "作者接收稿第 2–3、30–31 页：UU-P07 模型将推断的原南海残余板片置于约 700 km 以下，并讨论上地幔分辨率不足与不同重建。"
       }
     },
     {
@@ -45,8 +45,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2011-03-11",
       "url": "https://doi.org/10.1029/2011gl046807",
       "summary": {
-        "en": "Abstract read. Back-projection of teleseismic P waves from recent deep earthquakes: rupture velocities are below 60 % of the shear-wave speed, except at 530–610 km depth.",
-        "zh": "已读摘要。用远震 P 波反投影研究近年深震：除 530–610 km 深度外，破裂速度低于剪切波速度的 60%。"
+        "en": "Original methods and discussion: selected deep-event P-wave back-projections show <60% Vs outside 530–610 km; this is a sample finding.",
+        "zh": "原文方法与讨论：选定深震 P 波反投影在 530–610 km 以外给出小于 60% Vs 的速度；这是样本结论。"
       }
     },
     {
@@ -88,8 +88,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "本次地震是否发生在古南海板片的拆离块体内？"
       },
       "background": {
-        "en": "Detached slab bodies are mapped at 450–700 km beneath the South China Sea [[wujonny2017]]. The regional mantle structure is also reviewed in [[hall2015]].",
-        "zh": "南海之下 450–700 km 处圈定出拆离板片体 [[wujonny2017]]。区域地幔结构另见 [[hall2015]]。"
+        "en": "One reconstruction interprets detached anomalies at 450–700 km as a northern proto-South China Sea slab [[wujonny2017]]; an earlier regional model places a remnant mainly below ~700 km and notes limited upper-mantle resolution [[hall2015]].",
+        "zh": "一种重建将 450–700 km 的拆离异常解释为原南海北部板片 [[wujonny2017]]；较早区域模型将残余体主要置于约 700 km 以下，并指出上地幔分辨率有限 [[hall2015]]。"
       },
       "finding": {
         "en": "Our finite-fault depth is 627 km, but the grid is centred on the catalogue hypocentre, so this is not an independent depth. The W phase gives 570 km and USGS 600 km. All lie within the depth range of the mapped bodies; the map position was not checked.",
@@ -140,8 +140,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "反投影能否限定这次深震的尺度？"
       },
       "background": {
-        "en": "Slow rupture was reported for deep earthquakes outside 530–610 km depth [[suzuki2011]]. A small source hides its speed.",
-        "zh": "530–610 km 以外的深震被报道为慢破裂 [[suzuki2011]]。震源过小则无法看出速度。"
+        "en": "A selected deep-event back-projection sample reported slower rupture outside 530–610 km [[suzuki2011]]. A compact source can make speed difficult to resolve.",
+        "zh": "一组选定深震的反投影样本报告 530–610 km 以外破裂较慢 [[suzuki2011]]；紧凑震源会使速度难以分辨。"
       },
       "finding": {
         "en": "The saved AU array and FF model are displayed together. The selected FF has L80 29 km, Tmain 13.5 s and t95 22.6 s; a 2 km/s rupture-speed cap increases the total objective by 11.0% relative to the three-seed A-grid mean (seed noise 5.5%).",

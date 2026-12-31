@@ -19,8 +19,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2017-05",
       "url": "https://doi.org/10.1002/2017jb013991",
       "summary": {
-        "en": "Abstract read. Numerical models of a plate that subducts on both sides reproduce the asymmetric shape of the Molucca Sea plate and the bending of the Halmahera and Sangihe arcs.",
-        "zh": "已读摘要。双侧俯冲板块的数值模型再现了马鲁古海板块的不对称形态以及哈马黑拉弧与桑义赫弧的弯曲。"
+        "en": "Original sections 3–4: idealized 3-D experiments explore double-subduction geometries and boundary conditions; these are numerical scenarios, not an event-specific image.",
+        "zh": "原文第 3–4 节：理想化三维实验检验双向俯冲几何与边界条件；它们是数值情景，不是单次事件的成像。"
       }
     },
     {
@@ -32,8 +32,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2018-11",
       "url": "https://doi.org/10.1029/2018gc007685",
       "summary": {
-        "en": "Abstract read. P-wave tomography: the Philippine Sea slab reaches 450–600 km depth with an overturned dip along the southern Philippine Trench.",
-        "zh": "已读摘要。P 波层析成像：沿菲律宾海沟南段，菲律宾海板片达 450–600 km 深，且倾向倒转。"
+        "en": "Original sections 3–5: regional P tomography traces the Philippine Sea slab to 450–600 km in three profiles; one profile has insufficient resolution.",
+        "zh": "原文第 3–5 节：区域 P 波层析在三条剖面将菲律宾海板片追踪至 450–600 km；另有一条剖面分辨率不足。"
       }
     },
     {
@@ -45,8 +45,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2011-03-11",
       "url": "https://doi.org/10.1029/2011gl046807",
       "summary": {
-        "en": "Abstract read. Back-projection of teleseismic P waves from recent deep earthquakes: rupture velocities are below 60 % of the shear-wave speed, except at 530–610 km depth.",
-        "zh": "已读摘要。用远震 P 波反投影研究近年深震：除 530–610 km 深度外，破裂速度低于剪切波速度的 60%。"
+        "en": "Original methods and discussion: selected deep-event P-wave back-projections show <60% Vs outside 530–610 km; this is a sample finding.",
+        "zh": "原文方法与讨论：选定深震 P 波反投影在 530–610 km 以外给出小于 60% Vs 的速度；这是样本结论。"
       }
     },
     {
@@ -126,8 +126,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "滑动的是陡倾面还是缓倾面？"
       },
       "background": {
-        "en": "Two slabs of different shape lie in this region [[zhangq2017]] [[fan2018]], so the slab orientation cannot be assumed.",
-        "zh": "该区有两条形态不同的板片 [[zhangq2017]] [[fan2018]]，因此不能预设板片产状。"
+        "en": "Regional numerical scenarios and P-wave tomography describe different slab geometries [[zhangq2017]] [[fan2018]]; extrapolating them to this ~640 km source requires local resolution checks.",
+        "zh": "区域数值情景与 P 波层析描述不同的板片几何 [[zhangq2017]] [[fan2018]]；外推到本次约 640 km 深震需要核查局部分辨率。"
       },
       "finding": {
         "en": "The planes dip 83° and 19°. The steep one fits 4.6 % better, but the noise is 9.3 %, so the plane is unresolved. The Australian array does not resolve the source, so there is no back-projection evidence.",
