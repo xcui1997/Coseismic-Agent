@@ -32,8 +32,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2014-11-26",
       "url": "https://doi.org/10.1093/gji/ggu415",
       "summary": {
-        "en": "Abstract read. The slab dip increases gradually from flat to normal subduction, with no gap or vertical offset in the intraslab seismicity.",
-        "zh": "已读摘要。板片倾角由平板向正常俯冲逐渐增大，板内地震活动没有空缺或垂向错断。"
+        "en": "Original data and slab-dip analysis: regional intraslab seismicity and waveforms from 76 events support a smooth flat-to-normal transition at depth. This constrains regional slab geometry, not this event’s shallow rupture plane.",
+        "zh": "原文数据与板片倾角分析：区域板内地震活动及 76 次地震的波形支持深部平板向正常俯冲平滑过渡；该结果约束区域板片几何，并非本次浅部破裂面的直接测量。"
       }
     },
     {
