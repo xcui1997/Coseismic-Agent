@@ -84,28 +84,28 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "破裂长度"
       },
       "title": {
-        "en": "Why does our model give a compact source when surface waves give 120 km?",
-        "zh": "为什么我们的模型给出紧凑震源，而面波给出 120 km？"
+        "en": "How well is the rupture extent resolved?",
+        "zh": "破裂范围能够被约束到什么程度？"
       },
       "background": {
         "en": "GPS modelling suggests small locked cores inside larger rupture zones in Kamchatka [[burgmann2005]]. Core size and full length may therefore differ.",
         "zh": "GPS 模拟表明，堪察加的较大破裂区内只有较小的闭锁核心 [[burgmann2005]]。因此核心尺度与总长度可能不同。"
       },
       "finding": {
-        "en": "In all three seeds 80 % of the moment lies within 28 km along strike. All 12 usable back-projection frames are within 3 km of the slip, but they cover only the time before the depth phases. The published 120 km is a different measure. The selected FF model has Tmain 26.2 s and t95 24.5 s; the published estimate is 20 s, with its own definition.",
-        "zh": "三个种子中 80 % 的矩都沿走向集中在 28 km 内。12 个可用反投影帧都在滑动区 3 km 内，但只覆盖深度震相到达之前。已发表的 120 km 是不同的度量。选定 FF 模型的 Tmain 为 26.2 秒、t95 为 24.5 秒；该文估计为 20 秒，定义不同。"
+        "en": "The three FF seeds give along-strike L80 of 28 km. The selected model has Tmain 26.2 s and t95 24.5 s. Continuous BP peaks are displayed as diagnostics alongside the FF model.",
+        "zh": "三个 FF 种子的沿走向 L80 均为 28 km。所选模型的 Tmain 为 26.2 秒、t95 为 24.5 秒。连续 BP 峰与 FF 模型并列作为诊断显示。"
       },
       "approach": {
-        "en": "Compute the published length measure from our slip model. Then test synthetic ruptures of 30 and 120 km with the real stations.",
-        "zh": "用我们的滑动模型计算该文定义的长度，再用真实台站检验 30 km 与 120 km 的合成破裂。"
+        "en": "Compare common source-extent definitions and synthetic recovery with the observed station coverage.",
+        "zh": "在实际台站覆盖下比较统一的震源尺度定义及合成恢复。"
       },
       "hypotheses": {
-        "en": "H1: a compact rupture; the difference is mainly definition and resolution. H2: a long rupture whose weak ends our data miss.",
-        "zh": "H1：破裂紧凑，差异主要来自定义与分辨率。H2：破裂较长，其较弱的两端未被我们的数据分辨。"
+        "en": "H1: moment is concentrated in a compact region. H2: weaker slip extends beyond that region. H3: limited resolution changes the apparent extent.",
+        "zh": "H1：地震矩集中于紧凑区域。H2：较弱滑动延伸到该区域之外。H3：有限分辨率改变表观范围。"
       },
       "test": {
-        "en": "If the synthetic 120 km rupture is recovered as long, H2 is unlikely. If it is recovered as compact, our data cannot reject H2. Not yet run.",
-        "zh": "若 120 km 合成破裂能恢复为长破裂，则 H2 不太可能；若恢复为紧凑源，则我们的数据不能排除 H2。尚未进行。"
+        "en": "Compare matched moment-fraction extents and recovered synthetic models, including station and model uncertainty. Tests are planned.",
+        "zh": "比较统一矩分位范围及合成恢复模型，并考虑台站与模型不确定性。检验计划中。"
       },
       "preSources": [
         "burgmann2005"
@@ -143,8 +143,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "GPS 资料将堪察加南部闭锁下限置于约 50 km 深处 [[burgmann2005]]。"
       },
       "finding": {
-        "en": "Our centroid depth is 50–52 km. The published surface-wave depth is also 50 km; the USGS moment tensor gives 40.5 km. The kept plane is steep (strike 37°, dip 65°), but three seeds do not resolve the plane (3.47 % difference, 2.58 % noise).",
-        "zh": "我们的矩心深度为 50–52 km；已发表的面波深度也是 50 km，USGS 矩张量为 40.5 km。保留节面较陡（走向 37°，倾角 65°），但三个种子不能分辨节面（差 3.47 %，噪声 2.58 %）。"
+        "en": "Our FF moment centroid is 50–52 km deep across seeds. The selected plane is steep (strike 37°, dip 65°), but three-seed plane comparison is unresolved.",
+        "zh": "本分析 FF 各种子的矩心深度为 50–52 km。所选节面较陡（走向 37°、倾角 65°），但三种子节面比较未分辨。"
       },
       "approach": {
         "en": "Relocate aftershocks with depth phases and compare them with a slab surface model.",
@@ -155,8 +155,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "H1：界面下缘附近的逆冲。H2：板片内部的逆断层。"
       },
       "test": {
-        "en": "H1 predicts a centroid at the slab surface and gently dipping aftershocks. H2 predicts a centroid below the surface and a steep aftershock band. Not yet run.",
-        "zh": "H1 预测矩心位于板片表面、余震面缓倾。H2 预测矩心低于板片表面、余震呈陡倾条带。尚未进行。"
+        "en": "Compare relocated events, waveform depth sensitivity and both candidate planes with slab geometry and their uncertainties. Tests are planned.",
+        "zh": "结合板片几何及其不确定性，比较重定位事件、波形深度敏感性与两个候选节面。检验计划中。"
       },
       "preSources": [
         "burgmann2005",
