@@ -32,8 +32,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "1982-05-10",
       "url": "https://doi.org/10.1029/jb087ib05p03663",
       "summary": {
-        "en": "Abstract read. In the Molucca Sea collision zone most earthquakes lie at 10–50 km depth; high-angle reverse faulting within the Molucca Sea plate takes up the arc convergence.",
-        "zh": "已读摘要。马鲁古海碰撞带的地震大多深 10–50 km；马鲁古海板块内部的高角度逆断层吸收了弧间汇聚。"
+        "en": "Original pp. 3663–3665: shallow and intermediate seismicity and high-angle reverse faulting constrain the separate Molucca Sea collision zone; this is regional context, not a local 2021 source observation.",
+        "zh": "原刊第 3663–3665 页：浅至中深源地震及高角度逆断层约束另一区域的马鲁古海碰撞带，是区域背景，并非 2021 年震源的当地观测。"
       }
     },
     {
@@ -88,8 +88,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "这次地震破裂的是板块界面，还是板块内部的断层？"
       },
       "background": {
-        "en": "The region combines trench subduction [[stewart1979]] with convergence taken up by high-angle reverse faults inside a plate in the Molucca Sea [[mccaffrey1982]].",
-        "zh": "该区既有海沟俯冲 [[stewart1979]]，也有马鲁古海板块内部高角度逆断层吸收的汇聚 [[mccaffrey1982]]。"
+        "en": "The southern Mindanao region has trench subduction [[stewart1979]]; a separate Molucca Sea study illustrates intraplate reverse faulting in an arc-collision setting [[mccaffrey1982]]. Whether either applies locally requires a slab-geometry comparison.",
+        "zh": "棉兰老岛南部存在海沟俯冲 [[stewart1979]]；另一区域马鲁古海的研究展示了弧碰撞背景下的板内逆断层 [[mccaffrey1982]]。是否适用于本地需比较板片几何。"
       },
       "finding": {
         "en": "Both our nodal planes dip about 50° and slip obliquely. The slip centroid is at 48.6 km depth. A dip of 50° is steep for a plate interface, but we have not compared it with the local slab shape.",
@@ -104,8 +104,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "H1：菲律宾海沟弧前之下的界面。H2：俯冲板块内的断层。H3：上覆板块内的断层。"
       },
       "test": {
-        "en": "H1 predicts a plane parallel to the slab surface; H2 and H3 predict planes that cut across it, with aftershocks below or above it. Not yet run.",
-        "zh": "H1 预测断层面平行于板片表面；H2 与 H3 预测断层面切过板片表面，余震分别位于其下或其上。尚未进行。"
+        "en": "Compare each plane and relocated aftershocks with the local slab surface and its uncertainty. Interface slip should lie near and be consistent with the interface; intraplate slip can be either parallel or oblique to it. Not yet run.",
+        "zh": "比较两个节面及重定位余震与当地板片表面及其不确定度。界面滑动应位于界面附近并与其相符；板内断层可以平行或斜交界面。尚未进行。"
       },
       "preSources": [
         "stewart1979",

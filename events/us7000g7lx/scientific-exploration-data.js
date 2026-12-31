@@ -32,8 +32,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "1988-12-10",
       "url": "https://doi.org/10.1029/jb093ib12p15163",
       "summary": {
-        "en": "Abstract read. Source parameters of 63 large earthquakes (1962–1984) show how the collision with Australia deforms the eastern Sunda and Banda arcs.",
-        "zh": "已读摘要。63 次大地震（1962–1984）的震源参数显示与澳大利亚的碰撞如何使巽他弧东段与班达弧变形。"
+        "en": "Original pp. 15163, 15165 and 15170–15171: 63 historical mechanisms constrain chiefly shallow collision tectonics; deeper events are considered for regional structure, not as a model of the 2021 source.",
+        "zh": "原刊第 15163、15165、15170–15171 页：63 个历史机制主要约束浅部碰撞构造；较深地震用于讨论区域结构，并非 2021 年震源模型。"
       }
     },
     {

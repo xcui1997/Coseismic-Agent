@@ -19,8 +19,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2017-08-28",
       "url": "https://doi.org/10.1002/2017gl074776",
       "summary": {
-        "en": "Abstract read. Three slow-slip events preceded the 2016 Mw 7.1 Te Araroa earthquake about 30 km off East Cape; a transient deformation followed it.",
-        "zh": "已读摘要。2016 年东角近海约 30 km 的 Mw 7.1 蒂阿拉罗阿地震之前有三次慢滑移事件，之后出现瞬态形变。"
+        "en": "Original pp. 8336–8337, 8341–8343: GPS and stress modelling suggest possible interaction of the 2015–2016 slow-slip sequence and the separate 2016 earthquake; the triggering mechanism is not unique.",
+        "zh": "原刊第 8336–8337、8341–8343 页：GPS 与应力模型提示 2015–2016 年慢滑移序列可能与 2016 年地震相互作用，但触发机制并不唯一。"
       }
     },
     {
@@ -32,8 +32,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2015-03-13",
       "url": "https://doi.org/10.1093/gji/ggv057",
       "summary": {
-        "en": "Abstract read. 3-D velocity structure from 8 to 70 km depth along the northern Hikurangi margin; subducted sediment varies along strike and is linked to high fluid pressure.",
-        "zh": "已读摘要。希库朗伊边缘北段 8–70 km 深的三维速度结构；俯冲沉积物沿走向变化，并与高流体压力有关。"
+        "en": "Original model and interpretation: northern Hikurangi velocity anomalies suggest heterogeneous sediment and fluid conditions; offshore Vp/Vs resolution is limited and fluid pressure is inferred.",
+        "zh": "原文模型与解释：北希库朗伊速度异常提示沉积物与流体条件不均；海上 Vp/Vs 分辨率有限，流体压力是推断结果。"
       }
     },
     {
@@ -101,8 +101,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "本分析能否区分不同深度的震源？"
       },
       "background": {
-        "en": "A Mw 7.1 earthquake struck about 30 km off East Cape in 2016 [[koulali2017]], and tomography covers this margin down to 70 km [[eberhart2015]]. The abstracts of these studies do not discuss one rupture that spans the whole depth range.",
-        "zh": "2016 年东角近海约 30 km 处发生过 Mw 7.1 地震 [[koulali2017]]，层析成像覆盖该边缘至 70 km 深 [[eberhart2015]]。这些研究的摘要均未讨论跨越整个深度范围的单次破裂。"
+        "en": "A different 2016 East Cape earthquake was preceded by a slow-slip sequence [[koulali2017]]; regional tomography images heterogeneous slab and sediment structure [[eberhart2015]]. Neither directly constrains the depth span of the 2021 rupture.",
+        "zh": "另一次 2016 年东角地震之前有慢滑移序列 [[koulali2017]]；区域层析成像显示板片和沉积物结构不均 [[eberhart2015]]。两者均未直接约束 2021 年破裂的深度范围。"
       },
       "finding": {
         "en": "The saved W-phase deviatoric 2|ε| is 57.8%. Its centroid is 44 km; the FF moment centroid is 22 km, and the shallow FF grid cannot represent a source near 70 km. A two-source inversion has not been run.",
@@ -166,8 +166,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "破裂是否从板片缓慢向浅部推进？"
       },
       "background": {
-        "en": "The margin has a contrast between fluid-rich shallow zones and the deeper slab [[eberhart2015]]. A rupture moving upward would cross this contrast.",
-        "zh": "该边缘的浅部富流体区与较深板片存在差异 [[eberhart2015]]。向上推进的破裂会穿过这一差异带。"
+        "en": "Regional tomography suggests heterogeneous shallow sediments and fluid conditions, with limited offshore Vp/Vs resolution [[eberhart2015]]. Their relation to any 2021 upward migration remains a testable question.",
+        "zh": "区域层析成像提示浅部沉积物与流体条件不均，海上 Vp/Vs 分辨率有限 [[eberhart2015]]；它们与 2021 年可能向浅迁移的关系需要检验。"
       },
       "finding": {
         "en": "We cannot test this. Fewer than 30 stations are available for back-projection, and a horizontal image does not follow depth. All rupture-speed caps from 2 to 5 km/s fit equally within the 0.40 % noise.",
