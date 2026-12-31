@@ -343,8 +343,8 @@ window.SCIENTIFIC_EXPLORATION = {
         {
           "sourceId": "zhao2025b",
           "finding": {
-            "en": "High-frequency S waves move east-northeast at about 3.45 km/s; the west-southwest rupture begins about 6 s later and is slower.",
-            "zh": "高频 S 波向东北东以约 3.45 km/s 传播；西南西破裂约晚 6 秒开始且较慢。"
+            "en": "High-frequency S-wave back-projection gives ENE source migration about 3.45 km/s. Separately, near-field finite-fault inversion places WSW onset about 6 s later. Abstract only.",
+            "zh": "高频 S 波反投影给出 ENE 震源迁移约 3.45 km/s；另由近场有限断层反演得到 WSW 起始约晚 6 秒。仅摘要。"
           },
           "learning": {
             "en": "The delay is a clear target that near-field data can test.",
