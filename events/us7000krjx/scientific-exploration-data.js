@@ -32,8 +32,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "1978-06-10",
       "url": "https://doi.org/10.1029/jb083ib06p02825",
       "summary": {
-        "en": "Abstract read. Hypocentres and focal mechanisms outline a continuous Banda slab, bent at the eastern end of the arc, from the surface to 600 km depth.",
-        "zh": "已读摘要。震源与震源机制勾画出连续的班达板片，从地表到 600 km 深，在岛弧东端弯曲。"
+        "en": "Original pp. 2825–2838: regional hypocentres and 41 new or published mechanisms support an interpreted curved Banda slab to about 600 km. The regional interpretation does not determine this event’s fault or stress.",
+        "zh": "原刊第 2825–2838 页：区域震源与 41 个新测或已发表震源机制支持弯曲的班达板片延伸至约 600 km 的解释；该区域解释不能确定本事件断层或应力。"
       }
     },
     {
@@ -101,8 +101,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "本事件反映板片拖曳还是沿倾向压缩？"
       },
       "background": {
-        "en": "The slab is continuous below Java [[widiyantoro1996]] and seismically active to 600 km in the Banda arc [[cardwell1978]]. Which stress acts depends on the slab dip at 500 km.",
-        "zh": "爪哇之下板片连续 [[widiyantoro1996]]，班达弧的地震活动达 600 km [[cardwell1978]]。应力类型取决于 500 km 处的板片倾角。"
+        "en": "Tomography images a slab beneath Java [[widiyantoro1996]]; earthquakes outline a bent Banda slab farther east to about 600 km [[cardwell1978]]. Local slab dip is one constraint on stress interpretation.",
+        "zh": "层析成像显示爪哇下方的板片 [[widiyantoro1996]]；更东侧地震勾画出深约 600 km 的弯曲班达板片 [[cardwell1978]]。当地板片倾角是解释应力的一项约束。"
       },
       "finding": {
         "en": "Our nodal planes dip 44° and 46° with near-normal rake, placing the P axis close to vertical. Its relation to slab geometry requires the local dip; a focal-mechanism axis alone is not a direct measurement of the full stress field.",

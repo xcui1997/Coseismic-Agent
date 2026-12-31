@@ -32,8 +32,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2018-07-19",
       "url": "https://doi.org/10.1130/g45010.1",
       "summary": {
-        "en": "Abstract read. Aligned intermediate-depth earthquakes beneath Vanuatu are interpreted as traces of subducted ridges, probably caused by stronger hydration of the plate before subduction.",
-        "zh": "已读摘要。瓦努阿图之下呈线状排列的中深地震被解释为俯冲海岭的痕迹，可能由俯冲前板块水化较强引起。"
+        "en": "Publisher abstract: the central Vanuatu seismic alignment is interpreted as a subducted ridge trace; a southern alignment may reflect another past ridge. Enhanced hydration is proposed rather than directly measured for this earthquake.",
+        "zh": "出版社摘要：瓦努阿图中段线状地震被解释为俯冲海岭痕迹；南部线状地震可能反映另一条古海岭。水化增强是提出的解释，而非本次地震的直接测量。"
       }
     },
     {

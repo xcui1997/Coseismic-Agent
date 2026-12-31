@@ -32,8 +32,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2016-11-01",
       "url": "https://doi.org/10.1130/g38051.1",
       "summary": {
-        "en": "Abstract read. Bathymetry reveals a low-angle normal fault system, the Banda detachment, in the Weber Deep; it is explained by extension above a slab rolling back eastward.",
-        "zh": "已读摘要。海底地形揭示韦伯海渊的低角度正断层系统（班达拆离断层），解释为板片向东后撤造成的拉张。"
+        "en": "Accepted manuscript pp. 1–8: bathymetric lineations and geological observations underpin a proposed low-angle Banda detachment and slab-rollback model for the Weber Deep; this is regional context, not a 2023 fault identification.",
+        "zh": "作者接受稿第 1–8 页：海底线状地形与地质观测支持作者提出的低角度班达拆离断层及板片后撤解释；这是区域背景，并未识别 2023 年断层。"
       }
     },
     {
