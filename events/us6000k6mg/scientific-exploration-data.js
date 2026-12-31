@@ -61,6 +61,19 @@ window.SCIENTIFIC_EXPLORATION = {
         "en": "Product data read: Mww 7.1, 50.5 km; finite fault peak slip 1.28 m. Comparison only.",
         "zh": "已读产品数据：Mww 7.1, 50.5 km；有限断层最大滑动 1.28 m。仅作对照。"
       }
+    },
+    {
+      "id": "earthscope2023kermadec",
+      "phase": "post",
+      "title": "Back Projections for Mww 7.1 Kermadec Islands, 24 April 2023",
+      "authors": "EarthScope Consortium",
+      "journal": "EarthScope Data Products, DOI 10.17611/DP/21117821",
+      "date": "2023-04-24",
+      "url": "https://doi.org/10.17611/DP/21117821",
+      "summary": {
+        "en": "Same-event AU and NA BP summary figures.",
+        "zh": "本事件 AU 与 NA 反投影总结图。"
+      }
     }
   ],
   "questions": [
@@ -91,8 +104,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "H1：滑动发生在向西倾的界面上。H2：滑动发生在板片内向东倾的断层上。"
       },
       "test": {
-        "en": "H1 predicts a centroid at the interface depth and aftershocks along a gentle west dip; H2 predicts deeper aftershocks on a steep east dip. Not yet run.",
-        "zh": "H1 预测质心位于界面深度，余震沿缓倾向西的面分布；H2 预测更深的余震沿陡倾向东的面分布。尚未进行。"
+        "en": "Relocate aftershocks and compare their uncertainty volumes with both fault planes and plausible slab-interface geometries.",
+        "zh": "对余震重定位，将不确定范围与两个断层面及可能的板块界面几何比较。"
       },
       "preSources": [
         "todd2013",
@@ -136,7 +149,21 @@ window.SCIENTIFIC_EXPLORATION = {
         "todd2013"
       ],
       "postSources": [
-        "usgs_us6000k6mg"
+        "usgs_us6000k6mg",
+        "earthscope2023kermadec"
+      ],
+      "researchHighlights": [
+        {
+          "sourceId": "earthscope2023kermadec",
+          "finding": {
+            "en": "The AU and NA summary figures mark early local maxima rather than a separate 30–45 s maximum.",
+            "zh": "AU 与 NA 总结图标出早期局部峰，并未标出 30–45 秒独立峰。"
+          },
+          "learning": {
+            "en": "Weaker late energy, detection thresholds, shared waveforms and depth phases should be considered in a joint test.",
+            "zh": "综合检验时应考虑较弱晚期能量、检测门槛、共享波形及深度震相。"
+          }
+        }
       ]
     }
   ],

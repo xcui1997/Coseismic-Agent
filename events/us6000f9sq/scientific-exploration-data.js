@@ -71,8 +71,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2022-03-29",
       "url": "https://doi.org/10.35540/2686-7907.2022.1.01",
       "summary": {
-        "en": "Full text read (in Russian). A catalogue that lists this event at 10 km depth with mb 6.8 and MS 6.7, without a mechanism.",
-        "zh": "已读全文（俄文）。目录列出本事件深 10 km，mb 6.8、MS 6.7，没有震源机制。"
+        "en": "Full paper, Table 1 rows 31–32: 21:33:19 event has mb 6.8 and MS 6.7; 00:45:06 on the same day is a separate event.",
+        "zh": "全文表 1 第 31–32 行：21:33:19 事件为 mb 6.8、MS 6.7；同日 00:45:06 是另一事件。"
       }
     },
     {
@@ -99,6 +99,19 @@ window.SCIENTIFIC_EXPLORATION = {
       "summary": {
         "en": "Product data read: Mww 7.1, 13.5 km; finite fault peak slip 1.83 m. Comparison only.",
         "zh": "已读产品数据：Mww 7.1, 13.5 km；有限断层最大滑动 1.83 m。仅作对照。"
+      }
+    },
+    {
+      "id": "geoscope2021sandwich",
+      "phase": "post",
+      "title": "South Sandwich Islands, 22 August 2021: near-real-time SCARDEC solution",
+      "authors": "GEOSCOPE / IPGP",
+      "journal": "SCARDEC event page",
+      "date": "2021-08-22",
+      "url": "https://geoscope.ipgp.fr/index.php/en/catalog/earthquake-description?seis=us6000f9sq",
+      "summary": {
+        "en": "21:33:20 UTC event: SCARDEC Mw 7.0 and source depth 14 km.",
+        "zh": "21:33:20 UTC 事件：SCARDEC Mw 7.0、震源深度 14 km。"
       }
     }
   ],
@@ -130,8 +143,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "H1：倾角接近 45°，类似新生正断层。H2：一陡一缓两个面。"
       },
       "test": {
-        "en": "Near the source take-off directions, H1 predicts dilatational first motions at all steep P paths; H2 predicts a nodal line among them. Read first motions at 30–90° distance. Not yet run.",
-        "zh": "在远震 P 波的陡离源方向上，H1 预测初动全为膨胀；H2 预测节线从中穿过。可读取 30–90° 距离的初动。尚未进行。"
+        "en": "Calculate first-motion polarities and body-wave synthetics for both mechanisms over the actual station take-off angles; assess depth–dip trade-offs and arrival quality.",
+        "zh": "按实际台站离源角计算两个机制的初动极性和体波合成，评估深度与倾角的权衡及到时质量。"
       },
       "preSources": [
         "frankel1979",
@@ -168,8 +181,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "H1：巨型逆冲滑动后的伸展，位于上覆板块或外隆起区。H2：由板块弯曲或撕裂引起的独立事件。"
       },
       "test": {
-        "en": "H1 predicts a positive stress change on the fault for all published slip models; H2 does not need one. Not yet run.",
-        "zh": "H1 预测所有已发表滑动模型在该断层上都给出正应力变化；H2 则不需要。尚未进行。"
+        "en": "Compute stress changes for an ensemble of plausible 12 August slip and receiver-fault models, then compare signs and uncertainties with alternative tectonic explanations.",
+        "zh": "对一组可能的 8 月 12 日滑动模型及接收断层计算应力变化，比较其符号和不确定度，并与其他构造解释对照。"
       },
       "preSources": [
         "okal2009",
@@ -187,8 +200,8 @@ window.SCIENTIFIC_EXPLORATION = {
             "zh": "Mw 8.2 地震的浅部滑动沿海沟向南扩展，许多余震发生在次级断层上。"
           },
           "learning": {
-            "en": "Its slip model is a possible input for the stress test.",
-            "zh": "其滑动模型可作为应力检验的输入。"
+            "en": "The mainshock slip model can motivate a stress test; the paper’s analyzed aftershocks have not been matched to the 21:33 event here.",
+            "zh": "主震滑动模型可用于构思应力检验；此处尚未确认该文分析的余震包含 21:33 事件。"
           }
         },
         {

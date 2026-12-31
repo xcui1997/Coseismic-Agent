@@ -1,0 +1,2620 @@
+{
+  "status": "conditional_research_models",
+  "event": "us7000c7y0",
+  "source": "NASA/JPL-Caltech ARIA Sentinel-1 A131, 2020-10-24 to 2020-10-30, https://aria-share.jpl.nasa.gov/20201030-Samos-Izmir-EQ/",
+  "geodetic_input": "Sakkas et al. 2021, https://doi.org/10.3390/rs13091665",
+  "notes": [
+    "C7 full-pixel 3.24 cm is the same-pixel datum-fitted back-evaluation. It is not directly comparable to four-fold training-datum held-out RMS.",
+    "SAR observations were inspected before these tests. Spatially correlated pixels and the 0.05-degree buffer do not constitute blind independent samples.",
+    "Four folds and the full model are conditional candidates; no selection has been made based only on pooled RMS.",
+    "The native final summary prints zero GNSS and InSAR coefficients; final objective evaluations use the initial logged coefficients.",
+    "The InSAR training GF is transformed for LOS-only datum profiling, not a physical 3-D displacement GF. The original physical GF stays in the research workspace."
+  ],
+  "spatial_crossvalidation": {
+    "event": "us7000c7y0",
+    "status": "completed_conditional_real_inversions",
+    "baseline": "C7 seven-GNSS + body/surface, same edge1 geometry and -7 seed; already inspected, not prospective blind",
+    "holdout_datum": "One additive constant estimated from training data only, applied unchanged to held-out points for each model",
+    "spatial_separation": "four longitude blocks, 0.05 degree buffer; residual correlation and other shared inputs remain",
+    "normalization": "Single-track equal weights in optimizer; data term automatically scaled at initialization. Native final summary resets GNSS/InSAR coefficients to zero, so final full objective is reconstructed using the initial logged coefficients.",
+    "baseline_gnss": {
+      "RMSE_UNE_cm": [
+        3.202032568516266,
+        8.3881111908755,
+        1.2585055708513124
+      ],
+      "weighted_RMS_UNE_cm": [
+        1.8701382877577855,
+        2.3679826219487783,
+        0.3933366621709061
+      ],
+      "pooled_weighted_RMS_cm": 1.489121434824112,
+      "native_static_normalized_misfit": 0.04010885433307599,
+      "native_max_abs_observation_cm": 37.126999999999995,
+      "maximum_vector_residual_cm": 23.798528400240283
+    },
+    "baseline_waveforms": {
+      "body": {
+        "P": {
+          "records": 33,
+          "positive_weight_records": 33,
+          "median_cc": 0.7735035396001316,
+          "median_nrmse": 0.6353033957742151,
+          "pooled_nrmse": 0.9005561855947933,
+          "median_amplitude_ratio_syn_obs_L2": 0.6849402139656608
+        },
+        "SH": {
+          "records": 28,
+          "positive_weight_records": 28,
+          "median_cc": 0.4630866587964133,
+          "median_nrmse": 0.9255166949210265,
+          "pooled_nrmse": 0.9580338600839013,
+          "median_amplitude_ratio_syn_obs_L2": 0.28603574328039105
+        }
+      },
+      "surf": {
+        "Love": {
+          "records": 21,
+          "positive_weight_records": 21,
+          "median_cc": 0.846210718604931,
+          "median_nrmse": 0.571822473412332,
+          "pooled_nrmse": 0.6052562147755869,
+          "median_amplitude_ratio_syn_obs_L2": 0.8674484388517367
+        },
+        "Rayleigh": {
+          "records": 37,
+          "positive_weight_records": 37,
+          "median_cc": 0.9158837218006273,
+          "median_nrmse": 0.4257017179754022,
+          "pooled_nrmse": 0.4420847542663108,
+          "median_amplitude_ratio_syn_obs_L2": 1.0228609556343122
+        }
+      }
+    },
+    "folds": [
+      {
+        "fold": 1,
+        "train_count": 175,
+        "holdout_count": 34,
+        "buffer_count": 13,
+        "training_datum_cm": -2.4945732409586387,
+        "baseline_training_datum_cm": -1.1130011231987744,
+        "aria_train_rms_cm": 1.1320898638414107,
+        "aria_holdout_rms_cm": 3.8238154425762683,
+        "baseline_holdout_rms_cm": 4.057111631628063,
+        "native_centered_forward_max_abs_discrepancy_cm": 9.8370785028834e-07,
+        "native_normalized_loss": 0.17008754398719017,
+        "native_loss_vs_summary_abs": 2.0128098354721402e-09,
+        "gnss_weighted_rms_cm": 1.4666670934069577,
+        "waveforms": {
+          "body": {
+            "P": {
+              "records": 33,
+              "positive_weight_records": 33,
+              "median_cc": 0.7404599521395528,
+              "median_nrmse": 0.6843801824037725,
+              "pooled_nrmse": 0.9189235651694132,
+              "median_amplitude_ratio_syn_obs_L2": 0.6688200198877138
+            },
+            "SH": {
+              "records": 28,
+              "positive_weight_records": 28,
+              "median_cc": 0.36882767256696913,
+              "median_nrmse": 0.933336981060856,
+              "pooled_nrmse": 0.9693790834386745,
+              "median_amplitude_ratio_syn_obs_L2": 0.2790633393005735
+            }
+          },
+          "surf": {
+            "Love": {
+              "records": 21,
+              "positive_weight_records": 21,
+              "median_cc": 0.8507293326551517,
+              "median_nrmse": 0.6586983182430779,
+              "pooled_nrmse": 0.6329542483407321,
+              "median_amplitude_ratio_syn_obs_L2": 0.8826473198007941
+            },
+            "Rayleigh": {
+              "records": 37,
+              "positive_weight_records": 37,
+              "median_cc": 0.9043406067457068,
+              "median_nrmse": 0.44318672324098357,
+              "pooled_nrmse": 0.4688787972342325,
+              "median_amplitude_ratio_syn_obs_L2": 1.0194636896349207
+            }
+          }
+        },
+        "initial_coefficients": {
+          "moment error": 0.4604767,
+          "slip smoothness penalization": 0.00170028454,
+          "time smoothness penalization": 0.0736695677,
+          "static data penalization": 2.92893648,
+          "insar data penalization": 0.525128186
+        },
+        "reconstructed_final_objective_using_initial_coefficients": 0.43091196405056953,
+        "printed_final_summary_objective": 0.225889325,
+        "max_slip_m": 2.83684052,
+        "Mw": 7.008303229360916,
+        "edge_moment_fraction": 0.10954479180623543,
+        "T_main_s": 45.230000000000004,
+        "t95_s": 41.03759743155807,
+        "solution_sha256": "ec3f6344a8f9015a8f17dde8aeff8b1cd3c39626f3e139fd1f41e2d39760eb1a"
+      },
+      {
+        "fold": 2,
+        "train_count": 126,
+        "holdout_count": 61,
+        "buffer_count": 35,
+        "training_datum_cm": -2.3096130837499085,
+        "baseline_training_datum_cm": -1.008901106469877,
+        "aria_train_rms_cm": 1.119443158163106,
+        "aria_holdout_rms_cm": 5.255370877979016,
+        "baseline_holdout_rms_cm": 3.5459223818262773,
+        "native_centered_forward_max_abs_discrepancy_cm": 9.968806593541046e-07,
+        "native_normalized_loss": 0.10992417251855284,
+        "native_loss_vs_summary_abs": 2.481447158864114e-09,
+        "gnss_weighted_rms_cm": 1.2863201141417182,
+        "waveforms": {
+          "body": {
+            "P": {
+              "records": 33,
+              "positive_weight_records": 33,
+              "median_cc": 0.6463503117664544,
+              "median_nrmse": 0.8176103180923256,
+              "pooled_nrmse": 1.0001626448177026,
+              "median_amplitude_ratio_syn_obs_L2": 0.6952237419594876
+            },
+            "SH": {
+              "records": 28,
+              "positive_weight_records": 28,
+              "median_cc": 0.24949674430485752,
+              "median_nrmse": 0.9818404607375182,
+              "pooled_nrmse": 0.990441215746575,
+              "median_amplitude_ratio_syn_obs_L2": 0.35569160192774907
+            }
+          },
+          "surf": {
+            "Love": {
+              "records": 21,
+              "positive_weight_records": 21,
+              "median_cc": 0.8523987490961868,
+              "median_nrmse": 0.7153512699210198,
+              "pooled_nrmse": 0.6319728222490247,
+              "median_amplitude_ratio_syn_obs_L2": 0.9262375625342225
+            },
+            "Rayleigh": {
+              "records": 37,
+              "positive_weight_records": 37,
+              "median_cc": 0.9234561280700372,
+              "median_nrmse": 0.41738298661116174,
+              "pooled_nrmse": 0.4451669911419587,
+              "median_amplitude_ratio_syn_obs_L2": 1.0555195950227225
+            }
+          }
+        },
+        "initial_coefficients": {
+          "moment error": 0.4604767,
+          "slip smoothness penalization": 0.00170028454,
+          "time smoothness penalization": 0.0736695677,
+          "static data penalization": 2.92893648,
+          "insar data penalization": 0.769888818
+        },
+        "reconstructed_final_objective_using_initial_coefficients": 0.43039524552646186,
+        "printed_final_summary_objective": 0.244288489,
+        "max_slip_m": 4.17392517,
+        "Mw": 7.009400870895744,
+        "edge_moment_fraction": 0.0983271406251068,
+        "T_main_s": 38.46,
+        "t95_s": 36.68561137624327,
+        "solution_sha256": "41a0f2227dc20b253db4654d33be59072ed2da5ccf9ef4a67d0af54ad6b1e717"
+      },
+      {
+        "fold": 3,
+        "train_count": 126,
+        "holdout_count": 54,
+        "buffer_count": 42,
+        "training_datum_cm": -2.0191637618912224,
+        "baseline_training_datum_cm": 0.5953394996127839,
+        "aria_train_rms_cm": 1.3870147687341507,
+        "aria_holdout_rms_cm": 1.937992837097791,
+        "baseline_holdout_rms_cm": 2.945291634405544,
+        "native_centered_forward_max_abs_discrepancy_cm": 6.825648108943483e-07,
+        "native_normalized_loss": 0.17553400810768985,
+        "native_loss_vs_summary_abs": 1.8923101419154875e-09,
+        "gnss_weighted_rms_cm": 1.299732068229141,
+        "waveforms": {
+          "body": {
+            "P": {
+              "records": 33,
+              "positive_weight_records": 33,
+              "median_cc": 0.6377417070659201,
+              "median_nrmse": 0.8254431904876172,
+              "pooled_nrmse": 1.003434001955441,
+              "median_amplitude_ratio_syn_obs_L2": 0.6903467454043094
+            },
+            "SH": {
+              "records": 28,
+              "positive_weight_records": 28,
+              "median_cc": 0.2754462460586281,
+              "median_nrmse": 0.970665302704375,
+              "pooled_nrmse": 0.9909971121152056,
+              "median_amplitude_ratio_syn_obs_L2": 0.3536231385505333
+            }
+          },
+          "surf": {
+            "Love": {
+              "records": 21,
+              "positive_weight_records": 21,
+              "median_cc": 0.8506255229994316,
+              "median_nrmse": 0.7375916169824631,
+              "pooled_nrmse": 0.6425916159445468,
+              "median_amplitude_ratio_syn_obs_L2": 0.9226359792075753
+            },
+            "Rayleigh": {
+              "records": 37,
+              "positive_weight_records": 37,
+              "median_cc": 0.9207130853166736,
+              "median_nrmse": 0.4230002848305693,
+              "pooled_nrmse": 0.4502125507052133,
+              "median_amplitude_ratio_syn_obs_L2": 1.0187943099291923
+            }
+          }
+        },
+        "initial_coefficients": {
+          "moment error": 0.4604767,
+          "slip smoothness penalization": 0.00170028454,
+          "time smoothness penalization": 0.0736695677,
+          "static data penalization": 2.92893648,
+          "insar data penalization": 0.584693253
+        },
+        "reconstructed_final_objective_using_initial_coefficients": 0.4556642441635309,
+        "printed_final_summary_objective": 0.250495285,
+        "max_slip_m": 4.82700073,
+        "Mw": 7.0093391091073025,
+        "edge_moment_fraction": 0.08684587280378922,
+        "T_main_s": 41.550000000000004,
+        "t95_s": 38.230108752605204,
+        "solution_sha256": "72a387f196f78ae3477cd2f47c89527c79199ec8394500478579434276561c9b"
+      },
+      {
+        "fold": 4,
+        "train_count": 135,
+        "holdout_count": 73,
+        "buffer_count": 14,
+        "training_datum_cm": -1.1486957709165198,
+        "baseline_training_datum_cm": 0.3560639608037849,
+        "aria_train_rms_cm": 1.3940303855260168,
+        "aria_holdout_rms_cm": 2.3832109103893773,
+        "baseline_holdout_rms_cm": 3.9737801919754556,
+        "native_centered_forward_max_abs_discrepancy_cm": 2.6515229176737876e-06,
+        "native_normalized_loss": 0.18082380324114997,
+        "native_loss_vs_summary_abs": 2.4114996111102016e-10,
+        "gnss_weighted_rms_cm": 1.2182960998110415,
+        "waveforms": {
+          "body": {
+            "P": {
+              "records": 33,
+              "positive_weight_records": 33,
+              "median_cc": 0.6342404184361705,
+              "median_nrmse": 0.8344112390937012,
+              "pooled_nrmse": 1.0127355968746965,
+              "median_amplitude_ratio_syn_obs_L2": 0.7063698608360073
+            },
+            "SH": {
+              "records": 28,
+              "positive_weight_records": 28,
+              "median_cc": 0.3185502360524194,
+              "median_nrmse": 0.962055404978905,
+              "pooled_nrmse": 0.983964274825831,
+              "median_amplitude_ratio_syn_obs_L2": 0.35169820156445775
+            }
+          },
+          "surf": {
+            "Love": {
+              "records": 21,
+              "positive_weight_records": 21,
+              "median_cc": 0.8522582680228568,
+              "median_nrmse": 0.7243829331488217,
+              "pooled_nrmse": 0.6355263700588203,
+              "median_amplitude_ratio_syn_obs_L2": 0.9292252228498911
+            },
+            "Rayleigh": {
+              "records": 37,
+              "positive_weight_records": 37,
+              "median_cc": 0.9233730954006839,
+              "median_nrmse": 0.41805353448658344,
+              "pooled_nrmse": 0.44806495592849416,
+              "median_amplitude_ratio_syn_obs_L2": 1.0507648607467188
+            }
+          }
+        },
+        "initial_coefficients": {
+          "moment error": 0.4604767,
+          "slip smoothness penalization": 0.00170028454,
+          "time smoothness penalization": 0.0736695677,
+          "static data penalization": 2.92893648,
+          "insar data penalization": 0.723102391
+        },
+        "reconstructed_final_objective_using_initial_coefficients": 0.490250340191954,
+        "printed_final_summary_objective": 0.263385236,
+        "max_slip_m": 5.37066467,
+        "Mw": 7.0092340050896365,
+        "edge_moment_fraction": 0.15757664292888174,
+        "T_main_s": 41.89,
+        "t95_s": 37.45865922892695,
+        "solution_sha256": "ed63f4de862d7d8200add978c0127875110579fabc7a589536470805bfd8664a"
+      }
+    ],
+    "heldout_combined_rms_cm": 3.55099228476903,
+    "baseline_heldout_combined_rms_cm": 3.6439550650583965,
+    "n_heldout_unique": 222
+  },
+  "fold2_posthoc_influence": {
+    "status": "completed_posthoc_influence_analysis",
+    "warning": "All observations are retained in the formal score; removing influential pixels is post-hoc sensitivity only, not an exclusion rule or proof of erroneous data or GF. High coherence does not validate a model.",
+    "fold": 2,
+    "new_datum_training_only_cm": -2.3096130837499085,
+    "baseline_datum_training_only_cm": -1.008901106469877,
+    "largest_abs_residuals": [
+      {
+        "name": "I0167",
+        "lat": 38.04041666666656,
+        "lon": 26.870416666666625,
+        "coherence": 0.9761303067207336,
+        "observed_cm": -5.769075393676758,
+        "fold2_predicted_cm": -40.68079398587775,
+        "baseline_predicted_cm": -23.995210598954525,
+        "fold2_residual_obs_minus_pred_cm": 34.91171859220099,
+        "baseline_residual_obs_minus_pred_cm": 18.226135205277767,
+        "los_GF_norm_rank_percentile": 100.0,
+        "largest_subfault_contributions": [
+          {
+            "subfault": 15,
+            "printed_point_depth_km": 3.444,
+            "contribution_cm": -10.722747774295701
+          },
+          {
+            "subfault": 36,
+            "printed_point_depth_km": 6.216,
+            "contribution_cm": -9.340638028143694
+          },
+          {
+            "subfault": 37,
+            "printed_point_depth_km": 6.216,
+            "contribution_cm": -5.702616886125432
+          }
+        ]
+      },
+      {
+        "name": "I0175",
+        "lat": 38.06041666666656,
+        "lon": 26.870416666666625,
+        "coherence": 0.9848746657371521,
+        "observed_cm": -5.809196949005127,
+        "fold2_predicted_cm": -21.207604674517242,
+        "baseline_predicted_cm": -12.49376120164781,
+        "fold2_residual_obs_minus_pred_cm": 15.398407725512115,
+        "baseline_residual_obs_minus_pred_cm": 6.684564252642684,
+        "los_GF_norm_rank_percentile": 92.7927927927928,
+        "largest_subfault_contributions": [
+          {
+            "subfault": 15,
+            "printed_point_depth_km": 3.444,
+            "contribution_cm": -6.508089051401357
+          },
+          {
+            "subfault": 36,
+            "printed_point_depth_km": 6.216,
+            "contribution_cm": -3.455959426973021
+          },
+          {
+            "subfault": 37,
+            "printed_point_depth_km": 6.216,
+            "contribution_cm": -2.384104965636765
+          }
+        ]
+      }
+    ],
+    "posthoc_same_subset_sensitivity": [
+      {
+        "excluded_from_diagnostic_only": [],
+        "n": 61,
+        "new_rms_cm": 5.255370877979016,
+        "baseline_rms_same_subset_cm": 3.5459223818262773
+      },
+      {
+        "excluded_from_diagnostic_only": [
+          "I0167"
+        ],
+        "n": 60,
+        "new_rms_cm": 2.786653344996088,
+        "baseline_rms_same_subset_cm": 2.691949396791178
+      },
+      {
+        "excluded_from_diagnostic_only": [
+          "I0167",
+          "I0175"
+        ],
+        "n": 59,
+        "new_rms_cm": 1.969320847526134,
+        "baseline_rms_same_subset_cm": 2.5713944447710144
+      }
+    ]
+  },
+  "depth_site_diagnostic": {
+    "status": "completed_depth_and_in_sample_point_diagnostic",
+    "definition": "Depth uses physical cell-center interpolation; moment fraction counts whole cells by center depth, not integrated fractions through boundaries.",
+    "models": [
+      {
+        "model": "C7",
+        "peak_slip_m": 2.62660522,
+        "peak_cell_center_depth_km": 7.140000000000004,
+        "centroid_depth_km": 12.240148164422745,
+        "moment_fraction_cell_centers_below_20km": 0.0892365829838772,
+        "moment_fraction_cell_centers_below_30km": 0.03053519101623905
+      },
+      {
+        "model": "fold1",
+        "peak_slip_m": 2.83684052,
+        "peak_cell_center_depth_km": 7.140000000000004,
+        "centroid_depth_km": 11.784762142166034,
+        "moment_fraction_cell_centers_below_20km": 0.026500222117587315,
+        "moment_fraction_cell_centers_below_30km": 0.014567967690177607
+      },
+      {
+        "model": "fold2",
+        "peak_slip_m": 4.17392517,
+        "peak_cell_center_depth_km": 9.912000000000003,
+        "centroid_depth_km": 10.685019525064495,
+        "moment_fraction_cell_centers_below_20km": 0.012633822426682834,
+        "moment_fraction_cell_centers_below_30km": 0.006602100781733347
+      },
+      {
+        "model": "fold3",
+        "peak_slip_m": 4.82700073,
+        "peak_cell_center_depth_km": 9.912000000000003,
+        "centroid_depth_km": 10.778067909269444,
+        "moment_fraction_cell_centers_below_20km": 0.01034084179690344,
+        "moment_fraction_cell_centers_below_30km": 0.0073023362453890255
+      },
+      {
+        "model": "fold4",
+        "peak_slip_m": 5.37066467,
+        "peak_cell_center_depth_km": 9.912000000000003,
+        "centroid_depth_km": 10.134844905693704,
+        "moment_fraction_cell_centers_below_20km": 0.012325065502018609,
+        "moment_fraction_cell_centers_below_30km": 0.007795844772652365
+      },
+      {
+        "model": "full222",
+        "peak_slip_m": 3.90181549,
+        "peak_cell_center_depth_km": 9.912000000000003,
+        "centroid_depth_km": 10.987793784344579,
+        "moment_fraction_cell_centers_below_20km": 0.012243724928068413,
+        "moment_fraction_cell_centers_below_30km": 0.008110161203875166
+      }
+    ],
+    "full_training_pixel_comparisons": [
+      {
+        "name": "I0167",
+        "observed_cm": -5.769075393676758,
+        "full_model_predicted_cm": -10.517025883340926,
+        "baseline_C7_predicted_cm": -23.334336484642343,
+        "status": "Both full and C7 datums fit using all 222 pixels, including this point; in-sample comparison, distinct from fold2 holdout."
+      },
+      {
+        "name": "I0175",
+        "observed_cm": -5.809196949005127,
+        "full_model_predicted_cm": -5.626681368440771,
+        "baseline_C7_predicted_cm": -11.832887087335628,
+        "status": "Both full and C7 datums fit using all 222 pixels, including this point; in-sample comparison, distinct from fold2 holdout."
+      }
+    ]
+  },
+  "full_model": {
+    "event": "us7000c7y0",
+    "status": "completed_conditional_full222",
+    "role": "All 222 radar observations trained; no held-out pixels. Judge jointly with four spatial-fold holdouts.",
+    "baseline": "C7 GNSS + far-field same geometry, seed, and waveform/GNSS inputs",
+    "pixel_count": 222,
+    "aria_training_rms_cm": 1.4723675720911513,
+    "baseline_aria_rms_cm": 3.2392753825586413,
+    "datum_cm": -1.9276531892759632,
+    "baseline_datum_cm": -0.3480269921576946,
+    "native_centered_forward_closure_cm": 9.442236059697962e-07,
+    "native_loss": 0.1586739389950433,
+    "initial_coefficients": {
+      "moment error": 0.4604767,
+      "slip smoothness penalization": 0.00170028454,
+      "time smoothness penalization": 0.0736695677,
+      "static data penalization": 2.92893648,
+      "insar data penalization": 0.694501996
+    },
+    "reconstructed_final_objective_with_initial_coefficients": 0.45975623179445424,
+    "final_printed_objective": 0.24594909,
+    "gnss_weighted_rms_cm": 1.3133249462262453,
+    "baseline_gnss_weighted_rms_cm": 1.489121434824112,
+    "waveforms": {
+      "body": {
+        "P": {
+          "records": 33,
+          "positive_weight_records": 33,
+          "median_cc": 0.6857406857653817,
+          "median_nrmse": 0.7819076567536988,
+          "pooled_nrmse": 0.9952022027583818,
+          "median_amplitude_ratio_syn_obs_L2": 0.726148746643865
+        },
+        "SH": {
+          "records": 28,
+          "positive_weight_records": 28,
+          "median_cc": 0.32716711190429015,
+          "median_nrmse": 0.9484221990176035,
+          "pooled_nrmse": 0.9836026884947169,
+          "median_amplitude_ratio_syn_obs_L2": 0.36922167541536155
+        }
+      },
+      "surf": {
+        "Love": {
+          "records": 21,
+          "positive_weight_records": 21,
+          "median_cc": 0.8500950996127747,
+          "median_nrmse": 0.6957637132530614,
+          "pooled_nrmse": 0.6285914859417675,
+          "median_amplitude_ratio_syn_obs_L2": 0.9187123853685261
+        },
+        "Rayleigh": {
+          "records": 37,
+          "positive_weight_records": 37,
+          "median_cc": 0.9226042033737525,
+          "median_nrmse": 0.4150013020620683,
+          "pooled_nrmse": 0.443370153013171,
+          "median_amplitude_ratio_syn_obs_L2": 1.062976737235706
+        }
+      }
+    },
+    "baseline_waveforms": {
+      "body": {
+        "P": {
+          "records": 33,
+          "positive_weight_records": 33,
+          "median_cc": 0.7735035396001316,
+          "median_nrmse": 0.6353033957742151,
+          "pooled_nrmse": 0.9005561855947933,
+          "median_amplitude_ratio_syn_obs_L2": 0.6849402139656608
+        },
+        "SH": {
+          "records": 28,
+          "positive_weight_records": 28,
+          "median_cc": 0.4630866587964133,
+          "median_nrmse": 0.9255166949210265,
+          "pooled_nrmse": 0.9580338600839013,
+          "median_amplitude_ratio_syn_obs_L2": 0.28603574328039105
+        }
+      },
+      "surf": {
+        "Love": {
+          "records": 21,
+          "positive_weight_records": 21,
+          "median_cc": 0.846210718604931,
+          "median_nrmse": 0.571822473412332,
+          "pooled_nrmse": 0.6052562147755869,
+          "median_amplitude_ratio_syn_obs_L2": 0.8674484388517367
+        },
+        "Rayleigh": {
+          "records": 37,
+          "positive_weight_records": 37,
+          "median_cc": 0.9158837218006273,
+          "median_nrmse": 0.4257017179754022,
+          "pooled_nrmse": 0.4420847542663108,
+          "median_amplitude_ratio_syn_obs_L2": 1.0228609556343122
+        }
+      }
+    },
+    "peak_slip_m": 3.90181549,
+    "Mw": 7.009244235687664,
+    "edge_moment_fraction": 0.10782990711345508,
+    "T_main_s": 42.32,
+    "t95_s": 38.728300468835776,
+    "solution_sha256": "07dda3e6569b3a5f3d92eaab7ddbbed1db1f8fdc159d0abb6ffcc2e081087de1",
+    "points": [
+      {
+        "name": "I0000",
+        "latitude": 37.500416666666595,
+        "longitude": 27.19041666666662,
+        "observed_cm": -4.01121187210083,
+        "predicted_cm": -1.799532706387423,
+        "baseline_predicted_cm": -0.32553429280731605,
+        "residual_cm": 2.211679165713407
+      },
+      {
+        "name": "I0001",
+        "latitude": 37.52041666666659,
+        "longitude": 27.19041666666662,
+        "observed_cm": -2.6276211738586426,
+        "predicted_cm": -1.7792724201629624,
+        "baseline_predicted_cm": -0.31037291771203607,
+        "residual_cm": 0.8483487536956802
+      },
+      {
+        "name": "I0002",
+        "latitude": 37.54041666666659,
+        "longitude": 27.19041666666662,
+        "observed_cm": -3.319244623184204,
+        "predicted_cm": -1.7553654245635404,
+        "baseline_predicted_cm": -0.29184658551569687,
+        "residual_cm": 1.5638791986206637
+      },
+      {
+        "name": "I0003",
+        "latitude": 37.56041666666659,
+        "longitude": 27.170416666666622,
+        "observed_cm": -2.4933218955993652,
+        "predicted_cm": -1.7223542692710454,
+        "baseline_predicted_cm": -0.26505291718863294,
+        "residual_cm": 0.7709676263283198
+      },
+      {
+        "name": "I0004",
+        "latitude": 37.620416666666586,
+        "longitude": 27.130416666666623,
+        "observed_cm": -4.4867706298828125,
+        "predicted_cm": -1.5863983627224676,
+        "baseline_predicted_cm": -0.1426687355124189,
+        "residual_cm": 2.900372267160345
+      },
+      {
+        "name": "I0005",
+        "latitude": 37.620416666666586,
+        "longitude": 27.150416666666622,
+        "observed_cm": -3.856955051422119,
+        "predicted_cm": -1.598142697331417,
+        "baseline_predicted_cm": -0.15296043175485405,
+        "residual_cm": 2.2588123540907024
+      },
+      {
+        "name": "I0006",
+        "latitude": 37.620416666666586,
+        "longitude": 27.170416666666622,
+        "observed_cm": -3.3988542556762695,
+        "predicted_cm": -1.604760574743365,
+        "baseline_predicted_cm": -0.1620708302919284,
+        "residual_cm": 1.7940936809329044
+      },
+      {
+        "name": "I0007",
+        "latitude": 37.620416666666586,
+        "longitude": 27.19041666666662,
+        "observed_cm": -3.0724551677703857,
+        "predicted_cm": -1.6073704227512975,
+        "baseline_predicted_cm": -0.16990769897824554,
+        "residual_cm": 1.4650847450190883
+      },
+      {
+        "name": "I0008",
+        "latitude": 37.64041666666658,
+        "longitude": 26.810416666666626,
+        "observed_cm": -0.906917154788971,
+        "predicted_cm": 0.22471941339027657,
+        "baseline_predicted_cm": 0.7164330549845517,
+        "residual_cm": 1.1316365681792475
+      },
+      {
+        "name": "I0009",
+        "latitude": 37.64041666666658,
+        "longitude": 26.830416666666626,
+        "observed_cm": -1.0356746912002563,
+        "predicted_cm": 0.0372599441282877,
+        "baseline_predicted_cm": 0.596217995876221,
+        "residual_cm": 1.072934635328544
+      },
+      {
+        "name": "I0010",
+        "latitude": 37.64041666666658,
+        "longitude": 26.850416666666625,
+        "observed_cm": -0.9723542928695679,
+        "predicted_cm": -0.15071317294948905,
+        "baseline_predicted_cm": 0.48447105507952004,
+        "residual_cm": 0.8216411199200788
+      },
+      {
+        "name": "I0011",
+        "latitude": 37.64041666666658,
+        "longitude": 26.870416666666625,
+        "observed_cm": -1.9104952812194824,
+        "predicted_cm": -0.33464805526360175,
+        "baseline_predicted_cm": 0.3835940387740092,
+        "residual_cm": 1.5758472259558807
+      },
+      {
+        "name": "I0012",
+        "latitude": 37.64041666666658,
+        "longitude": 27.090416666666624,
+        "observed_cm": -3.717303514480591,
+        "predicted_cm": -1.4905070523115849,
+        "baseline_predicted_cm": -0.062468648818284345,
+        "residual_cm": 2.226796462169006
+      },
+      {
+        "name": "I0013",
+        "latitude": 37.64041666666658,
+        "longitude": 27.110416666666623,
+        "observed_cm": -2.599398374557495,
+        "predicted_cm": -1.5162962657484114,
+        "baseline_predicted_cm": -0.07604065957761907,
+        "residual_cm": 1.0831021088090838
+      },
+      {
+        "name": "I0014",
+        "latitude": 37.64041666666658,
+        "longitude": 27.130416666666623,
+        "observed_cm": -1.6682310104370117,
+        "predicted_cm": -1.5339097497598897,
+        "baseline_predicted_cm": -0.08904849701770101,
+        "residual_cm": 0.13432126067712202
+      },
+      {
+        "name": "I0015",
+        "latitude": 37.64041666666658,
+        "longitude": 27.150416666666622,
+        "observed_cm": -1.901043176651001,
+        "predicted_cm": -1.5448331941108866,
+        "baseline_predicted_cm": -0.1014308108967315,
+        "residual_cm": 0.3562099825401144
+      },
+      {
+        "name": "I0016",
+        "latitude": 37.64041666666658,
+        "longitude": 27.170416666666622,
+        "observed_cm": -1.9434239864349365,
+        "predicted_cm": -1.5504685097365172,
+        "baseline_predicted_cm": -0.11296145466600191,
+        "residual_cm": 0.39295547669841935
+      },
+      {
+        "name": "I0017",
+        "latitude": 37.64041666666658,
+        "longitude": 27.19041666666662,
+        "observed_cm": -1.8986592292785645,
+        "predicted_cm": -1.5521076711122699,
+        "baseline_predicted_cm": -0.12334368252872388,
+        "residual_cm": 0.34655155816629457
+      },
+      {
+        "name": "I0018",
+        "latitude": 37.660416666666585,
+        "longitude": 26.790416666666626,
+        "observed_cm": -0.8276398777961731,
+        "predicted_cm": 0.7244130767374304,
+        "baseline_predicted_cm": 0.9681460483552542,
+        "residual_cm": 1.5520529545336035
+      },
+      {
+        "name": "I0019",
+        "latitude": 37.660416666666585,
+        "longitude": 26.810416666666626,
+        "observed_cm": -0.4935765564441681,
+        "predicted_cm": 0.5099153351847452,
+        "baseline_predicted_cm": 0.8218432504226216,
+        "residual_cm": 1.0034918916289133
+      },
+      {
+        "name": "I0020",
+        "latitude": 37.660416666666585,
+        "longitude": 26.830416666666626,
+        "observed_cm": -0.8304787278175354,
+        "predicted_cm": 0.28945821704658314,
+        "baseline_predicted_cm": 0.6832660705024898,
+        "residual_cm": 1.1199369448641185
+      },
+      {
+        "name": "I0021",
+        "latitude": 37.660416666666585,
+        "longitude": 26.850416666666625,
+        "observed_cm": -0.7418776154518127,
+        "predicted_cm": 0.06931104258495813,
+        "baseline_predicted_cm": 0.5564111312813099,
+        "residual_cm": 0.8111886580367709
+      },
+      {
+        "name": "I0022",
+        "latitude": 37.660416666666585,
+        "longitude": 26.870416666666625,
+        "observed_cm": -0.8899554014205933,
+        "predicted_cm": -0.1448306097779941,
+        "baseline_predicted_cm": 0.4441713897397894,
+        "residual_cm": 0.7451247916425991
+      },
+      {
+        "name": "I0023",
+        "latitude": 37.660416666666585,
+        "longitude": 27.010416666666625,
+        "observed_cm": -2.0582382678985596,
+        "predicted_cm": -1.205254068971818,
+        "baseline_predicted_cm": 0.06779735202014181,
+        "residual_cm": 0.8529841989267415
+      },
+      {
+        "name": "I0024",
+        "latitude": 37.660416666666585,
+        "longitude": 27.030416666666625,
+        "observed_cm": -3.2121405601501465,
+        "predicted_cm": -1.2835998087086362,
+        "baseline_predicted_cm": 0.05033436471996411,
+        "residual_cm": 1.9285407514415103
+      },
+      {
+        "name": "I0025",
+        "latitude": 37.660416666666585,
+        "longitude": 27.050416666666624,
+        "observed_cm": -3.1859347820281982,
+        "predicted_cm": -1.3460568488212756,
+        "baseline_predicted_cm": 0.035163719000517846,
+        "residual_cm": 1.8398779332069226
+      },
+      {
+        "name": "I0026",
+        "latitude": 37.660416666666585,
+        "longitude": 27.070416666666624,
+        "observed_cm": -3.0250964164733887,
+        "predicted_cm": -1.3943247954715052,
+        "baseline_predicted_cm": 0.020813657806342256,
+        "residual_cm": 1.6307716210018834
+      },
+      {
+        "name": "I0027",
+        "latitude": 37.660416666666585,
+        "longitude": 27.090416666666624,
+        "observed_cm": -2.785377025604248,
+        "predicted_cm": -1.4302138753730227,
+        "baseline_predicted_cm": 0.006361156956430913,
+        "residual_cm": 1.3551631502312254
+      },
+      {
+        "name": "I0028",
+        "latitude": 37.660416666666585,
+        "longitude": 27.110416666666623,
+        "observed_cm": -1.6768498420715332,
+        "predicted_cm": -1.45557989059789,
+        "baseline_predicted_cm": -0.008599234975109893,
+        "residual_cm": 0.22126995147364314
+      },
+      {
+        "name": "I0029",
+        "latitude": 37.660416666666585,
+        "longitude": 27.130416666666623,
+        "observed_cm": -0.8487105965614319,
+        "predicted_cm": -1.4722470816185187,
+        "baseline_predicted_cm": -0.024030643626015036,
+        "residual_cm": -0.6235364850570868
+      },
+      {
+        "name": "I0030",
+        "latitude": 37.660416666666585,
+        "longitude": 27.150416666666622,
+        "observed_cm": -0.9983416795730591,
+        "predicted_cm": -1.481967791515022,
+        "baseline_predicted_cm": -0.0395734237886225,
+        "residual_cm": -0.4836261119419629
+      },
+      {
+        "name": "I0031",
+        "latitude": 37.660416666666585,
+        "longitude": 27.170416666666622,
+        "observed_cm": -1.813515067100525,
+        "predicted_cm": -1.4863694649845596,
+        "baseline_predicted_cm": -0.05467260612348823,
+        "residual_cm": 0.32714560211596533
+      },
+      {
+        "name": "I0032",
+        "latitude": 37.660416666666585,
+        "longitude": 27.19041666666662,
+        "observed_cm": -2.094633102416992,
+        "predicted_cm": -1.4869287347833273,
+        "baseline_predicted_cm": -0.06872065976450648,
+        "residual_cm": 0.6077043676336649
+      },
+      {
+        "name": "I0033",
+        "latitude": 37.68041666666658,
+        "longitude": 26.59041666666663,
+        "observed_cm": 2.6650373935699463,
+        "predicted_cm": 1.880050805996743,
+        "baseline_predicted_cm": 2.096458160846798,
+        "residual_cm": -0.7849865875732034
+      },
+      {
+        "name": "I0034",
+        "latitude": 37.68041666666658,
+        "longitude": 26.770416666666627,
+        "observed_cm": 0.9447879791259766,
+        "predicted_cm": 1.3176645600466,
+        "baseline_predicted_cm": 1.269828949150775,
+        "residual_cm": 0.37287658092062337
+      },
+      {
+        "name": "I0035",
+        "latitude": 37.68041666666658,
+        "longitude": 26.790416666666626,
+        "observed_cm": 0.33973437547683716,
+        "predicted_cm": 1.0781600342177655,
+        "baseline_predicted_cm": 1.0939560953365584,
+        "residual_cm": 0.7384256587409284
+      },
+      {
+        "name": "I0036",
+        "latitude": 37.68041666666658,
+        "longitude": 26.810416666666626,
+        "observed_cm": 0.5533570051193237,
+        "predicted_cm": 0.8239807987278227,
+        "baseline_predicted_cm": 0.9230331564613687,
+        "residual_cm": 0.270623793608499
+      },
+      {
+        "name": "I0037",
+        "latitude": 37.68041666666658,
+        "longitude": 26.830416666666626,
+        "observed_cm": -0.05127347633242607,
+        "predicted_cm": 0.5637100347959647,
+        "baseline_predicted_cm": 0.7634187278015545,
+        "residual_cm": 0.6149835111283908
+      },
+      {
+        "name": "I0038",
+        "latitude": 37.68041666666658,
+        "longitude": 26.850416666666625,
+        "observed_cm": 0.38251355290412903,
+        "predicted_cm": 0.3053910670723172,
+        "baseline_predicted_cm": 0.6201432512939048,
+        "residual_cm": -0.0771224858318118
+      },
+      {
+        "name": "I0039",
+        "latitude": 37.68041666666658,
+        "longitude": 26.870416666666625,
+        "observed_cm": -0.36951202154159546,
+        "predicted_cm": 0.056140802674153,
+        "baseline_predicted_cm": 0.4966346013279844,
+        "residual_cm": 0.42565282421574846
+      },
+      {
+        "name": "I0040",
+        "latitude": 37.68041666666658,
+        "longitude": 26.890416666666624,
+        "observed_cm": -0.5856614708900452,
+        "predicted_cm": -0.17827968124682325,
+        "baseline_predicted_cm": 0.3945156421773405,
+        "residual_cm": 0.4073817896432219
+      },
+      {
+        "name": "I0041",
+        "latitude": 37.68041666666658,
+        "longitude": 27.030416666666625,
+        "observed_cm": -2.328446865081787,
+        "predicted_cm": -1.2122449798296928,
+        "baseline_predicted_cm": 0.1296967021904507,
+        "residual_cm": 1.1162018852520943
+      },
+      {
+        "name": "I0042",
+        "latitude": 37.68041666666658,
+        "longitude": 27.050416666666624,
+        "observed_cm": -2.868224620819092,
+        "predicted_cm": -1.276712443808323,
+        "baseline_predicted_cm": 0.11821206407748425,
+        "residual_cm": 1.5915121770107687
+      },
+      {
+        "name": "I0043",
+        "latitude": 37.68041666666658,
+        "longitude": 27.070416666666624,
+        "observed_cm": -3.235097885131836,
+        "predicted_cm": -1.325495845282057,
+        "baseline_predicted_cm": 0.1054622025677332,
+        "residual_cm": 1.9096020398497788
+      },
+      {
+        "name": "I0044",
+        "latitude": 37.68041666666658,
+        "longitude": 27.090416666666624,
+        "observed_cm": -2.6719300746917725,
+        "predicted_cm": -1.3608281473757096,
+        "baseline_predicted_cm": 0.09054028318642338,
+        "residual_cm": 1.311101927316063
+      },
+      {
+        "name": "I0045",
+        "latitude": 37.68041666666658,
+        "longitude": 27.110416666666623,
+        "observed_cm": -2.944523572921753,
+        "predicted_cm": -1.3849449193294219,
+        "baseline_predicted_cm": 0.07327188327324369,
+        "residual_cm": 1.559578653592331
+      },
+      {
+        "name": "I0046",
+        "latitude": 37.68041666666658,
+        "longitude": 27.130416666666623,
+        "observed_cm": -2.879070997238159,
+        "predicted_cm": -1.40000122223782,
+        "baseline_predicted_cm": 0.05409207874283389,
+        "residual_cm": 1.4790697750003392
+      },
+      {
+        "name": "I0047",
+        "latitude": 37.68041666666658,
+        "longitude": 27.150416666666622,
+        "observed_cm": -3.1950786113739014,
+        "predicted_cm": -1.4080345628504132,
+        "baseline_predicted_cm": 0.033845961153902204,
+        "residual_cm": 1.7870440485234882
+      },
+      {
+        "name": "I0048",
+        "latitude": 37.68041666666658,
+        "longitude": 27.170416666666622,
+        "observed_cm": -2.9303250312805176,
+        "predicted_cm": -1.4109141053829135,
+        "baseline_predicted_cm": 0.013591401027801209,
+        "residual_cm": 1.519410925897604
+      },
+      {
+        "name": "I0049",
+        "latitude": 37.68041666666658,
+        "longitude": 27.19041666666662,
+        "observed_cm": -2.5900018215179443,
+        "predicted_cm": -1.4103025324839398,
+        "baseline_predicted_cm": -0.005601424479735495,
+        "residual_cm": 1.1796992890340046
+      },
+      {
+        "name": "I0050",
+        "latitude": 37.70041666666658,
+        "longitude": 26.59041666666663,
+        "observed_cm": 3.9038219451904297,
+        "predicted_cm": 2.3405184199310876,
+        "baseline_predicted_cm": 2.368984799438831,
+        "residual_cm": -1.5633035252593421
+      },
+      {
+        "name": "I0051",
+        "latitude": 37.70041666666658,
+        "longitude": 26.61041666666663,
+        "observed_cm": 3.4194655418395996,
+        "predicted_cm": 2.469819180072353,
+        "baseline_predicted_cm": 2.3933578617937856,
+        "residual_cm": -0.9496463617672468
+      },
+      {
+        "name": "I0052",
+        "latitude": 37.70041666666658,
+        "longitude": 26.63041666666663,
+        "observed_cm": 3.077361822128296,
+        "predicted_cm": 2.558721121395302,
+        "baseline_predicted_cm": 2.3860798838513757,
+        "residual_cm": -0.5186407007329938
+      },
+      {
+        "name": "I0053",
+        "latitude": 37.70041666666658,
+        "longitude": 26.750416666666627,
+        "observed_cm": 2.4762208461761475,
+        "predicted_cm": 2.0073277618876704,
+        "baseline_predicted_cm": 1.6253890519102383,
+        "residual_cm": -0.4688930842884771
+      },
+      {
+        "name": "I0054",
+        "latitude": 37.70041666666658,
+        "longitude": 26.770416666666627,
+        "observed_cm": 2.1445577144622803,
+        "predicted_cm": 1.7488934181136204,
+        "baseline_predicted_cm": 1.418228520625962,
+        "residual_cm": -0.39566429634865985
+      },
+      {
+        "name": "I0055",
+        "latitude": 37.70041666666658,
+        "longitude": 26.790416666666626,
+        "observed_cm": 1.2982254028320312,
+        "predicted_cm": 1.4626094262208742,
+        "baseline_predicted_cm": 1.2100268738784963,
+        "residual_cm": 0.16438402338884295
+      },
+      {
+        "name": "I0056",
+        "latitude": 37.70041666666658,
+        "longitude": 26.810416666666626,
+        "observed_cm": 1.1422746181488037,
+        "predicted_cm": 1.1596842628582626,
+        "baseline_predicted_cm": 1.0101752159702455,
+        "residual_cm": 0.017409644709458938
+      },
+      {
+        "name": "I0057",
+        "latitude": 37.70041666666658,
+        "longitude": 26.830416666666626,
+        "observed_cm": 1.2123093605041504,
+        "predicted_cm": 0.8514143805518484,
+        "baseline_predicted_cm": 0.8269123213981815,
+        "residual_cm": -0.360894979952302
+      },
+      {
+        "name": "I0058",
+        "latitude": 37.70041666666658,
+        "longitude": 26.850416666666625,
+        "observed_cm": 1.2184464931488037,
+        "predicted_cm": 0.5481489920619613,
+        "baseline_predicted_cm": 0.6665191284373424,
+        "residual_cm": -0.6702975010868424
+      },
+      {
+        "name": "I0059",
+        "latitude": 37.70041666666658,
+        "longitude": 26.870416666666625,
+        "observed_cm": 0.9508896470069885,
+        "predicted_cm": 0.258740489152939,
+        "baseline_predicted_cm": 0.5329547103062059,
+        "residual_cm": -0.6921491578540495
+      },
+      {
+        "name": "I0060",
+        "latitude": 37.70041666666658,
+        "longitude": 26.890416666666624,
+        "observed_cm": 0.34799978137016296,
+        "predicted_cm": -0.00999430020702552,
+        "baseline_predicted_cm": 0.4276396134032565,
+        "residual_cm": -0.3579940815771885
+      },
+      {
+        "name": "I0061",
+        "latitude": 37.70041666666658,
+        "longitude": 26.910416666666627,
+        "observed_cm": -0.1448301076889038,
+        "predicted_cm": -0.253394046503858,
+        "baseline_predicted_cm": 0.34962040460942534,
+        "residual_cm": -0.10856393881495419
+      },
+      {
+        "name": "I0062",
+        "latitude": 37.70041666666658,
+        "longitude": 26.930416666666627,
+        "observed_cm": -0.6482512950897217,
+        "predicted_cm": -0.46881046390267,
+        "baseline_predicted_cm": 0.29597888877413314,
+        "residual_cm": 0.17944083118705167
+      },
+      {
+        "name": "I0063",
+        "latitude": 37.70041666666658,
+        "longitude": 26.950416666666626,
+        "observed_cm": -1.1966986656188965,
+        "predicted_cm": -0.6554114203907133,
+        "baseline_predicted_cm": 0.26236552954913717,
+        "residual_cm": 0.5412872452281832
+      },
+      {
+        "name": "I0064",
+        "latitude": 37.70041666666658,
+        "longitude": 26.970416666666626,
+        "observed_cm": -1.4927035570144653,
+        "predicted_cm": -0.8136710264763929,
+        "baseline_predicted_cm": 0.24365744265242473,
+        "residual_cm": 0.6790325305380724
+      },
+      {
+        "name": "I0065",
+        "latitude": 37.70041666666658,
+        "longitude": 27.19041666666662,
+        "observed_cm": -2.471453905105591,
+        "predicted_cm": -1.320599311280898,
+        "baseline_predicted_cm": 0.06582222382116582,
+        "residual_cm": 1.1508545938246928
+      },
+      {
+        "name": "I0066",
+        "latitude": 37.72041666666658,
+        "longitude": 26.59041666666663,
+        "observed_cm": 3.942239761352539,
+        "predicted_cm": 2.84210234672606,
+        "baseline_predicted_cm": 2.656008687619412,
+        "residual_cm": -1.100137414626479
+      },
+      {
+        "name": "I0067",
+        "latitude": 37.72041666666658,
+        "longitude": 26.61041666666663,
+        "observed_cm": 3.823033571243286,
+        "predicted_cm": 3.014025368045071,
+        "baseline_predicted_cm": 2.695080751581931,
+        "residual_cm": -0.8090082031982151
+      },
+      {
+        "name": "I0068",
+        "latitude": 37.72041666666658,
+        "longitude": 26.63041666666663,
+        "observed_cm": 3.476367950439453,
+        "predicted_cm": 3.137547887615419,
+        "baseline_predicted_cm": 2.6952939717117443,
+        "residual_cm": -0.3388200628240341
+      },
+      {
+        "name": "I0069",
+        "latitude": 37.72041666666658,
+        "longitude": 26.65041666666663,
+        "observed_cm": 5.8497185707092285,
+        "predicted_cm": 3.2028482584570854,
+        "baseline_predicted_cm": 2.6512515321218078,
+        "residual_cm": -2.646870312252143
+      },
+      {
+        "name": "I0070",
+        "latitude": 37.72041666666658,
+        "longitude": 26.67041666666663,
+        "observed_cm": 4.7127861976623535,
+        "predicted_cm": 3.2026588637060733,
+        "baseline_predicted_cm": 2.56068319533761,
+        "residual_cm": -1.5101273339562802
+      },
+      {
+        "name": "I0071",
+        "latitude": 37.72041666666658,
+        "longitude": 26.69041666666663,
+        "observed_cm": 4.815726280212402,
+        "predicted_cm": 3.1327423068921405,
+        "baseline_predicted_cm": 2.4242934020365228,
+        "residual_cm": -1.6829839733202618
+      },
+      {
+        "name": "I0072",
+        "latitude": 37.72041666666658,
+        "longitude": 26.710416666666628,
+        "observed_cm": 4.189336776733398,
+        "predicted_cm": 2.9926121561774233,
+        "baseline_predicted_cm": 2.246148945028337,
+        "residual_cm": -1.1967246205559752
+      },
+      {
+        "name": "I0073",
+        "latitude": 37.72041666666658,
+        "longitude": 26.730416666666628,
+        "observed_cm": 3.368767738342285,
+        "predicted_cm": 2.786038598040677,
+        "baseline_predicted_cm": 2.033671081938564,
+        "residual_cm": -0.5827291403016082
+      },
+      {
+        "name": "I0074",
+        "latitude": 37.72041666666658,
+        "longitude": 26.750416666666627,
+        "observed_cm": 2.7828235626220703,
+        "predicted_cm": 2.520984942238008,
+        "baseline_predicted_cm": 1.7971804835259202,
+        "residual_cm": -0.26183862038406236
+      },
+      {
+        "name": "I0075",
+        "latitude": 37.72041666666658,
+        "longitude": 26.770416666666627,
+        "observed_cm": 2.6776630878448486,
+        "predicted_cm": 2.2088616600782833,
+        "baseline_predicted_cm": 1.5488787682615397,
+        "residual_cm": -0.4688014277665653
+      },
+      {
+        "name": "I0076",
+        "latitude": 37.72041666666658,
+        "longitude": 26.790416666666626,
+        "observed_cm": 2.5417232513427734,
+        "predicted_cm": 1.8636910968879845,
+        "baseline_predicted_cm": 1.3018067052606117,
+        "residual_cm": -0.6780321544547889
+      },
+      {
+        "name": "I0077",
+        "latitude": 37.72041666666658,
+        "longitude": 26.810416666666626,
+        "observed_cm": 2.1498653888702393,
+        "predicted_cm": 1.5006488871436945,
+        "baseline_predicted_cm": 1.0684097882723127,
+        "residual_cm": -0.6492165017265448
+      },
+      {
+        "name": "I0078",
+        "latitude": 37.72041666666658,
+        "longitude": 26.830416666666626,
+        "observed_cm": 1.8320094347000122,
+        "predicted_cm": 1.1347270701041348,
+        "baseline_predicted_cm": 0.8593293450491197,
+        "residual_cm": -0.6972823645958774
+      },
+      {
+        "name": "I0079",
+        "latitude": 37.72041666666658,
+        "longitude": 26.850416666666625,
+        "observed_cm": 1.385707139968872,
+        "predicted_cm": 0.7792606291719588,
+        "baseline_predicted_cm": 0.6823164122417085,
+        "residual_cm": -0.6064465107969133
+      },
+      {
+        "name": "I0080",
+        "latitude": 37.72041666666658,
+        "longitude": 26.870416666666625,
+        "observed_cm": 1.1887637376785278,
+        "predicted_cm": 0.44514225397257734,
+        "baseline_predicted_cm": 0.5417514242077004,
+        "residual_cm": -0.7436214837059505
+      },
+      {
+        "name": "I0081",
+        "latitude": 37.72041666666658,
+        "longitude": 26.890416666666624,
+        "observed_cm": 0.6328927874565125,
+        "predicted_cm": 0.1401806451397829,
+        "baseline_predicted_cm": 0.4384515319539075,
+        "residual_cm": -0.49271214231672955
+      },
+      {
+        "name": "I0082",
+        "latitude": 37.72041666666658,
+        "longitude": 26.910416666666627,
+        "observed_cm": 0.42697200179100037,
+        "predicted_cm": -0.13092029241384262,
+        "baseline_predicted_cm": 0.3700115407497937,
+        "residual_cm": -0.557892294204843
+      },
+      {
+        "name": "I0083",
+        "latitude": 37.72041666666658,
+        "longitude": 26.930416666666627,
+        "observed_cm": -0.5783349871635437,
+        "predicted_cm": -0.3662007634625555,
+        "baseline_predicted_cm": 0.33146871128828925,
+        "residual_cm": 0.21213422370098822
+      },
+      {
+        "name": "I0084",
+        "latitude": 37.72041666666658,
+        "longitude": 26.950416666666626,
+        "observed_cm": -0.8111358284950256,
+        "predicted_cm": -0.5659646204669015,
+        "baseline_predicted_cm": 0.3161515759064595,
+        "residual_cm": 0.2451712080281241
+      },
+      {
+        "name": "I0085",
+        "latitude": 37.72041666666658,
+        "longitude": 26.970416666666626,
+        "observed_cm": -1.02022123336792,
+        "predicted_cm": -0.7319941048661547,
+        "baseline_predicted_cm": 0.31660836105792634,
+        "residual_cm": 0.28822712850176524
+      },
+      {
+        "name": "I0086",
+        "latitude": 37.72041666666658,
+        "longitude": 26.990416666666626,
+        "observed_cm": -0.9608866572380066,
+        "predicted_cm": -0.8670311640281934,
+        "baseline_predicted_cm": 0.32544894964672966,
+        "residual_cm": 0.09385549320981323
+      },
+      {
+        "name": "I0087",
+        "latitude": 37.72041666666658,
+        "longitude": 27.010416666666625,
+        "observed_cm": -0.9843143224716187,
+        "predicted_cm": -0.974276103333997,
+        "baseline_predicted_cm": 0.3360566439315602,
+        "residual_cm": 0.010038219137621707
+      },
+      {
+        "name": "I0088",
+        "latitude": 37.72041666666658,
+        "longitude": 27.030416666666625,
+        "observed_cm": -0.9971266388893127,
+        "predicted_cm": -1.0571066008772096,
+        "baseline_predicted_cm": 0.34312946318217374,
+        "residual_cm": -0.0599799619878969
+      },
+      {
+        "name": "I0089",
+        "latitude": 37.72041666666658,
+        "longitude": 27.050416666666624,
+        "observed_cm": -1.4981508255004883,
+        "predicted_cm": -1.1188491323531706,
+        "baseline_predicted_cm": 0.34298314806990926,
+        "residual_cm": 0.37930169314731765
+      },
+      {
+        "name": "I0090",
+        "latitude": 37.740416666666576,
+        "longitude": 26.59041666666663,
+        "observed_cm": 4.034409999847412,
+        "predicted_cm": 3.37639725154738,
+        "baseline_predicted_cm": 2.9480458171495654,
+        "residual_cm": -0.658012748300032
+      },
+      {
+        "name": "I0091",
+        "latitude": 37.740416666666576,
+        "longitude": 26.61041666666663,
+        "observed_cm": 3.641995429992676,
+        "predicted_cm": 3.6003911333389382,
+        "baseline_predicted_cm": 3.0044467379296336,
+        "residual_cm": -0.04160429665373755
+      },
+      {
+        "name": "I0092",
+        "latitude": 37.740416666666576,
+        "longitude": 26.63041666666663,
+        "observed_cm": 4.614382743835449,
+        "predicted_cm": 3.766332369052612,
+        "baseline_predicted_cm": 3.013226298306402,
+        "residual_cm": -0.8480503747828374
+      },
+      {
+        "name": "I0093",
+        "latitude": 37.740416666666576,
+        "longitude": 26.65041666666663,
+        "observed_cm": 6.446236610412598,
+        "predicted_cm": 3.8605203314287557,
+        "baseline_predicted_cm": 2.966936639696706,
+        "residual_cm": -2.585716278983842
+      },
+      {
+        "name": "I0094",
+        "latitude": 37.740416666666576,
+        "longitude": 26.67041666666663,
+        "observed_cm": 6.553325653076172,
+        "predicted_cm": 3.872498113357091,
+        "baseline_predicted_cm": 2.862172743769036,
+        "residual_cm": -2.680827539719081
+      },
+      {
+        "name": "I0095",
+        "latitude": 37.740416666666576,
+        "longitude": 26.69041666666663,
+        "observed_cm": 5.409454822540283,
+        "predicted_cm": 3.7959297806718535,
+        "baseline_predicted_cm": 2.6995578609223365,
+        "residual_cm": -1.6135250418684297
+      },
+      {
+        "name": "I0096",
+        "latitude": 37.740416666666576,
+        "longitude": 26.710416666666628,
+        "observed_cm": 4.806277751922607,
+        "predicted_cm": 3.629752176907565,
+        "baseline_predicted_cm": 2.4843462068280924,
+        "residual_cm": -1.1765255750150425
+      },
+      {
+        "name": "I0097",
+        "latitude": 37.740416666666576,
+        "longitude": 26.730416666666628,
+        "observed_cm": 4.5964460372924805,
+        "predicted_cm": 3.3789795649356105,
+        "baseline_predicted_cm": 2.2264669607999386,
+        "residual_cm": -1.21746647235687
+      },
+      {
+        "name": "I0098",
+        "latitude": 37.740416666666576,
+        "longitude": 26.750416666666627,
+        "observed_cm": 4.479248523712158,
+        "predicted_cm": 3.0546341281610845,
+        "baseline_predicted_cm": 1.939874862749705,
+        "residual_cm": -1.4246143955510737
+      },
+      {
+        "name": "I0099",
+        "latitude": 37.740416666666576,
+        "longitude": 26.770416666666627,
+        "observed_cm": 3.233642339706421,
+        "predicted_cm": 2.6726701634754955,
+        "baseline_predicted_cm": 1.6411132889019604,
+        "residual_cm": -0.5609721762309254
+      },
+      {
+        "name": "I0100",
+        "latitude": 37.740416666666576,
+        "longitude": 26.790416666666626,
+        "observed_cm": 3.352764368057251,
+        "predicted_cm": 2.2525934662994,
+        "baseline_predicted_cm": 1.347732222813047,
+        "residual_cm": -1.100170901757851
+      },
+      {
+        "name": "I0101",
+        "latitude": 37.740416666666576,
+        "longitude": 26.810416666666626,
+        "observed_cm": 3.415729522705078,
+        "predicted_cm": 1.8152306457763854,
+        "baseline_predicted_cm": 1.076219245898647,
+        "residual_cm": -1.6004988769286927
+      },
+      {
+        "name": "I0102",
+        "latitude": 37.740416666666576,
+        "longitude": 26.830416666666626,
+        "observed_cm": 3.0580930709838867,
+        "predicted_cm": 1.3806299026418047,
+        "baseline_predicted_cm": 0.8402433233774373,
+        "residual_cm": -1.677463168342082
+      },
+      {
+        "name": "I0103",
+        "latitude": 37.740416666666576,
+        "longitude": 26.850416666666625,
+        "observed_cm": 2.0320723056793213,
+        "predicted_cm": 0.9659375613635968,
+        "baseline_predicted_cm": 0.6491871340028226,
+        "residual_cm": -1.0661347443157245
+      },
+      {
+        "name": "I0104",
+        "latitude": 37.740416666666576,
+        "longitude": 26.870416666666625,
+        "observed_cm": 1.0273393392562866,
+        "predicted_cm": 0.5842966127250859,
+        "baseline_predicted_cm": 0.5075466086659017,
+        "residual_cm": -0.4430427265312007
+      },
+      {
+        "name": "I0105",
+        "latitude": 37.740416666666576,
+        "longitude": 26.890416666666624,
+        "observed_cm": 0.0279473215341568,
+        "predicted_cm": 0.24414420779672374,
+        "baseline_predicted_cm": 0.4148445553331408,
+        "residual_cm": 0.21619688626256695
+      },
+      {
+        "name": "I0106",
+        "latitude": 37.740416666666576,
+        "longitude": 26.910416666666627,
+        "observed_cm": 0.5125083327293396,
+        "predicted_cm": -0.050563726543162435,
+        "baseline_predicted_cm": 0.36627117553550226,
+        "residual_cm": -0.563072059272502
+      },
+      {
+        "name": "I0107",
+        "latitude": 37.740416666666576,
+        "longitude": 26.930416666666627,
+        "observed_cm": 0.06115003675222397,
+        "predicted_cm": -0.29954711258581557,
+        "baseline_predicted_cm": 0.35378060901803865,
+        "residual_cm": -0.36069714933803954
+      },
+      {
+        "name": "I0108",
+        "latitude": 37.740416666666576,
+        "longitude": 26.950416666666626,
+        "observed_cm": -0.44978412985801697,
+        "predicted_cm": -0.5052411488832187,
+        "baseline_predicted_cm": 0.3673850558486882,
+        "residual_cm": -0.055457019025201726
+      },
+      {
+        "name": "I0109",
+        "latitude": 37.740416666666576,
+        "longitude": 26.970416666666626,
+        "observed_cm": -0.7640801072120667,
+        "predicted_cm": -0.6715741309531591,
+        "baseline_predicted_cm": 0.39646279723169264,
+        "residual_cm": 0.09250597625890755
+      },
+      {
+        "name": "I0110",
+        "latitude": 37.740416666666576,
+        "longitude": 26.990416666666626,
+        "observed_cm": -0.5894703269004822,
+        "predicted_cm": -0.8031592767095115,
+        "baseline_predicted_cm": 0.43091026687360356,
+        "residual_cm": -0.2136889498090293
+      },
+      {
+        "name": "I0111",
+        "latitude": 37.740416666666576,
+        "longitude": 27.010416666666625,
+        "observed_cm": -0.8247024416923523,
+        "predicted_cm": -0.9046546857191613,
+        "baseline_predicted_cm": 0.46205116938978663,
+        "residual_cm": -0.079952244026809
+      },
+      {
+        "name": "I0112",
+        "latitude": 37.740416666666576,
+        "longitude": 27.030416666666625,
+        "observed_cm": -0.6226235032081604,
+        "predicted_cm": -0.9804746046314419,
+        "baseline_predicted_cm": 0.48328830367550646,
+        "residual_cm": -0.35785110142328147
+      },
+      {
+        "name": "I0113",
+        "latitude": 37.76041666666658,
+        "longitude": 26.61041666666663,
+        "observed_cm": 6.1959638595581055,
+        "predicted_cm": 4.211892835557446,
+        "baseline_predicted_cm": 3.3052416381825394,
+        "residual_cm": -1.9840710240006594
+      },
+      {
+        "name": "I0114",
+        "latitude": 37.76041666666658,
+        "longitude": 26.63041666666663,
+        "observed_cm": 5.792585372924805,
+        "predicted_cm": 4.427978464785111,
+        "baseline_predicted_cm": 3.323022459791506,
+        "residual_cm": -1.3646069081396934
+      },
+      {
+        "name": "I0115",
+        "latitude": 37.76041666666658,
+        "longitude": 26.65041666666663,
+        "observed_cm": 7.234046936035156,
+        "predicted_cm": 4.55527517159037,
+        "baseline_predicted_cm": 3.272510280565368,
+        "residual_cm": -2.678771764444786
+      },
+      {
+        "name": "I0116",
+        "latitude": 37.76041666666658,
+        "longitude": 26.67041666666663,
+        "observed_cm": 7.381234169006348,
+        "predicted_cm": 4.578791734596159,
+        "baseline_predicted_cm": 3.1487112652348688,
+        "residual_cm": -2.802442434410189
+      },
+      {
+        "name": "I0117",
+        "latitude": 37.76041666666658,
+        "longitude": 26.69041666666663,
+        "observed_cm": 7.4708476066589355,
+        "predicted_cm": 4.489182447341608,
+        "baseline_predicted_cm": 2.9520685315580812,
+        "residual_cm": -2.981665159317328
+      },
+      {
+        "name": "I0118",
+        "latitude": 37.76041666666658,
+        "longitude": 26.710416666666628,
+        "observed_cm": 6.72854471206665,
+        "predicted_cm": 4.28461956077928,
+        "baseline_predicted_cm": 2.6894218035934303,
+        "residual_cm": -2.4439251512873703
+      },
+      {
+        "name": "I0119",
+        "latitude": 37.76041666666658,
+        "longitude": 26.730416666666628,
+        "observed_cm": 5.97898530960083,
+        "predicted_cm": 3.9720529318468065,
+        "baseline_predicted_cm": 2.374119491490598,
+        "residual_cm": -2.0069323777540236
+      },
+      {
+        "name": "I0120",
+        "latitude": 37.76041666666658,
+        "longitude": 26.750416666666627,
+        "observed_cm": 5.743765354156494,
+        "predicted_cm": 3.5671715449148964,
+        "baseline_predicted_cm": 2.025124706296076,
+        "residual_cm": -2.1765938092415977
+      },
+      {
+        "name": "I0121",
+        "latitude": 37.76041666666658,
+        "longitude": 26.770416666666627,
+        "observed_cm": 4.741427898406982,
+        "predicted_cm": 3.0927758449014533,
+        "baseline_predicted_cm": 1.6649360099036548,
+        "residual_cm": -1.6486520535055291
+      },
+      {
+        "name": "I0122",
+        "latitude": 37.76041666666658,
+        "longitude": 26.790416666666626,
+        "observed_cm": 4.017326354980469,
+        "predicted_cm": 2.576492309464423,
+        "baseline_predicted_cm": 1.317208515334749,
+        "residual_cm": -1.4408340455160458
+      },
+      {
+        "name": "I0123",
+        "latitude": 37.76041666666658,
+        "longitude": 26.810416666666626,
+        "observed_cm": 3.8268938064575195,
+        "predicted_cm": 2.04727058765121,
+        "baseline_predicted_cm": 1.0037300152722695,
+        "residual_cm": -1.7796232188063095
+      },
+      {
+        "name": "I0124",
+        "latitude": 37.76041666666658,
+        "longitude": 26.830416666666626,
+        "observed_cm": 2.950662851333618,
+        "predicted_cm": 1.5320803934027043,
+        "baseline_predicted_cm": 0.7418962806968341,
+        "residual_cm": -1.4185824579309139
+      },
+      {
+        "name": "I0125",
+        "latitude": 37.76041666666658,
+        "longitude": 26.850416666666625,
+        "observed_cm": 2.0897152423858643,
+        "predicted_cm": 1.0528130263607238,
+        "baseline_predicted_cm": 0.5427328743479531,
+        "residual_cm": -1.0369022160251404
+      },
+      {
+        "name": "I0126",
+        "latitude": 37.76041666666658,
+        "longitude": 26.870416666666625,
+        "observed_cm": 1.7691978216171265,
+        "predicted_cm": 0.6247832872407137,
+        "baseline_predicted_cm": 0.4102089589332818,
+        "residual_cm": -1.1444145343764127
+      },
+      {
+        "name": "I0127",
+        "latitude": 37.76041666666658,
+        "longitude": 26.890416666666624,
+        "observed_cm": 0.23770691454410553,
+        "predicted_cm": 0.25609559799494885,
+        "baseline_predicted_cm": 0.3413994419128529,
+        "residual_cm": 0.018388683450843324
+      },
+      {
+        "name": "I0128",
+        "latitude": 37.76041666666658,
+        "longitude": 26.910416666666627,
+        "observed_cm": 0.466098427772522,
+        "predicted_cm": -0.05156656444806895,
+        "baseline_predicted_cm": 0.32766673252224343,
+        "residual_cm": -0.5176649922205909
+      },
+      {
+        "name": "I0129",
+        "latitude": 37.76041666666658,
+        "longitude": 26.930416666666627,
+        "observed_cm": -0.2947916090488434,
+        "predicted_cm": -0.3013298956598609,
+        "baseline_predicted_cm": 0.3564102372821174,
+        "residual_cm": -0.006538286611017519
+      },
+      {
+        "name": "I0130",
+        "latitude": 37.76041666666658,
+        "longitude": 26.950416666666626,
+        "observed_cm": -0.3894764482975006,
+        "predicted_cm": -0.4993333966034663,
+        "baseline_predicted_cm": 0.4130254198089054,
+        "residual_cm": -0.10985694830596571
+      },
+      {
+        "name": "I0131",
+        "latitude": 37.76041666666658,
+        "longitude": 26.970416666666626,
+        "observed_cm": -0.3189873993396759,
+        "predicted_cm": -0.652858231393751,
+        "baseline_predicted_cm": 0.4826961447860607,
+        "residual_cm": -0.3338708320540751
+      },
+      {
+        "name": "I0132",
+        "latitude": 37.76041666666658,
+        "longitude": 26.990416666666626,
+        "observed_cm": -1.060790777206421,
+        "predicted_cm": -0.7691367119539159,
+        "baseline_predicted_cm": 0.5519272787227394,
+        "residual_cm": 0.29165406525250503
+      },
+      {
+        "name": "I0133",
+        "latitude": 37.76041666666658,
+        "longitude": 27.010416666666625,
+        "observed_cm": -1.1005879640579224,
+        "predicted_cm": -0.8546122902706597,
+        "baseline_predicted_cm": 0.6096453064741083,
+        "residual_cm": 0.2459756737872627
+      },
+      {
+        "name": "I0134",
+        "latitude": 37.780416666666575,
+        "longitude": 26.65041666666663,
+        "observed_cm": 8.919651985168457,
+        "predicted_cm": 5.250674669709865,
+        "baseline_predicted_cm": 3.5393330566331302,
+        "residual_cm": -3.6689773154585916
+      },
+      {
+        "name": "I0135",
+        "latitude": 37.780416666666575,
+        "longitude": 26.67041666666663,
+        "observed_cm": 8.35617733001709,
+        "predicted_cm": 5.280969815249538,
+        "baseline_predicted_cm": 3.389868167711177,
+        "residual_cm": -3.075207514767552
+      },
+      {
+        "name": "I0136",
+        "latitude": 37.780416666666575,
+        "longitude": 26.69041666666663,
+        "observed_cm": 8.48263168334961,
+        "predicted_cm": 5.165886799818066,
+        "baseline_predicted_cm": 3.1491455650904907,
+        "residual_cm": -3.316744883531543
+      },
+      {
+        "name": "I0137",
+        "latitude": 37.780416666666575,
+        "longitude": 26.710416666666628,
+        "observed_cm": 9.06525993347168,
+        "predicted_cm": 4.902614411929445,
+        "baseline_predicted_cm": 2.82607315631956,
+        "residual_cm": -4.162645521542235
+      },
+      {
+        "name": "I0138",
+        "latitude": 37.780416666666575,
+        "longitude": 26.730416666666628,
+        "observed_cm": 7.218021392822266,
+        "predicted_cm": 4.50120816109492,
+        "baseline_predicted_cm": 2.4386380357088315,
+        "residual_cm": -2.716813231727346
+      },
+      {
+        "name": "I0139",
+        "latitude": 37.780416666666575,
+        "longitude": 26.750416666666627,
+        "observed_cm": 6.999950885772705,
+        "predicted_cm": 3.9845812537389547,
+        "baseline_predicted_cm": 2.012648140475487,
+        "residual_cm": -3.0153696320337504
+      },
+      {
+        "name": "I0140",
+        "latitude": 37.780416666666575,
+        "longitude": 26.770416666666627,
+        "observed_cm": 6.678025245666504,
+        "predicted_cm": 3.3859931182743344,
+        "baseline_predicted_cm": 1.578730160560164,
+        "residual_cm": -3.2920321273921695
+      },
+      {
+        "name": "I0141",
+        "latitude": 37.780416666666575,
+        "longitude": 26.790416666666626,
+        "observed_cm": 5.001153945922852,
+        "predicted_cm": 2.745222374229014,
+        "baseline_predicted_cm": 1.168733273030854,
+        "residual_cm": -2.2559315716938375
+      },
+      {
+        "name": "I0142",
+        "latitude": 37.780416666666575,
+        "longitude": 26.810416666666626,
+        "observed_cm": 3.460299491882324,
+        "predicted_cm": 2.102979580195962,
+        "baseline_predicted_cm": 0.8113176405942875,
+        "residual_cm": -1.3573199116863623
+      },
+      {
+        "name": "I0143",
+        "latitude": 37.780416666666575,
+        "longitude": 26.830416666666626,
+        "observed_cm": 1.599078893661499,
+        "predicted_cm": 1.4956523013396108,
+        "baseline_predicted_cm": 0.5283073836737354,
+        "residual_cm": -0.10342659232188822
+      },
+      {
+        "name": "I0144",
+        "latitude": 37.780416666666575,
+        "longitude": 26.850416666666625,
+        "observed_cm": 1.4173729419708252,
+        "predicted_cm": 0.9507849018740755,
+        "baseline_predicted_cm": 0.33209115731102257,
+        "residual_cm": -0.4665880400967497
+      },
+      {
+        "name": "I0145",
+        "latitude": 37.780416666666575,
+        "longitude": 26.870416666666625,
+        "observed_cm": -0.26343050599098206,
+        "predicted_cm": 0.4851277828324463,
+        "baseline_predicted_cm": 0.22491379584463145,
+        "residual_cm": 0.7485582888234283
+      },
+      {
+        "name": "I0146",
+        "latitude": 37.780416666666575,
+        "longitude": 26.890416666666624,
+        "observed_cm": -1.1526081562042236,
+        "predicted_cm": 0.10440419907284992,
+        "baseline_predicted_cm": 0.1995798318783547,
+        "residual_cm": 1.2570123552770736
+      },
+      {
+        "name": "I0147",
+        "latitude": 37.780416666666575,
+        "longitude": 26.970416666666626,
+        "observed_cm": -0.9131162762641907,
+        "predicted_cm": -0.7079700539368834,
+        "baseline_predicted_cm": 0.5734658016622942,
+        "residual_cm": 0.20514622232730728
+      },
+      {
+        "name": "I0148",
+        "latitude": 37.780416666666575,
+        "longitude": 26.990416666666626,
+        "observed_cm": -0.7875000238418579,
+        "predicted_cm": -0.7902120635087213,
+        "baseline_predicted_cm": 0.687532648358669,
+        "residual_cm": -0.0027120396668633973
+      },
+      {
+        "name": "I0149",
+        "latitude": 37.80041666666657,
+        "longitude": 26.710416666666628,
+        "observed_cm": 9.09457778930664,
+        "predicted_cm": 5.388358738726261,
+        "baseline_predicted_cm": 2.8433259851291695,
+        "residual_cm": -3.70621905058038
+      },
+      {
+        "name": "I0150",
+        "latitude": 37.80041666666657,
+        "longitude": 26.730416666666628,
+        "observed_cm": 7.3275370597839355,
+        "predicted_cm": 4.856955932078178,
+        "baseline_predicted_cm": 2.3667943562734504,
+        "residual_cm": -2.470581127705757
+      },
+      {
+        "name": "I0151",
+        "latitude": 37.80041666666657,
+        "longitude": 26.750416666666627,
+        "observed_cm": 7.963079452514648,
+        "predicted_cm": 4.183017150160225,
+        "baseline_predicted_cm": 1.8476079982478173,
+        "residual_cm": -3.7800623023544233
+      },
+      {
+        "name": "I0152",
+        "latitude": 37.80041666666657,
+        "longitude": 26.770416666666627,
+        "observed_cm": 5.140689849853516,
+        "predicted_cm": 3.4158787697586845,
+        "baseline_predicted_cm": 1.3273412733452745,
+        "residual_cm": -1.724811080094831
+      },
+      {
+        "name": "I0153",
+        "latitude": 37.80041666666657,
+        "longitude": 26.790416666666626,
+        "observed_cm": 2.677338123321533,
+        "predicted_cm": 2.6136035245097418,
+        "baseline_predicted_cm": 0.8487105989134103,
+        "residual_cm": -0.06373459881179144
+      },
+      {
+        "name": "I0154",
+        "latitude": 37.80041666666657,
+        "longitude": 26.810416666666626,
+        "observed_cm": -1.0939414501190186,
+        "predicted_cm": 1.8339354381231088,
+        "baseline_predicted_cm": 0.4491209042059706,
+        "residual_cm": 2.9278768882421273
+      },
+      {
+        "name": "I0155",
+        "latitude": 37.80041666666657,
+        "longitude": 26.830416666666626,
+        "observed_cm": -4.76900577545166,
+        "predicted_cm": 1.1259167229406608,
+        "baseline_predicted_cm": 0.15543961565583686,
+        "residual_cm": 5.8949224983923205
+      },
+      {
+        "name": "I0156",
+        "latitude": 37.80041666666657,
+        "longitude": 26.850416666666625,
+        "observed_cm": -5.491550445556641,
+        "predicted_cm": 0.5232911373043638,
+        "baseline_predicted_cm": -0.019393302778067445,
+        "residual_cm": 6.0148415828610045
+      },
+      {
+        "name": "I0157",
+        "latitude": 38.00041666666656,
+        "longitude": 27.130416666666623,
+        "observed_cm": -1.182737946510315,
+        "predicted_cm": -0.8136750932839085,
+        "baseline_predicted_cm": -11.4576588135339,
+        "residual_cm": 0.3690628532264064
+      },
+      {
+        "name": "I0158",
+        "latitude": 38.00041666666656,
+        "longitude": 27.150416666666622,
+        "observed_cm": -1.4999350309371948,
+        "predicted_cm": -0.6845093986839581,
+        "baseline_predicted_cm": -10.108084026086757,
+        "residual_cm": 0.8154256322532367
+      },
+      {
+        "name": "I0159",
+        "latitude": 38.00041666666656,
+        "longitude": 27.170416666666622,
+        "observed_cm": -0.7870429754257202,
+        "predicted_cm": -0.8310943994515734,
+        "baseline_predicted_cm": -8.033839294119886,
+        "residual_cm": -0.04405142402585316
+      },
+      {
+        "name": "I0160",
+        "latitude": 38.00041666666656,
+        "longitude": 27.19041666666662,
+        "observed_cm": -0.891787588596344,
+        "predicted_cm": -0.8322036316092714,
+        "baseline_predicted_cm": -5.513714904426427,
+        "residual_cm": 0.05958395698707264
+      },
+      {
+        "name": "I0161",
+        "latitude": 38.02041666666656,
+        "longitude": 27.090416666666624,
+        "observed_cm": -1.2629759311676025,
+        "predicted_cm": -2.308812289019226,
+        "baseline_predicted_cm": -9.43463731178937,
+        "residual_cm": -1.0458363578516234
+      },
+      {
+        "name": "I0162",
+        "latitude": 38.02041666666656,
+        "longitude": 27.110416666666623,
+        "observed_cm": -0.9062820672988892,
+        "predicted_cm": -1.6970384558739093,
+        "baseline_predicted_cm": -9.94608262410459,
+        "residual_cm": -0.7907563885750202
+      },
+      {
+        "name": "I0163",
+        "latitude": 38.02041666666656,
+        "longitude": 27.130416666666623,
+        "observed_cm": -0.7023952603340149,
+        "predicted_cm": -1.6017003163053731,
+        "baseline_predicted_cm": -9.573416916445296,
+        "residual_cm": -0.8993050559713582
+      },
+      {
+        "name": "I0164",
+        "latitude": 38.02041666666656,
+        "longitude": 27.150416666666622,
+        "observed_cm": -1.3729078769683838,
+        "predicted_cm": -1.8660124323113498,
+        "baseline_predicted_cm": -8.327280485616296,
+        "residual_cm": -0.49310455534296604
+      },
+      {
+        "name": "I0165",
+        "latitude": 38.02041666666656,
+        "longitude": 27.170416666666622,
+        "observed_cm": -1.5699111223220825,
+        "predicted_cm": -2.236922380322774,
+        "baseline_predicted_cm": -6.486201796383284,
+        "residual_cm": -0.6670112580006915
+      },
+      {
+        "name": "I0166",
+        "latitude": 38.02041666666656,
+        "longitude": 27.19041666666662,
+        "observed_cm": -1.9476282596588135,
+        "predicted_cm": -2.1236002328305457,
+        "baseline_predicted_cm": -4.360684151788614,
+        "residual_cm": -0.1759719731717322
+      },
+      {
+        "name": "I0167",
+        "latitude": 38.04041666666656,
+        "longitude": 26.870416666666625,
+        "observed_cm": -5.769075393676758,
+        "predicted_cm": -10.517025883340926,
+        "baseline_predicted_cm": -23.334336484642343,
+        "residual_cm": -4.747950489664168
+      },
+      {
+        "name": "I0168",
+        "latitude": 38.04041666666656,
+        "longitude": 27.070416666666624,
+        "observed_cm": -2.254303455352783,
+        "predicted_cm": -2.4343302560441007,
+        "baseline_predicted_cm": -4.793632593493472,
+        "residual_cm": -0.1800268006913175
+      },
+      {
+        "name": "I0169",
+        "latitude": 38.04041666666656,
+        "longitude": 27.090416666666624,
+        "observed_cm": -1.7623655796051025,
+        "predicted_cm": -1.6926039291410788,
+        "baseline_predicted_cm": -5.386722971621219,
+        "residual_cm": 0.06976165046402372
+      },
+      {
+        "name": "I0170",
+        "latitude": 38.04041666666656,
+        "longitude": 27.110416666666623,
+        "observed_cm": -1.7213557958602905,
+        "predicted_cm": -1.7765218758788581,
+        "baseline_predicted_cm": -5.7558252593922115,
+        "residual_cm": -0.0551660800185676
+      },
+      {
+        "name": "I0171",
+        "latitude": 38.04041666666656,
+        "longitude": 27.130416666666623,
+        "observed_cm": -3.092184066772461,
+        "predicted_cm": -1.8956543033085622,
+        "baseline_predicted_cm": -5.408302056267467,
+        "residual_cm": 1.1965297634638987
+      },
+      {
+        "name": "I0172",
+        "latitude": 38.04041666666656,
+        "longitude": 27.150416666666622,
+        "observed_cm": -2.4071104526519775,
+        "predicted_cm": -2.0637387619477825,
+        "baseline_predicted_cm": -4.476975666017042,
+        "residual_cm": 0.34337169070419504
+      },
+      {
+        "name": "I0173",
+        "latitude": 38.04041666666656,
+        "longitude": 27.170416666666622,
+        "observed_cm": -2.758728265762329,
+        "predicted_cm": -2.211736068149852,
+        "baseline_predicted_cm": -3.2861345706421408,
+        "residual_cm": 0.546992197612477
+      },
+      {
+        "name": "I0174",
+        "latitude": 38.04041666666656,
+        "longitude": 27.19041666666662,
+        "observed_cm": -2.3415024280548096,
+        "predicted_cm": -1.9539928256631232,
+        "baseline_predicted_cm": -2.072248878399598,
+        "residual_cm": 0.3875096023916864
+      },
+      {
+        "name": "I0175",
+        "latitude": 38.06041666666656,
+        "longitude": 26.870416666666625,
+        "observed_cm": -5.809196949005127,
+        "predicted_cm": -5.626681368440771,
+        "baseline_predicted_cm": -11.832887087335628,
+        "residual_cm": 0.18251558056435613
+      },
+      {
+        "name": "I0176",
+        "latitude": 38.06041666666656,
+        "longitude": 26.890416666666624,
+        "observed_cm": -5.373608112335205,
+        "predicted_cm": -5.16658134298566,
+        "baseline_predicted_cm": -6.324682314929865,
+        "residual_cm": 0.2070267693495449
+      },
+      {
+        "name": "I0177",
+        "latitude": 38.06041666666656,
+        "longitude": 27.010416666666625,
+        "observed_cm": -3.989973306655884,
+        "predicted_cm": -4.881066691869304,
+        "baseline_predicted_cm": -0.41556133826975583,
+        "residual_cm": -0.89109338521342
+      },
+      {
+        "name": "I0178",
+        "latitude": 38.06041666666656,
+        "longitude": 27.030416666666625,
+        "observed_cm": -3.844022035598755,
+        "predicted_cm": -3.747720973128183,
+        "baseline_predicted_cm": -0.8500680963961896,
+        "residual_cm": 0.0963010624705718
+      },
+      {
+        "name": "I0179",
+        "latitude": 38.06041666666656,
+        "longitude": 27.050416666666624,
+        "observed_cm": -2.4534354209899902,
+        "predicted_cm": -2.613694679619505,
+        "baseline_predicted_cm": -1.2255906236333103,
+        "residual_cm": -0.16025925862951462
+      },
+      {
+        "name": "I0180",
+        "latitude": 38.06041666666656,
+        "longitude": 27.070416666666624,
+        "observed_cm": -3.415616035461426,
+        "predicted_cm": -1.9250169343070809,
+        "baseline_predicted_cm": -1.4615487796974356,
+        "residual_cm": 1.490599101154345
+      },
+      {
+        "name": "I0181",
+        "latitude": 38.06041666666656,
+        "longitude": 27.090416666666624,
+        "observed_cm": -3.5249528884887695,
+        "predicted_cm": -1.6717685584807893,
+        "baseline_predicted_cm": -1.5581682779375252,
+        "residual_cm": 1.8531843300079802
+      },
+      {
+        "name": "I0182",
+        "latitude": 38.06041666666656,
+        "longitude": 27.110416666666623,
+        "observed_cm": -2.6843042373657227,
+        "predicted_cm": -1.577980830812308,
+        "baseline_predicted_cm": -1.521134315153716,
+        "residual_cm": 1.1063234065534147
+      },
+      {
+        "name": "I0183",
+        "latitude": 38.06041666666656,
+        "longitude": 27.130416666666623,
+        "observed_cm": -3.288520574569702,
+        "predicted_cm": -1.516261369777781,
+        "baseline_predicted_cm": -1.3318522383198637,
+        "residual_cm": 1.7722592047919212
+      },
+      {
+        "name": "I0184",
+        "latitude": 38.06041666666656,
+        "longitude": 27.150416666666622,
+        "observed_cm": -2.7930028438568115,
+        "predicted_cm": -1.469736310743086,
+        "baseline_predicted_cm": -1.0504346627324235,
+        "residual_cm": 1.3232665331137254
+      },
+      {
+        "name": "I0185",
+        "latitude": 38.06041666666656,
+        "longitude": 27.170416666666622,
+        "observed_cm": -2.9559988975524902,
+        "predicted_cm": -1.4214364042270635,
+        "baseline_predicted_cm": -0.7476768187693399,
+        "residual_cm": 1.5345624933254267
+      },
+      {
+        "name": "I0186",
+        "latitude": 38.06041666666656,
+        "longitude": 27.19041666666662,
+        "observed_cm": -2.517700672149658,
+        "predicted_cm": -1.3600449186534678,
+        "baseline_predicted_cm": -0.47043837838271485,
+        "residual_cm": 1.1576557534961904
+      },
+      {
+        "name": "I0187",
+        "latitude": 38.08041666666656,
+        "longitude": 26.850416666666625,
+        "observed_cm": -4.827413082122803,
+        "predicted_cm": -5.766049854047763,
+        "baseline_predicted_cm": -3.1083778380117226,
+        "residual_cm": -0.9386367719249602
+      },
+      {
+        "name": "I0188",
+        "latitude": 38.08041666666656,
+        "longitude": 26.870416666666625,
+        "observed_cm": -5.814695358276367,
+        "predicted_cm": -4.9556968280158245,
+        "baseline_predicted_cm": -2.1750674837717368,
+        "residual_cm": 0.8589985302605427
+      },
+      {
+        "name": "I0189",
+        "latitude": 38.08041666666656,
+        "longitude": 26.890416666666624,
+        "observed_cm": -5.199475288391113,
+        "predicted_cm": -4.434297979111793,
+        "baseline_predicted_cm": -1.4890895342267652,
+        "residual_cm": 0.7651773092793199
+      },
+      {
+        "name": "I0190",
+        "latitude": 38.08041666666656,
+        "longitude": 26.910416666666627,
+        "observed_cm": -4.581220626831055,
+        "predicted_cm": -4.062442583744837,
+        "baseline_predicted_cm": -1.0331233451853559,
+        "residual_cm": 0.5187780430862174
+      },
+      {
+        "name": "I0191",
+        "latitude": 38.08041666666656,
+        "longitude": 26.930416666666627,
+        "observed_cm": -4.543760299682617,
+        "predicted_cm": -3.750899995036951,
+        "baseline_predicted_cm": -0.7452904090557757,
+        "residual_cm": 0.7928603046456661
+      },
+      {
+        "name": "I0192",
+        "latitude": 38.08041666666656,
+        "longitude": 26.950416666666626,
+        "observed_cm": -4.377750396728516,
+        "predicted_cm": -3.4594280691415635,
+        "baseline_predicted_cm": -0.584151271591601,
+        "residual_cm": 0.9183223275869521
+      },
+      {
+        "name": "I0193",
+        "latitude": 38.08041666666656,
+        "longitude": 26.970416666666626,
+        "observed_cm": -3.992189407348633,
+        "predicted_cm": -3.2048497507466145,
+        "baseline_predicted_cm": -0.4916361249445485,
+        "residual_cm": 0.7873396566020183
+      },
+      {
+        "name": "I0194",
+        "latitude": 38.08041666666656,
+        "longitude": 26.990416666666626,
+        "observed_cm": -3.3349192142486572,
+        "predicted_cm": -2.9888621681447374,
+        "baseline_predicted_cm": -0.43590816045944775,
+        "residual_cm": 0.34605704610391985
+      },
+      {
+        "name": "I0195",
+        "latitude": 38.08041666666656,
+        "longitude": 27.010416666666625,
+        "observed_cm": -3.3433048725128174,
+        "predicted_cm": -2.802618729888163,
+        "baseline_predicted_cm": -0.40766925145100663,
+        "residual_cm": 0.5406861426246543
+      },
+      {
+        "name": "I0196",
+        "latitude": 38.08041666666656,
+        "longitude": 27.030416666666625,
+        "observed_cm": -3.8282926082611084,
+        "predicted_cm": -2.656742182876226,
+        "baseline_predicted_cm": -0.3932422355014567,
+        "residual_cm": 1.1715504253848823
+      },
+      {
+        "name": "I0197",
+        "latitude": 38.08041666666656,
+        "longitude": 27.050416666666624,
+        "observed_cm": -3.7416064739227295,
+        "predicted_cm": -2.5470729907206957,
+        "baseline_predicted_cm": -0.3819637003691822,
+        "residual_cm": 1.1945334832020338
+      },
+      {
+        "name": "I0198",
+        "latitude": 38.08041666666656,
+        "longitude": 27.070416666666624,
+        "observed_cm": -3.8153820037841797,
+        "predicted_cm": -2.4262334551075626,
+        "baseline_predicted_cm": -0.3713016437489669,
+        "residual_cm": 1.389148548676617
+      },
+      {
+        "name": "I0199",
+        "latitude": 38.08041666666656,
+        "longitude": 27.090416666666624,
+        "observed_cm": -3.5083038806915283,
+        "predicted_cm": -2.277879399965303,
+        "baseline_predicted_cm": -0.3591591599537335,
+        "residual_cm": 1.2304244807262252
+      },
+      {
+        "name": "I0200",
+        "latitude": 38.08041666666656,
+        "longitude": 27.110416666666623,
+        "observed_cm": -3.28448486328125,
+        "predicted_cm": -2.13393209668419,
+        "baseline_predicted_cm": -0.3500023735710811,
+        "residual_cm": 1.1505527665970599
+      },
+      {
+        "name": "I0201",
+        "latitude": 38.08041666666656,
+        "longitude": 27.130416666666623,
+        "observed_cm": -2.889676570892334,
+        "predicted_cm": -2.019383867779908,
+        "baseline_predicted_cm": -0.35550812849394847,
+        "residual_cm": 0.8702927031124261
+      },
+      {
+        "name": "I0202",
+        "latitude": 38.08041666666656,
+        "longitude": 27.150416666666622,
+        "observed_cm": -3.2257604598999023,
+        "predicted_cm": -1.9363626325031806,
+        "baseline_predicted_cm": -0.37636565008152256,
+        "residual_cm": 1.2893978273967217
+      },
+      {
+        "name": "I0203",
+        "latitude": 38.08041666666656,
+        "longitude": 27.170416666666622,
+        "observed_cm": -3.230630874633789,
+        "predicted_cm": -1.8846917419892144,
+        "baseline_predicted_cm": -0.4043028281119235,
+        "residual_cm": 1.3459391326445747
+      },
+      {
+        "name": "I0204",
+        "latitude": 38.08041666666656,
+        "longitude": 27.19041666666662,
+        "observed_cm": -3.104086399078369,
+        "predicted_cm": -1.8653260208743003,
+        "baseline_predicted_cm": -0.43240394450794406,
+        "residual_cm": 1.2387603782040688
+      },
+      {
+        "name": "I0205",
+        "latitude": 38.100416666666554,
+        "longitude": 26.870416666666625,
+        "observed_cm": -5.672011375427246,
+        "predicted_cm": -5.3210290183156586,
+        "baseline_predicted_cm": -2.2434135359218406,
+        "residual_cm": 0.35098235711158754
+      },
+      {
+        "name": "I0206",
+        "latitude": 38.100416666666554,
+        "longitude": 26.890416666666624,
+        "observed_cm": -5.541276931762695,
+        "predicted_cm": -4.7275869080061845,
+        "baseline_predicted_cm": -2.237157117542518,
+        "residual_cm": 0.8136900237565108
+      },
+      {
+        "name": "I0207",
+        "latitude": 38.100416666666554,
+        "longitude": 26.910416666666627,
+        "observed_cm": -4.502026557922363,
+        "predicted_cm": -4.163650868745679,
+        "baseline_predicted_cm": -2.1262992994243692,
+        "residual_cm": 0.3383756891766847
+      },
+      {
+        "name": "I0208",
+        "latitude": 38.100416666666554,
+        "longitude": 26.930416666666627,
+        "observed_cm": -5.183603763580322,
+        "predicted_cm": -3.691459985604139,
+        "baseline_predicted_cm": -1.9339884175592172,
+        "residual_cm": 1.4921437779761835
+      },
+      {
+        "name": "I0209",
+        "latitude": 38.100416666666554,
+        "longitude": 26.950416666666626,
+        "observed_cm": -4.307853698730469,
+        "predicted_cm": -3.354466841524788,
+        "baseline_predicted_cm": -1.6873254449976753,
+        "residual_cm": 0.9533868572056807
+      },
+      {
+        "name": "I0210",
+        "latitude": 38.100416666666554,
+        "longitude": 26.970416666666626,
+        "observed_cm": -4.065417766571045,
+        "predicted_cm": -3.165211687927515,
+        "baseline_predicted_cm": -1.4013937369358773,
+        "residual_cm": 0.9002060786435298
+      },
+      {
+        "name": "I0211",
+        "latitude": 38.100416666666554,
+        "longitude": 26.990416666666626,
+        "observed_cm": -4.491351127624512,
+        "predicted_cm": -3.087034593619944,
+        "baseline_predicted_cm": -1.1105669268111287,
+        "residual_cm": 1.4043165340045678
+      },
+      {
+        "name": "I0212",
+        "latitude": 38.100416666666554,
+        "longitude": 27.010416666666625,
+        "observed_cm": -3.4995574951171875,
+        "predicted_cm": -3.0717084464721736,
+        "baseline_predicted_cm": -0.8485556395084183,
+        "residual_cm": 0.42784904864501394
+      },
+      {
+        "name": "I0213",
+        "latitude": 38.100416666666554,
+        "longitude": 27.030416666666625,
+        "observed_cm": -3.69045090675354,
+        "predicted_cm": -3.0803220175639003,
+        "baseline_predicted_cm": -0.6321576596576592,
+        "residual_cm": 0.6101288891896397
+      },
+      {
+        "name": "I0214",
+        "latitude": 38.100416666666554,
+        "longitude": 27.050416666666624,
+        "observed_cm": -4.167628288269043,
+        "predicted_cm": -3.0719216244463565,
+        "baseline_predicted_cm": -0.4688763172718232,
+        "residual_cm": 1.0957066638226864
+      },
+      {
+        "name": "I0215",
+        "latitude": 38.100416666666554,
+        "longitude": 27.070416666666624,
+        "observed_cm": -4.249419689178467,
+        "predicted_cm": -3.0115735984842793,
+        "baseline_predicted_cm": -0.3621610202306619,
+        "residual_cm": 1.2378460906941875
+      },
+      {
+        "name": "I0216",
+        "latitude": 38.100416666666554,
+        "longitude": 27.090416666666624,
+        "observed_cm": -3.8139634132385254,
+        "predicted_cm": -2.9000271428003184,
+        "baseline_predicted_cm": -0.31161446775022816,
+        "residual_cm": 0.913936270438207
+      },
+      {
+        "name": "I0217",
+        "latitude": 38.100416666666554,
+        "longitude": 27.110416666666623,
+        "observed_cm": -3.940563201904297,
+        "predicted_cm": -2.767226528567459,
+        "baseline_predicted_cm": -0.314600373060695,
+        "residual_cm": 1.1733366733368378
+      },
+      {
+        "name": "I0218",
+        "latitude": 38.100416666666554,
+        "longitude": 27.130416666666623,
+        "observed_cm": -3.6130950450897217,
+        "predicted_cm": -2.641195007034182,
+        "baseline_predicted_cm": -0.36436578730223257,
+        "residual_cm": 0.9719000380555398
+      },
+      {
+        "name": "I0219",
+        "latitude": 38.100416666666554,
+        "longitude": 27.150416666666622,
+        "observed_cm": -3.7487168312072754,
+        "predicted_cm": -2.535917304796998,
+        "baseline_predicted_cm": -0.4459587766367715,
+        "residual_cm": 1.2127995264102776
+      },
+      {
+        "name": "I0220",
+        "latitude": 38.100416666666554,
+        "longitude": 27.170416666666622,
+        "observed_cm": -3.4072957038879395,
+        "predicted_cm": -2.4558714227739484,
+        "baseline_predicted_cm": -0.5392571274756974,
+        "residual_cm": 0.951424281113991
+      },
+      {
+        "name": "I0221",
+        "latitude": 38.100416666666554,
+        "longitude": 27.19041666666662,
+        "observed_cm": -3.1292409896850586,
+        "predicted_cm": -2.3977061035556595,
+        "baseline_predicted_cm": -0.6247243147911754,
+        "residual_cm": 0.7315348861293991
+      }
+    ]
+  }
+}
