@@ -32,8 +32,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "1996-01",
       "url": "https://doi.org/10.1144/gsl.sp.1996.106.01.04",
       "summary": {
-        "en": "Abstract read. Mapping in the northern Molucca Sea shows NW–SE left-lateral strike-slip faults, including a major crustal discontinuity east of the central ridge.",
-        "zh": "已读摘要。马鲁古海北部的测绘显示北西—南东向左旋走滑断层，包括中央海岭以东的一条主要地壳不连续带。"
+        "en": "Original pp. 29–46: bathymetry, seismic reflection and gravity map a complex northern Molucca collision zone, including inferred NW–SE left-lateral faults north of 6°N. This regional mapping does not identify the 2023 rupture.",
+        "zh": "原刊第 29–46 页：海底地形、地震反射及重力资料揭示复杂的马鲁古海北部碰撞区，包括北纬 6° 以北推断的北西—南东向左旋断层；区域测绘不能识别 2023 年发震断层。"
       }
     },
     {
@@ -88,8 +88,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "破裂的是北西—南东向还是北东—南西向走滑断层？"
       },
       "background": {
-        "en": "Recent large earthquakes here were reverse events [[heidarzadeh2021]], but NW–SE left-lateral faults are mapped in the northern Molucca Sea [[rangin1996]].",
-        "zh": "该区近年的大地震为逆断层事件 [[heidarzadeh2021]]，但马鲁古海北部填绘有北西—南东向左旋断层 [[rangin1996]]。"
+        "en": "The earlier 2014 and 2019 regional earthquakes were modeled as reverse events [[heidarzadeh2021]]. Farther north, mapping infers NW–SE left-lateral faults in the northern Molucca Sea [[rangin1996]].",
+        "zh": "该区此前 2014 和 2019 年地震被建模为逆断层事件 [[heidarzadeh2021]]。在更北侧，马鲁古海北部测绘推断存在北西—南东向左旋断层 [[rangin1996]]。"
       },
       "finding": {
         "en": "Our mechanism is mainly strike-slip. The model uses the NE–SW plane (36°/60°, right-lateral); the NW–SE plane (128°/87°, left-lateral) fits only 0.9 % worse, below the noise of 1.4 %. Our planes differ from the USGS moment tensor by 24°. No back-projection frame is usable.",

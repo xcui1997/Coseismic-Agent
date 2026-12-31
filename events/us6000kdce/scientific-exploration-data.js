@@ -19,8 +19,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2015-09",
       "url": "https://doi.org/10.1002/2015gc005717",
       "summary": {
-        "en": "Abstract read. Marine geophysics at the southern New Hebrides arc: the 90° bend is due to trench retreat, and convergence stays normal to the trench. Loyalty Ridge collision probably started the deformation.",
-        "zh": "已读摘要。新赫布里底弧南段的海洋地球物理：90° 弯转源于海沟后退，汇聚方向始终垂直海沟。洛亚蒂海岭碰撞可能引发了变形。"
+        "en": "Original sections 1–4 and conclusions: marine geophysics and regional kinematics support a model of trench retreat and upper-plate extension. Linking Loyalty Ridge collision to the ~1.78 Ma spreading age is a proposed reconstruction, not an event-specific measurement.",
+        "zh": "原文第 1–4 节及结论：海洋地球物理与区域运动学支持海沟后退和上盘拉张模型；将洛亚尔蒂海岭碰撞与约 1.78 Ma 扩张年龄联系是提出的重建，并非本事件的测量。"
       }
     },
     {

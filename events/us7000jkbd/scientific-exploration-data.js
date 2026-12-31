@@ -19,8 +19,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2003-03",
       "url": "https://doi.org/10.1029/2001gc000252",
       "summary": {
-        "en": "Abstract read. PB2002 is a global digital model of plate boundaries with 52 plates, including the Kermadec and Pacific plates.",
-        "zh": "已读摘要。PB2002 是全球数字板块边界模型，共 52 个板块，包括克马德克板块与太平洋板块。"
+        "en": "Original methods and digital-model description: PB2002 maps 52 plates and boundary segments using compiled geology, bathymetry, seismicity and kinematics. It provides regional geometric context, not a measurement of this event’s rupture plane.",
+        "zh": "原文方法与数字模型说明：PB2002 汇编地质、海底地形、地震活动及运动学资料，绘制 52 个板块及边界；它提供区域几何背景，并非本次破裂面的测量。"
       }
     },
     {
