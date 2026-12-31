@@ -58,8 +58,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2026-06-01",
       "url": "https://doi.org/10.1515/jag-2026-0021",
       "summary": {
-        "en": "Abstract read. Moment 6.1 × 10¹⁹ N m (Mw about 7.12) from static offsets.",
-        "zh": "已读摘要。由静态位移得到地震矩 6.1 × 10¹⁹ N m（Mw 约 7.12）。"
+        "en": "Publisher abstract: BIG 1 Hz GNSS is used for PGD magnitude estimates; daily static offsets feed an elastic slip inversion with Mw ~7.12. Full article and station-level offsets were not accessible.",
+        "zh": "出版方摘要：BIG 1 Hz GNSS 用于 PGD 震级估计，日解静态位移用于弹性滑动反演，Mw 约 7.12；正文及逐站位移未取得。"
       }
     },
     {
@@ -136,8 +136,8 @@ window.SCIENTIFIC_EXPLORATION = {
             "zh": "静态 GNSS 位移可反演滑动分布，Mw 约 7.12。"
           },
           "learning": {
-            "en": "GNSS on the islands could locate the slip edge, which our far-field data cannot.",
-            "zh": "岛上 GNSS 可能定位滑动边缘，而远场资料做不到。"
+            "en": "Assess station geometry, reference frame and uncertainties before testing whether island GNSS constrains the slip edge.",
+            "zh": "检验岛上 GNSS 对滑动边界的约束前，需评估台站几何、参考框架与不确定度。"
           }
         }
       ]

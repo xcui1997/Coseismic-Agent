@@ -84,8 +84,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2022-11-03",
       "url": "https://doi.org/10.1093/gji/ggac433",
       "summary": {
-        "en": "Abstract read. Near-field finite-fault inversion gives rupture over about 35 km along strike and 85 km along dip, peak slip about 1.03 m, and southwestward, up-dip directivity.",
-        "zh": "已读摘要。近场有限断层反演给出沿走向约 35 km、沿倾向约 85 km 的破裂，最大滑动约 1.03 m，方向性指向西南与上倾方向。"
+        "en": "Full text: 2021 near-field 0.02–0.2 Hz slip model gives effective extent ~35 km along strike and ~85 km along dip, peak ~1.03 m; 0.5–2 Hz MUSIC BP uses 10 s windows.",
+        "zh": "全文：2021 年近场 0.02–0.2 Hz 滑动模型给出有效范围沿走向约 35 km、沿倾向约 85 km，峰值约 1.03 m；0.5–2 Hz MUSIC BP 使用 10 秒窗。"
       }
     },
     {
@@ -97,8 +97,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2023-05-15",
       "url": "https://doi.org/10.1186/s40623-023-01838-z",
       "summary": {
-        "en": "Abstract read. Joint inversion for the 2021 event: rupture began on a west-northwest dipping fault and then broke an east-southeast dipping fault, moving southwest and up-dip.",
-        "zh": "已读摘要。2021 年事件的联合反演：破裂始于向西北西倾的断层，随后破裂向东南东倾的断层，向西南与上倾方向传播。"
+        "en": "Full text: 2021 joint strong-motion, teleseismic and GNSS inversion uses WNW- and ESE-dipping faults; the largest ESE slip is 4.4 m and the 2022 rupture is modelled separately.",
+        "zh": "全文：2021 年强震动、远震与 GNSS 联合反演使用西北西倾和东南东倾两条断层；东南东倾断层最大滑动 4.4 m，2022 年破裂单独建模。"
       }
     },
     {
@@ -170,8 +170,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "2011 年宫城近海板内地震可由一条与板片表面夹角约 60° 的外隆起区旧断层重新活动解释 [[ohta2011]] [[nakajima2011]]。"
       },
       "finding": {
-        "en": "Our two single-plane models fit equally well: the three-seed means differ by 0.05 %, against 4.5 % noise. This is what two planes in sequence could produce, but it is also what weak plane resolution produces.",
-        "zh": "我们的两个单面模型拟合相同：三个种子的平均值只差 0.05%，噪声为 4.5%。先后使用两个面会造成这种结果，断层面分辨力弱也会。"
+        "en": "The two single-plane models have a 0.05% difference between three-seed mean objectives, against 4.5% seed variation. These fits do not resolve the fault geometry.",
+        "zh": "两个单面模型的三种子平均目标函数差 0.05%，种子变化为 4.5%；这些拟合不能分辨断层几何。"
       },
       "approach": {
         "en": "Compare both single-plane models using repeat seeds, matched waveforms and suitable near-field observations. Assess more complex geometries only where the data can identify them.",
@@ -198,8 +198,8 @@ window.SCIENTIFIC_EXPLORATION = {
         {
           "sourceId": "kobayashi2023",
           "finding": {
-            "en": "Rupture began on a west-northwest dipping fault and then broke an east-southeast dipping one.",
-            "zh": "破裂始于向西北西倾的断层，随后破裂向东南东倾的断层。"
+            "en": "For the 2021 event, the authors model rupture from a WNW-dipping fault to an ESE-dipping fault; joint inversion gives a 4.4 m peak on the ESE fault.",
+            "zh": "对 2021 年事件，作者建模从西北西倾断层转至东南东倾断层的破裂；联合反演给出后者峰滑 4.4 m。"
           },
           "learning": {
             "en": "The order and dips give a direct two-plane model to test with our records.",
@@ -254,19 +254,19 @@ window.SCIENTIFIC_EXPLORATION = {
             "zh": "长约 56 km、持续约 30 秒的双侧破裂，大于台阵分辨核。"
           },
           "learning": {
-            "en": "An aftershock gives the smearing of the array directly.",
-            "zh": "余震可直接给出台阵的拖尾程度。"
+            "en": "An aftershock provides an empirical check of array smearing for that source–receiver geometry.",
+            "zh": "余震可为该震源—台阵几何提供台阵拖尾的经验检验。"
           }
         },
         {
           "sourceId": "zhang2022d",
           "finding": {
-            "en": "Images from different arrays can differ because of geometry and directivity.",
-            "zh": "不同台阵的图像会因几何与方向性而不同。"
+            "en": "Their low-frequency near-field inversion gives ~35 km along-strike and ~85 km down-dip effective rupture; multi-array MUSIC BP resolves higher-frequency radiation.",
+            "zh": "其低频近场反演给出沿走向约 35 km、沿倾向约 85 km 的有效破裂范围；多台阵 MUSIC BP 成像较高频辐射。"
           },
           "learning": {
-            "en": "Compare arrays one by one instead of averaging them.",
-            "zh": "应逐个比较台阵，而不是取平均。"
+            "en": "The effective spatial extent is not our FF L80; compare array geometry and depth-phase sensitivity before interpreting differences.",
+            "zh": "有效空间范围并非我们的 FF L80；解释差异前需比较台阵几何与深度震相敏感性。"
           }
         }
       ]
