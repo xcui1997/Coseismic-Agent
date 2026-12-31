@@ -118,8 +118,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "智利最南端的大陆边缘沿海沟变化 [[polonia2007]]，又靠近压扭性断裂带 [[klepeis1996]]，因此可能有多种断层同时活动。"
       },
       "finding": {
-        "en": "The selected FF uses one plane (313°/27°), so it cannot resolve a change of fault. The alternative plane is not resolved by the three-seed comparison. The W-phase point-source non-DC fraction is about 9%; the selected FF L80 is 66 km and reaches a model edge.",
-        "zh": "所选 FF 使用单一断层面（313°/27°），不能分辨断层转换；三种子比较未分辨另一节面。W-phase 点源非双力偶分量约 9%，所选 FF 的 L80 为 66 km，滑动接近模型边界。"
+        "en": "The selected FF uses one plane (313°/27°), so it cannot resolve a change of fault. The alternative plane is not resolved by the three-seed comparison. The W-phase point-source deviatoric 2|ε| is about 9%; the selected FF L80 is 66 km and reaches a model edge.",
+        "zh": "所选 FF 使用单一断层面（313°/27°），不能分辨断层转换；三种子比较未分辨另一节面。W-phase 点源偏张量 2|ε|约 9%，所选 FF 的 L80 为 66 km，滑动接近模型边界。"
       },
       "approach": {
         "en": "First check single-plane fits and depth sensitivity. Consider a two-fault inversion only if usable event-matched near-field observations and identifiability checks support it.",
