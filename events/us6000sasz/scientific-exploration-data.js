@@ -61,6 +61,19 @@ window.SCIENTIFIC_EXPLORATION = {
         "en": "Product data read: Mww 7.1, 600.5 km. Comparison only.",
         "zh": "已读产品数据：Mww 7.1, 600.5 km。仅作对照。"
       }
+    },
+    {
+      "id": "gou2026",
+      "phase": "post",
+      "title": "Unraveling the Proto-South China Sea plate in the mantle: New insights from seismic tomography",
+      "authors": "T. Gou et al.",
+      "journal": "Gondwana Research, 156, 293–309",
+      "date": "2026-08",
+      "url": "https://doi.org/10.1016/j.gr.2026.03.011",
+      "summary": {
+        "en": "Later regional P-wave tomography from 1990–2019 travel times; the 2026 earthquake was not part of the input.",
+        "zh": "较晚的区域 P 波层析使用 1990–2019 年到时；2026 年地震不在输入资料中。"
+      }
     }
   ],
   "questions": [
@@ -99,7 +112,21 @@ window.SCIENTIFIC_EXPLORATION = {
         "hall2015"
       ],
       "postSources": [
-        "usgs_us6000sasz"
+        "usgs_us6000sasz",
+        "gou2026"
+      ],
+      "researchHighlights": [
+        {
+          "sourceId": "gou2026",
+          "finding": {
+            "en": "The later model proposes a northern Borneo high-velocity body at ~600–650 km, using earlier observations.",
+            "zh": "较晚模型利用更早的观测提出北婆罗洲下方约 600–650 km 处存在高速体。"
+          },
+          "learning": {
+            "en": "Locate the event and its depth uncertainty in several tomography models before interpreting slab membership.",
+            "zh": "在多个层析模型中放入本次事件及其深度不确定性，再解释其与板片的关系。"
+          }
+        }
       ]
     },
     {
@@ -109,16 +136,16 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "深震破裂过程"
       },
       "title": {
-        "en": "Can the clean back-projection bound the size of this deep source?",
-        "zh": "较干净的反投影能否限定这次深震的尺度？"
+        "en": "Can back-projection bound the size of this deep source?",
+        "zh": "反投影能否限定这次深震的尺度？"
       },
       "background": {
         "en": "Slow rupture was reported for deep earthquakes outside 530–610 km depth [[suzuki2011]]. A small source hides its speed.",
         "zh": "530–610 km 以外的深震被报道为慢破裂 [[suzuki2011]]。震源过小则无法看出速度。"
       },
       "finding": {
-        "en": "All 13 Australian frames before pP pass and lie within 25 km of the slip (median 2.5 km). L80 is 29 km and the selected FF model has Tmain 13.5 s and t95 22.6 s. A 2 km/s cap fits 11.0 % worse (noise 5.5 %); faster caps fit equally well.",
-        "zh": "澳大利亚台阵 pP 之前的 13 帧全部通过，且都在滑动区 25 km 内（中位数 2.5 km）。L80 为 29 km，选定 FF 模型的 Tmain 为 13.5 秒、t95 为 22.6 秒。2 km/s 上限拟合差 11.0%（噪声 5.5%）；更高上限拟合相当。"
+        "en": "The saved AU array and FF model are displayed together. The selected FF has L80 29 km, Tmain 13.5 s and t95 22.6 s; a 2 km/s rupture-speed cap increases the total objective by 11.0% relative to the three-seed A-grid mean (seed noise 5.5%).",
+        "zh": "网页并列显示已保存的 AU 台阵与 FF 模型。所选 FF 的 L80 为 29 km、Tmain 为 13.5 秒、t95 为 22.6 秒；2 km/s 破裂速度上限的总目标函数相对三种子 A 网格均值增加 11.0%（种子噪声 5.5%）。"
       },
       "approach": {
         "en": "Back-project synthetic sources of known length and speed with the same stations and noise.",

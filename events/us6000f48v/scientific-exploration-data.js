@@ -61,6 +61,19 @@ window.SCIENTIFIC_EXPLORATION = {
         "en": "Product data read: Mww 7.1, 50.5 km; finite fault peak slip 0.76 m. Comparison only.",
         "zh": "已读产品数据：Mww 7.1, 50.5 km；有限断层最大滑动 0.76 m。仅作对照。"
       }
+    },
+    {
+      "id": "madlazim2024",
+      "phase": "post",
+      "title": "Implementing and evaluating an automatic centroid moment tensor procedure for the Indonesia region and surrounding areas",
+      "authors": "Madlazim et al.",
+      "journal": "Earth and Planetary Physics, 8, 609–620",
+      "date": "2024",
+      "url": "https://doi.org/10.26464/epp2024039",
+      "summary": {
+        "en": "Full article: event-specific regional CMT parameters are in Table 2; Table 3 compares the published CMT with GCMT.",
+        "zh": "全文：表 2 给出本事件区域 CMT 参数；表 3 比较作者的 CMT 与 GCMT。"
+      }
     }
   ],
   "questions": [
@@ -117,8 +130,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "棉兰老岛东部的断层包括重新利用的碰撞构造 [[quebral1996]]，因此不能预设断层走向。"
       },
       "finding": {
-        "en": "Our kept plane strikes 31° and dips 51°. The other plane has a mean misfit 0.4 % lower, within the 3.8 % noise. The USGS finite fault uses that other plane (strike 156°). The peak slip of about 0.8 m is similar in both studies.",
-        "zh": "我们保留的面走向 31°、倾角 51°；另一面的平均误差低 0.4%，在 3.8% 的噪声之内。USGS 有限断层采用另一面（走向 156°）。两者的最大滑动相近，约 0.8 m。"
+        "en": "Our retained plane strikes 31° and dips 51°. The other plane has a mean objective 0.4% lower, within the 3.8% seed noise; the two planes are not resolved by this test.",
+        "zh": "本分析保留的节面走向 31°、倾角 51°；另一面的平均目标函数低 0.4%，在 3.8% 的种子噪声内，因此该检验尚未分辨两个面。"
       },
       "approach": {
         "en": "Relocate aftershocks and test P and SH pulse widths for directivity along each strike.",
@@ -136,7 +149,21 @@ window.SCIENTIFIC_EXPLORATION = {
         "quebral1996"
       ],
       "postSources": [
-        "usgs_us6000f48v"
+        "usgs_us6000f48v",
+        "madlazim2024"
+      ],
+      "researchHighlights": [
+        {
+          "sourceId": "madlazim2024",
+          "finding": {
+            "en": "The published 2021 solution has one plane 179°/54°/71° and reports Mw 7.1.",
+            "zh": "发表的 2021 年解给出一个节面 179°/54°/71°、Mw 7.1。"
+          },
+          "learning": {
+            "en": "Compare independent mechanisms while keeping focal and centroid depths distinct.",
+            "zh": "比较独立机制，同时区分焦深与矩心深度。"
+          }
+        }
       ]
     }
   ],

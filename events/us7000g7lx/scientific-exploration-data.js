@@ -61,6 +61,19 @@ window.SCIENTIFIC_EXPLORATION = {
         "en": "Product data read: Mww 7.3, 170.5 km; finite fault peak slip 1.57 m. Comparison only.",
         "zh": "已读产品数据：Mww 7.3, 170.5 km；有限断层最大滑动 1.57 m。仅作对照。"
       }
+    },
+    {
+      "id": "madlazim2024",
+      "phase": "post",
+      "title": "Implementing and evaluating an automatic centroid moment tensor procedure for the Indonesia region and surrounding areas",
+      "authors": "Madlazim et al.",
+      "journal": "Earth and Planetary Physics, 8, 609–620",
+      "date": "2024",
+      "url": "https://doi.org/10.26464/epp2024039",
+      "summary": {
+        "en": "Full article: event-specific regional CMT parameters are in Table 2; Table 3 compares the published CMT with GCMT.",
+        "zh": "全文：表 2 给出本事件区域 CMT 参数；表 3 比较作者的 CMT 与 GCMT。"
+      }
     }
   ],
   "questions": [
@@ -99,7 +112,21 @@ window.SCIENTIFIC_EXPLORATION = {
         "ely2010"
       ],
       "postSources": [
-        "usgs_us7000g7lx"
+        "usgs_us7000g7lx",
+        "madlazim2024"
+      ],
+      "researchHighlights": [
+        {
+          "sourceId": "madlazim2024",
+          "finding": {
+            "en": "The published 2021 solution has one plane 82°/54°/57° and reports Mw 7.4.",
+            "zh": "发表的 2021 年解给出一个节面 82°/54°/57°、Mw 7.4。"
+          },
+          "learning": {
+            "en": "Compare independent mechanisms while keeping focal and centroid depths distinct.",
+            "zh": "比较独立机制，同时区分焦深与矩心深度。"
+          }
+        }
       ]
     }
   ],
