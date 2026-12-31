@@ -54,12 +54,12 @@ window.SCIENTIFIC_EXPLORATION = {
       "phase": "post",
       "title": "Source Process of the 2026 Mw 7.5 Off-Iwate Earthquake, Japan: Implications for Accelerated Re-rupture of a Recurrent Interplate Asperity Following the 2011 Tohoku Earthquake",
       "authors": "H. Kubo",
-      "journal": "ESS Open Archive (preprint)",
-      "date": "2026-07-16",
-      "url": "https://doi.org/10.22541/essoar.15006173/v1",
+      "journal": "Geophysical Research Letters (online 2026; volume 54, 2027)",
+      "date": "2026-12-27",
+      "url": "https://doi.org/10.1029/2026GL125272",
       "summary": {
-        "en": "Abstract read (preprint). Joint strong-motion and geodetic inversion: large slip at 20–35 km depth, down-dip of the hypocentre; main rupture about 50 × 30 km.",
-        "zh": "已读摘要（预印本）。强震动与大地测量联合反演：大滑动位于 20–35 km 深、震源的下倾方向；主破裂区约 50 × 30 km。"
+        "en": "Full published article reviewed: 20 strong-motion and 111 GNSS stations, peak 1.9 m and ≥1 m slip spanning about 50 × 30 km.",
+        "zh": "已核对正式版全文：20 个强震动站及 111 个 GNSS 站，峰值滑动 1.9 m，≥1 m 滑动范围约 50 × 30 km。"
       }
     },
     {
@@ -92,20 +92,20 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "2026 年之前，39–40°N 的凹凸体被描述为较小、释放矩很少 [[yamanaka2004]]，较深界面则近于稳定滑动 [[uchida2003]]。"
       },
       "finding": {
-        "en": "The moment-centroid depth (25.5–26.0 km) and the L80 extent (37–50 km) are compatible with the published main rupture. But our kept model lies on the steep nodal plane (dip 79°), not on a gently dipping plate interface, and the plane is not resolved. We therefore cannot say that slip was down-dip on the interface, nor map an asperity.",
-        "zh": "矩心深度（25.5–26.0 km）与 L80 范围（37–50 km）与发表的主破裂区相容。但保留的模型位于陡节面（倾角 79°），而非缓倾的板块界面，且节面未分辨。因此不能断言滑动位于界面下倾方向，也不能圈定凹凸体。"
+        "en": "Our retained FF model has a 25.5 km moment-centroid depth and L80 37 km, but uses a steep plane dipping 79°; the far-field tests do not resolve the nodal plane.",
+        "zh": "本分析保留的 FF 矩心深度为 25.5 km、L80 为 37 km，使用倾角 79° 的陡节面；远场检验尚未分辨两个节面。"
       },
       "approach": {
-        "en": "Compare seismograms of the 1960, 1989 and 2026 earthquakes at common stations, and run our inversion on the plate-interface geometry with near-coast data.",
-        "zh": "比较 1960、1989 与 2026 年地震在共同台站的波形，并在板块界面几何上结合近岸数据重做反演。"
+        "en": "Compare published historical source models and available digitized seismograms with the 2026 source, and test the plate-interface geometry with near-coast observations.",
+        "zh": "对照历史震源模型及可用的数字化波形，并结合近岸观测检验 2026 年的板块界面几何。"
       },
       "hypotheses": {
         "en": "H1: the same patch slipped again. H2: neighbouring patches slipped with little overlap. H3: the teleseismic data cannot tell the two apart.",
         "zh": "H1：同一滑动区再次破裂。H2：相邻滑动区破裂，几乎不重叠。H3：远震数据无法区分两者。"
       },
       "test": {
-        "en": "H1 predicts nearly identical moment-rate pulses and centroids at common stations; H2 predicts a centroid shift larger than its error. Synthetic tests with the real stations show whether H3 holds. Not yet run.",
-        "zh": "H1 预测共同台站上矩率脉冲与矩心近乎相同；H2 预测矩心偏移大于误差。用真实台站做合成试验可判断 H3 是否成立。尚未进行。"
+        "en": "Compare spatial overlap and centroid differences after accounting for different station coverage, processing and source-model resolution; test the geometry using near-field data. Proposed tests.",
+        "zh": "考虑台站覆盖、处理及震源模型分辨率差异后比较空间重叠与矩心差异；用近场资料检验断层几何。检验计划中。"
       },
       "preSources": [
         "yamanaka2004",

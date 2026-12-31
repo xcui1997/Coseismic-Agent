@@ -45,8 +45,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2021-12-21",
       "url": "https://doi.org/10.1029/2021gl095117",
       "summary": {
-        "en": "Abstract read. Global and local records show several rupture episodes with reverse, strike-slip and normal faulting: deep trench-parallel compression and shallow trench-normal extension.",
-        "zh": "已读摘要。全球与当地记录显示多个破裂阶段，兼有逆断、走滑与正断：深部为平行海沟的挤压，浅部为垂直海沟的拉张。"
+        "en": "Full text reviewed: a flexible 2D source domain extends from 7–107 km depth and allows distinct mechanisms.",
+        "zh": "已核对全文：7–107 km 深的可变二维震源域允许不同机制。"
       }
     },
     {
@@ -58,8 +58,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2022-10-18",
       "url": "https://doi.org/10.1029/2022gl099643",
       "summary": {
-        "en": "Abstract read. Back-projection from four arrays: bilateral rupture, mostly upward at about 1 km/s, and a triggered shallow rupture.",
-        "zh": "已读摘要。四个台阵的反投影：双侧破裂，以约 1 km/s 向上为主，并触发浅部破裂。"
+        "en": "Full text reviewed: four-array 3D MUSIC BP uses 10 s windows and 1 s increments; deep and shallow episodes are interpreted.",
+        "zh": "已核对全文：四台阵 3D MUSIC BP 使用 10 秒窗、1 秒步长；解释出深、浅破裂阶段。"
       }
     },
     {
@@ -97,8 +97,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "复合板内震源"
       },
       "title": {
-        "en": "Can our data separate a deep reverse source from a shallow normal one?",
-        "zh": "我们的数据能否区分深部逆断源与浅部正断源？"
+        "en": "Can our data separate sources at different depths?",
+        "zh": "本分析能否区分不同深度的震源？"
       },
       "background": {
         "en": "A Mw 7.1 earthquake struck about 30 km off East Cape in 2016 [[koulali2017]], and tomography covers this margin down to 70 km [[eberhart2015]]. The abstracts of these studies do not discuss one rupture that spans the whole depth range.",
@@ -113,8 +113,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "用长周期数据反演两个深度自由的双力偶，再将有限断层改为两个断面。"
       },
       "hypotheses": {
-        "en": "H1: a deep reverse and a shallow normal source. H2: one source; the non-double-couple part is noise or structure. H3: more than two sources are needed.",
-        "zh": "H1：深部逆断与浅部正断两个震源。H2：单一震源；非双力偶成分来自噪声或结构。H3：需要两个以上震源。"
+        "en": "H1: distinct sources occur at different depths. H2: one source plus noise or structural effects explains the observations. H3: more than two sources are needed.",
+        "zh": "H1：不同深度存在不同震源。H2：单一震源与噪声或结构效应解释观测。H3：需要两个以上震源。"
       },
       "test": {
         "en": "H1 predicts a clear misfit drop for two sources with depths that stay apart when stations are resampled; under H2 the drop is no larger than for a synthetic single source; H3 leaves structured residuals. Not yet run.",
@@ -178,12 +178,12 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "在方位分布较宽的台站上，逐时窗测量 P 与其地表反射震相的时差。"
       },
       "hypotheses": {
-        "en": "H1: steady upward rupture at about 1 km/s. H2: a jump from a deep to a shallow fault. H3: both ran together at fixed depths.",
-        "zh": "H1：以约 1 km/s 稳定向上破裂。H2：从深部断层跳到浅部断层。H3：两者在固定深度同时破裂。"
+        "en": "H1: rupture migrates upward continuously. H2: a deeper episode triggers a shallower one. H3: activity occurs at multiple depths without a resolved migration.",
+        "zh": "H1：破裂连续向浅部迁移。H2：深部阶段触发浅部阶段。H3：不同深度存在活动但没有可分辨的迁移。"
       },
       "test": {
-        "en": "H1 predicts a delay that shrinks smoothly with time, H2 a step, H3 two constant delays throughout. Not yet run.",
-        "zh": "H1 预测时差随时间平滑减小，H2 预测阶跃，H3 预测始终存在两个固定时差。尚未进行。"
+        "en": "Model P and depth-phase delays for the competing depth histories, including source duration and station geometry, then compare with the observations. Proposed test.",
+        "zh": "考虑震源持续时间与台站几何，模拟不同深度历程对应的 P 波及深度震相时差，再与观测比较。检验计划中。"
       },
       "preSources": [
         "eberhart2015"
@@ -195,8 +195,8 @@ window.SCIENTIFIC_EXPLORATION = {
         {
           "sourceId": "xie2022",
           "finding": {
-            "en": "Four-array back-projection gives a bilateral rupture that is mostly upward at about 1 km/s.",
-            "zh": "四台阵反投影给出双侧破裂，以约 1 km/s 向上为主。"
+            "en": "Four-array BP images an apparent upward migration near 1 km/s before two groups separate; the authors also examine resolution and triggering.",
+            "zh": "四台阵 BP 在两组辐射分离前给出约 1 km/s 的表观向浅迁移；作者同时讨论分辨率和触发作用。"
           },
           "learning": {
             "en": "The published speed is a depth migration, so it cannot be compared with our along-fault speed caps.",

@@ -58,8 +58,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2025-09-22",
       "url": "https://doi.org/10.3389/feart.2025.1660221",
       "summary": {
-        "en": "Abstract read. Seismicity scaling and surface-wave second moments of four Alaska earthquakes, including the 16 July 2023 event. The abstract gives no source value.",
-        "zh": "已读摘要。对四次阿拉斯加地震（含 2023 年 7 月 16 日事件）做地震活动标度分析与面波二阶矩分析；摘要未给出震源数值。"
+        "en": "Full text, Table 4 and §3.2 reviewed: 2023 shallow- and steep-plane residuals are similar; reported 50 km / 12 s uses surface-wave source moments.",
+        "zh": "已核对全文、表 4 和第 3.2 节：2023 年缓倾及陡倾面的残差相近；报告的 50 km / 12 秒来自面波震源二阶矩。"
       }
     },
     {
@@ -132,12 +132,12 @@ window.SCIENTIFIC_EXPLORATION = {
         {
           "sourceId": "filippova2025",
           "finding": {
-            "en": "Surface waves are used to estimate source length, orientation and development in time.",
-            "zh": "用面波估计震源长度、走向与时间过程。"
+            "en": "The study favors the shallow plane using slab geometry; its two nodal-plane residuals are almost equal.",
+            "zh": "该研究结合板片几何优选缓倾面；两个节面残差几乎相同。"
           },
           "learning": {
-            "en": "The orientation in the full paper could be compared with our two planes.",
-            "zh": "全文中的走向可与我们的两个面比较。"
+            "en": "Compare both planes with relocated seismicity and near-field observations.",
+            "zh": "用重定位地震活动和近场观测比较两个节面。"
           }
         }
       ]
