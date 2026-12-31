@@ -71,8 +71,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2026-03-14",
       "url": "https://doi.org/10.5194/egusphere-egu26-855",
       "summary": {
-        "en": "Abstract read. Tsunami modelling: none of the proposed earthquake solutions reproduces all observed waves.",
-        "zh": "已读摘要。海啸模拟：已提出的地震解都不能再现全部观测波形。"
+        "en": "Conference abstract reviewed: tested earthquake-only tsunami models do not fit all gauge records; mixed earthquake–landslide tests were ongoing, with no result reported in the abstract.",
+        "zh": "已核对会议摘要：所试地震单源海啸模型未能拟合全部测站；地震—滑坡混合源测试仍在进行，摘要未报告其结果。"
       }
     },
     {
@@ -105,8 +105,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "2016 年东角近海约 30 km 处发生过 Mw 7.1 地震 [[koulali2017]]，层析成像覆盖该边缘至 70 km 深 [[eberhart2015]]。这些研究的摘要均未讨论跨越整个深度范围的单次破裂。"
       },
       "finding": {
-        "en": "The moment tensor has a 57.8 % non-double-couple part, above the usual artefact range but below the size-only threshold, so it hints at a mixed source without proving one. The W-phase centroid (44 km) and the finite-fault centroid (22 km) disagree. Our shallow grid cannot hold a source near 70 km. The two-source test was not run.",
-        "zh": "矩张量含 57.8% 非双力偶成分，高于常见假象范围，但低于仅由大小判定的阈值：提示混合震源，但不能证明。W-phase 质心（44 km）与有限断层矩心（22 km）不一致。我们的浅部网格容纳不了约 70 km 深的震源。双源检验未运行。"
+        "en": "The saved W-phase tensor has a 57.8% non-double-couple component. Its centroid is 44 km; the FF moment centroid is 22 km, and the shallow FF grid cannot represent a source near 70 km. A two-source inversion has not been run.",
+        "zh": "已保存 W-phase 矩张量的非双力偶分量为 57.8%，矩心深 44 km；FF 矩心深 22 km，浅部 FF 网格无法表示约 70 km 深的震源。双源反演尚未运行。"
       },
       "approach": {
         "en": "Invert long-period data for two double couples at free depths, then rebuild the finite fault as two planes.",
@@ -145,12 +145,12 @@ window.SCIENTIFIC_EXPLORATION = {
         {
           "sourceId": "prado2026",
           "finding": {
-            "en": "Reports that no proposed earthquake solution reproduces all tsunami records.",
-            "zh": "报告已提出的地震解都不能再现全部海啸记录。"
+            "en": "The conference abstract reports that tested earthquake-only models do not reproduce all tsunami records; mixed earthquake–landslide tests were still in progress.",
+            "zh": "会议摘要报告所试地震单源模型无法再现全部海啸记录；地震—滑坡混合源测试当时仍在进行。"
           },
           "learning": {
-            "en": "Tsunami records are an independent check on any two-source model we build.",
-            "zh": "海啸记录可独立检验我们将来建立的双源模型。"
+            "en": "Future tsunami modelling can compare the earthquake-source alternatives and any additional source, while tracking observations and modelling uncertainty.",
+            "zh": "后续可用海啸模拟比较不同地震震源与可能的附加震源，并追踪观测和建模不确定度。"
           }
         }
       ]

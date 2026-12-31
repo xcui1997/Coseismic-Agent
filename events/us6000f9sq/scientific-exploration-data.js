@@ -58,8 +58,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2022-11",
       "url": "https://doi.org/10.1029/2022jb024646",
       "summary": {
-        "en": "Abstract read. The 12 August 2021 Mw 8.2 rupture covered nearly two-thirds of the subduction zone. Moment tensors of 88 aftershocks indicate secondary faults; the abstract does not name the 22 August event.",
-        "zh": "已读摘要。2021 年 8 月 12 日 Mw 8.2 破裂覆盖近三分之二的俯冲带；88 个余震的矩张量显示次级断层活动；摘要未提及 8 月 22 日事件。"
+        "en": "Full article, pp. 2 and 9–11: the 12 August Mw 8.2 rupture extends ~450 km and lasts at least ~225 s. Its 88 aftershock tensor inversions cover August, but the 22 August 21:33 target has not been matched individually.",
+        "zh": "全文第 2、9–11 页：8 月 12 日 Mw 8.2 破裂约 450 km、持续至少约 225 秒；其 88 个余震矩张量反演覆盖整个 8 月，但尚未逐一确认包含 8 月 22 日 21:33 的目标事件。"
       }
     },
     {
@@ -196,12 +196,12 @@ window.SCIENTIFIC_EXPLORATION = {
         {
           "sourceId": "metz2022",
           "finding": {
-            "en": "Shallow slip in the Mw 8.2 event ran south along the trench, and many aftershocks were on secondary faults.",
-            "zh": "Mw 8.2 地震的浅部滑动沿海沟向南扩展，许多余震发生在次级断层上。"
+            "en": "For the 12 August Mw 8.2 mainshock, the authors infer ~450 km of shallow plate-boundary rupture and at least ~225 s duration; aftershock mechanisms are heterogeneous.",
+            "zh": "对 8 月 12 日 Mw 8.2 主震，作者推断浅部板界破裂约 450 km、持续至少约 225 秒；余震机制多样。"
           },
           "learning": {
-            "en": "The mainshock slip model can motivate a stress test; the paper’s analyzed aftershocks have not been matched to the 21:33 event here.",
-            "zh": "主震滑动模型可用于构思应力检验；此处尚未确认该文分析的余震包含 21:33 事件。"
+            "en": "Use the mainshock model for a stress-transfer test; its length and duration are not estimates for the 22 August event, whose membership among the inverted aftershocks is unverified.",
+            "zh": "可用主震模型检验应力传递；其长度和持续时间不是 8 月 22 日事件的估计，目标事件是否包含于已反演余震仍待核对。"
           }
         },
         {
