@@ -1,0 +1,30 @@
+{
+  "event": "us6000gc2a",
+  "sources": [
+    {
+      "id": "supendi2022",
+      "doi": "10.1785/0320220015",
+      "url": "https://pubs.geoscienceworld.org/ssa/tsr/article-pdf/2/3/176/5665259/tsr-2022015.1.pdf",
+      "pages": "176, Table 1 p. 178, 180–182, 184",
+      "findings": "Mw7.3 14 Dec 2021; relocated hypocenter 12.19 km, mainshock mechanism strike 288 dip78 rake169; three aftershock clusters interpreted as segments; eastern/western sections may have been triggered rather than all mainshock rupture. Hypocenter 12.19 km is not centroid depth."
+    },
+    {
+      "id": "purba2024",
+      "doi": "10.15243/jdmlm.2024.121.6819",
+      "pdf_sha256": "0c34a1984c06ee91c155e0940092de05ee9ec8fbd9a468693f175433043ca0c9",
+      "pages": "6819, Table 1 p. 6822 and pp. 6823–6825",
+      "findings": "Article reports a Sentinel-1A pair 2 and 14 Dec, and interprets 12 cm subsidence and ~10 cm uplift; Table 1 labels both ASCENDING. Acquisition times and scene IDs not printed in checked table. One LOS viewing geometry cannot by itself resolve vertical displacement."
+    }
+  ],
+  "asf_search": {
+    "point": "121.80 E, 7.40 S",
+    "dates": "2021-12-01 to 2021-12-15",
+    "query_file": "flores-asf-kalaotoa-query.json, retained locally",
+    "candidate_scenes": [
+      "S1A_IW_SLC__1SDV_20211202T212817_20211202T212845_040835_04D91C_FF76-SLC",
+      "S1A_IW_SLC__1SDV_20211214T212817_20211214T212845_041010_04DF26_7F82-SLC"
+    ],
+    "direction": "Both labelled DESCENDING by ASF",
+    "caution": "These candidates cover the point and match dates but article did not give scene IDs; do not assert they are the exact pair used. The 14 Dec scene is after 03:20 UTC earthquake. Processed interferogram, reference, geometry, uncertainty and licence remain unverified."
+  }
+}

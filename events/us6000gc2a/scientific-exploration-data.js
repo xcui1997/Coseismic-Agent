@@ -58,8 +58,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2022-07-01",
       "url": "https://doi.org/10.1785/0320220015",
       "summary": {
-        "en": "Abstract read. Relocated aftershocks and focal mechanisms: right-lateral slip on a plane striking 288° and dipping 78°; at least three segments ruptured.",
-        "zh": "已读摘要。余震重定位与震源机制：走向 288°、倾角 78° 的右旋滑动；至少三段破裂。"
+        "en": "Full text, Table 1 and pp. 180–182: mainshock relocated hypocentre 12.19 km and mechanism 288°/78°/169°; two additional aftershock segments may have been triggered.",
+        "zh": "全文表 1 和第 180–182 页：主震重定位震源深 12.19 km，机制为 288°/78°/169°；另两段余震断层可能由主震触发。"
       }
     },
     {
@@ -71,8 +71,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2024-10-01",
       "url": "https://doi.org/10.15243/jdmlm.2024.121.6819",
       "summary": {
-        "en": "Abstract read. InSAR on Kalaotoa Island: up to 12 cm subsidence and about 10 cm uplift; no source model.",
-        "zh": "已读摘要。卡劳托阿岛 InSAR：最大沉降 12 cm，抬升约 10 cm；无震源模型。"
+        "en": "Full text, Table 1 and pp. 6823–6825: the authors interpret a 2–14 December Sentinel-1A pair as land uplift and subsidence. A single viewing geometry does not independently determine vertical displacement; scene IDs and orbit direction require confirmation.",
+        "zh": "全文表 1 及第 6823–6825 页：作者将 12 月 2–14 日 Sentinel-1A 影像对解释为地表抬升和沉降；单一观测方向不能独立确定垂直位移，景号和轨道方向仍需核实。"
       }
     },
     {
@@ -277,8 +277,8 @@ window.SCIENTIFIC_EXPLORATION = {
         {
           "sourceId": "supendi2022",
           "finding": {
-            "en": "Relocated aftershocks define at least three segments; the mainshock slipped right-laterally on a plane striking 288°.",
-            "zh": "重定位余震显示至少三段；主震在走向 288° 的断面上右旋滑动。"
+            "en": "Supendi et al. locate the mainshock on the 288°/78°/169° plane and infer three segments from relocated aftershocks; the other segments may have been triggered.",
+            "zh": "Supendi 等将主震定位于 288°/78°/169° 节面，并从重定位余震推断三段断层；其余断层段可能被主震触发。"
           },
           "learning": {
             "en": "The proposed aftershock geometry offers a comparison for the fault-plane alternatives.",

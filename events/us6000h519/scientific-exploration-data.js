@@ -71,8 +71,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2023-05-15",
       "url": "https://doi.org/10.1186/s40623-023-01838-z",
       "summary": {
-        "en": "Abstract read. Joint inversion of the 2021 and 2022 events: in 2022 an east-southeast dipping fault broke to the north-northeast and up-dip, with a delayed rupture near the hypocentre about 12 s after onset.",
-        "zh": "已读摘要。2021 与 2022 年事件联合反演：2022 年东南东倾断层向北北东及上倾方向破裂，起始后约 12 秒在震源附近出现延迟破裂。"
+        "en": "Full text, Data, Fault models and Results: for 2022 the authors jointly invert strong motion, teleseismic and GNSS data on an ESE-dipping fault; slip greater than 4 m and delayed near-hypocentre slip around 12 s are model results.",
+        "zh": "全文 Data、Fault models 和 Results：作者对 2022 年事件在东南东倾断层上联合反演强震动、远震和 GNSS 数据，得到大于 4 m 的滑动和震源附近约 12 秒的延迟滑动。"
       }
     },
     {
@@ -146,8 +146,8 @@ window.SCIENTIFIC_EXPLORATION = {
         {
           "sourceId": "kobayashi2023",
           "finding": {
-            "en": "Reports rupture on an east-southeast dipping fault, built from relocated aftershocks.",
-            "zh": "报告东南东倾断层破裂，断层由重定位余震建立。"
+            "en": "For the 2022 earthquake the authors use an ESE-dipping fault inferred from relocated aftershocks and fit strong motion, teleseismic and GNSS data jointly.",
+            "zh": "对 2022 年地震，作者根据重定位余震建立东南东倾断层，并联合拟合强震动、远震和 GNSS 数据。"
           },
           "learning": {
             "en": "Aftershock geometry provides an additional comparison for the fault plane.",
@@ -212,8 +212,8 @@ window.SCIENTIFIC_EXPLORATION = {
             "zh": "发现起始后约 12 秒震源附近的延迟破裂，主破裂向北北东与上倾方向传播。"
           },
           "learning": {
-            "en": "Their near-field data are less exposed to the pP overlap than ours.",
-            "zh": "其近场资料受 pP 重叠的影响小于我们的资料。"
+            "en": "Compare phase-aware predictions against matched near-field and teleseismic records; the published model uses both data types.",
+            "zh": "用相同近场和远场记录比较考虑震相的预测；发表模型同时使用了两类数据。"
           }
         },
         {
