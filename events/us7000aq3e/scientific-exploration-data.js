@@ -61,6 +61,19 @@ window.SCIENTIFIC_EXPLORATION = {
         "en": "Product data read: Mww 7.0, 100.5 km; finite fault peak slip 4.31 m. Comparison only.",
         "zh": "已读产品数据：Mww 7.0, 100.5 km；有限断层最大滑动 4.31 m。仅作对照。"
       }
+    },
+    {
+      "id": "geoscope2020png",
+      "phase": "post",
+      "title": "Eastern New Guinea, Papua New Guinea, 17 July 2020: SCARDEC solution",
+      "authors": "GEOSCOPE / IPGP",
+      "journal": "SCARDEC event page",
+      "date": "2020-07-17",
+      "url": "https://geoscope.ipgp.fr/index.php/en/catalog/earthquake-description?seis=us7000aq3e",
+      "summary": {
+        "en": "Same-event teleseismic SCARDEC solution, Mw 7.1, depth 77 km.",
+        "zh": "同事件远震 SCARDEC 解，Mw 7.1、深度 77 km。"
+      }
     }
   ],
   "questions": [
@@ -79,8 +92,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "已圈定两组较深地震：北侧约 100 km 处近水平的一组，南侧 125–175 km 的一组 [[abers1991]]。地幔结构仍未查明 [[baldwin2012]]。"
       },
       "finding": {
-        "en": "The depth is not settled: 66 km (finite fault), 80 km (W phase) and 100 km (USGS). Our finite-fault grid is centred on the 73 km catalogue hypocentre, so it cannot decide this.",
-        "zh": "深度未定：66 km（有限断层）、80 km（W-phase）、100 km（USGS）。有限断层网格以 73 km 的目录震源为中心，不能判定深度。"
+        "en": "The FF moment centroid is 65.9 km, W-phase point centroid 80 km and USGS Mww centroid 100.5 km; the FF grid is centred on the 73 km catalogue hypocentre. Different source definitions and grid constraints matter.",
+        "zh": "FF 矩心为 65.9 km、W-phase 点源矩心 80 km、USGS Mww 矩心 100.5 km；FF 网格以目录震源 73 km 为中心。震源定义及网格约束有所不同。"
       },
       "approach": {
         "en": "Read pP and sP at many distances and relocate the event with its aftershocks.",
@@ -91,15 +104,16 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "H1：平缓板片南缘，约 100 km。H2：60–80 km 的较浅块体。H3：巴布亚半岛之下的岩石圈。"
       },
       "test": {
-        "en": "A depth known within 10 km separates H1 from H2; the position of the aftershocks relative to the slab edge separates H3. Not yet run.",
-        "zh": "深度误差在 10 km 内即可区分 H1 与 H2；余震相对板片边缘的位置可区分 H3。尚未进行。"
+        "en": "Fit depth phases and relocate the event with alternative velocity models, then compare full three-dimensional uncertainty with proposed slab geometries; depth precision alone does not establish membership.",
+        "zh": "采用不同速度模型拟合深度震相并重定位，比较完整三维不确定范围与可能的板片几何；单靠深度精度不能确定板片归属。"
       },
       "preSources": [
         "abers1991",
         "baldwin2012"
       ],
       "postSources": [
-        "usgs_us7000aq3e"
+        "usgs_us7000aq3e",
+        "geoscope2020png"
       ]
     },
     {
@@ -129,8 +143,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "H1：两个机制不同的子事件。H2：深度或结构错误造成的假象。H3：单一断层，几何弯曲或滑动变化。"
       },
       "test": {
-        "en": "H2 predicts a non-double-couple part below about 15 % at the depth given by pP. H1 predicts two pulses with different polarity patterns; H3 a smooth change. Not yet run.",
-        "zh": "H2 预测在 pP 给出的深度处非双力偶低于约 15%。H1 预测两个极性分布不同的脉冲；H3 预测平滑变化。尚未进行。"
+        "en": "Compare depth-scanned single-source and multiple-source fits on held-out waveforms and quantify sensitivity to velocity structure; a fixed non-double-couple cutoff alone cannot select a cause.",
+        "zh": "在留出波形上比较深度扫描的单源与多源拟合，量化对速度结构的敏感性；固定非双力偶阈值本身不能确定成因。"
       },
       "preSources": [
         "koulali2015",

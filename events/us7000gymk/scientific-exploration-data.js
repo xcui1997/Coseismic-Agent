@@ -61,6 +61,19 @@ window.SCIENTIFIC_EXPLORATION = {
         "en": "Product data read: Mww 7.0, 15.5 km; finite fault peak slip 0.84 m. Comparison only.",
         "zh": "已读产品数据：Mww 7.0, 15.5 km；有限断层最大滑动 0.84 m。仅作对照。"
       }
+    },
+    {
+      "id": "geoscope2022loyalty",
+      "phase": "post",
+      "title": "Southeast of Loyalty Islands, 31 March 2022: SCARDEC solution",
+      "authors": "GEOSCOPE / IPGP",
+      "journal": "SCARDEC event page",
+      "date": "2022-03-31",
+      "url": "https://geoscope.ipgp.fr/index.php/en/catalog/earthquake-description?seis=us7000gymk",
+      "summary": {
+        "en": "Same-event body-wave solution: Mw 7.1, depth 23 km.",
+        "zh": "同事件体波解：Mw 7.1、深度 23 km。"
+      }
     }
   ],
   "questions": [
@@ -79,8 +92,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "该区逆冲与正断层地震相伴发生 [[ye2021]]。在其他地区，忽略震源尺度曾产生虚假的非双力偶成分 [[adamova2013]]。"
       },
       "finding": {
-        "en": "Our W-phase tensor has a non-double-couple part of 51 %, above the usual artefact range but below the level that proves a complex source. Its planes differ from the USGS solution by about 21°. The slip model assumes one plane and cannot answer the question.",
-        "zh": "本分析的 W 震相矩张量非双力偶成分为 51%，高于通常的假象范围，但未达到足以证明复杂震源的水平。其节面与 USGS 解相差约 21°。滑动模型只设一个断层面，无法回答该问题。"
+        "en": "Our W-phase tensor has a 51% non-double-couple component. The finite-fault model uses one plane; source extent, depth and model assumptions must be tested before interpreting that fraction.",
+        "zh": "本分析 W-phase 矩张量的非双力偶成分为 51%。有限断层模型只使用一个节面；解释该比例前需检验震源尺度、深度及模型假设。"
       },
       "approach": {
         "en": "Invert the same records for two point sources with free mechanisms and times, and compare with one source under the same noise.",
@@ -91,8 +104,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "H1：一次逆冲与另一条机制不同的断层共同破裂。H2：单一逆冲，虚假成分来自震源尺度或浅源效应。"
       },
       "test": {
-        "en": "H1 predicts a clear gain with two sources and P polarities that one mechanism cannot fit. H2 predicts that synthetic single-thrust data give a similar non-double-couple part. Not yet run.",
-        "zh": "H1 预测双源明显改善拟合，且单一机制不能解释 P 波极性；H2 预测单一逆冲的合成数据也会给出相近的非双力偶成分。尚未进行。"
+        "en": "Use realistic single-source synthetics to estimate the distribution of apparent non-double-couple fractions, and compare single- and multiple-source fits on held-out waveforms.",
+        "zh": "利用真实台站条件下的单源合成数据估计表观非双力偶比例分布，并在留出波形上比较单源与多源拟合。"
       },
       "preSources": [
         "ye2021",
@@ -129,15 +142,16 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "H1：持续超过 30 秒的缓慢或延展破裂。H2：约 10–20 秒的震源，其后为水层混响。"
       },
       "test": {
-        "en": "H1 predicts that the late pulse stays after the deconvolution; H2 predicts that it disappears. Not yet run.",
-        "zh": "H1 预测反褶积后晚期脉冲仍在；H2 预测其消失。尚未进行。"
+        "en": "Compare empirical-Green-function and modeled-water-layer results across several reference events and stations; quantify whether the late pulse persists relative to noise and uncertainty.",
+        "zh": "比较多个参考事件和台站的经验格林函数与水层模拟结果，量化晚期脉冲相对噪声及不确定度是否保留。"
       },
       "preSources": [
         "vidale1983",
         "ye2021"
       ],
       "postSources": [
-        "usgs_us7000gymk"
+        "usgs_us7000gymk",
+        "geoscope2022loyalty"
       ]
     }
   ],
