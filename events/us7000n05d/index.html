@@ -5,12 +5,12 @@
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <meta content="Far-field source report for us7000n05d." name="description"/>
 <title>2024 M7.4 41 km ESE of San Pedro de Atacama, Chile | Rupture Analysis</title>
-<link href="../../assets/style.css?v=356f1e4ecf" rel="stylesheet"/>
+<link href="../../assets/style.css?v=10eb5c1959" rel="stylesheet"/>
 <script>document.documentElement.classList.add("js");</script>
-<script defer="" src="../../assets/tabs.js?v=356f1e4ecf"></script>
-<link href="../../assets/scientific-exploration.css?v=356f1e4ecf" rel="stylesheet"/><script defer="" src="scientific-exploration-data.js?v=356f1e4ecf"></script><script defer="" src="../../assets/scientific-exploration.js?v=356f1e4ecf"></script></head>
+<script defer="" src="../../assets/tabs.js?v=10eb5c1959"></script>
+<link href="../../assets/scientific-exploration.css?v=10eb5c1959" rel="stylesheet"/><script defer="" src="scientific-exploration-data.js?v=10eb5c1959"></script><script defer="" src="../../assets/scientific-exploration.js?v=10eb5c1959"></script></head>
 <body>
-<header class="site-header"><div class="wrap header-inner"><a class="brand" href="../../index.html?v=356f1e4ecf">EARTHQUAKE <span>RESEARCH</span></a><div class="header-actions"><span class="header-note">Event report · Research results</span><nav aria-label="Select language" class="language-switch"><a href="index-zh.html?v=356f1e4ecf" lang="zh-CN">中文</a><a aria-current="page" href="index.html?v=356f1e4ecf" lang="en">English</a></nav></div></div></header>
+<header class="site-header"><div class="wrap header-inner"><a class="brand" href="../../index.html?v=10eb5c1959">EARTHQUAKE <span>RESEARCH</span></a><div class="header-actions"><span class="header-note">Event report · Research results</span><nav aria-label="Select language" class="language-switch"><a href="index-zh.html?v=10eb5c1959" lang="zh-CN">中文</a><a aria-current="page" href="index.html?v=10eb5c1959" lang="en">English</a></nav></div></div></header>
 <main id="top">
 <section class="hero wrap">
 <div class="eyebrow">EVENT REPORT <span> / </span> US7000N05D</div>
@@ -38,7 +38,7 @@
 <div class="section-head"><p class="kicker">OVERVIEW</p><h2>Event overview</h2></div>
 <div class="section-body">
 <p class="lead">Own W-phase M<sub>w</sub> 7.39 (345/67/-94 · 174/24/-82). B1: peak slip 0.9–1.8 m, duration ≈ 27 s (27–51 s); fault plane not resolved. No reference mechanism or model is used as input (D-04).</p>
-<div class="status-note"><strong>Progress</strong><span>A, B1, B2 and the research questions are complete. C has not been run.</span></div>
+<div class="status-note"><strong>Progress</strong><span>A, B1, B2 and two GNSS joint candidates are available.</span></div>
 </div>
 </section>
 <div aria-labelledby="tab-automatic" id="panel-automatic" role="tabpanel" tabindex="0">
@@ -100,7 +100,7 @@
 <section class="section stage-section" id="nearfield">
 <div class="section-head"><div class="stage-marker small">C</div><p class="kicker">JOINT INVERSION</p><h2>Near-field joint inversion</h2></div>
 <div class="section-body">
-<div class="empty-state"><span aria-hidden="true" class="empty-mark">—</span><div><h3>Not yet available</h3><p>No near-field joint inversion has been run for this event.</p></div></div>
+<p class="slot-summary">Adding 16 GNSS stations changes their RMS from 1.729 to 1.638 mm, and four previously inspected holdout stations from 2.881 to 2.392 mm. The all-20 training run changes RMS from 2.013 to 1.677 mm. <sup class="cite"><a href="#cite-jia2025">4</a></sup></p><figure><img alt="Matched Calama slip and horizontal GNSS fits" loading="lazy" src="figures/calama-joint-gnss-slip.png"/><figcaption>Self-drawn PyGMT figure. All panels use the same ctrl geometry, seed and slip scale; squares mark subfault centres. Black vectors are Table S2 horizontal observations, blue vectors model predictions; red triangles identify four sites excluded only from C16. One centimetre of displacement is shown as 40 km on the map. <sup class="cite"><a href="#cite-jia2025">4</a></sup></figcaption></figure><div class="metrics"><div><span>C16 training RMS</span><b>1.729 → 1.638 mm</b></div><div><span>C16 conditional four-station RMS</span><b>2.881 → 2.392 mm</b></div><div><span>C20 training RMS</span><b>2.013 → 1.677 mm</b></div><div><span>P-wave NRMSE: ctrl → C20</span><b>0.668 → 0.675</b></div></div><details class="aux"><summary>Supporting figures and notes · 1</summary><div class="details-body"><p>The C16 group excludes SPAT, AN15, PUNA and QUEB; these sites and the baseline were inspected before the split. C20 trains on all 20 stations. Equal relative weights are used for all three components because S2 does not define or state the unit of its Sd columns. No InSAR data were used.</p><figure><img alt="Representative P and SH training fits" loading="lazy" src="figures/calama-joint-waveforms.png"/><figcaption>Each panel selects the training trace nearest its family median per-trace NRMSE change. Time is relative to each fitted waveform window, not rupture origin.</figcaption></figure><p class="figure-links"><a href="data/calama-joint-models.zip">Saved model products</a> · <a href="data/calama-joint-metrics.json">Comparison and provenance</a> · <a href="https://doi.org/10.1038/s41467-025-63480-5">Jia et al. (2025)</a> · <a href="https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-025-63480-5/MediaObjects/41467_2025_63480_MOESM1_ESM.pdf">Official supplement, Table S2</a> · <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">Article licence: CC BY-NC-ND 4.0</a></p></div></details><details><summary>Data and source</summary><div class="details-body"><p>Jia et al. describe daily GNSS positions compatible with ITRF2020 and label Table S2 offsets coseismic; the exact pre- and post-event averaging windows are not specified. The article is marked CC BY-NC-ND 4.0. The source table and paper PDF are not included in this report. <sup class="cite"><a href="#cite-jia2025">4</a></sup></p></div></details><details><summary>Waveforms, depth and timing</summary><div class="details-body"><p>All models use the same ctrl geometry and seed −7, with 48 P and 23 SH training waveforms. P NRMSE: 0.668 → 0.671 (C16) / 0.675 (C20); SH: 0.790 → 0.790 / 0.790. The native static GF covers point sources at 76.6–178.0 km; independent reconstruction matches the saved static synthetics within 6.4 × 10⁻⁸ cm. The model-moment t95 values are 51.47, 51.08 and 56.22 s for ctrl, C16 and C20; static GNSS does not directly constrain rupture time.</p></div></details>
 </div>
 </section>
 </div>

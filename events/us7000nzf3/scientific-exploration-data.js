@@ -45,8 +45,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2025-03-25",
       "url": "https://doi.org/10.35540/2686-7907.2025.1.01",
       "summary": {
-        "en": "Full text read (in Russian). GS RAS catalogue: depth 50 km, first-motion planes 256°/84° and 155°/29°; Mw 7.4 is quoted.",
-        "zh": "已读全文（俄文）。GS RAS 目录：深度 50 km，初动节面 256°/84° 与 155°/29°；Mw 7.4 为引用。"
+        "en": "Full text reviewed: catalogue depth 50 km, a 100-station first-motion mechanism, and Mw 7.4 estimated from one station’s P spectrum.",
+        "zh": "已核对全文：目录深度 50 km，100 站初动机制；Mw 7.4 由单台 P 波谱估计。"
       }
     },
     {
@@ -169,8 +169,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "H1：横切板片的撕裂状直立断层。H2：板片内近水平断层。H3：板块界面或上覆板块滑动。"
       },
       "test": {
-        "en": "H1 predicts aftershocks spread over tens of kilometres in depth along a line striking 252°; H2 a thin, flat cloud; H3 aftershocks at or above the interface. Not yet run.",
-        "zh": "H1 预测余震沿走向 252° 的线状分布，深度跨度达数十千米；H2 预测薄而平的余震分布；H3 预测余震位于界面或其上方。尚未进行。"
+        "en": "Compare both planes with relocated events, slab geometry and suitable surface offsets, including data and location uncertainties. Tests are planned.",
+        "zh": "结合数据与定位不确定性，将两个节面与重定位事件、板片几何及适用地表位移比较。检验计划中。"
       },
       "preSources": [
         "baillard2015",
@@ -234,8 +234,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "H1：沿走向双侧。H2：单侧。H3：主要沿深度方向扩展。"
       },
       "test": {
-        "en": "H2 predicts a one-cycle change of pulse width with azimuth, H1 a two-cycle change, H3 a change with take-off angle only. Synthetic tests must first show that these patterns exceed the noise. Not yet run.",
-        "zh": "H2 预测脉冲宽度随方位呈一周期变化，H1 预测两周期变化，H3 预测仅随离源角变化。须先用合成试验证明这些规律超过噪声。尚未进行。"
+        "en": "Compare phase-aware synthetic pulse widths across azimuth and take-off angle using the same station coverage. Tests are planned.",
+        "zh": "在相同台站覆盖下，比较考虑震相的合成脉宽随方位与出射角的变化。检验计划中。"
       },
       "preSources": [
         "baillard2015"

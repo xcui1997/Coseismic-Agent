@@ -117,8 +117,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "H1：西倾界面上的逆冲。H2：板片内部的逆断层。"
       },
       "test": {
-        "en": "H1 needs one plane to match the local slab dip and aftershocks on the slab surface. H2 predicts aftershocks below that surface. Not yet run.",
-        "zh": "H1 要求其中一个节面与当地板片倾角一致，且余震位于板片表面。H2 预测余震位于该表面之下。尚未进行。"
+        "en": "Compare both planes with relocated seismicity, slab geometry and their uncertainties. Tests are planned.",
+        "zh": "结合不确定性，将两个节面与重定位地震和板片几何比较。检验计划中。"
       },
       "preSources": [
         "ye2012",
@@ -161,16 +161,16 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "我们尚未计算地表形变。各项检验的最大滑动为 1.85–3.15 m。保留模型采用拟合最好的 4 km/s 速度上限；这不是测得的破裂速度。"
       },
       "approach": {
-        "en": "Project the predicted motion of both planes onto the descending Sentinel-1 line of sight, and compare sign and position on land only.",
-        "zh": "将两个节面的预测形变投影到 Sentinel-1 降轨视线方向，仅比较陆上的符号与位置。"
+        "en": "Predict land displacement for both planes and compare with a quality-controlled, event-matched LOS field when available.",
+        "zh": "预测两个节面的陆地位移，并在可用时与经质量控制、对应本事件的 LOS 数据比较。"
       },
       "hypotheses": {
         "en": "H1: the east-dipping plane explains the land lobe. H2: the west-dipping plane explains it. H3: both do, within error.",
         "zh": "H1：东倾节面可解释陆上形变区。H2：西倾节面可解释。H3：两者在误差内都可解释。"
       },
       "test": {
-        "en": "H1 and H2 predict lobes at different distances from the coast; H3 applies if the offset is smaller than the image noise. Not yet run.",
-        "zh": "H1 与 H2 预测形变区距海岸的位置不同；若差别小于影像噪声，则为 H3。尚未进行。"
+        "en": "Compare predicted and observed land LOS patterns with reference and correlated-noise uncertainty. Tests are planned.",
+        "zh": "考虑参考和相关噪声不确定性，比较预测与观测的陆地 LOS 分布。检验计划中。"
       },
       "preSources": [
         "ramos2012"
@@ -182,12 +182,12 @@ window.SCIENTIFIC_EXPLORATION = {
         {
           "sourceId": "alva2026",
           "finding": {
-            "en": "Tens of centimetres of line-of-sight motion on land; no signal offshore because the sea is decorrelated.",
-            "zh": "陆上有数十厘米视线向位移；海域失相干，无近海信号。"
+            "en": "The paper qualitatively reports tens of centimetres of land LOS motion; the sea is decorrelated, and its acquisition dates conflict between sections.",
+            "zh": "论文定性报告陆地 LOS 位移为数十厘米；海域失相干，文中不同章节的影像日期不一致。"
           },
           "learning": {
-            "en": "Coverage is one-sided. It can test sign and position, not the offshore extent of slip.",
-            "zh": "覆盖只在一侧，可检验符号与位置，不能约束近海滑动范围。"
+            "en": "Verify acquisition identities and LOS quality before comparing the map with model predictions.",
+            "zh": "在将该图与模型预测比较前，先核对影像编号和 LOS 数据质量。"
           }
         }
       ]

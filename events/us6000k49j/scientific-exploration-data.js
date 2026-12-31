@@ -150,8 +150,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "深震破裂过程"
       },
       "title": {
-        "en": "Did the rupture end after about 11 s, or is there a weak tail?",
-        "zh": "破裂在约 11 秒后结束，还是存在微弱的尾部？"
+        "en": "How well is the deep source-time history resolved?",
+        "zh": "深源地震的源时间过程能被约束到什么程度？"
       },
       "background": {
         "en": "A global study of 600 events found that scaled durations do not depend on depth but differ between subduction zones [[poli2014]]. Reliable durations are therefore needed for each region.",
@@ -166,12 +166,12 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "用附近较小深震对主震 P 波做反卷积，不依赖断层模型求取震源时间函数。"
       },
       "hypotheses": {
-        "en": "H1: a single compact rupture of about 11 s; the tail is an artefact. H2: weak slip continues to 25 s or later.",
-        "zh": "H1：约 11 秒的单一紧凑破裂，尾部是假象。H2：微弱滑动持续到 25 秒或更晚。"
+        "en": "H1: the rupture is compact and the tail reflects modelling or propagation. H2: weaker moment release continues later.",
+        "zh": "H1：破裂较集中，晚期尾部反映建模或传播效应。H2：较弱的地震矩释放持续到更晚。"
       },
       "test": {
-        "en": "H2 predicts late energy at the same source time at all azimuths; H1 predicts that it disappears after deconvolution. Not yet run.",
-        "zh": "H2 预测各方位在相同震源时间都有后期能量；H1 预测反卷积后后期能量消失。尚未进行。"
+        "en": "Compare deconvolved source histories across station geometry with phase-aware synthetic recovery. Tests are planned.",
+        "zh": "比较不同台站几何下反卷积得到的源时间过程，并结合考虑震相的合成恢复。检验计划中。"
       },
       "preSources": [
         "poli2014"

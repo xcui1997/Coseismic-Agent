@@ -5,12 +5,12 @@
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <meta content="us7000n05d 的远场震源报告。" name="description"/>
 <title>2024 年 M7.4 41 km ESE of San Pedro de Atacama, Chile | 地震破裂分析</title>
-<link href="../../assets/style.css?v=356f1e4ecf" rel="stylesheet"/>
+<link href="../../assets/style.css?v=10eb5c1959" rel="stylesheet"/>
 <script>document.documentElement.classList.add("js");</script>
-<script defer="" src="../../assets/tabs.js?v=356f1e4ecf"></script>
-<link href="../../assets/scientific-exploration.css?v=356f1e4ecf" rel="stylesheet"/><script defer="" src="scientific-exploration-data.js?v=356f1e4ecf"></script><script defer="" src="../../assets/scientific-exploration.js?v=356f1e4ecf"></script></head>
+<script defer="" src="../../assets/tabs.js?v=10eb5c1959"></script>
+<link href="../../assets/scientific-exploration.css?v=10eb5c1959" rel="stylesheet"/><script defer="" src="scientific-exploration-data.js?v=10eb5c1959"></script><script defer="" src="../../assets/scientific-exploration.js?v=10eb5c1959"></script></head>
 <body>
-<header class="site-header"><div class="wrap header-inner"><a class="brand" href="../../index-zh.html?v=356f1e4ecf">EARTHQUAKE <span>RESEARCH</span></a><div class="header-actions"><span class="header-note">事件报告 · 研究结果</span><nav aria-label="选择语言" class="language-switch"><a aria-current="page" href="index-zh.html?v=356f1e4ecf" lang="zh-CN">中文</a><a href="index.html?v=356f1e4ecf" lang="en">English</a></nav></div></div></header>
+<header class="site-header"><div class="wrap header-inner"><a class="brand" href="../../index-zh.html?v=10eb5c1959">EARTHQUAKE <span>RESEARCH</span></a><div class="header-actions"><span class="header-note">事件报告 · 研究结果</span><nav aria-label="选择语言" class="language-switch"><a aria-current="page" href="index-zh.html?v=10eb5c1959" lang="zh-CN">中文</a><a href="index.html?v=10eb5c1959" lang="en">English</a></nav></div></div></header>
 <main id="top">
 <section class="hero wrap">
 <div class="eyebrow">EVENT REPORT <span> / </span> US7000N05D</div>
@@ -38,7 +38,7 @@
 <div class="section-head"><p class="kicker">OVERVIEW</p><h2>事件概览</h2></div>
 <div class="section-body">
 <p class="lead">自有 W-phase M<sub>w</sub> 7.39（345/67/-94 · 174/24/-82）。B1：最大滑动 0.9–1.8 m，持续时间约 27 秒（27–51 秒）；断层面未分辨。未使用任何参考机制或模型作为输入（D-04）。</p>
-<div class="status-note"><strong>当前进展</strong><span>A、B1、B2 与科学问题已完成。C 尚未运行。</span></div>
+<div class="status-note"><strong>当前进展</strong><span>A、B1、B2 和两组 GNSS 联合候选已展示。</span></div>
 </div>
 </section>
 <div aria-labelledby="tab-automatic" id="panel-automatic" role="tabpanel" tabindex="0">
@@ -100,7 +100,7 @@
 <section class="section stage-section" id="nearfield">
 <div class="section-head"><div class="stage-marker small">C</div><p class="kicker">JOINT INVERSION</p><h2>近场联合反演</h2></div>
 <div class="section-body">
-<div class="empty-state"><span aria-hidden="true" class="empty-mark">—</span><div><h3>尚未生成</h3><p>本事件尚未进行近场联合反演。</p></div></div>
+<p class="slot-summary">加入 16 个 GNSS 台站后，其 RMS 从 1.729 变为 1.638 mm；4 个事先查看的留出站从 2.881 变为 2.392 mm。全部 20 站训练时 RMS 从 2.013 变为 1.677 mm。<sup class="cite"><a href="#cite-jia2025">4</a></sup></p><figure><img alt="Calama 配对滑动与 GNSS 水平拟合" loading="lazy" src="figures/calama-joint-gnss-slip.png"/><figcaption>自绘 PyGMT 图。各图使用相同 ctrl 几何、种子及滑动色标；方块为子断层中心。黑色矢量为表 S2 的水平观测、蓝色为模型预测；红色三角为仅在 C16 中排除的 4 站。1 cm 位移按地图 40 km 显示。<sup class="cite"><a href="#cite-jia2025">4</a></sup></figcaption></figure><div class="metrics"><div><span>C16 训练 RMS</span><b>1.729 → 1.638 mm</b></div><div><span>C16 条件留出 4 站 RMS</span><b>2.881 → 2.392 mm</b></div><div><span>C20 训练 RMS</span><b>2.013 → 1.677 mm</b></div><div><span>P 波 NRMSE：ctrl → C20</span><b>0.668 → 0.675</b></div></div><details class="aux"><summary>辅助图与说明 · 1</summary><div class="details-body"><p>C16 留出 SPAT、AN15、PUNA、QUEB；分组前已查看这些台站和基线。C20 使用全部 20 站。S2 未定义 Sd 列或注明其单位，因此三分量使用相等相对权重。未使用 InSAR。</p><figure><img alt="代表性 P、SH 训练波形拟合" loading="lazy" src="figures/calama-joint-waveforms.png"/><figcaption>每类选择单道 NRMSE 改变量最接近该类中位数的训练记录。时间相对各波形拟合窗起点，并非地震发震时刻。</figcaption></figure><p class="figure-links"><a href="data/calama-joint-models.zip">模型产品</a> · <a href="data/calama-joint-metrics.json">对比及数据来源</a> · <a href="https://doi.org/10.1038/s41467-025-63480-5">Jia 等（2025）</a> · <a href="https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-025-63480-5/MediaObjects/41467_2025_63480_MOESM1_ESM.pdf">官方补充资料表 S2</a> · <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">文章许可：CC BY-NC-ND 4.0</a></p></div></details><details><summary>数据与来源</summary><div class="details-body"><p>Jia 等说明 GNSS 日解兼容 ITRF2020，并将表 S2 的位移标为同震；具体震前、震后平均时间窗未列明。主文标注 CC BY-NC-ND 4.0；本报告不包含原始表格或论文 PDF。<sup class="cite"><a href="#cite-jia2025">4</a></sup></p></div></details><details><summary>波形、深度与时间</summary><div class="details-body"><p>全部模型使用相同 ctrl 几何与种子 −7，训练资料为 48 条 P 和 23 条 SH 波形。P 波 NRMSE：0.668 → 0.671（C16）/ 0.675（C20）；SH：0.790 → 0.790 / 0.790。原生静态 GF 覆盖 76.6–178.0 km 点源深度；独立重建与保存的静态合成最大差小于 6.4 × 10⁻⁸ cm。ctrl、C16、C20 的模型矩 t95 分别为 51.47、51.08、56.22 秒；静态 GNSS 不直接约束破裂时间。</p></div></details>
 </div>
 </section>
 </div>
