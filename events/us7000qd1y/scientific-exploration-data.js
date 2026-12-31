@@ -87,6 +87,19 @@ window.SCIENTIFIC_EXPLORATION = {
         "en": "Product data read: Mww 7.3, 23.5 km; finite fault peak slip 1.04 m. Comparison only.",
         "zh": "已读产品数据：Mww 7.3, 23.5 km；有限断层最大滑动 1.04 m。仅作对照。"
       }
+    },
+    {
+      "id": "glehman2026",
+      "phase": "post",
+      "title": "Rapid Earthquake Magnitude Estimation for Local Early Warning Systems Using Seismogeodesy",
+      "authors": "J. Glehman et al.",
+      "journal": "Journal of Geophysical Research: Solid Earth",
+      "date": "2026-04-16",
+      "url": "https://doi.org/10.1029/2025JB033222",
+      "summary": {
+        "en": "Full text and Tables 1–3 reviewed. The 2025 event has four collocated GNSS–accelerometer sites; estimates depend on radiation correction.",
+        "zh": "已核对全文及表 1–3。2025 年事件有四个共址 GNSS–加速度站；震级估计受辐射方向修正影响。"
+      }
     }
   ],
   "questions": [
@@ -105,8 +118,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "2020 年 Mw 7.6 地震破裂了板片内垂直海沟的断层 [[jiang2022]]，一个模型给出的走向为 15° 与 344° [[wan2022]]。2025 年事件的两个节面分别接近东西向与南北向。"
       },
       "finding": {
-        "en": "Our lower-misfit plane is the east–west one (strike 88°, dip 77°), but the other plane is only 2.4 % worse and the seed noise is 4.1 %. Our data do not decide. The plane agrees with the relocated fault of Zhou et al.",
-        "zh": "我们拟合较好的是东西向面（走向 88°、倾角 77°），但另一面只差 2.4%，而随机种子噪声为 4.1%，因此我们的数据不能判定。该面与 Zhou 等的重定位断层一致。"
+        "en": "Our lower-misfit plane strikes 88° and dips 77°; the other plane is only 2.4% worse, below the 4.1% seed noise, so our far-field tests do not resolve the plane.",
+        "zh": "本分析较低误差的节面走向 88°、倾角 77°；另一面误差只高 2.4%，低于 4.1% 的种子噪声，因此远场检验尚不能区分断层面。"
       },
       "approach": {
         "en": "Compare both planes with relocated aftershocks and static GNSS offsets, then repeat the fit on a curved fault.",

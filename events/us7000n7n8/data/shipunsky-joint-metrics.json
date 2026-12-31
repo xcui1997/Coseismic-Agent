@@ -1,0 +1,163 @@
+{
+  "source": {
+    "doi": "10.31431/1816-5524-2025-1-65-18-27",
+    "article": "https://doi.org/10.31431/1816-5524-2025-1-65-18-27",
+    "time_support": "five daily positions before and five after, day of event excluded; actual dates not specified",
+    "source_notice": "© 2025 authors; no explicit reuse licence identified in original PDF",
+    "selection": "18 original stations: close-set ARSN, PETS, PETT, PETR, PPK1, PPK2, PPK3 reduced to PETR, leaving 12 stations"
+  },
+  "method": {
+    "C9_training_count": 9,
+    "C9_conditional_holdout": [
+      "SPNS",
+      "MIL4",
+      "RADZ"
+    ],
+    "C12_training_count": 12,
+    "holdout_role": "Previously inspected holdout, sites excluded from C9 and its reference-mean computation; C12 includes all three.",
+    "weights": "unit weight per ENU component; published station RMS and interstation covariance are not used in the solver",
+    "reference": "For each run, center all observations and linear static Green functions on the mean over that run’s training sites, separately by component. This profiles out an arbitrary constant 3-component displacement for uniform least squares. Held-out sites use the training-site reference, not their own. A common translation is a sensitivity model; rotations or other spatially varying frame errors are not handled.",
+    "geometry": "all three use the identical ctrl geometry, body/surface waveforms and seed -7",
+    "waveform_role": "all waveforms are training data"
+  },
+  "model": {
+    "far_field_ctrl": {
+      "solution_sha256": "69692c8b8bd7b34e1da633fa2d1fb714ed0b93eb174888735d6dbadcbf6629a5",
+      "Mw": 7.0163479601289875,
+      "peak_slip_m": 1.3551138299999999,
+      "stf": {
+        "scalar_M0_Nm": 4.21232566533e+19,
+        "t05_s": 3.5972549464141133,
+        "t50_s": 7.523787958651373,
+        "t95_s": 33.085102225363464,
+        "t95_minus_t05_s": 29.48784727894935,
+        "exact_CDF_mass_fraction": 1.0000000000000002,
+        "latest_model_support_s": 42.76138489106624,
+        "definition": "Analytically integrated asymmetric-cosine rise/fall convolved with continuous uniform[0,max(dx,dy)/vrupt] subfault display box; fractional t_rup retained. This is saved-model STF reconstruction, not a BP radiation duration or a new inversion."
+      }
+    },
+    "joint_train9": {
+      "solution_sha256": "7897e0658c387256a9b9757fbfc798b18210572ad317fea99733400697a77ac8",
+      "Mw": 7.021753950772057,
+      "peak_slip_m": 1.49582962,
+      "stf": {
+        "scalar_M0_Nm": 4.291715514939e+19,
+        "t05_s": 3.694324743476296,
+        "t50_s": 8.063725556899922,
+        "t95_s": 33.276807020069704,
+        "t95_minus_t05_s": 29.582482276593407,
+        "exact_CDF_mass_fraction": 1.0000000000000004,
+        "latest_model_support_s": 46.21802489106624,
+        "definition": "Analytically integrated asymmetric-cosine rise/fall convolved with continuous uniform[0,max(dx,dy)/vrupt] subfault display box; fractional t_rup retained. This is saved-model STF reconstruction, not a BP radiation duration or a new inversion."
+      },
+      "native_static_closure_max_cm": 3.238525181359364e-08
+    },
+    "joint_train12": {
+      "solution_sha256": "6ca0b33a29ee28afd4c426bce8567bb293c73eace6d72d61807da0bd1b3749b8",
+      "Mw": 7.020634129472911,
+      "peak_slip_m": 1.5755697599999998,
+      "stf": {
+        "scalar_M0_Nm": 4.27514839554e+19,
+        "t05_s": 3.67452695295413,
+        "t50_s": 7.8131870050772605,
+        "t95_s": 20.71136773099132,
+        "t95_minus_t05_s": 17.036840778037188,
+        "exact_CDF_mass_fraction": 1.0,
+        "latest_model_support_s": 42.73001089106624,
+        "definition": "Analytically integrated asymmetric-cosine rise/fall convolved with continuous uniform[0,max(dx,dy)/vrupt] subfault display box; fractional t_rup retained. This is saved-model STF reconstruction, not a BP radiation duration or a new inversion."
+      },
+      "native_static_closure_max_cm": 6.01929304316906e-08
+    }
+  },
+  "gnss_rms_mm": {
+    "C9_reference": {
+      "ctrl_train9": 1.629483660873296,
+      "C9_train9": 1.221122961775064,
+      "ctrl_holdout3": 5.292391808484104,
+      "C9_holdout3": 5.42856291686091
+    },
+    "all12_reference": {
+      "ctrl_train12": 2.8873781308420976,
+      "C12_train12": 1.2074960393568115
+    }
+  },
+  "reference_translation_UNE_cm": {
+    "ctrl_ref9": [
+      -0.11597357270354045,
+      -0.19781489314295325,
+      0.34540951641377066
+    ],
+    "C9_ref9": [
+      -0.12094175244616262,
+      -0.11236136060723635,
+      0.17823505990326602
+    ],
+    "ctrl_ref12": [
+      -0.1520643828702625,
+      -0.3109217743269081,
+      0.4203006251577852
+    ],
+    "C12_ref12": [
+      -0.10435385139019149,
+      -0.14477579152809414,
+      0.20426079874553674
+    ]
+  },
+  "waveforms": {
+    "far_field_ctrl": {
+      "P": {
+        "records": 47,
+        "pooled_nrmse": 0.6776769483288472
+      },
+      "SH": {
+        "records": 33,
+        "pooled_nrmse": 0.8599854208854285
+      },
+      "Rayleigh": {
+        "records": 41,
+        "pooled_nrmse": 0.4568969231309744
+      },
+      "Love": {
+        "records": 24,
+        "pooled_nrmse": 0.6730020679172076
+      }
+    },
+    "joint_train9": {
+      "P": {
+        "records": 47,
+        "pooled_nrmse": 0.708462704403694
+      },
+      "SH": {
+        "records": 33,
+        "pooled_nrmse": 0.8628924996048593
+      },
+      "Rayleigh": {
+        "records": 41,
+        "pooled_nrmse": 0.5165937284973834
+      },
+      "Love": {
+        "records": 24,
+        "pooled_nrmse": 0.6799092780052044
+      }
+    },
+    "joint_train12": {
+      "P": {
+        "records": 47,
+        "pooled_nrmse": 0.6908078641094089
+      },
+      "SH": {
+        "records": 33,
+        "pooled_nrmse": 0.8547161089059327
+      },
+      "Rayleigh": {
+        "records": 41,
+        "pooled_nrmse": 0.5452481532717985
+      },
+      "Love": {
+        "records": 24,
+        "pooled_nrmse": 0.6989576105835408
+      }
+    }
+  },
+  "objective_note": "Final native modelling_summary resets the static coefficient in the print path; omitted. The printed objective is not a complete joint objective."
+}
