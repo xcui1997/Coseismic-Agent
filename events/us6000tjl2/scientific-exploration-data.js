@@ -19,8 +19,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2017-10-31",
       "url": "https://doi.org/10.1785/0120170127",
       "summary": {
-        "en": "Abstract read. Relocated earthquakes in the Cauca cluster form a continuous 20 km thick intraslab zone dipping 33–43°, plus two fingers in the mantle wedge.",
-        "zh": "已读摘要。考卡地震丛重定位后形成连续、厚 20 km、倾角 33–43° 的板内地震带，另有两条伸入地幔楔的指状带。"
+        "en": "Original results and discussion: the ~20 km zone excludes the shallow finger groups and region C. The authors interpret the two fingers above the inferred slab as mantle-wedge seismicity; this is regional context.",
+        "zh": "原文结果与讨论：约 20 km 厚的地震带不包括较浅的指状地震群和 C 区。作者将推定板片上方的两组指状地震解释为地幔楔地震，属于区域背景。"
       }
     },
     {
@@ -97,8 +97,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2021-07-12",
       "url": "https://doi.org/10.1177/87552930211027585",
       "summary": {
-        "en": "Publisher abstract: a regional ground-motion model derived from 539 records and 60 subduction events, including forearc/backarc terms.",
-        "zh": "出版社摘要：基于 60 次俯冲地震的 539 条记录建立区域地震动模型，包含弧前、弧后项。"
+        "en": "Original data and conclusions: the regional ground-motion model uses 539 horizontal records from 60 subduction events at 90 stations, with forearc/backarc and site terms.",
+        "zh": "原文数据与结论：区域地震动模型采用 90 个台站记录的 60 次俯冲地震、539 条水平分量记录，包含弧前/弧后及场地项。"
       }
     },
     {
@@ -127,8 +127,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "这次 116 km 深的地震是否向西南破裂，并在晚期才释放大部分矩？"
       },
       "background": {
-        "en": "The nearby Cauca cluster forms an approximately 20 km thick intraslab seismic zone [[chang2017]]. Its 69 small-to-moderate focal mechanisms imply heterogeneous stress and a regional average that rotates with slab geometry [[chang2019]].",
-        "zh": "邻近考卡地震丛形成约 20 km 厚的板内地震带 [[chang2017]]；69 个小至中等地震机制显示应力不均，区域平均应力轴随板片形态旋转 [[chang2019]]。"
+        "en": "Excluding shallow groups, the nearby Cauca cluster forms an approximately 20 km thick intraslab seismic zone [[chang2017]]. Its 69 small-to-moderate focal mechanisms imply heterogeneous stress and a regional average that rotates with slab geometry [[chang2019]].",
+        "zh": "排除较浅的地震群后，邻近考卡地震丛形成约 20 km 厚的板内地震带 [[chang2017]]；69 个小至中等地震机制显示应力不均，区域平均应力轴随板片形态旋转 [[chang2019]]。"
       },
       "finding": {
         "en": "The fit prefers the plane striking 228° beyond the noise. Moment release starts weakly, grows after about 30 s and is strongest near the southwest end of the grid; the selected FF model has Tmain 58.0 s and t95 56.2 s. No back-projection array passes the resolution check, so its southwestward drift is support only. Slip at the grid edge means the length and the late peak may change with a larger grid.",
