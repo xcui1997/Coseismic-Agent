@@ -32,8 +32,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2009-12-01",
       "url": "https://doi.org/10.2113/gssajg.112.3-4.359",
       "summary": {
-        "en": "Abstract read. The 1929 earthquake (magnitude 8.3) was a normal-faulting event near the northwestern corner of the arc, interpreted as a lateral tear in the plate.",
-        "zh": "已读摘要。1929 年地震（8.3 级）是岛弧西北角附近的正断层事件，被解释为板块的侧向撕裂。"
+        "en": "Original pp. 359–370: the separate 1929 event has historical Pasadena magnitude M_PAS 8.3 and inverted moment 1.7 × 10²¹ N m; its steep normal fault is interpreted as a lateral plate tear. Far-field tsunami results are modeled scenarios.",
+        "zh": "原刊第 359–370 页：另一次 1929 年地震的历史 Pasadena 震级 M_PAS 为 8.3，反演地震矩为 1.7 × 10²¹ N m；陡倾正断层被解释为板块侧向撕裂。远场海啸结果为情景模拟。"
       }
     },
     {
