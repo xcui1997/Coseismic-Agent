@@ -19,8 +19,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2005-07",
       "url": "https://doi.org/10.1029/2005jb003648",
       "summary": {
-        "en": "Abstract read. GPS velocities suggest a locked interface above about 50 km depth in southern Kamchatka, where the 1952 Mw 9 earthquake occurred, and significant aseismic slip north of about 53°N.",
-        "zh": "已读摘要。GPS 速度表明堪察加南部约 50 km 以浅的界面闭锁（1952 年 Mw 9 地震发生段），约 53°N 以北有明显无震滑动。"
+        "en": "Original pp. 13–15: historical rupture regions were reduced in a forward locking scenario; regional GPS velocities support heterogeneous coupling, not a measured 2025 core size.",
+        "zh": "原刊第 13–15 页：正演闭锁方案缩小了历史破裂区；区域 GPS 速度支持耦合不均匀，而非测得 2025 年核心尺度。"
       }
     },
     {
@@ -32,8 +32,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2023-02-22",
       "url": "https://doi.org/10.1029/2022gl101856",
       "summary": {
-        "en": "Abstract read. Before the 2013 M8.3 deep earthquake, shallow clusters, a landward GNSS transient and doubled intermediate-depth seismicity suggest a transient slab pull.",
-        "zh": "已读摘要。2013 年 M8.3 深震之前，浅部震群、GNSS 向陆瞬态运动以及中等深度地震活动率加倍，表明存在瞬态板片拉力。"
+        "en": "Original pp. 1, 4 and 6: a 2013 GNSS transient and seismicity change preceded the separate deep Okhotsk event; the slab-acceleration interpretation is regional context.",
+        "zh": "原刊第 1、4、6 页：2013 年 GNSS 瞬变和地震活动变化先于另一场鄂霍次克深震，板片加速解释仅作区域背景。"
       }
     },
     {
@@ -88,8 +88,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "破裂范围能够被约束到什么程度？"
       },
       "background": {
-        "en": "GPS modelling suggests small locked cores inside larger rupture zones in Kamchatka [[burgmann2005]]. Core size and full length may therefore differ.",
-        "zh": "GPS 模拟表明，堪察加的较大破裂区内只有较小的闭锁核心 [[burgmann2005]]。因此核心尺度与总长度可能不同。"
+        "en": "A 2005 GPS forward model tested small locked cores within larger historical rupture regions [[burgmann2005]]. Those assumed core sizes are regional context for comparing source-extent definitions.",
+        "zh": "2005 年 GPS 正演模型在历史较大破裂区内设置较小的闭锁核心 [[burgmann2005]]；这些假设的核心尺度仅为比较震源范围定义提供区域背景。"
       },
       "finding": {
         "en": "The three FF seeds give along-strike L80 of 28 km. The selected model has Tmain 26.2 s and t95 24.5 s. Continuous BP peaks are displayed as diagnostics alongside the FF model.",
@@ -139,8 +139,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "这次地震破裂的是闭锁界面下缘，还是其下的板片？"
       },
       "background": {
-        "en": "GPS data put the lower limit of locking near 50 km depth in southern Kamchatka [[burgmann2005]].",
-        "zh": "GPS 资料将堪察加南部闭锁下限置于约 50 km 深处 [[burgmann2005]]。"
+        "en": "A 2005 regional GPS model inferred southern locking above roughly 50 km and greater aseismic slip farther north [[burgmann2005]]; the local boundary for this event needs testing.",
+        "zh": "2005 年区域 GPS 模型推断南段约 50 km 以浅闭锁、更北侧无震滑动较多 [[burgmann2005]]；本事件处的界面边界仍需检验。"
       },
       "finding": {
         "en": "Our FF moment centroid is 50–52 km deep across seeds. The selected plane is steep (strike 37°, dip 65°), but three-seed plane comparison is unresolved.",
@@ -159,8 +159,7 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "结合板片几何及其不确定性，比较重定位事件、波形深度敏感性与两个候选节面。检验计划中。"
       },
       "preSources": [
-        "burgmann2005",
-        "rousset2023"
+        "burgmann2005"
       ],
       "postSources": [
         "filippova2026",

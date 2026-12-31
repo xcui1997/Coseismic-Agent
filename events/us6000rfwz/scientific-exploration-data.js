@@ -32,8 +32,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2012-12-28",
       "url": "https://doi.org/10.1029/2012gl054164",
       "summary": {
-        "en": "Abstract read. The 2012 thrust earthquake broke the subducting plate at about 30–50 km depth, possibly because of compression seaward of a locked megathrust.",
-        "zh": "已读摘要。2012 年逆冲地震在约 30–50 km 深处破裂俯冲板块，可能与闭锁逆冲界面向海一侧的挤压有关。"
+        "en": "Original pp. 1–3: a separate 2012 Mw 7.6 Philippine Trench earthquake ruptured within the incoming plate; its mechanisms are regional context.",
+        "zh": "原刊第 1–3 页：另一场 2012 年菲律宾海沟 Mw 7.6 地震发生在俯冲板块内，其机制仅作区域背景。"
       }
     },
     {
@@ -45,8 +45,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2012-02",
       "url": "https://doi.org/10.1016/j.jseaes.2011.07.028",
       "summary": {
-        "en": "Title and metadata read. Study of uplifted marine terraces and prehistoric offshore earthquakes.",
-        "zh": "已读标题与元数据。研究抬升海成阶地与史前近海地震。"
+        "en": "Publisher abstract and methods excerpt: Holocene marine terraces along about 80 km of Davao Oriental coastline record long-term uplift, not this event’s displacement.",
+        "zh": "出版社摘要与方法节选：达沃东部约 80 km 海岸的全新世海成阶地记录长期抬升，并非本事件位移。"
       }
     },
     {
@@ -153,8 +153,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "陆上 InSAR 能否区分两个断层面？"
       },
       "background": {
-        "en": "Uplifted terraces on this coast have been linked with offshore earthquakes [[ramos2012]], so vertical motion on land may be informative.",
-        "zh": "该海岸的抬升阶地曾与近海地震相联系 [[ramos2012]]，因此陆上垂直形变可能有用。"
+        "en": "Holocene marine terraces on the Davao Oriental coast record long-term deformation [[ramos2012]]. Event-specific land motion can be tested in the satellite line of sight.",
+        "zh": "达沃东部海岸的全新世海成阶地记录了长期形变 [[ramos2012]]；本事件陆地运动可沿卫星视线方向检验。"
       },
       "finding": {
         "en": "We have not calculated surface motion. Peak slip ranges from 1.85 to 3.15 m in our tests. The kept model uses a 4 km/s speed cap, which fits best; this is not a measured rupture speed.",

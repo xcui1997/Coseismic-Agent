@@ -19,8 +19,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2005-07",
       "url": "https://doi.org/10.1029/2005jb003648",
       "summary": {
-        "en": "Abstract read. GPS velocities suggest a locked interface above about 50 km depth in southern Kamchatka, where the 1952 Mw 9 earthquake occurred, and significant aseismic slip north of about 53°N.",
-        "zh": "已读摘要。GPS 速度表明堪察加南部约 50 km 以浅的界面闭锁（1952 年 Mw 9 地震发生段），约 53°N 以北有明显无震滑动。"
+        "en": "Original pp. 13–15: historical rupture regions were reduced in a forward locking scenario; regional GPS velocities support heterogeneous coupling, not a measured 2025 core size.",
+        "zh": "原刊第 13–15 页：正演闭锁方案缩小了历史破裂区；区域 GPS 速度支持耦合不均匀，而非测得 2025 年核心尺度。"
       }
     },
     {
@@ -32,8 +32,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2001-12-01",
       "url": "https://doi.org/10.1785/0119990116",
       "summary": {
-        "en": "Abstract read. Broadband P waves show one high-slip asperity and two weaker ones in the 1997 earthquake. Foreshocks and large aftershocks lay outside the asperities.",
-        "zh": "已读摘要。宽频带 P 波显示 1997 年地震有一个高滑动凹凸体与两个较弱凹凸体。前震与大余震位于凹凸体之外。"
+        "en": "Original pp. 1619–1620 and 1625–1627: the 1997 Kronotsky foreshocks lay outside two modelled main asperities.",
+        "zh": "原刊第 1619–1620、1625–1627 页：1997 年克罗诺茨基前震位于模型两个主要凹凸体之外。"
       }
     },
     {
@@ -114,8 +114,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "破裂范围能够被约束到什么程度？"
       },
       "background": {
-        "en": "GPS modelling suggests that large Kamchatka earthquakes have small locked cores inside larger rupture zones [[burgmann2005]]. A compact core and a long rupture could then both be true.",
-        "zh": "GPS 模拟表明，堪察加大地震在较大的破裂区内只有较小的闭锁核心 [[burgmann2005]]。因此紧凑核心与较长破裂可能同时成立。"
+        "en": "A 2005 GPS forward model tested small locked cores within larger historical rupture regions [[burgmann2005]]. Those assumed core sizes are regional context for comparing source-extent definitions.",
+        "zh": "2005 年 GPS 正演模型在历史较大破裂区内设置较小的闭锁核心 [[burgmann2005]]；这些假设的核心尺度仅为比较震源范围定义提供区域背景。"
       },
       "finding": {
         "en": "The selected FF has along-strike L80 of 34–41 km across seeds, Tmain 21.8 s and t95 47.4 s. Nearby earthquakes were flagged by the catalogue screen; their effects on the W-phase and surface-wave records require testing.",
@@ -165,8 +165,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "这次地震是否破裂了浅部板块界面？"
       },
       "background": {
-        "en": "The interface here dips about 15° and is locked to the south [[burgmann2005]]. In 1997, foreshocks lay outside the main slip areas [[zobin2001]].",
-        "zh": "此处界面倾角约 15°，南侧闭锁 [[burgmann2005]]。1997 年的前震位于主滑动区之外 [[zobin2001]]。"
+        "en": "The 2005 regional model assumed a roughly 15° dipping interface and inferred southern locking [[burgmann2005]]. In the separate 1997 Kronotsky event, foreshocks lay outside the modelled main asperities [[zobin2001]].",
+        "zh": "2005 年区域模型假设界面倾角约 15°，并推断南段闭锁 [[burgmann2005]]。另一场 1997 年克罗诺茨基地震的前震位于模型主要凹凸体之外 [[zobin2001]]。"
       },
       "finding": {
         "en": "The selected model uses a steep plane (strike 45°, dip 65°), but three-seed plane comparison is unresolved (4.79% objective difference against 4.26% seed noise).",
