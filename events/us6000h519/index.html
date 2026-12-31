@@ -5,12 +5,12 @@
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <meta content="Far-field source report for us6000h519." name="description"/>
 <title>2022 M7.3 57 km ENE of Namie, Japan | Rupture Analysis</title>
-<link href="../../assets/style.css?v=31ad14d838" rel="stylesheet"/>
+<link href="../../assets/style.css?v=969d002149" rel="stylesheet"/>
 <script>document.documentElement.classList.add("js");</script>
-<script defer="" src="../../assets/tabs.js?v=31ad14d838"></script>
-<link href="../../assets/scientific-exploration.css?v=31ad14d838" rel="stylesheet"/><script defer="" src="scientific-exploration-data.js?v=31ad14d838"></script><script defer="" src="../../assets/scientific-exploration.js?v=31ad14d838"></script></head>
+<script defer="" src="../../assets/tabs.js?v=969d002149"></script>
+<link href="../../assets/scientific-exploration.css?v=969d002149" rel="stylesheet"/><script defer="" src="scientific-exploration-data.js?v=969d002149"></script><script defer="" src="../../assets/scientific-exploration.js?v=969d002149"></script></head>
 <body>
-<header class="site-header"><div class="wrap header-inner"><a class="brand" href="../../index.html?v=31ad14d838">EARTHQUAKE <span>RESEARCH</span></a><div class="header-actions"><span class="header-note">Event report · Research results</span><nav aria-label="Select language" class="language-switch"><a href="index-zh.html?v=31ad14d838" lang="zh-CN">中文</a><a aria-current="page" href="index.html?v=31ad14d838" lang="en">English</a></nav></div></div></header>
+<header class="site-header"><div class="wrap header-inner"><a class="brand" href="../../index.html?v=969d002149">EARTHQUAKE <span>RESEARCH</span></a><div class="header-actions"><span class="header-note">Event report · Research results</span><nav aria-label="Select language" class="language-switch"><a href="index-zh.html?v=969d002149" lang="zh-CN">中文</a><a aria-current="page" href="index.html?v=969d002149" lang="en">English</a></nav></div></div></header>
 <main id="top">
 <section class="hero wrap">
 <div class="eyebrow">EVENT REPORT <span> / </span> US6000H519</div>
@@ -38,7 +38,7 @@
 <div class="section-head"><p class="kicker">OVERVIEW</p><h2>Event overview</h2></div>
 <div class="section-body">
 <p class="lead">Own W-phase M<sub>w</sub> 7.36 (11/55/88 · 195/35/93). B1: peak slip 1.2–2.3 m, duration ≈ 22 s (22–41 s); fault plane not resolved. No reference mechanism or model is used as input (D-04).</p>
-<div class="status-note"><strong>Progress</strong><span>A, B1, B2 and the research questions are complete. C has not been run.</span></div>
+<div class="status-note"><strong>Progress</strong><span>A, B1, B2 and matched GNSS joint trials for both planes are available.</span></div>
 </div>
 </section>
 <div aria-labelledby="tab-automatic" id="panel-automatic" role="tabpanel" tabindex="0">
@@ -100,7 +100,7 @@
 <section class="section stage-section" id="nearfield">
 <div class="section-head"><div class="stage-marker small">C</div><p class="kicker">JOINT INVERSION</p><h2>Near-field joint inversion</h2></div>
 <div class="section-body">
-<div class="empty-state"><span aria-hidden="true" class="empty-mark">—</span><div><h3>Not yet available</h3><p>No near-field joint inversion has been run for this event.</p></div></div>
+<p class="slot-summary">NP1 joint15: training GNSS RMS 7.43 → 4.43 mm; NP2: 4.01 → 2.03 mm. Four nonblind held-out stations are shown separately.</p><figure><img alt="Slip and GNSS comparison for both fault planes" loading="lazy" src="figures/fukushima2022_slip_gnss.png"/><figcaption>Same-plane far-field controls and 15-station joint models, common slip scale; observations black, predictions blue; colored circles are above-noise BP grid-peak fits from all four arrays, bounded for display by the largest plotted model t95. Most windows are later than predicted pP and BP/FF clocks are not calibrated. Red triangles are C11 nonblind holdouts (all used in C15). Seven-day GNSS window spans the preceding M6.1.</figcaption></figure><figure><img alt="Station displacement fits" loading="lazy" src="figures/fukushima2022_station_components.png"/><figcaption>East and north offsets relative to J154. Red labels: nonblind C11 holdouts; gray: J549, not fit.</figcaption></figure><figure><img alt="Representative waveform fits" loading="lazy" src="figures/fukushima2022_waveforms.png"/><figcaption>One training trace per family nearest the median per-trace NRMSE change, for each same-plane control and joint15 pair.</figcaption></figure><div class="metrics"><div><span>NP1 · training RMS</span><b>7.43 → 4.43 mm</b></div><div><span>NP2 · training RMS</span><b>4.01 → 2.03 mm</b></div><div><span>NP1 · 4 held out</span><b>4.99 → 4.70 mm</b></div><div><span>NP2 · 4 held out</span><b>4.40 → 2.51 mm</b></div></div><p class="figure-links"><a href="data/fukushima2022-joint-models.zip">Saved models</a> · <a href="data/fukushima2022-joint-metrics.json">Metrics and provenance</a> · <a href="https://doi.org/10.1186/s40623-023-01838-z">Kobayashi et al. 2023</a></p><details class="aux"><summary>Supporting figures and notes</summary><div class="details-body"><p>NGL IGS20 daily positions from 15 GSI stations: 17–23 March minus 9–15 March 2022, relative to station J154 (GSI 950154); horizontal components only. All offsets share the reference and thus have correlated errors. The window spans the nearby M6.1, the mainshock and later activity.</p></div></details><details><summary>GEONET and NGL processing comparison</summary><div class="details-body"><p>For J550 relative to J154, GSI F5 and NGL IGS20 horizontal offsets agree within 0.6 mm per component for the chosen seven-day windows. They process overlapping observations and are not independent datasets.</p></div></details><details><summary>Model and published-study comparison</summary><div class="details-body"><p>Kobayashi et al. jointly used strong motion, teleseismic and GSI F5 data, and found >4 m slip on an ESE-dipping variable-dip geometry. Here NP1 is a single 11°/55° ESE-dipping plane, NP2 a single 195°/35° WNW-dipping plane. Peak slips ctrl → joint15 are 2.05 → 2.40 m (NP1) and 1.73 → 1.78 m (NP2). These use different geometries, data and regularization.</p><p>Training NRMSE ctrl → joint15 (P / SH / Rayleigh / Love): NP1 0.68 / 1.06 / 0.43 / 0.68 → 0.70 / 1.03 / 0.43 / 0.68; NP2 0.67 / 1.07 / 0.50 / 0.69 → 0.73 / 1.02 / 0.49 / 0.70.</p></div></details>
 </div>
 </section>
 </div>
