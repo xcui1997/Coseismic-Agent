@@ -55,11 +55,11 @@ window.SCIENTIFIC_EXPLORATION = {
       "title": "Estimating Ground Motion Amplification Directivity Using Azimuthal HVSR Method: Mw 7.6 Molucca Sea Earthquake, Indonesia (2026)",
       "authors": "A. Khalqillah and M. Umar",
       "journal": "E3S Web of Conferences, 744, 01007",
-      "date": "2026",
+      "date": "2026-09-28",
       "url": "https://doi.org/10.1051/e3sconf/202674401007",
       "summary": {
-        "en": "Abstract read. Site-amplification study at three stations. It names an Mw 7.6 event on 1 April 2026; the date matches this event, but USGS gives Mw 7.4.",
-        "zh": "已读摘要。三个台站的场地放大研究。文中称 2026 年 4 月 1 日的 Mw 7.6 地震；日期与本事件相同，但 USGS 为 Mw 7.4。"
+        "en": "Abstract: earthquake and noise HVSR from three stations; station-dependent amplification directions. Not an independent slip or rupture-direction inversion.",
+        "zh": "摘要：三个台站的地震与噪声 HVSR，场地放大方向因台站而异；不是独立的滑动或破裂方向反演。"
       }
     },
     {
@@ -73,6 +73,19 @@ window.SCIENTIFIC_EXPLORATION = {
       "summary": {
         "en": "Product data read: Mww 7.4, 30.5 km; finite fault peak slip 1.02 m. Comparison only.",
         "zh": "已读产品数据：Mww 7.4, 30.5 km；有限断层最大滑动 1.02 m。仅作对照。"
+      }
+    },
+    {
+      "id": "gunawan2016molucca",
+      "phase": "pre",
+      "title": "Splay-fault rupture during the 2014 Mw7.1 Molucca Sea, Indonesia, earthquake determined from GPS measurements",
+      "authors": "E. Gunawan, M. Kholil and I. Meilano",
+      "journal": "Physics of the Earth and Planetary Interiors, 259, 29–33",
+      "date": "2016-08-28",
+      "url": "https://doi.org/10.1016/j.pepi.2016.08.009",
+      "summary": {
+        "en": "Full paper, pp. 1–2: three GPS sites for the separate 2014 event favor a 65° west-dipping splay over a 25° plane; reported coastal waves of 3 cm and 9 cm at Manado and Jailolo.",
+        "zh": "全文第 1–2 页：独立的 2014 年事件用三个 GPS 台站比较 65° 西倾分支与 25° 节面，偏好前者；文中报告万鸦老和 Jailolo 沿岸海浪分别为 3 cm 和 9 cm。"
       }
     }
   ],
@@ -130,8 +143,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "此处陡倾逆冲断层被推断至少深入上地幔 15 km [[mccaffrey1991]]。"
       },
       "finding": {
-        "en": "The fault model gives a centroid at 32 km, the point source 20 km and USGS 30.5 km. Peak slip is 2.04 m, but tests range from 1.30 to 3.09 m. The lower limit of slip is therefore not known.",
-        "zh": "断层模型矩心深 32 km，点源为 20 km，USGS 为 30.5 km。最大滑动为 2.04 m，但各项检验范围为 1.30–3.09 m。因此滑动下界未知。"
+        "en": "The FF moment centroid is 32 km and the W-phase point centroid is 20 km; their different source representations do not establish the deepest slip. Peak slip is 2.04 m across tested models 1.30–3.09 m.",
+        "zh": "FF 矩心深度为 32 km，W-phase 点源矩心为 20 km；不同的震源表示不能确定滑动下界。最大滑动为 2.04 m，测试模型为 1.30–3.09 m。"
       },
       "approach": {
         "en": "Fit pP and sP delays, and repeat the inversion with grids of different depth.",
@@ -142,26 +155,62 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "H1：滑动限于约 35 km 以浅。H2：滑动延伸到上地幔。"
       },
       "test": {
-        "en": "H2 predicts a misfit gain larger than the seed noise when deeper rows are added; H1 predicts none. Not yet run.",
-        "zh": "H2 预测加入更深网格行后，拟合改善超过种子噪声；H1 预测无改善。尚未进行。"
+        "en": "Compare held-out depth phases and waveform fits for deep and shallow grids, against between-seed variability. A larger grid alone does not establish deeper slip.",
+        "zh": "比较深浅网格对留出深度震相及波形的拟合，并与不同随机种子的变化比较；仅扩大网格不能证实深部滑动。"
       },
       "preSources": [
         "mccaffrey1991"
       ],
       "postSources": [
-        "usgs_us6000slss",
+        "usgs_us6000slss"
+      ]
+    },
+    {
+      "id": "coastal-risk-45",
+      "category": {
+        "en": "Earthquake hazard",
+        "zh": "地震风险"
+      },
+      "title": {
+        "en": "How sensitive are coastal tsunami waves and shaking to fault geometry and site response?",
+        "zh": "沿岸海啸与震动对断层几何及场地响应有多敏感？"
+      },
+      "background": {
+        "en": "In the separate 2014 Molucca Sea event, GPS favored a steep splay and the paper reports small waves at Manado and Jailolo [[gunawan2016molucca]].",
+        "zh": "在独立的 2014 年马鲁古海事件中，GPS 支持较陡分支断层，论文报告万鸦老和 Jailolo 出现小海浪 [[gunawan2016molucca]]。"
+      },
+      "finding": {
+        "en": "Our two nodal planes are not resolved by the current seed test; coastal water displacement and shaking may therefore depend on which geometry is used.",
+        "zh": "当前随机种子检验无法区分两个节面，沿岸水体位移和震动可能因断层几何而异。"
+      },
+      "approach": {
+        "en": "Model tsunami generation for both fault planes and evaluate coastal arrival times against tide gauges; compare site-response spectra and directional shaking across stations.",
+        "zh": "分别模拟两节面的海啸，并用潮位站检验沿岸到时；对比各台站场地响应谱和方位震动。"
+      },
+      "hypotheses": {
+        "en": "H1: fault geometry dominates coastal wave predictions. H2: local bathymetry and site effects dominate the spatial differences.",
+        "zh": "H1：断层几何主导沿岸海浪预测。H2：局部海底地形及场地效应主导空间差异。"
+      },
+      "test": {
+        "en": "Run matched source and bathymetry scenarios, then compare held-out tide gauges and directional spectra.",
+        "zh": "运行匹配的震源与海底地形情景，比较留出的潮位站及方位谱。"
+      },
+      "preSources": [
+        "gunawan2016molucca"
+      ],
+      "postSources": [
         "khalqillah2026"
       ],
       "researchHighlights": [
         {
           "sourceId": "khalqillah2026",
           "finding": {
-            "en": "Uses Mw 7.6 for a Molucca Sea event on 1 April 2026.",
-            "zh": "对 2026 年 4 月 1 日马鲁古海地震采用 Mw 7.6。"
+            "en": "The published abstract reports station-dependent directional amplification from earthquake and noise records.",
+            "zh": "发表摘要报告由地震与噪声记录得到的、随台站变化的方位放大。"
           },
           "learning": {
-            "en": "Its value is not a source study. Our Mw (7.39) and the USGS value (7.4) agree.",
-            "zh": "该数值并非震源研究结果。我们的 Mw（7.39）与 USGS（7.4）一致。"
+            "en": "Use station responses to test the shaking part of the question; they do not by themselves identify the rupture plane.",
+            "zh": "可用台站响应检验震动部分；单凭这些结果不能确定破裂面。"
           }
         }
       ]

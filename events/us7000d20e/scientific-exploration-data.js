@@ -61,6 +61,19 @@ window.SCIENTIFIC_EXPLORATION = {
         "en": "Product data read: Mww 7.0, 80.5 km. Comparison only.",
         "zh": "已读产品数据：Mww 7.0, 80.5 km。仅作对照。"
       }
+    },
+    {
+      "id": "madlazim2024",
+      "phase": "post",
+      "title": "Implementing and evaluating an automatic centroid moment tensor procedure for the Indonesia region and surrounding areas",
+      "authors": "Madlazim et al.",
+      "journal": "Earth and Planetary Physics, 8, 609–620",
+      "date": "2024",
+      "url": "https://doi.org/10.26464/epp2024039",
+      "summary": {
+        "en": "Full article: the 2021 Talaud event is listed in Tables 2 and 3.",
+        "zh": "全文：表 2 与表 3 列出 2021 年塔劳群岛事件。"
+      }
     }
   ],
   "questions": [
@@ -79,8 +92,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "菲律宾海板片 [[fan2018]]、马鲁古海板块 [[zhangq2017]] 与俯冲的岛弧段 [[lallemand1998]] 都可能位于本震源附近。"
       },
       "finding": {
-        "en": "Our depths agree with USGS: 82 km (finite fault), 90 km (W phase), 80.5 km (USGS). The mechanism is reverse, with a plane dipping 67° toward the west and one dipping 25°. The data do not say which one slipped.",
-        "zh": "本分析深度与 USGS 一致：82 km（有限断层）、90 km（W-phase）、80.5 km（USGS）。机制为逆断层，一个节面向西倾 67°，另一个倾角 25°。资料不能判断哪个滑动。"
+        "en": "Our FF moment centroid is at 82.1 km and the W-phase centroid at 90 km. The mechanism is reverse, with nodal planes dipping 67° and 25°; the far-field fit does not resolve the plane.",
+        "zh": "本分析 FF 矩心为 82.1 km、W-phase 矩心为 90 km。机制为逆断，两个节面分别倾 67° 与 25°；远场拟合尚未分辨断层面。"
       },
       "approach": {
         "en": "Relocate regional earthquakes at 50–150 km depth and map the slab surfaces around the hypocentre.",
@@ -100,7 +113,21 @@ window.SCIENTIFIC_EXPLORATION = {
         "zhangq2017"
       ],
       "postSources": [
-        "usgs_us7000d20e"
+        "usgs_us7000d20e",
+        "madlazim2024"
+      ],
+      "researchHighlights": [
+        {
+          "sourceId": "madlazim2024",
+          "finding": {
+            "en": "The published regional CMT has a nodal plane of 189°/73°/97°.",
+            "zh": "发表的区域 CMT 给出一个节面 189°/73°/97°。"
+          },
+          "learning": {
+            "en": "Compare mechanisms and independent depth estimates before relating the event to a slab.",
+            "zh": "结合独立深度估计比较机制，再判断事件与板片的关系。"
+          }
+        }
       ]
     },
     {
