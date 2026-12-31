@@ -118,16 +118,16 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "班达盆地内预期有多条走滑断层活动 [[mccaffrey1988]]。"
       },
       "finding": {
-        "en": "The M6.7 occurred 58.2 s before the M7.1 and appears in the saved W-phase, FF body and surface-wave windows. The catalogue-derived moment ratio is 0.251; its actual effect on Mw and slip has not been measured.",
-        "zh": "M6.7 比 M7.1 早 58.2 秒，位于保存的 W-phase、FF 体波与面波时间窗内。由目录震级估算的矩比为 0.251；对 Mw 与滑动的实际影响尚未测量。"
+        "en": "The M6.7 occurred 58.2 s earlier. An ak135 test predicts its direct P/S outside all 36 saved body-wave windows; coda, other phases and the long-period windows remain to be checked. Its actual effect is unquantified.",
+        "zh": "M6.7 早 58.2 秒发生。ak135 检验预测其直达 P/S 均在 36 条保存体波窗之外；尾波、其他震相及长周期窗仍待检查，实际影响尚未量化。"
       },
       "approach": {
         "en": "Invert both events together: two point sources for the W phase and two fault planes for the body waves.",
         "zh": "联合反演两次事件：W-phase 用两个点源，体波用两个断层面。"
       },
       "hypotheses": {
-        "en": "H1: separate events, and our moment is too high. H2: the M6.7 is well separated in the body waves and changes little. H3: both are one rupture in two stages.",
-        "zh": "H1：两次独立地震，本分析矩偏高。H2：M6.7 在体波中可清楚分开，影响很小。H3：两者为同一破裂的两个阶段。"
+        "en": "H1: the earlier event contributes measurable coda or long-period energy. H2: its contribution to the selected records is small.",
+        "zh": "H1：前一事件贡献可测的尾波或长周期能量。H2：其对选定记录的贡献较小。"
       },
       "test": {
         "en": "Fit both origins jointly and compare held-out waveforms with a single-source fit; use synchronized GNSS records if obtained to constrain the time histories.",

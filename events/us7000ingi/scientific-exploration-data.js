@@ -75,24 +75,24 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "附近两次大地震对本分析震级有多大影响？"
       },
       "background": {
-        "en": "W-phase inversion is difficult when another large earthquake occurs shortly before the target. The proven remedy is to subtract the synthetics of the earlier event [[duputel2012]].",
-        "zh": "若目标地震前不久有另一大地震，W 震相反演会遇到困难；已验证的办法是减去前一事件的合成波形 [[duputel2012]]。"
+        "en": "W-phase waveforms may be disturbed by an earlier large earthquake. Duputel et al. modeled and subtracted earlier-event synthetics in such cases [[duputel2012]].",
+        "zh": "W-phase 波形可能受到先前大震扰动。Duputel 等在这类情形下模拟并减去前一事件合成波形 [[duputel2012]]。"
       },
       "finding": {
-        "en": "An M6.8 occurred 12 min before, 0.1° away, and an M6.6 followed 23 min after, 0.5° away. The existing ak135 screen predicts no direct P/S arrival from either event inside the 30 saved body-wave windows. Coda, other phases and W-phase windows remain to be checked; any effect on Mw is unquantified.",
-        "zh": "震前 12 分钟、0.1° 处发生 M6.8，震后 23 分钟、0.5° 处发生 M6.6。既有 ak135 筛查预测两次事件的直达 P/S 均不落入 30 条已保存体波窗；尾波、其他震相及 W 震相时窗仍需检查，对 Mw 的影响尚未量化。"
+        "en": "An M6.8 occurred 741 s before the target. The saved ak135 test predicts its direct P/S outside all 30 body-wave windows; coda, other phases and W-phase remain to be checked. The possible magnitude bias is unquantified.",
+        "zh": "目标事件前 741 秒发生 M6.8。保存的 ak135 检验预测其直达 P/S 均在 30 条体波窗外；尾波、其他震相与 W-phase 仍需检查，可能的震级偏差尚未量化。"
       },
       "approach": {
         "en": "Invert the three earthquakes together, or subtract synthetics of the M 6.8 and M 6.6 events before the W-phase inversion.",
         "zh": "联合反演三次地震，或在 W 震相反演前减去 M 6.8 与 M 6.6 地震的合成波形。"
       },
       "hypotheses": {
-        "en": "H1: the other events add little and M<sub>w</sub> stays near 6.95. H2: they add moment and the true value is near 6.8.",
-        "zh": "H1：其他事件贡献很小，M<sub>w</sub> 仍约 6.95。H2：它们增加了矩，真实值约 6.8。"
+        "en": "H1: prior-event coda or long-period energy changes the inversion. H2: its effect on the selected records is small.",
+        "zh": "H1：前一事件尾波或长周期能量改变反演。H2：其对选定记录的影响较小。"
       },
       "test": {
-        "en": "After subtraction, H1 predicts a change below 0.05 and H2 a drop above 0.1. Not yet run.",
-        "zh": "减去合成波形后，H1 预测变化小于 0.05，H2 预测下降超过 0.1。尚未进行。"
+        "en": "Fit or subtract a modeled earlier source and compare held-out traces, tensors and moment estimates across station subsets and source uncertainties.",
+        "zh": "拟合或减去前一震源模型，比较留出台站波形、矩张量及矩估计，并考虑台站子集与震源不确定度。"
       },
       "preSources": [
         "duputel2012"
@@ -116,8 +116,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "该板片中多数相似深震相互错开或不重叠 [[yu2012]]。相隔 12 分钟的两次大地震是否同属一条断层，是另一个问题。"
       },
       "finding": {
-        "en": "Our slip is compact (L80 about 26 km) and the 11 usable back-projection frames stay within 3 km of it. The main pulse ends at 13 s, but the range reaches 25 s. The fault plane is not resolved, and we did not relocate the M 6.8 event.",
-        "zh": "本分析滑动区紧凑（L80 约 26 km），11 个可用反投影帧都在其 3 km 内。主脉冲约 13 秒结束，但范围可到 25 秒。断层面未分辨，也未对 M 6.8 地震重定位。"
+        "en": "The retained FF has L80 26 km, Tmain 12.7 s and t95 25.3 s. The eleven-frame near-slip statistic is from an earlier reference-clock selection, not the current continuous BP figure; the M6.8 has not been relocated here.",
+        "zh": "保留 FF 的 L80 为 26 km、Tmain 12.7 秒、t95 25.3 秒。11 帧邻近滑动统计来自早期参考时钟选择，并非当前连续 BP 图的新测量；此处尚未重定位 M6.8。"
       },
       "approach": {
         "en": "Relocate the three events and their aftershocks relative to each other with differential P and pP times.",
@@ -128,8 +128,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "H1：同一平面上的相邻块体。H2：同一板片区域内的不同断层。H3：破裂区重叠。"
       },
       "test": {
-        "en": "The offset decides: along a nodal plane by about one rupture length (H1), off the plane (H2), or much less than a rupture length (H3). Not yet run.",
-        "zh": "由相对位移判定：沿节面约一个破裂长度（H1），偏离节面（H2），或远小于破裂长度（H3）。尚未进行。"
+        "en": "Relocate the events with uncertainty and compare possible plane geometry and rupture extent; hypocentre separation alone does not determine rupture overlap.",
+        "zh": "对事件重定位并估计误差，比较可能的断层几何与破裂范围；单靠震源间距不能确定破裂是否重叠。"
       },
       "preSources": [
         "yu2012",
