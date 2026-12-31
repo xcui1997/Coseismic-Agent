@@ -19,8 +19,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2015-11-25",
       "url": "https://doi.org/10.1093/gji/ggv452",
       "summary": {
-        "en": "Abstract read. Teleseismic tomography shows that the Nazca slab dips about 70° from about 150 to 410 km depth once it steepens inboard of the Peruvian flat slab. A slab tear along the north edge of the Nazca Ridge is proposed tentatively.",
-        "zh": "已读摘要。远震层析成像显示，纳斯卡板片在秘鲁平板段内侧变陡后，在约 150–410 km 深处倾角约 70°；初步提出纳斯卡海岭北缘可能有板片撕裂。"
+        "en": "Original pp. 472–474: tomography supports bending south of the Nazca Ridge and suggests, without directly resolving, a possible tear on its northern side.",
+        "zh": "原刊第 472–474 页：层析成像支持纳斯卡海岭南侧的板片弯曲，并提出北侧可能撕裂，但未直接分辨该撕裂。"
       }
     },
     {
@@ -32,8 +32,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2014-11-26",
       "url": "https://doi.org/10.1093/gji/ggu415",
       "summary": {
-        "en": "Abstract read. The slab dip increases gradually from flat to normal subduction, with no gap or vertical offset in the intraslab seismicity; the slab is warped, not torn.",
-        "zh": "已读摘要。板片倾角由平板向正常俯冲逐渐增大，板内地震活动没有空缺或垂向错断；板片是弯曲而非撕裂。"
+        "en": "Abstract and original pp. 534–535: seismicity and 2-D waveform models support smooth contortion across the southern Peru flat-to-normal slab transition.",
+        "zh": "摘要及原刊第 534–535 页：地震活动与二维波形模型支持秘鲁南部平板向正常俯冲过渡处连续弯曲。"
       }
     },
     {
@@ -45,8 +45,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2014-07",
       "url": "https://doi.org/10.1002/2013jb010856",
       "summary": {
-        "en": "Abstract read. Directivity of 163 earthquakes (Mw ≥ 5.7, 60–360 km deep) shows mainly subhorizontal faults where the slab dips normally; in strongly curved segments either nodal plane may slip.",
-        "zh": "已读摘要。163 次地震（Mw ≥ 5.7，深 60–360 km）的方向性显示，正常倾斜段以近水平断层为主；强烈弯曲段两个节面都可能滑动。"
+        "en": "Paper sections 3 and 5.1: of 163 catalog events, 78 had sufficient station distribution to test directivity; fault-plane orientations are determined for a subset.",
+        "zh": "论文第 3 和 5.1 节：163 个目录事件中，78 个有足够台站分布检验方向性；断层面走向只对其中一部分确定。"
       }
     },
     {
@@ -84,8 +84,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2024-08-17",
       "url": "https://doi.org/10.3390/s24165327",
       "summary": {
-        "en": "Same-event church accelerations and structural response; the raw data are available from the authors upon reasonable request.",
-        "zh": "本事件教堂加速度与结构响应；原始数据可向作者合理请求。"
+        "en": "Paper section 3.1 and Figures 3–5: same-event church base and wall-top accelerations describe building response; raw recordings are available by request.",
+        "zh": "论文第 3.1 节及图 3–5：本事件教堂基底及墙顶加速度描述建筑响应；原始记录可向作者申请。"
       }
     }
   ],
@@ -105,8 +105,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "在南美板片正常倾斜段，已识别的中深源断层多为近水平；在强烈弯曲段，两个节面都可能滑动 [[warren2014]]。"
       },
       "finding": {
-        "en": "Both nodal planes are steep (dips 74° and about 61°), so a subhorizontal fault is not an option. The planes differ by 1.0 % in misfit against 2.2 % seed noise. No array passes the resolution test, so the plane is unknown.",
-        "zh": "两个节面都较陡（倾角 74° 与约 61°），因此不存在近水平断层的可能。两面误差相差 1.0%，种子噪声为 2.2%；没有台阵通过分辨率检验，断层面未知。"
+        "en": "Both selected nodal planes are steep (dips 74° and about 61°); neither is subhorizontal. The planes differ by 1.0 % in misfit against 2.2 % seed noise. No array passes the resolution test, so the plane is unknown.",
+        "zh": "选定震源机制的两个节面都较陡（倾角 74° 与约 61°），均非近水平面。两面误差相差 1.0%，种子噪声为 2.2%；没有台阵通过分辨率检验，断层面未知。"
       },
       "approach": {
         "en": "Measure P and SH pulse widths against azimuth and relocate the aftershocks with regional stations.",

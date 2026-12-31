@@ -19,8 +19,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2012-04-23",
       "url": "https://doi.org/10.1111/j.1365-246x.2012.05390.x",
       "summary": {
-        "en": "Abstract read. A GPS block model gives coupling of about 0.6 on the Cocos interface off Chiapas and about 0.25 off Guatemala and El Salvador.",
-        "zh": "已读摘要。GPS 块体模型给出科科斯板块界面耦合系数：恰帕斯近海约 0.6，危地马拉与萨尔瓦多近海约 0.25。"
+        "en": "Original pp. 1223 and 1234: a GPS block model estimates coupling around 0.6 off Chiapas and 0.25 off Guatemala and El Salvador.",
+        "zh": "原刊第 1223、1234 页：GPS 块体模型估计恰帕斯近海耦合约 0.6，危地马拉及萨尔瓦多近海约 0.25。"
       }
     },
     {
@@ -32,8 +32,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2015-03-16",
       "url": "https://doi.org/10.1093/gji/ggu484",
       "summary": {
-        "en": "Abstract read. GPS offsets of the 2012 thrust earthquake give up to about 2 m of slip on about 30 × 30 km between 10 and 30 km depth.",
-        "zh": "已读摘要。2012 年逆冲地震的 GPS 位移给出约 30 × 30 km、10–30 km 深的破裂区，滑动最大约 2 m。"
+        "en": "Original pp. 856–857, 860: GPS offsets from the separate 2012 Champerico event yield about 2 m peak slip in a roughly 30 × 30 km area at 10–30 km depth.",
+        "zh": "原刊第 856–857、860 页：另一场 2012 年钱佩里科地震的 GPS 位移给出约 30 × 30 km、10–30 km 深的破裂区，峰值滑动约 2 m。"
       }
     },
     {
@@ -45,8 +45,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2017-12-11",
       "url": "https://doi.org/10.1002/2017gl076085",
       "summary": {
-        "en": "Abstract read. The 2017 Mw 8.2 normal-faulting rupture extended about 180 km along strike and from about 30 to 70 km depth in the subducted Cocos plate.",
-        "zh": "已读摘要。2017 年 Mw 8.2 正断层地震在俯冲的科科斯板片内沿走向延伸约 180 km，深度约 30–70 km。"
+        "en": "Original abstract and pp. 11828–11832: the separate 2017 Mw 8.2 Chiapas event involved intraslab normal faulting, examined with seismic, tsunami and geodetic observations.",
+        "zh": "原刊摘要及第 11828–11832 页：另一场 2017 年恰帕斯 Mw 8.2 地震为板内正断层事件，研究结合地震、海啸和大地测量观测。"
       }
     },
     {
@@ -143,8 +143,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "该区大震既发生在界面上 [[ellis2015]]，也发生在板片内 [[ye2017]]，因此较晚的独立震源可能在另一条断层上。"
       },
       "finding": {
-        "en": "The selected A model has Tmain 15.0 s and t95 41.6 s. A 28.3 s subfault-onset cap yields t95 28.3 s and data-misfit change +1.11% relative to the three-seed A-grid control mean. An M 6.4 aftershock 31 minutes later lies in the surface-wave windows.",
-        "zh": "所选 A 模型的 Tmain 为 15.0 秒、t95 为 41.6 秒。28.3 秒子断层起始时间上限得到 t95 28.3 秒，相对三种子 A 网格对照均值的数据误差变化 +1.11%。31 分钟后的 M 6.4 余震落在面波窗口内。"
+        "en": "The selected A model has Tmain 15.0 s and t95 41.6 s. A 28.3 s subfault-onset cap yields t95 28.3 s and data-misfit change +1.11% relative to the three-seed A-grid control mean. An M6.4 earthquake 31 min later is a catalogue-screen candidate; record-level overlap has not been established.",
+        "zh": "所选 A 模型的 Tmain 为 15.0 秒、t95 为 41.6 秒。28.3 秒子断层起始时间上限得到 t95 28.3 秒，相对三种子 A 网格对照均值的数据误差变化 +1.11%。31 分钟后的 M6.4 地震是目录宽筛候选，逐记录波形重叠尚未确认。"
       },
       "approach": {
         "en": "Fit the body waves alone with and without a late subevent, using synthetic tests for water-layer reverberations.",
