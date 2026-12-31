@@ -201,8 +201,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2021-10-30",
       "url": "https://doi.org/10.3906/yer-2101-18",
       "summary": {
-        "en": "Abstract read. A 43.1 km × 16 km rupture with 1.42 m of slip on a north-dipping normal fault reaching about 13 km depth.",
-        "zh": "已读摘要。破裂 43.1 km × 16 km，北倾正断层滑动 1.42 m，延伸至约 13 km 深。"
+        "en": "Original methods and results: the uniform-slip model is 43.1 × 16 km with 1.42 m slip; a separate distributed model uses a 43 × 30 km plane. Table 3 reports horizontal GPS offsets at 62 sites.",
+        "zh": "原文方法与结果：均匀滑动模型为 43.1 × 16 km、滑动 1.42 m；另在 43 × 30 km 平面上求分布滑动。表 3 报告 62 站水平 GPS 位移。"
       }
     },
     {
