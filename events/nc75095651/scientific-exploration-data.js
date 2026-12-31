@@ -84,8 +84,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2026-05-04",
       "url": "https://doi.org/10.1029/2026gl121743",
       "summary": {
-        "en": "Abstract read. Very few foreshocks and no sign of accelerating aseismic slip in the preceding month.",
-        "zh": "已读摘要。前震极少，震前一个月没有无震滑动加速的迹象。"
+        "en": "Full text read. A 60-day earthquake catalog examines 2024 foreshocks; the rupture-zone boundary uses the Atterholt fibre model.",
+        "zh": "已读全文。前后 60 天地震目录用于分析 2024 年前震；破裂区边界采用 Atterholt 光纤模型。"
       }
     },
     {
@@ -227,8 +227,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "破裂速度"
       },
       "title": {
-        "en": "Can far-field data see the reported change from subshear to supershear?",
-        "zh": "远场资料能否看到已报道的亚剪切到超剪切转变？"
+        "en": "Does rupture speed change as rupture approaches the creeping segment?",
+        "zh": "破裂接近蠕滑段时速度是否发生变化？"
       },
       "background": {
         "en": "Repeating events in 2008–2017 indicate that the easternmost Mendocino segment crept at about 65% of its long-term rate [[materna2018]]. A rupture entering a partly creeping segment may slow, stop or change speed.",
@@ -239,16 +239,16 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "我们的滑动分布在震中两侧，东侧更强。2–5 km/s 的速度上限拟合差异都在种子噪声（0.86%）内，因此无法检验速度变化。没有可用的反投影帧。矩率有多个脉冲；选定模型的 Tmain 为 44.9 秒、t95 为 41.9 秒。"
       },
       "approach": {
-        "en": "Make synthetic far-field records for a constant-speed rupture and for a pause followed by supershear, then invert both in the same way.",
-        "zh": "分别为匀速破裂和“停滞后超剪切”破裂生成合成远场记录，再用相同方法反演。"
+        "en": "Test constant, slowing, and accelerating rupture scenarios, including a transition above the shear-wave speed, using synthetic far-field records processed and inverted in the same way.",
+        "zh": "设置匀速、减速与加速破裂情景（包括超过剪切波速度的情形），对合成远场记录使用相同处理和反演流程。"
       },
       "hypotheses": {
-        "en": "H1: far-field P and SH waves can separate the two cases. H2: they cannot, and local fibre or strong-motion data are needed.",
-        "zh": "H1：远场 P 与 SH 波能区分两种情形。H2：不能区分，需要光纤或强震近场资料。"
+        "en": "H1: the far-field P and SH waves distinguish at least some speed histories. H2: those histories are unresolved without local fibre or strong-motion data.",
+        "zh": "H1：远场 P 与 SH 波可以区分至少部分速度演化。H2：缺少本地光纤或强震资料时，这些速度演化无法区分。"
       },
       "test": {
-        "en": "H1 predicts a fit difference above the seed noise for the synthetic cases. H2 predicts a flat speed scan like the real one. Not yet run.",
-        "zh": "H1 预测合成算例的拟合差异超过种子噪声。H2 预测速度扫描与真实资料一样平坦。尚未进行。"
+        "en": "Measure recovery and fit differences among the predefined synthetic scenarios across seeds; compare them with the 0.86% seed variation. Tests are planned.",
+        "zh": "对预设合成情景和不同种子测量恢复效果与拟合差异，并与 0.86% 的种子波动比较。检验计划中。"
       },
       "preSources": [
         "materna2018"
@@ -266,8 +266,8 @@ window.SCIENTIFIC_EXPLORATION = {
             "zh": "向东的亚剪切破裂在三联点附近停滞，随后转为超剪切。"
           },
           "learning": {
-            "en": "Gives a clear scenario for the synthetic test.",
-            "zh": "为合成检验提供了明确情景。"
+            "en": "A post-event observation to compare with the independently formulated speed-history tests.",
+            "zh": "作为事后观测，与独立提出的速度演化检验对照。"
           }
         },
         {
