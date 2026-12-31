@@ -1,0 +1,890 @@
+{
+  "source": {
+    "paper": "https://doi.org/10.12962/geoid.v20i2.8500",
+    "coordinates": "https://srgi.big.go.id/visual_gnss/20/5/23",
+    "coordinate_api": "https://srgi.big.go.id/api/cors/stations/119/-10.5/125/-4",
+    "coordinate_api_note": "Official BIG spatial map API supplies CPOK; other coordinates are on the official public station map. Coordinate epoch unspecified.",
+    "station_history": "https://big.go.id/uploads/content/Lakin/IGD/LAKIN_IGD_2021.pdf",
+    "reference": "ITRF2014 per paper, five-day difference around event, exact endpoints/averaging unspecified",
+    "coordinate_caveat": "current official live map; 2021 station continuity not established, no sub-metre historic coordinate claim",
+    "table_note": "All 12 reported stations. Eleven were located in the public real-time map and CPOK in the official public spatial API. Formal E/N/U errors are paper Table 1; current coordinates do not prove station continuity."
+  },
+  "method": {
+    "holdout_sites": [
+      "CBNA",
+      "CREO"
+    ],
+    "holdout_rule": "after reading observations and mapped location, geographically western (CREO) and northern (CBNA) diagnostic stations; nonblind",
+    "weight_note": "(6 mm / reported component SD mm)^2; native code uses weight * squared residual; common factor is normalised out; table 1 sdE/sdN/sdU; treated as reported component SD for diagonal relative inverse-variance weighting; full covariance and error correlations unspecified",
+    "geometry": "NP2 ctrl 17.39/89.09/41.19 and NP2 joint share grid; NP1 ctrl 286.59/48.81/178.80 and NP1 joint share separate grid. Both planes use same waveforms, seed, station selection, and weights; comparisons between distinct grids/slip are not an isolated plane test.",
+    "waveforms": "all are used as training data; selected traces are near median NRMSE change"
+  },
+  "NP2": {
+    "models": {
+      "far_field_ctrl": {
+        "solution_sha256": "1777b09b767da2ee6661c1207404b52a5b5db0ecbfbc2f913d56e7d3b7f345d2",
+        "Mw": 7.440819874135967,
+        "peak_slip_m": 5.82297913,
+        "stf": {
+          "scalar_M0_Nm": 1.8248610901e+20,
+          "t05_s": 4.354079643954276,
+          "t50_s": 19.72817315268166,
+          "t95_s": 41.01899166082479,
+          "t95_minus_t05_s": 36.66491201687051,
+          "exact_CDF_mass_fraction": 1.0000000000000007,
+          "latest_model_support_s": 55.367985297762516,
+          "definition": "Analytically integrated asymmetric-cosine rise/fall convolved with continuous uniform[0,max(dx,dy)/vrupt] subfault display box; fractional t_rup retained. This is saved-model STF reconstruction, not a BP radiation duration or a new inversion."
+        }
+      },
+      "joint_train10": {
+        "solution_sha256": "968f0af5c2228ed710ce0308cd1bf5b5023d682e20ffc7bd74addbf8996f1199",
+        "Mw": 7.440981955131833,
+        "peak_slip_m": 6.221110230000001,
+        "stf": {
+          "scalar_M0_Nm": 1.8258829478e+20,
+          "t05_s": 4.350195965316506,
+          "t50_s": 18.776281417934236,
+          "t95_s": 42.914316539113344,
+          "t95_minus_t05_s": 38.564120573796835,
+          "exact_CDF_mass_fraction": 1.0000000000000004,
+          "latest_model_support_s": 57.00749629776252,
+          "definition": "Analytically integrated asymmetric-cosine rise/fall convolved with continuous uniform[0,max(dx,dy)/vrupt] subfault display box; fractional t_rup retained. This is saved-model STF reconstruction, not a BP radiation duration or a new inversion."
+        },
+        "native_static_closure_max_cm": 7.224462228450079e-08
+      },
+      "joint_train12": {
+        "solution_sha256": "247a2a93e862cd7d24818eccbe152ec13893b456440f21ad6b643085e1733d05",
+        "Mw": 7.441433174087501,
+        "peak_slip_m": 6.0490332,
+        "stf": {
+          "scalar_M0_Nm": 1.8287307228100002e+20,
+          "t05_s": 4.3646595538882105,
+          "t50_s": 19.103945924256738,
+          "t95_s": 42.91474403530871,
+          "t95_minus_t05_s": 38.5500844814205,
+          "exact_CDF_mass_fraction": 1.0000000000000004,
+          "latest_model_support_s": 57.26798229776252,
+          "definition": "Analytically integrated asymmetric-cosine rise/fall convolved with continuous uniform[0,max(dx,dy)/vrupt] subfault display box; fractional t_rup retained. This is saved-model STF reconstruction, not a BP radiation duration or a new inversion."
+        },
+        "native_static_closure_max_cm": 4.0566035641731446e-08
+      }
+    },
+    "gnss": {
+      "far_field_ctrl": {
+        "all12": {
+          "RMSE_UNE_cm": [
+            0.6320714461066786,
+            0.4781930651439615,
+            0.28591104625242325
+          ],
+          "weighted_RMS_UNE_cm": [
+            0.49632580767434487,
+            0.5250729273270283,
+            0.2975064577327004
+          ],
+          "pooled_weighted_RMS_cm": 0.453595166605264,
+          "native_static_normalized_misfit": 0.1608493498600227,
+          "native_max_abs_observation_cm": 2.82,
+          "maximum_vector_residual_cm": 1.3068988245413222
+        },
+        "train10": {
+          "RMSE_UNE_cm": [
+            0.6618839764763311,
+            0.4968471754663584,
+            0.2885971003127974
+          ],
+          "weighted_RMS_UNE_cm": [
+            0.5324212693488175,
+            0.5740023746482397,
+            0.29138488684190617
+          ],
+          "pooled_weighted_RMS_cm": 0.48645318977230906,
+          "native_static_normalized_misfit": 0.1725011311249323,
+          "native_max_abs_observation_cm": 2.82,
+          "maximum_vector_residual_cm": 1.3068988245413222
+        },
+        "held2_diagnostic": {
+          "RMSE_UNE_cm": [
+            0.454570001561615,
+            0.37111462712505716,
+            0.27208330832698596
+          ],
+          "weighted_RMS_UNE_cm": [
+            0.35745793747131993,
+            0.30022982042897317,
+            0.3197831436366813
+          ],
+          "pooled_weighted_RMS_cm": 0.30893689561310966,
+          "native_static_normalized_misfit": 0.28872607066645767,
+          "native_max_abs_observation_cm": 1.0699999999999998,
+          "maximum_vector_residual_cm": 0.7873536848742015
+        }
+      },
+      "joint_train10": {
+        "all12": {
+          "RMSE_UNE_cm": [
+            0.6239480385524347,
+            0.40785333389549433,
+            0.2120983006194084
+          ],
+          "weighted_RMS_UNE_cm": [
+            0.4955483494565837,
+            0.4307019555128781,
+            0.21268732174954708
+          ],
+          "pooled_weighted_RMS_cm": 0.36767344274820474,
+          "native_static_normalized_misfit": 0.13038065345681019,
+          "native_max_abs_observation_cm": 2.82,
+          "maximum_vector_residual_cm": 1.3366523112737956
+        },
+        "train10": {
+          "RMSE_UNE_cm": [
+            0.6512611892731921,
+            0.42028608454723426,
+            0.20152641130940527
+          ],
+          "weighted_RMS_UNE_cm": [
+            0.5298352085538061,
+            0.46621662965140886,
+            0.18120189103616496
+          ],
+          "pooled_weighted_RMS_cm": 0.386981520073187,
+          "native_static_normalized_misfit": 0.13722748938765497,
+          "native_max_abs_observation_cm": 2.82,
+          "maximum_vector_residual_cm": 1.3366523112737956
+        },
+        "held2_diagnostic": {
+          "RMSE_UNE_cm": [
+            0.4638547678022941,
+            0.3389160478611079,
+            0.25855301676369546
+          ],
+          "weighted_RMS_UNE_cm": [
+            0.36512188908867604,
+            0.27493531384714204,
+            0.3042086055963179
+          ],
+          "pooled_weighted_RMS_cm": 0.2883549237739024,
+          "native_static_normalized_misfit": 0.269490582966264,
+          "native_max_abs_observation_cm": 1.0699999999999998,
+          "maximum_vector_residual_cm": 0.7694329018866649
+        }
+      },
+      "joint_train12": {
+        "all12": {
+          "RMSE_UNE_cm": [
+            0.6227012178446393,
+            0.4059410092212669,
+            0.2064205183122988
+          ],
+          "weighted_RMS_UNE_cm": [
+            0.4953822083295805,
+            0.4301489747293633,
+            0.2056774952356448
+          ],
+          "pooled_weighted_RMS_cm": 0.36579707116487986,
+          "native_static_normalized_misfit": 0.12971527346272335,
+          "native_max_abs_observation_cm": 2.82,
+          "maximum_vector_residual_cm": 1.3261267075766305
+        },
+        "train10": {
+          "RMSE_UNE_cm": [
+            0.6495987596863524,
+            0.41878948148005907,
+            0.196791806524551
+          ],
+          "weighted_RMS_UNE_cm": [
+            0.5292956537503604,
+            0.46638301873963073,
+            0.17573563617715102
+          ],
+          "pooled_weighted_RMS_cm": 0.3861373809893874,
+          "native_static_normalized_misfit": 0.1369281492870168,
+          "native_max_abs_observation_cm": 2.82,
+          "maximum_vector_residual_cm": 1.3261267075766305
+        },
+        "held2_diagnostic": {
+          "RMSE_UNE_cm": [
+            0.46545472099973884,
+            0.3343732477543631,
+            0.24904117472001874
+          ],
+          "weighted_RMS_UNE_cm": [
+            0.3666719513419683,
+            0.27006544116716724,
+            0.2930290813849401
+          ],
+          "pooled_weighted_RMS_cm": 0.28140371356369004,
+          "native_static_normalized_misfit": 0.2629941248258786,
+          "native_max_abs_observation_cm": 1.0699999999999998,
+          "maximum_vector_residual_cm": 0.7682672552587141
+        }
+      }
+    },
+    "waveforms": {
+      "far_field_ctrl": {
+        "P": {
+          "records": 46,
+          "pooled_nrmse": 0.8822454721035381
+        },
+        "SH": {
+          "records": 30,
+          "pooled_nrmse": 0.8191259437719208
+        },
+        "Rayleigh": {
+          "records": 47,
+          "pooled_nrmse": 0.32455474192996386
+        },
+        "Love": {
+          "records": 25,
+          "pooled_nrmse": 0.45768611762800576
+        }
+      },
+      "joint_train10": {
+        "P": {
+          "records": 46,
+          "pooled_nrmse": 0.8716430876363106
+        },
+        "SH": {
+          "records": 30,
+          "pooled_nrmse": 0.8280870595753602
+        },
+        "Rayleigh": {
+          "records": 47,
+          "pooled_nrmse": 0.33762983508566324
+        },
+        "Love": {
+          "records": 25,
+          "pooled_nrmse": 0.4745802156681621
+        }
+      },
+      "joint_train12": {
+        "P": {
+          "records": 46,
+          "pooled_nrmse": 0.8727771245135956
+        },
+        "SH": {
+          "records": 30,
+          "pooled_nrmse": 0.833966889269816
+        },
+        "Rayleigh": {
+          "records": 47,
+          "pooled_nrmse": 0.3436961101534443
+        },
+        "Love": {
+          "records": 25,
+          "pooled_nrmse": 0.47898906350191794
+        }
+      }
+    }
+  },
+  "NP1": {
+    "models": {
+      "far_field_ctrl": {
+        "solution_sha256": "2261d3d8b5341036c748b37613f0cbb209dbae9b89ea268c899a9444bf967154",
+        "Mw": 7.440600972154379,
+        "peak_slip_m": 3.6083609,
+        "stf": {
+          "scalar_M0_Nm": 1.8234819058599998e+20,
+          "t05_s": 4.976218064675547,
+          "t50_s": 23.438594779403296,
+          "t95_s": 43.18639687070494,
+          "t95_minus_t05_s": 38.21017880602939,
+          "exact_CDF_mass_fraction": 1.0000000000000004,
+          "latest_model_support_s": 54.82902256158352,
+          "definition": "Analytically integrated asymmetric-cosine rise/fall convolved with continuous uniform[0,max(dx,dy)/vrupt] subfault display box; fractional t_rup retained. This is saved-model STF reconstruction, not a BP radiation duration or a new inversion."
+        }
+      },
+      "joint_train10": {
+        "solution_sha256": "9497d7094364437fe8585c4658906ddcbd12022cd0271436a82b1b7dfa6b7fc2",
+        "Mw": 7.444064991870587,
+        "peak_slip_m": 4.35144531,
+        "stf": {
+          "scalar_M0_Nm": 1.8454296236e+20,
+          "t05_s": 4.65946259062465,
+          "t50_s": 23.674423276415663,
+          "t95_s": 43.4512764099648,
+          "t95_minus_t05_s": 38.79181381934015,
+          "exact_CDF_mass_fraction": 1.0000000000000004,
+          "latest_model_support_s": 53.32902256158352,
+          "definition": "Analytically integrated asymmetric-cosine rise/fall convolved with continuous uniform[0,max(dx,dy)/vrupt] subfault display box; fractional t_rup retained. This is saved-model STF reconstruction, not a BP radiation duration or a new inversion."
+        },
+        "native_static_closure_max_cm": 1.4491492272838968e-07
+      },
+      "joint_train12": {
+        "solution_sha256": "c2db4d289221e488f79ca49dbcbb28cba754ab522c5ea0d3954ec96cc4e177be",
+        "Mw": 7.447876150934851,
+        "peak_slip_m": 4.60994202,
+        "stf": {
+          "scalar_M0_Nm": 1.8698821094e+20,
+          "t05_s": 4.566580906874734,
+          "t50_s": 24.71515908600288,
+          "t95_s": 44.622784112731956,
+          "t95_minus_t05_s": 40.05620320585722,
+          "exact_CDF_mass_fraction": 1.0000000000000004,
+          "latest_model_support_s": 56.82706956158352,
+          "definition": "Analytically integrated asymmetric-cosine rise/fall convolved with continuous uniform[0,max(dx,dy)/vrupt] subfault display box; fractional t_rup retained. This is saved-model STF reconstruction, not a BP radiation duration or a new inversion."
+        },
+        "native_static_closure_max_cm": 1.191195280192403e-07
+      }
+    },
+    "gnss": {
+      "far_field_ctrl": {
+        "all12": {
+          "RMSE_UNE_cm": [
+            0.6344080007549671,
+            0.36804034244913975,
+            0.21215410142608868
+          ],
+          "weighted_RMS_UNE_cm": [
+            0.5113958031867492,
+            0.3309436177557558,
+            0.20956687118864353
+          ],
+          "pooled_weighted_RMS_cm": 0.2985884891024084,
+          "native_static_normalized_misfit": 0.10588244294411647,
+          "native_max_abs_observation_cm": 2.82,
+          "maximum_vector_residual_cm": 1.3458704267470427
+        },
+        "train10": {
+          "RMSE_UNE_cm": [
+            0.6645002119530232,
+            0.3681902782661139,
+            0.21506615287385947
+          ],
+          "weighted_RMS_UNE_cm": [
+            0.5499303398976945,
+            0.3430776052271522,
+            0.20352193555896336
+          ],
+          "pooled_weighted_RMS_cm": 0.3061124163037463,
+          "native_static_normalized_misfit": 0.10855050223537104,
+          "native_max_abs_observation_cm": 2.82,
+          "maximum_vector_residual_cm": 1.3458704267470427
+        },
+        "held2_diagnostic": {
+          "RMSE_UNE_cm": [
+            0.45501473613875615,
+            0.3672897452585472,
+            0.1969490440485947
+          ],
+          "weighted_RMS_UNE_cm": [
+            0.3618596768906513,
+            0.28513626482629534,
+            0.23117856339029685
+          ],
+          "pooled_weighted_RMS_cm": 0.2700134647454992,
+          "native_static_normalized_misfit": 0.2523490324724292,
+          "native_max_abs_observation_cm": 1.0699999999999998,
+          "maximum_vector_residual_cm": 0.7910126088592396
+        }
+      },
+      "joint_train10": {
+        "all12": {
+          "RMSE_UNE_cm": [
+            0.6485175141296394,
+            0.23327758066086643,
+            0.19380661980131725
+          ],
+          "weighted_RMS_UNE_cm": [
+            0.5170299616852171,
+            0.21502162764006655,
+            0.17850272957821403
+          ],
+          "pooled_weighted_RMS_cm": 0.2158057918696106,
+          "native_static_normalized_misfit": 0.07652687654950731,
+          "native_max_abs_observation_cm": 2.82,
+          "maximum_vector_residual_cm": 1.3442155602808166
+        },
+        "train10": {
+          "RMSE_UNE_cm": [
+            0.6783640173771759,
+            0.20063846612883332,
+            0.20049226954216462
+          ],
+          "weighted_RMS_UNE_cm": [
+            0.5513859136406806,
+            0.1954192621757205,
+            0.1772617524087503
+          ],
+          "pooled_weighted_RMS_cm": 0.20560750023491525,
+          "native_static_normalized_misfit": 0.07291046107621109,
+          "native_max_abs_observation_cm": 2.82,
+          "maximum_vector_residual_cm": 1.3442155602808166
+        },
+        "held2_diagnostic": {
+          "RMSE_UNE_cm": [
+            0.47176381425117253,
+            0.3538807813109767,
+            0.15614187312195937
+          ],
+          "weighted_RMS_UNE_cm": [
+            0.3874521020638952,
+            0.27202301682644925,
+            0.18315928705689544
+          ],
+          "pooled_weighted_RMS_cm": 0.24883712409024475,
+          "native_static_normalized_misfit": 0.23255805989742503,
+          "native_max_abs_observation_cm": 1.0699999999999998,
+          "maximum_vector_residual_cm": 0.7863237473636183
+        }
+      },
+      "joint_train12": {
+        "all12": {
+          "RMSE_UNE_cm": [
+            0.651052732401585,
+            0.2329650185217587,
+            0.18769211192805466
+          ],
+          "weighted_RMS_UNE_cm": [
+            0.5190275457392504,
+            0.21694352882466236,
+            0.16968938310108606
+          ],
+          "pooled_weighted_RMS_cm": 0.21445890431372275,
+          "native_static_normalized_misfit": 0.07604925684883786,
+          "native_max_abs_observation_cm": 2.82,
+          "maximum_vector_residual_cm": 1.3505607697837663
+        },
+        "train10": {
+          "RMSE_UNE_cm": [
+            0.6810751943368965,
+            0.20114134560009395,
+            0.1949619513839775
+          ],
+          "weighted_RMS_UNE_cm": [
+            0.553462315108863,
+            0.19934891736349503,
+            0.16926284540620667
+          ],
+          "pooled_weighted_RMS_cm": 0.2054833864578549,
+          "native_static_normalized_misfit": 0.07286644909853011,
+          "native_max_abs_observation_cm": 2.82,
+          "maximum_vector_residual_cm": 1.3505607697837663
+        },
+        "held2_diagnostic": {
+          "RMSE_UNE_cm": [
+            0.47318163584422085,
+            0.3512079079120772,
+            0.1460108244029813
+          ],
+          "weighted_RMS_UNE_cm": [
+            0.3891939660714853,
+            0.2689580939364744,
+            0.17130667362702992
+          ],
+          "pooled_weighted_RMS_cm": 0.243829961274828,
+          "native_static_normalized_misfit": 0.2278784684811477,
+          "native_max_abs_observation_cm": 1.0699999999999998,
+          "maximum_vector_residual_cm": 0.7855649076087406
+        }
+      }
+    },
+    "waveforms": {
+      "far_field_ctrl": {
+        "P": {
+          "records": 46,
+          "pooled_nrmse": 0.859534953346484
+        },
+        "SH": {
+          "records": 30,
+          "pooled_nrmse": 0.9134219804465026
+        },
+        "Rayleigh": {
+          "records": 47,
+          "pooled_nrmse": 0.3658152198300841
+        },
+        "Love": {
+          "records": 25,
+          "pooled_nrmse": 0.48045891252277
+        }
+      },
+      "joint_train10": {
+        "P": {
+          "records": 46,
+          "pooled_nrmse": 0.8709212418247098
+        },
+        "SH": {
+          "records": 30,
+          "pooled_nrmse": 0.9197390341377034
+        },
+        "Rayleigh": {
+          "records": 47,
+          "pooled_nrmse": 0.3836525801308152
+        },
+        "Love": {
+          "records": 25,
+          "pooled_nrmse": 0.47862271741419943
+        }
+      },
+      "joint_train12": {
+        "P": {
+          "records": 46,
+          "pooled_nrmse": 0.8705161256063783
+        },
+        "SH": {
+          "records": 30,
+          "pooled_nrmse": 0.9140635623187828
+        },
+        "Rayleigh": {
+          "records": 47,
+          "pooled_nrmse": 0.3901990670684901
+        },
+        "Love": {
+          "records": 25,
+          "pooled_nrmse": 0.48517295382847053
+        }
+      }
+    }
+  },
+  "dataset_sensitivity": {
+    "role": "Retained 11-station and 12-station matched runs scored on same common 11 stations; CPOK participates only in 12-station training. Both include all same fixed waveform data; C9/C10 hold out the same CREO/CBNA after inspection. The native weight sum and static-to-waveform balancing are recalculated with the station set, so adding CPOK is not an isolated fixed-objective perturbation.",
+    "planes": {
+      "NP2": {
+        "farfield": {
+          "common11": {
+            "RMSE_UNE_cm": [
+              0.6488185236862882,
+              0.4853736898580886,
+              0.2986062205157262
+            ],
+            "weighted_RMS_UNE_cm": [
+              0.5071247121795154,
+              0.5394650069238283,
+              0.3157808292831898
+            ],
+            "pooled_weighted_RMS_cm": 0.4685318527125073,
+            "native_static_normalized_misfit": 0.1661460470611728,
+            "native_max_abs_observation_cm": 2.82,
+            "maximum_vector_residual_cm": 1.3068988245413222
+          },
+          "same_nonblind_hold2": {
+            "RMSE_UNE_cm": [
+              0.454570001561615,
+              0.37111462712505716,
+              0.27208330832698596
+            ],
+            "weighted_RMS_UNE_cm": [
+              0.35745793747131993,
+              0.30022982042897317,
+              0.3197831436366813
+            ],
+            "pooled_weighted_RMS_cm": 0.30893689561310966,
+            "native_static_normalized_misfit": 0.28872607066645767,
+            "native_max_abs_observation_cm": 1.0699999999999998,
+            "maximum_vector_residual_cm": 0.7873536848742015
+          }
+        },
+        "11_train": {
+          "common11": {
+            "RMSE_UNE_cm": [
+              0.6355017644506842,
+              0.40932737429297134,
+              0.2075077213223385
+            ],
+            "weighted_RMS_UNE_cm": [
+              0.5007331100940933,
+              0.43894225407646953,
+              0.2057586351060265
+            ],
+            "pooled_weighted_RMS_cm": 0.37233909037162266,
+            "native_static_normalized_misfit": 0.13203513842965342,
+            "native_max_abs_observation_cm": 2.82,
+            "maximum_vector_residual_cm": 1.325691145077305
+          },
+          "same_nonblind_hold2": {
+            "RMSE_UNE_cm": [
+              0.46569678258279606,
+              0.3299306698321685,
+              0.24194191957256983
+            ],
+            "weighted_RMS_UNE_cm": [
+              0.36691714299392764,
+              0.2657198279655357,
+              0.28468370308061136
+            ],
+            "pooled_weighted_RMS_cm": 0.27577999755019594,
+            "native_static_normalized_misfit": 0.2577383154674729,
+            "native_max_abs_observation_cm": 1.0699999999999998,
+            "maximum_vector_residual_cm": 0.7656041575632693
+          }
+        },
+        "12_train": {
+          "common11": {
+            "RMSE_UNE_cm": [
+              0.6361067857393207,
+              0.41472017253133864,
+              0.20833117517828073
+            ],
+            "weighted_RMS_UNE_cm": [
+              0.5010663210707085,
+              0.4443046078847737,
+              0.20825383912752063
+            ],
+            "pooled_weighted_RMS_cm": 0.3766872405629147,
+            "native_static_normalized_misfit": 0.13357703566060805,
+            "native_max_abs_observation_cm": 2.82,
+            "maximum_vector_residual_cm": 1.3261267075766305
+          },
+          "same_nonblind_hold2": {
+            "RMSE_UNE_cm": [
+              0.46545472099973884,
+              0.3343732477543631,
+              0.24904117472001874
+            ],
+            "weighted_RMS_UNE_cm": [
+              0.3666719513419683,
+              0.27006544116716724,
+              0.2930290813849401
+            ],
+            "pooled_weighted_RMS_cm": 0.28140371356369004,
+            "native_static_normalized_misfit": 0.2629941248258786,
+            "native_max_abs_observation_cm": 1.0699999999999998,
+            "maximum_vector_residual_cm": 0.7682672552587141
+          }
+        },
+        "9_train_hold2": {
+          "common11": {
+            "RMSE_UNE_cm": [
+              0.6354978640928448,
+              0.41524969621880575,
+              0.20982916301576274
+            ],
+            "weighted_RMS_UNE_cm": [
+              0.5008977581188384,
+              0.44080072105108,
+              0.20904970616605809
+            ],
+            "pooled_weighted_RMS_cm": 0.37434523089713534,
+            "native_static_normalized_misfit": 0.132746535779126,
+            "native_max_abs_observation_cm": 2.82,
+            "maximum_vector_residual_cm": 1.3406533720003773
+          },
+          "same_nonblind_hold2": {
+            "RMSE_UNE_cm": [
+              0.46610791755838066,
+              0.3365517931799749,
+              0.2514192664420624
+            ],
+            "weighted_RMS_UNE_cm": [
+              0.3674498092942356,
+              0.2719148418333234,
+              0.29582472125348425
+            ],
+            "pooled_weighted_RMS_cm": 0.28355665232775523,
+            "native_static_normalized_misfit": 0.2650062171287432,
+            "native_max_abs_observation_cm": 1.0699999999999998,
+            "maximum_vector_residual_cm": 0.7703570464242794
+          }
+        },
+        "10_train_hold2": {
+          "common11": {
+            "RMSE_UNE_cm": [
+              0.6377119433397493,
+              0.41737467132683814,
+              0.21323942534708507
+            ],
+            "weighted_RMS_UNE_cm": [
+              0.5017530976043005,
+              0.44569193321408285,
+              0.21434685430119532
+            ],
+            "pooled_weighted_RMS_cm": 0.3789577451943634,
+            "native_static_normalized_misfit": 0.1343821791469374,
+            "native_max_abs_observation_cm": 2.82,
+            "maximum_vector_residual_cm": 1.3366523112737956
+          },
+          "same_nonblind_hold2": {
+            "RMSE_UNE_cm": [
+              0.4638547678022941,
+              0.3389160478611079,
+              0.25855301676369546
+            ],
+            "weighted_RMS_UNE_cm": [
+              0.36512188908867604,
+              0.27493531384714204,
+              0.3042086055963179
+            ],
+            "pooled_weighted_RMS_cm": 0.2883549237739024,
+            "native_static_normalized_misfit": 0.269490582966264,
+            "native_max_abs_observation_cm": 1.0699999999999998,
+            "maximum_vector_residual_cm": 0.7694329018866649
+          }
+        }
+      },
+      "NP1": {
+        "farfield": {
+          "common11": {
+            "RMSE_UNE_cm": [
+              0.6414077492841145,
+              0.38424324433895485,
+              0.19575125353536274
+            ],
+            "weighted_RMS_UNE_cm": [
+              0.5059000420453056,
+              0.35068425134027054,
+              0.18560182601582048
+            ],
+            "pooled_weighted_RMS_cm": 0.3060572113014964,
+            "native_static_normalized_misfit": 0.10853092599343844,
+            "native_max_abs_observation_cm": 2.82,
+            "maximum_vector_residual_cm": 1.3458704267470427
+          },
+          "same_nonblind_hold2": {
+            "RMSE_UNE_cm": [
+              0.45501473613875615,
+              0.3672897452585472,
+              0.1969490440485947
+            ],
+            "weighted_RMS_UNE_cm": [
+              0.3618596768906513,
+              0.28513626482629534,
+              0.23117856339029685
+            ],
+            "pooled_weighted_RMS_cm": 0.2700134647454992,
+            "native_static_normalized_misfit": 0.2523490324724292,
+            "native_max_abs_observation_cm": 1.0699999999999998,
+            "maximum_vector_residual_cm": 0.7910126088592396
+          }
+        },
+        "11_train": {
+          "common11": {
+            "RMSE_UNE_cm": [
+              0.659182204550084,
+              0.24330753380153172,
+              0.18354399966957607
+            ],
+            "weighted_RMS_UNE_cm": [
+              0.5189478961448866,
+              0.229469459529152,
+              0.16369610827057426
+            ],
+            "pooled_weighted_RMS_cm": 0.2204953351363564,
+            "native_static_normalized_misfit": 0.07818983515473632,
+            "native_max_abs_observation_cm": 2.82,
+            "maximum_vector_residual_cm": 1.3270804537025065
+          },
+          "same_nonblind_hold2": {
+            "RMSE_UNE_cm": [
+              0.4685364641207124,
+              0.35354439526095854,
+              0.15189300172394946
+            ],
+            "weighted_RMS_UNE_cm": [
+              0.38258585478787827,
+              0.27058264464436516,
+              0.17822761307397234
+            ],
+            "pooled_weighted_RMS_cm": 0.24638279558217,
+            "native_static_normalized_misfit": 0.2302642949366075,
+            "native_max_abs_observation_cm": 1.0699999999999998,
+            "maximum_vector_residual_cm": 0.7859399389201783
+          }
+        },
+        "12_train": {
+          "common11": {
+            "RMSE_UNE_cm": [
+              0.6643202324438029,
+              0.24212715129972337,
+              0.18486521183840696
+            ],
+            "weighted_RMS_UNE_cm": [
+              0.5237332609001394,
+              0.22830882021902013,
+              0.16281832430502677
+            ],
+            "pooled_weighted_RMS_cm": 0.2198127957601093,
+            "native_static_normalized_misfit": 0.07794779991493238,
+            "native_max_abs_observation_cm": 2.82,
+            "maximum_vector_residual_cm": 1.3505607697837663
+          },
+          "same_nonblind_hold2": {
+            "RMSE_UNE_cm": [
+              0.47318163584422085,
+              0.3512079079120772,
+              0.1460108244029813
+            ],
+            "weighted_RMS_UNE_cm": [
+              0.3891939660714853,
+              0.2689580939364744,
+              0.17130667362702992
+            ],
+            "pooled_weighted_RMS_cm": 0.243829961274828,
+            "native_static_normalized_misfit": 0.2278784684811477,
+            "native_max_abs_observation_cm": 1.0699999999999998,
+            "maximum_vector_residual_cm": 0.7855649076087406
+          }
+        },
+        "9_train_hold2": {
+          "common11": {
+            "RMSE_UNE_cm": [
+              0.66004891276744,
+              0.2383892001262385,
+              0.18936715326205583
+            ],
+            "weighted_RMS_UNE_cm": [
+              0.519385707799363,
+              0.22369041798285788,
+              0.17207543834306868
+            ],
+            "pooled_weighted_RMS_cm": 0.21927937506876155,
+            "native_static_normalized_misfit": 0.0777586436414048,
+            "native_max_abs_observation_cm": 2.82,
+            "maximum_vector_residual_cm": 1.3315289313633343
+          },
+          "same_nonblind_hold2": {
+            "RMSE_UNE_cm": [
+              0.4687346803268675,
+              0.353880667672061,
+              0.16516318445642925
+            ],
+            "weighted_RMS_UNE_cm": [
+              0.38181839593462674,
+              0.2727060053464965,
+              0.19381062477711825
+            ],
+            "pooled_weighted_RMS_cm": 0.25187218058205474,
+            "native_static_normalized_misfit": 0.23539456129163996,
+            "native_max_abs_observation_cm": 1.0699999999999998,
+            "maximum_vector_residual_cm": 0.7859353948453147
+          }
+        },
+        "10_train_hold2": {
+          "common11": {
+            "RMSE_UNE_cm": [
+              0.6614977376902658,
+              0.24316876189175832,
+              0.18909805599034096
+            ],
+            "weighted_RMS_UNE_cm": [
+              0.5212898172258343,
+              0.22730081925474654,
+              0.16919271020850918
+            ],
+            "pooled_weighted_RMS_cm": 0.22080804326287296,
+            "native_static_normalized_misfit": 0.07830072456130246,
+            "native_max_abs_observation_cm": 2.82,
+            "maximum_vector_residual_cm": 1.3442155602808166
+          },
+          "same_nonblind_hold2": {
+            "RMSE_UNE_cm": [
+              0.47176381425117253,
+              0.3538807813109767,
+              0.15614187312195937
+            ],
+            "weighted_RMS_UNE_cm": [
+              0.3874521020638952,
+              0.27202301682644925,
+              0.18315928705689544
+            ],
+            "pooled_weighted_RMS_cm": 0.24883712409024475,
+            "native_static_normalized_misfit": 0.23255805989742503,
+            "native_max_abs_observation_cm": 1.0699999999999998,
+            "maximum_vector_residual_cm": 0.7863237473636183
+          }
+        }
+      }
+    }
+  },
+  "objective_note": "Native final modelling_summary resets the static coefficient in the print path; printed objective is not a complete joint objective and is omitted."
+}

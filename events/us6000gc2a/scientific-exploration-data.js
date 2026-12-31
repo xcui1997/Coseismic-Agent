@@ -230,6 +230,19 @@ window.SCIENTIFIC_EXPLORATION = {
         "en": "Product data read: Mww 7.3, 17.5 km; finite fault peak slip 3.96 m. Comparison only.",
         "zh": "已读产品数据：Mww 7.3, 17.5 km；有限断层最大滑动 3.96 m。仅作对照。"
       }
+    },
+    {
+      "id": "taufik2026",
+      "phase": "post",
+      "title": "Analisis Efek Direktivitas Gempa Bumi Strike-Slip Mw 7.3 Flores, 14 Desember 2021",
+      "authors": "R. A. Taufik, I. Suardi and D. S. J. Sianipar",
+      "journal": "Jurnal Ilmu Fisika dan Terapannya, 13(2), 11–21",
+      "date": "2026-10-28",
+      "url": "https://journal.student.uny.ac.id/fisika/article/view/29933",
+      "summary": {
+        "en": "Full-text pp. 14, 19–20: 103 BMKG records, apparent-duration azimuths fitted with a directional curve; reported directivity 282°, not a back-projection trajectory.",
+        "zh": "全文第 14、19–20 页：利用 103 个 BMKG 台站的表观时长与方位拟合方向性，报告 282°；这不是 BP 轨迹。"
+      }
     }
   ],
   "questions": [
@@ -248,8 +261,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "弗洛勒斯以北已知的危险源是弧后逆冲带 [[yang2020]]。更东的班达弧后盆地已知有走滑地震 [[mccaffrey1988]]。"
       },
       "finding": {
-        "en": "The selected A-plane FF strikes 17° and dips 89°; the three-seed comparison of the two nodal planes is unresolved. No BP array reached the station threshold.",
-        "zh": "所选 A 节面 FF 走向 17°、倾角 89°；两个节面的三种子比较未分辨。没有 BP 台阵达到台站数量门槛。"
+        "en": "The two planes have now been inverted with the same published GNSS and far-field inputs; NP1/NP2 C12 weighted GNSS RMS are 2.14/3.66 mm. Their fault grids differ, and no BP array reached the station threshold.",
+        "zh": "现已用相同发表 GNSS 和远场输入分别反演两个节面；NP1/NP2 C12 的 GNSS 加权 RMS 为 2.14/3.66 mm。两面的断层网格不同，且没有 BP 台阵达到台站数量门槛。"
       },
       "approach": {
         "en": "Compare both planes with repeat-seed waveform fits and predicted surface offsets; consider alternative fault geometry when observations support it.",
@@ -260,8 +273,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "H1：一种几何同时解释波形与地表观测。H2：现有观测不能区分候选几何。H3：数据支持更复杂的几何。"
       },
       "test": {
-        "en": "Compare matched observations, repeat-seed variability and synthetic recovery before selecting added complexity. Tests are planned.",
-        "zh": "比较相同观测、重复种子变化及合成恢复，再判断是否增加复杂度。检验计划中。"
+        "en": "The two C10 runs hold out CREO and CBNA after inspection. Further repeat-seed and synthetic-recovery tests are needed to isolate geometry and model complexity.",
+        "zh": "两组 C10 在查看数据后留出 CREO 和 CBNA；仍需重复种子与合成恢复来区分几何和模型复杂度的影响。"
       },
       "preSources": [
         "yang2020",
@@ -271,7 +284,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "supendi2022",
         "dirhamsyah2025",
         "maulida2025",
-        "usgs_us6000gc2a"
+        "usgs_us6000gc2a",
+        "taufik2026"
       ],
       "researchHighlights": [
         {
@@ -294,6 +308,17 @@ window.SCIENTIFIC_EXPLORATION = {
           "learning": {
             "en": "Predicted GNSS offsets from both of our planes would be a simple external check.",
             "zh": "由我们的两个节面预测 GNSS 位移，是简单的外部检验。"
+          }
+        },
+        {
+          "sourceId": "taufik2026",
+          "finding": {
+            "en": "Amplitude-spectra analysis of 103 BMKG stations reports 282° directivity.",
+            "zh": "103 个 BMKG 台站的振幅谱分析给出 282° 方向性。"
+          },
+          "learning": {
+            "en": "The independently inferred direction is near the NP1 and published mainshock strikes; it does not determine dip.",
+            "zh": "独立推断方向接近 NP1 和已发表主震走向，但不能确定倾角。"
           }
         }
       ]
