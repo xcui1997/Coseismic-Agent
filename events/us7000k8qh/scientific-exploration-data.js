@@ -61,6 +61,19 @@ window.SCIENTIFIC_EXPLORATION = {
         "en": "Product data read: Mww 7.2, 170.5 km. Comparison only.",
         "zh": "已读产品数据：Mww 7.2, 170.5 km。仅作对照。"
       }
+    },
+    {
+      "id": "earthscope2023tonga",
+      "phase": "post",
+      "title": "Back Projections for Mww 7.2 South of Fiji Islands, 15 June 2023",
+      "authors": "EarthScope Consortium",
+      "journal": "EarthScope Data Products, DOI 10.17611/DP/21244366",
+      "date": "2023-06-28",
+      "url": "https://doi.org/10.17611/DP/21244366",
+      "summary": {
+        "en": "Same-event AU and NA BP summary figures; these are external products and may share waveform inputs.",
+        "zh": "本事件 AU 和 NA 反投影总结图；为外部产品，波形输入可能与本分析重叠。"
+      }
     }
   ],
   "questions": [
@@ -75,8 +88,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "滑动是否像以往汤加地震那样发生在近水平断层上？"
       },
       "background": {
-        "en": "All fault planes identified at 100–300 km depth in Tonga–Kermadec are subhorizontal, in both layers of the double seismic zone [[warren2007]].",
-        "zh": "汤加—克马德克 100–300 km 深处已识别的断层面全部近水平，双地震带的两层都如此 [[warren2007]]。"
+        "en": "In the identified 100–300 km subset of a Tonga–Kermadec directivity study, the selected faults were subhorizontal; this is a regional prior, not a universal rule [[warren2007]].",
+        "zh": "汤加—克马德克方向性研究中，100–300 km 深度子集中识别的断层为近水平；这是区域先验，并非普适规律 [[warren2007]]。"
       },
       "finding": {
         "en": "One nodal plane dips 15° and the other 86°. Our kept model uses the 15° plane, but the three-seed means differ by only 0.15 %, against 1.3 % noise. Our fit gives no evidence for either plane.",
@@ -91,8 +104,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "H1：近水平面，深度范围很小。H2：近直立面，滑动跨越一定深度。"
       },
       "test": {
-        "en": "H1 predicts aftershocks at nearly one depth; H2 predicts a vertical spread. Vertical rupture in H2 also changes the up-going pP and down-going P pulses in opposite ways. Not yet run.",
-        "zh": "H1 预测余震深度几乎相同；H2 预测垂向展布，且垂向破裂会使上行 pP 与下行 P 的脉冲宽度反向变化。尚未进行。"
+        "en": "Relocate aftershocks with uncertainty and compare depth and horizontal extent to both planes; test P and pP duration patterns with synthetics for actual station geometry.",
+        "zh": "对余震重定位并估计误差，将深度及水平范围与两个节面比较；采用实际台站几何合成 P 和 pP 脉宽检验。"
       },
       "preSources": [
         "warren2007",
@@ -117,8 +130,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "该区这一深度的破裂沿近水平方向传播，通常背离板片顶面 [[warren2007]]。若破裂长于 60 km，将是很强的例证。"
       },
       "finding": {
-        "en": "Slip in our model is compact (L80 34 km, main pulse 17 s). However, 11 of 29 usable frames of the Australian array lie beyond the 63 km end of the fault grid. A longer grid did not lower the data misfit. The two methods disagree.",
-        "zh": "我们模型的滑动紧凑（L80 为 34 km，主脉冲 17 秒），但澳大利亚台阵 29 个可用帧中有 11 个位于断层网格 63 km 末端之外。加长网格并未降低数据误差。两种方法不一致。"
+        "en": "The selected FF has L80 34 km and Tmain 17 s. In an earlier reference-clock analysis, 11 of 29 selected BP frames were beyond the old grid; this is not a measurement from the current continuous-peak display.",
+        "zh": "所选 FF 的 L80 为 34 km、Tmain 为 17 秒。在早期参考时钟分析中，29 个选取帧有 11 个超出旧网格；这不是当前连续峰图的新测量。"
       },
       "approach": {
         "en": "Repeat the back-projection with an aftershock for calibration and with a second array that passes the resolution test.",
@@ -129,15 +142,29 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "H1：拟合遗漏了一段较弱的长破裂。H2：台阵假象或震源附近的散射波。"
       },
       "test": {
-        "en": "H1 predicts the same moving source in both arrays; H2 predicts a drift that depends on the array, also for a small aftershock. Not yet run.",
-        "zh": "H1 预测两个台阵显示同一移动震源；H2 预测漂移取决于台阵，小余震也会出现。尚未进行。"
+        "en": "Compare both arrays with point-source and depth-phase synthetics using each actual station geometry; check timing conventions and repeat with nearby events.",
+        "zh": "按各台阵实际几何比较点源及深度震相合成，核对时间定义，并用附近事件重复检验。"
       },
       "preSources": [
         "warren2007",
         "christensen1988"
       ],
       "postSources": [
-        "usgs_us7000k8qh"
+        "usgs_us7000k8qh",
+        "earthscope2023tonga"
+      ],
+      "researchHighlights": [
+        {
+          "sourceId": "earthscope2023tonga",
+          "finding": {
+            "en": "EarthScope AU late energy is southwest and NA late energy northeast in its displayed summaries.",
+            "zh": "EarthScope 总结图中 AU 晚期能量偏西南，NA 晚期能量偏东北。"
+          },
+          "learning": {
+            "en": "Different array responses motivate a controlled source-and-phase test; common input records may remain.",
+            "zh": "阵列间差异提示开展受控震源与震相检验；输入记录仍可能重叠。"
+          }
+        }
       ]
     }
   ],

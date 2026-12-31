@@ -1,0 +1,791 @@
+{
+  "source": {
+    "name": "USGS Alaska GNSS model offsets, ITRF2014",
+    "url": "https://earthquake.usgs.gov/monitoring/gps/Alaska_ITRF2014/offsets",
+    "coordinates": "https://earthquake.usgs.gov/monitoring/gps/Alaska_ITRF2014/ac12",
+    "date": "2025-07-16",
+    "station_selection": "from all nine event-matched <=200 km USGS stations, exclude AC41/CDB8/AB06 due missing July 9\u201315/July 17\u201318 daily coverage, no residual filtering",
+    "daily_coverage_screen": "At least four daily positions July 9\u201315 and at least one July 17\u201318, excluding July 16 event day; screen coverage only, no fitted-residual selection.",
+    "window_note": "Short-window medians can contain early afterslip. USGS modeled step is not a directly isolated coseismic step; exact fitting time span is not specified in the reviewed pages.",
+    "frame_comparison": "Two processed frame-tab solutions for same underlying station data; not independent measurements. C runs use ITRF2014 only."
+  },
+  "method": {
+    "C4_holdout_sites": [
+      "AC28",
+      "AC42"
+    ],
+    "holdout_rule": "AC28 was deliberately chosen because it is near-field and had a large observed baseline residual; AC42 is western. These were selected after inspecting observations and baseline, so the two-station diagnostic is neither blind nor unbiased.",
+    "weights_UNE": [
+      0.5,
+      1.0,
+      1.0
+    ],
+    "weight_note": "relative station component weights, not full covariance; published component formal errors retained in input metadata but not used as inverse covariance",
+    "geometry": "all models use identical ctrl geometry, waveform inputs and random seed -7",
+    "waveform_role": "all waveforms are training data",
+    "short_window_role": "Frozen solutions compared to daily median July 17\u201318 minus July 9\u201315, event day excluded; same stations and processing family as original steps, not independent. No inversion/refit is performed."
+  },
+  "models": {
+    "far_field_ctrl": {
+      "solution_sha256": "2cf8ed3139b705ab74af343285ad917a68f43d54686c8135496b7e96a38ce599",
+      "Mw": 7.270185657378274,
+      "peak_slip_m": 1.3843588299999998,
+      "stf": {
+        "scalar_M0_Nm": 1.01222832533e+20,
+        "t05_s": 6.905355455657626,
+        "t50_s": 13.63187025303377,
+        "t95_s": 37.86651852065845,
+        "t95_minus_t05_s": 30.961163065000825,
+        "exact_CDF_mass_fraction": 1.0000000000000004,
+        "latest_model_support_s": 58.40509732118868,
+        "definition": "Analytically integrated asymmetric-cosine rise/fall convolved with continuous uniform[0,max(dx,dy)/vrupt] subfault display box; fractional t_rup retained. This is saved-model STF reconstruction, not a BP radiation duration or a new inversion."
+      }
+    },
+    "joint_train4": {
+      "solution_sha256": "74752d32d0c1215ea4ffde2da01d7aa170b79f49cd2d4ede2601ff75ff1f123c",
+      "Mw": 7.264759095860944,
+      "peak_slip_m": 1.66758759,
+      "stf": {
+        "scalar_M0_Nm": 9.93433140533e+19,
+        "t05_s": 9.499564319606884,
+        "t50_s": 14.082081517208847,
+        "t95_s": 38.77541417497649,
+        "t95_minus_t05_s": 29.275849855369607,
+        "exact_CDF_mass_fraction": 1.0000000000000002,
+        "latest_model_support_s": 57.912803321188676,
+        "definition": "Analytically integrated asymmetric-cosine rise/fall convolved with continuous uniform[0,max(dx,dy)/vrupt] subfault display box; fractional t_rup retained. This is saved-model STF reconstruction, not a BP radiation duration or a new inversion."
+      },
+      "native_static_closure_max_cm": 9.972526715529284e-08
+    },
+    "joint_train6": {
+      "solution_sha256": "55e89ca71e5ffa8ef0d9c667f84631b842038c0785bc37925abf98e747c4d5d9",
+      "Mw": 7.263662537258875,
+      "peak_slip_m": 1.79768555,
+      "stf": {
+        "scalar_M0_Nm": 9.896777485199999e+19,
+        "t05_s": 9.937806580811868,
+        "t50_s": 15.281123503545171,
+        "t95_s": 47.929288210992326,
+        "t95_minus_t05_s": 37.99148163018046,
+        "exact_CDF_mass_fraction": 1.0000000000000002,
+        "latest_model_support_s": 63.71280632118868,
+        "definition": "Analytically integrated asymmetric-cosine rise/fall convolved with continuous uniform[0,max(dx,dy)/vrupt] subfault display box; fractional t_rup retained. This is saved-model STF reconstruction, not a BP radiation duration or a new inversion."
+      },
+      "native_static_closure_max_cm": 1.1052177706361022e-07
+    }
+  },
+  "gnss": {
+    "far_field_ctrl": {
+      "all6": {
+        "RMSE_UNE_cm": [
+          0.7473772133028233,
+          1.6834055666247132,
+          1.1861024449316413
+        ],
+        "weighted_RMS_UNE_cm": [
+          0.7473772133028233,
+          1.6834055666247132,
+          1.1861024449316413
+        ],
+        "pooled_weighted_RMS_cm": 1.344615879885112,
+        "native_static_normalized_misfit": 0.31720119836874544,
+        "native_max_abs_observation_cm": 4.239,
+        "maximum_vector_residual_cm": 4.403584437738013
+      },
+      "train4": {
+        "RMSE_UNE_cm": [
+          0.668300402008416,
+          0.9283244099104863,
+          1.0182831483900476
+        ],
+        "weighted_RMS_UNE_cm": [
+          0.668300402008416,
+          0.9283244099104863,
+          1.0182831483900476
+        ],
+        "pooled_weighted_RMS_cm": 0.9213033146566023,
+        "native_static_normalized_misfit": 0.21733977698905457,
+        "native_max_abs_observation_cm": 4.239,
+        "maximum_vector_residual_cm": 2.41201923810635
+      },
+      "held2_diagnostic": {
+        "RMSE_UNE_cm": [
+          0.8845717846753086,
+          2.6034574098989807,
+          1.4651675293385922
+        ],
+        "weighted_RMS_UNE_cm": [
+          0.8845717846753086,
+          2.6034574098989807,
+          1.4651675293385922
+        ],
+        "pooled_weighted_RMS_cm": 1.9303823450609876,
+        "native_static_normalized_misfit": 0.7904923607948352,
+        "native_max_abs_observation_cm": 2.442,
+        "maximum_vector_residual_cm": 4.403584437738013
+      }
+    },
+    "joint_train4": {
+      "all6": {
+        "RMSE_UNE_cm": [
+          0.5591175675779783,
+          1.0021837651494403,
+          0.6665568791490499
+        ],
+        "weighted_RMS_UNE_cm": [
+          0.5591175675779783,
+          1.0021837651494403,
+          0.6665568791490499
+        ],
+        "pooled_weighted_RMS_cm": 0.8012431839228804,
+        "native_static_normalized_misfit": 0.18901702852627517,
+        "native_max_abs_observation_cm": 4.239,
+        "maximum_vector_residual_cm": 2.610014337649238
+      },
+      "train4": {
+        "RMSE_UNE_cm": [
+          0.4048776118101544,
+          0.5955926153283777,
+          0.6417188767215511
+        ],
+        "weighted_RMS_UNE_cm": [
+          0.4048776118101544,
+          0.5955926153283777,
+          0.6417188767215511
+        ],
+        "pooled_weighted_RMS_cm": 0.5825793063427548,
+        "native_static_normalized_misfit": 0.13743319328680226,
+        "native_max_abs_observation_cm": 4.239,
+        "maximum_vector_residual_cm": 1.4331612336868582
+      },
+      "held2_diagnostic": {
+        "RMSE_UNE_cm": [
+          0.7810157501822591,
+          1.5177798821040986,
+          0.7136441591866529
+        ],
+        "weighted_RMS_UNE_cm": [
+          0.7810157501822591,
+          1.5177798821040986,
+          0.7136441591866529
+        ],
+        "pooled_weighted_RMS_cm": 1.1167697269316599,
+        "native_static_normalized_misfit": 0.45731766049617517,
+        "native_max_abs_observation_cm": 2.442,
+        "maximum_vector_residual_cm": 2.610014337649238
+      }
+    },
+    "joint_train6": {
+      "all6": {
+        "RMSE_UNE_cm": [
+          0.44527559429680585,
+          0.5021210690412529,
+          0.5284896631312714
+        ],
+        "weighted_RMS_UNE_cm": [
+          0.44527559429680585,
+          0.5021210690412529,
+          0.5284896631312714
+        ],
+        "pooled_weighted_RMS_cm": 0.502219899824737,
+        "native_static_normalized_misfit": 0.1184760320416931,
+        "native_max_abs_observation_cm": 4.239,
+        "maximum_vector_residual_cm": 1.3723323166607446
+      },
+      "train4": {
+        "RMSE_UNE_cm": [
+          0.4033216268135394,
+          0.4363423695097024,
+          0.5125204570491931
+        ],
+        "weighted_RMS_UNE_cm": [
+          0.4033216268135394,
+          0.4363423695097024,
+          0.5125204570491931
+        ],
+        "pooled_weighted_RMS_cm": 0.4623444818102691,
+        "native_static_normalized_misfit": 0.10906923373679385,
+        "native_max_abs_observation_cm": 4.239,
+        "maximum_vector_residual_cm": 1.188784115372236
+      },
+      "held2_diagnostic": {
+        "RMSE_UNE_cm": [
+          0.5191092325494521,
+          0.6128518394087662,
+          0.5590612974638707
+        ],
+        "weighted_RMS_UNE_cm": [
+          0.5191092325494521,
+          0.6128518394087662,
+          0.5590612974638707
+        ],
+        "pooled_weighted_RMS_cm": 0.5737156470056348,
+        "native_static_normalized_misfit": 0.23493679238559984,
+        "native_max_abs_observation_cm": 2.442,
+        "maximum_vector_residual_cm": 1.3723323166607446
+      }
+    }
+  },
+  "stations": [
+    {
+      "name": "AC28",
+      "location_lat_lon": [
+        55.07848803924696,
+        -160.04915906966187
+      ],
+      "observed_UNE_cm": [
+        -0.743,
+        -2.442,
+        -0.602
+      ],
+      "short_window_UNE_cm": [
+        -1.1,
+        -2.335000000000002,
+        -0.5800000000000004
+      ],
+      "formal_errors_UNE_cm": [
+        0.159,
+        0.05,
+        0.047
+      ],
+      "C4_role": "inspected_targeted_holdout",
+      "C6_role": "training",
+      "far_field_ctrl_pred_UNE_cm": [
+        -1.9939616678468282,
+        -6.120853110332409,
+        -2.6738809325016373
+      ],
+      "joint_train4_pred_UNE_cm": [
+        -1.8475173391189192,
+        -4.580722063415806,
+        -1.611001598501554
+      ],
+      "joint_train6_pred_UNE_cm": [
+        -1.4771169743550292,
+        -3.2904740187100256,
+        -1.3922278752925152
+      ]
+    },
+    {
+      "name": "AC12",
+      "location_lat_lon": [
+        54.83095827788788,
+        -159.589562149064
+      ],
+      "observed_UNE_cm": [
+        -2.789,
+        -4.239,
+        -2.12
+      ],
+      "short_window_UNE_cm": [
+        -2.6350000000000002,
+        -4.144999999999999,
+        -2.235
+      ],
+      "formal_errors_UNE_cm": [
+        0.157,
+        0.05,
+        0.047
+      ],
+      "C4_role": "training",
+      "C6_role": "training",
+      "far_field_ctrl_pred_UNE_cm": [
+        -1.7066654166220847,
+        -3.4836164810131884,
+        -4.138857199967941
+      ],
+      "joint_train4_pred_UNE_cm": [
+        -2.465790466349767,
+        -3.6664319997252672,
+        -3.3934412448801203
+      ],
+      "joint_train6_pred_UNE_cm": [
+        -2.3647019876771913,
+        -3.7569537734048923,
+        -3.120405070521777
+      ]
+    },
+    {
+      "name": "AB07",
+      "location_lat_lon": [
+        55.349273458253265,
+        -160.47675566134643
+      ],
+      "observed_UNE_cm": [
+        0.08299999999999999,
+        -0.515,
+        -0.256
+      ],
+      "short_window_UNE_cm": [
+        -0.4299999999999997,
+        -0.42000000000000454,
+        -0.30500000000000116
+      ],
+      "formal_errors_UNE_cm": [
+        0.149,
+        0.049,
+        0.046
+      ],
+      "C4_role": "training",
+      "C6_role": "training",
+      "far_field_ctrl_pred_UNE_cm": [
+        -0.569922467643509,
+        -2.2101489845771445,
+        -0.43061506875732325
+      ],
+      "joint_train4_pred_UNE_cm": [
+        -0.49242340972016146,
+        -1.5565348182122565,
+        -0.2724814700882313
+      ],
+      "joint_train6_pred_UNE_cm": [
+        -0.41086415586181085,
+        -1.235125958767517,
+        -0.4293431282601534
+      ]
+    },
+    {
+      "name": "AC25",
+      "location_lat_lon": [
+        55.08896723980205,
+        -162.31405204347755
+      ],
+      "observed_UNE_cm": [
+        0.026000000000000002,
+        0.362,
+        -0.37
+      ],
+      "short_window_UNE_cm": [
+        -0.19499999999999998,
+        0.20999999999999944,
+        -0.40499999999999997
+      ],
+      "formal_errors_UNE_cm": [
+        0.149,
+        0.049,
+        0.046
+      ],
+      "C4_role": "training",
+      "C6_role": "training",
+      "far_field_ctrl_pred_UNE_cm": [
+        -0.12654140814500026,
+        0.30784905181275113,
+        -0.4521537361869593
+      ],
+      "joint_train4_pred_UNE_cm": [
+        -0.07257827236677361,
+        0.2830957611111716,
+        -0.42498112599791743
+      ],
+      "joint_train6_pred_UNE_cm": [
+        -0.07220388616850197,
+        0.27642813603823024,
+        -0.42318929948872036
+      ]
+    },
+    {
+      "name": "AC42",
+      "location_lat_lon": [
+        54.47177589044819,
+        -162.78365209994283
+      ],
+      "observed_UNE_cm": [
+        -0.032,
+        0.365,
+        0.041999999999999996
+      ],
+      "short_window_UNE_cm": [
+        -0.19,
+        0.275,
+        -0.014999999999999857
+      ],
+      "formal_errors_UNE_cm": [
+        0.15,
+        0.049,
+        0.047
+      ],
+      "C4_role": "inspected_targeted_holdout",
+      "C6_role": "training",
+      "far_field_ctrl_pred_UNE_cm": [
+        -0.03742126048100467,
+        0.21660605499758986,
+        0.06922461372461339
+      ],
+      "joint_train4_pred_UNE_cm": [
+        -0.0355569159642175,
+        0.18284765579794907,
+        0.06417534901096411
+      ],
+      "joint_train6_pred_UNE_cm": [
+        -0.03658896502270631,
+        0.18817637683986962,
+        0.06727793018919659
+      ]
+    },
+    {
+      "name": "AC21",
+      "location_lat_lon": [
+        55.92108521483681,
+        -159.12771791915063
+      ],
+      "observed_UNE_cm": [
+        0.41,
+        -0.8710000000000001,
+        -0.333
+      ],
+      "short_window_UNE_cm": [
+        -0.21000000000000013,
+        -0.8549999999999954,
+        -0.43000000000000116
+      ],
+      "formal_errors_UNE_cm": [
+        0.16,
+        0.051000000000000004,
+        0.048
+      ],
+      "C4_role": "training",
+      "C6_role": "training",
+      "far_field_ctrl_pred_UNE_cm": [
+        0.00321144439641894,
+        -0.8621583777953312,
+        -0.5189522215828515
+      ],
+      "joint_train4_pred_UNE_cm": [
+        -0.04870398221639678,
+        -0.8627852368799966,
+        -0.48221561489662806
+      ],
+      "joint_train6_pred_UNE_cm": [
+        -0.055938544936237435,
+        -0.8135008804410209,
+        -0.46346696422794964
+      ]
+    }
+  ],
+  "waveforms": {
+    "far_field_ctrl": {
+      "P": {
+        "records": 55,
+        "pooled_nrmse": 0.7434548582570792
+      },
+      "SH": {
+        "records": 28,
+        "pooled_nrmse": 0.831316468522001
+      },
+      "Rayleigh": {
+        "records": 52,
+        "pooled_nrmse": 0.3486141400794567
+      },
+      "Love": {
+        "records": 28,
+        "pooled_nrmse": 0.42701234247837805
+      }
+    },
+    "joint_train4": {
+      "P": {
+        "records": 55,
+        "pooled_nrmse": 0.7563388293381574
+      },
+      "SH": {
+        "records": 28,
+        "pooled_nrmse": 0.8410113726858353
+      },
+      "Rayleigh": {
+        "records": 52,
+        "pooled_nrmse": 0.37067015987078367
+      },
+      "Love": {
+        "records": 28,
+        "pooled_nrmse": 0.43072503292457226
+      }
+    },
+    "joint_train6": {
+      "P": {
+        "records": 55,
+        "pooled_nrmse": 0.7862037961429839
+      },
+      "SH": {
+        "records": 28,
+        "pooled_nrmse": 0.8601712823645108
+      },
+      "Rayleigh": {
+        "records": 52,
+        "pooled_nrmse": 0.4042356657167227
+      },
+      "Love": {
+        "records": 28,
+        "pooled_nrmse": 0.45615711836891487
+      }
+    }
+  },
+  "short_window_forward_sensitivity": {
+    "definition": "Frozen solutions compared to daily median July 17\u201318 minus July 9\u201315, event day excluded; same stations and processing family as original steps, not independent. No inversion/refit is performed.",
+    "models": {
+      "far_field_ctrl": {
+        "all6": {
+          "RMSE_UNE_cm": [
+            0.5406750148040197,
+            1.7314628136977974,
+            1.1577289910985626
+          ],
+          "weighted_RMS_UNE_cm": [
+            0.5406750148040197,
+            1.7314628136977974,
+            1.1577289910985626
+          ],
+          "pooled_weighted_RMS_cm": 1.3393229077209206,
+          "native_static_normalized_misfit": 0.32311770994473366,
+          "native_max_abs_observation_cm": 4.144999999999999,
+          "maximum_vector_residual_cm": 4.417713050446687
+        },
+        "train4": {
+          "RMSE_UNE_cm": [
+            0.4825787745195787,
+            0.9554694167637257,
+            0.955325514671516
+          ],
+          "weighted_RMS_UNE_cm": [
+            0.4825787745195787,
+            0.9554694167637257,
+            0.955325514671516
+          ],
+          "pooled_weighted_RMS_cm": 0.8813648012398999,
+          "native_static_normalized_misfit": 0.2126332451724729,
+          "native_max_abs_observation_cm": 4.144999999999999,
+          "maximum_vector_residual_cm": 2.2189874933745326
+        },
+        "held2_diagnostic": {
+          "RMSE_UNE_cm": [
+            0.6412673917067232,
+            2.6773208274155813,
+            1.4817947133545497
+          ],
+          "weighted_RMS_UNE_cm": [
+            0.6412673917067232,
+            2.6773208274155813,
+            1.4817947133545497
+          ],
+          "pooled_weighted_RMS_cm": 1.9564635768929528,
+          "native_static_normalized_misfit": 0.8378859001682873,
+          "native_max_abs_observation_cm": 2.335000000000002,
+          "maximum_vector_residual_cm": 4.417713050446687
+        }
+      },
+      "joint_train4": {
+        "all6": {
+          "RMSE_UNE_cm": [
+            0.3306979668314392,
+            1.0470515718559328,
+            0.634481720312725
+          ],
+          "weighted_RMS_UNE_cm": [
+            0.3306979668314392,
+            1.0470515718559328,
+            0.634481720312725
+          ],
+          "pooled_weighted_RMS_cm": 0.7883056818697171,
+          "native_static_normalized_misfit": 0.1901823116694131,
+          "native_max_abs_observation_cm": 4.144999999999999,
+          "maximum_vector_residual_cm": 2.5816688506678624
+        },
+        "train4": {
+          "RMSE_UNE_cm": [
+            0.13558395287493738,
+            0.6176856652257302,
+            0.5801226785047718
+          ],
+          "weighted_RMS_UNE_cm": [
+            0.13558395287493738,
+            0.6176856652257302,
+            0.5801226785047718
+          ],
+          "pooled_weighted_RMS_cm": 0.5393586588827514,
+          "native_static_normalized_misfit": 0.13012271625639363,
+          "native_max_abs_observation_cm": 4.144999999999999,
+          "maximum_vector_residual_cm": 1.264770854741873
+        },
+        "held2_diagnostic": {
+          "RMSE_UNE_cm": [
+            0.5397382877330054,
+            1.589301676940924,
+            0.7311747506594325
+          ],
+          "weighted_RMS_UNE_cm": [
+            0.5397382877330054,
+            1.589301676940924,
+            0.7311747506594325
+          ],
+          "pooled_weighted_RMS_cm": 1.1324583958718475,
+          "native_static_normalized_misfit": 0.48499288902434534,
+          "native_max_abs_observation_cm": 2.335000000000002,
+          "maximum_vector_residual_cm": 2.5816688506678624
+        }
+      },
+      "joint_train6": {
+        "all6": {
+          "RMSE_UNE_cm": [
+            0.21524914692224317,
+            0.5387661859566379,
+            0.49452637610143885
+          ],
+          "weighted_RMS_UNE_cm": [
+            0.21524914692224317,
+            0.5387661859566379,
+            0.49452637610143885
+          ],
+          "pooled_weighted_RMS_cm": 0.4724368475958077,
+          "native_static_normalized_misfit": 0.11397752656111165,
+          "native_max_abs_observation_cm": 4.144999999999999,
+          "maximum_vector_residual_cm": 1.3095273705344104
+        },
+        "train4": {
+          "RMSE_UNE_cm": [
+            0.1675119499506113,
+            0.45308527806943827,
+            0.44745229934645525
+          ],
+          "weighted_RMS_UNE_cm": [
+            0.1675119499506113,
+            0.45308527806943827,
+            0.44745229934645525
+          ],
+          "pooled_weighted_RMS_cm": 0.40964860848381657,
+          "native_static_normalized_misfit": 0.098829579851343,
+          "native_max_abs_observation_cm": 4.144999999999999,
+          "maximum_vector_residual_cm": 1.0037843535072837
+        },
+        "held2_diagnostic": {
+          "RMSE_UNE_cm": [
+            0.28788205744670514,
+            0.6784058305942449,
+            0.5772710711608591
+          ],
+          "weighted_RMS_UNE_cm": [
+            0.28788205744670514,
+            0.6784058305942449,
+            0.5772710711608591
+          ],
+          "pooled_weighted_RMS_cm": 0.5778977072400778,
+          "native_static_normalized_misfit": 0.24749366477091103,
+          "native_max_abs_observation_cm": 2.335000000000002,
+          "maximum_vector_residual_cm": 1.3095273705344104
+        }
+      }
+    }
+  },
+  "frame_sensitivity": {
+    "source": "https://earthquake.usgs.gov/monitoring/gps/Alaska_ITRF2014/offsets",
+    "interpretation": "Two processed frame-tab solutions for same underlying station data; not independent measurements. C runs use ITRF2014 only.",
+    "stations": [
+      {
+        "station": "AB07",
+        "ITRF2014_NEU_mm": [
+          -5.15,
+          -2.56,
+          0.83
+        ],
+        "NA2014_NEU_mm": [
+          -6.21,
+          -3.81,
+          -0.01
+        ],
+        "NA_minus_ITRF_NEU_mm": [
+          -1.06,
+          -1.25,
+          -0.84
+        ]
+      },
+      {
+        "station": "AC12",
+        "ITRF2014_NEU_mm": [
+          -42.39,
+          -21.2,
+          -27.89
+        ],
+        "NA2014_NEU_mm": [
+          -43.49,
+          -22.72,
+          -29.31
+        ],
+        "NA_minus_ITRF_NEU_mm": [
+          -1.1,
+          -1.52,
+          -1.42
+        ]
+      },
+      {
+        "station": "AC21",
+        "ITRF2014_NEU_mm": [
+          -8.71,
+          -3.33,
+          4.1
+        ],
+        "NA2014_NEU_mm": [
+          -9.8,
+          -4.8,
+          2.11
+        ],
+        "NA_minus_ITRF_NEU_mm": [
+          -1.09,
+          -1.47,
+          -1.99
+        ]
+      },
+      {
+        "station": "AC25",
+        "ITRF2014_NEU_mm": [
+          3.62,
+          -3.7,
+          0.26
+        ],
+        "NA2014_NEU_mm": [
+          2.34,
+          -4.99,
+          -0.5
+        ],
+        "NA_minus_ITRF_NEU_mm": [
+          -1.28,
+          -1.29,
+          -0.76
+        ]
+      },
+      {
+        "station": "AC28",
+        "ITRF2014_NEU_mm": [
+          -24.42,
+          -6.02,
+          -7.43
+        ],
+        "NA2014_NEU_mm": [
+          -25.44,
+          -7.43,
+          -9.16
+        ],
+        "NA_minus_ITRF_NEU_mm": [
+          -1.02,
+          -1.41,
+          -1.73
+        ]
+      },
+      {
+        "station": "AC42",
+        "ITRF2014_NEU_mm": [
+          3.65,
+          0.42,
+          -0.32
+        ],
+        "NA2014_NEU_mm": [
+          2.26,
+          -0.59,
+          -0.87
+        ],
+        "NA_minus_ITRF_NEU_mm": [
+          -1.39,
+          -1.01,
+          -0.55
+        ]
+      }
+    ]
+  },
+  "objective_note": "Native final modelling_summary resets the static coefficient in the print path; its printed objective is not the complete joint objective and is omitted."
+}
