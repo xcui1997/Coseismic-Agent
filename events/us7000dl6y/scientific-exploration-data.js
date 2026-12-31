@@ -32,8 +32,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2006-12",
       "url": "https://doi.org/10.1186/bf03352664",
       "summary": {
-        "en": "Abstract read. Repeating earthquakes show creep mainly outside the 1978 and 2005 coseismic slip areas; the plate boundary around the 2005 source was judged still mostly locked.",
-        "zh": "已读摘要。重复地震显示蠕滑主要位于 1978 与 2005 年同震滑动区之外；2005 年震源周围的板块界面被认为仍基本闭锁。"
+        "en": "Original pp. 1577–1580: 1984–2006 repeating-earthquake observations estimate creep mainly outside earlier large-slip areas. Sampling before 1992 may be incomplete; inferred locking around the 2005 source does not directly measure 2021 coupling.",
+        "zh": "原刊第 1577–1580 页：1984–2006 年重复地震资料估算的蠕滑主要位于先前大滑动区之外；1992 年前采样可能不完整，2005 年震源区的闭锁推断不能直接代表 2021 年耦合。"
       }
     },
     {
