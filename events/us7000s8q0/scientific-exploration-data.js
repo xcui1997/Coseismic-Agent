@@ -61,6 +61,19 @@ window.SCIENTIFIC_EXPLORATION = {
         "en": "Product data read: Mww 7.3, 140.5 km. Comparison only.",
         "zh": "已读产品数据：Mww 7.3, 140.5 km。仅作对照。"
       }
+    },
+    {
+      "id": "geoscope2026vanuatu",
+      "phase": "post",
+      "title": "Vanuatu Islands, 30 March 2026: near-real-time SCARDEC solution",
+      "authors": "GEOSCOPE / IPGP",
+      "journal": "SCARDEC event page",
+      "date": "2026-03-30",
+      "url": "https://geoscope.ipgp.fr/index.php/en/catalog/earthquake-description?seis=us7000s8q0",
+      "summary": {
+        "en": "Near-real-time body-wave solution: Mw 7.3 and depth 130 km; earlier origin than the current USGS catalogue.",
+        "zh": "近实时体波解：Mw 7.3、深度 130 km；发震时刻早于现行 USGS 目录。"
+      }
     }
   ],
   "questions": [
@@ -87,19 +100,20 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "用区域台站重定位主震与余震，并投到已发表的板片剖面上。"
       },
       "hypotheses": {
-        "en": "H1: the event is inside the gap, so intact, brittle slab exists there. H2: it is at the gap edge or on the ridge trace.",
-        "zh": "H1：事件位于空缺内，说明那里存在完整的脆性板片。H2：事件位于空缺边缘或海岭踪迹上。"
+        "en": "H1: the event lies within the proposed gap. H2: it lies at the gap edge or near the ridge trace. Either requires comparison with the full three-dimensional gap geometry.",
+        "zh": "H1：事件位于所提出的地震空缺内。H2：事件位于空缺边缘或海岭踪迹附近。两者都需要与三维空缺几何比较。"
       },
       "test": {
-        "en": "H1 predicts aftershocks surrounded by slab without earlier events; H2 predicts that they join a known cluster. Location errors must be smaller than the distance to the gap edge. Not yet run.",
-        "zh": "H1 预测余震周围的板片此前没有地震；H2 预测余震与已知丛集相连。定位误差须小于到空缺边缘的距离。尚未进行。"
+        "en": "Relocate the mainshock and nearby events using alternative velocity models, then compare their uncertainty volumes with mapped gap boundaries and ridge traces.",
+        "zh": "采用不同速度模型重定位主震和附近地震，并比较定位不确定范围与已绘制的空缺边界和海岭踪迹。"
       },
       "preSources": [
         "marthelot1985",
         "baillard2018"
       ],
       "postSources": [
-        "usgs_us7000s8q0"
+        "usgs_us7000s8q0",
+        "geoscope2026vanuatu"
       ]
     },
     {
@@ -117,8 +131,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "地方震资料显示，瓦努阿图中部板片在较浅处有双地震带 [[baillard2015]]。数十公里的破裂可能限于一层，也可能横穿板片。"
       },
       "finding": {
-        "en": "Of 18 usable back-projection frames only 6 lie within 25 km of the slip of our kept model; the median distance is 35 km. Models with a 6 km/s cap extend further and fit better, but a cap is not a measured speed.",
-        "zh": "18 个可用反投影帧中只有 6 个距所保留模型的滑动区 25 km 以内，中位距离为 35 km。上限为 6 km/s 的模型范围更大、拟合更好，但速度上限不是测得的破裂速度。"
+        "en": "In an earlier reference-clock comparison, 6 of 18 selected BP frames were within 25 km of the modeled slip. The current display preserves all above-noise peaks and flags late windows affected by possible depth phases. A 6 km/s cap improves the objective but is not a measured rupture speed.",
+        "zh": "在早期参考时钟对比中，18 个选取的 BP 帧有 6 个距模型滑动区 25 km 以内。当前图保留所有超过噪声的峰，并标记可能受到深度震相影响的晚期窗。6 km/s 上限改善目标函数，但不是测得的破裂速度。"
       },
       "approach": {
         "en": "Add a second array that passes the resolution test and calibrate it with an aftershock.",
@@ -129,8 +143,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "H1：滑动确实延伸 30–40 km。H2：晚期峰值是台阵假象或深度震相。"
       },
       "test": {
-        "en": "H1 predicts the same late position from two arrays; H2 predicts positions that shift with the array. Only one array passes now, so the test is not yet run.",
-        "zh": "H1 预测两个台阵给出相同的晚期位置；H2 预测位置随台阵改变。目前只有一个台阵合格，检验尚未进行。"
+        "en": "Compare array-specific peaks with synthetic depth phases and array point-spread functions using the actual station geometry. Agreement across arrays is informative but shared artifacts can remain.",
+        "zh": "用实际台站几何，将各阵列峰值与深度震相合成及阵列点扩散函数比较。阵列间一致具有信息量，但共同假象仍有可能存在。"
       },
       "preSources": [
         "baillard2015"

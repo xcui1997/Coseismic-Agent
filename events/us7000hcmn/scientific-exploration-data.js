@@ -61,6 +61,32 @@ window.SCIENTIFIC_EXPLORATION = {
         "en": "Product data read: Mww 7.2, 230.5 km. Comparison only.",
         "zh": "已读产品数据：Mww 7.2, 230.5 km。仅作对照。"
       }
+    },
+    {
+      "id": "getty2019kunotambo",
+      "phase": "pre",
+      "title": "Getty celebrates major advances in conservation of earthen architecture",
+      "authors": "Getty Conservation Institute",
+      "journal": "Getty News",
+      "date": "2019-06",
+      "url": "https://www.getty.edu/news/getty-celebrates-major-advances-in-conservation-earthen-architecture-across-latin-america/",
+      "summary": {
+        "en": "The 2019 project reports seismic retrofitting of the Kuñotambo adobe church.",
+        "zh": "2019 年项目报道 Kuñotambo 土坯教堂的抗震加固。"
+      }
+    },
+    {
+      "id": "karanikoloudis2024",
+      "phase": "post",
+      "title": "An Integrated Data Acquisition Approach for the Structural Health Monitoring and Real-Time Earthquake Response Assessment of a Retrofitted Adobe Church in Peru",
+      "authors": "G. Karanikoloudis, A. Barontini, N. Mendes and P. B. Lourenço",
+      "journal": "Sensors, 24, 5327",
+      "date": "2024-08-17",
+      "url": "https://doi.org/10.3390/s24165327",
+      "summary": {
+        "en": "Same-event church accelerations and structural response; the raw data are available from the authors upon reasonable request.",
+        "zh": "本事件教堂加速度与结构响应；原始数据可向作者合理请求。"
+      }
     }
   ],
   "questions": [
@@ -91,8 +117,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "H1：走向约 276° 的面。H2：走向约 177°、近南北的面。"
       },
       "test": {
-        "en": "Each plane predicts its own azimuth for the shortest pulses if rupture was unilateral; a compact bilateral source predicts none. Aftershocks would decide in that case. Not yet run.",
-        "zh": "若为单侧破裂，每个面都预测各自的最短脉冲方位；紧凑的双侧震源则没有方位变化，此时由余震判定。尚未进行。"
+        "en": "Compare observed P and SH pulse widths against unilateral and bilateral synthetic directivity patterns using actual station geometry; aftershocks provide another test if sufficiently well located.",
+        "zh": "用实际台站几何比较观测 P、SH 脉冲宽度与单侧和双侧破裂的合成方向性；定位足够好的余震可提供另一项检验。"
       },
       "preSources": [
         "warren2014",
@@ -117,8 +143,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "对南美此类地震的方向性研究可给出破裂方向与速度，并发现多数由数个子事件组成 [[warren2014]]。"
       },
       "finding": {
-        "en": "Speed caps of 5 and 6 km/s fit 2.2–2.4 % better than our kept cap of 3.125 km/s, above the 0.7 % seed noise. They also spread the slip and lower its peak from 1.0 to 0.7–0.9 m. This is not a measured rupture speed.",
-        "zh": "5 与 6 km/s 的速度上限比我们保留的 3.125 km/s 拟合好 2.2–2.4%，高于 0.7% 的种子噪声；滑动也更分散，最大滑动由 1.0 m 降为 0.7–0.9 m。这并不是测得的破裂速度。"
+        "en": "The 5 and 6 km/s caps improve mean total objective by 2.20% and 2.37% relative to the three-seed A-grid mean; the data-misfit changes are −0.42% and −0.79%. Peak slip decreases in these variants, but the cap is not a measured rupture speed.",
+        "zh": "相对三个种子的 A 网格均值，5 和 6 km/s 上限使平均总目标函数分别改善 2.20% 和 2.37%；数据误差分别变化 −0.42% 和 −0.79%。变体的峰值滑动降低，但上限不是测得的破裂速度。"
       },
       "approach": {
         "en": "Invert synthetic data from a compact and from a long, fast source with the same stations and noise.",
@@ -129,14 +155,64 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "H1：紧凑震源；高上限只是放宽了约束。H2：较长距离的快速破裂。"
       },
       "test": {
-        "en": "Under H1 the synthetic compact source also prefers high caps; under H2 only the fast source does. Not yet run.",
-        "zh": "若 H1 成立，紧凑震源的合成数据也会偏好高上限；若 H2 成立，只有快速震源如此。尚未进行。"
+        "en": "Run both synthetic scenarios through the same inversion and compare their recovered speeds and uncertainty over many noise realizations.",
+        "zh": "用同一反演流程处理两类合成情景，比较多次噪声实现中恢复的速度及不确定度。"
       },
       "preSources": [
         "warren2014"
       ],
       "postSources": [
         "usgs_us7000hcmn"
+      ]
+    },
+    {
+      "id": "earthquake-risk-kunotambo",
+      "category": {
+        "en": "Earthquake risk",
+        "zh": "地震风险"
+      },
+      "title": {
+        "en": "How do intermediate-depth earthquakes affect reinforced adobe structures?",
+        "zh": "中深源地震如何影响加固土坯建筑？"
+      },
+      "background": {
+        "en": "Kuñotambo church was retrofitted before this earthquake as a case study for earthen heritage [[getty2019kunotambo]].",
+        "zh": "Kuñotambo 教堂在本震之前已作为土坯遗产案例完成加固 [[getty2019kunotambo]]。"
+      },
+      "finding": {
+        "en": "The far-field source is intermediate-depth; its regional shaking offers a test of local structural response.",
+        "zh": "本事件是中深源地震，其区域震动可用于检验当地结构响应。"
+      },
+      "approach": {
+        "en": "Compare earthquake base motions with simultaneous wall-top accelerations and changes in structural frequencies, accounting for environmental variability.",
+        "zh": "比较地震基底运动、同时段墙顶加速度和结构频率变化，并考虑环境变化。"
+      },
+      "hypotheses": {
+        "en": "H1: wall geometry amplifies specific frequency bands. H2: observed changes primarily reflect environmental variability.",
+        "zh": "H1：墙体几何放大特定频带。H2：观测变化主要反映环境变化。"
+      },
+      "test": {
+        "en": "Use synchronized, calibrated sensors and pre/post controls; compare spectral ratios and repeat events before attributing a lasting change.",
+        "zh": "使用同步校准的传感器和震前震后对照，比较谱比及多次事件，再归因持续变化。"
+      },
+      "preSources": [
+        "getty2019kunotambo"
+      ],
+      "postSources": [
+        "karanikoloudis2024"
+      ],
+      "researchHighlights": [
+        {
+          "sourceId": "karanikoloudis2024",
+          "finding": {
+            "en": "The authors report 0.012 g maximum horizontal base acceleration and up to 0.069 g wall-top acceleration for this event.",
+            "zh": "作者对本事件报告最大水平基底加速度 0.012 g，墙顶加速度最高 0.069 g。"
+          },
+          "learning": {
+            "en": "These observations support a building-response test, rather than constrain the rupture plane directly.",
+            "zh": "这些观测支持建筑响应检验，不能直接约束破裂面。"
+          }
+        }
       ]
     }
   ],
