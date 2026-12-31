@@ -19,8 +19,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2013-01",
       "url": "https://doi.org/10.1029/2012jb009711",
       "summary": {
-        "en": "Abstract read. Two 2011 intraslab events (Mw 7.6 normal, Mw 7.4 thrust) lay seaward of a coupled megathrust that last broke in 1976. The doublet may have advanced a future megathrust event.",
-        "zh": "已读摘要。2011 年两次板内事件（Mw 7.6 正断层、Mw 7.4 逆冲）位于 1976 年曾破裂的耦合界面的向海一侧；该双震可能使未来的界面大震提前。"
+        "en": "Paper sections 3–5: the 2011 normal and thrust events were a different intraslab doublet; their aftershocks and modelled interface stress changes provide regional context.",
+        "zh": "论文第 3–5 节：2011 年正断与逆冲事件为另一组板内双震；其余震及模拟的界面应力变化提供区域背景。"
       }
     },
     {
@@ -32,8 +32,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2007-10",
       "url": "https://doi.org/10.1029/2006tc002044",
       "summary": {
-        "en": "Abstract read. Global seismicity and focal mechanisms show that the stress state of the upper plate varies along Tonga–Kermadec, with a major boundary linked to the Louisville Seamount Chain.",
-        "zh": "已读摘要。全球地震活动与震源机制显示，汤加—克马德克上覆板块的应力状态沿弧变化，主要分界与路易斯维尔海山链有关。"
+        "en": "Paper sections 1–2 and 6: seismicity and moment tensors show upper-plate stress segmentation along Tonga–Kermadec.",
+        "zh": "论文第 1–2、6 节：地震活动及矩张量显示汤加—克马德克上覆板块应力分段。"
       }
     },
     {
@@ -45,8 +45,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2019-10",
       "url": "https://doi.org/10.1029/2019jb018088",
       "summary": {
-        "en": "Abstract read. Interplate earthquakes along the trench tend to occur when tidal stress promotes slip; the correlation is strongest near 20–22°S and 27–29°S.",
-        "zh": "已读摘要。沿海沟的板间地震倾向于在潮汐应力促进滑动时发生；相关性在南纬 20–22° 与 27–29° 附近最强。"
+        "en": "Methods and section 5: a population study of 661 interplate events finds a correlation with tidal normal stress, with regional variation.",
+        "zh": "方法及第 5 节：661 个板间地震的统计显示地震活动与潮汐法向应力相关，且存在区域变化。"
       }
     },
     {
@@ -88,8 +88,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "滑动发生在板块界面，还是板块内的陡断层？"
       },
       "background": {
-        "en": "The northern Kermadec interface is thought to be coupled and last had large thrust earthquakes in 1976. Thrust faulting also occurs inside the Pacific plate, as in October 2011 [[todd2013]].",
-        "zh": "克马德克北段界面被认为处于耦合状态，上一次大型逆冲地震在 1976 年。太平洋板块内部也有逆冲断层活动，如 2011 年 10 月 [[todd2013]]。"
+        "en": "Todd and Lay studied a 1976 interplate doublet and the 2011 intraslab doublet in northern Kermadec [[todd2013]].",
+        "zh": "Todd 和 Lay 研究了北克马德克 1976 年板间双震与 2011 年板内双震 [[todd2013]]。"
       },
       "finding": {
         "en": "Our lower-misfit plane is steep (strike 23°, dip 56°) and dips east, opposite to the subduction direction. The west-dipping plane is only 1.0 % worse, against 4.0 % noise. The slip centroid at 48 km could be on the interface or in the slab.",
@@ -108,8 +108,7 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "对余震重定位，将不确定范围与两个断层面及可能的板块界面几何比较。"
       },
       "preSources": [
-        "todd2013",
-        "hirose2019"
+        "todd2013"
       ],
       "postSources": [
         "usgs_us6000k6mg"
@@ -126,8 +125,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "起始后 30–45 秒是否存在第二个震源？"
       },
       "background": {
-        "en": "In 2011 the first event was followed by aftershocks in the slab within minutes and near the interface within hours [[todd2013]]. Early triggered slip is therefore plausible here.",
-        "zh": "2011 年第一次事件后数分钟内板片中即有余震，数小时内界面附近也有余震 [[todd2013]]，因此该区可能出现早期触发滑动。"
+        "en": "The 2011 intraslab doublet was followed by aftershocks on minute-to-hour time scales [[todd2013]]; the 30–45 s feature in this event is a separate test.",
+        "zh": "2011 年板内双震后的余震发生在数分钟至数小时尺度 [[todd2013]]；本事件 30–45 秒的特征需要单独检验。"
       },
       "finding": {
         "en": "The selected A model has Tmain 14.5 s and t95 35.8 s. A 25.1 s subfault-onset cap yields t95 28.8 s and data-misfit change +1.28% relative to the three-seed A-grid control mean.",
