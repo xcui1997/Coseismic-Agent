@@ -265,8 +265,8 @@ window.SCIENTIFIC_EXPLORATION = {
             "zh": "野外证据显示阿布拉河沿线为直立左旋断层；作者认为它们不是本次地震的发震断层。"
           },
           "learning": {
-            "en": "The published studies disagree, so the fault name should stay open on this page.",
-            "zh": "已发表研究意见不一，本页不确定发震断层名称。"
+            "en": "Perez et al. associate the rupture with the Abra River Fault; the Chen et al. conference abstract suggests a different source.",
+            "zh": "Perez 等论文将破裂与阿布拉河断层联系；Chen 等会议摘要提出不同的发震构造解释。"
           }
         }
       ]
