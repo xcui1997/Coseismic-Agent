@@ -67,12 +67,12 @@ window.SCIENTIFIC_EXPLORATION = {
       "phase": "post",
       "title": "M7.4 earthquake shakes Chile",
       "authors": "J. Hubbard and K. Bradley",
-      "journal": "Temblor (magazine, not peer reviewed)",
+      "journal": "Earthquake Insights (non-peer-reviewed report)",
       "date": "2024-07-19",
       "url": "https://doi.org/10.62481/f608e0b8",
       "summary": {
-        "en": "Title only. The article describes a moderate-depth event within the subducting slab.",
-        "zh": "仅读标题。该文称其为俯冲板片内的中等深度地震。"
+        "en": "Title and citation verified at Earthquake Insights; article body is paid and has not been read.",
+        "zh": "已核实 Earthquake Insights 的标题与引用信息；正文为付费内容，本次未读取。"
       }
     },
     {

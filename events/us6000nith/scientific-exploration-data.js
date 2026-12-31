@@ -110,8 +110,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2025-05-22",
       "url": "https://doi.org/10.1029/2025gl115401",
       "summary": {
-        "en": "Abstract read. Maximum slip 4.2 m, 6–12 km south of the hypocentre; unilateral southward rupture that stopped after about 12 s.",
-        "zh": "已读摘要。最大滑动 4.2 m，位于震源以南 6–12 km；单侧向南破裂，约 12 秒后停止。"
+        "en": "Full text read. Fourteen land strong-motion stations constrain 4.2 m peak slip and approximately 12 s termination; ocean-bottom records are a forward comparison.",
+        "zh": "已读全文。14 个陆上强震站约束峰值滑动 4.2 m、约 12 秒终止；海底记录用于正演对照。"
       }
     },
     {

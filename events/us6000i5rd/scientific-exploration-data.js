@@ -84,8 +84,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2026-02",
       "url": "https://doi.org/10.1029/2024ea003908",
       "summary": {
-        "en": "Abstract read. InSAR and GNSS give an east-dipping, left-lateral fault with a small thrust component and 1.5 m maximum slip for the July event.",
-        "zh": "已读摘要。InSAR 与 GNSS 给出七月地震为东倾左旋断层，兼少量逆冲，最大滑动 1.5 m。"
+        "en": "Full text read. InSAR and eight GNSS sites constrain a July peak slip of 1.5 m at 11.9 km; the GNSS observations are from Tang et al.",
+        "zh": "已读全文。InSAR 与 8 个 GNSS 站约束七月地震在 11.9 km 深度处最大滑动 1.5 m；GNSS 观测引自 Tang 等。"
       }
     },
     {
@@ -125,6 +125,19 @@ window.SCIENTIFIC_EXPLORATION = {
       "summary": {
         "en": "Product data read: Mww 7.0, 23.5 km; finite fault peak slip 0.95 m. Comparison only.",
         "zh": "已读产品数据：Mww 7.0, 23.5 km；有限断层最大滑动 0.95 m。仅作对照。"
+      }
+    },
+    {
+      "id": "tang2023",
+      "phase": "post",
+      "title": "Oblique Blind Faulting Underneath the Luzon Volcanic Arc During the 2022 Mw 7.0 Abra Earthquake, the Philippines",
+      "authors": "C.-H. Tang and others",
+      "journal": "Geophysical Research Letters",
+      "date": "2023-05-08",
+      "url": "https://doi.org/10.1029/2023GL103659",
+      "summary": {
+        "en": "Full text read. Sentinel-1 and GNSS support a blind east-dipping source; the static slip model places peak slip near 1 m at 16–18 km.",
+        "zh": "已读全文。Sentinel-1 与 GNSS 支持东倾盲断层；静态滑动模型的最大滑动约 1 m，深度为 16–18 km。"
       }
     }
   ],

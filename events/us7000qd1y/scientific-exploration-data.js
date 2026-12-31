@@ -67,12 +67,12 @@ window.SCIENTIFIC_EXPLORATION = {
       "phase": "post",
       "title": "Magnitude 7.3 earthquake in the Shumagin Gap, Alaska",
       "authors": "J. Hubbard and K. Bradley",
-      "journal": "Temblor (magazine, not peer-reviewed)",
+      "journal": "Earthquake Insights (non-peer-reviewed report)",
       "date": "2025-07-17",
       "url": "https://doi.org/10.62481/fbc21160",
       "summary": {
-        "en": "Title only. The title calls the event a strike-slip earthquake in a subduction setting.",
-        "zh": "仅见标题。标题称其为俯冲环境中的走滑地震。"
+        "en": "Full article: the authors compare 2020 and 2025 USGS mechanisms, slip models and seismicity with Slab2, discussing above-, below- and cross-interface possibilities.",
+        "zh": "已读全文：作者以 Slab2 对照 2020 与 2025 年的 USGS 机制、滑动模型和地震活动，讨论界面之上、之下及穿越界面的可能性。"
       }
     },
     {
@@ -114,8 +114,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "破裂是否发生在与 2020 年走滑断层共轭的东西向断层面上？"
       },
       "background": {
-        "en": "The 2020 Mw 7.6 earthquake broke a trench-perpendicular fault in the slab [[jiang2022]], with strikes of 15° and 344° in one model [[wan2022]]. The 2025 event has nodal planes near east–west and north–south.",
-        "zh": "2020 年 Mw 7.6 地震破裂了板片内垂直海沟的断层 [[jiang2022]]，一个模型给出的走向为 15° 与 344° [[wan2022]]。2025 年事件的两个节面分别接近东西向与南北向。"
+        "en": "The 2020 Mw 7.6 earthquake broke a trench-perpendicular fault in the slab [[jiang2022]], with strikes of 15° and 344° in one model [[wan2022]].",
+        "zh": "2020 年 Mw 7.6 地震破裂了板片内垂直海沟的断层 [[jiang2022]]，一个模型给出的走向为 15° 与 344° [[wan2022]]。"
       },
       "finding": {
         "en": "Our lower-misfit plane strikes 88° and dips 77°; the other plane is only 2.4% worse, below the 4.1% seed noise, so our far-field tests do not resolve the plane.",
@@ -130,8 +130,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "H1：单一东西向南倾断层。H2：与 2020 年类似的南北向断层。H3：两个面都有滑动。"
       },
       "test": {
-        "en": "H1 predicts aftershocks along an east–west line and offsets that fit one plane; H2 predicts a north–south line; H3 needs both. Three seeds per plane were run; the GNSS and aftershock test is not yet run.",
-        "zh": "H1 预测余震呈东西向分布，且单一断层面即可拟合位移；H2 预测南北向分布；H3 需要两个面。每个面已各算三个种子；GNSS 与余震检验尚未进行。"
+        "en": "Three seeds per plane were run in the far field. Section C also tests the selected fixed geometry with four and six GNSS stations; it does not compare both planes or a curved fault. Relocated-aftershock and matched-geometry tests remain to be run.",
+        "zh": "远场中两节面各运行了三个种子。C 层还对选定固定几何运行了四站与六站 GNSS 联合试验，但未比较两节面或弯曲断层；重定位余震和相同几何条件的比较仍待运行。"
       },
       "preSources": [
         "jiang2022",
@@ -152,6 +152,17 @@ window.SCIENTIFIC_EXPLORATION = {
           "learning": {
             "en": "Relocated aftershocks add plane information that our teleseismic fit lacks.",
             "zh": "重定位余震可提供我们远震拟合所缺的断层面信息。"
+          }
+        },
+        {
+          "sourceId": "hubbard2025c",
+          "finding": {
+            "en": "The article compares USGS 2020 and 2025 earthquake models and seismicity with Slab2, considering uncertainties and alternative interface relationships.",
+            "zh": "文章将 USGS 的 2020、2025 年地震模型及地震活动与 Slab2 比较，讨论定位不确定性及与界面的不同关系。"
+          },
+          "learning": {
+            "en": "Their interpreted cross-sections are valuable comparisons but reuse agency products and are not an independent slip inversion.",
+            "zh": "其解释性剖面可用于对照，但复用了机构产品，并非独立滑动反演。"
           }
         }
       ]
