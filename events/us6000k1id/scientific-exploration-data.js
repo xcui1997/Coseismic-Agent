@@ -84,16 +84,16 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "震源复杂性"
       },
       "title": {
-        "en": "Is the 45% non-double-couple part a real composite source?",
-        "zh": "45% 的非双力偶分量是否反映真实的复合震源？"
+        "en": "Does deviatoric 2|ε| of 45% reflect a composite source?",
+        "zh": "偏张量 2|ε| 为 45% 是否反映复合震源？"
       },
       "background": {
         "en": "The region contains more than one slab structure: a south-dipping zone in the west and a folded Solomon plate in the east [[cooper1987]]. A source that breaks differently oriented faults would not be a pure double couple.",
         "zh": "该区不只有一种板片结构：西侧为向南倾的地震带，东侧为褶皱的所罗门板块 [[cooper1987]]。若破裂涉及不同取向的断层，震源就不是纯双力偶。"
       },
       "finding": {
-        "en": "Our W-phase tensor is 45.2% non-double-couple, but its stability angle is large (27°) and its centroid depth (50 km) differs from the finite-fault value (69 km). The finite fault has one main pulse of about 16 s and a weak later release; t95 is 37–40 s across seeds. This cannot separate a composite source from an unstable tensor.",
-        "zh": "我们的 W 震相矩张量有 45.2% 非双力偶分量，但稳定性角较大（27°），质心深度（50 km）也与有限断层（69 km）不同。有限断层有一个约 16 秒的主脉冲和较弱的后期释放；不同种子的 t95 为 37–40 秒。这不能区分复合震源与不稳定的矩张量。"
+        "en": "Our W-phase deviatoric 2|ε| is 45.2%, but its stability angle is large (27°) and its centroid depth (50 km) differs from the finite-fault value (69 km). The finite fault has one main pulse of about 16 s and a weak later release; t95 is 37–40 s across seeds. This cannot separate a composite source from an unstable tensor.",
+        "zh": "我们的 W 震相偏张量 2|ε| 为 45.2%，但稳定性角较大（27°），质心深度（50 km）也与有限断层（69 km）不同。有限断层有一个约 16 秒的主脉冲和较弱的后期释放；不同种子的 t95 为 37–40 秒。这不能区分复合震源与不稳定的矩张量。"
       },
       "approach": {
         "en": "Fit one and two point sources to the same long-period data, with the depth fixed at several values between 50 and 70 km.",

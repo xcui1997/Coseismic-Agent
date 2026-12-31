@@ -105,8 +105,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "太平洋板块弯入海沟时强度明显降低 [[billen2005]]。此处板块内也有斜向挤压：1986 年地震兼有走滑与逆冲 [[lundgren1989]]。"
       },
       "finding": {
-        "en": "Our solution (322°/78°, rake −108°) has mainly normal slip; the USGS solution (206°/88°, rake 66°) has a reverse part. The planes differ by 48°. Our mechanism is in the shallow, indeterminate class and has a 46 % non-double-couple part. The fit prefers the gentle plane (198°/21°), but this has little meaning while the mechanism is uncertain.",
-        "zh": "本分析解（322°/78°，滑动角 −108°）以正断为主；USGS 解（206°/88°，滑动角 66°）含逆冲分量。节面相差 48°。本分析机制属浅源不确定类，非双力偶成分为 46%。拟合偏好缓倾节面（198°/21°），但机制未定时，这一偏好意义不大。"
+        "en": "Our solution (322°/78°, rake −108°) has mainly normal slip; the USGS solution (206°/88°, rake 66°) has a reverse part. The planes differ by 48°. Our mechanism is in the shallow, indeterminate class and has deviatoric 2|ε| of 46 %. The fit prefers the gentle plane (198°/21°), but this has little meaning while the mechanism is uncertain.",
+        "zh": "本分析解（322°/78°，滑动角 −108°）以正断为主；USGS 解（206°/88°，滑动角 66°）含逆冲分量。节面相差 48°。本分析机制属浅源不确定类，偏张量 2|ε| 为 46%。拟合偏好缓倾节面（198°/21°），但机制未定时，这一偏好意义不大。"
       },
       "approach": {
         "en": "Read P first motions at clear stations and invert P, SH and surface waves together at fixed depths of 6 to 30 km.",

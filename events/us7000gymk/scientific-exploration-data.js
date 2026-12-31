@@ -84,16 +84,16 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "震源复杂性"
       },
       "title": {
-        "en": "Does the large non-double-couple part show two faults, or only a poorly resolved mechanism?",
-        "zh": "较大的非双力偶成分表示两条断层，还是机制分辨不佳？"
+        "en": "Does deviatoric 2|ε| reflect two faults or model limitations?",
+        "zh": "偏张量 2|ε| 反映两条断层还是模型分辨能力？"
       },
       "background": {
         "en": "Thrust and normal-faulting earthquakes occur side by side in this region [[ye2021]]. Elsewhere, neglecting the size of the source has produced false non-double-couple parts [[adamova2013]].",
         "zh": "该区逆冲与正断层地震相伴发生 [[ye2021]]。在其他地区，忽略震源尺度曾产生虚假的非双力偶成分 [[adamova2013]]。"
       },
       "finding": {
-        "en": "Our W-phase tensor has a 51% non-double-couple component. The finite-fault model uses one plane; source extent, depth and model assumptions must be tested before interpreting that fraction.",
-        "zh": "本分析 W-phase 矩张量的非双力偶成分为 51%。有限断层模型只使用一个节面；解释该比例前需检验震源尺度、深度及模型假设。"
+        "en": "Our W-phase deviatoric 2|ε| is 51%. The finite-fault model uses one plane; source extent, depth and model assumptions must be tested before interpreting that fraction.",
+        "zh": "本分析 W-phase 偏张量 2|ε| 为 51%。有限断层模型只使用一个节面；解释该比例前需检验震源尺度、深度及模型假设。"
       },
       "approach": {
         "en": "Invert the same records for two point sources with free mechanisms and times, and compare with one source under the same noise.",

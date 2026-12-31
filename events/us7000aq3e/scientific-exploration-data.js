@@ -123,16 +123,16 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "震源复杂性"
       },
       "title": {
-        "en": "Does the 36 % non-double-couple part mean two faults?",
-        "zh": "36% 的非双力偶成分是否意味着两条断层？"
+        "en": "Does deviatoric 2|ε| of 36% reflect two faults?",
+        "zh": "偏张量 2|ε| 为 36% 是否反映两条断层？"
       },
       "background": {
         "en": "Separate blocks meet here [[koulali2015]], so slip on more than one fault is plausible.",
         "zh": "不同块体在此交会 [[koulali2015]]，因此多条断层滑动是可能的。"
       },
       "finding": {
-        "en": "The W-phase tensor has 36 % non-double-couple, but depth is uncertain and can cause this. One plane gives 1.2–1.9 m of slip, against 4.3 m in the USGS model. Our plane is unresolved, and M<sub>w</sub> 7.11 is 0.1 above USGS.",
-        "zh": "W-phase 矩张量含 36% 非双力偶，但深度不确定也可造成这一结果。单一断层面给出 1.2–1.9 m 滑动，USGS 模型为 4.3 m。本分析节面未分辨，M<sub>w</sub> 7.11 比 USGS 高 0.1。"
+        "en": "The W-phase deviatoric 2|ε| is 36%; its sensitivity to the uncertain depth needs testing. One plane gives 1.2–1.9 m of slip, against 4.3 m in the USGS model. Our plane is unresolved, and M<sub>w</sub> 7.11 is 0.1 above USGS.",
+        "zh": "W-phase 偏张量 2|ε| 为 36%；需检验其对不确定深度的敏感性。单一断层面给出 1.2–1.9 m 滑动，USGS 模型为 4.3 m。本分析节面未分辨，M<sub>w</sub> 7.11 比 USGS 高 0.1。"
       },
       "approach": {
         "en": "Repeat the tensor inversion over depth, then fit two subevents.",
