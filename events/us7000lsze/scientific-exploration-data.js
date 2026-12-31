@@ -97,8 +97,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2026-08-14",
       "url": "https://doi.org/10.3390/rs18162739",
       "summary": {
-        "en": "Abstract read. Northwest-dipping fault, slip mainly at 10–30 km depth, peak 2.7 m near 16 km; M<sub>w</sub> 7.1.",
-        "zh": "已读摘要。断层向北西倾，滑动主要在 10–30 km 深度，最大 2.7 m，约在 16 km；M<sub>w</sub> 7.1。"
+        "en": "Original sections 2.1, 3.2–3.3 and Table 1: the 2024 mainshock InSAR model is 228°/69°, with slip mostly 10–30 km and peak 2.7 m near 16 km; it is a static model.",
+        "zh": "原文第 2.1、3.2–3.3 节及表 1：2024 年主震 InSAR 模型走向／倾角 228°/69°，滑动主要在 10–30 km，峰值约 2.7 m、深约 16 km；这是静态模型。"
       }
     },
     {
@@ -110,8 +110,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2024-10-22",
       "url": "https://doi.org/10.1785/0220240126",
       "summary": {
-        "en": "Abstract read. InSAR model on the Maidan fault: dip about 60°, length about 55 km, peak slip about 2.7 m.",
-        "zh": "已读摘要。迈丹断裂 InSAR 模型：倾角约 60°，长约 55 km，最大滑动约 2.7 m。"
+        "en": "Publisher abstract: static InSAR fault-model length ~55 km, dip ~60°, peak slip ~2.7 m; the geometric length is not slip L80.",
+        "zh": "出版方摘要：静态 InSAR 断层模型长度约 55 km、倾角约 60°、峰值滑动约 2.7 m；几何长度不是滑动 L80。"
       }
     },
     {
@@ -136,8 +136,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2025-10-24",
       "url": "https://doi.org/10.1785/0220250132",
       "summary": {
-        "en": "Abstract read. InSAR, near-field finite fault, S-wave back-projection and relocated aftershocks show a bilateral, frequency-dependent rupture.",
-        "zh": "已读摘要。InSAR、近场有限断层、S 波反投影与重定位余震显示双侧且随频率变化的破裂。"
+        "en": "Publisher abstract: bilateral rupture is studied using InSAR, near-field finite fault and S-wave back-projection; the 2.19 m WSW peak is from static D-InSAR.",
+        "zh": "出版方摘要：结合 InSAR、近场有限断层与 S 波反投影研究双侧破裂；WSW 方向 2.19 m 滑动峰值来自静态 D-InSAR。"
       }
     },
     {
