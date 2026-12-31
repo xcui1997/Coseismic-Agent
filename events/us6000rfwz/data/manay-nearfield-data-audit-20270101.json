@@ -1,0 +1,35 @@
+{
+  "event_id": "us6000rfwz",
+  "status": "Data screening only; no near-field joint inversion was run.",
+  "event_times_utc": {
+    "target_Mw7.4": "2025-10-10T01:43:59.585Z",
+    "later_nearby_Mw6.7": "2025-10-10T11:12:07Z",
+    "source": "https://geofon.gfz.de/eqinfo/list.php?datemin=2017-01-27&fmt=html&latmax=12&latmin=7&lonmax=128&lonmin=123&mode=mt"
+  },
+  "insar": {
+    "source": "https://geo-rest.org/index.php/geo/article/view/140",
+    "doi": "10.57265/georest.v4i1.140",
+    "description": "Alva and Razi report one descending Sentinel-1C map. The paper gives two conflicting pre/post date pairs: 2025-09-06/2025-10-24 and 2025-09-30/2025-10-12. Either pair spans both earthquakes.",
+    "limitations": "Scene identifiers, acquisition times, LOS geometry, reference, numerical raster and error model have not been established. Its map is not a usable inversion raster.",
+    "license": "The article landing page states CC BY-NC-SA for the article and CC BY-SA for the journal; any separate raster's license has not been verified."
+  },
+  "gnss": {
+    "candidate_screen": "Local NGL holdings snapshot: only PGEN has first/last dates spanning the event within 500 km of the saved USGS epicentre. First/last dates do not establish continuous coverage or terms.",
+    "station": "PGEN00PHL",
+    "latitude_deg": 6.0649,
+    "longitude_deg": 125.1317,
+    "distance_to_saved_usgs_epicentre_km": 219.3,
+    "station_source": "https://network.igs.org/PGEN00PHL",
+    "provider": "PAGeNet / NAMRIA, as listed in NGL RINEX attribution",
+    "provider_source": "https://geodesy.unr.edu/NGLStationPages/attributions/PGEN.atr",
+    "five_minute_source": "https://geodesy.unr.edu/gps_timeseries/IGS20/kenv/PGEN/",
+    "five_minute_2025_archive_sha256": "ae686ad537ecadb6ce0a5a36df78f52e3bd288af4b8c31c8984a8434ff729eee",
+    "five_minute_coverage": "The available archive contains days within 001–127 with gaps, and no 2025 day 283 (October 10).",
+    "unverified": "Daily event-window coverage, nearer stations, high-rate original observations, and their reuse permissions are not established. A daily offset spanning both shocks cannot by itself isolate either event."
+  },
+  "other_satellite": {
+    "source": "https://sentinel-asia.org/EO/2025/article20251010PH.html",
+    "description": "A listed 13 October Sentinel-1 product is a damage proxy rather than an LOS displacement raster. The event page marks one Web GIS for requesters only."
+  },
+  "needed": "Event-window observations near the rupture, acquisition timing, reference, uncertainties and access terms; if measurements span both events, account for both sources."
+}

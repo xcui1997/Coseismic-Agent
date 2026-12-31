@@ -58,8 +58,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2026-07-31",
       "url": "https://doi.org/10.57265/georest.v4i1.140",
       "summary": {
-        "en": "Full text read. One descending Sentinel-1C interferogram shows tens of centimetres of line-of-sight displacement on land. The source is judged to be offshore; there is no fault model.",
-        "zh": "已读全文。一幅 Sentinel-1C 降轨干涉图显示陆上有数十厘米视线向位移。认为震源在近海；无断层模型。"
+        "en": "Original paper: one descending Sentinel-1C interferogram; the two date pairs stated in its sections both span the Mw 7.4 event and a nearby Mw 6.7 event on the same day. No fault-slip model is provided.",
+        "zh": "原文：一幅 Sentinel-1C 降轨干涉图；文中两组不同日期均跨越同日的 Mw 7.4 与邻近 Mw 6.7 地震。论文未给出断层滑动模型。"
       }
     },
     {
@@ -182,12 +182,12 @@ window.SCIENTIFIC_EXPLORATION = {
         {
           "sourceId": "alva2026",
           "finding": {
-            "en": "The paper qualitatively reports tens of centimetres of land LOS motion; the sea is decorrelated, and its acquisition dates conflict between sections.",
-            "zh": "论文定性报告陆地 LOS 位移为数十厘米；海域失相干，文中不同章节的影像日期不一致。"
+            "en": "The reported land LOS field is from one descending interferogram. Both date ranges stated in the paper span the Mw 7.4 and the later Mw 6.7 events.",
+            "zh": "论文报告一幅降轨干涉图中的陆地 LOS 形变；文中两组日期都跨越 Mw 7.4 及随后 Mw 6.7 地震。"
           },
           "learning": {
-            "en": "Verify acquisition identities and LOS quality before comparing the map with model predictions.",
-            "zh": "在将该图与模型预测比较前，先核对影像编号和 LOS 数据质量。"
+            "en": "Check the acquisitions and use both events when testing a combined deformation field.",
+            "zh": "核对影像后，将两次地震共同纳入形变场检验。"
           }
         }
       ]
