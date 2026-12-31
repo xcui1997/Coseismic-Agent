@@ -162,8 +162,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2025",
       "url": "https://doi.org/10.1109/jstars.2025.3602843",
       "summary": {
-        "en": "Abstract read. InSAR slip model: M<sub>w</sub> 7.0, peak slip 2.3 m at 12 km depth; afterslip followed.",
-        "zh": "已读摘要。InSAR 滑动模型：M<sub>w</sub> 7.0，最大滑动 2.3 m，深度 12 km；随后有余滑。"
+        "en": "Full text read. InSAR model: M<sub>w</sub> 7.0, peak 2.3 m at 12 km; the ~12% afterslip ratio compares seismic moment.",
+        "zh": "已读全文。InSAR 模型 M<sub>w</sub> 7.0，峰值滑动 2.3 m、深 12 km；余滑约 12% 指地震矩之比。"
       }
     },
     {
