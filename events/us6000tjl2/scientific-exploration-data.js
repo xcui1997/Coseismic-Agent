@@ -58,8 +58,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2026-08-25",
       "url": "https://doi.org/10.22541/essoar.15007844/v1",
       "summary": {
-        "en": "Abstract read (preprint). NISAR and Sentinel-1 InSAR: up to about 9 cm eastward motion and 11 cm uplift; no source inversion.",
-        "zh": "已读摘要（预印本）。NISAR 与 Sentinel-1 InSAR：最大约 9 cm 东向位移与 11 cm 抬升；无震源反演。"
+        "en": "Preprint abstract: six-day Sentinel-1 pairs give decomposed east/up estimates; the processed data and uncertainty have not been obtained.",
+        "zh": "预印本摘要：6 天 Sentinel-1 图像对给出分解的东西、垂直位移；尚未取得处理数据与不确定性。"
       }
     },
     {
@@ -71,8 +71,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2026-09-23",
       "url": "https://doi.org/10.21203/rs.3.rs-11130668/v1",
       "summary": {
-        "en": "Abstract read (preprint). Ground motions were larger to the southwest and shorter there, in line with a southwestward rupture direction taken from a finite-fault model.",
-        "zh": "已读摘要（预印本）。西南方向地震动较强、持时较短，与取自某有限断层模型的西南向破裂方向一致。"
+        "en": "Full preprint reviewed: 87-station ground-motion analysis uses USGS rupture geometry; 1 s spectral acceleration and duration show a southwestward pattern.",
+        "zh": "已核对预印本全文：87 台站地震动分析使用 USGS 破裂几何；1 秒谱加速度与持续时间呈西南向变化。"
       }
     },
     {
@@ -86,6 +86,32 @@ window.SCIENTIFIC_EXPLORATION = {
       "summary": {
         "en": "Product data read: Mww 7.4, 120.5 km; finite fault peak slip 3.98 m. Comparison only.",
         "zh": "已读产品数据：Mww 7.4, 120.5 km；有限断层最大滑动 3.98 m。仅作对照。"
+      }
+    },
+    {
+      "id": "arteta2021",
+      "phase": "pre",
+      "title": "Ground-motion model for subduction earthquakes in northern South America",
+      "authors": "C. A. Arteta et al.",
+      "journal": "Earthquake Spectra, 37, 2419–2452",
+      "date": "2021-07-12",
+      "url": "https://doi.org/10.1177/87552930211027585",
+      "summary": {
+        "en": "Publisher abstract: a regional ground-motion model derived from 539 records and 60 subduction events, including forearc/backarc terms.",
+        "zh": "出版社摘要：基于 60 次俯冲地震的 539 条记录建立区域地震动模型，包含弧前、弧后项。"
+      }
+    },
+    {
+      "id": "milillo2026",
+      "phase": "post",
+      "title": "NISAR vs Copernicus EMS: earthquake damage mapping tested",
+      "authors": "P. Milillo",
+      "journal": "Field-report article",
+      "date": "2026",
+      "url": "https://theaiprof.substack.com/p/nisar-copernicus-earthquake-damage-colombia",
+      "summary": {
+        "en": "Radar field report describes no measurable surface deformation; distinct from the Lizarazo preprint interpretation.",
+        "zh": "雷达实地报告称无可测地表形变，与 Lizarazo 预印本解释不同。"
       }
     }
   ],
@@ -101,8 +127,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "这次 116 km 深的地震是否向西南破裂，并在晚期才释放大部分矩？"
       },
       "background": {
-        "en": "The slab here is continuous and about 20 km thick [[chang2017]], and its stress field allows faults of many orientations to slip [[chang2019]]. A long rupture must fit inside this zone or follow it along strike.",
-        "zh": "此处板片连续，地震带厚约 20 km [[chang2017]]，其应力场允许多种走向的断层滑动 [[chang2019]]。长破裂必须限于该带内，或沿其走向延伸。"
+        "en": "The nearby Cauca cluster forms an approximately 20 km thick intraslab seismic zone [[chang2017]], and its stress field permits slip on faults of varied orientations [[chang2019]].",
+        "zh": "邻近考卡地震丛形成约 20 km 厚的板内地震带 [[chang2017]]，其应力场允许不同走向的断层滑动 [[chang2019]]。"
       },
       "finding": {
         "en": "The fit prefers the plane striking 228° beyond the noise. Moment release starts weakly, grows after about 30 s and is strongest near the southwest end of the grid; the selected FF model has Tmain 58.0 s and t95 56.2 s. No back-projection array passes the resolution check, so its southwestward drift is support only. Slip at the grid edge means the length and the late peak may change with a larger grid.",
@@ -133,12 +159,12 @@ window.SCIENTIFIC_EXPLORATION = {
         {
           "sourceId": "macedo2026",
           "finding": {
-            "en": "Reports stronger and shorter ground motion to the southwest, aligned with a southwestward finite-fault rupture direction from another source.",
-            "zh": "报告西南方向地震动更强、持时更短，与来自其他来源的有限断层西南向破裂方向一致。"
+            "en": "Strong-motion residuals are directional; the 225.6° comparison axis and rupture distance come from USGS finite-fault geometry.",
+            "zh": "强震动残差具有方向性；225.6° 比较轴及破裂距离取自 USGS 有限断层几何。"
           },
           "learning": {
-            "en": "The azimuthal pattern is independent of our waveforms and could separate a moving source from a late second event.",
-            "zh": "这种方位变化独立于我们的波形，可用于区分移动震源与晚期的第二次事件。"
+            "en": "Compare the measured azimuthal pattern with both rupture and path effects using independently processed stations.",
+            "zh": "使用独立处理的台站，比较破裂与路径效应对方位变化的影响。"
           }
         },
         {
@@ -148,8 +174,58 @@ window.SCIENTIFIC_EXPLORATION = {
             "zh": "由 InSAR 得到最大约 9 cm 东向位移与 11 cm 抬升，未给出震源模型。"
           },
           "learning": {
-            "en": "Predicting this deformation from our slip model would test its position and depth.",
-            "zh": "用我们的滑动模型预测该形变，可检验滑动的位置与深度。"
+            "en": "Inspect the interferograms, reference and uncertainty before testing any deformation prediction.",
+            "zh": "检验形变预测前，先核对干涉图、参考基准和不确定性。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "intraslab-shaking",
+      "category": {
+        "en": "Earthquake risk",
+        "zh": "地震风险"
+      },
+      "title": {
+        "en": "How much does rupture direction contribute to the shaking pattern?",
+        "zh": "破裂方向对地震动分布的贡献有多大？"
+      },
+      "background": {
+        "en": "A pre-event regional model includes forearc and backarc attenuation for northern South American subduction earthquakes [[arteta2021]].",
+        "zh": "震前的南美北部俯冲地震区域模型包含弧前、弧后衰减差异 [[arteta2021]]。"
+      },
+      "finding": {
+        "en": "Our preferred FF plane strikes 228° and concentrates slip southwest of the hypocentre; the BP resolution test does not establish a propagation direction.",
+        "zh": "本分析优选 FF 节面走向 228°，滑动集中于震源西南方；BP 分辨率检验尚未确定传播方向。"
+      },
+      "approach": {
+        "en": "Use strong-motion residuals and duration by azimuth to compare source direction with forearc/backarc and site effects.",
+        "zh": "比较强震动残差和持续时间的方位变化，并评估震源方向、弧前弧后路径与场地效应。"
+      },
+      "hypotheses": {
+        "en": "H1: rupture directivity contributes to azimuthal differences. H2: regional propagation and site effects explain most differences.",
+        "zh": "H1：破裂方向性影响方位差异。H2：区域传播与场地效应解释大部分差异。"
+      },
+      "test": {
+        "en": "Fit fixed and free azimuthal terms with multiple ground-motion models, then compare predictions using alternative FF geometries and held-out stations. Proposed test.",
+        "zh": "采用多个地震动模型拟合固定及自由方位项，再用不同 FF 几何和留出站比较预测。拟开展检验。"
+      },
+      "preSources": [
+        "arteta2021"
+      ],
+      "postSources": [
+        "macedo2026"
+      ],
+      "researchHighlights": [
+        {
+          "sourceId": "macedo2026",
+          "finding": {
+            "en": "The published preprint finds a stable southwestward 1 s spectral-acceleration residual direction across three models.",
+            "zh": "预印本显示，三种模型均得到稳定的 1 秒谱加速度残差西南向峰值。"
+          },
+          "learning": {
+            "en": "Short-period directions vary with the model, so test path effects alongside directivity.",
+            "zh": "短周期方向随模型变化，应同时检验路径效应与方向性。"
           }
         }
       ]
