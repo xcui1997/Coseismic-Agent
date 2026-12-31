@@ -19,8 +19,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "1982-05-10",
       "url": "https://doi.org/10.1029/jb087ib05p03663",
       "summary": {
-        "en": "Abstract read. Slabs dip west beneath the Sangihe arc and east beneath the Halmahera arc; reverse and strike-slip earthquakes at 10–50 km depth show shortening inside the Molucca Sea plate.",
-        "zh": "已读摘要。板片分别向西俯冲于桑义赫弧之下、向东俯冲于哈马黑拉弧之下；10–50 km 深处的逆断层与走滑地震显示马鲁古海板块内部缩短。"
+        "en": "Original pp. 3663–3665: the historical central Molucca ridge survey shows 10–50 km seismicity and collision-zone deformation; it is regional context, not a 2023 fault-plane determination.",
+        "zh": "原刊第 3663–3665 页：马鲁古中央海岭的历史观测显示 10–50 km 地震活动及碰撞带变形，是区域背景而非 2023 年断层面判定。"
       }
     },
     {
@@ -45,8 +45,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2021-04-14",
       "url": "https://doi.org/10.1785/0220200442",
       "summary": {
-        "en": "Abstract read. For the 2019 Mw 7.2 earthquake the best of the tested models has the steep plane and a rupture velocity of 2.0 km/s; the 2014 Mw 7.1 event was also steep reverse faulting.",
-        "zh": "已读摘要。对 2019 年 Mw 7.2 地震，所检验模型中最佳者为陡倾节面、破裂速度 2.0 km/s；2014 年 Mw 7.1 地震也是陡倾逆断层。"
+        "en": "Original pp. 6–8 and Figs. 5–7: for the 2019 earthquake the teleseismic-only NP2 minimum is 3.0 km/s with weak discrimination; tsunami and weighted combined fits select 2.0 km/s.",
+        "zh": "原刊第 6–8 页、图 5–7：对 2019 年地震，NP2 的单独远震误差最小值为 3.0 km/s，区分度较弱；海啸与加权联合拟合选择 2.0 km/s。"
       }
     },
     {
@@ -127,8 +127,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "马鲁古海地震的破裂是否偏慢？"
       },
       "background": {
-        "en": "For the 2019 M<sub>w</sub> 7.2 earthquake, the best of the tested teleseismic models had a rupture velocity of 2.0 km/s [[heidarzadeh2021]].",
-        "zh": "对 2019 年 M<sub>w</sub> 7.2 地震，所检验的远震模型中最佳破裂速度为 2.0 km/s [[heidarzadeh2021]]。"
+        "en": "For the separate 2019 event, the tsunami and weighted combined fit selected 2.0 km/s; the teleseismic-only minimum was 3.0 km/s and weakly discriminating [[heidarzadeh2021]].",
+        "zh": "对另一次 2019 年地震，海啸和加权联合拟合选择 2.0 km/s；单独远震的最小值为 3.0 km/s，且区分度较弱 [[heidarzadeh2021]]。"
       },
       "finding": {
         "en": "The 2 km/s cap improves the three-seed mean total objective by 1.10% but increases data error by 1.10%; same-plane seed variability is 0.75%. The selected FF has Tmain 36.9 s and t95 34.0 s. A 25.5 s subfault-onset cap yields t95 28.0 s and +0.09% data error, not a 25.5 s source stop.",

@@ -19,8 +19,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2007-10-19",
       "url": "https://doi.org/10.1029/2006tc002044",
       "summary": {
-        "en": "Abstract read. Global seismicity and mechanisms map stress in the upper plate and show a segmentation related to the Louisville Seamount Chain.",
-        "zh": "已读摘要。用全球地震活动与机制解绘制上覆板块应力，并显示与路易斯维尔海山链有关的分段。"
+        "en": "Original sections 1–2 and 4–6: upper-plate seismicity and stress show regional segmentation near Louisville; the regional averages do not determine the 2025 event plane.",
+        "zh": "原文第 1–2、4–6 节：上覆板块地震活动与应力显示路易斯维尔附近的区域分段；区域平均不能确定 2025 年断层面。"
       }
     },
     {
@@ -32,8 +32,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "1988-11-10",
       "url": "https://doi.org/10.1029/jb093ib11p13367",
       "summary": {
-        "en": "Abstract read. Rupture models of five large earthquakes at 22–26°S; the ridge locally strengthens interplate coupling.",
-        "zh": "已读摘要。22–26°S 五次大地震的破裂模型；海岭局部增强板间耦合。"
+        "en": "Publisher abstract: five historic Tonga earthquakes include outer-rise and interplate events; enhanced local coupling is an interpretation of the 1975–1982 sequence.",
+        "zh": "出版方摘要：五次历史汤加地震包括外隆起与板间事件；局部增强耦合是对 1975–1982 年序列的解释。"
       }
     },
     {
@@ -45,8 +45,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2019-10-25",
       "url": "https://doi.org/10.1029/2019jb018088",
       "summary": {
-        "en": "Abstract read. Interplate earthquakes tend to occur when tidal stress promotes slip; 20–22°S is particularly sensitive to normal stress.",
-        "zh": "已读摘要。板间地震倾向于在潮汐应力促进滑动时发生；20–22°S 对正应力尤为敏感。"
+        "en": "Original methods and section 5: a statistical study of 661 interplate events finds latitude-dependent tidal-stress sensitivity, not an individual event plane.",
+        "zh": "原文方法及第 5 节：661 次板间地震的统计研究显示潮汐应力敏感性随纬度变化，不能确定单次事件断层面。"
       }
     },
     {
@@ -96,8 +96,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "机制为逆冲，但断层面未定：两个节面拟合同样好（差距 0.12%，噪声 2.03%）。我们的节面与 USGS 平均相差 36°，且台站方位空隙未通过质量检查。有限断层矩心深 32–35 km，W 震相质心深 38 km，USGS 质心深 23.5 km。"
       },
       "approach": {
-        "en": "Fix the centroid depth with depth phases, relocate the aftershocks and compare both with a slab model.",
-        "zh": "用深度震相确定质心深度，重定位余震，并与板片模型比较。"
+        "en": "Use depth phases to constrain initiation depth, relocate aftershocks, and compare both candidate planes with local slab models and centroid-sensitive waveforms.",
+        "zh": "用深度震相约束起裂深度、重定位余震，并结合对矩心敏感的波形，将两个候选面与当地板片模型比较。"
       },
       "hypotheses": {
         "en": "H1: slip on the plate interface. H2: slip on a fault in the upper plate or inside the slab.",

@@ -19,8 +19,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "1988-12-10",
       "url": "https://doi.org/10.1029/jb093ib12p15163",
       "summary": {
-        "en": "Abstract read. Source parameters of 63 large earthquakes, 1962–1984. Thrust and strike-slip events in the Banda Basin take up part of Australia’s northward motion; strike-slip faulting moves the arc eastward.",
-        "zh": "已读摘要。1962–1984 年 63 次大震的震源参数。班达盆地的逆冲与走滑地震吸收澳大利亚北向运动的一部分；走滑断层使岛弧向东移动。"
+        "en": "Original pp. 15163, 15171–15172, 15175–15177: Banda Basin historical thrust and strike-slip mechanisms support a regional block model that assumes NE-trending nodal planes are the faults.",
+        "zh": "原刊第 15163、15171–15172、15175–15177 页：班达盆地历史逆冲和走滑机制支持区域块体模型，该模型假定北东向节面是实际断层。"
       }
     },
     {
@@ -177,8 +177,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "滑动的是北东向还是北西向断层？"
       },
       "background": {
-        "en": "Strike-slip faulting carries the Banda arc eastward [[mccaffrey1988]], but the abstract does not say on which strike.",
-        "zh": "走滑断层使班达弧向东移动 [[mccaffrey1988]]，但摘要未说明断层走向。"
+        "en": "A regional Banda Basin block model assumes NE-trending nodal planes for historical strike-slip earthquakes [[mccaffrey1988]]; the assumption does not identify the 2023 fault.",
+        "zh": "班达盆地区域块体模型对历史走滑地震假定北东向节面为断层 [[mccaffrey1988]]，该假定不能直接确定 2023 年断层。"
       },
       "finding": {
         "en": "The fit prefers the northeast-striking plane (strike 50°, dip 90°) by 4.4 %, beyond the 1.0 % noise. This is a preference of the fit, not proof. No back-projection exists, and the M6.7 may bias the test.",
