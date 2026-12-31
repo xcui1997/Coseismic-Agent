@@ -19,8 +19,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2004-07",
       "url": "https://doi.org/10.1029/2003jb002683",
       "summary": {
-        "en": "Abstract read. Slip models of eight large interplate earthquakes since 1930 give an asperity map off Tohoku. Individual asperities are typically M 7 size; at 39–40°N they are small and little moment was released.",
-        "zh": "已读摘要。1930 年以来 8 次大型板间地震的滑动模型给出东北近海凹凸体分布图。单个凹凸体典型为 M 7 级；39–40°N 处较小，释放的矩很少。"
+        "en": "Original sections 4–6: eight historical source inversions define each asperity as slip at least half the event peak. Their 39–40°N region had relatively little historical moment release; this is a 2004 assessment, not a direct 2026 measurement.",
+        "zh": "原文第 4–6 节：8 次历史地震反演中，凹凸体定义为滑动不低于该事件峰值一半的区域；作者认为北纬 39–40° 区域历史矩释放相对较少。这是 2004 年的评估，并非 2026 年直接测量。"
       }
     },
     {
@@ -32,8 +32,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2003-08",
       "url": "https://doi.org/10.1029/2003gl017452",
       "summary": {
-        "en": "Abstract read. 2509 repeating earthquakes over 17 years map quasi-static slip on the plate boundary off Sanriku; deeper parts slide almost stably.",
-        "zh": "已读摘要。17 年间 2509 次重复地震给出三陆近海板块界面的准静态滑动；较深部分近于稳定滑动。"
+        "en": "Original sections 2–4: 2,509 repeaters in 600 sequences from July 1984–October 2001 estimate surrounding quasi-static slip via an empirical moment–slip relation. The deeper slipping interpretation concerns this historical period.",
+        "zh": "原文第 2–4 节：1984 年 7 月至 2001 年 10 月的 600 个序列含 2509 次重复地震，通过经验矩—滑动关系估计周围准静态滑动；深部稳定滑动解释针对这一历史时段。"
       }
     },
     {
@@ -88,8 +88,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "2026 年地震是否再次破裂了岩手近海以往 M 7 地震的同一凹凸体？"
       },
       "background": {
-        "en": "Before 2026 the asperities at 39–40°N were described as small, with little moment released [[yamanaka2004]], and the deeper interface as almost stably sliding [[uchida2003]].",
-        "zh": "2026 年之前，39–40°N 的凹凸体被描述为较小、释放矩很少 [[yamanaka2004]]，较深界面则近于稳定滑动 [[uchida2003]]。"
+        "en": "A 2004 historical-earthquake assessment found smaller asperities and less moment release at 39–40°N [[yamanaka2004]]. A 1984–2001 repeater analysis inferred nearly stable slip on deeper portions of the regional interface [[uchida2003]].",
+        "zh": "2004 年的历史地震评估认为北纬 39–40° 的凹凸体较小、矩释放较少 [[yamanaka2004]]；1984–2001 年重复地震分析推断区域界面深部近于稳定滑动 [[uchida2003]]。"
       },
       "finding": {
         "en": "Our retained FF model has a 25.5 km moment-centroid depth and L80 37 km, but uses a steep plane dipping 79°; the far-field tests do not resolve the nodal plane.",
