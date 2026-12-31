@@ -71,8 +71,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2025-12-12",
       "url": "https://doi.org/10.21203/rs.3.rs-7988784/v1",
       "summary": {
-        "en": "Preprint abstract: Sentinel-1A LOS maps span November 2024 to February 2025, with reported extremes +0.084 and −0.067 m. Individual pair dates, geometry and processed grids were not available.",
-        "zh": "预印本摘要：Sentinel-1A 视线向地图涉及 2024 年 11 月至 2025 年 2 月，报告极值 +0.084 与 −0.067 m；各影像对日期、观测几何和处理后网格尚未取得。"
+        "en": "Original preprint methods: seven ascending Sentinel-1 scenes are described from 11 November 2024 to 22 January 2025; its abstract instead refers to maps through February. Processed data are available on request.",
+        "zh": "预印本方法：文中记载 7 景 Sentinel-1 升轨影像，时间为 2024 年 11 月 11 日至 2025 年 1 月 22 日；摘要则称地图延至 2 月。处理数据须向作者申请。"
       }
     },
     {
