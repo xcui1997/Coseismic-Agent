@@ -71,8 +71,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2023-02-08",
       "url": "https://doi.org/10.3389/feart.2023.1091595",
       "summary": {
-        "en": "Abstract read. The fault strikes nearly north–south, dips gently east and moved in a reverse, left-lateral sense; ground-motion records show unidirectional rupture. The Abra River Fault is the probable source.",
-        "zh": "已读摘要。断层走向近南北、缓倾向东，运动为逆冲兼左旋；地震动记录显示单侧破裂。阿布拉河断层可能是发震断层。"
+        "en": "Full text read. A gently east-dipping oblique source is interpreted as connected to the Abra River Fault; impacts and PGA suggest north-to-south propagation.",
+        "zh": "已读全文。论文解释缓倾向东的斜滑震源与 Abra River Fault 相连；震害和峰值加速度提示北向南传播。"
       }
     },
     {

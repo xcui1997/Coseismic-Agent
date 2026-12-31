@@ -136,8 +136,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2024-03-07",
       "url": "https://doi.org/10.1093/gji/ggae082",
       "summary": {
-        "en": "Abstract read. About 20 s long with moment-rate peaks at about 4, 7.5 and 15 s; peak slip about 3.3 m, mostly west of the hypocentre.",
-        "zh": "已读摘要。持续约 20 秒，矩率峰值约在 4、7.5 与 15 秒；最大滑动约 3.3 m，主要在震源以西。"
+        "en": "Full text read. Five high-rate GNSS stations, five strong-motion stations and two InSAR viewing directions; model STF approximately 20 s.",
+        "zh": "已读全文：5 个高频 GNSS 站、5 个强震站和两个 InSAR 观测方向；模型源时间函数约 20 秒。"
       }
     },
     {
@@ -149,8 +149,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2021-07-28",
       "url": "https://doi.org/10.1029/2021gl094162",
       "summary": {
-        "en": "Abstract read. One main patch about 30 km long; maximum slip 4.6 m at 7 km depth; rupture toward the southwest and up dip.",
-        "zh": "已读摘要。单一主滑动区长约 30 km；最大滑动 4.6 m，深 7 km；向西南与上倾方向破裂。"
+        "en": "Full text read. Joint seismic and GPS model: approximately 32 s total duration, with most moment in the first 20 s.",
+        "zh": "已读全文。地震和 GPS 联合模型总持续约 32 秒，主要地震矩在前 20 秒释放。"
       }
     },
     {

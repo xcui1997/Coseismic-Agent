@@ -71,8 +71,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2025-01-16",
       "url": "https://doi.org/10.1029/2024gl112826",
       "summary": {
-        "en": "Abstract read. Slip was confined down dip of a subducted seamount; afterslip peaked up dip of the main slip.",
-        "zh": "已读摘要。滑动局限于俯冲海山的下倾侧；余滑峰值位于主滑动的上倾侧。"
+        "en": "Full text and erratum read. One-week afterslip uses a mask where coseismic slip is ≥1.4 m; seamount impedance is interpreted.",
+        "zh": "已读全文及更正。第一周余滑在同震滑动 ≥1.4 m 的区域设为零；海山阻挡是论文解释。"
       }
     },
     {
@@ -84,8 +84,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2025-04-23",
       "url": "https://doi.org/10.1029/2025gl115391",
       "summary": {
-        "en": "Abstract read. Maximum slip 2.4 m; part of the 1961 rupture broke again, but not the 1996 ruptures.",
-        "zh": "已读摘要。最大滑动 2.4 m；1961 年破裂区的一部分再次破裂，1996 年破裂区没有。"
+        "en": "Full text read. Offshore tsunami and GNSS jointly give 2.4 m peak slip and a 40 × 20 km area above one-quarter of peak.",
+        "zh": "已读全文。海啸与 GNSS 联合结果的峰值滑动为 2.4 m，超过峰值四分之一的面积约 40 × 20 km。"
       }
     },
     {
@@ -369,8 +369,8 @@ window.SCIENTIFIC_EXPLORATION = {
             "zh": "滑动局限于海山下倾侧。"
           },
           "learning": {
-            "en": "Onshore data resolve the offshore edge poorly, so H3 must be tested first.",
-            "zh": "陆上资料对海域边缘分辨差，因此应先检验 H3。"
+            "en": "Test the seamount interpretation with matched observations and account for the imposed afterslip mask.",
+            "zh": "使用匹配观测检验海山解释，并考虑人为设置的余滑掩膜。"
           }
         },
         {
