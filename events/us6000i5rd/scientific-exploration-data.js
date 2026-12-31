@@ -84,8 +84,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2026-02",
       "url": "https://doi.org/10.1029/2024ea003908",
       "summary": {
-        "en": "Full text read. InSAR and eight GNSS sites constrain a July peak slip of 1.5 m at 11.9 km; the GNSS observations are from Tang et al.",
-        "zh": "已读全文。InSAR 与 8 个 GNSS 站约束七月地震在 11.9 km 深度处最大滑动 1.5 m；GNSS 观测引自 Tang 等。"
+        "en": "Original sections 3.1 and 4: July InSAR and GNSS inversion gives peak slip ~1.5 m at 11.9 km. GNSS offsets are reused from Tang et al. and are not independent of this report C.",
+        "zh": "原文第 3.1 和 4 节：7 月事件 InSAR 与 GNSS 反演得到 11.9 km 深处峰滑约 1.5 m。GNSS 阶跃沿用 Tang 等的数据，与本报告 C 并非独立。"
       }
     },
     {
