@@ -45,8 +45,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2022-01-22",
       "url": "https://doi.org/10.1007/s00024-021-02926-5",
       "summary": {
-        "en": "Title only. The title concerns this earthquake and the seismotectonics at intermediate depth; no parameter was read.",
-        "zh": "仅见题名。题名涉及本次地震及中等深度的地震构造；未读到参数。"
+        "en": "Publisher abstract: regional focal-mechanism inversion finds predominantly along-slab compression in the upper seismic layer and extension in the lower, with a complex exception near this event.",
+        "zh": "出版社摘要：区域震源机制反演显示，上部地震带以沿板片压缩为主，下部以伸展为主；本次震源附近有复杂例外。"
       }
     },
     {
