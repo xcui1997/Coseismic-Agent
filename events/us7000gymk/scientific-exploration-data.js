@@ -32,8 +32,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "1983-12",
       "url": "https://doi.org/10.1029/gl010i012p01137",
       "summary": {
-        "en": "Abstract read. Four Ms 6.5–7.2 earthquakes near the Loyalty Islands were almost pure thrust on a plane dipping about 20° east; the largest had a body-wave source time of 11 s.",
-        "zh": "已读摘要。洛亚蒂群岛附近四次 Ms 6.5–7.2 地震几乎为纯逆冲，断层面向东倾约 20°；最大一次的体波震源时间为 11 秒。"
+        "en": "Original waveform analysis and discussion: the largest 1980 event has an 11 s effective body-wave source width; the long-period surface-wave source may be more extensive.",
+        "zh": "原文波形分析与讨论：1980 年最大地震的体波震源有效宽度为 11 秒；长周期面波震源可能更大。"
       }
     },
     {
@@ -126,8 +126,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "对 7.0 级逆冲地震，36 秒的持续时间是否真实？"
       },
       "background": {
-        "en": "The largest 1980 Loyalty Islands earthquake (Ms 7.2) had an 11 s body-wave source time [[vidale1983]]. A model of the separate 2021 Mw7.7 event has ~50 s rupture [[ye2021]].",
-        "zh": "1980 年洛亚蒂群岛最大地震（Ms 7.2）的体波震源时间为 11 秒 [[vidale1983]]；另一次 2021 年 Mw7.7 地震的模型破裂约 50 秒 [[ye2021]]。"
+        "en": "The largest 1980 Loyalty Islands earthquake (Ms 7.2) has an 11 s effective body-wave source width, with a potentially more extensive long-period source [[vidale1983]]. A model of the separate 2021 Mw 7.7 event has ~50 s rupture [[ye2021]].",
+        "zh": "1980 年洛亚蒂群岛最大地震（Ms 7.2）的体波震源有效宽度为 11 秒，其长周期震源可能更大 [[vidale1983]]；另一次 2021 年 Mw 7.7 地震的模型破裂约 50 秒 [[ye2021]]。"
       },
       "finding": {
         "en": "The selected FF has Tmain 35.9 s, t95 32.1 s and peak slip 1.3 m. An A-grid onset cap of 24.1 s gives t95 22.5 s and raises data misfit by 2.03%.",
