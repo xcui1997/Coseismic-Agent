@@ -1,0 +1,585 @@
+{
+  "event_id": "us7000lsze",
+  "status": "conditional comparison; no model selected",
+  "data": {
+    "source": "Osman et al. open data, 10.5281/zenodo.21760738",
+    "license": "CC BY 4.0",
+    "observation": "actual unwrapped raster samples, supplied sign",
+    "ascending": "Sentinel-1 T56, 2024-01-14 to 2024-01-26",
+    "descending": "Sentinel-1 T34, 2024-01-13 to 2024-01-25",
+    "sample_count": {
+      "ascending": 268,
+      "descending": 141
+    },
+    "sign_and_look": "Both tested LOS signs and interpretation of look-vector columns are assumptions, not verified conventions; two origin perturbations were tested.",
+    "sampling": "0.05 degree grid; N/W folds were inspected and are not blind; same SAR acquisitions, not independent datasets.",
+    "reference": "one additive constant per track from training points only, applied to holdouts",
+    "weights": "1/N per training point per track; each track has equal total weight; no estimated covariance"
+  },
+  "model": "A NP1 matched geometry, same body+surface data, seed -7, 250 iterations",
+  "baseline": {
+    "model": {
+      "stats": {
+        "strike": 90.0,
+        "dip": 71.0,
+        "Mw": 7.127,
+        "peak_slip_m": 2.67,
+        "t50_s": 13.4,
+        "t95_s": 39.5,
+        "L80mom_km": 59.0,
+        "edge_pct": {
+          "first_col": 2.0,
+          "last_col": 2.7,
+          "top_row": 12.6,
+          "bottom_row": 6.4
+        },
+        "grid": "23x9 cells of 3.69x3.30 km",
+        "centroid_lat": 41.253,
+        "centroid_lon": 78.63,
+        "centroid_depth_km": 13.7
+      },
+      "times": {
+        "T_main_s": 42.1,
+        "t90_s": 36.7,
+        "t95_s": 39.5,
+        "peak_rate_time_s": 9.2
+      }
+    },
+    "farfield": {
+      "body": {
+        "P": {
+          "records": 45,
+          "positive_weight_records": 45,
+          "median_cc": 0.8195627714662203,
+          "median_nrmse": 0.7117680864234459,
+          "pooled_nrmse": 0.8073614611729583,
+          "median_amplitude_ratio_syn_obs_L2": 0.432533294310568
+        },
+        "SH": {
+          "records": 27,
+          "positive_weight_records": 27,
+          "median_cc": 0.4649685010253029,
+          "median_nrmse": 0.9817624012944994,
+          "pooled_nrmse": 0.958798526845958,
+          "median_amplitude_ratio_syn_obs_L2": 0.5628010119934165
+        }
+      },
+      "surf": {
+        "Love": {
+          "records": 19,
+          "positive_weight_records": 19,
+          "median_cc": 0.8785435459908508,
+          "median_nrmse": 0.5336369965188655,
+          "pooled_nrmse": 0.5073119491024483,
+          "median_amplitude_ratio_syn_obs_L2": 0.6898419654017507
+        },
+        "Rayleigh": {
+          "records": 37,
+          "positive_weight_records": 37,
+          "median_cc": 0.9547450073244529,
+          "median_nrmse": 0.32173015528086496,
+          "pooled_nrmse": 0.361728273427493,
+          "median_amplitude_ratio_syn_obs_L2": 0.9602954059333585
+        }
+      }
+    }
+  },
+  "cases": {
+    "n_pos": {
+      "model": {
+        "stats": {
+          "strike": 90.0,
+          "dip": 71.0,
+          "Mw": 7.126,
+          "peak_slip_m": 5.16,
+          "t50_s": 14.0,
+          "t95_s": 40.6,
+          "L80mom_km": 64.0,
+          "edge_pct": {
+            "first_col": 3.2,
+            "last_col": 3.9,
+            "top_row": 8.4,
+            "bottom_row": 11.0
+          },
+          "grid": "23x9 cells of 3.69x3.30 km",
+          "centroid_lat": 41.244,
+          "centroid_lon": 78.592,
+          "centroid_depth_km": 16.8
+        },
+        "times": {
+          "T_main_s": 45.1,
+          "t90_s": 37.7,
+          "t95_s": 40.6,
+          "peak_rate_time_s": 8.2
+        }
+      },
+      "farfield": {
+        "body": {
+          "P": {
+            "records": 45,
+            "positive_weight_records": 45,
+            "median_cc": 0.8080429133083811,
+            "median_nrmse": 0.6832106558710547,
+            "pooled_nrmse": 0.8127477487412852,
+            "median_amplitude_ratio_syn_obs_L2": 0.47948784314698434
+          },
+          "SH": {
+            "records": 27,
+            "positive_weight_records": 27,
+            "median_cc": 0.4153228078481279,
+            "median_nrmse": 0.9548903214248261,
+            "pooled_nrmse": 1.0149824779758312,
+            "median_amplitude_ratio_syn_obs_L2": 0.5969767508939547
+          }
+        },
+        "surf": {
+          "Love": {
+            "records": 19,
+            "positive_weight_records": 19,
+            "median_cc": 0.8955068312698842,
+            "median_nrmse": 0.5377509062463495,
+            "pooled_nrmse": 0.5542440333774447,
+            "median_amplitude_ratio_syn_obs_L2": 0.7328525110118224
+          },
+          "Rayleigh": {
+            "records": 37,
+            "positive_weight_records": 37,
+            "median_cc": 0.9520926600205529,
+            "median_nrmse": 0.37993658433146354,
+            "pooled_nrmse": 0.3845144803505273,
+            "median_amplitude_ratio_syn_obs_L2": 0.8972215113387302
+          }
+        }
+      },
+      "baseline_forward": {
+        "asc": {
+          "train_n": 190,
+          "holdout_n": 58,
+          "train_reference_cm": -5.49382736842755,
+          "train_rms_cm": 11.478326195503985,
+          "holdout_rms_cm": 19.608719101373122
+        },
+        "des": {
+          "train_n": 97,
+          "holdout_n": 33,
+          "train_reference_cm": -0.473652767820394,
+          "train_rms_cm": 6.412483889897285,
+          "holdout_rms_cm": 8.541850308698443
+        }
+      },
+      "joint": {
+        "asc": {
+          "train_n": 190,
+          "holdout_n": 58,
+          "train_reference_cm": -5.149613318061097,
+          "train_rms_cm": 5.512310179249073,
+          "holdout_rms_cm": 17.976090770645662
+        },
+        "des": {
+          "train_n": 97,
+          "holdout_n": 33,
+          "train_reference_cm": -2.253790008406373,
+          "train_rms_cm": 5.065849584236604,
+          "holdout_rms_cm": 9.100959504678883
+        }
+      },
+      "native_los_closure_max_cm": 4.56809829785243e-06,
+      "native_loss_recomputed": 0.07980499346786508,
+      "native_initial_insar_coefficient": 1.70695519
+    },
+    "n_neg": {
+      "model": {
+        "stats": {
+          "strike": 90.0,
+          "dip": 71.0,
+          "Mw": 7.126,
+          "peak_slip_m": 3.23,
+          "t50_s": 24.2,
+          "t95_s": 42.4,
+          "L80mom_km": 75.0,
+          "edge_pct": {
+            "first_col": 7.2,
+            "last_col": 7.8,
+            "top_row": 7.7,
+            "bottom_row": 16.4
+          },
+          "grid": "23x9 cells of 3.69x3.30 km",
+          "centroid_lat": 41.233,
+          "centroid_lon": 78.79,
+          "centroid_depth_km": 20.3
+        },
+        "times": {
+          "T_main_s": 46.8,
+          "t90_s": 39.9,
+          "t95_s": 42.4,
+          "peak_rate_time_s": 8.8
+        }
+      },
+      "farfield": {
+        "body": {
+          "P": {
+            "records": 45,
+            "positive_weight_records": 45,
+            "median_cc": 0.6015333219294328,
+            "median_nrmse": 0.8813785300148856,
+            "pooled_nrmse": 0.8883115168459755,
+            "median_amplitude_ratio_syn_obs_L2": 0.47319260551727127
+          },
+          "SH": {
+            "records": 27,
+            "positive_weight_records": 27,
+            "median_cc": 0.2213679053001682,
+            "median_nrmse": 1.0032010703378054,
+            "pooled_nrmse": 1.0614597922620774,
+            "median_amplitude_ratio_syn_obs_L2": 0.464329866345735
+          }
+        },
+        "surf": {
+          "Love": {
+            "records": 19,
+            "positive_weight_records": 19,
+            "median_cc": 0.9139926262381033,
+            "median_nrmse": 0.5114795335948923,
+            "pooled_nrmse": 0.555152677893249,
+            "median_amplitude_ratio_syn_obs_L2": 0.6813853487518672
+          },
+          "Rayleigh": {
+            "records": 37,
+            "positive_weight_records": 37,
+            "median_cc": 0.9100637988068084,
+            "median_nrmse": 0.47428219804329674,
+            "pooled_nrmse": 0.47321687870758333,
+            "median_amplitude_ratio_syn_obs_L2": 0.8605296782567112
+          }
+        }
+      },
+      "baseline_forward": {
+        "asc": {
+          "train_n": 190,
+          "holdout_n": 58,
+          "train_reference_cm": -15.775506310116588,
+          "train_rms_cm": 29.05514252399096,
+          "holdout_rms_cm": 21.048650915072447
+        },
+        "des": {
+          "train_n": 97,
+          "holdout_n": 33,
+          "train_reference_cm": -6.436388325076987,
+          "train_rms_cm": 15.93622941617339,
+          "holdout_rms_cm": 8.210534487561148
+        }
+      },
+      "joint": {
+        "asc": {
+          "train_n": 190,
+          "holdout_n": 58,
+          "train_reference_cm": -13.707236517047864,
+          "train_rms_cm": 16.370555653380702,
+          "holdout_rms_cm": 16.59947874514048
+        },
+        "des": {
+          "train_n": 97,
+          "holdout_n": 33,
+          "train_reference_cm": -4.258564123891939,
+          "train_rms_cm": 10.100658179439618,
+          "holdout_rms_cm": 6.275207020282386
+        }
+      },
+      "native_los_closure_max_cm": 2.1081647076925947e-06,
+      "native_loss_recomputed": 0.20505016706127038,
+      "native_initial_insar_coefficient": 1.38610101
+    },
+    "w_pos": {
+      "model": {
+        "stats": {
+          "strike": 90.0,
+          "dip": 71.0,
+          "Mw": 7.125,
+          "peak_slip_m": 3.92,
+          "t50_s": 19.2,
+          "t95_s": 41.9,
+          "L80mom_km": 68.0,
+          "edge_pct": {
+            "first_col": 8.6,
+            "last_col": 4.4,
+            "top_row": 6.5,
+            "bottom_row": 10.0
+          },
+          "grid": "23x9 cells of 3.69x3.30 km",
+          "centroid_lat": 41.243,
+          "centroid_lon": 78.548,
+          "centroid_depth_km": 16.9
+        },
+        "times": {
+          "T_main_s": 46.3,
+          "t90_s": 39.2,
+          "t95_s": 41.9,
+          "peak_rate_time_s": 8.8
+        }
+      },
+      "farfield": {
+        "body": {
+          "P": {
+            "records": 45,
+            "positive_weight_records": 45,
+            "median_cc": 0.7892882786630723,
+            "median_nrmse": 0.687050924413316,
+            "pooled_nrmse": 0.8220143122096683,
+            "median_amplitude_ratio_syn_obs_L2": 0.47370602209170853
+          },
+          "SH": {
+            "records": 27,
+            "positive_weight_records": 27,
+            "median_cc": 0.32160387248401473,
+            "median_nrmse": 1.0170151362548836,
+            "pooled_nrmse": 1.0422914703865578,
+            "median_amplitude_ratio_syn_obs_L2": 0.537444653803724
+          }
+        },
+        "surf": {
+          "Love": {
+            "records": 19,
+            "positive_weight_records": 19,
+            "median_cc": 0.9124935790746457,
+            "median_nrmse": 0.5205169078783689,
+            "pooled_nrmse": 0.5536532908814645,
+            "median_amplitude_ratio_syn_obs_L2": 0.7237325011013731
+          },
+          "Rayleigh": {
+            "records": 37,
+            "positive_weight_records": 37,
+            "median_cc": 0.9349357107433346,
+            "median_nrmse": 0.417635660762847,
+            "pooled_nrmse": 0.42152062091624504,
+            "median_amplitude_ratio_syn_obs_L2": 0.8800702257883108
+          }
+        }
+      },
+      "baseline_forward": {
+        "asc": {
+          "train_n": 188,
+          "holdout_n": 70,
+          "train_reference_cm": -0.7258330712642417,
+          "train_rms_cm": 16.461894461332975,
+          "holdout_rms_cm": 4.200783328871078
+        },
+        "des": {
+          "train_n": 63,
+          "holdout_n": 68,
+          "train_reference_cm": -1.1656579305076369,
+          "train_rms_cm": 14.085596627144252,
+          "holdout_rms_cm": 1.4176548136118832
+        }
+      },
+      "joint": {
+        "asc": {
+          "train_n": 188,
+          "holdout_n": 70,
+          "train_reference_cm": 0.6125914579142464,
+          "train_rms_cm": 11.569765946354165,
+          "holdout_rms_cm": 11.83585104666054
+        },
+        "des": {
+          "train_n": 63,
+          "holdout_n": 68,
+          "train_reference_cm": -0.7661636443973279,
+          "train_rms_cm": 8.259794071615264,
+          "holdout_rms_cm": 5.192708363364675
+        }
+      },
+      "native_los_closure_max_cm": 4.067996442813637e-06,
+      "native_loss_recomputed": 0.15348816251824118,
+      "native_initial_insar_coefficient": 1.22564375
+    },
+    "w_neg": {
+      "model": {
+        "stats": {
+          "strike": 90.0,
+          "dip": 71.0,
+          "Mw": 7.126,
+          "peak_slip_m": 2.76,
+          "t50_s": 25.7,
+          "t95_s": 42.3,
+          "L80mom_km": 73.0,
+          "edge_pct": {
+            "first_col": 8.8,
+            "last_col": 4.0,
+            "top_row": 8.1,
+            "bottom_row": 12.3
+          },
+          "grid": "23x9 cells of 3.69x3.30 km",
+          "centroid_lat": 41.24,
+          "centroid_lon": 78.688,
+          "centroid_depth_km": 18.1
+        },
+        "times": {
+          "T_main_s": 46.4,
+          "t90_s": 40.0,
+          "t95_s": 42.3,
+          "peak_rate_time_s": 8.9
+        }
+      },
+      "farfield": {
+        "body": {
+          "P": {
+            "records": 45,
+            "positive_weight_records": 45,
+            "median_cc": 0.6100188501600986,
+            "median_nrmse": 0.8171389487244876,
+            "pooled_nrmse": 0.8817357157099076,
+            "median_amplitude_ratio_syn_obs_L2": 0.46448378692092845
+          },
+          "SH": {
+            "records": 27,
+            "positive_weight_records": 27,
+            "median_cc": 0.11252534607231203,
+            "median_nrmse": 1.0140254452116884,
+            "pooled_nrmse": 1.0641111208138259,
+            "median_amplitude_ratio_syn_obs_L2": 0.44048907510974705
+          }
+        },
+        "surf": {
+          "Love": {
+            "records": 19,
+            "positive_weight_records": 19,
+            "median_cc": 0.9078820396623485,
+            "median_nrmse": 0.5145203710428833,
+            "pooled_nrmse": 0.5485149538129885,
+            "median_amplitude_ratio_syn_obs_L2": 0.6768456786537255
+          },
+          "Rayleigh": {
+            "records": 37,
+            "positive_weight_records": 37,
+            "median_cc": 0.9061181217557517,
+            "median_nrmse": 0.47477272878531646,
+            "pooled_nrmse": 0.47798194802726335,
+            "median_amplitude_ratio_syn_obs_L2": 0.890240978879185
+          }
+        }
+      },
+      "baseline_forward": {
+        "asc": {
+          "train_n": 188,
+          "holdout_n": 70,
+          "train_reference_cm": -12.695390792610382,
+          "train_rms_cm": 30.315110358080187,
+          "holdout_rms_cm": 10.849501585206566
+        },
+        "des": {
+          "train_n": 63,
+          "holdout_n": 68,
+          "train_reference_cm": -16.634765875558145,
+          "train_rms_cm": 24.63131694332719,
+          "holdout_rms_cm": 17.485547730794252
+        }
+      },
+      "joint": {
+        "asc": {
+          "train_n": 188,
+          "holdout_n": 70,
+          "train_reference_cm": -10.687223721807415,
+          "train_rms_cm": 17.932567242512196,
+          "holdout_rms_cm": 17.494877066363358
+        },
+        "des": {
+          "train_n": 63,
+          "holdout_n": 68,
+          "train_reference_cm": -8.260137641114872,
+          "train_rms_cm": 13.018653218283124,
+          "holdout_rms_cm": 10.178474386884869
+        }
+      },
+      "native_los_closure_max_cm": 2.699320798882354e-06,
+      "native_loss_recomputed": 0.23926411091583716,
+      "native_initial_insar_coefficient": 1.06984019
+    }
+  },
+  "surface_gf_shallow_clip": {
+    "event": "us7000lsze",
+    "record": "surface-wave shallow GF boundary only, not all types of GF",
+    "geometry": "NP1 with 1 point per subfault; 23 x 9",
+    "point_count": 207,
+    "source_points_below_4_km": 23,
+    "affected_subfault_indices_1_based": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "depth_values_km": [
+      3.6381656979940953
+    ],
+    "surface_wave_gf_depth_used_km": 4.0,
+    "depth_difference_km": 0.3618343020059047,
+    "baseline_top_row_moment_percent": 12.6,
+    "interpretation": "Shared limitation, not quantified by sign/fold tests; compare explicitly against shallower Green bank or adjusted geometry before treating effect as negligible."
+  },
+  "note": "All far-field NRMSE are in-sample time-domain pooled diagnostics, not native wavelet objective. No sign or scenario selected. Equal track weights are heuristic. Final native summary resets the InSAR coefficient; initial log values are reported.",
+  "bp_overlay": {
+    "panels": [
+      {
+        "title": "Far-field baseline",
+        "model": "A NP1",
+        "reference_center_display_max_s": 42.1,
+        "BP_point_counts": {
+          "AU": 36,
+          "EU": 38
+        },
+        "BP_clock": "reference-window center after P; not independently calibrated to FF origin-time clock",
+        "post_pP_cutoff": true,
+        "points": "AU and EU, PSF pass, W40, primary native grid peaks",
+        "geometry": "native projected subfault corners; no interpolated slip or spatial stretching",
+        "source_sha256": "3db88d63696c96e8ca54d44ca5fde067bf8e06deacb1209c55dcdf6c31ada4a1"
+      },
+      {
+        "title": "North block / LOS + (assumed)",
+        "model": "fold_n_sign_pos",
+        "reference_center_display_max_s": 45.1,
+        "BP_point_counts": {
+          "AU": 36,
+          "EU": 41
+        },
+        "BP_clock": "reference-window center after P; not independently calibrated to FF origin-time clock",
+        "post_pP_cutoff": true,
+        "points": "AU and EU, PSF pass, W40, primary native grid peaks",
+        "geometry": "native projected subfault corners; no interpolated slip or spatial stretching",
+        "source_sha256": "96bedebcf8292dca30a824292b508b95482234c77c367ef08360a9eca74c48ba"
+      },
+      {
+        "title": "North block / LOS - (assumed)",
+        "model": "fold_n_sign_neg",
+        "reference_center_display_max_s": 46.8,
+        "BP_point_counts": {
+          "AU": 36,
+          "EU": 42
+        },
+        "BP_clock": "reference-window center after P; not independently calibrated to FF origin-time clock",
+        "post_pP_cutoff": true,
+        "points": "AU and EU, PSF pass, W40, primary native grid peaks",
+        "geometry": "native projected subfault corners; no interpolated slip or spatial stretching",
+        "source_sha256": "2785a5aa65b37a0c17ca374d738343758e98f0b933ea4d93c86392c4f88cffe3"
+      }
+    ],
+    "BP_time_note": "Reference window centres are only a display gate informed by each FF Tmain; the clocks are not independently calibrated. All displayed frames are after the pP cutoff.",
+    "all_original_bp_frames_retained_in_event_data": true
+  }
+}
