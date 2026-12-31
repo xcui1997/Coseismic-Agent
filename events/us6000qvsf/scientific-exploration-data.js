@@ -19,8 +19,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2003-12-06",
       "url": "https://doi.org/10.1029/2002gc000498",
       "summary": {
-        "en": "Abstract read. About 50 km of underthrusting at the Hjort Trench; thrusting on the décollement south of 57.5°S; no support for a slab below about 20 km.",
-        "zh": "已读摘要。约特海沟的俯冲量约 50 km；57.5°S 以南滑脱面为逆冲；不支持约 20 km 以下存在板片。"
+        "en": "Original sections 2–6: Hjort gravity and seismicity suggest ~50 km or less underthrusting without a resolved deep east-dipping slab; several better-constrained earthquakes reach ~39 km with depth uncertainty.",
+        "zh": "原文第 2–6 节：Hjort 重力与地震活动提示约 50 km 或更少的底冲，未分辨出深部东倾板片；数个约束较好的地震深达约 39 km，深度仍有不确定度。"
       }
     },
     {
@@ -88,8 +88,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "这次逆冲地震是否表明约特海沟的俯冲已深于 20 km？"
       },
       "background": {
-        "en": "Before the event, about 50 km of underthrusting was inferred, but no slab was supported below about 20 km [[meckel2003]]. Most mechanisms along the ridge were strike-slip [[frohlich1997]].",
-        "zh": "震前推断俯冲量约 50 km，但不支持约 20 km 以下存在板片 [[meckel2003]]。海岭沿线的机制解大多为走滑 [[frohlich1997]]。"
+        "en": "A Hjort study infers ~50 km or less underthrusting without a resolved east-dipping slab below ~20 km; several better-constrained events reach ~39 km [[meckel2003]]. Historical mechanisms along much of the ridge are strike-slip [[frohlich1997]].",
+        "zh": "Hjort 研究推断约 50 km 或更少的底冲，未分辨出约 20 km 以下的东倾板片；部分约束较好的地震深达约 39 km [[meckel2003]]。海岭大部分历史机制为走滑 [[frohlich1997]]。"
       },
       "finding": {
         "en": "We find a thrust mechanism that agrees with the USGS planes (mean difference 6°). Our centroid depths are 21–26 km; USGS gives 30.5 km. The two planes fit equally well (gap 0.51%, noise 5.27%). The kept model uses the west-dipping plane (172/45), whereas underthrusting of the Australian plate would need the east-dipping one.",

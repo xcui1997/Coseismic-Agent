@@ -19,8 +19,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2024-05-22",
       "url": "https://doi.org/10.1029/2023tc008140",
       "summary": {
-        "en": "Abstract read. More than 5,000 relocated earthquakes map shallow faults, including the Totschunda–Fairweather Connector fault.",
-        "zh": "已读摘要。5000 多次重定位地震勾画出浅部断层，包括 Totschunda–Fairweather 连接断层。"
+        "en": "Original methods and sections 5.1–5.2: more than 5,000 relocations map upper-crustal fault activity including the Connector system; discrete deformation is not established along its entire extent.",
+        "zh": "原文方法及第 5.1–5.2 节：超过 5000 次重定位地震刻画上地壳断层活动，包括连接断层系；整段连续离散变形并未得到证实。"
       }
     },
     {
@@ -32,8 +32,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2013-10",
       "url": "https://doi.org/10.1002/jgrb.50341",
       "summary": {
-        "en": "Abstract read. A GPS block model gives about 37 mm/yr of convergence on a narrow thrust belt in the eastern St. Elias orogen.",
-        "zh": "已读摘要。GPS 块体模型给出圣伊莱亚斯造山带东部狭窄逆冲带约 37 mm/yr 的汇聚。"
+        "en": "Original GPS inversion and sections 5–6: the eastern St. Elias block model has ~37 mm/yr convergence across a narrow thrust belt; it is a regional long-term rate.",
+        "zh": "原文 GPS 反演及第 5–6 节：圣埃利亚斯东部块体模型在狭窄逆冲带有约 37 mm/yr 汇聚；这是长期区域速率。"
       }
     },
     {
@@ -114,8 +114,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "连接断层的弯曲是否使破裂终止？"
       },
       "background": {
-        "en": "Relocated earthquakes had already mapped the Connector fault as part of a shallow fault network [[biegel2024]]. Bends in such faults may stop ruptures and so limit earthquake size.",
-        "zh": "震前的重定位地震已勾画出连接断层，它属于浅部断层网络 [[biegel2024]]。这类断层的弯曲可能使破裂终止，从而限制地震大小。"
+        "en": "Historical relocations support a shallow Connector fault network, without resolving a single through-going structure along its entire extent [[biegel2024]]. Fault bends may influence rupture termination.",
+        "zh": "历史重定位支持浅部连接断层网络，但未确定其整段为单一贯通构造 [[biegel2024]]。断层弯曲可能影响破裂终止。"
       },
       "finding": {
         "en": "Our saved finite-fault model has a 319°/49° plane and L80 of 51–55 km across seeds; plane selection remains unresolved. Final slip location alone does not determine propagation direction. The single planar model does not resolve a fault bend.",

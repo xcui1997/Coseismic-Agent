@@ -19,8 +19,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2005-07",
       "url": "https://doi.org/10.1029/2005jb003648",
       "summary": {
-        "en": "Abstract read. GPS velocities suggest a non-slipping interface above about 50 km depth in southern Kamchatka and significant aseismic slip north of about 53°N.",
-        "zh": "已读摘要。GPS 速度表明堪察加南部约 50 km 以浅的界面不滑动，约 53°N 以北则有明显无震滑动。"
+        "en": "Original pp. 13–15: GPS models infer regional southern locked and northern more-aseismic behavior; the size and position of historical locked cores are model assumptions for most events.",
+        "zh": "原刊第 13–15 页：GPS 模型推断区域南部闭锁、北部较多非震滑动；多数历史闭锁核心的尺寸和位置属于模型假设。"
       }
     },
     {
@@ -192,8 +192,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "反演得到的地震矩与峰值滑动有多稳健？"
       },
       "background": {
-        "en": "Weakly coupled and locked parts of the interface lie close together here [[burgmann2005]]. A reliable moment is needed to compare earthquake slip with the slip deficit.",
-        "zh": "此处界面的弱耦合区与闭锁区相邻 [[burgmann2005]]。要比较同震滑动与滑动亏损，需要可靠的地震矩。"
+        "en": "A GPS model infers a regional transition between more locked and more aseismic interface behavior near 53°N [[burgmann2005]]. Comparing slip deficit and 2024 rupture requires local geometry and model uncertainty.",
+        "zh": "GPS 模型推断约 53°N 附近存在较闭锁与较多非震滑动的区域转变 [[burgmann2005]]；比较滑动亏损与 2024 年破裂需要当地几何及模型不确定度。"
       },
       "finding": {
         "en": "Our selected FF has Mw 7.02, peak slip 1.36 m and moment-centroid depth 33.7 km; the W-phase point-source centroid is 46 km deep.",
