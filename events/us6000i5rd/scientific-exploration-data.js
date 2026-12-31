@@ -19,8 +19,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2020-02-22",
       "url": "https://doi.org/10.3390/geosciences10020083",
       "summary": {
-        "en": "Abstract read. The 140 km long Vigan-Aggao Fault is mapped as an active, oblique left-lateral fault system at the western edge of the Philippine Fault Zone in northern Luzon.",
-        "zh": "已读摘要。140 km 长的维甘—阿高断层被填绘为吕宋北部菲律宾断裂带西缘的活动斜向左旋断层系。"
+        "en": "Original sections 3–5: displaced streams and spurs map a segmented ~140 km Vigan–Aggao system with mainly oblique left-lateral motion; surface mapping does not resolve fault depth.",
+        "zh": "原文第 3–5 节：错移河流与山脊刻画约 140 km 的分段 Vigan–Aggao 断层系，主要为斜向左旋运动；地表填图不能确定断层深度。"
       }
     },
     {
@@ -32,8 +32,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2001-09",
       "url": "https://doi.org/10.1029/2000gc000100",
       "summary": {
-        "en": "Abstract read. GPS shows that present deformation in Luzon is dominated by strike-slip along the Philippine fault system, while most of the plate-normal convergence is taken up west of Luzon.",
-        "zh": "已读摘要。GPS 表明吕宋现今形变以菲律宾断裂系走滑为主，板块法向汇聚大部分由吕宋以西吸收。"
+        "en": "Original GPS and tectonic interpretation: post-1990 Luzon deformation constrains regional strike-slip and convergence, not the 2022 Abra fault geometry.",
+        "zh": "原文 GPS 与构造解释：1990 年吕宋地震后的形变约束区域走滑与汇聚，不直接确定 2022 年 Abra 断层几何。"
       }
     },
     {
@@ -216,8 +216,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "哪些构造承担了此次斜向破裂？"
       },
       "background": {
-        "en": "Mapped faults in northern Luzon mainly show left-lateral motion [[rimando2020]], and strike-slip dominates the GPS field [[beavan2001]]. A reverse earthquake on a gentle plane does not fit this simple picture.",
-        "zh": "吕宋北部已填绘断层以左旋运动为主 [[rimando2020]]，GPS 速度场也以走滑为主 [[beavan2001]]。缓倾面上的逆冲地震与这一简单图像不符。"
+        "en": "Surface mapping finds mainly oblique left-lateral motion on the Vigan–Aggao system [[rimando2020]], while regional GPS documents strike-slip and convergence [[beavan2001]]. Distinct structures may accommodate reverse slip.",
+        "zh": "地表填图显示 Vigan–Aggao 断层系主要为斜向左旋 [[rimando2020]]，区域 GPS 记录走滑与汇聚 [[beavan2001]]；不同构造也可能承担逆冲滑动。"
       },
       "finding": {
         "en": "The selected model uses an east-dipping plane (6°/47°, rake 55°). Three-seed comparisons do not resolve the two nodal planes (objective gap 2.7%, larger seed noise 2.9%).",

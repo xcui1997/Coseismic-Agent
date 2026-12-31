@@ -19,8 +19,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2000-10",
       "url": "https://doi.org/10.22201/igeof.00167169p.2000.39.4.244",
       "summary": {
-        "en": "Abstract read (in Spanish). The Acapulco tide gauge gives uplift of 15 ± 3 cm and 7 ± 3 cm for the 11 and 19 May 1962 earthquakes; their rupture areas lie mainly inland, north-west and south-east of Acapulco.",
-        "zh": "已读摘要（西班牙文）。阿卡普尔科验潮记录给出 1962 年 5 月 11 日和 19 日地震的抬升分别为 15 ± 3 cm 与 7 ± 3 cm；破裂区主要位于阿卡普尔科西北与东南的陆地之下。"
+        "en": "Original abstract and uncertainty section: 1962 tsunami/uplift modeling estimates historical rupture locations and lengths with ~5 km sensitivity under its assumptions; it does not measure 2021 source size.",
+        "zh": "原文摘要与误差部分：1962 年海啸／抬升模型在其假设下估计历史破裂位置和长度，敏感度约 5 km；并未测量 2021 年震源大小。"
       }
     },
     {
@@ -32,8 +32,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2012-04",
       "url": "https://doi.org/10.1029/2011jb008801",
       "summary": {
-        "en": "Abstract read. GPS shows that slip deficit in the Guerrero gap over 12 years is only a quarter of that on both sides, because large slow slip events release strain.",
-        "zh": "已读摘要。GPS 表明 12 年内格雷罗空区的滑动亏损只有两侧的四分之一，因为大型慢滑动事件释放了应变。"
+        "en": "Original methods and discussion: over three slow-slip cycles and 12 years, the modeled Guerrero gap slip deficit averages ~10 cm versus ~40 cm on each side.",
+        "zh": "原文方法与讨论：三个慢滑移周期共 12 年内，模型估计格雷罗空区平均滑动亏损约 10 cm，两侧约 40 cm。"
       }
     },
     {
@@ -153,8 +153,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "滑动集中程度和震源持续时间有多稳健？"
       },
       "background": {
-        "en": "The 1962 earthquakes at Acapulco had source areas small enough to be mapped from the tide gauge with about 5 km uncertainty [[ortiz2000]]. A compact source would also be expected here.",
-        "zh": "1962 年阿卡普尔科地震的震源区较小，可由验潮记录确定，误差约 5 km [[ortiz2000]]。此处也可预期紧凑震源。"
+        "en": "Tsunami and uplift modeling constrains the locations and lengths of the separate 1962 Acapulco sources, with ~5 km model sensitivity [[ortiz2000]]. The 2021 source size must be estimated separately.",
+        "zh": "海啸与抬升模型约束了另一次 1962 年阿卡普尔科震源的位置与长度，模型敏感度约 5 km [[ortiz2000]]；2021 年震源大小需要单独估计。"
       },
       "finding": {
         "en": "The selected steep-plane FF has Mw 6.92, peak slip 0.7 m (0.4–1.1 m), Tmain 35.4 s and t95 31.3 s. On the A grid, onset caps 15.7 / 23.5 s yield t95 20.3 / 27.5 s and data-misfit increases 4.15% / 0.53%.",

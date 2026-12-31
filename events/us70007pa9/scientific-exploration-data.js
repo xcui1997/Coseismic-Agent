@@ -32,8 +32,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2015-12",
       "url": "https://doi.org/10.1002/2015jb012463",
       "summary": {
-        "en": "Abstract read. Rupture directivity of 111 slab earthquakes: 76 % of the well-recorded ones are unilateral. The bent southern Kuril slab breaks on varied planes, including near-vertical ones.",
-        "zh": "已读摘要。111 次板片内地震的破裂方向性：记录良好者 76% 为单侧破裂。弯曲的南千岛板片沿多种断层面破裂，包括近直立面。"
+        "en": "Original sections 4–6: 63 of 111 events had sufficient coverage; 76% of the 63 fit a unilateral model, while 30 preferred planes were all the more horizontal. A previously identified Kuril event had a vertical plane.",
+        "zh": "原文第 4–6 节：111 次事件中 63 次台站覆盖足够，其中 76% 可由单侧模型拟合；30 个优选断层面均为较平缓节面，另有先前识别的千岛事件采用直立面。"
       }
     },
     {
@@ -114,8 +114,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "数据能否分辨陡倾断层面上的传播方向？"
       },
       "background": {
-        "en": "Near-vertical faults are known in the bent southern Kuril slab, and most well-recorded slab earthquakes rupture one way [[warren2015]].",
-        "zh": "弯曲的南千岛板片中已知有近直立断层，记录良好的板片内地震多为单侧破裂 [[warren2015]]。"
+        "en": "For 63 adequately recorded slab earthquakes, a unilateral model fits 76%; the authors identified 30 more-horizontal planes and discuss a previously identified vertical fault near the Kuril fold [[warren2015]].",
+        "zh": "对 63 次记录充分的板内地震，单侧模型拟合其中 76%；作者识别出 30 个较平缓断层面，并讨论千岛褶皱附近先前识别的直立断层 [[warren2015]]。"
       },
       "finding": {
         "en": "The A-grid three-seed comparison favours the steep plane by 2.3% against 1.0% seed noise; its L80 is 23 km. BP peaks are displayed as diagnostics.",

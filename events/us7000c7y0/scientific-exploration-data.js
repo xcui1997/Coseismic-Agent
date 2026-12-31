@@ -32,8 +32,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2010-10",
       "url": "https://doi.org/10.1029/2009jb007040",
       "summary": {
-        "en": "Abstract read. Velocities at 254 GPS sites show widespread north–south extension in the Aegean; major normal faults are perpendicular to it.",
-        "zh": "已读摘要。254 个 GPS 测点的速度显示爱琴海广泛的南北向拉张；主要正断层与之垂直。"
+        "en": "Original methods and strain models: 254 GPS sites reveal widespread north–south Aegean extension with regional variability; the field does not choose a 2020 fault dip.",
+        "zh": "原文方法与应变模型：254 个 GPS 站显示爱琴海广泛的南北向拉张及区域变化；该速度场不能选定 2020 年断层倾角。"
       }
     },
     {
@@ -45,8 +45,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "1996-10-15",
       "url": "https://doi.org/10.1029/96gl02892",
       "summary": {
-        "en": "Abstract read. Long single-frequency waves after P in two great subduction earthquakes come from the trench and are explained by oscillation of the water column.",
-        "zh": "已读摘要。两次俯冲带大地震 P 波后的长时间单频波来自海沟，可用水层振荡解释。"
+        "en": "Original pp. 2999–3002: trench-localized water-column oscillations follow P/Pdiff in separate 1995 Chile and 1994 Kurile earthquakes; excitation depends on geometry and spectrum.",
+        "zh": "原刊第 2999–3002 页：另两次 1995 年智利与 1994 年千岛地震出现海沟附近水柱振荡并跟随 P/Pdiff；激发取决于几何与频谱。"
       }
     },
     {
@@ -294,8 +294,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "远场资料能否区分浅部北倾与南倾断层？"
       },
       "background": {
-        "en": "Normal faults perpendicular to the extension are expected [[floyd2010]], but regional data do not say which way this fault dips.",
-        "zh": "预期存在垂直于拉张方向的正断层 [[floyd2010]]，但区域资料不能说明该断层的倾向。"
+        "en": "GPS measurements show widespread but spatially variable Aegean north–south extension [[floyd2010]]; they do not by themselves choose this fault dip.",
+        "zh": "GPS 观测显示爱琴海广泛但空间变化的南北向拉张 [[floyd2010]]；它本身不能选定本次断层倾角。"
       },
       "finding": {
         "en": "The selected extended-grid model uses the south-dipping 94°/45° plane; its moment centroid is 28.6 km deep and its peak-slip cell centre is 17.3 km deep. On the original grid, three-seed plane comparisons remain unresolved.",
