@@ -19,8 +19,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2018-07-19",
       "url": "https://doi.org/10.1130/g45010.1",
       "summary": {
-        "en": "Abstract read. A zone of enhanced seismicity beneath the central Vanuatu gap matches the likely trace of the subducted d'Entrecasteaux Ridge. The gap may be a region of reduced hydration instead of a slab tear.",
-        "zh": "已读摘要。瓦努阿图中部地震空缺之下的活动增强带与俯冲的当特尔卡斯托海岭的可能踪迹一致。该空缺可能是含水较少的区域，而不是板片撕裂。"
+        "en": "Abstract and original p. 767: enhanced seismicity beneath the central Vanuatu gap may trace the subducted d’Entrecasteaux Ridge; reduced hydration is an alternative to a slab tear.",
+        "zh": "摘要及原刊第 767 页：中部空缺之下的活动增强带可能追踪俯冲的当特尔卡斯托海岭；含水减少是板片撕裂之外的一种解释。"
       }
     },
     {
@@ -45,8 +45,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2015-08",
       "url": "https://doi.org/10.1002/2014jb011853",
       "summary": {
-        "en": "Abstract read. More than 30,000 local events define the shallow slab geometry in central Vanuatu; the seismogenic zone reaches about 45 km depth and a double seismic zone lies 20–30 km below it.",
-        "zh": "已读摘要。3 万多个地方震给出瓦努阿图中部浅部板片几何；发震带达约 45 km 深，其下 20–30 km 处有双地震带。"
+        "en": "Original pp. 5606, 5611 and 5619: small local earthquakes constrain shallow interface geometry; the lower seismic layer lies 20–30 km beneath it.",
+        "zh": "原刊第 5606、5611、5619 页：小震约束浅部界面几何，双地震带下层在界面下约 20–30 km。"
       }
     },
     {
@@ -127,8 +127,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "沿走向 30–40 km 处的晚期反投影能量是否属于破裂？"
       },
       "background": {
-        "en": "Local seismicity shows that the slab in central Vanuatu has a double seismic zone at shallower depth [[baillard2015]]. A rupture of tens of kilometres could stay in one layer or cross the slab.",
-        "zh": "地方震资料显示，瓦努阿图中部板片在较浅处有双地震带 [[baillard2015]]。数十公里的破裂可能限于一层，也可能横穿板片。"
+        "en": "A local study mapped a shallow double seismic zone, with a lower layer 20–30 km below the interface [[baillard2015]]. Its extension to this event’s 120 km centroid has not been mapped here.",
+        "zh": "地方震研究在浅部界面下 20–30 km 发现双地震带下层 [[baillard2015]]；本分析尚未将其延伸与本事件约 120 km 的矩心位置对照。"
       },
       "finding": {
         "en": "In an earlier reference-clock comparison, 6 of 18 selected BP frames were within 25 km of the modeled slip. The current display preserves all above-noise peaks and flags late windows affected by possible depth phases. A 6 km/s cap improves the objective but is not a measured rupture speed.",

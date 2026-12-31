@@ -32,8 +32,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "1982-05-10",
       "url": "https://doi.org/10.1029/jb087ib05p03663",
       "summary": {
-        "en": "Abstract read. A local survey finds most activity at 10–50 km depth beneath the Talaud–Mayu Ridge, which suggests shortening inside the Molucca Sea plate by steep reverse faults.",
-        "zh": "已读摘要。当地台网观测显示地震活动多在塔劳—马尤海岭下 10–50 km 深处，表明马鲁古海板块内部以高角度逆断层缩短。"
+        "en": "Original pp. 3663–3665: a local survey finds 10–50 km hypocentres beneath Talaud–Mayu Ridge and infers steep reverse shortening in the collision zone.",
+        "zh": "原刊第 3663–3665 页：当地台网发现塔劳—马尤海岭下 10–50 km 的震源集中，推断碰撞带存在陡倾逆断缩短。"
       }
     },
     {
@@ -45,8 +45,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "1991-04",
       "url": "https://doi.org/10.1029/90tc02553",
       "summary": {
-        "en": "Abstract read. Waveform inversion of 18 large earthquakes gives thrust faulting at 16–36 km depth. The steeper planes, dipping 53±9° to the west-northwest, are inferred to be the faults.",
-        "zh": "已读摘要。对 18 次大地震的波形反演给出 16–36 km 深的逆冲。较陡、向西北西倾 53±9° 的节面被推断为断层面。"
+        "en": "Original pp. 433, 438–439 and 451: 18 historical events have 16–36 km centroid depths (estimated range 10–45 km); refraction and gravity support the 53±9° WNW nodal planes.",
+        "zh": "原刊第 433、438–439、451 页：18 次历史事件的矩心深度为 16–36 km（估计范围 10–45 km）；折射与重力资料支持向西北西倾 53±9° 的节面。"
       }
     },
     {

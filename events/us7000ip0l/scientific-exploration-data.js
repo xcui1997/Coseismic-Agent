@@ -19,8 +19,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "1988-11-10",
       "url": "https://doi.org/10.1029/jb093ib11p13421",
       "summary": {
-        "en": "Abstract read. Over 200 outer-rise earthquakes: compressional events occur only in strongly coupled zones, where they can precede large interplate earthquakes; examples include Tonga and Kermadec.",
-        "zh": "已读摘要。200 多次外缘隆起地震：挤压型只出现在强耦合区，并可能先于大型板间地震；例子包括汤加与克马德克。"
+        "en": "Original pp. 13421–13422: a worldwide survey of more than 200 outer-rise events links compressional events to strongly coupled regions; both tensional and compressional events appear there.",
+        "zh": "原刊第 13421–13422 页：对 200 多次外缘隆起地震的全球调查将挤压型事件与强耦合区联系起来，强耦合区同时存在拉张和挤压型事件。"
       }
     },
     {
@@ -32,8 +32,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2013-08-22",
       "url": "https://doi.org/10.1002/grl.50808",
       "summary": {
-        "en": "Abstract read. The 2012 off-Sanriku earthquake: a reverse source at 56 km depth, then a normal source at 6 km about 20 s later.",
-        "zh": "已读摘要。2012 年三陆外海地震：56 km 深逆断震源之后约 20 秒，6 km 深处发生正断破裂。"
+        "en": "Full-text sections 2–4: for the separate 2012 off-Sanriku event, a reverse source at 56.1 km was followed 22 s later by a normal source at 6.1 km.",
+        "zh": "正文第 2–4 节：另一场 2012 年三陆外海事件的逆断震源深 56.1 km，22 秒后出现深 6.1 km 的正断震源。"
       }
     },
     {
@@ -75,8 +75,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "这次外缘隆起深部逆断由板块弯曲引起，还是由闭锁的板块界面引起？"
       },
       "background": {
-        "en": "Compressional outer-rise events have been tied to strong interplate coupling [[christensen1988]]. In the 2012 off-Sanriku case, deep reverse and shallow normal faulting occurred together [[harada2013]], as expected when a plate bends.",
-        "zh": "挤压型外缘隆起事件被认为与板间强耦合有关 [[christensen1988]]。2012 年三陆外海事件中，深部逆断与浅部正断同时出现 [[harada2013]]，符合板块弯曲的预期。"
+        "en": "A global outer-rise survey related compressional events to strongly coupled regions [[christensen1988]]. In the separate 2012 off-Sanriku case, a shallow normal-fault source followed the deep reverse source [[harada2013]].",
+        "zh": "一项全球外缘隆起调查将挤压型事件与强耦合区域联系起来 [[christensen1988]]。在另一场 2012 年三陆外海事件中，深部逆断震源之后发生了浅部正断震源 [[harada2013]]。"
       },
       "finding": {
         "en": "The mechanism is reverse and the centroid is deep: 40–43 km in the finite fault and 50 km in the W-phase solution. That is compatible with either cause. The fault plane is not resolved.",
@@ -127,8 +127,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "深部逆断之后是否像 2012 年三陆外海那样发生了浅部正断破裂？"
       },
       "background": {
-        "en": "The 2012 pair was separated by about 20 s and had similar magnitudes, Mw 7.1 and 7.2 [[harada2013]].",
-        "zh": "2012 年的两个震源相隔约 20 秒，震级相近，为 Mw 7.1 与 7.2 [[harada2013]]。"
+        "en": "For the separate 2012 off-Sanriku earthquake, the second source began 22 s after the first; their estimated magnitudes were Mw 7.1 and 7.2 [[harada2013]].",
+        "zh": "另一场 2012 年三陆外海地震的第二个震源在第一个之后 22 秒起始，估计震级分别为 Mw 7.1 和 7.2 [[harada2013]]。"
       },
       "finding": {
         "en": "The selected A model has Tmain 18.3 s and t95 50.0 s. An 18.3 s subfault-onset cap yields t95 18.2 s and data-misfit change +0.11% relative to the three-seed A-grid control mean. The deviatoric 2|ε| is 3.5%; a second source has not been tested.",
