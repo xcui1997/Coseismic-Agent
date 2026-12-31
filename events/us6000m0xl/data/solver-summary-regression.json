@@ -1,0 +1,46 @@
+{
+  "event": "us6000m0xl",
+  "status": "completed_matched_sandbox_regression",
+  "arms": "same compiler and flags; identical v0.6 NP1, 133 GNSS stations, waveforms, inputs, GF and seed",
+  "change": "retain the initial GPS/InSAR coefficients when writing the final summary",
+  "original_source_sha256": "576793e5fe66429d7343a197925606e596522ed1dabe761fceb93e25a2a8fa50",
+  "patched_source_sha256": "0f3a871f2e78d5a0314dcf1d4a5c3ccf6d689871f3bcbc9694c6574012a28615",
+  "original_binary_sha256": "3555283ef3f295018f1bb34be40f13b3376da3255e7227c29f25f20b91a582c1",
+  "patched_binary_sha256": "fc67912ec4f3725292f28dc68324d1bd5b9cc96181c128c6ffee02e303da8d40",
+  "original_exit_code": 0,
+  "patched_exit_code": 0,
+  "outputs": {
+    "Solucion.txt": {
+      "original_sha256": "17549000f664349a6c6c6fa55b6e67383949fb7011a328a7a8f64e99af9b1c7f",
+      "patched_sha256": "17549000f664349a6c6c6fa55b6e67383949fb7011a328a7a8f64e99af9b1c7f",
+      "identical": true
+    },
+    "synthetics_body.txt": {
+      "original_sha256": "d0390df63fc39d03b7fd73009e05f843e47c8f710e1bd266be5bc3056205d6db",
+      "patched_sha256": "d0390df63fc39d03b7fd73009e05f843e47c8f710e1bd266be5bc3056205d6db",
+      "identical": true
+    },
+    "synthetics_surf.txt": {
+      "original_sha256": "272d615b3fec21ae416b7f2c2357c292851ad3568c22ec6ddab133bc37cdf2b3",
+      "patched_sha256": "272d615b3fec21ae416b7f2c2357c292851ad3568c22ec6ddab133bc37cdf2b3",
+      "identical": true
+    },
+    "static_synthetics.txt": {
+      "original_sha256": "a29010ae9571baebf7ac50e965af45db6aad5687ae92def6ce021f70990cbf93",
+      "patched_sha256": "a29010ae9571baebf7ac50e965af45db6aad5687ae92def6ce021f70990cbf93",
+      "identical": true
+    }
+  },
+  "original_final_report": {
+    "gps_coefficient": 0.0,
+    "objective": 0.177812219
+  },
+  "patched_final_report": {
+    "gps_coefficient": 3.07196546,
+    "objective": 0.343685031
+  },
+  "caveats": [
+    "One event, one seed, GPS-only joint branch; InSAR and multi-event branches still need independent regression.",
+    "The patch is isolated; the installed runtime remains unchanged."
+  ]
+}
