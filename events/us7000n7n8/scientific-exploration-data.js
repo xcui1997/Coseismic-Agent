@@ -123,28 +123,28 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "断层面"
       },
       "title": {
-        "en": "Can far-field data show that the gently dipping plate interface broke?",
-        "zh": "远场资料能否证明破裂的是缓倾板块界面？"
+        "en": "Can the observations distinguish interface and steep-fault rupture?",
+        "zh": "观测能否区分界面破裂与陡倾断层破裂？"
       },
       "background": {
         "en": "The interface dips about 15° northwest in the GPS model, and coupling changes near 53°N [[burgmann2005]]. A thrust on the interface and one on a steep fault have different meanings for coupling.",
         "zh": "GPS 模型中界面以约 15° 向北西倾，耦合在 53°N 附近发生变化 [[burgmann2005]]。界面逆冲与陡断层逆冲对耦合的意义不同。"
       },
       "finding": {
-        "en": "Our kept model uses the steep plane (strike 42°, dip 57°). The gap to the other plane (3.10%) is below the seed noise (3.54%), so the plane is not resolved. The published GNSS plane (211/30) is our other plane, within 5°. All 7 usable back-projection frames lie within 2 km of the slip and do not choose a plane.",
-        "zh": "我们保留的模型用陡倾面（走向 42°，倾角 57°）。它与另一节面的差距（3.10%）低于种子噪声（3.54%），故节面未分辨。已发表的 GNSS 断层面（211/30）对应我们的另一节面，相差 5° 以内。7 个可用反投影帧都在滑动区 2 km 内，不能区分节面。"
+        "en": "The selected FF uses a steep plane (42°/57°). The three-seed objective gap is 3.10%, below the 3.54% seed noise, so the two planes are unresolved.",
+        "zh": "所选 FF 使用陡倾面（42°/57°）。三种子目标函数差为 3.10%，小于 3.54% 的种子噪声，两个节面未分辨。"
       },
       "approach": {
-        "en": "Run the same inversion on both planes with GNSS offsets added, and compare the aftershock depths with each plane.",
-        "zh": "加入 GNSS 位移，在两个节面上做相同反演，并把余震深度与各节面比较。"
+        "en": "Compare both planes using seismic waveforms, appropriate GNSS offsets and aftershock locations, including uncertainty and data correlations.",
+        "zh": "结合地震波形、适用 GNSS 位移及余震位置比较两个节面，并考虑不确定性和数据相关性。"
       },
       "hypotheses": {
         "en": "H1: slip on the northwest-dipping plate interface. H2: slip on a steep, southeast-dipping fault.",
         "zh": "H1：滑动发生在向北西倾的板块界面。H2：滑动发生在向南东倾的陡断层。"
       },
       "test": {
-        "en": "H1 predicts aftershocks that deepen toward the coast and GNSS vectors fitted by the gentle plane; H2 predicts aftershocks that deepen seaward. Not yet run.",
-        "zh": "H1 预测余震向海岸方向变深，且缓倾面可拟合 GNSS 矢量；H2 预测余震向海方向变深。尚未进行。"
+        "en": "Compare repeat-seed fits and synthetic recovery for both geometries against the same observations. Tests are planned.",
+        "zh": "对同一观测比较两个几何的重复种子拟合及合成恢复。检验计划中。"
       },
       "preSources": [
         "burgmann2005",
@@ -164,8 +164,8 @@ window.SCIENTIFIC_EXPLORATION = {
             "zh": "深度 25–49 km、产状 211/30 的单一平面可拟合 GNSS 资料；它比 USGS 断层面更靠海，与余震云更吻合。"
           },
           "learning": {
-            "en": "GNSS and aftershocks can choose the plane that our far-field fit leaves open.",
-            "zh": "GNSS 与余震可以判定远场拟合无法确定的节面。"
+            "en": "GNSS and aftershocks provide additional geometry constraints for a matched-data comparison.",
+            "zh": "GNSS 与余震可为相同数据下的对比提供额外几何约束。"
           }
         },
         {
@@ -188,28 +188,28 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "地震矩与耦合"
       },
       "title": {
-        "en": "Why is the GNSS moment smaller than the seismic moment?",
-        "zh": "为什么 GNSS 地震矩小于地震学结果？"
+        "en": "How robust are the inferred moment and peak slip?",
+        "zh": "反演得到的地震矩与峰值滑动有多稳健？"
       },
       "background": {
         "en": "Weakly coupled and locked parts of the interface lie close together here [[burgmann2005]]. A reliable moment is needed to compare earthquake slip with the slip deficit.",
         "zh": "此处界面的弱耦合区与闭锁区相邻 [[burgmann2005]]。要比较同震滑动与滑动亏损，需要可靠的地震矩。"
       },
       "finding": {
-        "en": "We find M<sub>w</sub> 7.02, close to the USGS value of 7.0; the GNSS model gives 6.9. Our peak slip is 1.2–1.8 m against 0.88 m, but this depends on smoothing and on the plane. Our finite-fault centroid is 34 km deep and our W-phase centroid 46 km.",
-        "zh": "我们得到 M<sub>w</sub> 7.02，接近 USGS 的 7.0；GNSS 模型为 6.9。我们的最大滑动为 1.2–1.8 m，GNSS 模型为 0.88 m，但该值取决于平滑与所选节面。有限断层矩心深 34 km，W 震相质心深 46 km。"
+        "en": "Our selected FF has Mw 7.02, peak slip 1.36 m and moment-centroid depth 33.7 km; the W-phase point-source centroid is 46 km deep.",
+        "zh": "所选 FF 的 Mw 为 7.02、峰值滑动 1.36 m、矩心深度 33.7 km；W 震相点源矩心深度为 46 km。"
       },
       "approach": {
         "en": "Compute both moments with the same rigidity and Earth model, and test how well land GNSS sites sense offshore slip.",
         "zh": "用相同的刚度与地球模型计算两种地震矩，并检验陆上 GNSS 台对海域滑动的敏感度。"
       },
       "hypotheses": {
-        "en": "H1: the gap comes from the assumed rigidity. H2: the land stations miss part of the offshore slip.",
-        "zh": "H1：差异来自假定的刚度。H2：陆上台站未能感知部分海域滑动。"
+        "en": "H1: inferred moment depends on rigidity and fault geometry. H2: limited land-station coverage affects offshore slip recovery.",
+        "zh": "H1：反演地震矩受刚度及断层几何影响。H2：陆上台站覆盖有限，影响海域滑动恢复。"
       },
       "test": {
-        "en": "H1 predicts equal moments once the rigidity is the same. H2 predicts that synthetic offshore slip is recovered with too little moment. Not yet run.",
-        "zh": "H1 预测采用相同刚度后两者相等。H2 预测合成海域滑动的反演矩偏小。尚未进行。"
+        "en": "Compare model moments under matched rigidity and geometry, and test offshore-slip recovery with the actual station geometry. Tests are planned.",
+        "zh": "在统一刚度与几何下比较模型地震矩，并用实际台站分布检验海域滑动恢复。检验计划中。"
       },
       "preSources": [
         "burgmann2005"

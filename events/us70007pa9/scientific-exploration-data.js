@@ -110,28 +110,28 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "破裂方向性"
       },
       "title": {
-        "en": "Did a near-vertical fault break toward the northeast?",
-        "zh": "近直立断层是否向北东破裂？"
+        "en": "Can the data resolve propagation on the steep fault plane?",
+        "zh": "数据能否分辨陡倾断层面上的传播方向？"
       },
       "background": {
         "en": "Near-vertical faults are known in the bent southern Kuril slab, and most well-recorded slab earthquakes rupture one way [[warren2015]].",
         "zh": "弯曲的南千岛板片中已知有近直立断层，记录良好的板片内地震多为单侧破裂 [[warren2015]]。"
       },
       "finding": {
-        "en": "The fit prefers the steep plane (241/78) by 2.3 % (noise 1.0 %), as published. This is a fit preference, not proof. Slip is compact (L80 23 km). Of 15 usable back-projection frames, 14 lie within 25 km of it. We claim no direction.",
-        "zh": "拟合偏好陡倾面（241/78），优 2.3%（噪声 1.0%），与发表结果一致。这只是拟合偏好，不是证明。滑动紧凑（L80 23 km）。15 个可用反投影帧中 14 个位于其 25 km 内。本分析不声称方向。"
+        "en": "The A-grid three-seed comparison favours the steep plane by 2.3% against 1.0% seed noise; its L80 is 23 km. BP peaks are displayed as diagnostics.",
+        "zh": "A 网格三种子比较偏好陡倾面，差异 2.3%、种子噪声 1.0%；其 L80 为 23 km。BP 峰作为诊断显示。"
       },
       "approach": {
         "en": "Measure P-wave pulse widths at all azimuths with a nearby smaller event as reference.",
         "zh": "以邻近小震为参考，测量各方位 P 波脉冲宽度。"
       },
       "hypotheses": {
-        "en": "H1: unilateral rupture toward azimuth 60°. H2: bilateral rupture on the steep plane. H3: rupture on the gentle plane or down the dip.",
-        "zh": "H1：向方位 60° 单侧破裂。H2：陡倾面上双侧破裂。H3：缓倾面破裂或沿倾向破裂。"
+        "en": "H1: rupture is mainly unilateral along the steep plane. H2: rupture is bilateral or direction is weak. H3: the alternative geometry is more appropriate.",
+        "zh": "H1：破裂主要沿陡倾面单侧传播。H2：破裂为双侧或方向性较弱。H3：另一几何更合适。"
       },
       "test": {
-        "en": "H1 predicts the shortest pulses near 60° and the longest near 240°; H2 predicts equal pulses at both; H3 a change with take-off angle. Not yet run.",
-        "zh": "H1 预测脉冲在约 60° 最短、约 240° 最长；H2 预测两方向相等；H3 预测随离源角变化。尚未进行。"
+        "en": "Compare synthetic pulse-width patterns across azimuth and take-off angle against matched records on both planes. Tests are planned.",
+        "zh": "在两个节面上比较相同记录与合成脉宽随方位及出射角的变化。检验计划中。"
       },
       "preSources": [
         "warren2015"
@@ -196,12 +196,12 @@ window.SCIENTIFIC_EXPLORATION = {
         {
           "sourceId": "safonov2024",
           "finding": {
-            "en": "Places the source in the lower part of the double seismic zone, under tension along the slab.",
-            "zh": "将震源置于双地震带下部，处于沿板片拉张状态。"
+            "en": "The regional catalogue locates the source near the lower double-zone boundary; other catalogue locations can place it in the upper branch [[safonov2024]].",
+            "zh": "区域目录将震源置于双地震带下部边界附近；其他目录定位可将其放在上部分支 [[safonov2024]]。"
           },
           "learning": {
-            "en": "This implies a double zone south of 46°N, which can be tested with relocated events.",
-            "zh": "这意味着 46°N 以南仍有双地震带，可用重定位地震检验。"
+            "en": "Compare alternative hypocentre locations and their uncertainties before assigning the event to a layer.",
+            "zh": "在将事件归入某一层之前，应比较不同震源位置及其不确定性。"
           }
         }
       ]

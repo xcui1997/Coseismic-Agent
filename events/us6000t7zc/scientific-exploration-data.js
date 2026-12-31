@@ -214,8 +214,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "双震"
       },
       "title": {
-        "en": "Can the M 7.2 be separated from the M 7.5 that began 32 s later?",
-        "zh": "能否把这次 M 7.2 与 32 秒后开始的 M 7.5 分开？"
+        "en": "Can the first source be separated from the later event?",
+        "zh": "能否从后续事件中分离出第一个震源？"
       },
       "background": {
         "en": "Right-lateral motion west of 68°W is shared between the Boconó fault and faults near the coast [[perez2001]], and the system has stepovers and bends [[schubert1984]]. A rupture that passes from one fault to another is therefore plausible.",
@@ -226,16 +226,16 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "单事件拟合包含后续 M 7.5 事件 31 的重叠信号：拟合 Mw 7.57、Tmain 76.9 秒、t95 69.4 秒。34.7 秒起始时间上限得到 t95 42.9 秒，数据误差增加 49.79%。这些不是分离后的 M 7.2 结果。"
       },
       "approach": {
-        "en": "Use strong-motion and regional records, where the first S waves arrive before the P waves of the second event at some sites, and fit two sources with fixed origin times.",
-        "zh": "利用强震与区域记录（部分台站上第一次事件的 S 波早于第二次事件的 P 波到达），以固定的发震时刻拟合两个震源。"
+        "en": "Compare alternative time-resolved source histories using suitable regional and strong-motion records, and account for catalogue origin-time differences.",
+        "zh": "使用适用的区域和强震动记录比较不同时间分辨震源过程，并考虑目录起震时间差异。"
       },
       "hypotheses": {
-        "en": "H1: two events with a pause between them. H2: one continuous rupture with changing speed.",
-        "zh": "H1：两次事件，中间有停顿。H2：一次速度变化的连续破裂。"
+        "en": "H1: the observations support two distinguishable rupture episodes. H2: one evolving rupture explains the records. H3: the data cannot separate these alternatives.",
+        "zh": "H1：观测支持两个可区分的破裂阶段。H2：一次演化中的破裂即可解释记录。H3：数据无法区分这些方案。"
       },
       "test": {
-        "en": "H1 predicts a moment rate near zero before the second origin and a second hypocentre; H2 predicts moment release that never stops and moves steadily. Not yet run.",
-        "zh": "H1 预测第二次发震前矩率接近零，并存在第二个震源；H2 预测矩释放不中断且持续移动。尚未进行。"
+        "en": "Compare held-out waveform fits and synthetic recovery under matched data, timing and model-complexity assumptions. Tests are planned.",
+        "zh": "在统一数据、时间和模型复杂度假设下，比较留出波形拟合及合成恢复。检验计划中。"
       },
       "preSources": [
         "perez2001",
@@ -292,16 +292,16 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "我们的拟合以 14% 的优势偏好东西向面，但这来自以较大的 M 7.5 为主的合并信号，不能可靠说明 M 7.2 的断层。"
       },
       "approach": {
-        "en": "Fit only the first seconds of near-source records with each candidate fault.",
-        "zh": "只用近源记录的最初几秒，分别以各候选断层拟合。"
+        "en": "Test candidate geometries against suitable early regional waveforms, accounting for the following rupture and timing uncertainty.",
+        "zh": "考虑后续破裂及时间不确定性，用适用的早期区域波形检验候选几何。"
       },
       "hypotheses": {
         "en": "H1: the northeast-trending Boconó system. H2: the east–west coastal fault. H3: a north–south fault.",
         "zh": "H1：北东走向的博科诺断层系。H2：东西向的沿岸断层。H3：南北向断层。"
       },
       "test": {
-        "en": "Each fault predicts different first motions and offsets near San Felipe before the second event. Offsets measured after both events cannot decide. Not yet run.",
-        "zh": "各断层对圣费利佩附近第二次事件之前的初动与位移有不同预测；两次事件之后测得的位移不能判定。尚未进行。"
+        "en": "Compare predicted early waveform and displacement patterns across the candidate geometries; assess whether the observations distinguish them. Tests are planned.",
+        "zh": "比较各候选几何预测的早期波形与位移分布，评估观测能否将其区分。检验计划中。"
       },
       "preSources": [
         "perez2001",

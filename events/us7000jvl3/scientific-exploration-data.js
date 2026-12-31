@@ -109,8 +109,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "破裂紧凑（L80 28 km，种子间 24–33 km），滑动小（0.7–1.1 m）。两个节面拟合相当，且无可用反投影帧，因此无法判断破裂在哪个方向停止。"
       },
       "approach": {
-        "en": "Place the GNSS slip and relocated aftershocks on the published coupling map.",
-        "zh": "将 GNSS 滑动与重定位余震叠加到已发表的耦合图上。"
+        "en": "Compare candidate slip models and relocated events with the prior coupling map; add suitable near-field observations when available.",
+        "zh": "将候选滑动模型与重定位事件同震前耦合图比较；有适用近场观测时再加入。"
       },
       "hypotheses": {
         "en": "H1: slip ends where coupling drops toward the equator. H2: slip lies wholly inside the strongly coupled patch. H3: slip lies mainly in the weakly coupled area.",
@@ -149,28 +149,28 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "地震矩与倾角"
       },
       "title": {
-        "en": "Does the dip explain our lower magnitude?",
-        "zh": "倾角能否解释本分析较低的震级？"
+        "en": "How sensitive are moment and mechanism to depth and fault geometry?",
+        "zh": "地震矩与机制对深度和断层几何有多敏感？"
       },
       "background": {
         "en": "The interface can only be compared with coupling models if the moment is reliable. Coupling here changes over short distances [[chlieh2008]].",
         "zh": "只有地震矩可靠，才能与耦合模型比较。此处耦合在短距离内变化 [[chlieh2008]]。"
       },
       "finding": {
-        "en": "We get Mw 6.97 with a gentle plane dipping 17°. Published values are 7.06–7.12 with gentle dips of 7–12°. The mechanisms are close, so the gap is small but systematic.",
-        "zh": "本分析 Mw 为 6.97，缓倾节面倾角 17°。发表值为 7.06–7.12，缓倾角 7–12°。机制接近，差别小但方向一致。"
+        "en": "Our W-phase tensor has Mw 6.97 and two nodal planes dipping 73° and 17°. The selected FF uses the steep plane and has Mw 6.98; the two-plane comparison is unresolved.",
+        "zh": "本分析 W 震相矩张量 Mw 为 6.97，两个节面的倾角分别为 73° 和 17°。所选 FF 使用陡倾面、Mw 为 6.98；两节面比较未分辨。"
       },
       "approach": {
         "en": "Repeat the W-phase inversion on a grid of fixed dip and depth and record the moment and misfit.",
         "zh": "在固定倾角与深度的网格上重复 W-phase 反演，记录地震矩与误差。"
       },
       "hypotheses": {
-        "en": "H1: dip and moment trade off, so a gentler dip raises Mw at equal misfit. H2: depth causes the gap. H3: neither does, and the gap comes from the data or Earth model.",
-        "zh": "H1：倾角与矩相互折中，倾角更缓则在误差相同时 Mw 更高。H2：差别由深度造成。H3：两者都不是，差别来自数据或地球模型。"
+        "en": "H1: moment and dip trade off. H2: the inferred moment depends mainly on depth. H3: data coverage or the Earth model dominates the difference.",
+        "zh": "H1：地震矩与倾角存在权衡。H2：反演地震矩主要受深度影响。H3：数据覆盖或地球模型影响占主导。"
       },
       "test": {
-        "en": "H1 predicts a misfit valley along dip, H2 along depth; H3 predicts Mw below 7.05 at every acceptable grid point. Not yet run.",
-        "zh": "H1 预测误差低谷沿倾角延伸，H2 预测沿深度延伸；H3 预测所有可接受网格点 Mw 都低于 7.05。尚未进行。"
+        "en": "Compare fit and moment across the same depth and dip grid, using repeat-seed or synthetic tests where applicable. Tests are planned.",
+        "zh": "在相同深度和倾角网格上比较拟合与地震矩，并在适用时使用重复种子或合成检验。检验计划中。"
       },
       "preSources": [
         "chlieh2008"
