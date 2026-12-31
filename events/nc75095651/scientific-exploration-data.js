@@ -58,8 +58,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2025-07-24",
       "url": "https://doi.org/10.1029/2025gl115613",
       "summary": {
-        "en": "Abstract read; the full text was not retrieved. Rupture began in the oceanic mantle and moved up-dip and east.",
-        "zh": "已读摘要；未获得全文。破裂始于大洋地幔，向上并向东传播。"
+        "en": "Full text read. Regional body-wave and GNSS inversion on two vertical faults; InSAR is a comparison only. Rupture is predominantly up-dip and eastward.",
+        "zh": "已读全文。区域体波与 GNSS 在两个直立断层上反演，InSAR 仅作对照；破裂主要向上、向东扩展。"
       }
     },
     {
@@ -273,12 +273,12 @@ window.SCIENTIFIC_EXPLORATION = {
         {
           "sourceId": "pollitz2025",
           "finding": {
-            "en": "Rupture began in the oceanic mantle and moved up-dip and east only.",
-            "zh": "破裂始于大洋地幔，仅向上并向东传播。"
+            "en": "The two-plane model starts in the oceanic mantle and propagates predominantly up-dip and eastward.",
+            "zh": "双断层面模型从大洋地幔起裂，主要向上、向东传播。"
           },
           "learning": {
-            "en": "Our western slip is therefore a feature to test, not a result.",
-            "zh": "因此我们的西侧滑动是待检验的特征，而非结论。"
+            "en": "Compare the western slip in our single-plane model with matched geometry and data before interpreting directivity.",
+            "zh": "解释方向性前，应在匹配几何和数据的条件下比较我们单断层面模型的西侧滑动。"
           }
         }
       ]

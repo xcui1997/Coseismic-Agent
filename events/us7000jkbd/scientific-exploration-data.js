@@ -74,6 +74,19 @@ window.SCIENTIFIC_EXPLORATION = {
         "en": "Product data read: Mww 7.0, 11.5 km. Comparison only.",
         "zh": "已读产品数据：Mww 7.0, 11.5 km。仅作对照。"
       }
+    },
+    {
+      "id": "geoscope2023kermadecmarch",
+      "phase": "post",
+      "title": "Kermadec Islands, 16 March 2023: SCARDEC solution",
+      "authors": "GEOSCOPE / IPGP",
+      "journal": "SCARDEC event page",
+      "date": "2023-03-16",
+      "url": "https://geoscope.ipgp.fr/index.php/en/catalog/earthquake-description?seis=us7000jkbd",
+      "summary": {
+        "en": "Same-event body-wave source solution: Mw 7.0 and solution depth 37 km.",
+        "zh": "同事件体波震源解：Mw 7.0、解深 37 km。"
+      }
     }
   ],
   "questions": [
@@ -104,8 +117,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "H1：板块弯曲引起的正断层。H2：斜向逆断层。H3：两条机制不同的断层，或矩张量不可分辨 [[adamova2013]]。"
       },
       "test": {
-        "en": "Downward first motions near the centre of the focal sphere support H1 and upward ones H2. Mixed polarities that no single mechanism fits support two faults. Not yet run.",
-        "zh": "震源球中心附近初动向下支持 H1，向上支持 H2；单一机制无法拟合的混合极性支持两条断层。尚未进行。"
+        "en": "Predict first-motion polarity for each candidate tensor at the actual station take-off angles; compare depth and velocity-model variants, then test single- and multiple-source fits on held-out records.",
+        "zh": "对实际台站离源角计算各候选矩张量的初动极性，比较深度及速度模型变体，再用留出记录检验单源与多源拟合。"
       },
       "preSources": [
         "billen2005",
@@ -113,7 +126,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "adamova2013"
       ],
       "postSources": [
-        "usgs_us7000jkbd"
+        "usgs_us7000jkbd",
+        "geoscope2023kermadecmarch"
       ]
     },
     {
@@ -131,8 +145,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "对 1986 年克马德克地震，倾斜海底模型只需 19 秒的单脉冲，而平层模型需要复杂震源 [[lundgren1989]]。"
       },
       "finding": {
-        "en": "The selected FF model has Tmain 32.1 s and t95 28.5 s with peak slip 0.8 m (0.4–0.8 m). The best cap is the lowest tested, 1.5 km/s, so the cap is not bounded from below. It is not a rupture speed. No back-projection frame is usable.",
-        "zh": "选定 FF 模型的 Tmain 为 32.1 秒、t95 为 28.5 秒，最大滑动 0.8 m（0.4–0.8 m）。最佳上限为所检验的最低值 1.5 km/s，因此上限没有下界。它不是破裂速度。没有可用的反投影帧。"
+        "en": "The selected FF has Tmain 32.1 s, t95 28.5 s and peak slip 0.84 m. The 1.5 km/s upper bound improves mean total objective 0.49% and data error 0.12% against the three-seed A-grid mean, but the candidate fails the tail rule; the bound is not a measured speed.",
+        "zh": "所选 FF 的 Tmain 为 32.1 秒、t95 为 28.5 秒、峰值滑动 0.84 m。相对三种子 A 网格均值，1.5 km/s 上限使平均总目标函数改善 0.49%、数据误差改善 0.12%，但该候选未通过尾部规则；上限不是测得速度。"
       },
       "approach": {
         "en": "Recompute the synthetics with a sloping sea floor, or remove the path with a nearby smaller earthquake.",
@@ -143,8 +157,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "H1：约 30 秒的缓慢或长震源。H2：短于 20 秒的震源，其后为水层多次波。"
       },
       "test": {
-        "en": "H1 predicts that the duration stays near 30 s after the correction and that low caps still fit best; H2 predicts that both change. Not yet run.",
-        "zh": "H1 预测改正后持续时间仍约 30 秒，且低上限仍最佳；H2 预测两者都改变。尚未进行。"
+        "en": "Compare waveform fits and recovery of synthetic sources with and without water-layer or sloping-seafloor effects at the actual stations; use multiple empirical reference events where available.",
+        "zh": "在实际台站比较有无水层或倾斜海底效应时的波形拟合及合成震源恢复；可用时采用多个经验参考事件。"
       },
       "preSources": [
         "lundgren1989"

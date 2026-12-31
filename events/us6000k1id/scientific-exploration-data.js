@@ -41,12 +41,12 @@ window.SCIENTIFIC_EXPLORATION = {
       "phase": "post",
       "title": "M7 earthquake in Papua New Guinea related to collision of Australian and Pacific plates",
       "authors": "J. Hubbard and K. Bradley",
-      "journal": "Temblor (magazine, not peer-reviewed)",
+      "journal": "Earthquake Insights (commentary, not peer reviewed)",
       "date": "2023-04-02",
       "url": "https://doi.org/10.62481/ae37259b",
       "summary": {
-        "en": "Title only. Magazine article, not peer reviewed; the title relates the earthquake to the Australia–Pacific collision.",
-        "zh": "仅读标题。杂志文章，未经同行评审；标题将地震与澳大利亚—太平洋板块碰撞联系起来。"
+        "en": "Only the title and opening are accessible; the publisher is Earthquake Insights.",
+        "zh": "仅能读取标题和开头；出版方为 Earthquake Insights。"
       }
     },
     {
@@ -60,6 +60,19 @@ window.SCIENTIFIC_EXPLORATION = {
       "summary": {
         "en": "Product data read: Mww 7.0, 60.5 km. Comparison only.",
         "zh": "已读产品数据：Mww 7.0, 60.5 km。仅作对照。"
+      }
+    },
+    {
+      "id": "geoscope2023ambunti",
+      "phase": "post",
+      "title": "New Guinea, Papua New Guinea, 2 April 2023: SCARDEC solution",
+      "authors": "GEOSCOPE / IPGP",
+      "journal": "SCARDEC event page",
+      "date": "2023-04-02",
+      "url": "https://geoscope.ipgp.fr/index.php/en/catalog/earthquake-description?seis=us6000k1id",
+      "summary": {
+        "en": "Same-event SCARDEC body-wave solution, Mw 7.2 and solution depth 38 km.",
+        "zh": "同事件 SCARDEC 体波解，Mw 7.2、解深 38 km。"
       }
     }
   ],
@@ -91,15 +104,16 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "H1：两个机制不同的子源。H2：单一双力偶震源，非双力偶分量来自噪声、深度误差或地球结构。"
       },
       "test": {
-        "en": "H1 predicts that the non-double-couple part keeps its size and sign when stations are resampled, and that two sources lower the misfit beyond the resampling noise. H2 predicts that it changes with depth and station choice. Not yet run.",
-        "zh": "H1 预测：对台站重采样时非双力偶分量的大小与符号保持不变，且双源使误差下降超过重采样噪声。H2 预测它随深度和台站选择而变。尚未进行。"
+        "en": "Use realistic station and velocity-model ensembles to compare one- and two-source fits on held-out traces, including possible non-double-couple artifacts.",
+        "zh": "在实际台站与多种速度模型下，用留出波形比较单源和双源拟合，并评估可能的非双力偶假象。"
       },
       "preSources": [
         "cooper1987",
         "holm2013"
       ],
       "postSources": [
-        "usgs_us6000k1id"
+        "usgs_us6000k1id",
+        "geoscope2023ambunti"
       ]
     },
     {
@@ -129,8 +143,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "H1：ENE 走向节面破裂。H2：与之共轭的 NNW 走向节面破裂。"
       },
       "test": {
-        "en": "Aftershocks should spread along ENE for H1 and along NNW for H2; a compact cloud would leave the question open. Not yet run.",
-        "zh": "H1 预测余震沿 ENE 展布，H2 预测沿 NNW 展布；若余震团紧凑则仍无法判断。尚未进行。"
+        "en": "Compare the uncertainty volume of relocated aftershocks and synthetic directivity for both planes; a spatial trend alone does not prove a fault plane.",
+        "zh": "比较重定位余震的不确定范围及两节面的合成方向性；仅凭空间趋势不能证明断层面。"
       },
       "preSources": [
         "cooper1987"

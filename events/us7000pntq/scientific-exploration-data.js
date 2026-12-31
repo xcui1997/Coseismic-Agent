@@ -61,6 +61,19 @@ window.SCIENTIFIC_EXPLORATION = {
         "en": "Product data read: Mww 7.0, 23.5 km; finite fault peak slip 0.78 m. Comparison only.",
         "zh": "已读产品数据：Mww 7.0, 23.5 km；有限断层最大滑动 0.78 m。仅作对照。"
       }
+    },
+    {
+      "id": "geoscope2025tonga",
+      "phase": "post",
+      "title": "Tonga Islands, 30 March 2025: SCARDEC solution",
+      "authors": "GEOSCOPE / IPGP",
+      "journal": "SCARDEC event page",
+      "date": "2025-03-30",
+      "url": "https://geoscope.ipgp.fr/index.php/en/catalog/earthquake-description?seis=us7000pntq",
+      "summary": {
+        "en": "Same-event SCARDEC Mw 7.1 and solution depth 16 km.",
+        "zh": "同事件 SCARDEC Mw 7.1、解深 16 km。"
+      }
     }
   ],
   "questions": [
@@ -91,15 +104,16 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "H1：滑动发生在板块界面。H2：滑动发生在上覆板块或板片内部的断层上。"
       },
       "test": {
-        "en": "H1 predicts that the centroid and aftershocks follow the slab surface and that one plane is parallel to it. H2 predicts a clear offset in depth or angle. Not yet run.",
-        "zh": "H1 预测质心与余震沿板片顶面分布，且有一个节面与之平行。H2 预测深度或角度有明显偏离。尚未进行。"
+        "en": "Relocate the event and aftershocks with alternative velocity models, then compare uncertainty volumes and both planes with multiple local slab geometries.",
+        "zh": "用不同速度模型重定位事件与余震，并将不确定范围及两个节面与多个当地板片几何模型比较。"
       },
       "preSources": [
         "christensen1988",
         "bonnardot2007"
       ],
       "postSources": [
-        "usgs_us7000pntq"
+        "usgs_us7000pntq",
+        "geoscope2025tonga"
       ]
     },
     {
@@ -129,8 +143,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "H1：第二个滑动区发生滑动。H2：模型未包含的水层或地表反射波被当作后期滑动。"
       },
       "test": {
-        "en": "H1 predicts an arrival whose delay changes with azimuth; H2 predicts a delay that follows the water depth and take-off angle. Not yet run.",
-        "zh": "H1 预测后至波的延迟随方位变化；H2 预测延迟由水深与离源角决定。尚未进行。"
+        "en": "Compare P and S waveforms at actual station geometry with multiple source, depth-phase and water-layer synthetics, and evaluate held-out records.",
+        "zh": "针对实际台站几何，将 P、S 波形与多个震源、深度震相及水层合成模型比较，并检验留出记录。"
       },
       "preSources": [
         "christensen1988"

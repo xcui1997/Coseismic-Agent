@@ -61,6 +61,19 @@ window.SCIENTIFIC_EXPLORATION = {
         "en": "Product data read: Mww 7.0, 45.5 km; finite fault peak slip 1.11 m. Comparison only.",
         "zh": "已读产品数据：Mww 7.0, 45.5 km；有限断层最大滑动 1.11 m。仅作对照。"
       }
+    },
+    {
+      "id": "geoscope2023molucca",
+      "phase": "post",
+      "title": "Northern Molucca Sea, 18 January 2023: SCARDEC solution",
+      "authors": "GEOSCOPE / IPGP",
+      "journal": "SCARDEC event page",
+      "date": "2023-01-18",
+      "url": "https://geoscope.ipgp.fr/index.php/en/catalog/earthquake-description?seis=us7000j553",
+      "summary": {
+        "en": "Same-event SCARDEC body-wave solution: Mw 7.1, solution depth 16 km.",
+        "zh": "同事件 SCARDEC 体波解：Mw 7.1、解深 16 km。"
+      }
     }
   ],
   "questions": [
@@ -91,8 +104,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "H1：类似北侧已填绘断层的北西—南东向左旋滑动。H2：北东—南西向断层右旋滑动。H3：两个节面都破裂。"
       },
       "test": {
-        "en": "Aftershocks aligned NW–SE support H1, NE–SW support H2, and an L-shape supports H3. Pulse durations should change along the same direction. Not yet run.",
-        "zh": "余震沿北西—南东排列支持 H1，沿北东—南西支持 H2，呈 L 形支持 H3；脉冲持续时间应沿同一方向变化。尚未进行。"
+        "en": "Compare relocated aftershocks and P/SH duration patterns with both nodal planes, using station-geometry synthetics; an L-shaped aftershock cloud alone cannot establish two faults.",
+        "zh": "结合实际台站几何的合成波形，将重定位余震及 P/SH 脉宽形态与两个节面比较；单凭 L 形余震分布不能证实两条断层。"
       },
       "preSources": [
         "rangin1996",
@@ -118,8 +131,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "对 2019 年 M<sub>w</sub> 7.2 地震，所检验的远震模型中最佳破裂速度为 2.0 km/s [[heidarzadeh2021]]。"
       },
       "finding": {
-        "en": "The best tested speed cap is 2 km/s, with a 1.1% gain below the typical 2.0% seed noise. The selected FF has Tmain 36.9 s and t95 34.0 s. A 25.5 s subfault-onset cap yields t95 28.0 s and a 0.09% data-misfit increase.",
-        "zh": "最佳测试速度上限为 2 km/s，1.1% 的改善低于典型种子噪声 2.0%。所选 FF 的 Tmain 为 36.9 秒、t95 为 34.0 秒。25.5 秒子断层起始时间上限得到 t95 28.0 秒，数据误差增加 0.09%。"
+        "en": "The 2 km/s cap improves the three-seed mean total objective by 1.10% but increases data error by 1.10%; same-plane seed variability is 0.75%. The selected FF has Tmain 36.9 s and t95 34.0 s. A 25.5 s subfault-onset cap yields t95 28.0 s and +0.09% data error, not a 25.5 s source stop.",
+        "zh": "2 km/s 上限使三种子平均总目标函数改善 1.10%，但数据误差增加 1.10%；同节面种子变化为 0.75%。所选 FF 的 Tmain 为 36.9 秒、t95 为 34.0 秒。25.5 秒子断层起始上限给出 t95 28.0 秒、数据误差 +0.09%，不是震源在 25.5 秒停止。"
       },
       "approach": {
         "en": "Run the same cap scan for the 2014 and 2019 earthquakes with the same stations and rules.",
@@ -130,14 +143,15 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "H1：该碰撞带普遍存在慢速破裂。H2：未模拟的晚到波使低上限受偏好。"
       },
       "test": {
-        "en": "H1 predicts the same preference in deconvolved source time functions; H2 predicts that it disappears after an empirical Green’s function correction. Not yet run.",
-        "zh": "H1 预测反褶积震源时间函数也有同样偏好；H2 预测经验格林函数改正后偏好消失。尚未进行。"
+        "en": "Use comparable station geometry and known-speed synthetic ruptures for both historical events and this event; quantify whether cap preference persists across source and path assumptions.",
+        "zh": "对历史两次事件和本事件采用可比较台站几何及已知速度的合成破裂，量化上限偏好是否在不同震源与路径假设下保留。"
       },
       "preSources": [
         "heidarzadeh2021"
       ],
       "postSources": [
-        "usgs_us7000j553"
+        "usgs_us7000j553",
+        "geoscope2023molucca"
       ]
     }
   ],

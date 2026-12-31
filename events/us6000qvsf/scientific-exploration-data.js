@@ -61,6 +61,19 @@ window.SCIENTIFIC_EXPLORATION = {
         "en": "Product data read: Mww 7.0, 30.5 km. Comparison only.",
         "zh": "已读产品数据：Mww 7.0, 30.5 km。仅作对照。"
       }
+    },
+    {
+      "id": "geoscope2025macquarie",
+      "phase": "post",
+      "title": "Macquarie Island region, 28 July 2025: SCARDEC solution",
+      "authors": "GEOSCOPE / IPGP",
+      "journal": "SCARDEC event page",
+      "date": "2025-07-28",
+      "url": "https://geoscope.ipgp.fr/index.php/en/catalog/earthquake-description?seis=us6000qvsf",
+      "summary": {
+        "en": "Same-event SCARDEC Mw 7.0 and solution depth 16 km.",
+        "zh": "同事件 SCARDEC Mw 7.0、解深 16 km。"
+      }
     }
   ],
   "questions": [
@@ -91,8 +104,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "H1：滑动发生在已延伸至 20 km 以下的向东倾板块边界。H2：滑动发生在变形的大洋岩石圈内部的西倾断层或其他断层。"
       },
       "test": {
-        "en": "H1 predicts aftershocks that deepen eastward from the trench; H2 predicts westward deepening or a steep cloud. Not yet run.",
-        "zh": "H1 预测余震自海沟向东变深；H2 预测向西变深或呈陡立团状。尚未进行。"
+        "en": "Compare mainshock/aftershock relocation uncertainty and both nodal planes with reflection profiles and multiple plate-boundary geometries; a centroid depth alone does not establish underthrusting.",
+        "zh": "将主震与余震重定位误差及两个节面，与反射剖面和多个板块边界几何模型比较；单凭矩心深度不能证实俯冲。"
       },
       "preSources": [
         "meckel2003",
@@ -100,7 +113,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "das1993"
       ],
       "postSources": [
-        "usgs_us6000qvsf"
+        "usgs_us6000qvsf",
+        "geoscope2025macquarie"
       ]
     },
     {
@@ -130,8 +144,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "H1：单一、缓慢而连续的破裂。H2：多条断层上的独立子事件。"
       },
       "test": {
-        "en": "H2 predicts sub-events with different mechanisms or places beyond their errors; H1 predicts one mechanism and steady migration. Not yet run.",
-        "zh": "H2 预测子事件的机制或位置差异超过误差；H1 预测机制单一且稳定迁移。尚未进行。"
+        "en": "Use one- and multiple-source synthetics with real station coverage, depth-phase and water-layer uncertainty, and compare held-out waveforms.",
+        "zh": "用实际台站覆盖、深度震相与水层不确定性生成单源及多源合成，比较留出波形。"
       },
       "preSources": [
         "das1993"

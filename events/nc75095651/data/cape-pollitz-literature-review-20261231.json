@@ -1,0 +1,18 @@
+{
+  "event_id": "nc75095651",
+  "event_utc": "2024-12-05T18:44:21.110Z",
+  "source": {"authors": "F. F. Pollitz, K. A. Guns and C. E. Yoon", "year": 2025, "doi": "10.1029/2025GL115613", "url": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2025GL115613", "access": "full article text read"},
+  "study": {
+    "inversion_data": "Regional P/S waveforms from 93 seismic stations (86 broadband and 7 strong-motion; modelling band 0.02-0.125 Hz) and horizontal static offsets derived from GNSS daily time series at 59 sites.",
+    "insar": "Sentinel-1 ascending interferogram, 2024-11-25 to 2024-12-07. Corrected using GNSS; not used to constrain slip because of low signal-to-noise, used for comparison.",
+    "fault_geometry": "Two vertical east-west planes F1 45 km and F2 35 km; model is constrained to right-lateral strike slip.",
+    "rupture": "Predominantly up-dip and eastward; a roughly 3-second near-pause follows the initial episode before shallow F2 slip. The 0-30 s interval is an inversion parameterization, not a published t95 measurement.",
+    "gnss_source_qualification": "Article section 2 and data availability cite USGS daily GNSS positions; Figure 3 caption credits UNR for the displayed black vectors. This conflict and exact station overlap are not resolved."
+  },
+  "our_model": {
+    "product": "cape-gnss-joint-20261231.json",
+    "gnss": "36 USGS ITRF2014 static model-step training sites and 12 previously inspected held-out sites; P, SH, Rayleigh and Love teleseismic data.",
+    "model": "Single B1 NP1 fault geometry; C36 peak slip 1.4773 m and model-integrated t95 40.728 s.",
+    "independence": "Our and the paper's GNSS rely on USGS daily positions according to the paper's text, but exact station overlap, offsets and time-series fit windows have not been established. Neither study provides independent validation of the other."
+  }
+}
