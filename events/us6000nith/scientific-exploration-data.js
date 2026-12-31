@@ -253,28 +253,28 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "滑动模型"
       },
       "title": {
-        "en": "Why do published peak slips range from 0.7 to 4.2 m for the same magnitude?",
-        "zh": "为何同一震级的已发表最大滑动从 0.7 m 到 4.2 m 不等？"
+        "en": "How reliably can peak slip and its concentration be resolved?",
+        "zh": "峰值滑动及其集中程度能被约束到什么程度？"
       },
       "background": {
         "en": "Coupling here changes over short distances [[yamashita2012]], so whether slip was concentrated or spread out matters for what remains locked.",
         "zh": "此处耦合在短距离内变化 [[yamashita2012]]，因此滑动是集中还是分散关系到剩余闭锁状态。"
       },
       "finding": {
-        "en": "Our peak is 2.5 m, but smoothing and seeds alone move it from 1.7 to 2.8 m at almost the same M<sub>w</sub> (7.02). Peak slip is therefore not a firm quantity in our data.",
-        "zh": "本分析最大滑动为 2.5 m，但仅平滑与种子就使其在 1.7–2.8 m 间变化，而 M<sub>w</sub>（7.02）几乎不变。因此最大滑动在本资料中并不可靠。"
+        "en": "The selected FF peak is 2.51 m; smoothing and seed trials yield approximately 1.7–2.8 m at similar moment magnitude.",
+        "zh": "所选 FF 峰值滑动为 2.51 m；平滑和随机种子试验在相近矩震级下得到约 1.7–2.8 m。"
       },
       "approach": {
-        "en": "Put all slip models on one grid, smooth them to one length scale, and compare moment, area and peak.",
-        "zh": "将各滑动模型置于同一网格，平滑到同一尺度，再比较矩、面积与峰值。"
+        "en": "Compare repeat-seed models on a common grid and smoothing scale, then test their predictions against suitable offshore and onshore observations.",
+        "zh": "在相同网格和平滑尺度上比较重复种子模型，再用适用的海上和陆上观测检验其预测。"
       },
       "hypotheses": {
-        "en": "H1: the spread comes from smoothing and grid size. H2: it comes from the data type, with tsunami data low and strong motion high. H3: it comes from rigidity or fault geometry.",
-        "zh": "H1：差异来自平滑与网格大小。H2：来自资料类型，海啸偏低、强震动偏高。H3：来自刚度或断层几何。"
+        "en": "H1: the peak depends mainly on smoothing and grid size. H2: different data types resolve different source scales. H3: geometry or rigidity changes the inferred slip.",
+        "zh": "H1：峰值主要取决于平滑和网格尺度。H2：不同数据对震源尺度的分辨能力不同。H3：几何或刚度改变反演滑动。"
       },
       "test": {
-        "en": "H1 predicts that peaks agree within about 30 % after common smoothing. H2 leaves a data-type offset. H3 leaves equal potency but different moment, or slip at different depths. Not yet run; needs the model files.",
-        "zh": "H1 预测统一平滑后峰值相差约 30% 以内。H2 仍留下资料类型的偏差。H3 表现为势量相同而矩不同，或滑动深度不同。尚未进行；需要模型文件。"
+        "en": "Compare peak, moment and spatial resolution after consistent smoothing and synthetic recovery tests. Tests are planned.",
+        "zh": "在一致平滑与合成恢复检验下比较峰值、地震矩和空间分辨率。检验计划中。"
       },
       "preSources": [
         "yamashita2012",
@@ -337,12 +337,12 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "俯冲海岭控制近海沟的慢地震 [[tonegawa2020]]，但它是否也能阻止大破裂尚不清楚。"
       },
       "finding": {
-        "en": "Our source is compact (L80 25–30 km, centroid depth 23 km). The duration is 16 s but reaches 33 s with a weak tail. No back-projection frame precedes pP and the plane is unresolved, so we cannot confirm southward rupture.",
-        "zh": "本分析震源紧凑（L80 25–30 km，质心深度 23 km）。持续时间 16 秒，计入弱尾部可达 33 秒。没有早于 pP 的反投影帧，节面也未分辨，因此不能证实向南破裂。"
+        "en": "The selected FF has L80 27.9 km and a 23.2 km moment centroid. Its Tmain is 15.8 s and t95 is 33.4 s; the fault plane is unresolved.",
+        "zh": "所选 FF 的 L80 为 27.9 km、矩心深度为 23.2 km；Tmain 为 15.8 秒、t95 为 33.4 秒，断层面未分辨。"
       },
       "approach": {
-        "en": "Overlay the slip edge from joint tsunami–GNSS models on the seamount outline.",
-        "zh": "将海啸—GNSS 联合模型的滑动边缘与海山轮廓叠加。"
+        "en": "Compare candidate slip edges with mapped seamount geometry and with predicted offshore and onshore observations.",
+        "zh": "将候选滑动边缘与已测绘海山几何及海上、陆上观测预测进行比较。"
       },
       "hypotheses": {
         "en": "H1: the seamount stopped slip up dip. H2: slip stopped where the fault creeps, regardless of the seamount. H3: the up-dip edge is set by the data limits.",
@@ -376,12 +376,12 @@ window.SCIENTIFIC_EXPLORATION = {
         {
           "sourceId": "kubota2025b",
           "finding": {
-            "en": "Tsunami data constrain the up-dip edge and GNSS the down-dip edge.",
-            "zh": "海啸资料约束上倾边缘，GNSS 约束下倾边缘。"
+            "en": "Ocean-bottom pressure data constrain the offshore tsunami uplift source; the study also compares land-based GNSS models.",
+            "zh": "海底压力数据约束海啸隆起源；该研究还对照了陆基 GNSS 模型。"
           },
           "learning": {
-            "en": "Use the 40 km × 20 km uplift area as a size check, not as a fault length.",
-            "zh": "可用 40 km × 20 km 隆起区核对尺度，但不能当作断层长度。"
+            "en": "Use the 40 × 20 km uplift pattern in a forward comparison; it is not a direct fault-length measurement.",
+            "zh": "对 40 × 20 km 隆起分布进行正演对照；其不是断层长度的直接测量。"
           }
         }
       ]

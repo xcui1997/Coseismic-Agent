@@ -1,0 +1,2113 @@
+{
+  "event": "us7000e54r",
+  "status": "completed_matched_conditional_reanalysis",
+  "source": "Li et al. 2021 table 2, 20 of 21 stations; QHAH excluded for text/table station-location inconsistency",
+  "study_design": "NP2 A geometry and NP1 published-direction alternative are separate. Each waveform-only control and joint candidate uses the same within-plane geometry and waveform inputs; static 20-site full and physically 16-site train-only solutions are separate.",
+  "limitations": [
+    "GNSS coordinates are rounded to 0.01 degrees; three-day differencing may include early postseismic motion.",
+    "Four heldout GNSS sites were selected geographically after observing the published table, thus are not blind and have no explicit spatial buffer.",
+    "Horizontal weights are relative, vertical weights are halved and clustered sites downweighted; published component uncertainties are not native inverse-covariance weights.",
+    "Waveforms are training data. The optimizer is nonlinear and only one seed is evaluated; reported objective values across body+surf and body+surf+gps cannot be directly compared.",
+    "The installed solver final report resets GPS coefficient; use actual initial log coefficients and forward-computed GNSS fits, not the final combined summary objective.",
+    "The published NP1 direction was used to choose this candidate and is not independent validation."
+  ],
+  "heldout_station_names": [
+    "JDUO",
+    "QHAJ",
+    "QHGE",
+    "WENQ"
+  ],
+  "planes": {
+    "NP2": {
+      "geometry": {
+        "strike": 11.579827129435035,
+        "dip": 89.98514298603841,
+        "rake": -179.90140766969378,
+        "stk_subfaults": 27,
+        "dip_subfaults": 9,
+        "delta_strike": 4.439829372617302,
+        "delta_dip": 3.3
+      },
+      "control_matches_existing_source_bytewise": true,
+      "static_GF_train_vs_subset_max_abs": 0.0,
+      "models": {
+        "control": {
+          "solution_sha256": "25ea5669089052f5028f76c42da4bf66202c7daf1d67d7c1c0bfa2d1cc5bb5db",
+          "mw": 7.437603741820174,
+          "peak_slip_m": 3.6630749500000004,
+          "t95_s": 45.059100549308035,
+          "edge_moment_fraction": 0.15661706829713598,
+          "T_main_s": 49.620000000000005,
+          "L80_km": 89.50613623456887,
+          "T_main_definition": "first post-peak time with rate below 10% of peak for at least 5 s; not t95 or physical stopping time"
+        },
+        "joint20": {
+          "solution_sha256": "c6f7096f65797d81caa6b67234070bf024d9ed7c8f06ce31c6955bf0f50e1df2",
+          "mw": 7.434989318768592,
+          "peak_slip_m": 9.94218506,
+          "t95_s": 43.04364476553552,
+          "edge_moment_fraction": 0.19297523167388075,
+          "T_main_s": 48.68,
+          "L80_km": 46.909819065084434,
+          "T_main_definition": "first post-peak time with rate below 10% of peak for at least 5 s; not t95 or physical stopping time",
+          "native_static_closure_cm": 5.740094906059312e-07,
+          "native_initial_static_coefficient": 0.720965743
+        },
+        "train16": {
+          "solution_sha256": "20d98e521ac5a7cf85d98cfab6af2979c7b15f6cf9061c95a32d6dd17e556462",
+          "mw": 7.435760132182514,
+          "peak_slip_m": 7.31535156,
+          "t95_s": 43.2436993701171,
+          "edge_moment_fraction": 0.16676792085055608,
+          "T_main_s": 48.07,
+          "L80_km": 47.060713398303136,
+          "T_main_definition": "first post-peak time with rate below 10% of peak for at least 5 s; not t95 or physical stopping time",
+          "native_static_closure_cm": 6.364685400939152e-07,
+          "native_initial_static_coefficient": 0.350438833
+        }
+      },
+      "waveforms": {
+        "control": {
+          "body": {
+            "P": {
+              "records": 29,
+              "positive_weight_records": 29,
+              "median_cc": 0.8882901404946303,
+              "median_nrmse": 0.5501466622259532,
+              "pooled_nrmse": 0.6585818654065108,
+              "median_amplitude_ratio_syn_obs_L2": 0.6318726346705803
+            },
+            "SH": {
+              "records": 31,
+              "positive_weight_records": 31,
+              "median_cc": 0.8904549436424449,
+              "median_nrmse": 0.4849735984680858,
+              "pooled_nrmse": 0.5058283424966318,
+              "median_amplitude_ratio_syn_obs_L2": 0.7462793181487761
+            }
+          },
+          "surf": {
+            "Love": {
+              "records": 28,
+              "positive_weight_records": 28,
+              "median_cc": 0.9268423138953723,
+              "median_nrmse": 0.3792507301269328,
+              "pooled_nrmse": 0.39846630559275764,
+              "median_amplitude_ratio_syn_obs_L2": 0.990448624223423
+            },
+            "Rayleigh": {
+              "records": 45,
+              "positive_weight_records": 45,
+              "median_cc": 0.9418781688170184,
+              "median_nrmse": 0.3811047316185888,
+              "pooled_nrmse": 0.45925042663754684,
+              "median_amplitude_ratio_syn_obs_L2": 0.8404228147143625
+            }
+          }
+        },
+        "joint20": {
+          "body": {
+            "P": {
+              "records": 29,
+              "positive_weight_records": 29,
+              "median_cc": 0.8865772657419416,
+              "median_nrmse": 0.5643911704114482,
+              "pooled_nrmse": 0.6658291495008294,
+              "median_amplitude_ratio_syn_obs_L2": 0.6306898214286991
+            },
+            "SH": {
+              "records": 31,
+              "positive_weight_records": 31,
+              "median_cc": 0.9205402297792883,
+              "median_nrmse": 0.5007043123419009,
+              "pooled_nrmse": 0.5197335701116796,
+              "median_amplitude_ratio_syn_obs_L2": 0.7481043575087974
+            }
+          },
+          "surf": {
+            "Love": {
+              "records": 28,
+              "positive_weight_records": 28,
+              "median_cc": 0.9139155290203813,
+              "median_nrmse": 0.4148642098414271,
+              "pooled_nrmse": 0.41411761576179157,
+              "median_amplitude_ratio_syn_obs_L2": 0.9840553347448812
+            },
+            "Rayleigh": {
+              "records": 45,
+              "positive_weight_records": 45,
+              "median_cc": 0.9260442274583391,
+              "median_nrmse": 0.39726102570328936,
+              "pooled_nrmse": 0.48068896807841044,
+              "median_amplitude_ratio_syn_obs_L2": 0.7921774801067121
+            }
+          }
+        },
+        "train16": {
+          "body": {
+            "P": {
+              "records": 29,
+              "positive_weight_records": 29,
+              "median_cc": 0.8451372203954094,
+              "median_nrmse": 0.5854470302176915,
+              "pooled_nrmse": 0.6741765418753866,
+              "median_amplitude_ratio_syn_obs_L2": 0.633639247553787
+            },
+            "SH": {
+              "records": 31,
+              "positive_weight_records": 31,
+              "median_cc": 0.9077958011095134,
+              "median_nrmse": 0.5005431407617622,
+              "pooled_nrmse": 0.5147528690282314,
+              "median_amplitude_ratio_syn_obs_L2": 0.7347629828229187
+            }
+          },
+          "surf": {
+            "Love": {
+              "records": 28,
+              "positive_weight_records": 28,
+              "median_cc": 0.9195290615645354,
+              "median_nrmse": 0.40949283500728084,
+              "pooled_nrmse": 0.42358016596609704,
+              "median_amplitude_ratio_syn_obs_L2": 1.0000010998909694
+            },
+            "Rayleigh": {
+              "records": 45,
+              "positive_weight_records": 45,
+              "median_cc": 0.9323944171749495,
+              "median_nrmse": 0.39613407004731116,
+              "pooled_nrmse": 0.48258280685303406,
+              "median_amplitude_ratio_syn_obs_L2": 0.861991233225732
+            }
+          }
+        }
+      },
+      "gnss": {
+        "control": {
+          "all20": {
+            "RMSE_UNE_cm": [
+              5.38389580557355,
+              22.049858187660185,
+              12.769604674498849
+            ],
+            "weighted_RMS_UNE_cm": [
+              4.499992739276906,
+              19.158611431318977,
+              12.800098756303328
+            ],
+            "pooled_weighted_RMS_cm": 14.710810820266252,
+            "native_static_normalized_misfit": 0.2983937286058063,
+            "native_max_abs_observation_cm": 49.3,
+            "maximum_vector_residual_cm": 53.86314045877765
+          },
+          "train16": {
+            "RMSE_UNE_cm": [
+              6.012499972586798,
+              21.65460820509724,
+              7.764913261917884
+            ],
+            "weighted_RMS_UNE_cm": [
+              5.087455422412987,
+              17.715119135189685,
+              6.9157191380716
+            ],
+            "pooled_weighted_RMS_cm": 12.24081236696606,
+            "native_static_normalized_misfit": 0.5100338486235858,
+            "native_max_abs_observation_cm": 24.0,
+            "maximum_vector_residual_cm": 53.59039959609377
+          },
+          "held4": {
+            "RMSE_UNE_cm": [
+              0.5753664440487634,
+              23.564655830598618,
+              23.961187488404686
+            ],
+            "weighted_RMS_UNE_cm": [
+              0.5753664440487634,
+              23.564655830598618,
+              23.961187488404686
+            ],
+            "pooled_weighted_RMS_cm": 21.256500497885494,
+            "native_static_normalized_misfit": 0.43116633869950294,
+            "native_max_abs_observation_cm": 49.3,
+            "maximum_vector_residual_cm": 53.86314045877765
+          }
+        },
+        "joint20": {
+          "all20": {
+            "RMSE_UNE_cm": [
+              3.920767875102171,
+              9.802224910051937,
+              11.128717928782432
+            ],
+            "weighted_RMS_UNE_cm": [
+              3.53809060494689,
+              9.867827321414392,
+              11.210045490295562
+            ],
+            "pooled_weighted_RMS_cm": 9.577017876231722,
+            "native_static_normalized_misfit": 0.19425999748948727,
+            "native_max_abs_observation_cm": 49.3,
+            "maximum_vector_residual_cm": 51.19319159761036
+          },
+          "train16": {
+            "RMSE_UNE_cm": [
+              4.085744742578599,
+              5.906119916008762,
+              6.153795106209139
+            ],
+            "weighted_RMS_UNE_cm": [
+              3.6338646508980426,
+              5.340193251054747,
+              5.3789303838174725
+            ],
+            "pooled_weighted_RMS_cm": 5.061740498409163,
+            "native_static_normalized_misfit": 0.2109058541003818,
+            "native_max_abs_observation_cm": 24.0,
+            "maximum_vector_residual_cm": 18.1538051365614
+          },
+          "held4": {
+            "RMSE_UNE_cm": [
+              3.1762970966411994,
+              18.463181093384534,
+              21.627876383390106
+            ],
+            "weighted_RMS_UNE_cm": [
+              3.1762970966411994,
+              18.463181093384534,
+              21.627876383390106
+            ],
+            "pooled_weighted_RMS_cm": 18.04104791374804,
+            "native_static_normalized_misfit": 0.3659441767494532,
+            "native_max_abs_observation_cm": 49.3,
+            "maximum_vector_residual_cm": 51.19319159761036
+          }
+        },
+        "train16": {
+          "all20": {
+            "RMSE_UNE_cm": [
+              3.4548513797931553,
+              13.969530337849433,
+              14.011186513842055
+            ],
+            "weighted_RMS_UNE_cm": [
+              3.189137756345166,
+              14.444464930884502,
+              14.438093148940137
+            ],
+            "pooled_weighted_RMS_cm": 12.995174500275052,
+            "native_static_normalized_misfit": 0.2635938032510153,
+            "native_max_abs_observation_cm": 49.3,
+            "maximum_vector_residual_cm": 66.57506660967253
+          },
+          "train16": {
+            "RMSE_UNE_cm": [
+              3.557090932173023,
+              5.2302652133687495,
+              5.5212611331297285
+            ],
+            "weighted_RMS_UNE_cm": [
+              3.2376312150130255,
+              4.762212355773051,
+              4.932883860076716
+            ],
+            "pooled_weighted_RMS_cm": 4.571789043282562,
+            "native_static_normalized_misfit": 0.19049121013677342,
+            "native_max_abs_observation_cm": 24.0,
+            "maximum_vector_residual_cm": 15.612222310580226
+          },
+          "held4": {
+            "RMSE_UNE_cm": [
+              3.0113795315939784,
+              29.43324977795992,
+              29.319437914590235
+            ],
+            "weighted_RMS_UNE_cm": [
+              3.0113795315939784,
+              29.43324977795992,
+              29.319437914590235
+            ],
+            "pooled_weighted_RMS_cm": 26.309540744459532,
+            "native_static_normalized_misfit": 0.5336620840661163,
+            "native_max_abs_observation_cm": 49.3,
+            "maximum_vector_residual_cm": 66.57506660967253
+          }
+        }
+      },
+      "stations": [
+        {
+          "name": "HSHX",
+          "latlon": [
+            35.1,
+            98.86
+          ],
+          "heldout": false,
+          "observed_UNE_cm": [
+            1.0999999999999999,
+            1.0999999999999999,
+            -7.3999999999999995
+          ],
+          "weights_UNE": [
+            0.35355339059327373,
+            0.7071067811865475,
+            0.7071067811865475
+          ],
+          "control_pred_UNE_cm": [
+            0.17888548141918406,
+            -9.392570120483766,
+            -15.003673953577511
+          ],
+          "joint20_pred_UNE_cm": [
+            -0.27010882409796055,
+            -6.2411443535300775,
+            -8.027146269867721
+          ],
+          "train16_pred_UNE_cm": [
+            0.6274967298466249,
+            -5.391897467467115,
+            -6.7606647767148065
+          ]
+        },
+        {
+          "name": "JDUO",
+          "latlon": [
+            34.49,
+            97.98
+          ],
+          "heldout": true,
+          "observed_UNE_cm": [
+            0.8,
+            -5.800000000000001,
+            28.1
+          ],
+          "weights_UNE": [
+            0.5,
+            1.0,
+            1.0
+          ],
+          "control_pred_UNE_cm": [
+            -0.1821137015637364,
+            32.308809252944435,
+            15.341880936370062
+          ],
+          "joint20_pred_UNE_cm": [
+            -5.492909442789136,
+            17.7043569094456,
+            20.279401285520883
+          ],
+          "train16_pred_UNE_cm": [
+            6.784542705468335,
+            46.113836691144286,
+            -13.147767244954752
+          ]
+        },
+        {
+          "name": "KANQ",
+          "latlon": [
+            34.91,
+            97.57
+          ],
+          "heldout": false,
+          "observed_UNE_cm": [
+            -3.6999999999999997,
+            20.4,
+            -16.7
+          ],
+          "weights_UNE": [
+            0.5,
+            1.0,
+            1.0
+          ],
+          "control_pred_UNE_cm": [
+            -0.2266693035340428,
+            6.712960729516172,
+            -2.089226366518672
+          ],
+          "joint20_pred_UNE_cm": [
+            0.2615553508588047,
+            7.868443994332418,
+            -6.671574592630433
+          ],
+          "train16_pred_UNE_cm": [
+            -0.854409175889121,
+            8.91714980861112,
+            -6.877671339542963
+          ]
+        },
+        {
+          "name": "MADU",
+          "latlon": [
+            34.92,
+            98.22
+          ],
+          "heldout": false,
+          "observed_UNE_cm": [
+            -1.9,
+            8.799999999999999,
+            -24.0
+          ],
+          "weights_UNE": [
+            0.2886751345948129,
+            0.5773502691896258,
+            0.5773502691896258
+          ],
+          "control_pred_UNE_cm": [
+            12.427051873632772,
+            58.34832878031277,
+            -9.45250438882102
+          ],
+          "joint20_pred_UNE_cm": [
+            7.183517665189978,
+            18.57003647400949,
+            -11.68753740883048
+          ],
+          "train16_pred_UNE_cm": [
+            6.064529775928267,
+            17.44122873332639,
+            -13.72201785846729
+          ]
+        },
+        {
+          "name": "QHAE",
+          "latlon": [
+            34.92,
+            98.21
+          ],
+          "heldout": false,
+          "observed_UNE_cm": [
+            -0.2,
+            8.7,
+            -23.7
+          ],
+          "weights_UNE": [
+            0.2886751345948129,
+            0.5773502691896258,
+            0.5773502691896258
+          ],
+          "control_pred_UNE_cm": [
+            11.669489243792697,
+            56.90960070588396,
+            -9.862741357734482
+          ],
+          "joint20_pred_UNE_cm": [
+            6.7753795008869355,
+            18.71696682087093,
+            -11.255680735195671
+          ],
+          "train16_pred_UNE_cm": [
+            5.1678395908686205,
+            17.287942923722273,
+            -12.94134556353146
+          ]
+        },
+        {
+          "name": "QHAG",
+          "latlon": [
+            35.11,
+            98.87
+          ],
+          "heldout": false,
+          "observed_UNE_cm": [
+            0.2,
+            0.8,
+            -6.5
+          ],
+          "weights_UNE": [
+            0.35355339059327373,
+            0.7071067811865475,
+            0.7071067811865475
+          ],
+          "control_pred_UNE_cm": [
+            0.2458404382943986,
+            -9.118314944029347,
+            -14.495485413982388
+          ],
+          "joint20_pred_UNE_cm": [
+            -0.2148773506372641,
+            -6.052280173259391,
+            -7.762867184416186
+          ],
+          "train16_pred_UNE_cm": [
+            0.6337700435896075,
+            -5.2231530449687025,
+            -6.527988577407891
+          ]
+        },
+        {
+          "name": "QHAJ",
+          "latlon": [
+            34.62,
+            99.13
+          ],
+          "heldout": true,
+          "observed_UNE_cm": [
+            0.5,
+            -31.7,
+            -49.3
+          ],
+          "weights_UNE": [
+            0.5,
+            1.0,
+            1.0
+          ],
+          "control_pred_UNE_cm": [
+            0.19752147973729423,
+            -3.9742672619281567,
+            -3.121756735841487
+          ],
+          "joint20_pred_UNE_cm": [
+            0.0014936373121770125,
+            -3.228407606852814,
+            -6.757517891471266
+          ],
+          "train16_pred_UNE_cm": [
+            0.7626152152694478,
+            -3.960252305615844,
+            -7.622315278050134
+          ]
+        },
+        {
+          "name": "QHBM",
+          "latlon": [
+            32.93,
+            100.74
+          ],
+          "heldout": false,
+          "observed_UNE_cm": [
+            -0.8,
+            -1.0999999999999999,
+            0.6
+          ],
+          "weights_UNE": [
+            0.5,
+            1.0,
+            1.0
+          ],
+          "control_pred_UNE_cm": [
+            -0.14650330037753145,
+            -0.43494207874734964,
+            0.32320445100861117
+          ],
+          "joint20_pred_UNE_cm": [
+            -0.12788980335652114,
+            -0.4250031101059356,
+            0.33052669879782637
+          ],
+          "train16_pred_UNE_cm": [
+            -0.13975297496837202,
+            -0.4255216732575787,
+            0.3177582781584488
+          ]
+        },
+        {
+          "name": "QHDL",
+          "latlon": [
+            36.3,
+            98.1
+          ],
+          "heldout": false,
+          "observed_UNE_cm": [
+            0.2,
+            0.8,
+            -0.3
+          ],
+          "weights_UNE": [
+            0.5,
+            1.0,
+            1.0
+          ],
+          "control_pred_UNE_cm": [
+            -0.249549617284637,
+            1.2647863288048007,
+            -0.6278928823961062
+          ],
+          "joint20_pred_UNE_cm": [
+            -0.15704788733511882,
+            0.871378675565211,
+            -0.44747510924000894
+          ],
+          "train16_pred_UNE_cm": [
+            -0.17160395995307284,
+            0.7550875146177726,
+            -0.4252818972903341
+          ]
+        },
+        {
+          "name": "QHGE",
+          "latlon": [
+            36.15,
+            94.77
+          ],
+          "heldout": true,
+          "observed_UNE_cm": [
+            0.3,
+            -0.2,
+            0.0
+          ],
+          "weights_UNE": [
+            0.5,
+            1.0,
+            1.0
+          ],
+          "control_pred_UNE_cm": [
+            -0.07038959467740623,
+            0.2142303471876524,
+            -0.16551688274290965
+          ],
+          "joint20_pred_UNE_cm": [
+            -0.07004349577132543,
+            0.21615848046942032,
+            -0.1813684046426599
+          ],
+          "train16_pred_UNE_cm": [
+            -0.08091748255682828,
+            0.22597383693360246,
+            -0.18798665482618535
+          ]
+        },
+        {
+          "name": "QHMD",
+          "latlon": [
+            34.92,
+            98.21
+          ],
+          "heldout": false,
+          "observed_UNE_cm": [
+            -0.8,
+            8.7,
+            -23.799999999999997
+          ],
+          "weights_UNE": [
+            0.2886751345948129,
+            0.5773502691896258,
+            0.5773502691896258
+          ],
+          "control_pred_UNE_cm": [
+            11.669489243792697,
+            56.90960070588396,
+            -9.862741357734482
+          ],
+          "joint20_pred_UNE_cm": [
+            6.7753795008869355,
+            18.71696682087093,
+            -11.255680735195671
+          ],
+          "train16_pred_UNE_cm": [
+            5.1678395908686205,
+            17.287942923722273,
+            -12.94134556353146
+          ]
+        },
+        {
+          "name": "QHME",
+          "latlon": [
+            37.47,
+            101.4
+          ],
+          "heldout": false,
+          "observed_UNE_cm": [
+            0.4,
+            -0.8,
+            0.5
+          ],
+          "weights_UNE": [
+            0.5,
+            1.0,
+            1.0
+          ],
+          "control_pred_UNE_cm": [
+            0.07526360671489479,
+            -0.1553886158526049,
+            -0.21317718950184053
+          ],
+          "joint20_pred_UNE_cm": [
+            0.06129567021131145,
+            -0.13988876297587585,
+            -0.1869881707148496
+          ],
+          "train16_pred_UNE_cm": [
+            0.06282784794218789,
+            -0.1318257363554107,
+            -0.17861558891407317
+          ]
+        },
+        {
+          "name": "QHMQ",
+          "latlon": [
+            34.48,
+            100.25
+          ],
+          "heldout": false,
+          "observed_UNE_cm": [
+            0.8999999999999999,
+            -1.2,
+            -1.0
+          ],
+          "weights_UNE": [
+            0.5,
+            1.0,
+            1.0
+          ],
+          "control_pred_UNE_cm": [
+            0.09247681307539801,
+            -0.5494161224356037,
+            -0.5380232197582061
+          ],
+          "joint20_pred_UNE_cm": [
+            0.13567774205877997,
+            -0.47157791282922296,
+            -0.8188338888997189
+          ],
+          "train16_pred_UNE_cm": [
+            0.20638527834235354,
+            -0.522544968616408,
+            -0.9806032251764609
+          ]
+        },
+        {
+          "name": "QHMY",
+          "latlon": [
+            38.48,
+            90.8
+          ],
+          "heldout": false,
+          "observed_UNE_cm": [
+            0.8,
+            -0.5,
+            0.5
+          ],
+          "weights_UNE": [
+            0.5,
+            1.0,
+            1.0
+          ],
+          "control_pred_UNE_cm": [
+            -0.01168876948810542,
+            0.03812578653963304,
+            -0.039840704404016734
+          ],
+          "joint20_pred_UNE_cm": [
+            -0.011163295006596602,
+            0.03789932048452007,
+            -0.03969200427136365
+          ],
+          "train16_pred_UNE_cm": [
+            -0.011879586641938441,
+            0.0388118458721754,
+            -0.040317261497923355
+          ]
+        },
+        {
+          "name": "QHQI",
+          "latlon": [
+            38.09,
+            100.37
+          ],
+          "heldout": false,
+          "observed_UNE_cm": [
+            2.1,
+            -0.4,
+            -0.8999999999999999
+          ],
+          "weights_UNE": [
+            0.5,
+            1.0,
+            1.0
+          ],
+          "control_pred_UNE_cm": [
+            0.0408630137894445,
+            -0.087739214641544,
+            -0.1376859391961417
+          ],
+          "joint20_pred_UNE_cm": [
+            0.03241306121046381,
+            -0.07651174228358343,
+            -0.11844876959404425
+          ],
+          "train16_pred_UNE_cm": [
+            0.032801842918002845,
+            -0.07026954650351833,
+            -0.11456418157547811
+          ]
+        },
+        {
+          "name": "QHTT",
+          "latlon": [
+            34.22,
+            92.44
+          ],
+          "heldout": false,
+          "observed_UNE_cm": [
+            1.0,
+            -0.3,
+            0.2
+          ],
+          "weights_UNE": [
+            0.5,
+            1.0,
+            1.0
+          ],
+          "control_pred_UNE_cm": [
+            0.02282025243946385,
+            0.05524860526883916,
+            0.07792021583276675
+          ],
+          "joint20_pred_UNE_cm": [
+            0.019547668894774835,
+            0.05234663541635672,
+            0.07225081092548373
+          ],
+          "train16_pred_UNE_cm": [
+            0.019591711963813322,
+            0.053908936595742474,
+            0.06767122208629474
+          ]
+        },
+        {
+          "name": "QSHE",
+          "latlon": [
+            33.81,
+            97.14
+          ],
+          "heldout": false,
+          "observed_UNE_cm": [
+            -6.9,
+            1.6,
+            -1.7000000000000002
+          ],
+          "weights_UNE": [
+            0.5,
+            1.0,
+            1.0
+          ],
+          "control_pred_UNE_cm": [
+            0.608810418917545,
+            2.593771885398406,
+            3.7785400545594157
+          ],
+          "joint20_pred_UNE_cm": [
+            0.41538945423675877,
+            3.0014162546988805,
+            4.461488168026784
+          ],
+          "train16_pred_UNE_cm": [
+            0.7728496905089886,
+            3.378683677578011,
+            5.3748152042875565
+          ]
+        },
+        {
+          "name": "WENQ",
+          "latlon": [
+            35.41,
+            99.44
+          ],
+          "heldout": true,
+          "observed_UNE_cm": [
+            1.0,
+            -2.5,
+            -2.6
+          ],
+          "weights_UNE": [
+            0.5,
+            1.0,
+            1.0
+          ],
+          "control_pred_UNE_cm": [
+            0.638119978605558,
+            -2.4467802908873,
+            -3.7519004183931206
+          ],
+          "joint20_pred_UNE_cm": [
+            0.3922969911398597,
+            -1.9553263918067854,
+            -2.6520068765806624
+          ],
+          "train16_pred_UNE_cm": [
+            0.5052167546996367,
+            -1.7629286910557445,
+            -2.3266631173104004
+          ]
+        },
+        {
+          "name": "XNIN",
+          "latlon": [
+            36.6,
+            101.77
+          ],
+          "heldout": false,
+          "observed_UNE_cm": [
+            0.2,
+            -0.6,
+            -0.1
+          ],
+          "weights_UNE": [
+            0.5,
+            1.0,
+            1.0
+          ],
+          "control_pred_UNE_cm": [
+            0.10753848919704619,
+            -0.1951445281271062,
+            -0.31378323994530843
+          ],
+          "joint20_pred_UNE_cm": [
+            0.09012597699330956,
+            -0.18167828463395322,
+            -0.2831242134889936
+          ],
+          "train16_pred_UNE_cm": [
+            0.09448815148649625,
+            -0.1753514496466557,
+            -0.2712397659271248
+          ]
+        },
+        {
+          "name": "XRID",
+          "latlon": [
+            36.05,
+            97.51
+          ],
+          "heldout": false,
+          "observed_UNE_cm": [
+            0.0,
+            1.6,
+            -0.8
+          ],
+          "weights_UNE": [
+            0.5,
+            1.0,
+            1.0
+          ],
+          "control_pred_UNE_cm": [
+            -0.468311537444745,
+            2.248757280718671,
+            -1.332381973915089
+          ],
+          "joint20_pred_UNE_cm": [
+            -0.3127690090853705,
+            1.7139641954028122,
+            -0.9298581875549067
+          ],
+          "train16_pred_UNE_cm": [
+            -0.3588472678349961,
+            1.5307338303027285,
+            -0.8251563924372122
+          ]
+        }
+      ]
+    },
+    "NP1": {
+      "geometry": {
+        "strike": 281.5798015640431,
+        "dip": 89.90140767300836,
+        "rake": -0.014857035957538095,
+        "stk_subfaults": 27,
+        "dip_subfaults": 9,
+        "delta_strike": 4.439829372617302,
+        "delta_dip": 3.3
+      },
+      "control_matches_existing_source_bytewise": true,
+      "static_GF_train_vs_subset_max_abs": 0.0,
+      "models": {
+        "control": {
+          "solution_sha256": "dbe34c9824e97234a3fc59703958474b3e40d27bb5e218ddc6f80c1413ab0fa8",
+          "mw": 7.436550851801375,
+          "peak_slip_m": 4.951241759999999,
+          "t95_s": 45.58563260403114,
+          "edge_moment_fraction": 0.15753852568057153,
+          "T_main_s": 49.75,
+          "L80_km": 87.48784788354666,
+          "T_main_definition": "first post-peak time with rate below 10% of peak for at least 5 s; not t95 or physical stopping time"
+        },
+        "joint20": {
+          "solution_sha256": "f8775b8c30d208bcd98e6b6aaae667ae16dd4175d5669fe88ec98fa9fbad3c65",
+          "mw": 7.440553147059445,
+          "peak_slip_m": 18.3272583,
+          "t95_s": 47.62768587036671,
+          "edge_moment_fraction": 0.3444403316852245,
+          "T_main_s": 53.0,
+          "L80_km": 101.95640086025425,
+          "T_main_definition": "first post-peak time with rate below 10% of peak for at least 5 s; not t95 or physical stopping time",
+          "native_static_closure_cm": 1.2500604569254392e-06,
+          "native_initial_static_coefficient": 1.05021358
+        },
+        "train16": {
+          "solution_sha256": "a619c6d208343abeb5396e80c5382a1785e878225f7f9293f156c454a9805d86",
+          "mw": 7.435419541465391,
+          "peak_slip_m": 5.90630859,
+          "t95_s": 47.336152575233456,
+          "edge_moment_fraction": 0.25300002802881155,
+          "T_main_s": 51.75,
+          "L80_km": 99.46466350641117,
+          "T_main_definition": "first post-peak time with rate below 10% of peak for at least 5 s; not t95 or physical stopping time",
+          "native_static_closure_cm": 9.286838853483914e-07,
+          "native_initial_static_coefficient": 0.664628327
+        }
+      },
+      "waveforms": {
+        "control": {
+          "body": {
+            "P": {
+              "records": 29,
+              "positive_weight_records": 29,
+              "median_cc": 0.7793549469685037,
+              "median_nrmse": 0.6600281566941893,
+              "pooled_nrmse": 0.6739303197411767,
+              "median_amplitude_ratio_syn_obs_L2": 0.5514135666854361
+            },
+            "SH": {
+              "records": 31,
+              "positive_weight_records": 31,
+              "median_cc": 0.907301583168693,
+              "median_nrmse": 0.45647604194246605,
+              "pooled_nrmse": 0.4772907729112677,
+              "median_amplitude_ratio_syn_obs_L2": 0.7077954218564051
+            }
+          },
+          "surf": {
+            "Love": {
+              "records": 28,
+              "positive_weight_records": 28,
+              "median_cc": 0.9273939243784262,
+              "median_nrmse": 0.3864149573047305,
+              "pooled_nrmse": 0.39783570073064406,
+              "median_amplitude_ratio_syn_obs_L2": 1.0083228346546185
+            },
+            "Rayleigh": {
+              "records": 45,
+              "positive_weight_records": 45,
+              "median_cc": 0.9442252840195764,
+              "median_nrmse": 0.3826284112122717,
+              "pooled_nrmse": 0.4569133663731407,
+              "median_amplitude_ratio_syn_obs_L2": 0.8654565252085568
+            }
+          }
+        },
+        "joint20": {
+          "body": {
+            "P": {
+              "records": 29,
+              "positive_weight_records": 29,
+              "median_cc": 0.7452266355348988,
+              "median_nrmse": 0.6747342696802915,
+              "pooled_nrmse": 0.6917967608206336,
+              "median_amplitude_ratio_syn_obs_L2": 0.5431471266555629
+            },
+            "SH": {
+              "records": 31,
+              "positive_weight_records": 31,
+              "median_cc": 0.8182722335197873,
+              "median_nrmse": 0.5194343049770888,
+              "pooled_nrmse": 0.5433043342092552,
+              "median_amplitude_ratio_syn_obs_L2": 0.7314407325732131
+            }
+          },
+          "surf": {
+            "Love": {
+              "records": 28,
+              "positive_weight_records": 28,
+              "median_cc": 0.924002981576004,
+              "median_nrmse": 0.4041261976853757,
+              "pooled_nrmse": 0.39956846756788206,
+              "median_amplitude_ratio_syn_obs_L2": 1.0220160014760031
+            },
+            "Rayleigh": {
+              "records": 45,
+              "positive_weight_records": 45,
+              "median_cc": 0.9486713413276503,
+              "median_nrmse": 0.36273440542027835,
+              "pooled_nrmse": 0.4582081670672252,
+              "median_amplitude_ratio_syn_obs_L2": 0.9176984320448048
+            }
+          }
+        },
+        "train16": {
+          "body": {
+            "P": {
+              "records": 29,
+              "positive_weight_records": 29,
+              "median_cc": 0.7649527383530685,
+              "median_nrmse": 0.6626716882853682,
+              "pooled_nrmse": 0.6657160333144736,
+              "median_amplitude_ratio_syn_obs_L2": 0.5383730131889904
+            },
+            "SH": {
+              "records": 31,
+              "positive_weight_records": 31,
+              "median_cc": 0.8902386714779794,
+              "median_nrmse": 0.4590078019060624,
+              "pooled_nrmse": 0.47101131534713675,
+              "median_amplitude_ratio_syn_obs_L2": 0.7229591757765391
+            }
+          },
+          "surf": {
+            "Love": {
+              "records": 28,
+              "positive_weight_records": 28,
+              "median_cc": 0.9288906162580326,
+              "median_nrmse": 0.38520684177597075,
+              "pooled_nrmse": 0.39060330008405825,
+              "median_amplitude_ratio_syn_obs_L2": 0.9906038188312437
+            },
+            "Rayleigh": {
+              "records": 45,
+              "positive_weight_records": 45,
+              "median_cc": 0.9460677616924853,
+              "median_nrmse": 0.3741875027606703,
+              "pooled_nrmse": 0.4537063975141422,
+              "median_amplitude_ratio_syn_obs_L2": 0.8697419478766301
+            }
+          }
+        }
+      },
+      "gnss": {
+        "control": {
+          "all20": {
+            "RMSE_UNE_cm": [
+              2.418506196185866,
+              6.109919120972819,
+              7.998659703883508
+            ],
+            "weighted_RMS_UNE_cm": [
+              2.479865355376689,
+              6.204337274087083,
+              8.390459984080879
+            ],
+            "pooled_weighted_RMS_cm": 6.692338480545873,
+            "native_static_normalized_misfit": 0.13574723084271548,
+            "native_max_abs_observation_cm": 49.3,
+            "maximum_vector_residual_cm": 41.068304267349454
+          },
+          "train16": {
+            "RMSE_UNE_cm": [
+              2.6465885472451847,
+              2.9695402930899433,
+              1.492590869561832
+            ],
+            "weighted_RMS_UNE_cm": [
+              2.746154243731293,
+              2.563838285551477,
+              1.5404254779397946
+            ],
+            "pooled_weighted_RMS_cm": 2.255381029691194,
+            "native_static_normalized_misfit": 0.09397420957046641,
+            "native_max_abs_observation_cm": 24.0,
+            "maximum_vector_residual_cm": 8.920815531244102
+          },
+          "held4": {
+            "RMSE_UNE_cm": [
+              1.1082135856005473,
+              12.30377503512672,
+              17.63466686039324
+            ],
+            "weighted_RMS_UNE_cm": [
+              1.1082135856005473,
+              12.30377503512672,
+              17.63466686039324
+            ],
+            "pooled_weighted_RMS_cm": 13.608503577803312,
+            "native_static_normalized_misfit": 0.276034555330696,
+            "native_max_abs_observation_cm": 49.3,
+            "maximum_vector_residual_cm": 41.068304267349454
+          }
+        },
+        "joint20": {
+          "all20": {
+            "RMSE_UNE_cm": [
+              2.0040962837628227,
+              1.2903651510547693,
+              1.8357179096407525
+            ],
+            "weighted_RMS_UNE_cm": [
+              2.0841823839104108,
+              1.3172588081526069,
+              1.6907068699070265
+            ],
+            "pooled_weighted_RMS_cm": 1.6450615298289217,
+            "native_static_normalized_misfit": 0.03336838802898422,
+            "native_max_abs_observation_cm": 49.3,
+            "maximum_vector_residual_cm": 8.821586998766394
+          },
+          "train16": {
+            "RMSE_UNE_cm": [
+              2.2201871831348035,
+              0.7060821081599581,
+              2.028225247528552
+            ],
+            "weighted_RMS_UNE_cm": [
+              2.3385557235776506,
+              0.6600397004540729,
+              1.8855250871319245
+            ],
+            "pooled_weighted_RMS_cm": 1.6401559311868181,
+            "native_static_normalized_misfit": 0.06833983046611743,
+            "native_max_abs_observation_cm": 24.0,
+            "maximum_vector_residual_cm": 8.821586998766394
+          },
+          "held4": {
+            "RMSE_UNE_cm": [
+              0.6042226910134787,
+              2.516148513388775,
+              0.6281007881144934
+            ],
+            "weighted_RMS_UNE_cm": [
+              0.6042226910134787,
+              2.516148513388775,
+              0.6281007881144934
+            ],
+            "pooled_weighted_RMS_cm": 1.6622943748477734,
+            "native_static_normalized_misfit": 0.03371793863788587,
+            "native_max_abs_observation_cm": 49.3,
+            "maximum_vector_residual_cm": 5.032103311117866
+          }
+        },
+        "train16": {
+          "all20": {
+            "RMSE_UNE_cm": [
+              2.2420114514025316,
+              6.152646405083508,
+              6.012745284428372
+            ],
+            "weighted_RMS_UNE_cm": [
+              2.3397618646827927,
+              6.4445187325408675,
+              6.311641314312263
+            ],
+            "pooled_weighted_RMS_cm": 5.800202774604196,
+            "native_static_normalized_misfit": 0.11765117189866525,
+            "native_max_abs_observation_cm": 49.3,
+            "maximum_vector_residual_cm": 30.273441642498256
+          },
+          "train16": {
+            "RMSE_UNE_cm": [
+              2.1690225066231297,
+              0.9405627057651049,
+              1.2647493674561263
+            ],
+            "weighted_RMS_UNE_cm": [
+              2.288444736839367,
+              0.8697352482722673,
+              1.3405195829757865
+            ],
+            "pooled_weighted_RMS_cm": 1.4383214955235424,
+            "native_static_normalized_misfit": 0.059930062313480935,
+            "native_max_abs_observation_cm": 24.0,
+            "maximum_vector_residual_cm": 8.840405225995303
+          },
+          "held4": {
+            "RMSE_UNE_cm": [
+              2.5128553886265905,
+              13.628523622022687,
+              13.204815993687887
+            ],
+            "weighted_RMS_UNE_cm": [
+              2.5128553886265905,
+              13.628523622022687,
+              13.204815993687887
+            ],
+            "pooled_weighted_RMS_cm": 12.054228181766938,
+            "native_static_normalized_misfit": 0.24450767102975535,
+            "native_max_abs_observation_cm": 49.3,
+            "maximum_vector_residual_cm": 30.273441642498256
+          }
+        }
+      },
+      "stations": [
+        {
+          "name": "HSHX",
+          "latlon": [
+            35.1,
+            98.86
+          ],
+          "heldout": false,
+          "observed_UNE_cm": [
+            1.0999999999999999,
+            1.0999999999999999,
+            -7.3999999999999995
+          ],
+          "weights_UNE": [
+            0.35355339059327373,
+            0.7071067811865475,
+            0.7071067811865475
+          ],
+          "control_pred_UNE_cm": [
+            0.549071614773022,
+            -5.443470093781035,
+            -7.8076158201794446
+          ],
+          "joint20_pred_UNE_cm": [
+            0.4146823194580167,
+            -0.4711448911718929,
+            -6.897634357353336
+          ],
+          "train16_pred_UNE_cm": [
+            0.928165916668888,
+            -1.3858437000066564,
+            -6.748147200869427
+          ]
+        },
+        {
+          "name": "JDUO",
+          "latlon": [
+            34.49,
+            97.98
+          ],
+          "heldout": true,
+          "observed_UNE_cm": [
+            0.8,
+            -5.800000000000001,
+            28.1
+          ],
+          "weights_UNE": [
+            0.5,
+            1.0,
+            1.0
+          ],
+          "control_pred_UNE_cm": [
+            2.0163408534648957,
+            -10.04039220319773,
+            40.24752122228031
+          ],
+          "joint20_pred_UNE_cm": [
+            1.3894259170820908,
+            -6.696566180601465,
+            29.215775149939542
+          ],
+          "train16_pred_UNE_cm": [
+            5.222575244577246,
+            -25.644236656902542,
+            39.72903314674091
+          ]
+        },
+        {
+          "name": "KANQ",
+          "latlon": [
+            34.91,
+            97.57
+          ],
+          "heldout": false,
+          "observed_UNE_cm": [
+            -3.6999999999999997,
+            20.4,
+            -16.7
+          ],
+          "weights_UNE": [
+            0.5,
+            1.0,
+            1.0
+          ],
+          "control_pred_UNE_cm": [
+            2.2585491685189316,
+            20.08978596318369,
+            -14.24121488874178
+          ],
+          "joint20_pred_UNE_cm": [
+            -0.5237949962757926,
+            21.146418161206064,
+            -13.962955613213218
+          ],
+          "train16_pred_UNE_cm": [
+            -0.9146328042882648,
+            21.073718071316115,
+            -15.028737482020087
+          ]
+        },
+        {
+          "name": "MADU",
+          "latlon": [
+            34.92,
+            98.22
+          ],
+          "heldout": false,
+          "observed_UNE_cm": [
+            -1.9,
+            8.799999999999999,
+            -24.0
+          ],
+          "weights_UNE": [
+            0.2886751345948129,
+            0.5773502691896258,
+            0.5773502691896258
+          ],
+          "control_pred_UNE_cm": [
+            0.9765865744005113,
+            13.223129865505232,
+            -22.580701793916
+          ],
+          "joint20_pred_UNE_cm": [
+            -1.752080038187676,
+            9.53742746863257,
+            -20.399628273838943
+          ],
+          "train16_pred_UNE_cm": [
+            -0.3965709334947841,
+            8.883457524439251,
+            -23.68720934420732
+          ]
+        },
+        {
+          "name": "QHAE",
+          "latlon": [
+            34.92,
+            98.21
+          ],
+          "heldout": false,
+          "observed_UNE_cm": [
+            -0.2,
+            8.7,
+            -23.7
+          ],
+          "weights_UNE": [
+            0.2886751345948129,
+            0.5773502691896258,
+            0.5773502691896258
+          ],
+          "control_pred_UNE_cm": [
+            0.9130770336831424,
+            13.084316356078524,
+            -22.749942576172455
+          ],
+          "joint20_pred_UNE_cm": [
+            -1.7226942767597644,
+            9.180802774248585,
+            -20.316734263277077
+          ],
+          "train16_pred_UNE_cm": [
+            -0.433787677730423,
+            8.444202336053056,
+            -23.82413931231319
+          ]
+        },
+        {
+          "name": "QHAG",
+          "latlon": [
+            35.11,
+            98.87
+          ],
+          "heldout": false,
+          "observed_UNE_cm": [
+            0.2,
+            0.8,
+            -6.5
+          ],
+          "weights_UNE": [
+            0.35355339059327373,
+            0.7071067811865475,
+            0.7071067811865475
+          ],
+          "control_pred_UNE_cm": [
+            0.5630187332632446,
+            -5.3409686773976,
+            -7.561224670028678
+          ],
+          "joint20_pred_UNE_cm": [
+            0.44379998318643904,
+            -0.707623714828098,
+            -6.66300154951954
+          ],
+          "train16_pred_UNE_cm": [
+            0.9086787958434402,
+            -1.526691705861793,
+            -6.523095830474499
+          ]
+        },
+        {
+          "name": "QHAJ",
+          "latlon": [
+            34.62,
+            99.13
+          ],
+          "heldout": true,
+          "observed_UNE_cm": [
+            0.5,
+            -31.7,
+            -49.3
+          ],
+          "weights_UNE": [
+            0.5,
+            1.0,
+            1.0
+          ],
+          "control_pred_UNE_cm": [
+            -1.2666345933792735,
+            -7.464349699129366,
+            -16.19232910482862
+          ],
+          "joint20_pred_UNE_cm": [
+            -0.4550739939100138,
+            -26.764896425760657,
+            -49.06622636707653
+          ],
+          "train16_pred_UNE_cm": [
+            -1.8308456246707074,
+            -13.020879901896263,
+            -25.590531429061553
+          ]
+        },
+        {
+          "name": "QHBM",
+          "latlon": [
+            32.93,
+            100.74
+          ],
+          "heldout": false,
+          "observed_UNE_cm": [
+            -0.8,
+            -1.0999999999999999,
+            0.6
+          ],
+          "weights_UNE": [
+            0.5,
+            1.0,
+            1.0
+          ],
+          "control_pred_UNE_cm": [
+            -0.16702404570202736,
+            -0.5011766268657862,
+            0.38033813676363787
+          ],
+          "joint20_pred_UNE_cm": [
+            -0.22091553637809222,
+            -0.6096210314372549,
+            0.4529455186280846
+          ],
+          "train16_pred_UNE_cm": [
+            -0.18668875227164114,
+            -0.5372571634464939,
+            0.4023495880925618
+          ]
+        },
+        {
+          "name": "QHDL",
+          "latlon": [
+            36.3,
+            98.1
+          ],
+          "heldout": false,
+          "observed_UNE_cm": [
+            0.2,
+            0.8,
+            -0.3
+          ],
+          "weights_UNE": [
+            0.5,
+            1.0,
+            1.0
+          ],
+          "control_pred_UNE_cm": [
+            -0.21031638064097835,
+            0.9243935074762629,
+            -0.5761720406201725
+          ],
+          "joint20_pred_UNE_cm": [
+            -0.28268516096212526,
+            1.000442758090993,
+            -0.62819707926277
+          ],
+          "train16_pred_UNE_cm": [
+            -0.2321184355840905,
+            0.9349867663680911,
+            -0.6063196975465135
+          ]
+        },
+        {
+          "name": "QHGE",
+          "latlon": [
+            36.15,
+            94.77
+          ],
+          "heldout": true,
+          "observed_UNE_cm": [
+            0.3,
+            -0.2,
+            0.0
+          ],
+          "weights_UNE": [
+            0.5,
+            1.0,
+            1.0
+          ],
+          "control_pred_UNE_cm": [
+            -0.07584717192659227,
+            0.22002570515719969,
+            -0.1759598930032963
+          ],
+          "joint20_pred_UNE_cm": [
+            -0.07409205692429227,
+            0.2029839781781732,
+            -0.1566975687747424
+          ],
+          "train16_pred_UNE_cm": [
+            -0.07510832213622504,
+            0.20982805031033283,
+            -0.16402581232836827
+          ]
+        },
+        {
+          "name": "QHMD",
+          "latlon": [
+            34.92,
+            98.21
+          ],
+          "heldout": false,
+          "observed_UNE_cm": [
+            -0.8,
+            8.7,
+            -23.799999999999997
+          ],
+          "weights_UNE": [
+            0.2886751345948129,
+            0.5773502691896258,
+            0.5773502691896258
+          ],
+          "control_pred_UNE_cm": [
+            0.9130770336831424,
+            13.084316356078524,
+            -22.749942576172455
+          ],
+          "joint20_pred_UNE_cm": [
+            -1.7226942767597644,
+            9.180802774248585,
+            -20.316734263277077
+          ],
+          "train16_pred_UNE_cm": [
+            -0.433787677730423,
+            8.444202336053056,
+            -23.82413931231319
+          ]
+        },
+        {
+          "name": "QHME",
+          "latlon": [
+            37.47,
+            101.4
+          ],
+          "heldout": false,
+          "observed_UNE_cm": [
+            0.4,
+            -0.8,
+            0.5
+          ],
+          "weights_UNE": [
+            0.5,
+            1.0,
+            1.0
+          ],
+          "control_pred_UNE_cm": [
+            0.07242420731727074,
+            -0.14989619485822506,
+            -0.20439169032248178
+          ],
+          "joint20_pred_UNE_cm": [
+            0.07795640418021405,
+            -0.14962650431010008,
+            -0.206370329612329
+          ],
+          "train16_pred_UNE_cm": [
+            0.07325857941859264,
+            -0.14396711261931683,
+            -0.19929444731965779
+          ]
+        },
+        {
+          "name": "QHMQ",
+          "latlon": [
+            34.48,
+            100.25
+          ],
+          "heldout": false,
+          "observed_UNE_cm": [
+            0.8999999999999999,
+            -1.2,
+            -1.0
+          ],
+          "weights_UNE": [
+            0.5,
+            1.0,
+            1.0
+          ],
+          "control_pred_UNE_cm": [
+            0.1462266435108453,
+            -0.5770717731260846,
+            -0.853517417378359
+          ],
+          "joint20_pred_UNE_cm": [
+            0.2560201712917598,
+            -0.8145944486780433,
+            -1.275962068598729
+          ],
+          "train16_pred_UNE_cm": [
+            0.1831592765635533,
+            -0.6669014316115853,
+            -1.0233914030063835
+          ]
+        },
+        {
+          "name": "QHMY",
+          "latlon": [
+            38.48,
+            90.8
+          ],
+          "heldout": false,
+          "observed_UNE_cm": [
+            0.8,
+            -0.5,
+            0.5
+          ],
+          "weights_UNE": [
+            0.5,
+            1.0,
+            1.0
+          ],
+          "control_pred_UNE_cm": [
+            -0.011807075392820676,
+            0.03813424767707592,
+            -0.03986905461927686
+          ],
+          "joint20_pred_UNE_cm": [
+            -0.011681264226706036,
+            0.03652341217443902,
+            -0.03829957537002727
+          ],
+          "train16_pred_UNE_cm": [
+            -0.011595400928153653,
+            0.03685217691713515,
+            -0.0383850586640296
+          ]
+        },
+        {
+          "name": "QHQI",
+          "latlon": [
+            38.09,
+            100.37
+          ],
+          "heldout": false,
+          "observed_UNE_cm": [
+            2.1,
+            -0.4,
+            -0.8999999999999999
+          ],
+          "weights_UNE": [
+            0.5,
+            1.0,
+            1.0
+          ],
+          "control_pred_UNE_cm": [
+            0.03700001864379266,
+            -0.07745888329907653,
+            -0.1305499661927109
+          ],
+          "joint20_pred_UNE_cm": [
+            0.034453835331797876,
+            -0.06396455283432759,
+            -0.12855073939293327
+          ],
+          "train16_pred_UNE_cm": [
+            0.035120375453000126,
+            -0.06673677041061561,
+            -0.12622126449516158
+          ]
+        },
+        {
+          "name": "QHTT",
+          "latlon": [
+            34.22,
+            92.44
+          ],
+          "heldout": false,
+          "observed_UNE_cm": [
+            1.0,
+            -0.3,
+            0.2
+          ],
+          "weights_UNE": [
+            0.5,
+            1.0,
+            1.0
+          ],
+          "control_pred_UNE_cm": [
+            0.023378652136915923,
+            0.05501197349392173,
+            0.07924364847586016
+          ],
+          "joint20_pred_UNE_cm": [
+            0.022617686553490276,
+            0.0523960433465556,
+            0.07301722679255454
+          ],
+          "train16_pred_UNE_cm": [
+            0.022872563256457652,
+            0.05328751980818159,
+            0.07503369940370651
+          ]
+        },
+        {
+          "name": "QSHE",
+          "latlon": [
+            33.81,
+            97.14
+          ],
+          "heldout": false,
+          "observed_UNE_cm": [
+            -6.9,
+            1.6,
+            -1.7000000000000002
+          ],
+          "weights_UNE": [
+            0.5,
+            1.0,
+            1.0
+          ],
+          "control_pred_UNE_cm": [
+            0.6090697852835995,
+            2.3380113678695995,
+            3.0592184151520225
+          ],
+          "joint20_pred_UNE_cm": [
+            0.7068603788337121,
+            1.9827108254100607,
+            2.750798218055729
+          ],
+          "train16_pred_UNE_cm": [
+            0.6678943367301821,
+            2.0793533177680446,
+            2.8442227349280613
+          ]
+        },
+        {
+          "name": "WENQ",
+          "latlon": [
+            35.41,
+            99.44
+          ],
+          "heldout": true,
+          "observed_UNE_cm": [
+            1.0,
+            -2.5,
+            -2.6
+          ],
+          "weights_UNE": [
+            0.5,
+            1.0,
+            1.0
+          ],
+          "control_pred_UNE_cm": [
+            0.5867138397415084,
+            -2.413818076104888,
+            -3.063460112125572
+          ],
+          "joint20_pred_UNE_cm": [
+            0.753411012579349,
+            -2.5503892287859,
+            -3.103869006178625
+          ],
+          "train16_pred_UNE_cm": [
+            0.6463766929784565,
+            -2.225392464118731,
+            -2.8616207124733344
+          ]
+        },
+        {
+          "name": "XNIN",
+          "latlon": [
+            36.6,
+            101.77
+          ],
+          "heldout": false,
+          "observed_UNE_cm": [
+            0.2,
+            -0.6,
+            -0.1
+          ],
+          "weights_UNE": [
+            0.5,
+            1.0,
+            1.0
+          ],
+          "control_pred_UNE_cm": [
+            0.10887452605847994,
+            -0.200709031067742,
+            -0.31268142428143214
+          ],
+          "joint20_pred_UNE_cm": [
+            0.12615796352993122,
+            -0.2177708369846633,
+            -0.33088893958204474
+          ],
+          "train16_pred_UNE_cm": [
+            0.11405123236665247,
+            -0.20194749392107986,
+            -0.3117260425585423
+          ]
+        },
+        {
+          "name": "XRID",
+          "latlon": [
+            36.05,
+            97.51
+          ],
+          "heldout": false,
+          "observed_UNE_cm": [
+            0.0,
+            1.6,
+            -0.8
+          ],
+          "weights_UNE": [
+            0.5,
+            1.0,
+            1.0
+          ],
+          "control_pred_UNE_cm": [
+            -0.4186147923028469,
+            1.821266324724366,
+            -1.0280258607457535
+          ],
+          "joint20_pred_UNE_cm": [
+            -0.4705010081401368,
+            1.649241991099363,
+            -0.9952280793347271
+          ],
+          "train16_pred_UNE_cm": [
+            -0.44084642131175644,
+            1.6900316620712583,
+            -0.9990129438113308
+          ]
+        }
+      ]
+    }
+  },
+  "public_provenance": {
+    "gnss_source": "https://ch.whu.edu.cn/article/doi/10.13203/j.whugis20210301",
+    "coordinates_degrees_rounded": 0.01,
+    "events_time_window": "3 daily solutions before and after, ITRF2014",
+    "native_data_weights": "P 29, each 1; SH 31, each 0.5; Love 28, each 1; Rayleigh 45, each 1; wavelet-level weights are detailed below. GNSS U 0.5 and N/E 1 before cluster scaling; near-coincident station clusters multiplied by 1/sqrt(cluster size).",
+    "wavelet_level_weights": {
+      "P": "0 1 1 1 1 1 1 1",
+      "SH": "0 1 1 1 1 1 1 0",
+      "Love": "0 0 0 0 2 2 0 0",
+      "Rayleigh": "0 0 0 0 2 2 0 0"
+    },
+    "geometry_warning": "Input waveform-GF logs report minimum model depth 3.4 km while minimum available GF depth is 4.0 km. This applies to matched controls and joint trials; depth sensitivity was not rerun.",
+    "extent_sensitivity": "NP1 and NP2 use 27 by 9 cells of 4.439829 by 3.3 km; no fault-extent rerun was performed.",
+    "data_weights_warning": "Initial nonzero static coefficient is used by inversion. The saved final summary resets the coefficient to zero and is not the optimized joint objective. Waveform metrics are recomputed, unweighted pooled NRMSE; GNSS metrics use component relative weights."
+  },
+  "coordinate_sensitivity": {
+    "status": "completed_fixed_model_forward_only",
+    "description": "Four coherent +/-0.005 degree coordinate corner perturbations; no source-model rerun, not a full location or geometry uncertainty bound.",
+    "original_RMS_cm": 1.6450615298289217,
+    "variants": [
+      {
+        "dlat_deg": -0.005,
+        "dlon_deg": -0.005,
+        "pooled_weighted_RMS_cm": 1.5723209705889423,
+        "max_absolute_component_change_cm": 1.5134309367776737,
+        "median_station_vector_change_cm": 0.026139745833706433,
+        "station_with_max_abs_change": "QHAJ"
+      },
+      {
+        "dlat_deg": -0.005,
+        "dlon_deg": 0.005,
+        "pooled_weighted_RMS_cm": 1.7099804936426013,
+        "max_absolute_component_change_cm": 1.126867867063332,
+        "median_station_vector_change_cm": 0.024293686179611564,
+        "station_with_max_abs_change": "QHAJ"
+      },
+      {
+        "dlat_deg": 0.005,
+        "dlon_deg": -0.005,
+        "pooled_weighted_RMS_cm": 1.6287036965147832,
+        "max_absolute_component_change_cm": 1.1117243684521405,
+        "median_station_vector_change_cm": 0.02451114007534131,
+        "station_with_max_abs_change": "QHAJ"
+      },
+      {
+        "dlat_deg": 0.005,
+        "dlon_deg": 0.005,
+        "pooled_weighted_RMS_cm": 1.7565409950059228,
+        "max_absolute_component_change_cm": 1.47739721749695,
+        "median_station_vector_change_cm": 0.02611292019008159,
+        "station_with_max_abs_change": "QHAJ"
+      }
+    ],
+    "gf_executable_sha256": "1fef35493360927c244caf25bfbb0e193d73aa5bd59f29a6880f0c3495ba1811",
+    "seconds": 14.133718013763428
+  },
+  "highrate_window_comparison": {
+    "description": "Eight common sites, 1 Hz processing with pre/post offset around origin from table 1; fixed models fitted using daily 3-day means table 2; not a blind independent instrument test. QHAH omitted for source coordinate conflict.",
+    "source": "https://ch.whu.edu.cn/article/doi/10.13203/j.whugis20210301",
+    "units": "cm",
+    "planes": {
+      "NP1": {
+        "control": {
+          "RMS_vs_highrate_cm": 11.69652826339193,
+          "RMS_vs_lowrate_same_sites_cm": 11.330472612489338
+        },
+        "train16": {
+          "RMS_vs_highrate_cm": 10.224677321416499,
+          "RMS_vs_lowrate_same_sites_cm": 9.77845734875524
+        },
+        "joint20": {
+          "RMS_vs_highrate_cm": 4.302432230728874,
+          "RMS_vs_lowrate_same_sites_cm": 2.0806285461709484
+        }
+      },
+      "NP2": {
+        "control": {
+          "RMS_vs_highrate_cm": 25.757382384119254,
+          "RMS_vs_lowrate_same_sites_cm": 25.187565340655404
+        },
+        "train16": {
+          "RMS_vs_highrate_cm": 22.10116642680628,
+          "RMS_vs_lowrate_same_sites_cm": 22.1962259541595
+        },
+        "joint20": {
+          "RMS_vs_highrate_cm": 16.453998626317887,
+          "RMS_vs_lowrate_same_sites_cm": 16.307218617960874
+        }
+      }
+    },
+    "site_differences_UNE_cm": {
+      "HSHX": [
+        -2.3,
+        -0.19999999999999996,
+        0.5999999999999988
+      ],
+      "JDUO": [
+        -2.5,
+        0.0,
+        -2.3000000000000007
+      ],
+      "KANQ": [
+        1.5999999999999996,
+        0.6000000000000014,
+        0.7999999999999989
+      ],
+      "MADU": [
+        14.4,
+        -8.299999999999999,
+        -8.5
+      ],
+      "QHAE": [
+        2.7,
+        -0.4999999999999982,
+        -0.1999999999999993
+      ],
+      "QHAG": [
+        1.0,
+        0.0,
+        -0.10000000000000053
+      ],
+      "QHAJ": [
+        4.1,
+        0.1999999999999993,
+        1.7999999999999972
+      ],
+      "QHMD": [
+        4.8,
+        -0.7999999999999989,
+        0.09999999999999787
+      ]
+    }
+  }
+}

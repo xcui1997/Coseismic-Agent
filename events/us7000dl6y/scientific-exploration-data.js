@@ -136,28 +136,28 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "破裂起始"
       },
       "title": {
-        "en": "Did the main slip start several seconds after a small onset, and can teleseismic P waves show it?",
-        "zh": "主滑动是否在小的初始破裂数秒后才开始？远震 P 波能否看到？"
+        "en": "Can teleseismic data resolve a weak rupture onset?",
+        "zh": "远震资料能否分辨较弱的破裂起始？"
       },
       "background": {
         "en": "Repeating earthquakes mark small patches that fail again and again among creeping parts of this plate boundary [[uchida2006]]. A large rupture that starts on such a patch could begin weakly.",
         "zh": "重复地震标志着该板块界面蠕滑区中反复破裂的小块体 [[uchida2006]]。从这种小块体开始的大破裂，起始可能很弱。"
       },
       "finding": {
-        "en": "The selected FF model has Tmain 13.1 s and t95 12.6 s. We aligned the records on P but did not test whether a weak onset was missed, so the first seconds of our moment rate are not a check on the published cascade.",
-        "zh": "选定 FF 模型的 Tmain 为 13.1 秒、t95 为 12.6 秒。记录按 P 波对齐，但未检验是否漏掉弱初动，因此矩率的最初几秒不能用来检验已发表的级联破裂。"
+        "en": "The selected FF model has Tmain 13.1 s and t95 12.6 s; sensitivity to early P-wave picking has not been tested.",
+        "zh": "所选 FF 模型的 Tmain 为 13.1 秒、t95 为 12.6 秒；尚未检验其对早期 P 波拾取的敏感性。"
       },
       "approach": {
-        "en": "Re-pick P on the quietest broadband stations and repeat the inversion with the origin shifted by up to 6 s.",
-        "zh": "在噪声最低的宽频带台站重新拾取 P 波，并将发震时刻移动最多 6 秒后重做反演。"
+        "en": "Re-pick clear broadband P arrivals, test timing uncertainty and compare synthetic recovery of alternative source onsets.",
+        "zh": "重新拾取清晰宽频带 P 波到时，检验时间不确定性并比较不同破裂起始的合成恢复。"
       },
       "hypotheses": {
-        "en": "H1: a small onset is followed by the main slip after 3–6 s. H2: the main slip starts at once and the late pulse is a later part of the same patch.",
-        "zh": "H1：小的初动之后 3–6 秒主滑动开始。H2：主滑动立即开始，较晚的脉冲只是同一块体的后续部分。"
+        "en": "H1: a weak initial rupture grows into the main slip. H2: the apparent early growth is dominated by picking, propagation or source-time resolution.",
+        "zh": "H1：较弱的初始破裂逐步增长至主滑动。H2：表观早期增长主要受拾取、传播或源时间分辨率影响。"
       },
       "test": {
-        "en": "H1 predicts a weak first arrival with the same delay to the main pulse at all azimuths; H2 predicts no such delay. Not yet run.",
-        "zh": "H1 预测各方位都有弱初至，且到主脉冲的延迟相同；H2 预测没有这种延迟。尚未进行。"
+        "en": "Compare alternative onset histories across station azimuths and synthetic recovery tests using consistent timing. Tests are planned.",
+        "zh": "统一时间基准，在不同台站方位与合成恢复检验中比较候选起始过程。检验计划中。"
       },
       "preSources": [
         "uchida2006"
@@ -214,12 +214,12 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "在缓倾节面上重做滑动模型，再比较 P 波与深度震相；二者对向上倾破裂的响应相反。"
       },
       "hypotheses": {
-        "en": "H1: up-dip, eastward rupture on the interface. H2: a compact source with no clear direction.",
-        "zh": "H1：沿界面向上倾（向东）破裂。H2：紧凑震源，无明显方向。"
+        "en": "H1: rupture propagates along the plate interface. H2: the available observations cannot resolve the direction.",
+        "zh": "H1：破裂沿板块界面传播。H2：现有观测无法分辨传播方向。"
       },
       "test": {
-        "en": "H1 predicts slip east of the hypocentre and a P pulse that is longer than pP; H2 predicts equal pulses. Not yet run.",
-        "zh": "H1 预测滑动位于震源以东，且 P 脉冲长于 pP；H2 预测两者脉冲等长。尚未进行。"
+        "en": "Forward-model alternative propagation directions and compare P and depth-phase fits with matched station coverage. Tests are planned.",
+        "zh": "正演不同传播方向，并在相同台站覆盖下比较 P 波与深度震相拟合。检验计划中。"
       },
       "preSources": [
         "wu2008"

@@ -240,28 +240,28 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "未知走滑断层"
       },
       "title": {
-        "en": "Can teleseismic data identify a previously unmapped, segmented fault?",
-        "zh": "远震数据能否识别此前未知的分段断层？"
+        "en": "Can available observations distinguish the fault geometry?",
+        "zh": "现有观测能否区分断层几何？"
       },
       "background": {
         "en": "The known hazard north of Flores was the back-arc thrust [[yang2020]]. Strike-slip earthquakes were known farther east in the Banda back-arc basin [[mccaffrey1988]].",
         "zh": "弗洛勒斯以北已知的危险源是弧后逆冲带 [[yang2020]]。更东的班达弧后盆地已知有走滑地震 [[mccaffrey1988]]。"
       },
       "finding": {
-        "en": "Our model does not identify the fault. The plane kept strikes 17° and dips 89°; the published right-lateral fault strikes 288° and corresponds to our other plane. The three-seed test gives only 1.1 % difference and counts as not resolved. There is no back-projection for this event.",
-        "zh": "我们的模型未能识别断层。保留的节面走向 17°、倾角 89°；发表的右旋断层走向 288°，对应我们的另一节面。三种子检验仅差 1.1%，视为未分辨。本事件无反投影。"
+        "en": "The selected A-plane FF strikes 17° and dips 89°; the three-seed comparison of the two nodal planes is unresolved. No BP array reached the station threshold.",
+        "zh": "所选 A 节面 FF 走向 17°、倾角 89°；两个节面的三种子比较未分辨。没有 BP 台阵达到台站数量门槛。"
       },
       "approach": {
-        "en": "Build a three-segment fault from our own relocated aftershocks and compare it with both single planes, using the same seeds.",
-        "zh": "用我们自己重定位的余震建立三段断层，并以相同种子与两个单一断面比较。"
+        "en": "Compare both planes with repeat-seed waveform fits and predicted surface offsets; consider alternative fault geometry when observations support it.",
+        "zh": "比较两个节面的重复种子波形拟合与预测地表位移；观测支持时再考虑其他断层几何。"
       },
       "hypotheses": {
-        "en": "H1: a segmented fault striking about 288° broke. H2: one straight plane striking 288° is enough. H3: teleseismic data cannot separate these from the plane striking 17°.",
-        "zh": "H1：走向约 288° 的分段断层破裂。H2：走向 288° 的单一平直断面即可。H3：远震数据无法将它们与走向 17° 的断面区分。"
+        "en": "H1: one geometry explains both waveform and surface observations. H2: the available observations do not distinguish the candidates. H3: the data support more complex geometry.",
+        "zh": "H1：一种几何同时解释波形与地表观测。H2：现有观测不能区分候选几何。H3：数据支持更复杂的几何。"
       },
       "test": {
-        "en": "H1 predicts lower misfit for the segmented model, mostly at stations near the nodal directions; H2 no gain from bending; H3 gains below the seed noise for every geometry. Not yet run.",
-        "zh": "H1 预测分段模型误差更低，且主要改善节线方向附近的台站；H2 预测弯折无改善；H3 预测所有几何的改善都低于种子噪声。尚未进行。"
+        "en": "Compare matched observations, repeat-seed variability and synthetic recovery before selecting added complexity. Tests are planned.",
+        "zh": "比较相同观测、重复种子变化及合成恢复，再判断是否增加复杂度。检验计划中。"
       },
       "preSources": [
         "yang2020",
@@ -281,8 +281,8 @@ window.SCIENTIFIC_EXPLORATION = {
             "zh": "重定位余震显示至少三段；主震在走向 288° 的断面上右旋滑动。"
           },
           "learning": {
-            "en": "Aftershock geometry gives the independent evidence for the fault plane that our waveforms lack.",
-            "zh": "余震几何提供了我们波形所缺少的断层面独立证据。"
+            "en": "The proposed aftershock geometry offers a comparison for the fault-plane alternatives.",
+            "zh": "所提出的余震几何可用于比较断层面备选方案。"
           }
         },
         {
@@ -305,8 +305,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "矩释放过程"
       },
       "title": {
-        "en": "Does the moment release have separate pulses, one for each segment?",
-        "zh": "矩释放是否有分离的脉冲，分别对应各段？"
+        "en": "Can the data resolve multiple episodes of moment release?",
+        "zh": "数据能否分辨多阶段地震矩释放？"
       },
       "background": {
         "en": "Shortening in this back-arc is shared between thrust and strike-slip faults [[mccaffrey1988]], so a rupture that jumps between faults is plausible.",
@@ -317,16 +317,16 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "我们的矩率在约 10 秒处有强的首个脉冲，其后释放较弱且不均匀；选定模型的 Tmain 为 44.8 秒、t95 为 41.0 秒。未比较一、二、三个脉冲的拟合，因此不计脉冲数。"
       },
       "approach": {
-        "en": "Invert body waves with one, two and three sources and choose the number by cross-validation between stations.",
-        "zh": "用一、二、三个点源反演体波，并以台站间交叉验证选择数目。"
+        "en": "Compare simple and multi-episode source histories using matched waveform data and station cross-validation; add spatial complexity only if observations support it.",
+        "zh": "使用相同波形与台站交叉验证比较简单及多阶段源时间过程；仅在观测支持时增加空间复杂度。"
       },
       "hypotheses": {
         "en": "H1: one long rupture. H2: two or three separate pulses at different places. H3: apparent pulses come from water-layer and depth phases.",
         "zh": "H1：单次长破裂。H2：位于不同位置的两个或三个独立脉冲。H3：表观脉冲来自水层与深度震相。"
       },
       "test": {
-        "en": "H2 predicts pulse delays that change with azimuth; H3 delays that change with distance but not azimuth; H1 no gain from extra sources. Not yet run.",
-        "zh": "H2 预测脉冲时差随方位变化；H3 预测时差随震中距而非方位变化；H1 预测增加点源无改善。尚未进行。"
+        "en": "Compare phase-aware synthetic recovery and held-out waveform fits for the alternative source histories. Tests are planned.",
+        "zh": "在考虑震相的合成恢复和留出波形拟合中比较不同源时间过程。检验计划中。"
       },
       "preSources": [
         "mccaffrey1988"
