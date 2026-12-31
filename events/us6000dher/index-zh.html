@@ -5,12 +5,12 @@
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <meta content="us6000dher 的远场震源报告。" name="description"/>
 <title>2021 年 M7.1 73 km ENE of Namie, Japan | 地震破裂分析</title>
-<link href="../../assets/style.css?v=fe72b45fef" rel="stylesheet"/>
+<link href="../../assets/style.css?v=ab06f49eac" rel="stylesheet"/>
 <script>document.documentElement.classList.add("js");</script>
-<script defer="" src="../../assets/tabs.js?v=fe72b45fef"></script>
-<link href="../../assets/scientific-exploration.css?v=fe72b45fef" rel="stylesheet"/><script defer="" src="scientific-exploration-data.js?v=fe72b45fef"></script><script defer="" src="../../assets/scientific-exploration.js?v=fe72b45fef"></script></head>
+<script defer="" src="../../assets/tabs.js?v=ab06f49eac"></script>
+<link href="../../assets/scientific-exploration.css?v=ab06f49eac" rel="stylesheet"/><script defer="" src="scientific-exploration-data.js?v=ab06f49eac"></script><script defer="" src="../../assets/scientific-exploration.js?v=ab06f49eac"></script></head>
 <body>
-<header class="site-header"><div class="wrap header-inner"><a class="brand" href="../../index-zh.html?v=fe72b45fef">EARTHQUAKE <span>RESEARCH</span></a><div class="header-actions"><span class="header-note">事件报告 · 研究结果</span><nav aria-label="选择语言" class="language-switch"><a aria-current="page" href="index-zh.html?v=fe72b45fef" lang="zh-CN">中文</a><a href="index.html?v=fe72b45fef" lang="en">English</a></nav></div></div></header>
+<header class="site-header"><div class="wrap header-inner"><a class="brand" href="../../index-zh.html?v=ab06f49eac">EARTHQUAKE <span>RESEARCH</span></a><div class="header-actions"><span class="header-note">事件报告 · 研究结果</span><nav aria-label="选择语言" class="language-switch"><a aria-current="page" href="index-zh.html?v=ab06f49eac" lang="zh-CN">中文</a><a href="index.html?v=ab06f49eac" lang="en">English</a></nav></div></div></header>
 <main id="top">
 <section class="hero wrap">
 <div class="eyebrow">EVENT REPORT <span> / </span> US6000DHER</div>
@@ -38,7 +38,7 @@
 <div class="section-head"><p class="kicker">OVERVIEW</p><h2>事件概览</h2></div>
 <div class="section-body">
 <p class="lead">自有 W-phase M<sub>w</sub> 7.13（41/47/118 · 183/50/63）。B1：最大滑动 0.8–1.2 m，持续时间约 16 秒（16–20 秒）；断层面未分辨。未使用任何参考机制或模型作为输入（D-04）。</p>
-<div class="status-note"><strong>当前进展</strong><span>A、B1、B2 与科学问题已完成。C 尚未运行。</span></div>
+<div class="status-note"><strong>当前进展</strong><span>已展示 A、B1、B2 及两节面的配对 GNSS 联合试验。</span></div>
 </div>
 </section>
 <div aria-labelledby="tab-automatic" id="panel-automatic" role="tabpanel" tabindex="0">
@@ -100,7 +100,7 @@
 <section class="section stage-section" id="nearfield">
 <div class="section-head"><div class="stage-marker small">C</div><p class="kicker">JOINT INVERSION</p><h2>近场联合反演</h2></div>
 <div class="section-body">
-<div class="empty-state"><span aria-hidden="true" class="empty-mark">—</span><div><h3>尚未生成</h3><p>本事件尚未进行近场联合反演。</p></div></div>
+<p class="slot-summary">NP1 的 15 站训练水平 RMS 为 3.40 → 2.82 mm；NP2 为 2.72 → 1.23 mm。另展示 4 站预定留出。</p><figure><img alt="两节面滑动与 GNSS 对照" loading="lazy" src="figures/fukushima2021_slip_gnss.png"/><figcaption>同节面远场对照与 15 站联合模型，统一滑动色标；黑色为观测、蓝色为预测；彩色圆点为四个阵列超过噪声门的网格峰拟合（时间步长 1 秒），展示范围截取至 30 秒（发表高频持续时间）与图中最大模型 t95 的较大值。多数窗口晚于预测 pP，且 BP/FF 时钟未标定。红三角为 C11 预定留出站（C15 全部使用）。七日日解窗口包含后续 M5.2。</figcaption></figure><figure><img alt="逐站水平位移拟合" loading="lazy" src="figures/fukushima2021_station_components.png"/><figcaption>相对 J154 的东西、南北位移。红字为按地理分布预定的 C11 留出站，C15 使用全部 15 站。</figcaption></figure><figure><img alt="代表性波形拟合" loading="lazy" src="figures/fukushima2021_waveforms.png"/><figcaption>每节面和每类分别展示单道 NRMSE 改变量最接近中位数的训练波形。</figcaption></figure><div class="metrics"><div><span>NP1 · 训练 RMS</span><b>3.40 → 2.82 mm</b></div><div><span>NP2 · 训练 RMS</span><b>2.72 → 1.23 mm</b></div><div><span>NP1 · 4 站留出</span><b>3.57 → 3.12 mm</b></div><div><span>NP2 · 4 站留出</span><b>2.69 → 1.30 mm</b></div></div><p class="figure-links"><a href="data/fukushima2021-joint-models.zip">模型产品</a> · <a href="data/fukushima2021-joint-metrics.json">指标与数据来源</a> · <a href="https://doi.org/10.1186/s40623-023-01838-z">Kobayashi 等 2023</a> · <a href="https://doi.org/10.1093/gji/ggab208">Kiser 等 2021</a></p><details class="aux"><summary>辅助图与说明</summary><div class="details-body"><p>15 个 GSI 站的 NGL IGS20 日坐标：2021 年 2 月 14–20 日减 2 月 6–12 日，相对 J154（GSI 950154），仅反演水平分量。共同参考引入相关误差；4 个地理留出站在本次读取 2021 位移前确定，外部先前查阅情况未知。震后时间窗包含 2 月 14 日 M5.2，可能包含后续形变。</p></div></details><details><summary>矩释放与持续时间</summary><div class="details-body"><p>NP1 的 ctrl → C15 t95 为 16 → 41 秒，30 秒之后释放的矩比例由 0.74% 增至 11.90%；NP2 为 16 → 21 秒，Kiser 的高频持续时间约 30 秒。这些时间指标定义不同；静态 GNSS 不直接测量晚期矩的时间。</p></div></details><details><summary>GEONET 与 NGL 处理对照</summary><div class="details-body"><p>选定七日窗下，J203 相对 J154 的 GSI F5 与 NGL IGS20 水平位移逐分量相差不超过 0.9 mm；两者处理的底层观测重叠，并非独立数据集。</p></div></details><details><summary>模型与发表研究对照</summary><div class="details-body"><p>Kobayashi 等联合强震动、远震与 GSI F5，建模东南东倾与西北西倾两条断层，前者峰滑 4.4 m。此处 NP1 为 41°/47° 东南倾单面，NP2 为 183°/50° 西倾单面。峰滑 ctrl → joint15：NP1 1.02 → 1.29 m，NP2 1.16 → 2.23 m。数据、几何和约束条件不同。</p><p>训练 NRMSE ctrl → joint15（P / SH / Rayleigh / Love）：NP1 0.64 / 0.90 / 0.42 / 0.56 → 0.68 / 0.90 / 0.37 / 0.54；NP2 0.64 / 0.87 / 0.39 / 0.56 → 0.67 / 0.85 / 0.41 / 0.58。</p></div></details>
 </div>
 </section>
 </div>
