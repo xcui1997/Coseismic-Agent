@@ -19,8 +19,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2020-05-30",
       "url": "https://doi.org/10.1093/gji/ggaa264",
       "summary": {
-        "en": "Abstract read. Ocean-bottom seismometers locate shallow very-low-frequency earthquakes; the subducted Kyushu–Palau Ridge controls where they occur and how they migrate.",
-        "zh": "已读摘要。海底地震仪定位浅部甚低频地震；俯冲的九州—帕劳海岭控制其位置与迁移。"
+        "en": "Sections 4–8: three shallow very-low-frequency earthquake episodes in 2014–2016; some clusters coincide with the imaged ridge margin, while another episode extends farther east. Depths are inferred from plate contours, not directly located.",
+        "zh": "原文第 4–8 节：2014–2016 年三期浅部甚低频地震中，部分震群与成像海岭边缘重合，另一期向东延伸更远；深度由板面等深线推定，而非直接定位。"
       }
     },
     {
@@ -32,8 +32,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2013-05",
       "url": "https://doi.org/10.1002/jgrb.50161",
       "summary": {
-        "en": "Abstract read. GPS: afterslip of the 1996 earthquakes (Mw 6.8 and 6.7) faded by about 2004; slow slip events of Mw 6.7–6.8 then began in the same area.",
-        "zh": "已读摘要。GPS：1996 年地震（Mw 6.8 与 6.7）的余滑约在 2004 年衰减；此后同一区域开始出现 Mw 6.7–6.8 的慢滑移事件。"
+        "en": "Sections 2–4: GPS from 1997–2010 resolves decay of 1996 afterslip and three quasi-periodic slow-slip events from 2005; estimated Mw 6.7–6.8 refers to those events, not the 2024 earthquake.",
+        "zh": "原文第 2–4 节：1997–2010 年 GPS 数据显示 1996 年余滑衰减，以及自 2005 年起的三次准周期慢滑移；Mw 6.7–6.8 指这些慢滑移，不是 2024 年地震。"
       }
     },
     {
@@ -45,8 +45,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2012-04",
       "url": "https://doi.org/10.1029/2012gl051476",
       "summary": {
-        "en": "Abstract read. Repeating earthquakes over 17 years: coupling varies along the trench and down dip; areas of low slip rate match the sites of larger interplate earthquakes.",
-        "zh": "已读摘要。17 年重复地震：耦合沿海沟与沿倾向变化；低滑动速率区与较大板间地震的位置对应。"
+        "en": "Sections 2–4: 170 continual-type interplate repeating-earthquake groups from 1994–2011 map regional along-strike and down-dip quasi-static slip-rate variation; these are not direct measurements of the 2024 rupture.",
+        "zh": "原文第 2–4 节：1994–2011 年 170 组持续型板间重复地震揭示区域走向及倾向准静态滑动速率变化；并非对 2024 年破裂的直接测量。"
       }
     },
     {
