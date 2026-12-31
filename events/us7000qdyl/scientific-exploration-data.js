@@ -118,8 +118,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "GPS 模拟表明，堪察加大地震在较大的破裂区内只有较小的闭锁核心 [[burgmann2005]]。因此紧凑核心与较长破裂可能同时成立。"
       },
       "finding": {
-        "en": "The selected FF has along-strike L80 of 34–41 km across seeds, Tmain 21.8 s and t95 47.4 s. Nearby earthquakes fall within the W-phase and surface-wave analysis windows and may affect the model.",
-        "zh": "所选 FF 各种子的沿走向 L80 为 34–41 km，Tmain 为 21.8 秒、t95 为 47.4 秒。附近地震落在 W 震相与面波分析窗口内，可能影响模型。"
+        "en": "The selected FF has along-strike L80 of 34–41 km across seeds, Tmain 21.8 s and t95 47.4 s. Nearby earthquakes were flagged by the catalogue screen; their effects on the W-phase and surface-wave records require testing.",
+        "zh": "所选 FF 各种子的沿走向 L80 为 34–41 km，Tmain 为 21.8 秒、t95 为 47.4 秒。目录宽筛标记了附近地震；其对 W 震相和面波记录的影响仍需检验。"
       },
       "approach": {
         "en": "Compare source-extent definitions and repeat the inversion with body waves, with and without neighbouring-event contamination tests.",

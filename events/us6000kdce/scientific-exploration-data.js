@@ -169,8 +169,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "外缘隆起正断层局限于弯曲板块顶部 [[craig2014]]。"
       },
       "finding": {
-        "en": "Our W-phase centroid is 6 km and FF moment centroid 25 km; the plane is unresolved. An M6.5 event occurred 1135 s later within some long-period windows. Its magnitude-derived moment ratio is 0.126; actual waveform bias has not been quantified.",
-        "zh": "本分析 W-phase 矩心为 6 km、FF 矩心为 25 km，节面未分辨。1135 秒后发生的 M6.5 位于部分长周期窗内；按震级估算的矩比为 0.126，实际波形偏差尚未量化。"
+        "en": "Our W-phase centroid is 6 km and FF moment centroid 25 km; the plane is unresolved. An M6.5 event occurred 1135 s later. Its magnitude-derived moment ratio is 0.126; the effect on long-period records and actual waveform bias remain to be checked.",
+        "zh": "本分析 W-phase 矩心为 6 km、FF 矩心为 25 km，节面未分辨。1135 秒后发生 M6.5 地震；按震级估算的矩比为 0.126，其对长周期记录及波形偏差的影响仍需检验。"
       },
       "approach": {
         "en": "Relocate the sequence together and use depth phases to fix the depths.",
