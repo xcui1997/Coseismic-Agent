@@ -1,0 +1,202 @@
+window.SCIENTIFIC_EXPLORATION = {
+  "cutoff": "2023-04-24 20:00:57.265 UTC",
+  "intro": {
+    "en": "Each question starts from pre-event context. Tests are proposals unless stated.",
+    "zh": "每个问题从震前背景出发。除注明外，检验均为拟议。"
+  },
+  "reviewNote": {
+    "en": "Research questions · not scored",
+    "zh": "科学问题 · 未评分"
+  },
+  "criteria": [],
+  "sources": [
+    {
+      "id": "chlieh2008",
+      "phase": "pre",
+      "title": "Heterogeneous coupling of the Sumatran megathrust constrained by geodetic and paleogeodetic measurements",
+      "authors": "M. Chlieh, J. P. Avouac, K. Sieh, D. H. Natawidjaja and J. Galetzka",
+      "journal": "Journal of Geophysical Research: Solid Earth, 113, 2007JB004981",
+      "date": "2008-05",
+      "url": "https://doi.org/10.1029/2007jb004981",
+      "summary": {
+        "en": "Abstract read. Geodetic and coral data give a patchy pattern of coupling: strong beneath the Mentawai islands, low below the Batu islands near the equator, where the locked zone is only a few tens of kilometres wide.",
+        "zh": "已读摘要。大地测量与珊瑚资料显示耦合不均匀：明打威群岛之下强，赤道附近的巴图群岛之下低，闭锁带宽仅几十公里。"
+      }
+    },
+    {
+      "id": "philibosian2014",
+      "phase": "pre",
+      "title": "Rupture and variable coupling behavior of the Mentawai segment of the Sunda megathrust during the supercycle culmination of 1797 to 1833",
+      "authors": "B. Philibosian et al.",
+      "journal": "Journal of Geophysical Research: Solid Earth, 119, 7258–7287",
+      "date": "2014-09",
+      "url": "https://doi.org/10.1002/2014jb011200",
+      "summary": {
+        "en": "Abstract read. Coral records give Mw 8.6–8.8 for 1797 and 8.8–8.9 for 1833. The 2007 earthquakes released only a fraction of the moment of the earlier sequence, and coupling changed after 1797.",
+        "zh": "已读摘要。珊瑚记录给出 1797 年 Mw 8.6–8.8、1833 年 8.8–8.9。2007 年地震只释放了此前序列矩的一部分；1797 年后耦合发生变化。"
+      }
+    },
+    {
+      "id": "husna2026",
+      "phase": "post",
+      "title": "Estimation Earthquake Source Parameters in Mentawai Island Region Using Moment Tensor",
+      "authors": "Fahmia Zuwidhatul Husna, Sungkono, Muhammad Nurul Fahmi, Eko Minarto and Saifuddin",
+      "journal": "Jurnal Fisika dan Aplikasinya, 21, 92–99",
+      "date": "2026-07-13",
+      "url": "https://doi.org/10.12962/j24604682.v21i3.10585",
+      "summary": {
+        "en": "Full text read. Mw 7.06 at 20 km, the shallow edge of the depth search; reverse faulting with planes 135/78/89 and 321/12/96. No fault plane is chosen.",
+        "zh": "已读全文。Mw 7.06，深度 20 km（位于搜索范围浅端）；逆断层，节面 135/78/89 与 321/12/96。未选定断层面。"
+      }
+    },
+    {
+      "id": "anggara2026",
+      "phase": "post",
+      "title": "Rapid magnitude estimation of the MW 7.1 2023 Mentawai earthquake using high-rate GNSS data",
+      "authors": "O. Anggara, S. M. Alif, D. D. Ramadan, P. N. Latifa, M. Al Kautsar and A. Sudrajat",
+      "journal": "Journal of Applied Geodesy",
+      "date": "2026-06-01",
+      "url": "https://doi.org/10.1515/jag-2026-0021",
+      "summary": {
+        "en": "Abstract read. Moment 6.1 × 10¹⁹ N m (Mw about 7.12) from static offsets.",
+        "zh": "已读摘要。由静态位移得到地震矩 6.1 × 10¹⁹ N m（Mw 约 7.12）。"
+      }
+    },
+    {
+      "id": "hubbard2023",
+      "phase": "post",
+      "title": "M7.1 earthquake hits Mentawai Seismic Gap offshore Sumatra",
+      "authors": "J. Hubbard and K. Bradley",
+      "journal": "Earthquake Insights (not peer reviewed)",
+      "date": "2023-04-24",
+      "url": "https://doi.org/10.62481/93102d32",
+      "summary": {
+        "en": "Title only. The title places the event in the Mentawai seismic gap; no parameter was read.",
+        "zh": "仅见题名。题名将事件置于明打威地震空区；未读到参数。"
+      }
+    },
+    {
+      "id": "usgs_us7000jvl3",
+      "phase": "post",
+      "title": "M 7.1 – 171 km SSE of Teluk Dalam, Indonesia: moment tensor and finite-fault products",
+      "authors": "U.S. Geological Survey",
+      "journal": "ComCat event products (read 2026-12-22)",
+      "date": "2023-04-24",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000jvl3",
+      "summary": {
+        "en": "Product data read: Mww 7.1, 17.5 km; finite fault peak slip 0.77 m. Comparison only.",
+        "zh": "已读产品数据：Mww 7.1, 17.5 km；有限断层最大滑动 0.77 m。仅作对照。"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "patch-edge",
+      "category": {
+        "en": "Megathrust coupling",
+        "zh": "巨型逆冲耦合"
+      },
+      "title": {
+        "en": "Did this event stop at the edge between strong and weak coupling?",
+        "zh": "这次地震是否止于强弱耦合的边界？"
+      },
+      "background": {
+        "en": "Coupling before the event was strong beneath the Mentawai islands and low near the equator [[chlieh2008]].",
+        "zh": "震前明打威群岛之下耦合强，赤道附近耦合低 [[chlieh2008]]。"
+      },
+      "finding": {
+        "en": "The rupture is compact (L80 28 km, 24–33 km between seeds) and slip is low (0.7–1.1 m). The two planes fit equally well, and no back-projection frame is usable, so we cannot say in which direction the rupture stopped.",
+        "zh": "破裂紧凑（L80 28 km，种子间 24–33 km），滑动小（0.7–1.1 m）。两个节面拟合相当，且无可用反投影帧，因此无法判断破裂在哪个方向停止。"
+      },
+      "approach": {
+        "en": "Place the GNSS slip and relocated aftershocks on the published coupling map.",
+        "zh": "将 GNSS 滑动与重定位余震叠加到已发表的耦合图上。"
+      },
+      "hypotheses": {
+        "en": "H1: slip ends where coupling drops toward the equator. H2: slip lies wholly inside the strongly coupled patch. H3: slip lies mainly in the weakly coupled area.",
+        "zh": "H1：滑动止于耦合向赤道下降处。H2：滑动完全位于强耦合区内。H3：滑动主要位于弱耦合区。"
+      },
+      "test": {
+        "en": "Compare the slip-weighted coupling and the coupling gradient at the slip edge with random positions along the segment: H1 needs a steep gradient at the edge, H2 high values throughout, H3 low values. Not yet run.",
+        "zh": "比较滑动加权耦合及滑动边缘的耦合梯度与沿段随机位置：H1 要求边缘梯度大，H2 要求处处高值，H3 要求低值。尚未进行。"
+      },
+      "preSources": [
+        "chlieh2008",
+        "philibosian2014"
+      ],
+      "postSources": [
+        "anggara2026",
+        "usgs_us7000jvl3"
+      ],
+      "researchHighlights": [
+        {
+          "sourceId": "anggara2026",
+          "finding": {
+            "en": "Static GNSS offsets resolve a slip distribution with Mw about 7.12.",
+            "zh": "静态 GNSS 位移可反演滑动分布，Mw 约 7.12。"
+          },
+          "learning": {
+            "en": "GNSS on the islands could locate the slip edge, which our far-field data cannot.",
+            "zh": "岛上 GNSS 可能定位滑动边缘，而远场资料做不到。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "dip-moment",
+      "category": {
+        "en": "Moment and dip",
+        "zh": "地震矩与倾角"
+      },
+      "title": {
+        "en": "Does the dip explain our lower magnitude?",
+        "zh": "倾角能否解释本分析较低的震级？"
+      },
+      "background": {
+        "en": "The interface can only be compared with coupling models if the moment is reliable. Coupling here changes over short distances [[chlieh2008]].",
+        "zh": "只有地震矩可靠，才能与耦合模型比较。此处耦合在短距离内变化 [[chlieh2008]]。"
+      },
+      "finding": {
+        "en": "We get Mw 6.97 with a gentle plane dipping 17°. Published values are 7.06–7.12 with gentle dips of 7–12°. The mechanisms are close, so the gap is small but systematic.",
+        "zh": "本分析 Mw 为 6.97，缓倾节面倾角 17°。发表值为 7.06–7.12，缓倾角 7–12°。机制接近，差别小但方向一致。"
+      },
+      "approach": {
+        "en": "Repeat the W-phase inversion on a grid of fixed dip and depth and record the moment and misfit.",
+        "zh": "在固定倾角与深度的网格上重复 W-phase 反演，记录地震矩与误差。"
+      },
+      "hypotheses": {
+        "en": "H1: dip and moment trade off, so a gentler dip raises Mw at equal misfit. H2: depth causes the gap. H3: neither does, and the gap comes from the data or Earth model.",
+        "zh": "H1：倾角与矩相互折中，倾角更缓则在误差相同时 Mw 更高。H2：差别由深度造成。H3：两者都不是，差别来自数据或地球模型。"
+      },
+      "test": {
+        "en": "H1 predicts a misfit valley along dip, H2 along depth; H3 predicts Mw below 7.05 at every acceptable grid point. Not yet run.",
+        "zh": "H1 预测误差低谷沿倾角延伸，H2 预测沿深度延伸；H3 预测所有可接受网格点 Mw 都低于 7.05。尚未进行。"
+      },
+      "preSources": [
+        "chlieh2008"
+      ],
+      "postSources": [
+        "husna2026",
+        "anggara2026",
+        "usgs_us7000jvl3"
+      ],
+      "researchHighlights": [
+        {
+          "sourceId": "husna2026",
+          "finding": {
+            "en": "Mw 7.06 with a gentle plane dipping 12°, at the 20 km edge of its depth search.",
+            "zh": "Mw 7.06，缓倾节面倾角 12°，深度位于 20 km 搜索边缘。"
+          },
+          "learning": {
+            "en": "The regional depth is not bounded from above, so depth must be scanned together with dip.",
+            "zh": "该区域反演的深度在浅端没有约束，因此须同时扫描深度与倾角。"
+          }
+        }
+      ]
+    }
+  ],
+  "methodNote": {
+    "en": "Published results are external comparisons, not inputs to A.",
+    "zh": "发表结果是外部对照，不是 A 的输入。"
+  }
+};

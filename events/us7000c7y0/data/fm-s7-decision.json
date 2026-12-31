@@ -1,0 +1,130 @@
+{
+ "event_id": "us7000c7y0",
+ "rule": "S7 (CHG-20261211-01): class(J2)<=class(A), stab(J2)<=stab(A)+5 deg, held-out Z/R gain1>=-1 %",
+ "classes": {
+  "A": [
+   2,
+   [
+    "duration clamped"
+   ]
+  ],
+  "J2": [
+   2,
+   [
+    "duration clamped",
+    "gate tier medium"
+   ]
+  ]
+ },
+ "checks": {
+  "classA": 2,
+  "classJ2": 2,
+  "stabA": 0.6,
+  "stabJ2": 6.51,
+  "gain1": 1.73,
+  "class_ok": true,
+  "stability_ok": false,
+  "heldout_ok": true
+ },
+ "adopt_v06": false,
+ "kagan_A_J2_deg": 11.9,
+ "selected": "A",
+ "blocks": {
+  "A": {
+   "computed": true,
+   "attempts": 1,
+   "gate": "pass",
+   "gate_tier": "high",
+   "gate_reasons": [],
+   "mw": 7.004,
+   "planes": [
+    [
+     94,
+     45,
+     -90
+    ],
+    [
+     274,
+     45,
+     -90
+    ]
+   ],
+   "centroid": {
+    "time_s": 15.0,
+    "north_km": 0.0,
+    "east_km": -37.5,
+    "depth_km": 6.0,
+    "duration_s": 20.0
+   },
+   "on_boundary": [],
+   "depth_floor": false,
+   "duration_clamped": true,
+   "fit_median_cc": 0.855,
+   "fit_cc_by_component": {
+    "Z": 0.982,
+    "R": 0.729
+   },
+   "fit_cc_source": "A",
+   "fit_metric_l1": 0.475656,
+   "stability_max_kagan_deg": 0.6,
+   "stability_source": "quadrant_stability.max_kagan_to_full_deg",
+   "search_depth_range_km": [
+    4.0,
+    56.0
+   ],
+   "shallow_indeterminate": false,
+   "shallow_indeterminate_reasons": [],
+   "shallow_family_kagan_spread_deg": 0.0,
+   "mrtp_damping": 0.4
+  },
+  "J2": {
+   "computed": true,
+   "attempts": 1,
+   "gate": "pass",
+   "gate_tier": "medium",
+   "gate_reasons": [],
+   "mw": 6.982,
+   "planes": [
+    [
+     105,
+     52,
+     -78
+    ],
+    [
+     266,
+     39,
+     -105
+    ]
+   ],
+   "centroid": {
+    "time_s": 7.5,
+    "north_km": 25.0,
+    "east_km": -37.5,
+    "depth_km": 12.0,
+    "duration_s": 20.0
+   },
+   "on_boundary": [
+    "depth"
+   ],
+   "depth_floor": true,
+   "duration_clamped": true,
+   "fit_median_cc": 0.775,
+   "fit_cc_by_component": {
+    "Z": 0.932,
+    "R": 0.618
+   },
+   "fit_cc_source": "J2",
+   "fit_metric_l1": 0.679349,
+   "stability_max_kagan_deg": 6.51,
+   "stability_source": "quadrant_stability.max_kagan_to_full_deg",
+   "search_depth_range_km": [
+    12.0,
+    56.0
+   ],
+   "shallow_indeterminate": false,
+   "shallow_indeterminate_reasons": [],
+   "shallow_family_kagan_spread_deg": 15.3,
+   "mrtp_damping": 0.1
+  }
+ }
+}

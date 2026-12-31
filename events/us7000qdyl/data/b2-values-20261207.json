@@ -1,0 +1,219 @@
+{
+ "schema": "b2_values.v1",
+ "event_id": "us7000qdyl",
+ "generated": "2026-12-30",
+ "no_new_inversion": true,
+ "rules": "agree: gap between the ranges <= 0.1 Mw, 20 % (slip, extent, duration), 10 km, 20 deg between fault planes; partial: <= twice that; differ: beyond",
+ "source_files": [
+  "b1-final-20261230.json",
+  "fm-selected.json",
+  "lit.json (blit.v1)"
+ ],
+ "rows": [
+  {
+   "key": "Mw",
+   "min_span": 0.3,
+   "quantity": "Mw",
+   "unit": "",
+   "ours": {
+    "value": 7.406,
+    "lo": 7.402,
+    "hi": 7.406,
+    "source": "FM; bar incl. FF"
+   },
+   "published": [
+    {
+     "cite": "filippova2026",
+     "value": 7.3,
+     "lo": 7.3,
+     "hi": 7.3,
+     "product": false,
+     "gap": 0.102,
+     "compare": "partial",
+     "label": "Filippova 2026"
+    },
+    {
+     "cite": "usgs",
+     "kind": "Mww",
+     "value": 7.36,
+     "lo": 7.36,
+     "hi": 7.36,
+     "product": true,
+     "gap": 0.042,
+     "compare": "agree",
+     "label": "USGS product"
+    }
+   ],
+   "compare": "partial",
+   "fm_depth_floor": null
+  },
+  {
+   "key": "plane",
+   "min_span": null,
+   "quantity": "Fault plane (strike/dip)",
+   "unit": "",
+   "ours": {
+    "value": null
+   },
+   "published": [
+    {
+     "cite": "filippova2026",
+     "strike": 208,
+     "dip": 22,
+     "product": false,
+     "misfit_deg": 5,
+     "matches": "NP2",
+     "angles_deg": [
+      86,
+      5
+     ],
+     "compare": "partial",
+     "label": "Filippova 2026"
+    },
+    {
+     "cite": "usgs",
+     "kind": "Mww",
+     "nps": [
+      [
+       43.59,
+       66.1,
+       92.61
+      ],
+      [
+       217.16,
+       24.03,
+       84.12
+      ]
+     ],
+     "product": true,
+     "misfit_deg": 1,
+     "compare": "agree",
+     "label": "USGS product"
+    }
+   ],
+   "compare": "partial",
+   "fm_depth_floor": null
+  },
+  {
+   "key": "depth",
+   "min_span": null,
+   "quantity": "Moment-centroid or main-slip depth",
+   "unit": "km",
+   "ours": {
+    "value": 33.9,
+    "lo": 30.0,
+    "hi": 33.9,
+    "source": "B1 final FF; bar incl. FM"
+   },
+   "published": [
+    {
+     "cite": "filippova2026",
+     "value": 26,
+     "lo": 26,
+     "hi": 26,
+     "product": false,
+     "compare": "agree",
+     "by_model": {
+      "FF": "agree",
+      "FM": "agree"
+     },
+     "label": "Filippova 2026"
+    },
+    {
+     "cite": "usgs",
+     "kind": "Mww",
+     "value": 23.5,
+     "lo": 23.5,
+     "hi": 23.5,
+     "product": true,
+     "compare": "agree",
+     "by_model": {
+      "FF": "agree",
+      "FM": "agree"
+     },
+     "label": "USGS product"
+    }
+   ],
+   "compare": "agree",
+   "fm_depth_floor": false
+  },
+  {
+   "key": "peak_slip",
+   "min_span": null,
+   "quantity": "Peak slip",
+   "unit": "m",
+   "ours": {
+    "value": 2.01,
+    "lo": 1.4,
+    "hi": 2.46,
+    "source": "B1 final; bar = test range"
+   },
+   "published": [
+    {
+     "cite": "usgs",
+     "value": 2.77,
+     "lo": 2.77,
+     "hi": 2.77,
+     "product": true,
+     "gap": 0.31,
+     "compare": "agree",
+     "label": "USGS product"
+    }
+   ],
+   "compare": "agree",
+   "fm_depth_floor": null
+  },
+  {
+   "key": "length",
+   "min_span": null,
+   "quantity": "Along-strike extent (ours: L80)",
+   "unit": "km",
+   "ours": {
+    "value": 41,
+    "lo": 34,
+    "hi": 41,
+    "source": "B1 final, L80"
+   },
+   "published": [
+    {
+     "cite": "filippova2026",
+     "value": 135,
+     "lo": 135,
+     "hi": 135,
+     "product": false,
+     "gap": 94,
+     "compare": "differ",
+     "label": "Filippova 2026"
+    }
+   ],
+   "compare": "differ",
+   "fm_depth_floor": null
+  },
+  {
+   "key": "duration",
+   "min_span": null,
+   "quantity": "Duration",
+   "unit": "s",
+   "ours": {
+    "value": 21.8,
+    "lo": 21.8,
+    "hi": 47.4,
+    "source": "B1 joint"
+   },
+   "published": [
+    {
+     "cite": "filippova2026",
+     "value": 25,
+     "lo": 25,
+     "hi": 25,
+     "product": false,
+     "gap": 0.0,
+     "compare": "agree",
+     "label": "Filippova 2026"
+    }
+   ],
+   "compare": "agree",
+   "fm_depth_floor": null
+  }
+ ]
+}

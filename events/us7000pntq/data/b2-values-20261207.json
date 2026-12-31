@@ -1,0 +1,130 @@
+{
+ "schema": "b2_values.v1",
+ "event_id": "us7000pntq",
+ "generated": "2026-12-30",
+ "no_new_inversion": true,
+ "rules": "agree: gap between the ranges <= 0.1 Mw, 20 % (slip, extent, duration), 10 km, 20 deg between fault planes; partial: <= twice that; differ: beyond",
+ "source_files": [
+  "b1-final-20261230.json",
+  "fm-selected.json",
+  "lit.json (blit.v1)"
+ ],
+ "rows": [
+  {
+   "key": "Mw",
+   "min_span": 0.3,
+   "quantity": "Mw",
+   "unit": "",
+   "ours": {
+    "value": 7.072,
+    "lo": 7.068,
+    "hi": 7.072,
+    "source": "FM; bar incl. FF"
+   },
+   "published": [
+    {
+     "cite": "usgs",
+     "kind": "Mww",
+     "value": 7.01,
+     "lo": 7.01,
+     "hi": 7.01,
+     "product": true,
+     "gap": 0.058,
+     "compare": "agree",
+     "label": "USGS product"
+    }
+   ],
+   "compare": "agree",
+   "fm_depth_floor": null
+  },
+  {
+   "key": "plane",
+   "min_span": null,
+   "quantity": "Fault plane (strike/dip)",
+   "unit": "",
+   "ours": {
+    "value": null
+   },
+   "published": [
+    {
+     "cite": "usgs",
+     "kind": "Mww",
+     "nps": [
+      [
+       135.21,
+       33.22,
+       56.22
+      ],
+      [
+       353.85,
+       62.91,
+       110.0
+      ]
+     ],
+     "product": true,
+     "misfit_deg": 36,
+     "compare": "partial",
+     "label": "USGS product"
+    }
+   ],
+   "compare": "partial",
+   "fm_depth_floor": null
+  },
+  {
+   "key": "depth",
+   "min_span": null,
+   "quantity": "Moment-centroid or main-slip depth",
+   "unit": "km",
+   "ours": {
+    "value": 34.5,
+    "lo": 31.5,
+    "hi": 38.0,
+    "source": "B1 final FF; bar incl. FM"
+   },
+   "published": [
+    {
+     "cite": "usgs",
+     "kind": "Mww",
+     "value": 23.5,
+     "lo": 23.5,
+     "hi": 23.5,
+     "product": true,
+     "compare": "partial",
+     "by_model": {
+      "FF": "agree",
+      "FM": "partial"
+     },
+     "label": "USGS product"
+    }
+   ],
+   "compare": "partial",
+   "fm_depth_floor": false
+  },
+  {
+   "key": "peak_slip",
+   "min_span": null,
+   "quantity": "Peak slip",
+   "unit": "m",
+   "ours": {
+    "value": 0.59,
+    "lo": 0.48,
+    "hi": 1.08,
+    "source": "B1 final; bar = test range"
+   },
+   "published": [
+    {
+     "cite": "usgs",
+     "value": 0.78,
+     "lo": 0.78,
+     "hi": 0.78,
+     "product": true,
+     "gap": 0.0,
+     "compare": "agree",
+     "label": "USGS product"
+    }
+   ],
+   "compare": "agree",
+   "fm_depth_floor": null
+  }
+ ]
+}

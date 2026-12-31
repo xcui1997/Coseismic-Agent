@@ -1,0 +1,212 @@
+window.SCIENTIFIC_EXPLORATION = {
+  "cutoff": "2021-08-22 21:33:18.983 UTC",
+  "intro": {
+    "en": "Each question starts from pre-event context. Tests are proposals unless stated.",
+    "zh": "每个问题从震前背景出发。除注明外，检验均为拟议。"
+  },
+  "reviewNote": {
+    "en": "Research questions · not scored",
+    "zh": "科学问题 · 未评分"
+  },
+  "criteria": [],
+  "sources": [
+    {
+      "id": "frankel1979",
+      "phase": "pre",
+      "title": "Moderate and large earthquakes in the South Sandwich Arc: Indicators of tectonic variation along a subduction zone",
+      "authors": "A. Frankel and W. McCann",
+      "journal": "Journal of Geophysical Research: Solid Earth, 84, 5571–5577",
+      "date": "1979-09-10",
+      "url": "https://doi.org/10.1029/jb084ib10p05571",
+      "summary": {
+        "en": "Abstract read. Relocated 1929–1963 earthquakes vary along the arc. In the south, where buoyant lithosphere subducts, moderate and large events occur on the thrust zone and seaward of the trench.",
+        "zh": "已读摘要。1929–1963 年地震重定位显示活动性沿岛弧变化；南段俯冲浮力较大的岩石圈，中强震与大震发生在逆冲带和海沟外侧。"
+      }
+    },
+    {
+      "id": "okal2009",
+      "phase": "pre",
+      "title": "THE SOUTH SANDWICH ISLANDS EARTHQUAKE OF 27 JUNE 1929: SEISMOLOGICAL STUDY AND INFERENCE ON TSUNAMI RISK FOR THE SOUTH ATLANTIC",
+      "authors": "E. A. Okal and C. J. Hartnady",
+      "journal": "South African Journal of Geology, 112, 359–370",
+      "date": "2009-12-01",
+      "url": "https://doi.org/10.2113/gssajg.112.3-4.359",
+      "summary": {
+        "en": "Abstract read. The 1929 earthquake (magnitude 8.3) was a normal-faulting event near the northwestern corner of the arc, interpreted as a lateral tear in the plate.",
+        "zh": "已读摘要。1929 年地震（8.3 级）是岛弧西北角附近的正断层事件，被解释为板块的侧向撕裂。"
+      }
+    },
+    {
+      "id": "vanneste2002",
+      "phase": "pre",
+      "title": "Sediment subduction, subduction erosion, and strain regime in the northern South Sandwich forearc",
+      "authors": "L. E. Vanneste and R. D. Larter",
+      "journal": "Journal of Geophysical Research: Solid Earth, 107",
+      "date": "2002-07",
+      "url": "https://doi.org/10.1029/2001jb000396",
+      "summary": {
+        "en": "Abstract read. In the northern forearc over 95 % of trench sediment has been subducted. Convergence is 74 km/Myr, and extensional faulting near the trench slope break is attributed to gravity.",
+        "zh": "已读摘要。北部弧前超过 95% 的海沟沉积物已俯冲；汇聚速率 74 km/百万年；海沟坡折附近的伸展断层被归因于重力作用。"
+      }
+    },
+    {
+      "id": "metz2022",
+      "phase": "post",
+      "title": "Seismic and Tsunamigenic Characteristics of a Multimodal Rupture of Rapid and Slow Stages: The Example of the Complex 12 August 2021 South Sandwich Earthquake",
+      "authors": "M. Metz, F. Vera, A. Carrillo Ponce, S. Cesca, A. Babeyko and T. Dahm",
+      "journal": "Journal of Geophysical Research: Solid Earth, 127",
+      "date": "2022-11",
+      "url": "https://doi.org/10.1029/2022jb024646",
+      "summary": {
+        "en": "Abstract read. The 12 August 2021 Mw 8.2 rupture covered nearly two-thirds of the subduction zone. Moment tensors of 88 aftershocks indicate secondary faults; the abstract does not name the 22 August event.",
+        "zh": "已读摘要。2021 年 8 月 12 日 Mw 8.2 破裂覆盖近三分之二的俯冲带；88 个余震的矩张量显示次级断层活动；摘要未提及 8 月 22 日事件。"
+      }
+    },
+    {
+      "id": "vinogradov2022",
+      "phase": "post",
+      "title": "Global earthquakes in the 2021 second half according to the GS RAS",
+      "authors": "Yu. A. Vinogradov, M. I. Ryzhikova, S. G. Poygina, N. V. Petrova and M. V. Kolomiets",
+      "journal": "Russian Journal of Seismology, 4, 7–27",
+      "date": "2022-03-29",
+      "url": "https://doi.org/10.35540/2686-7907.2022.1.01",
+      "summary": {
+        "en": "Full text read (in Russian). A catalogue that lists this event at 10 km depth with mb 6.8 and MS 6.7, without a mechanism.",
+        "zh": "已读全文（俄文）。目录列出本事件深 10 km，mb 6.8、MS 6.7，没有震源机制。"
+      }
+    },
+    {
+      "id": "govers2021",
+      "phase": "post",
+      "title": "Tectonic Context of the August 2021 South Sandwich Islands Earthquake Sequence: Plate Boundary Geometry and Kinematics at Active STEPs",
+      "authors": "R. Govers, T. Broerse and M. Herman",
+      "journal": "ESSOAr (preprint)",
+      "date": "2021-12-05",
+      "url": "https://doi.org/10.1002/essoar.10509096.1",
+      "summary": {
+        "en": "Abstract read (preprint). Aftershocks indicate that the central and southern megathrust was active in August 2021; the northern boundary is treated as a slab-tear fault.",
+        "zh": "已读摘要（预印本）。余震表明 2021 年 8 月巨型逆冲断层的中段与南段发生活动；北部边界被视为板片撕裂断层。"
+      }
+    },
+    {
+      "id": "usgs_us6000f9sq",
+      "phase": "post",
+      "title": "M 7.1 – South Sandwich Islands region: moment tensor and finite-fault products",
+      "authors": "U.S. Geological Survey",
+      "journal": "ComCat event products (read 2026-12-22)",
+      "date": "2021-08-22",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000f9sq",
+      "summary": {
+        "en": "Product data read: Mww 7.1, 13.5 km; finite fault peak slip 1.83 m. Comparison only.",
+        "zh": "已读产品数据：Mww 7.1, 13.5 km；有限断层最大滑动 1.83 m。仅作对照。"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "normal-fault-dip",
+      "category": {
+        "en": "Fault plane",
+        "zh": "断层面"
+      },
+      "title": {
+        "en": "What is the true dip of this normal fault?",
+        "zh": "这条正断层的真实倾角是多少？"
+      },
+      "background": {
+        "en": "In the southern arc, large earthquakes occur on the thrust zone and also seaward of the trench [[frankel1979]]. Extensional faults are also known near the trench slope break in the northern forearc [[vanneste2002]].",
+        "zh": "南段大震既发生在逆冲带，也发生在海沟外侧 [[frankel1979]]；北部弧前的海沟坡折附近也有伸展断层 [[vanneste2002]]。"
+      },
+      "finding": {
+        "en": "Our mechanism has two planes with dips near 45° (44° and 46°). The USGS W-phase tensor has dips of 74° and 16°, about 30° away from ours. At shallow depth, long-period waves constrain the dip of dip-slip events poorly, so the dip is uncertain.",
+        "zh": "我们机制的两个面倾角都接近 45°（44° 与 46°）。USGS 的 W 震相矩张量倾角为 74° 与 16°，与我们相差约 30°。浅源倾滑事件的倾角难以由长周期波约束，因此倾角不确定。"
+      },
+      "approach": {
+        "en": "Combine body waves with W-phase data and scan the dip at fixed depths between 5 and 25 km.",
+        "zh": "将体波与 W 震相数据结合，在 5–25 km 之间的固定深度上扫描倾角。"
+      },
+      "hypotheses": {
+        "en": "H1: dips near 45°, as in a young normal fault. H2: one steep and one gentle plane.",
+        "zh": "H1：倾角接近 45°，类似新生正断层。H2：一陡一缓两个面。"
+      },
+      "test": {
+        "en": "Near the source take-off directions, H1 predicts dilatational first motions at all steep P paths; H2 predicts a nodal line among them. Read first motions at 30–90° distance. Not yet run.",
+        "zh": "在远震 P 波的陡离源方向上，H1 预测初动全为膨胀；H2 预测节线从中穿过。可读取 30–90° 距离的初动。尚未进行。"
+      },
+      "preSources": [
+        "frankel1979",
+        "vanneste2002"
+      ],
+      "postSources": [
+        "usgs_us6000f9sq"
+      ]
+    },
+    {
+      "id": "relation-to-m82",
+      "category": {
+        "en": "Earthquake sequence",
+        "zh": "地震序列"
+      },
+      "title": {
+        "en": "Did the great earthquake of 12 August 2021 cause this normal-faulting event?",
+        "zh": "2021 年 8 月 12 日的巨震是否引发了这次正断层地震？"
+      },
+      "background": {
+        "en": "Large normal-faulting earthquakes are known in this arc, for example in 1929 at its northern end [[okal2009]]. Large events also occur seaward of the trench in the south [[frankel1979]].",
+        "zh": "该岛弧已知有大型正断层地震，如 1929 年发生在北端的地震 [[okal2009]]；南段海沟外侧也有大震 [[frankel1979]]。"
+      },
+      "finding": {
+        "en": "Our result gives normal faulting with a slip centroid at 11.4 km depth, ten days after the Mw 8.2. It does not show in which plate the fault lies, and we computed no stress change.",
+        "zh": "我们的结果为正断层机制，滑动质心深 11.4 km，发生在 Mw 8.2 地震十天之后。结果不能说明断层位于哪个板块，我们也没有计算应力变化。"
+      },
+      "approach": {
+        "en": "Locate the fault relative to the trench, then compute stress changes from published models of the 12 August slip.",
+        "zh": "先确定断层相对海沟的位置，再用已发表的 8 月 12 日滑动模型计算应力变化。"
+      },
+      "hypotheses": {
+        "en": "H1: extension after megathrust slip, in the upper plate or the outer rise. H2: an independent event caused by plate bending or tearing.",
+        "zh": "H1：巨型逆冲滑动后的伸展，位于上覆板块或外隆起区。H2：由板块弯曲或撕裂引起的独立事件。"
+      },
+      "test": {
+        "en": "H1 predicts a positive stress change on the fault for all published slip models; H2 does not need one. Not yet run.",
+        "zh": "H1 预测所有已发表滑动模型在该断层上都给出正应力变化；H2 则不需要。尚未进行。"
+      },
+      "preSources": [
+        "okal2009",
+        "frankel1979"
+      ],
+      "postSources": [
+        "metz2022",
+        "govers2021"
+      ],
+      "researchHighlights": [
+        {
+          "sourceId": "metz2022",
+          "finding": {
+            "en": "Shallow slip in the Mw 8.2 event ran south along the trench, and many aftershocks were on secondary faults.",
+            "zh": "Mw 8.2 地震的浅部滑动沿海沟向南扩展，许多余震发生在次级断层上。"
+          },
+          "learning": {
+            "en": "Its slip model is a possible input for the stress test.",
+            "zh": "其滑动模型可作为应力检验的输入。"
+          }
+        },
+        {
+          "sourceId": "govers2021",
+          "finding": {
+            "en": "Aftershocks show later activity on the central and southern megathrust.",
+            "zh": "余震显示巨型逆冲断层中段与南段随后活动。"
+          },
+          "learning": {
+            "en": "The position of the 22 August event relative to this activity should be checked.",
+            "zh": "应核查 8 月 22 日事件与这一活动区的相对位置。"
+          }
+        }
+      ]
+    }
+  ],
+  "methodNote": {
+    "en": "Published results are external comparisons, not inputs to A.",
+    "zh": "发表结果是外部对照，不是 A 的输入。"
+  }
+};

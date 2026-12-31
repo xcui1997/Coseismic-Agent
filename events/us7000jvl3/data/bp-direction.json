@@ -1,0 +1,56 @@
+{
+ "rule": "W56: generated from bp/BP_W40_FRAMES_*.csv; az = degrees clockwise from north from the epicentre to the peak; interpretable = W40 pass and window centre <= depth-phase cutoff and <= FF t95 + 10 s",
+ "T95_assumed_s": 25.7,
+ "interpretation_window_s": [
+  0,
+  35.7
+ ],
+ "arrays": {
+  "AU": {
+   "W37": "pass",
+   "pP_cutoff_window_centre_s": 4.98,
+   "W62": "marginal",
+   "interpretable": null,
+   "contaminated_not_interpreted": {
+    "n": 31,
+    "n_two_peaks": 2,
+    "max_dist_km": 74.6,
+    "az_at_max": 63.0,
+    "compass_at_max": "ENE",
+    "t_at_max": 28.0,
+    "mean_dist_km": 43.8,
+    "mean_az_deg": 60,
+    "mean_compass": "ENE"
+   },
+   "text_en": "AU: depth-phase cutoff 5.0 s is before the first window centre (5 s), so no frame is interpretable; BP direction, length and duration are not attainable (W62). For reference only (pP-contaminated, not interpreted): farthest single-peak W40-pass frame 74.6 km toward 63 deg (ENE) at 28 s; mean position of 29 frames 0-36 s 43.8 km toward 60 deg (ENE); W37 pass."
+  },
+  "EU": {
+   "W37": "unresolved",
+   "pP_cutoff_window_centre_s": 5.6,
+   "W62": "attainable",
+   "interpretable": {
+    "n": 1,
+    "n_two_peaks": 0,
+    "max_dist_km": 0.0,
+    "az_at_max": 180.0,
+    "compass_at_max": "S",
+    "t_at_max": 5.0,
+    "mean_dist_km": 0.0,
+    "mean_az_deg": 0,
+    "mean_compass": "N"
+   },
+   "contaminated_not_interpreted": {
+    "n": 30,
+    "n_two_peaks": 0,
+    "max_dist_km": 74.6,
+    "az_at_max": 27.0,
+    "compass_at_max": "NNE",
+    "t_at_max": 35.0,
+    "mean_dist_km": 33.9,
+    "mean_az_deg": 42,
+    "mean_compass": "NE"
+   },
+   "text_en": "EU (W37 unresolved): 1 W40-pass frames 0-6 s before the depth-phase cutoff (5.6 s); farthest single-peak frame 0.0 km toward 180 deg (S) at 5 s; mean position 0.0 km toward 0 deg (N)."
+  }
+ }
+}

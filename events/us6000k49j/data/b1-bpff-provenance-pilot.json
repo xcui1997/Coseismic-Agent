@@ -1,0 +1,140 @@
+{
+  "event": "92_us6000k49j",
+  "status": "local_diagnostic_scientific_review_pending",
+  "started_utc": "2026-12-31T02:19:11.262064+00:00",
+  "finished_utc": "2026-12-31T02:19:12.318153+00:00",
+  "selected_FF": "A",
+  "FF_plane": "NP1",
+  "FF_Tmain_s": 11.4,
+  "FF_t95_s": 24.7,
+  "FF_model_sha256": "f6743ab24230792c1b1e4db34818a40d123bc86561cc9715b5c91c466b6b3698",
+  "FF_geometry_sha256": {
+    "point_sources.txt": "faa9e38b7e510c304a250ccd740a862bfe40c59251980c867ae633644e95e5ed",
+    "segments_data.json": "9a9c4d4dfea9f0ffb7c3478b0d131c23d9818a76bc542e067ff5d60ad6eafff6"
+  },
+  "reference_display_end_s": 50,
+  "display_is_not_physical_rupture_stop": true,
+  "BP_FF_clock_independently_calibrated": false,
+  "strike_azimuth_deg": 290.247314,
+  "epicentre": [
+    112.0478,
+    -6.0413
+  ],
+  "arrays": {
+    "AU": {
+      "psf": "unresolved",
+      "pP_cutoff_s": 97.2,
+      "stations": 33,
+      "noise_max": 2.2896305598188427,
+      "W40_threshold": 4.579261119637685,
+      "counts": {
+        "weak_1x_to_2x_all": 823,
+        "weak_1x_to_2x_display": 143,
+        "weak_1x_to_2x_secondary_display": 122,
+        "post_pP_display": 0,
+        "W40_all": 10,
+        "W40_display": 10,
+        "W40_secondary_display": 0,
+        "frames_checked": 481,
+        "W40_frames": 10
+      },
+      "max_peak_energy_relative_error": 0.0,
+      "max_statistic_relative_error": 0.0,
+      "source_sha256": {
+        "power_map_npz": "c2e76ea6b038af904fadfa78a29d2754ab5407c43df46e85ab8f3923bb423f91",
+        "gauge_npz": "f33db92ff629cee6123f2ea7a2afba8b4dc94bedc5b5c6fd2f23080974219066",
+        "noise_csv": "9c0bac1a81e7e6c22f03234bfdd5a3dd7099bdad144a01b817b9e6721b60019e",
+        "event_peaks_csv": "e0b0abd5f04b4613e008fead1587d381f84e10bc9ee8dca6e72f042de29652cc",
+        "pairs_csv": "fd39e33c9a18c6041dd28597c2c5d38b93d471cf7b142f77826a31dfe133b6ee",
+        "station_npz": "364aa5b086fa73ec0cef97bfbb509fa0892fbdd6a67fc1a627317c8148586420"
+      }
+    }
+  },
+  "main": {
+    "selected_frames": 10,
+    "map_region": [
+      111.29422063981389,
+      112.8013793601861,
+      -6.693272953550176,
+      -5.389327046449825
+    ],
+    "time_axis": [
+      0,
+      60
+    ],
+    "along_strike_limits": [
+      -50,
+      50
+    ]
+  },
+  "aux": {
+    "selected_local_peaks": 153,
+    "map_region": [
+      106.84779999999999,
+      117.2478,
+      -11.241299999999999,
+      -0.8412999999999997
+    ],
+    "time_axis": [
+      -50,
+      80
+    ],
+    "along_strike_limits": [
+      -800,
+      800
+    ]
+  },
+  "data_sha256": {
+    "all_frame_records.csv": "0864a4b048bcf8c948196f3e389a019e8c6253bbb6d8b21df6f3620f4738d79f",
+    "all_local_maxima.csv": "e0e39a1e7f655c7dac5e56945c5aa308312d22fba1312ea0f041fe74e3b4726b",
+    "station_locations.csv": "384741d44e285c8516940bb1e8d83cea8ac126a2bb8cdc530211f6288767b932"
+  },
+  "figure_sha256": {
+    "bp_ff_main.png": "97bcc66b1e00ba9a66d1b2914ed81e118351af0c56a790f76d4d5d8c83756279",
+    "bp_local_maxima.png": "5de07d17b8131453c0619b5a77a65bb0abe29c6a0fb20ad8946c8e3573a099cc"
+  },
+  "method": "W40 >=2× maximum same-operator pre-P noise; 1–2× retained as weak. All >=1× 3x3 native-grid local maxima exported for all frames, contiguous plateaus once, no distance suppression or PSF/pP exclusion. Primary is global grid max, others local competitors, not independent ruptures. Reference centre selects displayed frames; node gauge defines source-window time. Native 0.1-degree sampling is not physical resolution.",
+  "independent_verification_sha256": "16db4d9337f5b55777df19c3af7ea4209f647dbfee80223fcbf4ce87aaedfe9f",
+  "published_assets_sha256": {
+    "b1-bpff-continuous-pilot.png": "97bcc66b1e00ba9a66d1b2914ed81e118351af0c56a790f76d4d5d8c83756279",
+    "b1-bpff-local-maxima-pilot.png": "5de07d17b8131453c0619b5a77a65bb0abe29c6a0fb20ad8946c8e3573a099cc",
+    "b1-bpff-frames-pilot.csv": "0864a4b048bcf8c948196f3e389a019e8c6253bbb6d8b21df6f3620f4738d79f",
+    "b1-bpff-all-peaks-pilot.csv": "e0e39a1e7f655c7dac5e56945c5aa308312d22fba1312ea0f041fe74e3b4726b",
+    "b1-bpff-stations-pilot.csv": "384741d44e285c8516940bb1e8d83cea8ac126a2bb8cdc530211f6288767b932"
+  },
+  "hypocentre_depth_km": 597,
+  "search_crosses_dateline": false,
+  "pP_cutoffs_by_assumed_depth": {
+    "AU": {
+      "ComCat_hypocentre_597km": {
+        "depth_km": 597.0,
+        "pP_minus_P_s": [
+          102.2,
+          107.76
+        ],
+        "sP_minus_P_s": [
+          169.86,
+          173.68
+        ],
+        "cutoff_window_centre_s": 97.2,
+        "first_window_centre_s": 5.0,
+        "interpretable_frames": null
+      },
+      "own_Wphase_centroid_540km": {
+        "depth_km": 540.0,
+        "pP_minus_P_s": [
+          95.46,
+          100.25
+        ],
+        "sP_minus_P_s": [
+          156.81,
+          160.15
+        ],
+        "cutoff_window_centre_s": 90.46,
+        "first_window_centre_s": 5.0,
+        "interpretable_frames": null
+      }
+    }
+  },
+  "longitude_treatment": "All map points and fault cell longitudes are normalized continuously around the event epicentre."
+}

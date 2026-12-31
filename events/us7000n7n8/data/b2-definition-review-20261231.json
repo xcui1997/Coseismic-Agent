@@ -1,0 +1,401 @@
+{
+  "schema": "b2_definition_review.v1",
+  "event": "94_us7000n7n8",
+  "review_sha256": "e2ff5ec740357d89dede40ef284c1c9e608d041de61677692d092ce4f48d9b9d",
+  "selected_model_sha256": "69692c8b8bd7b34e1da633fa2d1fb714ed0b93eb174888735d6dbadcbf6629a5",
+  "reviewed_quantities": [
+    {
+      "event": "94_us7000n7n8",
+      "quantity": "length",
+      "old_label": "agree",
+      "review_status": "confirmed_different",
+      "citations": [
+        {
+          "cite": "konvisar2025",
+          "status": "different",
+          "doi": "10.31431/1816-5524-2025-1-65-18-27",
+          "url": "https://doi.org/10.31431/1816-5524-2025-1-65-18-27",
+          "page": 9,
+          "value": 30,
+          "reason": "30 km is the along-strike dimension of a static GNSS rupture plane, not FF cumulative-moment L80.",
+          "source": "independent_own.json",
+          "access": "package"
+        }
+      ],
+      "selected_model_run": "ctrl",
+      "selected_model_sha256": "69692c8b8bd7b34e1da633fa2d1fb714ed0b93eb174888735d6dbadcbf6629a5",
+      "ff_centroid_depth_km": 33.7026,
+      "ff_peak_slip_cell_centre_depth_km": 34.7278,
+      "fm_centroid_depth_km": 46.0,
+      "page_l80_projected_discrete_km": 25.0,
+      "same_model_l80_column_interpolated_km": 27.578
+    }
+  ],
+  "b2": {
+    "studies": [
+      {
+        "cite": "chebrov2025",
+        "method": {
+          "en": "Regional moment tensors, macroseismic data and first-month aftershocks.",
+          "zh": "区域矩张量、宏观烈度资料与首月余震。"
+        },
+        "finding": {
+          "en": "M<sub>w</sub> 7.0; related to Pacific plate subduction.",
+          "zh": "M<sub>w</sub> 7.0；与太平洋板块俯冲有关。"
+        },
+        "compare": "agree",
+        "note": {
+          "en": "Abstract only.",
+          "zh": "仅摘要。"
+        }
+      },
+      {
+        "cite": "konvisar2025b",
+        "method": {
+          "en": "English version of the GNSS model paper; not independent.",
+          "zh": "GNSS 模型论文的英文版；非独立结果。"
+        },
+        "finding": {
+          "en": "M<sub>w</sub> 6.9; plane 211/30 at 25–49 km depth; peak slip 0.88 m.",
+          "zh": "M<sub>w</sub> 6.9；断层面 211/30，深度 25–49 km；最大滑动 0.88 m。"
+        },
+        "compare": "na",
+        "note": {
+          "en": "Abstract only.",
+          "zh": "仅摘要。"
+        }
+      },
+      {
+        "cite": "chebrov2025b",
+        "method": {
+          "en": "Original version of the Chebrov article; not independent.",
+          "zh": "Chebrov 论文的原版；非独立结果。"
+        },
+        "finding": {
+          "en": "No further source value in the abstract.",
+          "zh": "摘要中没有更多震源参数。"
+        },
+        "compare": "na",
+        "note": {
+          "en": "Abstract only.",
+          "zh": "仅摘要。"
+        }
+      },
+      {
+        "cite": "vinogradov2025",
+        "method": {
+          "en": "Earthquake catalogue and first-motion mechanism.",
+          "zh": "地震目录与初动机制解。"
+        },
+        "finding": {
+          "en": "Depth 45 km; planes 228/19/94 and 45/71/89.",
+          "zh": "深度 45 km；节面 228/19/94 与 45/71/89。"
+        },
+        "compare": "partial",
+        "note": {
+          "en": "Full text.",
+          "zh": "全文。"
+        }
+      },
+      {
+        "cite": "usgs_us7000n7n8",
+        "method": {
+          "en": "Agency moment tensor and finite fault",
+          "zh": "机构矩张量与有限断层"
+        },
+        "finding": {
+          "en": "Mww 7.0, 60.5 km; finite fault peak slip 1.36 m",
+          "zh": "Mww 7.0, 60.5 km；有限断层最大滑动 1.36 m"
+        },
+        "compare": "partial",
+        "note": {
+          "en": "Agency product; comparison only.",
+          "zh": "机构产品；仅作对照。"
+        }
+      }
+    ],
+    "feedback": [],
+    "verdict": {
+      "en": "Different definitions and comparisons requiring further checks are documented with their sources in the expanded details.",
+      "zh": "定义不同的量、仍需核对的比较及其来源见展开内容。"
+    },
+    "values": {
+      "rows": [
+        {
+          "quantity": {
+            "en": "M<sub>w</sub>",
+            "zh": "M<sub>w</sub>"
+          },
+          "ours": {
+            "en": "7.02 (FM), 7.02 (FF)",
+            "zh": "7.02 (FM), 7.02 (FF)"
+          },
+          "published": [
+            {
+              "cite": "konvisar2025",
+              "text": {
+                "en": "6.90",
+                "zh": "6.90"
+              }
+            },
+            {
+              "cite": "chebrov2025",
+              "text": {
+                "en": "7.00",
+                "zh": "7.00"
+              }
+            },
+            {
+              "cite": "usgs_us7000n7n8",
+              "text": {
+                "en": "7.02 (product)",
+                "zh": "7.02（产品）"
+              }
+            }
+          ],
+          "compare": "partial",
+          "note": {
+            "en": "2 agree, 1 partly, 0 differ.",
+            "zh": "2 项一致，1 项部分一致，0 项不一致。"
+          }
+        },
+        {
+          "quantity": {
+            "en": "Fault plane",
+            "zh": "断层面"
+          },
+          "ours": {
+            "en": "42/57/99 · 205/34/76",
+            "zh": "42/57/99 · 205/34/76"
+          },
+          "published": [
+            {
+              "cite": "konvisar2025",
+              "text": {
+                "en": "211°/30°",
+                "zh": "211°/30°"
+              }
+            },
+            {
+              "cite": "vinogradov2025",
+              "text": {
+                "en": "228°/19°",
+                "zh": "228°/19°"
+              }
+            },
+            {
+              "cite": "usgs_us7000n7n8",
+              "text": {
+                "en": "42/65/94 or 213/25/82 (product)",
+                "zh": "42/65/94 或 213/25/82（产品）"
+              }
+            }
+          ],
+          "compare": "partial",
+          "note": {
+            "en": "The published fault is closer to our NP2; our plane is not resolved.",
+            "zh": "发表的断层面更接近本分析 NP2；本分析节面未分辨。"
+          }
+        },
+        {
+          "quantity": {
+            "en": "Centroid or main-slip depth",
+            "zh": "质心或主滑动深度"
+          },
+          "ours": {
+            "en": "FF 34 km; FM 46 km",
+            "zh": "FF 34 km；FM 46 km"
+          },
+          "published": [
+            {
+              "cite": "usgs_us7000n7n8",
+              "text": {
+                "en": "60.5 km (product)",
+                "zh": "60.5 km（产品）"
+              }
+            }
+          ],
+          "compare": "partial",
+          "note": {
+            "en": "FF and FM depths are compared separately. The FF grid is centred on the catalogue hypocentre, so FF depth is only partly independent.",
+            "zh": "FF 与 FM 深度分别比较。FF 网格以目录震源为中心，其深度只是部分独立。"
+          }
+        },
+        {
+          "quantity": {
+            "en": "Peak slip",
+            "zh": "最大滑动"
+          },
+          "ours": {
+            "en": "1.4 (1.2–1.8) m",
+            "zh": "1.4 (1.2–1.8) m"
+          },
+          "published": [
+            {
+              "cite": "konvisar2025",
+              "text": {
+                "en": "0.88 m",
+                "zh": "0.88 m"
+              }
+            },
+            {
+              "cite": "usgs_us7000n7n8",
+              "text": {
+                "en": "1.36 m (product)",
+                "zh": "1.36 m（产品）"
+              }
+            }
+          ],
+          "compare": "partial",
+          "note": {
+            "en": "1 agree, 1 partly, 0 differ.",
+            "zh": "1 项一致，1 项部分一致，0 项不一致。"
+          }
+        },
+        {
+          "quantity": {
+            "en": "Along-strike extent",
+            "zh": "沿走向范围"
+          },
+          "ours": {
+            "en": "FF L80 25 km (projected cells)",
+            "zh": "FF L80 25 km（投影单元）"
+          },
+          "published": [
+            {
+              "cite": "konvisar2025",
+              "text": {
+                "en": "30 km (model rupture-plane length)",
+                "zh": "30 km（模型破裂面长度）"
+              }
+            }
+          ],
+          "compare": "na",
+          "note": {
+            "en": "Different defined quantities; see the expanded detail.",
+            "zh": "物理量定义不同；详见展开内容。"
+          }
+        }
+      ],
+      "metrics": [
+        {
+          "label": {
+            "en": "Rows shown",
+            "zh": "主表物理量"
+          },
+          "value": "5"
+        },
+        {
+          "label": {
+            "en": "Different definitions",
+            "zh": "定义不同"
+          },
+          "value": "1"
+        },
+        {
+          "label": {
+            "en": "Rows in details",
+            "zh": "移至详情"
+          },
+          "value": "0"
+        },
+        {
+          "label": {
+            "en": "Studies retained",
+            "zh": "保留的研究"
+          },
+          "value": "6"
+        }
+      ],
+      "links": [
+        {
+          "href": "data/b2-definition-review-20261231.json",
+          "label": {
+            "en": "Definition review and provenance",
+            "zh": "定义核对与来源"
+          }
+        },
+        {
+          "href": "data/b2-values-20261207.json",
+          "label": {
+            "en": "Historical automated comparison data",
+            "zh": "历史自动比较数据"
+          }
+        }
+      ]
+    },
+    "details": [
+      {
+        "summary": {
+          "en": "Length definitions",
+          "zh": "长度定义"
+        },
+        "paragraphs": [
+          {
+            "en": "This FF model: L80 25 km (projected-cell thresholds); 27.58 km with strike-column interpolation on the same model.",
+            "zh": "本 FF 模型：L80 25 km（投影单元阈值）；同模型按走向列插值为 27.58 km。"
+          },
+          {
+            "en": "[[konvisar2025]]: 30 km.",
+            "zh": "[[konvisar2025]]：30 km。"
+          },
+          {
+            "en": "[[konvisar2025]] (30 km): 30 km is the along-strike dimension of a static GNSS rupture plane, not FF cumulative-moment L80. Definitions differ.",
+            "zh": "[[konvisar2025]] (30 km)：其长度边界与本模型矩分位长度的对应关系已确认定义不同。"
+          }
+        ]
+      },
+      {
+        "summary": {
+          "en": "Historical automated comparison figure",
+          "zh": "历史自动比较图"
+        },
+        "figures": [
+          {
+            "src": "b2-values-20261207.png",
+            "primary": false,
+            "alt": {
+              "en": "Historical automatic comparison with superseded classifications",
+              "zh": "历史自动比较，旧分类已过时"
+            },
+            "caption": {
+              "en": "Historical automatically scored comparison; classifications predate the definition review.",
+              "zh": "历史自动评分图；分类产生于物理量定义核对之前。"
+            },
+            "aux": true
+          }
+        ]
+      },
+      {
+        "summary": {
+          "en": "Study descriptions without aggregate labels",
+          "zh": "未汇总判色的研究描述"
+        },
+        "paragraphs": [
+          {
+            "en": "[[konvisar2025]] — Static GNSS inversion on a single plane.; M<sub>w</sub> 6.9; plane 211/30 at 25–49 km depth; peak slip 0.88 m. Full text, checked package.",
+            "zh": "[[konvisar2025]] — 单一平面的静态 GNSS 反演。；M<sub>w</sub> 6.9；断层面 211/30，深度 25–49 km；最大滑动 0.88 m。 全文，已核验提取包。"
+          }
+        ]
+      },
+      {
+        "summary": {
+          "en": "Historical automated conclusion",
+          "zh": "历史自动结论"
+        },
+        "paragraphs": [
+          {
+            "en": "Superseded automated assessment retained for provenance.",
+            "zh": "保留已被本次定义核对取代的自动结论供追溯。"
+          },
+          {
+            "en": "Of 5 quantities, 1 agree (along-strike extent), 4 partly agree (M<sub>w</sub>, fault plane, centroid or main-slip depth, peak slip), 0 differ and 0 cannot be compared. 5 published studies are listed. Published values are not inputs (D-04).",
+            "zh": "5 个物理量中 1 个一致（沿走向范围），4 个部分一致（M<sub>w</sub>、断层面、质心或主滑动深度、最大滑动），0 个不一致，0 个不可比。列出 5 项发表研究。发表数值不是输入（D-04）。"
+          }
+        ]
+      }
+    ]
+  },
+  "science_source_updates": {},
+  "science_sources_append": []
+}

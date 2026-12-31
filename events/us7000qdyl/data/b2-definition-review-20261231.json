@@ -1,0 +1,441 @@
+{
+  "schema": "b2_definition_review.v1",
+  "event": "42_us7000qdyl",
+  "review_sha256": "e2ff5ec740357d89dede40ef284c1c9e608d041de61677692d092ce4f48d9b9d",
+  "selected_model_sha256": "6361cff236dcf5737e19fc3765b4a8e639b0f595dd7018899b55d545d132a7c6",
+  "reviewed_quantities": [
+    {
+      "event": "42_us7000qdyl",
+      "quantity": "length",
+      "old_label": "differ",
+      "review_status": "confirmed_different",
+      "citations": [
+        {
+          "cite": "filippova2026",
+          "status": "different",
+          "doi": "10.2205/2026es001122",
+          "url": "https://doi.org/10.2205/2026es001122",
+          "page": 9,
+          "value": 135,
+          "reason": "Surface-wave ellipse major-axis estimator L=3*lmax, not FF cumulative-moment L80.",
+          "source": "independent_own.json",
+          "access": "package"
+        }
+      ],
+      "selected_model_run": "ctrl",
+      "selected_model_sha256": "6361cff236dcf5737e19fc3765b4a8e639b0f595dd7018899b55d545d132a7c6",
+      "ff_centroid_depth_km": 33.9483,
+      "ff_peak_slip_cell_centre_depth_km": 37.4523,
+      "fm_centroid_depth_km": 30.0,
+      "page_l80_projected_discrete_km": 41.0,
+      "same_model_l80_column_interpolated_km": 37.966
+    },
+    {
+      "event": "42_us7000qdyl",
+      "quantity": "duration",
+      "old_label": "agree",
+      "review_status": "confirmed_different",
+      "citations": [
+        {
+          "cite": "filippova2026",
+          "status": "different",
+          "doi": "10.2205/2026es001122",
+          "url": "https://doi.org/10.2205/2026es001122",
+          "page": 9,
+          "value": 25,
+          "reason": "Integral-source estimator T=2.5*delta_t, not FF Tmain or t95.",
+          "source": "independent_own.json",
+          "access": "package"
+        }
+      ],
+      "selected_model_run": "ctrl",
+      "selected_model_sha256": "6361cff236dcf5737e19fc3765b4a8e639b0f595dd7018899b55d545d132a7c6",
+      "ff_centroid_depth_km": 33.9483,
+      "ff_peak_slip_cell_centre_depth_km": 37.4523,
+      "fm_centroid_depth_km": 30.0,
+      "page_l80_projected_discrete_km": 41.0,
+      "same_model_l80_column_interpolated_km": 37.966
+    }
+  ],
+  "b2": {
+    "studies": [
+      {
+        "cite": "mach2026",
+        "method": {
+          "en": "Seismological and geodetic study of the sequence.",
+          "zh": "序列的地震学与大地测量研究。"
+        },
+        "finding": {
+          "en": "Interface afterslip followed; the 220 s duration belongs to the M8.8.",
+          "zh": "其后有界面余滑；220 秒持续时间属于 M8.8。"
+        },
+        "compare": "na",
+        "note": {
+          "en": "Abstract only.",
+          "zh": "仅摘要。"
+        }
+      },
+      {
+        "cite": "kitov2026",
+        "method": {
+          "en": "Aftershock detection by waveform correlation.",
+          "zh": "波形互相关检测余震。"
+        },
+        "finding": {
+          "en": "No source parameter of the M7.4.",
+          "zh": "无 M7.4 震源参数。"
+        },
+        "compare": "na",
+        "note": {
+          "en": "Full text. Preprint.",
+          "zh": "全文。预印本。"
+        }
+      },
+      {
+        "cite": "nanjo2025",
+        "method": {
+          "en": "Statistical study of seismicity rates.",
+          "zh": "地震活动率统计研究。"
+        },
+        "finding": {
+          "en": "Quiet period ended with the M7.4; no source parameter.",
+          "zh": "平静期随 M7.4 结束；无震源参数。"
+        },
+        "compare": "na",
+        "note": {
+          "en": "Full text. Preprint.",
+          "zh": "全文。预印本。"
+        }
+      },
+      {
+        "cite": "usgs_us7000qdyl",
+        "method": {
+          "en": "Agency moment tensor and finite fault",
+          "zh": "机构矩张量与有限断层"
+        },
+        "finding": {
+          "en": "Mww 7.4, 23.5 km; finite fault peak slip 2.77 m",
+          "zh": "Mww 7.4, 23.5 km；有限断层最大滑动 2.77 m"
+        },
+        "compare": "agree",
+        "note": {
+          "en": "Agency product; comparison only.",
+          "zh": "机构产品；仅作对照。"
+        }
+      }
+    ],
+    "feedback": [],
+    "verdict": {
+      "en": "Different definitions and comparisons requiring further checks are documented with their sources in the expanded details.",
+      "zh": "定义不同的量、仍需核对的比较及其来源见展开内容。"
+    },
+    "values": {
+      "rows": [
+        {
+          "quantity": {
+            "en": "M<sub>w</sub>",
+            "zh": "M<sub>w</sub>"
+          },
+          "ours": {
+            "en": "7.41 (FM), 7.40 (FF)",
+            "zh": "7.41 (FM), 7.40 (FF)"
+          },
+          "published": [
+            {
+              "cite": "filippova2026",
+              "text": {
+                "en": "7.30",
+                "zh": "7.30"
+              }
+            },
+            {
+              "cite": "usgs_us7000qdyl",
+              "text": {
+                "en": "7.36 (product)",
+                "zh": "7.36（产品）"
+              }
+            }
+          ],
+          "compare": "partial",
+          "note": {
+            "en": "1 agree, 1 partly, 0 differ.",
+            "zh": "1 项一致，1 项部分一致，0 项不一致。"
+          }
+        },
+        {
+          "quantity": {
+            "en": "Fault plane",
+            "zh": "断层面"
+          },
+          "ours": {
+            "en": "45/65/93 · 218/25/83",
+            "zh": "45/65/93 · 218/25/83"
+          },
+          "published": [
+            {
+              "cite": "filippova2026",
+              "text": {
+                "en": "208°/22°",
+                "zh": "208°/22°"
+              }
+            },
+            {
+              "cite": "usgs_us7000qdyl",
+              "text": {
+                "en": "44/66/93 or 217/24/84 (product)",
+                "zh": "44/66/93 或 217/24/84（产品）"
+              }
+            }
+          ],
+          "compare": "partial",
+          "note": {
+            "en": "The published fault is closer to our NP2; our plane is not resolved.",
+            "zh": "发表的断层面更接近本分析 NP2；本分析节面未分辨。"
+          }
+        },
+        {
+          "quantity": {
+            "en": "Centroid or main-slip depth",
+            "zh": "质心或主滑动深度"
+          },
+          "ours": {
+            "en": "FF 34 km; FM 30 km",
+            "zh": "FF 34 km；FM 30 km"
+          },
+          "published": [
+            {
+              "cite": "filippova2026",
+              "text": {
+                "en": "26 km",
+                "zh": "26 km"
+              }
+            },
+            {
+              "cite": "usgs_us7000qdyl",
+              "text": {
+                "en": "23.5 km (product)",
+                "zh": "23.5 km（产品）"
+              }
+            }
+          ],
+          "compare": "agree",
+          "note": {
+            "en": "FF and FM depths are compared separately. The FF grid is centred on the catalogue hypocentre, so FF depth is only partly independent.",
+            "zh": "FF 与 FM 深度分别比较。FF 网格以目录震源为中心，其深度只是部分独立。"
+          }
+        },
+        {
+          "quantity": {
+            "en": "Peak slip",
+            "zh": "最大滑动"
+          },
+          "ours": {
+            "en": "2 (1.4–2.5) m",
+            "zh": "2 (1.4–2.5) m"
+          },
+          "published": [
+            {
+              "cite": "usgs_us7000qdyl",
+              "text": {
+                "en": "2.77 m (product)",
+                "zh": "2.77 m（产品）"
+              }
+            }
+          ],
+          "compare": "agree",
+          "note": {
+            "en": "",
+            "zh": ""
+          }
+        },
+        {
+          "quantity": {
+            "en": "Along-strike extent",
+            "zh": "沿走向范围"
+          },
+          "ours": {
+            "en": "FF L80 41 km (projected cells)",
+            "zh": "FF L80 41 km（投影单元）"
+          },
+          "published": [
+            {
+              "cite": "filippova2026",
+              "text": {
+                "en": "135 km (elliptical-source estimate 3 × lmax)",
+                "zh": "135 km（椭圆源估计 3 × lmax）"
+              }
+            }
+          ],
+          "compare": "na",
+          "note": {
+            "en": "Different defined quantities; see the expanded detail.",
+            "zh": "物理量定义不同；详见展开内容。"
+          }
+        },
+        {
+          "quantity": {
+            "en": "Duration",
+            "zh": "持续时间"
+          },
+          "ours": {
+            "en": "FF Tmain 21.8 s; t95 47.4 s",
+            "zh": "FF Tmain 21.8 秒；t95 47.4 秒"
+          },
+          "published": [
+            {
+              "cite": "filippova2026",
+              "text": {
+                "en": "25 s (integral-source estimate 2.5 × Δt)",
+                "zh": "25 秒（积分源估计 2.5 × Δt）"
+              }
+            }
+          ],
+          "compare": "na",
+          "note": {
+            "en": "Different defined quantities; see the expanded detail.",
+            "zh": "物理量定义不同；详见展开内容。"
+          }
+        }
+      ],
+      "metrics": [
+        {
+          "label": {
+            "en": "Rows shown",
+            "zh": "主表物理量"
+          },
+          "value": "6"
+        },
+        {
+          "label": {
+            "en": "Different definitions",
+            "zh": "定义不同"
+          },
+          "value": "2"
+        },
+        {
+          "label": {
+            "en": "Rows in details",
+            "zh": "移至详情"
+          },
+          "value": "0"
+        },
+        {
+          "label": {
+            "en": "Studies retained",
+            "zh": "保留的研究"
+          },
+          "value": "5"
+        }
+      ],
+      "links": [
+        {
+          "href": "data/b2-definition-review-20261231.json",
+          "label": {
+            "en": "Definition review and provenance",
+            "zh": "定义核对与来源"
+          }
+        },
+        {
+          "href": "data/b2-values-20261207.json",
+          "label": {
+            "en": "Historical automated comparison data",
+            "zh": "历史自动比较数据"
+          }
+        }
+      ]
+    },
+    "details": [
+      {
+        "summary": {
+          "en": "Length definitions",
+          "zh": "长度定义"
+        },
+        "paragraphs": [
+          {
+            "en": "This FF model: L80 41 km (projected-cell thresholds); 37.97 km with strike-column interpolation on the same model.",
+            "zh": "本 FF 模型：L80 41 km（投影单元阈值）；同模型按走向列插值为 37.97 km。"
+          },
+          {
+            "en": "[[filippova2026]]: 135 km.",
+            "zh": "[[filippova2026]]：135 km。"
+          },
+          {
+            "en": "[[filippova2026]] (135 km): Surface-wave ellipse major-axis estimator L=3*lmax, not FF cumulative-moment L80. Definitions differ.",
+            "zh": "[[filippova2026]] (135 km)：其长度边界与本模型矩分位长度的对应关系已确认定义不同。"
+          }
+        ]
+      },
+      {
+        "summary": {
+          "en": "Duration definitions",
+          "zh": "持续时间定义"
+        },
+        "paragraphs": [
+          {
+            "en": "This FF model: Tmain 21.8 s; t95 47.4 s. These are separate measures.",
+            "zh": "本 FF 模型：Tmain 21.8 秒；t95 47.4 秒。二者是不同指标。"
+          },
+          {
+            "en": "[[filippova2026]]: 25 s.",
+            "zh": "[[filippova2026]]：25 秒。"
+          },
+          {
+            "en": "[[filippova2026]] (25 s): Integral-source estimator T=2.5*delta_t, not FF Tmain or t95. Definitions differ.",
+            "zh": "[[filippova2026]] (25 s)：其时间起点和结束判据与本模型时间指标的对应关系已确认定义不同。"
+          }
+        ]
+      },
+      {
+        "summary": {
+          "en": "Historical automated comparison figure",
+          "zh": "历史自动比较图"
+        },
+        "figures": [
+          {
+            "src": "b2-values-20261207.png",
+            "primary": false,
+            "alt": {
+              "en": "Historical automatic comparison with superseded classifications",
+              "zh": "历史自动比较，旧分类已过时"
+            },
+            "caption": {
+              "en": "Historical automatically scored comparison; classifications predate the definition review.",
+              "zh": "历史自动评分图；分类产生于物理量定义核对之前。"
+            },
+            "aux": true
+          }
+        ]
+      },
+      {
+        "summary": {
+          "en": "Study descriptions without aggregate labels",
+          "zh": "未汇总判色的研究描述"
+        },
+        "paragraphs": [
+          {
+            "en": "[[filippova2026]] — Point-source and finite-source fits to surface waves.; Mw 7.3, 26 km, shallow plane 208°/22°; 135 km long, 25 s. Full text, checked package.",
+            "zh": "[[filippova2026]] — 面波点源与有限震源拟合。；Mw 7.3，26 km，缓倾面 208°/22°；长 135 km，25 秒。 全文，已核验提取包。"
+          }
+        ]
+      },
+      {
+        "summary": {
+          "en": "Historical automated conclusion",
+          "zh": "历史自动结论"
+        },
+        "paragraphs": [
+          {
+            "en": "Superseded automated assessment retained for provenance.",
+            "zh": "保留已被本次定义核对取代的自动结论供追溯。"
+          },
+          {
+            "en": "Of 6 quantities, 3 agree (centroid or main-slip depth, peak slip, duration), 2 partly agree (M<sub>w</sub>, fault plane), 1 differ (along-strike extent) and 0 cannot be compared. 4 published studies are listed. Published values are not inputs (D-04).",
+            "zh": "6 个物理量中 3 个一致（质心或主滑动深度、最大滑动、持续时间），2 个部分一致（M<sub>w</sub>、断层面），1 个不一致（沿走向范围），0 个不可比。列出 4 项发表研究。发表数值不是输入（D-04）。"
+          }
+        ]
+      }
+    ]
+  },
+  "science_source_updates": {},
+  "science_sources_append": []
+}

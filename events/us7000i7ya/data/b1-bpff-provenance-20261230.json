@@ -1,0 +1,138 @@
+{
+  "event": "84_us7000i7ya",
+  "plane": "NP1",
+  "FF_Tmain_s": 31.7,
+  "FF_t95_s": 31.9,
+  "FF_model_sha256": "896b8d786f6fca5e31e64b49902d6fa96a402ace5d09d3864b20cbdb1de84c1a",
+  "FF_geometry_sha256": [
+    "e85b4f0873fe643cecd7f482b58b4843eb46641f5236eea775362306a12d4b1b",
+    "05b71d4912a0011427d73edceefa725005b2ff2a3870ac19a6e52a5390bd415b"
+  ],
+  "reference_window_selection_s": [
+    0,
+    50
+  ],
+  "display_cutoff_is_not_rupture_end": true,
+  "BP_FF_physical_clock_independently_calibrated": false,
+  "source_window_definition": "Native peakfit source-window center: reference-window centre minus the station-mean travel-time gauge bilinearly interpolated at the continuous fit. Thus the x axis can exceed the reference-window cutoff.",
+  "node_peak_method": "All native-grid local maxima in 3x3 neighborhoods; connected plateaus reduced to one grid node; per-cell power divided by frame incoherent-energy denominator; 1x noise retained as weak, 2x noise is original W40 threshold. No distance suppression, interpolation, PSF/pP filtering or physical-source identification.",
+  "noise_classification": "weak_1x_to_2x denotes normalized statistic >= observed pre-P noise maximum and < original W40 threshold; W40 >=2x. Neither is proof of rupture or statistical confidence.",
+  "spatial_resolution": "Native 0.1 degree node spacing; not demonstrated physical resolution.",
+  "arrays": {
+    "AU": {
+      "psf": "pass",
+      "stations": 41,
+      "pP_cutoff_s": 25.42,
+      "original_noise_max": 2.725173805116925,
+      "w40_threshold": 5.45034761023385,
+      "display_counts": {
+        "w40": 38,
+        "weak_frame": 148,
+        "local_w40": 272,
+        "local_weak": 1509,
+        "display_w40": 255,
+        "display_weak": 637,
+        "display_w40_secondary": 226,
+        "display_weak_secondary": 620,
+        "display_after_pp": 570
+      },
+      "source_sha256": {
+        "result_bmfm.npz": "aa986feaaaf914b3fb02a060c1e26658c0d980200f68d826bdbe03d06a7cfe7c",
+        "source_time_gauge.npz": "b1d4e7e103b15c1e211150325789e5d0b70237bbd38d9944c92a7b1438b92c17",
+        "PEAKS_event.csv": "a612d1f30337c21ca1250311c1cdaf16f1fdd6ed10ded2dff2b3b4dea26b7904",
+        "PEAKS_noise.csv": "aad2da9e4cc9d7775c9f78d72f51e067c44f8e18f369580cbd92e2b954f087f1",
+        "84_us7000i7ya_au_peakfit_clock.csv": "926824eba241a15c1546ea7656cf80c3ca60255304b9476d6cd726242d5157a0",
+        "run_metadata.json": "afeaf1aec4280efcfe409c55e793dacf5bb5dc05f1d8e22a310bfe32daebeec9"
+      },
+      "station_archive_sha256": "77130dc45fd19f21d187293087f09575b4a514e1bed81b71633fed10ded6a01c",
+      "verification": {
+        "all_source_hashes_match": true,
+        "frames_checked": 481,
+        "all_plateaus_once": true,
+        "peak_values_classes_and_gauges_match": true,
+        "pp_and_original_flags_match": true,
+        "exported_peaks": 1781
+      }
+    },
+    "AK": {
+      "psf": "unresolved",
+      "stations": 60,
+      "pP_cutoff_s": 29.02,
+      "original_noise_max": 2.876825221971812,
+      "w40_threshold": 5.753650443943624,
+      "display_counts": {
+        "w40": 86,
+        "weak_frame": 146,
+        "local_w40": 119,
+        "local_weak": 362,
+        "display_w40": 69,
+        "display_weak": 62,
+        "display_w40_secondary": 29,
+        "display_weak_secondary": 56,
+        "display_after_pp": 77
+      },
+      "source_sha256": {
+        "result_bmfm.npz": "4dfb810839e67b878e19bdff132a399f38d2004ee307ffa2ed6d2237f98c36d6",
+        "source_time_gauge.npz": "e26fd37304144667aebf933867e6e2e1b9fa79b6dd5e8cb1c7553ff4d042116d",
+        "PEAKS_event.csv": "1ba7a9e903cb8f88395417e05ccb8d05a043d4ef8ff385d5431f62317ce52e3a",
+        "PEAKS_noise.csv": "de0b724dba66b88424478ef6266adc5e739eb630b3e7780ac4852b9abcfca717",
+        "84_us7000i7ya_ak_peakfit_clock.csv": "9812ceb40fb791c79caa1d2ce0051e7f58d19fb39f1893579b20a1c7357a4442",
+        "run_metadata.json": "0975a96f3b9a504a76bf7604428b760b843ca77da935efc4f34c01cfd6dd4a32"
+      },
+      "station_archive_sha256": "785125278e4be9551a67e903a5469a2f8af4ea27a81a396d80c4066f2538389b",
+      "verification": {
+        "all_source_hashes_match": true,
+        "frames_checked": 481,
+        "all_plateaus_once": true,
+        "peak_values_classes_and_gauges_match": true,
+        "pp_and_original_flags_match": true,
+        "exported_peaks": 481
+      }
+    },
+    "NA": {
+      "psf": "unresolved",
+      "stations": 107,
+      "pP_cutoff_s": 29.7,
+      "original_noise_max": 2.0242249759732585,
+      "w40_threshold": 4.048449951946517,
+      "display_counts": {
+        "w40": 177,
+        "weak_frame": 152,
+        "local_w40": 354,
+        "local_weak": 892,
+        "display_w40": 53,
+        "display_weak": 39,
+        "display_w40_secondary": 7,
+        "display_weak_secondary": 39,
+        "display_after_pp": 43
+      },
+      "source_sha256": {
+        "result_bmfm.npz": "97f8e6e0fed9ea1fdecbfe06b27597215db2b0c38e0a8cc73e1b02ba272e0d83",
+        "source_time_gauge.npz": "127f77a331d147469c6923f7ada560cb472eeceff059f8e6e406fb59921cdaf0",
+        "PEAKS_event.csv": "e8c5014034b8cb4d4f554e051a097b421160f6a4742aeabb5c62797404d2136e",
+        "PEAKS_noise.csv": "d3b64b6ff46ae94e8720441c54291bfac408b94f80697577f062523cb8b4c98b",
+        "84_us7000i7ya_na_peakfit_clock.csv": "1b0cc2e1fac83d3df899722cf1073c24defc5cddd3263d531eb6e76b317ee9b6",
+        "run_metadata.json": "0d17b58b83177ab3b3cea25d60d2638e7754233e8cdfcfbed76a506d471e55d9"
+      },
+      "station_archive_sha256": "fb96ea578c2e333a8299acb3e3947d16cacb0513ec67ea8d46c3413a8e439b68",
+      "verification": {
+        "all_source_hashes_match": true,
+        "frames_checked": 481,
+        "all_plateaus_once": true,
+        "peak_values_classes_and_gauges_match": true,
+        "pp_and_original_flags_match": true,
+        "exported_peaks": 1246
+      }
+    }
+  },
+  "public_data_sha256": {
+    "b1-bpff-peakfit-frames-20261230.csv": "a6c79d2354ee713abeabb51b15b7af482e141c6635588820fd3942bef873af89",
+    "b1-bpff-all-local-peaks-20261230.csv": "b722af44a3e810f27cb8976bd7ff6d3d868dbfa7d2e667b9f796af54270df08b",
+    "b1-bpff-stations-20261230.csv": "fa4ae57de450111b5aacad46ebdb6885b4f7de013d4c394c7dd740ec10b0f3f2",
+    "b1-bpff-history-20261230.json": "a7d1b7bf48828b2198b04c134c3124997ee7906067b3c3e679076d7c10515c4d"
+  },
+  "figure_sha256": {
+    "b1-bpff-peakfit-20261230.png": "854b504128a781f0c476e647db68384b8388e702cbce0bff7b38acd22277a341",
+    "b1-bpff-all-local-peaks-20261230.png": "3882886878711008ce191003f813a2d4a3fdd38eca346cc78d90a1d47f4a3bb3"
+  }
+}

@@ -1,0 +1,369 @@
+{
+ "schema": "m7_b1_final.v1",
+ "event": "69_us6000kdce",
+ "generated": "2026-12-30",
+ "no_new_inversion": true,
+ "final": {
+  "name": "A",
+  "reason": "no candidate passed the rule",
+  "T_main_s": 34.7,
+  "t95_s": 34.2,
+  "peak_slip_m": 1.48,
+  "Mw": 7.167,
+  "L80_km": 65,
+  "centroid_depth_km": 25.2,
+  "strike": 104,
+  "dip": 45,
+  "rake": 272,
+  "objective": 0.201908857,
+  "avg_misfit": 0.1801763163425731
+ },
+ "seeds": [
+  "ctrl",
+  "s13",
+  "s29"
+ ],
+ "runs": {
+  "ctrl": {
+   "T_main_s": 34.7,
+   "t95_s": 34.2,
+   "peak_slip_m": 1.48,
+   "Mw": 7.167,
+   "L80_km": 65,
+   "centroid_depth_km": 25.2,
+   "strike": 104,
+   "dip": 45,
+   "rake": 272,
+   "objective": 0.201908857,
+   "avg_misfit": 0.1801763163425731
+  },
+  "s13": {
+   "T_main_s": 34.6,
+   "t95_s": 33.9,
+   "peak_slip_m": 1.65,
+   "Mw": 7.167,
+   "L80_km": 65,
+   "centroid_depth_km": 24.7,
+   "strike": 104,
+   "dip": 45,
+   "rake": 273,
+   "objective": 0.202155143,
+   "avg_misfit": 0.18045213250259776
+  },
+  "s29": {
+   "T_main_s": 34.4,
+   "t95_s": 32.7,
+   "peak_slip_m": 1.65,
+   "Mw": 7.167,
+   "L80_km": 71,
+   "centroid_depth_km": 25.7,
+   "strike": 104,
+   "dip": 45,
+   "rake": 273,
+   "objective": 0.201739609,
+   "avg_misfit": 0.1806756439968312
+  }
+ },
+ "duration_s": {
+  "value": 34.7,
+  "lo": 32.7,
+  "hi": 34.7
+ },
+ "bp": {
+  "frames": 132,
+  "usable": 0,
+  "near_slip": null
+ },
+ "caps": {
+  "2.0": {
+   "gain": -1.36,
+   "peak": 1.37,
+   "t95": 38.1,
+   "passes": false
+  },
+  "2.5": {
+   "gain": -0.36,
+   "peak": 1.46,
+   "t95": 35.7,
+   "passes": false
+  },
+  "3.125": {
+   "gain": 0.0,
+   "peak": 1.593333333333333
+  },
+  "4.0": {
+   "gain": -0.16,
+   "peak": 1.54,
+   "t95": 33.0,
+   "passes": false
+  },
+  "5.0": {
+   "gain": 0.84,
+   "peak": 1.61,
+   "t95": 31.7,
+   "passes": false
+  },
+  "6.0": {
+   "gain": 0.13,
+   "peak": 1.61,
+   "t95": 31.3,
+   "passes": false
+  }
+ },
+ "stage1": {
+  "seed_noise_pct": 0.21,
+  "plane": {
+   "resolved": false,
+   "a_plane": "NP1",
+   "other_plane": "NP2",
+   "mean_gap_pct": 0.26,
+   "noise_both_planes_pct": 1.28,
+   "a_r1_pct": 1.01,
+   "resolved_at_median_noise": false,
+   "text": "three seeds per plane: NP2 mean objective +0.26 % against NP1; larger seed noise 1.28 %: not resolved"
+  },
+  "peak_slip_range_m": [
+   1.31,
+   2.11
+  ],
+  "vmax_status": "bracketed_weakly",
+  "vmax_text": "best 5 km/s and bracketed at the own noise 0.21 %, but not at the median noise of the 62 events (2.02 %): not called resolved",
+  "candidates": {
+   "V2": {
+    "mean_gain_pct": -1.36,
+    "margin_noise_units": -6.61,
+    "margin_pooled": -0.67,
+    "data_misfit_change_pct": 3.46,
+    "n_seeds": 3,
+    "objectives": [
+     0.204307586,
+     0.205742449,
+     0.204002783
+    ],
+    "edge_pct": 9.5,
+    "t95_s": 38.1,
+    "peak_slip_m": 1.37,
+    "passes": false,
+    "reasons": [
+     "gain -1.36 % <= noise 0.21 %",
+     "data misfit +3.46 %"
+    ],
+    "best_seed_run": "V2_s29"
+   },
+   "V2.5": {
+    "mean_gain_pct": -0.36,
+    "margin_noise_units": -1.77,
+    "margin_pooled": -0.18,
+    "data_misfit_change_pct": 1.24,
+    "n_seeds": 3,
+    "objectives": [
+     0.202766746,
+     0.204113096,
+     0.201126784
+    ],
+    "edge_pct": 9.8,
+    "t95_s": 35.7,
+    "peak_slip_m": 1.46,
+    "passes": false,
+    "reasons": [
+     "gain -0.36 % <= noise 0.21 %",
+     "data misfit +1.24 %"
+    ],
+    "best_seed_run": "V2.5_s29"
+   },
+   "V4": {
+    "mean_gain_pct": -0.16,
+    "margin_noise_units": -0.8,
+    "margin_pooled": -0.08,
+    "data_misfit_change_pct": -0.85,
+    "n_seeds": 3,
+    "objectives": [
+     0.204298958,
+     0.201045439,
+     0.201454028
+    ],
+    "edge_pct": 13.2,
+    "t95_s": 33.0,
+    "peak_slip_m": 1.54,
+    "passes": false,
+    "reasons": [
+     "gain -0.16 % <= noise 0.21 %",
+     "edge share 13 -> 13 %"
+    ],
+    "best_seed_run": "V4_s13"
+   },
+   "V5": {
+    "mean_gain_pct": 0.84,
+    "margin_noise_units": 4.06,
+    "margin_pooled": 0.41,
+    "data_misfit_change_pct": -1.49,
+    "n_seeds": 3,
+    "objectives": [
+     0.200170323,
+     0.201327294,
+     0.199235439
+    ],
+    "edge_pct": 13.1,
+    "t95_s": 31.7,
+    "peak_slip_m": 1.61,
+    "passes": false,
+    "reasons": [
+     "edge share 13 -> 13 %"
+    ],
+    "best_seed_run": "V5_s29"
+   },
+   "edge1": {
+    "mean_gain_pct": -0.93,
+    "margin_noise_units": -4.53,
+    "margin_pooled": -0.46,
+    "data_misfit_change_pct": 0.27,
+    "n_seeds": 3,
+    "objectives": [
+     0.20226863,
+     0.2060581,
+     0.203126416
+    ],
+    "edge_pct": 8.1,
+    "t95_s": 43.8,
+    "peak_slip_m": 1.36,
+    "passes": false,
+    "reasons": [
+     "gain -0.93 % <= noise 0.21 %",
+     "data misfit +0.27 %",
+     "t95 34 -> 44 s (tail)"
+    ],
+    "best_seed_run": "edge1"
+   },
+   "V6": {
+    "mean_gain_pct": 0.13,
+    "margin_noise_units": 0.64,
+    "margin_pooled": 0.06,
+    "data_misfit_change_pct": -2.1,
+    "n_seeds": 3,
+    "objectives": [
+     0.201655105,
+     0.201072037,
+     0.202281103
+    ],
+    "edge_pct": 11.8,
+    "t95_s": 31.3,
+    "peak_slip_m": 1.61,
+    "passes": false,
+    "reasons": [
+     "gain 0.13 % <= noise 0.21 %"
+    ],
+    "best_seed_run": "V6_s13"
+   }
+  },
+  "time_caps": {},
+  "review": null,
+  "fm": {
+   "source": "mechanism.json",
+   "profile": "v05",
+   "eps_signed": 0.0924,
+   "non_dc_pct": 18.5,
+   "iso_over_m0": 0.0,
+   "fm_class": [
+    1,
+    [
+     "no flags"
+    ]
+   ],
+   "stability_deg": 0.567,
+   "depth_km": 6.0,
+   "centroid": {
+    "time_s": 30.0,
+    "north_km": 37.5,
+    "east_km": -37.5,
+    "depth_km": 6.0,
+    "duration_s": 50.0
+   },
+   "reading": "within 1 sigma of the artefact range (17.2-40.8 %)"
+  },
+  "bp": {
+   "arrays": {
+    "AK": {
+     "stations": 34,
+     "psf": "unresolved",
+     "half_power_km2": 8761,
+     "sidelobe": 0.586,
+     "cutoff_s": 3.72,
+     "frames_before_pP": 0,
+     "bp_end20_s": null
+    },
+    "AU": {
+     "stations": 97,
+     "psf": "pass",
+     "half_power_km2": 569,
+     "sidelobe": 0.423,
+     "cutoff_s": 3.21,
+     "frames_before_pP": 0,
+     "bp_end20_s": null
+    },
+    "NA": {
+     "stations": 77,
+     "psf": "unresolved",
+     "half_power_km2": 19456,
+     "sidelobe": 0.893,
+     "cutoff_s": 3.83,
+     "frames_before_pP": 0,
+     "bp_end20_s": null
+    }
+   },
+   "psf_pass": [
+    "AU"
+   ],
+   "PxpP": {},
+   "min25_sandbox": {},
+   "status": "PSF pass AU; frames before pP: AU 0"
+  },
+  "contamination": {
+   "events_M65_in_windows": [
+    {
+     "id": "us6000kdcu",
+     "dt_s": 1135.2,
+     "mag": 6.5,
+     "distance_deg": 0.1,
+     "depth_km": 10,
+     "place": "southeast of the Loyalty Islands",
+     "windows": [
+      "wphase",
+      "ff_surface"
+     ],
+     "moment_ratio": 0.126
+    }
+   ],
+   "flag": true,
+   "minor": false,
+   "text": "M6.5 at +1135 s, 0.1 deg, 13 % of the moment, in wphase/ff_surface",
+   "other": [
+    {
+     "id": "us6000kdcu",
+     "dt_s": 1135.2,
+     "mag": 6.5,
+     "distance_deg": 0.1,
+     "depth_km": 10,
+     "place": "southeast of the Loyalty Islands",
+     "windows": [
+      "wphase",
+      "ff_surface"
+     ],
+     "moment_ratio": 0.126
+    }
+   ]
+  },
+  "confidence": "III",
+  "for_researcher": [
+   "Contamination: M6.5 at +1135 s, 0.1 deg, 13 % of the moment, in wphase/ff_surface. Upper bound of the Mw bias if all of it were added: +0.03"
+  ],
+  "lesson_refs": [
+   {
+    "cite": "roger2025b",
+    "page": null,
+    "lesson": "An Mw 7.7 occurred nearby. The abstract says about 1 h before, but dates the Mw 7.7 to 19 May while this event is at 20 May 01:51 UTC: compute the interval from the origin times and check the long-period noise window for its coda.",
+    "applies_to": "FM",
+    "outcome": "checked with catalogue origin times: M6.5 at +1135 s, 0.1 deg, 13 % of the moment, in wphase/ff_surface"
+   }
+  ]
+ }
+}

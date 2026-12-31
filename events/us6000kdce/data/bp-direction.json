@@ -1,0 +1,50 @@
+{
+ "rule": "W56: generated from bp/BP_W40_FRAMES_*.csv; az = degrees clockwise from north from the epicentre to the peak; interpretable = W40 pass and window centre <= depth-phase cutoff and <= FF t95 + 10 s",
+ "T95_assumed_s": 34.2,
+ "interpretation_window_s": [
+  0,
+  44.2
+ ],
+ "arrays": {
+  "AK": {
+   "W37": "unresolved",
+   "pP_cutoff_window_centre_s": 3.72,
+   "W62": "marginal",
+   "interpretable": null,
+   "contaminated_not_interpreted": {
+    "n": 34,
+    "n_two_peaks": 34
+   },
+   "text_en": "AK: depth-phase cutoff 3.7 s is before the first window centre (5 s), so no frame is interpretable; BP direction, length and duration are not attainable (W62)."
+  },
+  "AU": {
+   "W37": "pass",
+   "pP_cutoff_window_centre_s": 3.21,
+   "W62": "marginal",
+   "interpretable": null,
+   "contaminated_not_interpreted": {
+    "n": 40,
+    "n_two_peaks": 26,
+    "max_dist_km": 79.0,
+    "az_at_max": 245.0,
+    "compass_at_max": "WSW",
+    "t_at_max": 30.0,
+    "mean_dist_km": 7.7,
+    "mean_az_deg": 252,
+    "mean_compass": "WSW"
+   },
+   "text_en": "AU: depth-phase cutoff 3.2 s is before the first window centre (5 s), so no frame is interpretable; BP direction, length and duration are not attainable (W62). For reference only (pP-contaminated, not interpreted): farthest single-peak W40-pass frame 79.0 km toward 245 deg (WSW) at 30 s; mean position of 14 frames 0-44 s 7.7 km toward 252 deg (WSW); W37 pass."
+  },
+  "NA": {
+   "W37": "unresolved",
+   "pP_cutoff_window_centre_s": 3.83,
+   "W62": "marginal",
+   "interpretable": null,
+   "contaminated_not_interpreted": {
+    "n": 40,
+    "n_two_peaks": 40
+   },
+   "text_en": "NA: depth-phase cutoff 3.8 s is before the first window centre (5 s), so no frame is interpretable; BP direction, length and duration are not attainable (W62)."
+  }
+ }
+}

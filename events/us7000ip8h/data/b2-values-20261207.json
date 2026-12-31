@@ -1,0 +1,104 @@
+{
+ "schema": "b2_values.v1",
+ "event_id": "us7000ip8h",
+ "generated": "2026-12-30",
+ "no_new_inversion": true,
+ "rules": "agree: gap between the ranges <= 0.1 Mw, 20 % (slip, extent, duration), 10 km, 20 deg between fault planes; partial: <= twice that; differ: beyond",
+ "source_files": [
+  "b1-final-20261230.json",
+  "fm-selected.json",
+  "lit.json (blit.v1)"
+ ],
+ "rows": [
+  {
+   "key": "Mw",
+   "min_span": 0.3,
+   "quantity": "Mw",
+   "unit": "",
+   "ours": {
+    "value": 6.986,
+    "lo": 6.986,
+    "hi": 6.988,
+    "source": "FM; bar incl. FF"
+   },
+   "published": [
+    {
+     "cite": "usgs",
+     "kind": "Mww",
+     "value": 6.96,
+     "lo": 6.96,
+     "hi": 6.96,
+     "product": true,
+     "gap": 0.026,
+     "compare": "agree",
+     "label": "USGS product"
+    }
+   ],
+   "compare": "agree",
+   "fm_depth_floor": null
+  },
+  {
+   "key": "plane",
+   "min_span": null,
+   "quantity": "Fault plane (strike/dip)",
+   "unit": "",
+   "ours": {
+    "value": null
+   },
+   "published": [
+    {
+     "cite": "usgs",
+     "kind": "Mww",
+     "nps": [
+      [
+       254.21,
+       12.88,
+       -72.72
+      ],
+      [
+       56.52,
+       77.71,
+       -93.89
+      ]
+     ],
+     "product": true,
+     "misfit_deg": 3,
+     "compare": "agree",
+     "label": "USGS product"
+    }
+   ],
+   "compare": "agree",
+   "fm_depth_floor": null
+  },
+  {
+   "key": "depth",
+   "min_span": null,
+   "quantity": "Moment-centroid or main-slip depth",
+   "unit": "km",
+   "ours": {
+    "value": 578.7,
+    "lo": 560.0,
+    "hi": 578.8,
+    "source": "B1 final FF; bar incl. FM"
+   },
+   "published": [
+    {
+     "cite": "usgs",
+     "kind": "Mww",
+     "value": 580.5,
+     "lo": 580.5,
+     "hi": 580.5,
+     "product": true,
+     "compare": "partial",
+     "by_model": {
+      "FF": "agree",
+      "FM": "differ"
+     },
+     "label": "USGS product"
+    }
+   ],
+   "compare": "partial",
+   "fm_depth_floor": false
+  }
+ ]
+}

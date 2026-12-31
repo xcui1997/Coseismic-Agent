@@ -1,0 +1,295 @@
+{
+ "schema": "m7_b1_final.v1",
+ "event": "62_us6000n8tq",
+ "generated": "2026-12-30",
+ "no_new_inversion": true,
+ "final": {
+  "name": "A",
+  "reason": "no candidate passed the rule",
+  "T_main_s": 17.4,
+  "t95_s": 28.6,
+  "peak_slip_m": 1.73,
+  "Mw": 7.085,
+  "L80_km": 32,
+  "centroid_depth_km": 24.5,
+  "strike": 321,
+  "dip": 20,
+  "rake": 69,
+  "objective": 0.156255364,
+  "avg_misfit": 0.13457915543443444
+ },
+ "seeds": [
+  "ctrl",
+  "s13",
+  "s29"
+ ],
+ "runs": {
+  "ctrl": {
+   "T_main_s": 17.4,
+   "t95_s": 28.6,
+   "peak_slip_m": 1.73,
+   "Mw": 7.085,
+   "L80_km": 32,
+   "centroid_depth_km": 24.5,
+   "strike": 321,
+   "dip": 20,
+   "rake": 69,
+   "objective": 0.156255364,
+   "avg_misfit": 0.13457915543443444
+  },
+  "s13": {
+   "T_main_s": 17.5,
+   "t95_s": 26.9,
+   "peak_slip_m": 1.78,
+   "Mw": 7.086,
+   "L80_km": 32,
+   "centroid_depth_km": 23.9,
+   "strike": 321,
+   "dip": 20,
+   "rake": 68,
+   "objective": 0.160716534,
+   "avg_misfit": 0.13544095093391254
+  },
+  "s29": {
+   "T_main_s": 18.2,
+   "t95_s": 27.6,
+   "peak_slip_m": 1.66,
+   "Mw": 7.086,
+   "L80_km": 27,
+   "centroid_depth_km": 24.6,
+   "strike": 321,
+   "dip": 20,
+   "rake": 69,
+   "objective": 0.158664644,
+   "avg_misfit": 0.1345724697995158
+  }
+ },
+ "duration_s": {
+  "value": 17.4,
+  "lo": 17.4,
+  "hi": 28.6
+ },
+ "bp": {
+  "frames": 92,
+  "usable": 0,
+  "near_slip": null
+ },
+ "caps": {
+  "2.0": {
+   "gain": -0.67,
+   "peak": 2.47,
+   "t95": 29.9,
+   "passes": false
+  },
+  "2.5": {
+   "gain": 0.6,
+   "peak": 1.95,
+   "t95": 28.3,
+   "passes": false
+  },
+  "3.125": {
+   "gain": 0.0,
+   "peak": 1.7233333333333334
+  },
+  "4.0": {
+   "gain": 1.8,
+   "peak": 1.45,
+   "t95": 28.0,
+   "passes": false
+  },
+  "5.0": {
+   "gain": 0.68,
+   "peak": 1.32,
+   "t95": 26.5,
+   "passes": false
+  }
+ },
+ "stage1": {
+  "seed_noise_pct": 2.86,
+  "plane": {
+   "resolved": false,
+   "a_plane": "NP2",
+   "other_plane": "NP1",
+   "mean_gap_pct": -1.08,
+   "noise_both_planes_pct": 2.86,
+   "a_r1_pct": 1.01,
+   "resolved_at_median_noise": false,
+   "text": "three seeds per plane: NP1 mean objective -1.08 % against NP2; larger seed noise 2.86 %: not resolved"
+  },
+  "peak_slip_range_m": [
+   1.16,
+   1.98
+  ],
+  "vmax_status": "flat",
+  "vmax_text": "all caps within the noise 2.86 % of the best",
+  "candidates": {
+   "V2": {
+    "mean_gain_pct": -0.67,
+    "margin_noise_units": -0.23,
+    "margin_pooled": -0.33,
+    "data_misfit_change_pct": 1.72,
+    "n_seeds": 3,
+    "objectives": [
+     0.161667943,
+     0.160706148,
+     0.156439975
+    ],
+    "edge_pct": 2.0,
+    "t95_s": 29.9,
+    "peak_slip_m": 2.47,
+    "passes": false,
+    "reasons": [
+     "gain -0.67 % <= noise 2.86 %",
+     "data misfit +1.72 %"
+    ],
+    "best_seed_run": "V2_s29"
+   },
+   "V2.5": {
+    "mean_gain_pct": 0.6,
+    "margin_noise_units": 0.21,
+    "margin_pooled": 0.29,
+    "data_misfit_change_pct": 0.83,
+    "n_seeds": 3,
+    "objectives": [
+     0.157856286,
+     0.157850146,
+     0.157097667
+    ],
+    "edge_pct": 2.7,
+    "t95_s": 28.3,
+    "peak_slip_m": 1.95,
+    "passes": false,
+    "reasons": [
+     "gain 0.60 % <= noise 2.86 %",
+     "data misfit +0.83 %"
+    ],
+    "best_seed_run": "V2.5_s29"
+   },
+   "V4": {
+    "mean_gain_pct": 1.8,
+    "margin_noise_units": 0.63,
+    "margin_pooled": 0.89,
+    "data_misfit_change_pct": -1.36,
+    "n_seeds": 3,
+    "objectives": [
+     0.157149553,
+     0.15872103,
+     0.151222929
+    ],
+    "edge_pct": 3.6,
+    "t95_s": 28.0,
+    "peak_slip_m": 1.45,
+    "passes": false,
+    "reasons": [
+     "gain 1.80 % <= noise 2.86 %"
+    ],
+    "best_seed_run": "V4_s29"
+   },
+   "V5": {
+    "mean_gain_pct": 0.68,
+    "margin_noise_units": 0.24,
+    "margin_pooled": 0.34,
+    "data_misfit_change_pct": -1.51,
+    "n_seeds": 3,
+    "objectives": [
+     0.156351194,
+     0.157693595,
+     0.158365548
+    ],
+    "edge_pct": 3.9,
+    "t95_s": 26.5,
+    "peak_slip_m": 1.32,
+    "passes": false,
+    "reasons": [
+     "gain 0.68 % <= noise 2.86 %"
+    ],
+    "best_seed_run": "V5"
+   }
+  },
+  "time_caps": {
+   "T17": {
+    "t_latest_s": 17.4,
+    "data_misfit_change_pct": 0.66,
+    "t95_s": 18.7,
+    "allowed": true
+   },
+   "T23": {
+    "t_latest_s": 23.0,
+    "data_misfit_change_pct": 0.65,
+    "t95_s": 21.9,
+    "allowed": true
+   }
+  },
+  "review": null,
+  "fm": {
+   "source": "mechanism.json",
+   "profile": "v06",
+   "eps_signed": -0.0626,
+   "non_dc_pct": 12.5,
+   "iso_over_m0": 0.0,
+   "fm_class": [
+    2,
+    [
+     "duration clamped",
+     "gate tier medium"
+    ]
+   ],
+   "stability_deg": 3.739,
+   "depth_km": 20.0,
+   "centroid": {
+    "time_s": 7.5,
+    "north_km": 12.5,
+    "east_km": -50.0,
+    "depth_km": 20.0,
+    "duration_s": 20.0
+   },
+   "reading": "below the GCMT artefact mean 17.2 %"
+  },
+  "bp": {
+   "arrays": {
+    "EU": {
+     "stations": 54,
+     "psf": "unresolved",
+     "half_power_km2": 7732,
+     "sidelobe": 0.476,
+     "cutoff_s": 2.79,
+     "frames_before_pP": 0,
+     "bp_end20_s": null
+    },
+    "NA": {
+     "stations": 206,
+     "psf": "unresolved",
+     "half_power_km2": 3688,
+     "sidelobe": 0.334,
+     "cutoff_s": 2.57,
+     "frames_before_pP": 0,
+     "bp_end20_s": null
+    }
+   },
+   "psf_pass": [],
+   "PxpP": {},
+   "min25_sandbox": {},
+   "status": "no PSF pass (EU, NA)"
+  },
+  "contamination": {
+   "events_M65_in_windows": [],
+   "flag": false,
+   "minor": false,
+   "text": "no other M >= 6.5 in the windows",
+   "other": []
+  },
+  "confidence": "III",
+  "for_researcher": [
+   "The other plane NP1 has the lower three-seed mean (-1.08 %, within noise); A's lower-objective plane is a single-seed choice."
+  ],
+  "lesson_refs": [
+   {
+    "cite": "chalumeau2026",
+    "page": null,
+    "lesson": "Interface event at the edge of a flat-to-steep slab transition: compare the FF plane with the local Slab2 strike and dip, not one regional value.",
+    "applies_to": "FF",
+    "outcome": "not run in stage 1"
+   }
+  ]
+ }
+}

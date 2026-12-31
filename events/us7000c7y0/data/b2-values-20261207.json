@@ -1,0 +1,414 @@
+{
+ "schema": "b2_values.v1",
+ "event_id": "us7000c7y0",
+ "generated": "2026-12-30",
+ "no_new_inversion": true,
+ "rules": "agree: gap between the ranges <= 0.1 Mw, 20 % (slip, extent, duration), 10 km, 20 deg between fault planes; partial: <= twice that; differ: beyond",
+ "source_files": [
+  "b1-final-20261230.json",
+  "fm-selected.json",
+  "lit.json (blit.v1)"
+ ],
+ "rows": [
+  {
+   "key": "Mw",
+   "min_span": 0.3,
+   "quantity": "Mw",
+   "unit": "",
+   "ours": {
+    "value": 7.004,
+    "lo": 7.002,
+    "hi": 7.004,
+    "source": "FM; bar incl. FF"
+   },
+   "published": [
+    {
+     "cite": "aknc2021",
+     "value": 7.0,
+     "lo": 7.0,
+     "hi": 7.0,
+     "product": false,
+     "gap": 0.002,
+     "compare": "agree",
+     "label": "Ak\u0131nc\u0131 2021"
+    },
+    {
+     "cite": "sakkas2021",
+     "value": 7.01,
+     "lo": 7.01,
+     "hi": 7.01,
+     "product": false,
+     "gap": 0.006,
+     "compare": "agree",
+     "label": "Sakkas 2021"
+    },
+    {
+     "cite": "lentas2021",
+     "value": 7.0,
+     "lo": 7.0,
+     "hi": 7.0,
+     "product": false,
+     "gap": 0.002,
+     "compare": "agree",
+     "label": "Lentas 2021"
+    },
+    {
+     "cite": "ganas2021",
+     "value": 6.92,
+     "lo": 6.92,
+     "hi": 6.92,
+     "product": false,
+     "gap": 0.082,
+     "compare": "agree",
+     "label": "Ganas 2021"
+    },
+    {
+     "cite": "kutschera2026",
+     "value": 6.98,
+     "lo": 6.97,
+     "hi": 6.99,
+     "product": false,
+     "gap": 0.012,
+     "compare": "agree",
+     "label": "Kutschera 2026"
+    },
+    {
+     "cite": "usgs",
+     "kind": "Mww",
+     "value": 7.01,
+     "lo": 7.01,
+     "hi": 7.01,
+     "product": true,
+     "gap": 0.006,
+     "compare": "agree",
+     "label": "USGS product"
+    }
+   ],
+   "compare": "agree",
+   "fm_depth_floor": null
+  },
+  {
+   "key": "plane",
+   "min_span": null,
+   "quantity": "Fault plane (strike/dip)",
+   "unit": "",
+   "ours": {
+    "value": null
+   },
+   "published": [
+    {
+     "cite": "aknc2021",
+     "strike": 285,
+     "dip": 38,
+     "product": false,
+     "misfit_deg": 10,
+     "matches": "NP2",
+     "angles_deg": [
+      83,
+      10
+     ],
+     "compare": "partial",
+     "label": "Ak\u0131nc\u0131 2021"
+    },
+    {
+     "cite": "usgs",
+     "kind": "Mww",
+     "nps": [
+      [
+       275.93,
+       29.48,
+       -87.78
+      ],
+      [
+       93.37,
+       60.55,
+       -91.26
+      ]
+     ],
+     "product": true,
+     "misfit_deg": 16,
+     "compare": "agree",
+     "label": "USGS product"
+    }
+   ],
+   "compare": "partial",
+   "fm_depth_floor": null
+  },
+  {
+   "key": "depth",
+   "min_span": null,
+   "quantity": "Moment-centroid or main-slip depth",
+   "unit": "km",
+   "ours": {
+    "value": 28.6,
+    "lo": 6.0,
+    "hi": 29.6,
+    "source": "B1 final FF; bar incl. FM"
+   },
+   "published": [
+    {
+     "cite": "ganas2021",
+     "value": 5.1,
+     "lo": 5.1,
+     "hi": 5.1,
+     "product": false,
+     "compare": "partial",
+     "by_model": {
+      "FF": "differ",
+      "FM": "agree"
+     },
+     "label": "Ganas 2021"
+    },
+    {
+     "cite": "chousianitis2021",
+     "value": 7,
+     "lo": 7,
+     "hi": 7,
+     "product": false,
+     "compare": "partial",
+     "by_model": {
+      "FF": "differ",
+      "FM": "agree"
+     },
+     "label": "Chousianitis 2021"
+    },
+    {
+     "cite": "usgs",
+     "kind": "Mww",
+     "value": 11.5,
+     "lo": 11.5,
+     "hi": 11.5,
+     "product": true,
+     "compare": "partial",
+     "by_model": {
+      "FF": "partial",
+      "FM": "agree"
+     },
+     "label": "USGS product"
+    }
+   ],
+   "compare": "partial",
+   "fm_depth_floor": false
+  },
+  {
+   "key": "peak_slip",
+   "min_span": null,
+   "quantity": "Peak slip",
+   "unit": "m",
+   "ours": {
+    "value": 1.18,
+    "lo": 1.0,
+    "hi": 1.71,
+    "source": "B1 final; bar = test range"
+   },
+   "published": [
+    {
+     "cite": "aknc2021",
+     "value": 2.75,
+     "lo": 2.5,
+     "hi": 3.0,
+     "product": false,
+     "gap": 0.79,
+     "compare": "partial",
+     "label": "Ak\u0131nc\u0131 2021"
+    },
+    {
+     "cite": "lentas2021",
+     "value": 2.5,
+     "lo": 2.5,
+     "hi": 2.5,
+     "product": false,
+     "gap": 0.79,
+     "compare": "partial",
+     "label": "Lentas 2021"
+    },
+    {
+     "cite": "kutschera2026",
+     "value": 2.5300000000000002,
+     "lo": 2.46,
+     "hi": 2.6,
+     "product": false,
+     "gap": 0.75,
+     "compare": "partial",
+     "label": "Kutschera 2026"
+    },
+    {
+     "cite": "sun2024",
+     "value": 3.3,
+     "lo": 3.3,
+     "hi": 3.3,
+     "product": false,
+     "gap": 1.59,
+     "compare": "differ",
+     "label": "Sun 2024"
+    },
+    {
+     "cite": "chousianitis2021",
+     "value": 4.6,
+     "lo": 4.6,
+     "hi": 4.6,
+     "product": false,
+     "gap": 2.89,
+     "compare": "differ",
+     "label": "Chousianitis 2021"
+    },
+    {
+     "cite": "plicka2022b",
+     "value": 2.4,
+     "lo": 2.4,
+     "hi": 2.4,
+     "product": false,
+     "gap": 0.69,
+     "compare": "partial",
+     "label": "Plicka 2022b"
+    },
+    {
+     "cite": "usgs",
+     "value": 4.5,
+     "lo": 4.37,
+     "hi": 4.64,
+     "product": true,
+     "gap": 2.66,
+     "compare": "differ",
+     "label": "USGS product"
+    }
+   ],
+   "compare": "partial",
+   "fm_depth_floor": null
+  },
+  {
+   "key": "length",
+   "min_span": null,
+   "quantity": "Along-strike extent (ours: L80)",
+   "unit": "km",
+   "ours": {
+    "value": 63,
+    "lo": 59,
+    "hi": 63,
+    "source": "B1 final, L80"
+   },
+   "published": [
+    {
+     "cite": "aknc2021",
+     "value": 40,
+     "lo": 40,
+     "hi": 40,
+     "product": false,
+     "gap": 19,
+     "compare": "differ",
+     "label": "Ak\u0131nc\u0131 2021"
+    },
+    {
+     "cite": "sakkas2021",
+     "value": 35,
+     "lo": 35,
+     "hi": 35,
+     "product": false,
+     "gap": 24,
+     "compare": "differ",
+     "label": "Sakkas 2021"
+    },
+    {
+     "cite": "ganas2021",
+     "value": 40,
+     "lo": 37,
+     "hi": 43,
+     "product": false,
+     "gap": 16,
+     "compare": "partial",
+     "label": "Ganas 2021"
+    },
+    {
+     "cite": "chousianitis2021",
+     "value": 30,
+     "lo": 30,
+     "hi": 30,
+     "product": false,
+     "gap": 29,
+     "compare": "differ",
+     "label": "Chousianitis 2021"
+    },
+    {
+     "cite": "aktug2021",
+     "value": 43.1,
+     "lo": 43.1,
+     "hi": 43.1,
+     "product": false,
+     "gap": 15.9,
+     "compare": "partial",
+     "label": "Aktug 2021"
+    }
+   ],
+   "compare": "partial",
+   "fm_depth_floor": null
+  },
+  {
+   "key": "duration",
+   "min_span": null,
+   "quantity": "Duration",
+   "unit": "s",
+   "ours": {
+    "value": 44.0,
+    "lo": 39.9,
+    "hi": 44.9,
+    "source": "B1 joint"
+   },
+   "published": [
+    {
+     "cite": "kutschera2026",
+     "value": 17.5,
+     "lo": 17,
+     "hi": 18,
+     "product": false,
+     "gap": 21.9,
+     "compare": "differ",
+     "label": "Kutschera 2026"
+    },
+    {
+     "cite": "sun2024",
+     "value": 20,
+     "lo": 20,
+     "hi": 20,
+     "product": false,
+     "gap": 19.9,
+     "compare": "differ",
+     "label": "Sun 2024"
+    },
+    {
+     "cite": "plicka2022b",
+     "value": 20,
+     "lo": 20,
+     "hi": 20,
+     "product": false,
+     "gap": 19.9,
+     "compare": "differ",
+     "label": "Plicka 2022b"
+    }
+   ],
+   "compare": "differ",
+   "fm_depth_floor": null
+  },
+  {
+   "key": "rupture_speed",
+   "min_span": null,
+   "quantity": "Rupture speed",
+   "unit": "km/s",
+   "ours": {
+    "value": null
+   },
+   "published": [
+    {
+     "cite": "madlazim2021",
+     "value": 3.45,
+     "lo": 1.9,
+     "hi": 5,
+     "product": false,
+     "compare": "na",
+     "label": "Madlazim 2021"
+    }
+   ],
+   "compare": "na",
+   "fm_depth_floor": null
+  }
+ ]
+}

@@ -1,0 +1,318 @@
+{
+  "schema": "b2_definition_review.v1",
+  "event": "54_us7000ip0l",
+  "review_sha256": "e2ff5ec740357d89dede40ef284c1c9e608d041de61677692d092ce4f48d9b9d",
+  "selected_model_sha256": "ec182db3490c316ee12c7f2e15b4082da88667e6925cd91b99e95a07ca27ab8d",
+  "reviewed_quantities": [
+    {
+      "event": "54_us7000ip0l",
+      "quantity": "length",
+      "old_label": "agree",
+      "review_status": "confirmed_different",
+      "citations": [
+        {
+          "cite": "prt2024",
+          "status": "different",
+          "url": "https://baltica.gamtc.lt/administravimas/uploads/06__pirti_et_al__baltica_37_1_664c58917ec91.pdf",
+          "page": "article p.59 abstract, p.64 discussion",
+          "value": "50 × 35 km",
+          "reason": "reported model dimensions under assumed west dip; axis of the 50 km and independent model provenance not established",
+          "source": "independent_b.json",
+          "access": "publisher full PDF read via web"
+        }
+      ],
+      "selected_model_run": "ctrl",
+      "selected_model_sha256": "ec182db3490c316ee12c7f2e15b4082da88667e6925cd91b99e95a07ca27ab8d",
+      "ff_centroid_depth_km": 40.7284,
+      "ff_peak_slip_cell_centre_depth_km": 43.3876,
+      "fm_centroid_depth_km": 50.0,
+      "page_l80_projected_discrete_km": 51.0,
+      "same_model_l80_column_interpolated_km": 53.851
+    }
+  ],
+  "b2": {
+    "studies": [
+      {
+        "cite": "usgs_us7000ip0l",
+        "method": {
+          "en": "Agency moment tensor and finite fault",
+          "zh": "机构矩张量与有限断层"
+        },
+        "finding": {
+          "en": "Mww 7.3, 45.5 km; finite fault peak slip 1.56 m",
+          "zh": "Mww 7.3, 45.5 km；有限断层最大滑动 1.56 m"
+        },
+        "compare": "agree",
+        "note": {
+          "en": "Agency product; comparison only.",
+          "zh": "机构产品；仅作对照。"
+        }
+      }
+    ],
+    "feedback": [
+      {
+        "date": "2026-12-30",
+        "source": {
+          "en": "researcher",
+          "zh": "研究者"
+        },
+        "text": {
+          "en": "Rupture-speed caps: keep A and report the range; event 44 uses 4 km/s.",
+          "zh": "破裂速度上限：保留 A 并报告范围；事件 44 用 4 km/s。"
+        },
+        "result": {
+          "en": "The 6 km/s cap changed the objective by -2.7 % (1.0× noise). A model kept; range shown in B1.",
+          "zh": "6 km/s 上限使目标函数变化 -2.7%（噪声的 1.0 倍）。保留 A 模型；范围列于 B1。"
+        },
+        "decision": "recorded"
+      }
+    ],
+    "verdict": {
+      "en": "Different definitions and comparisons requiring further checks are documented with their sources in the expanded details.",
+      "zh": "定义不同的量、仍需核对的比较及其来源见展开内容。"
+    },
+    "values": {
+      "rows": [
+        {
+          "quantity": {
+            "en": "M<sub>w</sub>",
+            "zh": "M<sub>w</sub>"
+          },
+          "ours": {
+            "en": "7.34 (FM), 7.34 (FF)",
+            "zh": "7.34 (FM), 7.34 (FF)"
+          },
+          "published": [
+            {
+              "cite": "usgs_us7000ip0l",
+              "text": {
+                "en": "7.31 (product)",
+                "zh": "7.31（产品）"
+              }
+            }
+          ],
+          "compare": "agree",
+          "note": {
+            "en": "",
+            "zh": ""
+          }
+        },
+        {
+          "quantity": {
+            "en": "Fault plane",
+            "zh": "断层面"
+          },
+          "ours": {
+            "en": "32/40/102 · 196/51/80",
+            "zh": "32/40/102 · 196/51/80"
+          },
+          "published": [
+            {
+              "cite": "usgs_us7000ip0l",
+              "text": {
+                "en": "188/40/67 or 37/54/108 (product)",
+                "zh": "188/40/67 或 37/54/108（产品）"
+              }
+            }
+          ],
+          "compare": "agree",
+          "note": {
+            "en": "Both nodal planes compared; our plane is not resolved.",
+            "zh": "比较两个节面；本分析节面未分辨。"
+          }
+        },
+        {
+          "quantity": {
+            "en": "Centroid or main-slip depth",
+            "zh": "质心或主滑动深度"
+          },
+          "ours": {
+            "en": "FF 41 km; FM 50 km",
+            "zh": "FF 41 km；FM 50 km"
+          },
+          "published": [
+            {
+              "cite": "usgs_us7000ip0l",
+              "text": {
+                "en": "45.5 km (product)",
+                "zh": "45.5 km（产品）"
+              }
+            }
+          ],
+          "compare": "agree",
+          "note": {
+            "en": "FF and FM depths are compared separately. The FF grid is centred on the catalogue hypocentre, so FF depth is only partly independent.",
+            "zh": "FF 与 FM 深度分别比较。FF 网格以目录震源为中心，其深度只是部分独立。"
+          }
+        },
+        {
+          "quantity": {
+            "en": "Peak slip",
+            "zh": "最大滑动"
+          },
+          "ours": {
+            "en": "2 (1.6–2.8) m",
+            "zh": "2 (1.6–2.8) m"
+          },
+          "published": [
+            {
+              "cite": "usgs_us7000ip0l",
+              "text": {
+                "en": "1.56 m (product)",
+                "zh": "1.56 m（产品）"
+              }
+            }
+          ],
+          "compare": "agree",
+          "note": {
+            "en": "",
+            "zh": ""
+          }
+        },
+        {
+          "quantity": {
+            "en": "Along-strike extent",
+            "zh": "沿走向范围"
+          },
+          "ours": {
+            "en": "FF L80 51 km (projected cells)",
+            "zh": "FF L80 51 km（投影单元）"
+          },
+          "published": [
+            {
+              "cite": "prt2024",
+              "text": {
+                "en": "50 km (model dimensions)",
+                "zh": "50 km（模型尺度）"
+              }
+            }
+          ],
+          "compare": "na",
+          "note": {
+            "en": "Different defined quantities; see the expanded detail.",
+            "zh": "物理量定义不同；详见展开内容。"
+          }
+        }
+      ],
+      "metrics": [
+        {
+          "label": {
+            "en": "Rows shown",
+            "zh": "主表物理量"
+          },
+          "value": "5"
+        },
+        {
+          "label": {
+            "en": "Different definitions",
+            "zh": "定义不同"
+          },
+          "value": "1"
+        },
+        {
+          "label": {
+            "en": "Rows in details",
+            "zh": "移至详情"
+          },
+          "value": "0"
+        },
+        {
+          "label": {
+            "en": "Studies retained",
+            "zh": "保留的研究"
+          },
+          "value": "2"
+        }
+      ],
+      "links": [
+        {
+          "href": "data/b2-definition-review-20261231.json",
+          "label": {
+            "en": "Definition review and provenance",
+            "zh": "定义核对与来源"
+          }
+        },
+        {
+          "href": "data/b2-values-20261207.json",
+          "label": {
+            "en": "Historical automated comparison data",
+            "zh": "历史自动比较数据"
+          }
+        }
+      ]
+    },
+    "details": [
+      {
+        "summary": {
+          "en": "Length definitions",
+          "zh": "长度定义"
+        },
+        "paragraphs": [
+          {
+            "en": "This FF model: L80 51 km (projected-cell thresholds); 53.85 km with strike-column interpolation on the same model.",
+            "zh": "本 FF 模型：L80 51 km（投影单元阈值）；同模型按走向列插值为 53.85 km。"
+          },
+          {
+            "en": "[[prt2024]]: 50 km.",
+            "zh": "[[prt2024]]：50 km。"
+          },
+          {
+            "en": "[[prt2024]] (50 × 35 km km): reported model dimensions under assumed west dip; axis of the 50 km and independent model provenance not established Definitions differ.",
+            "zh": "[[prt2024]] (50 × 35 km km)：其长度边界与本模型矩分位长度的对应关系已确认定义不同。"
+          }
+        ]
+      },
+      {
+        "summary": {
+          "en": "Historical automated comparison figure",
+          "zh": "历史自动比较图"
+        },
+        "figures": [
+          {
+            "src": "b2-values-20261207.png",
+            "primary": false,
+            "alt": {
+              "en": "Historical automatic comparison with superseded classifications",
+              "zh": "历史自动比较，旧分类已过时"
+            },
+            "caption": {
+              "en": "Historical automatically scored comparison; classifications predate the definition review.",
+              "zh": "历史自动评分图；分类产生于物理量定义核对之前。"
+            },
+            "aux": true
+          }
+        ]
+      },
+      {
+        "summary": {
+          "en": "Study descriptions without aggregate labels",
+          "zh": "未汇总判色的研究描述"
+        },
+        "paragraphs": [
+          {
+            "en": "[[prt2024]] — GNSS point positioning in Tonga (abstract); Outer-rise reverse faulting; a 50 × 35 km model assumes a west-dipping plane, and its origin is unclear Abstract only.",
+            "zh": "[[prt2024]] — 汤加 GNSS 单点定位（摘要）；外缘隆起逆断；50 × 35 km 模型假定断面西倾，其来源不明 仅摘要。"
+          }
+        ]
+      },
+      {
+        "summary": {
+          "en": "Historical automated conclusion",
+          "zh": "历史自动结论"
+        },
+        "paragraphs": [
+          {
+            "en": "Superseded automated assessment retained for provenance.",
+            "zh": "保留已被本次定义核对取代的自动结论供追溯。"
+          },
+          {
+            "en": "Of 5 quantities, 5 agree (M<sub>w</sub>, fault plane, centroid or main-slip depth, peak slip, along-strike extent), 0 partly agree, 0 differ and 0 cannot be compared. 1 published study is listed. Published values are not inputs (D-04).",
+            "zh": "5 个物理量中 5 个一致（M<sub>w</sub>、断层面、质心或主滑动深度、最大滑动、沿走向范围），0 个部分一致，0 个不一致，0 个不可比。列出 1 项发表研究。发表数值不是输入（D-04）。"
+          }
+        ]
+      }
+    ]
+  },
+  "science_source_updates": {},
+  "science_sources_append": []
+}

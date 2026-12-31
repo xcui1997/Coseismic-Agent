@@ -1,0 +1,294 @@
+{
+  "schema": "b2_definition_review.v1",
+  "event": "46_us6000sri7",
+  "review_sha256": "e2ff5ec740357d89dede40ef284c1c9e608d041de61677692d092ce4f48d9b9d",
+  "selected_model_sha256": "ea07b5901bb692d8417e866273cb604af35d39c2d96e8b2c36dab12eacc7dc61",
+  "reviewed_quantities": [
+    {
+      "event": "46_us6000sri7",
+      "quantity": "length",
+      "old_label": "agree",
+      "review_status": "pending",
+      "citations": [
+        {
+          "cite": "kubo2026",
+          "status": "pending",
+          "doi": "10.22541/essoar.15006173/v1",
+          "url": "https://doi.org/10.22541/essoar.15006173/v1",
+          "page": null,
+          "value": 50,
+          "reason": "Abstract gives main rupture area ~50 x 30 km; definition or threshold of the major dimension is not specified.",
+          "source": "independent_own.json",
+          "access": "abstract"
+        }
+      ],
+      "selected_model_run": "ctrl",
+      "selected_model_sha256": "ea07b5901bb692d8417e866273cb604af35d39c2d96e8b2c36dab12eacc7dc61",
+      "ff_centroid_depth_km": 25.5052,
+      "ff_peak_slip_cell_centre_depth_km": 23.5,
+      "fm_centroid_depth_km": 12.0,
+      "page_l80_projected_discrete_km": 37.0,
+      "same_model_l80_column_interpolated_km": 37.065
+    }
+  ],
+  "b2": {
+    "studies": [
+      {
+        "cite": "moses2026",
+        "method": {
+          "en": "GNSS total electron content and ionosondes",
+          "zh": "GNSS 总电子含量与电离层测高仪"
+        },
+        "finding": {
+          "en": "Ionospheric disturbances only; no source parameter",
+          "zh": "仅电离层扰动；无震源参数"
+        },
+        "compare": "na",
+        "note": {
+          "en": "Abstract only.",
+          "zh": "仅摘要。"
+        }
+      },
+      {
+        "cite": "usgs_us6000sri7",
+        "method": {
+          "en": "Agency moment tensor and finite fault",
+          "zh": "机构矩张量与有限断层"
+        },
+        "finding": {
+          "en": "Mww 7.4, 35.5 km; finite fault peak slip 4.73 m",
+          "zh": "Mww 7.4, 35.5 km；有限断层最大滑动 4.73 m"
+        },
+        "compare": "partial",
+        "note": {
+          "en": "Agency product; comparison only.",
+          "zh": "机构产品；仅作对照。"
+        }
+      }
+    ],
+    "feedback": [],
+    "verdict": {
+      "en": "Different definitions and comparisons requiring further checks are documented with their sources in the expanded details.",
+      "zh": "定义不同的量、仍需核对的比较及其来源见展开内容。"
+    },
+    "values": {
+      "rows": [
+        {
+          "quantity": {
+            "en": "M<sub>w</sub>",
+            "zh": "M<sub>w</sub>"
+          },
+          "ours": {
+            "en": "7.51 (FM), 7.51 (FF)",
+            "zh": "7.51 (FM), 7.51 (FF)"
+          },
+          "published": [
+            {
+              "cite": "usgs_us6000sri7",
+              "text": {
+                "en": "7.39 (product)",
+                "zh": "7.39（产品）"
+              }
+            }
+          ],
+          "compare": "partial",
+          "note": {
+            "en": "",
+            "zh": ""
+          }
+        },
+        {
+          "quantity": {
+            "en": "Fault plane",
+            "zh": "断层面"
+          },
+          "ours": {
+            "en": "21/79/93 · 187/11/76",
+            "zh": "21/79/93 · 187/11/76"
+          },
+          "published": [
+            {
+              "cite": "usgs_us6000sri7",
+              "text": {
+                "en": "9/74/89 or 193/16/94 (product)",
+                "zh": "9/74/89 或 193/16/94（产品）"
+              }
+            }
+          ],
+          "compare": "agree",
+          "note": {
+            "en": "Both nodal planes compared; our plane is not resolved.",
+            "zh": "比较两个节面；本分析节面未分辨。"
+          }
+        },
+        {
+          "quantity": {
+            "en": "Centroid or main-slip depth",
+            "zh": "质心或主滑动深度"
+          },
+          "ours": {
+            "en": "FF 26 km; FM 12 km (floor)",
+            "zh": "FF 26 km；FM 12 km（下限）"
+          },
+          "published": [
+            {
+              "cite": "usgs_us6000sri7",
+              "text": {
+                "en": "35.5 km (product)",
+                "zh": "35.5 km（产品）"
+              }
+            }
+          ],
+          "compare": "agree",
+          "note": {
+            "en": "FF and FM depths are compared separately; the FM floor value is not used. The FF grid is centred on the catalogue hypocentre, so FF depth is only partly independent.",
+            "zh": "FF 与 FM 深度分别比较；不使用触及下限的 FM 值。FF 网格以目录震源为中心，其深度只是部分独立。"
+          }
+        },
+        {
+          "quantity": {
+            "en": "Peak slip",
+            "zh": "最大滑动"
+          },
+          "ours": {
+            "en": "3.7 (2.8–5.2) m",
+            "zh": "3.7 (2.8–5.2) m"
+          },
+          "published": [
+            {
+              "cite": "usgs_us6000sri7",
+              "text": {
+                "en": "4.73 m (product)",
+                "zh": "4.73 m（产品）"
+              }
+            }
+          ],
+          "compare": "agree",
+          "note": {
+            "en": "",
+            "zh": ""
+          }
+        }
+      ],
+      "metrics": [
+        {
+          "label": {
+            "en": "Rows shown",
+            "zh": "主表物理量"
+          },
+          "value": "4"
+        },
+        {
+          "label": {
+            "en": "Different definitions",
+            "zh": "定义不同"
+          },
+          "value": "0"
+        },
+        {
+          "label": {
+            "en": "Rows in details",
+            "zh": "移至详情"
+          },
+          "value": "1"
+        },
+        {
+          "label": {
+            "en": "Studies retained",
+            "zh": "保留的研究"
+          },
+          "value": "3"
+        }
+      ],
+      "links": [
+        {
+          "href": "data/b2-definition-review-20261231.json",
+          "label": {
+            "en": "Definition review and provenance",
+            "zh": "定义核对与来源"
+          }
+        },
+        {
+          "href": "data/b2-values-20261207.json",
+          "label": {
+            "en": "Historical automated comparison data",
+            "zh": "历史自动比较数据"
+          }
+        }
+      ]
+    },
+    "details": [
+      {
+        "summary": {
+          "en": "Length definitions",
+          "zh": "长度定义"
+        },
+        "paragraphs": [
+          {
+            "en": "This FF model: L80 37 km (projected-cell thresholds); 37.06 km with strike-column interpolation on the same model.",
+            "zh": "本 FF 模型：L80 37 km（投影单元阈值）；同模型按走向列插值为 37.06 km。"
+          },
+          {
+            "en": "[[kubo2026]]: 50 km.",
+            "zh": "[[kubo2026]]：50 km。"
+          },
+          {
+            "en": "[[kubo2026]] (50 km): Abstract gives main rupture area ~50 x 30 km; definition or threshold of the major dimension is not specified. Common definition remains to be checked.",
+            "zh": "[[kubo2026]] (50 km)：其长度边界与本模型矩分位长度的对应关系仍待核对。"
+          }
+        ]
+      },
+      {
+        "summary": {
+          "en": "Historical automated comparison figure",
+          "zh": "历史自动比较图"
+        },
+        "figures": [
+          {
+            "src": "b2-values-20261207.png",
+            "primary": false,
+            "alt": {
+              "en": "Historical automatic comparison with superseded classifications",
+              "zh": "历史自动比较，旧分类已过时"
+            },
+            "caption": {
+              "en": "Historical automatically scored comparison; classifications predate the definition review.",
+              "zh": "历史自动评分图；分类产生于物理量定义核对之前。"
+            },
+            "aux": true
+          }
+        ]
+      },
+      {
+        "summary": {
+          "en": "Study descriptions without aggregate labels",
+          "zh": "未汇总判色的研究描述"
+        },
+        "paragraphs": [
+          {
+            "en": "[[kubo2026]] — Joint strong-motion and geodetic inversion; Main rupture about 50 × 30 km; large slip at 20–35 km depth, down-dip of the hypocentre; Mw 7.5 is quoted for the event Abstract only. Preprint.",
+            "zh": "[[kubo2026]] — 强震动与大地测量联合反演；主破裂区约 50 × 30 km；大滑动在 20–35 km 深、震源下倾方向；Mw 7.5 为引用的事件震级 仅摘要。预印本。"
+          }
+        ]
+      },
+      {
+        "summary": {
+          "en": "Historical automated conclusion",
+          "zh": "历史自动结论"
+        },
+        "paragraphs": [
+          {
+            "en": "Superseded automated assessment retained for provenance.",
+            "zh": "保留已被本次定义核对取代的自动结论供追溯。"
+          },
+          {
+            "en": "Of 5 quantities, 4 agree (fault plane, centroid or main-slip depth, peak slip, along-strike extent), 1 partly agree (M<sub>w</sub>), 0 differ and 0 cannot be compared. 2 published studies are listed. Published values are not inputs (D-04).",
+            "zh": "5 个物理量中 4 个一致（断层面、质心或主滑动深度、最大滑动、沿走向范围），1 个部分一致（M<sub>w</sub>），0 个不一致，0 个不可比。列出 2 项发表研究。发表数值不是输入（D-04）。"
+          }
+        ]
+      }
+    ]
+  },
+  "science_source_updates": {},
+  "science_sources_append": []
+}

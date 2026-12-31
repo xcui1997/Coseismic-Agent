@@ -1,0 +1,315 @@
+{
+ "schema": "m7_b1_final.v1",
+ "event": "95_nc75095651",
+ "generated": "2026-12-30",
+ "no_new_inversion": true,
+ "final": {
+  "name": "A",
+  "reason": "no candidate passed the rule",
+  "T_main_s": 44.9,
+  "t95_s": 41.9,
+  "peak_slip_m": 1.47,
+  "Mw": 7.163,
+  "L80_km": 61,
+  "centroid_depth_km": 16.1,
+  "strike": 283,
+  "dip": 90,
+  "rake": 124,
+  "objective": 0.181373477,
+  "avg_misfit": 0.16727964916171167
+ },
+ "seeds": [
+  "ctrl",
+  "s13",
+  "s29"
+ ],
+ "runs": {
+  "ctrl": {
+   "T_main_s": 44.9,
+   "t95_s": 41.9,
+   "peak_slip_m": 1.47,
+   "Mw": 7.163,
+   "L80_km": 61,
+   "centroid_depth_km": 16.1,
+   "strike": 283,
+   "dip": 90,
+   "rake": 124,
+   "objective": 0.181373477,
+   "avg_misfit": 0.16727964916171167
+  },
+  "s13": {
+   "T_main_s": 43.9,
+   "t95_s": 39.9,
+   "peak_slip_m": 1.64,
+   "Mw": 7.164,
+   "L80_km": 69,
+   "centroid_depth_km": 16.0,
+   "strike": 283,
+   "dip": 90,
+   "rake": 124,
+   "objective": 0.181646138,
+   "avg_misfit": 0.16781896620270012
+  },
+  "s29": {
+   "T_main_s": 44.6,
+   "t95_s": 41.6,
+   "peak_slip_m": 1.4,
+   "Mw": 7.165,
+   "L80_km": 61,
+   "centroid_depth_km": 15.4,
+   "strike": 283,
+   "dip": 90,
+   "rake": 124,
+   "objective": 0.18009907,
+   "avg_misfit": 0.16704956813665517
+  }
+ },
+ "duration_s": {
+  "value": 44.9,
+  "lo": 39.9,
+  "hi": 44.9
+ },
+ "bp": {
+  "frames": 56,
+  "usable": 0,
+  "near_slip": null
+ },
+ "caps": {
+  "2.0": {
+   "gain": 0.15,
+   "peak": 1.57,
+   "t95": 41.6,
+   "passes": false
+  },
+  "2.5": {
+   "gain": 0.5,
+   "peak": 1.54,
+   "t95": 41.4,
+   "passes": false
+  },
+  "3.125": {
+   "gain": 0.0,
+   "peak": 1.5033333333333332
+  },
+  "4.0": {
+   "gain": -0.13,
+   "peak": 1.57,
+   "t95": 37.0,
+   "passes": false
+  },
+  "5.0": {
+   "gain": -0.08,
+   "peak": 1.65,
+   "t95": 34.4,
+   "passes": false
+  }
+ },
+ "stage1": {
+  "seed_noise_pct": 0.86,
+  "plane": {
+   "resolved": true,
+   "a_plane": "NP1",
+   "other_plane": "NP2",
+   "mean_gap_pct": 2.11,
+   "noise_both_planes_pct": 0.86,
+   "a_r1_pct": 1.65,
+   "resolved_at_median_noise": false,
+   "text": "three seeds per plane: NP2 mean objective +2.11 % against NP1; larger seed noise 0.86 %: resolved"
+  },
+  "peak_slip_range_m": [
+   1.05,
+   1.64
+  ],
+  "vmax_status": "flat",
+  "vmax_text": "all caps within the noise 0.86 % of the best",
+  "candidates": {
+   "V2": {
+    "mean_gain_pct": 0.15,
+    "margin_noise_units": 0.17,
+    "margin_pooled": 0.07,
+    "data_misfit_change_pct": 1.1,
+    "n_seeds": 3,
+    "objectives": [
+     0.179170474,
+     0.182136431,
+     0.181020156
+    ],
+    "edge_pct": 10.8,
+    "t95_s": 41.6,
+    "peak_slip_m": 1.57,
+    "passes": false,
+    "reasons": [
+     "gain 0.15 % <= noise 0.86 %",
+     "data misfit +1.10 %"
+    ],
+    "best_seed_run": "V2"
+   },
+   "V2.5": {
+    "mean_gain_pct": 0.5,
+    "margin_noise_units": 0.59,
+    "margin_pooled": 0.25,
+    "data_misfit_change_pct": 0.11,
+    "n_seeds": 3,
+    "objectives": [
+     0.180645674,
+     0.180385858,
+     0.179356039
+    ],
+    "edge_pct": 14.8,
+    "t95_s": 41.4,
+    "peak_slip_m": 1.54,
+    "passes": false,
+    "reasons": [
+     "gain 0.50 % <= noise 0.86 %",
+     "data misfit +0.11 %",
+     "edge share 15 -> 15 %"
+    ],
+    "best_seed_run": "V2.5_s29"
+   },
+   "V4": {
+    "mean_gain_pct": -0.13,
+    "margin_noise_units": -0.15,
+    "margin_pooled": -0.07,
+    "data_misfit_change_pct": 0.84,
+    "n_seeds": 3,
+    "objectives": [
+     0.17977576,
+     0.181225538,
+     0.182837695
+    ],
+    "edge_pct": 12.7,
+    "t95_s": 37.0,
+    "peak_slip_m": 1.57,
+    "passes": false,
+    "reasons": [
+     "gain -0.13 % <= noise 0.86 %",
+     "data misfit +0.84 %"
+    ],
+    "best_seed_run": "V4"
+   },
+   "V5": {
+    "mean_gain_pct": -0.08,
+    "margin_noise_units": -0.09,
+    "margin_pooled": -0.04,
+    "data_misfit_change_pct": 0.79,
+    "n_seeds": 3,
+    "objectives": [
+     0.181529477,
+     0.180845022,
+     0.181164429
+    ],
+    "edge_pct": 13.3,
+    "t95_s": 34.4,
+    "peak_slip_m": 1.65,
+    "passes": false,
+    "reasons": [
+     "gain -0.08 % <= noise 0.86 %",
+     "data misfit +0.79 %"
+    ],
+    "best_seed_run": "V5_s13"
+   },
+   "edge1": {
+    "mean_gain_pct": -0.5,
+    "margin_noise_units": -0.58,
+    "margin_pooled": -0.25,
+    "data_misfit_change_pct": -0.56,
+    "n_seeds": 3,
+    "objectives": [
+     0.181054845,
+     0.181276008,
+     0.183495164
+    ],
+    "edge_pct": 5.0,
+    "t95_s": 45.8,
+    "peak_slip_m": 1.08,
+    "passes": false,
+    "reasons": [
+     "gain -0.50 % <= noise 0.86 %"
+    ],
+    "best_seed_run": "edge1"
+   }
+  },
+  "time_caps": {
+   "T21": {
+    "t_latest_s": 20.9,
+    "data_misfit_change_pct": 6.17,
+    "t95_s": 21.6,
+    "allowed": false
+   },
+   "T31": {
+    "t_latest_s": 31.4,
+    "data_misfit_change_pct": 1.64,
+    "t95_s": 31.6,
+    "allowed": false
+   }
+  },
+  "review": null,
+  "fm": {
+   "source": "mechanism.json",
+   "profile": "v05",
+   "eps_signed": 0.0937,
+   "non_dc_pct": 18.7,
+   "iso_over_m0": 0.0,
+   "fm_class": [
+    2,
+    [
+     "gate tier medium"
+    ]
+   ],
+   "stability_deg": 3.384,
+   "depth_km": 16.0,
+   "centroid": {
+    "time_s": 15.0,
+    "north_km": -12.5,
+    "east_km": 0.0,
+    "depth_km": 16.0,
+    "duration_s": 50.0
+   },
+   "reading": "within 1 sigma of the artefact range (17.2-40.8 %)"
+  },
+  "bp": {
+   "arrays": {
+    "EU": {
+     "stations": 377,
+     "psf": "borderline",
+     "half_power_km2": 2166,
+     "sidelobe": 0.199,
+     "cutoff_s": 0.22,
+     "frames_before_pP": 0,
+     "bp_end20_s": null
+    }
+   },
+   "psf_pass": [],
+   "PxpP": {},
+   "min25_sandbox": {},
+   "status": "no PSF pass (EU)"
+  },
+  "contamination": {
+   "events_M65_in_windows": [],
+   "flag": false,
+   "minor": false,
+   "text": "no other M >= 6.5 in the windows",
+   "other": []
+  },
+  "confidence": "II",
+  "for_researcher": [
+   "A reports the plane as unresolved (R1 1.65 % < 5 %), the seed test resolves it: which rule should the page state?"
+  ],
+  "lesson_refs": [
+   {
+    "cite": "atterholt2025",
+    "page": null,
+    "lesson": "Test eastward rupture and a speed change: FF speed cap at two values and BP front speed; call it unresolved if the objective is flat.",
+    "applies_to": "FF",
+    "outcome": "tested: all caps within the noise 0.86 % of the best"
+   },
+   {
+    "cite": "liu2026e",
+    "page": null,
+    "lesson": "The aftershock zone grew beyond the rupture: use only early aftershocks when judging rupture length.",
+    "applies_to": "FF",
+    "outcome": "not run in stage 1"
+   }
+  ]
+ }
+}

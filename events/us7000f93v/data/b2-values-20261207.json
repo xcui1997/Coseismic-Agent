@@ -1,0 +1,206 @@
+{
+ "schema": "b2_values.v1",
+ "event_id": "us7000f93v",
+ "generated": "2026-12-30",
+ "no_new_inversion": true,
+ "rules": "agree: gap between the ranges <= 0.1 Mw, 20 % (slip, extent, duration), 10 km, 20 deg between fault planes; partial: <= twice that; differ: beyond",
+ "source_files": [
+  "b1-final-20261230.json",
+  "fm-selected.json",
+  "lit.json (blit.v1)"
+ ],
+ "rows": [
+  {
+   "key": "Mw",
+   "min_span": 0.3,
+   "quantity": "Mw",
+   "unit": "",
+   "ours": {
+    "value": 6.926,
+    "lo": 6.922,
+    "hi": 6.926,
+    "source": "FM; bar incl. FF"
+   },
+   "published": [
+    {
+     "cite": "melgar2022",
+     "value": 7.0,
+     "lo": 7.0,
+     "hi": 7.0,
+     "product": false,
+     "gap": 0.074,
+     "compare": "agree",
+     "label": "Melgar 2022"
+    },
+    {
+     "cite": "martinez2023",
+     "value": 7.1,
+     "lo": 7.1,
+     "hi": 7.1,
+     "product": false,
+     "gap": 0.174,
+     "compare": "partial",
+     "label": "Martinez 2023"
+    },
+    {
+     "cite": "usgs",
+     "kind": "Mww",
+     "value": 6.96,
+     "lo": 6.96,
+     "hi": 6.96,
+     "product": true,
+     "gap": 0.034,
+     "compare": "agree",
+     "label": "USGS product"
+    }
+   ],
+   "compare": "partial",
+   "fm_depth_floor": null
+  },
+  {
+   "key": "plane",
+   "min_span": null,
+   "quantity": "Fault plane (strike/dip)",
+   "unit": "",
+   "ours": {
+    "value": null
+   },
+   "published": [
+    {
+     "cite": "usgs",
+     "kind": "Mww",
+     "nps": [
+      [
+       274.68,
+       21.02,
+       75.77
+      ],
+      [
+       109.89,
+       69.66,
+       95.4
+      ]
+     ],
+     "product": true,
+     "misfit_deg": 13,
+     "compare": "agree",
+     "label": "USGS product"
+    }
+   ],
+   "compare": "agree",
+   "fm_depth_floor": null
+  },
+  {
+   "key": "depth",
+   "min_span": null,
+   "quantity": "Moment-centroid or main-slip depth",
+   "unit": "km",
+   "ours": {
+    "value": 24.6,
+    "lo": 12.0,
+    "hi": 24.8,
+    "source": "B1 final FF; bar incl. FM"
+   },
+   "published": [
+    {
+     "cite": "usgs",
+     "kind": "Mww",
+     "value": 15.5,
+     "lo": 15.5,
+     "hi": 15.5,
+     "product": true,
+     "compare": "agree",
+     "by_model": {
+      "FF": "agree",
+      "FM": "agree"
+     },
+     "label": "USGS product"
+    }
+   ],
+   "compare": "agree",
+   "fm_depth_floor": false
+  },
+  {
+   "key": "peak_slip",
+   "min_span": null,
+   "quantity": "Peak slip",
+   "unit": "m",
+   "ours": {
+    "value": 0.67,
+    "lo": 0.43,
+    "hi": 1.05,
+    "source": "B1 final; bar = test range"
+   },
+   "published": [
+    {
+     "cite": "melgar2022",
+     "value": 2.3,
+     "lo": 2.3,
+     "hi": 2.3,
+     "product": false,
+     "gap": 1.25,
+     "compare": "differ",
+     "label": "Melgar 2022"
+    },
+    {
+     "cite": "martinez2023",
+     "value": 2.67,
+     "lo": 2.67,
+     "hi": 2.67,
+     "product": false,
+     "gap": 1.62,
+     "compare": "differ",
+     "label": "Martinez 2023"
+    },
+    {
+     "cite": "usgs",
+     "value": 2.09,
+     "lo": 2.09,
+     "hi": 2.09,
+     "product": true,
+     "gap": 1.04,
+     "compare": "differ",
+     "label": "USGS product"
+    }
+   ],
+   "compare": "differ",
+   "fm_depth_floor": null
+  },
+  {
+   "key": "duration",
+   "min_span": null,
+   "quantity": "Duration",
+   "unit": "s",
+   "ours": {
+    "value": 35.4,
+    "lo": 30.2,
+    "hi": 35.4,
+    "source": "B1 joint"
+   },
+   "published": [
+    {
+     "cite": "melgar2022",
+     "value": 18,
+     "lo": 18,
+     "hi": 18,
+     "product": false,
+     "gap": 12.2,
+     "compare": "differ",
+     "label": "Melgar 2022"
+    },
+    {
+     "cite": "martinez2023",
+     "value": 24,
+     "lo": 24,
+     "hi": 24,
+     "product": false,
+     "gap": 6.2,
+     "compare": "partial",
+     "label": "Martinez 2023"
+    }
+   ],
+   "compare": "partial",
+   "fm_depth_floor": null
+  }
+ ]
+}

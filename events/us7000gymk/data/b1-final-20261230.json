@@ -1,0 +1,299 @@
+{
+ "schema": "m7_b1_final.v1",
+ "event": "82_us7000gymk",
+ "generated": "2026-12-30",
+ "no_new_inversion": true,
+ "final": {
+  "name": "A",
+  "reason": "no candidate passed the rule",
+  "T_main_s": 35.9,
+  "t95_s": 32.1,
+  "peak_slip_m": 1.26,
+  "Mw": 7.026,
+  "L80_km": 50,
+  "centroid_depth_km": 16.5,
+  "strike": 144,
+  "dip": 54,
+  "rake": 117,
+  "objective": 0.224093586,
+  "avg_misfit": 0.2062592734779418
+ },
+ "seeds": [
+  "ctrl",
+  "s13",
+  "s29"
+ ],
+ "runs": {
+  "ctrl": {
+   "T_main_s": 35.9,
+   "t95_s": 32.1,
+   "peak_slip_m": 1.26,
+   "Mw": 7.026,
+   "L80_km": 50,
+   "centroid_depth_km": 16.5,
+   "strike": 144,
+   "dip": 54,
+   "rake": 117,
+   "objective": 0.224093586,
+   "avg_misfit": 0.2062592734779418
+  },
+  "s13": {
+   "T_main_s": 36.1,
+   "t95_s": 32.3,
+   "peak_slip_m": 1.14,
+   "Mw": 7.027,
+   "L80_km": 47,
+   "centroid_depth_km": 16.3,
+   "strike": 144,
+   "dip": 54,
+   "rake": 117,
+   "objective": 0.224176422,
+   "avg_misfit": 0.20682098736209042
+  },
+  "s29": {
+   "T_main_s": 36.4,
+   "t95_s": 33.7,
+   "peak_slip_m": 1.21,
+   "Mw": 7.026,
+   "L80_km": 50,
+   "centroid_depth_km": 16.5,
+   "strike": 144,
+   "dip": 54,
+   "rake": 117,
+   "objective": 0.220739245,
+   "avg_misfit": 0.205362927375994
+  }
+ },
+ "duration_s": {
+  "value": 35.9,
+  "lo": 32.1,
+  "hi": 36.4
+ },
+ "bp": {
+  "frames": 56,
+  "usable": 0,
+  "near_slip": null
+ },
+ "caps": {
+  "2.0": {
+   "gain": 0.05,
+   "peak": 1.3,
+   "t95": 34.7,
+   "passes": false
+  },
+  "2.5": {
+   "gain": -0.34,
+   "peak": 1.24,
+   "t95": 34.1,
+   "passes": false
+  },
+  "3.125": {
+   "gain": 0.0,
+   "peak": 1.2033333333333334
+  },
+  "4.0": {
+   "gain": 0.19,
+   "peak": 1.14,
+   "t95": 32.5,
+   "passes": false
+  },
+  "5.0": {
+   "gain": 0.09,
+   "peak": 1.14,
+   "t95": 32.3,
+   "passes": false
+  }
+ },
+ "stage1": {
+  "seed_noise_pct": 1.56,
+  "plane": {
+   "resolved": false,
+   "a_plane": "NP2",
+   "other_plane": "NP1",
+   "mean_gap_pct": 1.17,
+   "noise_both_planes_pct": 2.38,
+   "a_r1_pct": 2.16,
+   "resolved_at_median_noise": false,
+   "text": "three seeds per plane: NP1 mean objective +1.17 % against NP2; larger seed noise 2.38 %: not resolved"
+  },
+  "peak_slip_range_m": [
+   0.92,
+   1.27
+  ],
+  "vmax_status": "flat",
+  "vmax_text": "all caps within the noise 1.56 % of the best",
+  "candidates": {
+   "V2": {
+    "mean_gain_pct": 0.05,
+    "margin_noise_units": 0.03,
+    "margin_pooled": 0.02,
+    "data_misfit_change_pct": 0.71,
+    "n_seeds": 3,
+    "objectives": [
+     0.223552957,
+     0.222280696,
+     0.22286886
+    ],
+    "edge_pct": 10.1,
+    "t95_s": 34.7,
+    "peak_slip_m": 1.3,
+    "passes": false,
+    "reasons": [
+     "gain 0.05 % <= noise 1.56 %",
+     "data misfit +0.71 %"
+    ],
+    "best_seed_run": "V2_s13"
+   },
+   "V2.5": {
+    "mean_gain_pct": -0.34,
+    "margin_noise_units": -0.22,
+    "margin_pooled": -0.17,
+    "data_misfit_change_pct": 0.33,
+    "n_seeds": 3,
+    "objectives": [
+     0.22378251,
+     0.224342838,
+     0.223148078
+    ],
+    "edge_pct": 11.2,
+    "t95_s": 34.1,
+    "peak_slip_m": 1.24,
+    "passes": false,
+    "reasons": [
+     "gain -0.34 % <= noise 1.56 %",
+     "data misfit +0.33 %"
+    ],
+    "best_seed_run": "V2.5_s29"
+   },
+   "V4": {
+    "mean_gain_pct": 0.19,
+    "margin_noise_units": 0.12,
+    "margin_pooled": 0.09,
+    "data_misfit_change_pct": -0.29,
+    "n_seeds": 3,
+    "objectives": [
+     0.222828805,
+     0.223882109,
+     0.221045017
+    ],
+    "edge_pct": 12.6,
+    "t95_s": 32.5,
+    "peak_slip_m": 1.14,
+    "passes": false,
+    "reasons": [
+     "gain 0.19 % <= noise 1.56 %",
+     "edge share 12 -> 13 %"
+    ],
+    "best_seed_run": "V4_s29"
+   },
+   "V5": {
+    "mean_gain_pct": 0.09,
+    "margin_noise_units": 0.06,
+    "margin_pooled": 0.04,
+    "data_misfit_change_pct": -0.39,
+    "n_seeds": 3,
+    "objectives": [
+     0.225464374,
+     0.2224641,
+     0.220505968
+    ],
+    "edge_pct": 13.9,
+    "t95_s": 32.3,
+    "peak_slip_m": 1.14,
+    "passes": false,
+    "reasons": [
+     "gain 0.09 % <= noise 1.56 %",
+     "edge share 12 -> 14 %"
+    ],
+    "best_seed_run": "V5_s29"
+   },
+   "edge1": {
+    "mean_gain_pct": -0.19,
+    "margin_noise_units": -0.12,
+    "margin_pooled": -0.1,
+    "data_misfit_change_pct": -1.09,
+    "n_seeds": 3,
+    "objectives": [
+     0.224436462,
+     0.223324314,
+     0.222543448
+    ],
+    "edge_pct": 9.0,
+    "t95_s": 36.0,
+    "peak_slip_m": 0.98,
+    "passes": false,
+    "reasons": [
+     "gain -0.19 % <= noise 1.56 %"
+    ],
+    "best_seed_run": "edge1_s29"
+   }
+  },
+  "time_caps": {
+   "T16": {
+    "t_latest_s": 16.1,
+    "data_misfit_change_pct": 3.15,
+    "t95_s": 20.5,
+    "allowed": false
+   },
+   "T24": {
+    "t_latest_s": 24.1,
+    "data_misfit_change_pct": 2.03,
+    "t95_s": 22.5,
+    "allowed": false
+   }
+  },
+  "review": null,
+  "fm": {
+   "source": "mechanism.json",
+   "profile": "v05",
+   "eps_signed": 0.2565,
+   "non_dc_pct": 51.3,
+   "iso_over_m0": -0.0,
+   "fm_class": [
+    1,
+    [
+     "no flags"
+    ]
+   ],
+   "stability_deg": 11.93,
+   "depth_km": 22.0,
+   "centroid": {
+    "time_s": 30.0,
+    "north_km": 75.0,
+    "east_km": -37.5,
+    "depth_km": 22.0,
+    "duration_s": 50.0
+   },
+   "reading": "above 1 sigma, below the 61.7 % size-only threshold"
+  },
+  "bp": {
+   "arrays": {
+    "NA": {
+     "stations": 54,
+     "psf": "unresolved",
+     "half_power_km2": 29339,
+     "sidelobe": 0.93,
+     "cutoff_s": 2.26,
+     "frames_before_pP": 0,
+     "bp_end20_s": null
+    }
+   },
+   "psf_pass": [],
+   "PxpP": {},
+   "min25_sandbox": {},
+   "status": "no PSF pass (NA)"
+  },
+  "contamination": {
+   "events_M65_in_windows": [],
+   "flag": false,
+   "minor": false,
+   "text": "no other M >= 6.5 in the windows",
+   "other": []
+  },
+  "confidence": "III",
+  "for_researcher": [
+   "High non-DC fraction (51.3 %): possible composite source or unstable tensor."
+  ],
+  "lesson_refs": []
+ }
+}

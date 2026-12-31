@@ -1,0 +1,225 @@
+{
+  "schema": "m7.bp_guards.v1",
+  "event": {
+    "id": "us6000rsy1",
+    "lat": 60.3127,
+    "lon": -139.5412,
+    "origin": 1765053709288,
+    "comcat_depth_km": 10.317,
+    "depths": {
+      "ComCat_hypocentre_10.317km": 10.317,
+      "own_Wphase_centroid_14km": 14.0
+    }
+  },
+  "arrays": {
+    "EU": {
+      "source_run": "<runs>/m7_expansion_20261215/runs/us6000rsy1/bp_stage/us6000rsy1/bp_noise/prepared/us6000rsy1/EU/imaging/full",
+      "stations": {
+        "final_imaging": 349,
+        "native_velocity_final": 350,
+        "downloaded": 547,
+        "cells_requested": 685,
+        "eligible_sites": 2870
+      },
+      "station_azimuth_range_deg": [
+        7.4,
+        39.2
+      ],
+      "station_distance_deg": [
+        56.9,
+        81.48
+      ],
+      "W46": {
+        "selection_drops_outside_40_90_sites": 1,
+        "final_outside_40_90": 0,
+        "status": "pass"
+      },
+      "W37": {
+        "half_power_area_km2": 1408,
+        "sidelobe_beyond_60km": 0.127,
+        "status": "pass",
+        "aperture_downloaded": {
+          "hull_km2": 7724227,
+          "max_interstation_km": 3861
+        },
+        "aperture_final": {
+          "hull_km2": 7087076,
+          "max_interstation_km": 3861
+        },
+        "aperture_area_shrink_frac": 0.082,
+        "aperture_warning": false
+      },
+      "W36": {
+        "statistic": "RMS(700-710 s)/RMS(600-690 s); P at 720 s, stage-1 CC window starts 713 s (check window ends at -3 s, W49); alignment window 8.0 s, band 0.5-1.0 Hz",
+        "median": 0.92,
+        "max": 7.23,
+        "stations_ge2": 22,
+        "failing": [
+          {
+            "index": 7,
+            "station": "ES.EMIN",
+            "ratio": 2.19
+          },
+          {
+            "index": 11,
+            "station": "ES.EJIF",
+            "ratio": 2.14
+          },
+          {
+            "index": 15,
+            "station": "ES.EMIJ",
+            "ratio": 2.69
+          },
+          {
+            "index": 17,
+            "station": "ES.EPLA",
+            "ratio": 2.11
+          },
+          {
+            "index": 24,
+            "station": "IU.PAB",
+            "ratio": 2.17
+          },
+          {
+            "index": 64,
+            "station": "FR.GIZF",
+            "ratio": 2.62
+          },
+          {
+            "index": 89,
+            "station": "FR.CLEV",
+            "ratio": 4.23
+          },
+          {
+            "index": 98,
+            "station": "FR.CURIE",
+            "ratio": 3.13
+          },
+          {
+            "index": 110,
+            "station": "FR.BARI",
+            "ratio": 3.34
+          },
+          {
+            "index": 120,
+            "station": "BE.DOU",
+            "ratio": 2.29
+          },
+          {
+            "index": 130,
+            "station": "BE.RCHB",
+            "ratio": 3.04
+          },
+          {
+            "index": 145,
+            "station": "NL.ROLD",
+            "ratio": 2.06
+          },
+          {
+            "index": 157,
+            "station": "LE.PROB",
+            "ratio": 2.39
+          },
+          {
+            "index": 158,
+            "station": "BQ.BNS",
+            "ratio": 2.52
+          },
+          {
+            "index": 168,
+            "station": "GR.KAST",
+            "ratio": 2.54
+          },
+          {
+            "index": 187,
+            "station": "OX.MARN",
+            "ratio": 2.21
+          },
+          {
+            "index": 192,
+            "station": "TH.SONN",
+            "ratio": 2.77
+          },
+          {
+            "index": 193,
+            "station": "GR.ASSE",
+            "ratio": 2.41
+          },
+          {
+            "index": 194,
+            "station": "GR.FBRG",
+            "ratio": 2.14
+          },
+          {
+            "index": 210,
+            "station": "GE.FLT1",
+            "ratio": 7.23
+          },
+          {
+            "index": 230,
+            "station": "GE.RUE",
+            "ratio": 2.07
+          },
+          {
+            "index": 303,
+            "station": "PL.SUW",
+            "ratio": 6.25
+          }
+        ],
+        "status": "alignment_on_coda_flag_for_22_stations"
+      },
+      "depth_phases": {
+        "rule": "cutoff = min over final stations of (pP - P) - half window 5 s; window centre must be <= cutoff (W44/W53/W57)",
+        "by_depth": {
+          "ComCat_hypocentre_10.317km": {
+            "depth_km": 10.317,
+            "pP_minus_P_s": [
+              3.3,
+              3.42
+            ],
+            "sP_minus_P_s": [
+              4.65,
+              4.74
+            ],
+            "cutoff_window_centre_s": -1.7,
+            "first_window_centre_s": 5.0,
+            "interpretable_frames": 0
+          },
+          "own_Wphase_centroid_14km": {
+            "depth_km": 14.0,
+            "pP_minus_P_s": [
+              4.48,
+              4.64
+            ],
+            "sP_minus_P_s": [
+              6.31,
+              6.43
+            ],
+            "cutoff_window_centre_s": -0.52,
+            "first_window_centre_s": 5.0,
+            "interpretable_frames": 0
+          }
+        },
+        "most_permissive_cutoff_s": -0.52,
+        "first_window_centre_s": 5.0,
+        "W62": "not_attainable"
+      },
+      "W40": {
+        "noise_max_statistic": 2.925,
+        "frames_total": 481,
+        "frames_pass": 154,
+        "frames_0_40s": 36,
+        "frames_0_40s_pass": 36,
+        "frames_0_40s_two_peaks": 0,
+        "frames_0_40s_edge": 0,
+        "frames_before_pP_cutoff": 0
+      }
+    }
+  },
+  "method": {
+    "W37": "linearised plane-wave response, 0.5-2 Hz, iasp91 P slowness at the ComCat depth, same grid; aperture = convex hull of sites in the array LAEA projection, downloaded vs final imaging ret",
+    "W40": "frame statistic / same-operator noise max",
+    "frame_window": "0-40 s summary (FF t95 + 10 s applied in interpretation)",
+    "W38": "multi_array_comparison bp_peak_time not used"
+  }
+}

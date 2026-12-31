@@ -1,0 +1,311 @@
+{
+ "schema": "m7_b1_final.v1",
+ "event": "44_us6000rfwz",
+ "generated": "2026-12-30",
+ "no_new_inversion": true,
+ "final": {
+  "name": "V4",
+  "reason": "researcher 2026-12-30: only event with a bracketed Vmax",
+  "T_main_s": 18.1,
+  "t95_s": 46.5,
+  "peak_slip_m": 1.85,
+  "Mw": 7.459,
+  "L80_km": 41,
+  "centroid_depth_km": 55.0,
+  "strike": 21,
+  "dip": 55,
+  "rake": 106,
+  "objective": 0.199416324,
+  "avg_misfit": 0.16884171632514225
+ },
+ "seeds": [
+  "V4",
+  "V4_s13",
+  "V4_s29"
+ ],
+ "runs": {
+  "V4": {
+   "T_main_s": 18.1,
+   "t95_s": 46.5,
+   "peak_slip_m": 1.85,
+   "Mw": 7.459,
+   "L80_km": 41,
+   "centroid_depth_km": 55.0,
+   "strike": 21,
+   "dip": 55,
+   "rake": 106,
+   "objective": 0.199416324,
+   "avg_misfit": 0.16884171632514225
+  },
+  "V4_s13": {
+   "T_main_s": 18.1,
+   "t95_s": 32.4,
+   "peak_slip_m": 2.37,
+   "Mw": 7.458,
+   "L80_km": 41,
+   "centroid_depth_km": 53.3,
+   "strike": 21,
+   "dip": 55,
+   "rake": 106,
+   "objective": 0.202308908,
+   "avg_misfit": 0.17085912640183556
+  },
+  "V4_s29": {
+   "T_main_s": 18.6,
+   "t95_s": 47.1,
+   "peak_slip_m": 2.25,
+   "Mw": 7.459,
+   "L80_km": 41,
+   "centroid_depth_km": 54.5,
+   "strike": 21,
+   "dip": 55,
+   "rake": 106,
+   "objective": 0.201826796,
+   "avg_misfit": 0.1703842705021963
+  },
+  "ctrl": {
+   "T_main_s": 18.7,
+   "t95_s": 50.8,
+   "peak_slip_m": 2.68,
+   "Mw": 7.46,
+   "L80_km": 33,
+   "centroid_depth_km": 56.1,
+   "strike": 21,
+   "dip": 55,
+   "rake": 106,
+   "objective": 0.209304497,
+   "avg_misfit": 0.1718491020539438
+  }
+ },
+ "duration_s": {
+  "value": 18.1,
+  "lo": 18.1,
+  "hi": 47.1
+ },
+ "bp": {
+  "frames": 106,
+  "usable": 0,
+  "near_slip": null
+ },
+ "caps": {
+  "2.0": {
+   "gain": -0.19,
+   "peak": 3.56,
+   "t95": 59.7,
+   "passes": false
+  },
+  "2.5": {
+   "gain": 0.76,
+   "peak": 2.96,
+   "t95": 53.7,
+   "passes": false
+  },
+  "3.125": {
+   "gain": 0.0,
+   "peak": 2.6133333333333333
+  },
+  "4.0": {
+   "gain": 3.85,
+   "peak": 2.16,
+   "t95": 42.1,
+   "passes": true
+  },
+  "5.0": {
+   "gain": 1.64,
+   "peak": 1.99,
+   "t95": 40.6,
+   "passes": true
+  }
+ },
+ "stage1": {
+  "seed_noise_pct": 1.13,
+  "plane": {
+   "resolved": false,
+   "a_plane": "NP1",
+   "other_plane": "NP2",
+   "mean_gap_pct": -0.16,
+   "noise_both_planes_pct": 3.86,
+   "a_r1_pct": 0.71,
+   "resolved_at_median_noise": false,
+   "text": "three seeds per plane: NP2 mean objective -0.16 % against NP1; larger seed noise 3.86 %: not resolved"
+  },
+  "peak_slip_range_m": [
+   1.85,
+   3.15
+  ],
+  "vmax_status": "resolved",
+  "vmax_text": "best 4 km/s; 3.125 and 5 km/s are worse by more than the noise 1.13 %",
+  "candidates": {
+   "V2": {
+    "mean_gain_pct": -0.19,
+    "margin_noise_units": -0.17,
+    "margin_pooled": -0.09,
+    "data_misfit_change_pct": 3.32,
+    "n_seeds": 3,
+    "objectives": [
+     0.211800843,
+     0.210411429,
+     0.20668073
+    ],
+    "edge_pct": 6.7,
+    "t95_s": 59.7,
+    "peak_slip_m": 3.56,
+    "passes": false,
+    "reasons": [
+     "gain -0.19 % <= noise 1.13 %",
+     "data misfit +3.32 %",
+     "t95 53 -> 60 s (tail)"
+    ],
+    "best_seed_run": "V2_s29"
+   },
+   "V2.5": {
+    "mean_gain_pct": 0.76,
+    "margin_noise_units": 0.67,
+    "margin_pooled": 0.37,
+    "data_misfit_change_pct": 1.23,
+    "n_seeds": 3,
+    "objectives": [
+     0.214678094,
+     0.20596382,
+     0.202313319
+    ],
+    "edge_pct": 4.9,
+    "t95_s": 53.7,
+    "peak_slip_m": 2.96,
+    "passes": false,
+    "reasons": [
+     "gain 0.76 % <= noise 1.13 %",
+     "data misfit +1.23 %"
+    ],
+    "best_seed_run": "V2.5_s29"
+   },
+   "V4": {
+    "mean_gain_pct": 3.85,
+    "margin_noise_units": 3.4,
+    "margin_pooled": 1.9,
+    "data_misfit_change_pct": -1.13,
+    "n_seeds": 3,
+    "objectives": [
+     0.199416324,
+     0.202308908,
+     0.201826796
+    ],
+    "edge_pct": 3.9,
+    "t95_s": 42.1,
+    "peak_slip_m": 2.16,
+    "passes": true,
+    "reasons": [],
+    "best_seed_run": "V4"
+   },
+   "V5": {
+    "mean_gain_pct": 1.64,
+    "margin_noise_units": 1.45,
+    "margin_pooled": 0.81,
+    "data_misfit_change_pct": -1.58,
+    "n_seeds": 3,
+    "objectives": [
+     0.206511468,
+     0.208567172,
+     0.202320427
+    ],
+    "edge_pct": 4.3,
+    "t95_s": 40.6,
+    "peak_slip_m": 1.99,
+    "passes": true,
+    "reasons": [],
+    "best_seed_run": "V5_s29"
+   }
+  },
+  "time_caps": {
+   "T19": {
+    "t_latest_s": 18.7,
+    "data_misfit_change_pct": 0.39,
+    "t95_s": 25.5,
+    "allowed": true
+   },
+   "T35": {
+    "t_latest_s": 34.8,
+    "data_misfit_change_pct": 0.74,
+    "t95_s": 31.8,
+    "allowed": true
+   }
+  },
+  "review": "Same compact patch, slightly longer; both main pulses kept; the weak 25-40 s bump and the small corner patch remain in both. No usable BP frames to compare. ",
+  "fm": {
+   "source": "mechanism.json",
+   "profile": "v05",
+   "eps_signed": -0.0983,
+   "non_dc_pct": 19.7,
+   "iso_over_m0": 0.0,
+   "fm_class": [
+    2,
+    [
+     "duration clamped"
+    ]
+   ],
+   "stability_deg": 15.27,
+   "depth_km": 50.0,
+   "centroid": {
+    "time_s": 30.0,
+    "north_km": 0.0,
+    "east_km": 50.0,
+    "depth_km": 50.0,
+    "duration_s": 40.0
+   },
+   "reading": "within 1 sigma of the artefact range (17.2-40.8 %)"
+  },
+  "bp": {
+   "arrays": {
+    "AK": {
+     "stations": 129,
+     "psf": "unresolved",
+     "half_power_km2": 4047,
+     "sidelobe": 0.283,
+     "cutoff_s": 11.21,
+     "frames_before_pP": 7,
+     "bp_end20_s": 11.0
+    },
+    "AU": {
+     "stations": 51,
+     "psf": "borderline",
+     "half_power_km2": 1840,
+     "sidelobe": 0.376,
+     "cutoff_s": 10.1,
+     "frames_before_pP": 6,
+     "bp_end20_s": 10.0
+    }
+   },
+   "psf_pass": [],
+   "PxpP": {},
+   "min25_sandbox": {},
+   "status": "no PSF pass (AK, AU)"
+  },
+  "contamination": {
+   "events_M65_in_windows": [],
+   "flag": false,
+   "minor": false,
+   "text": "no other M >= 6.5 in the windows",
+   "other": []
+  },
+  "confidence": "III",
+  "for_researcher": [
+   "The other plane NP2 has the lower three-seed mean (-0.16 %, within noise); A's lower-objective plane is a single-seed choice."
+  ],
+  "lesson_refs": [
+   {
+    "cite": "alva2026",
+    "page": 8,
+    "lesson": "Onshore InSAR LOS coverage for an offshore Mindanao source is one-sided (sea decorrelated): a teleseismic FF model for 44_us6000rfwz can only be checked against the sign/position of the near-coast LOS lobe, not used to constrain the offshore slip extent.",
+    "applies_to": "FF",
+    "outcome": "not run in stage 1"
+   },
+   {
+    "cite": "alva2026",
+    "page": 8,
+    "lesson": "Single descending-track LOS mixes vertical and east-west motion; compare FF-predicted displacement projected onto the descending Sentinel-1 LOS rather than vertical uplift alone.",
+    "applies_to": "FF",
+    "outcome": "not run in stage 1"
+   }
+  ]
+ }
+}

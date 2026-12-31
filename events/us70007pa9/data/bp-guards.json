@@ -1,0 +1,401 @@
+{
+  "schema": "m7.bp_guards.v1",
+  "event": {
+    "id": "us70007pa9",
+    "lat": 45.6161,
+    "lon": 148.959,
+    "origin": 1581590024406,
+    "comcat_depth_km": 143.0,
+    "depths": {
+      "ComCat_hypocentre_143km": 143.0,
+      "own_Wphase_centroid_140km": 140.0
+    }
+  },
+  "arrays": {
+    "AK": {
+      "source_run": "<runs>/m7_expansion_20261215/runs/us70007pa9/bp_stage/us70007pa9/bp_noise/prepared/us70007pa9/AK/imaging/full",
+      "stations": {
+        "final_imaging": 67,
+        "native_velocity_final": 67,
+        "downloaded": 83,
+        "cells_requested": 99,
+        "eligible_sites": 146
+      },
+      "station_azimuth_range_deg": [
+        29.9,
+        47.1
+      ],
+      "station_distance_deg": [
+        40.03,
+        49.22
+      ],
+      "W46": {
+        "selection_drops_outside_40_90_sites": 301,
+        "final_outside_40_90": 0,
+        "status": "pass"
+      },
+      "W37": {
+        "half_power_area_km2": 4065,
+        "sidelobe_beyond_60km": 0.581,
+        "status": "unresolved",
+        "aperture_downloaded": {
+          "hull_km2": 959213,
+          "max_interstation_km": 1998
+        },
+        "aperture_final": {
+          "hull_km2": 789661,
+          "max_interstation_km": 1672
+        },
+        "aperture_area_shrink_frac": 0.177,
+        "aperture_warning": false
+      },
+      "W36": {
+        "statistic": "RMS(700-710 s)/RMS(600-690 s); P at 720 s, stage-1 CC window starts 713 s (check window ends at -3 s, W49); alignment window 8.0 s, band 0.5-1.0 Hz",
+        "median": 0.93,
+        "max": 1.76,
+        "stations_ge2": 0,
+        "failing": [],
+        "status": "pass"
+      },
+      "depth_phases": {
+        "rule": "cutoff = min over final stations of (pP - P) - half window 5 s; window centre must be <= cutoff (W44/W53/W57)",
+        "by_depth": {
+          "ComCat_hypocentre_143km": {
+            "depth_km": 143.0,
+            "pP_minus_P_s": [
+              31.5,
+              32.62
+            ],
+            "sP_minus_P_s": [
+              48.0,
+              48.83
+            ],
+            "cutoff_window_centre_s": 26.5,
+            "first_window_centre_s": 5.0,
+            "interpretable_frames": null
+          },
+          "own_Wphase_centroid_140km": {
+            "depth_km": 140.0,
+            "pP_minus_P_s": [
+              30.92,
+              32.01
+            ],
+            "sP_minus_P_s": [
+              47.08,
+              47.89
+            ],
+            "cutoff_window_centre_s": 25.92,
+            "first_window_centre_s": 5.0,
+            "interpretable_frames": null
+          }
+        },
+        "most_permissive_cutoff_s": 26.5,
+        "first_window_centre_s": 5.0,
+        "W62": "attainable"
+      },
+      "W40": {
+        "noise_max_statistic": 3.178,
+        "frames_total": 481,
+        "frames_pass": 59,
+        "frames_0_40s": 36,
+        "frames_0_40s_pass": 19,
+        "frames_0_40s_two_peaks": 36,
+        "frames_0_40s_edge": 1,
+        "frames_before_pP_cutoff": 22
+      }
+    },
+    "AU": {
+      "source_run": "<runs>/m7_expansion_20261215/runs/us70007pa9/bp_stage/us70007pa9/bp_noise/prepared/us70007pa9/AU/imaging/full",
+      "stations": {
+        "final_imaging": 93,
+        "native_velocity_final": 95,
+        "downloaded": 119,
+        "cells_requested": 194,
+        "eligible_sites": 294
+      },
+      "station_azimuth_range_deg": [
+        175.8,
+        232.8
+      ],
+      "station_distance_deg": [
+        43.52,
+        88.57
+      ],
+      "W46": {
+        "selection_drops_outside_40_90_sites": 1,
+        "final_outside_40_90": 0,
+        "status": "pass"
+      },
+      "W37": {
+        "half_power_area_km2": 432,
+        "sidelobe_beyond_60km": 0.06,
+        "status": "pass",
+        "aperture_downloaded": {
+          "hull_km2": 23935663,
+          "max_interstation_km": 7228
+        },
+        "aperture_final": {
+          "hull_km2": 19874452,
+          "max_interstation_km": 6057
+        },
+        "aperture_area_shrink_frac": 0.17,
+        "aperture_warning": false
+      },
+      "W36": {
+        "statistic": "RMS(700-710 s)/RMS(600-690 s); P at 720 s, stage-1 CC window starts 713 s (check window ends at -3 s, W49); alignment window 8.0 s, band 0.5-1.0 Hz",
+        "median": 0.92,
+        "max": 1.86,
+        "stations_ge2": 0,
+        "failing": [],
+        "status": "pass"
+      },
+      "depth_phases": {
+        "rule": "cutoff = min over final stations of (pP - P) - half window 5 s; window centre must be <= cutoff (W44/W53/W57)",
+        "by_depth": {
+          "ComCat_hypocentre_143km": {
+            "depth_km": 143.0,
+            "pP_minus_P_s": [
+              31.93,
+              36.27
+            ],
+            "sP_minus_P_s": [
+              48.32,
+              51.59
+            ],
+            "cutoff_window_centre_s": 26.93,
+            "first_window_centre_s": 5.0,
+            "interpretable_frames": null
+          },
+          "own_Wphase_centroid_140km": {
+            "depth_km": 140.0,
+            "pP_minus_P_s": [
+              31.34,
+              35.58
+            ],
+            "sP_minus_P_s": [
+              47.39,
+              50.59
+            ],
+            "cutoff_window_centre_s": 26.34,
+            "first_window_centre_s": 5.0,
+            "interpretable_frames": null
+          }
+        },
+        "most_permissive_cutoff_s": 26.93,
+        "first_window_centre_s": 5.0,
+        "W62": "attainable"
+      },
+      "W40": {
+        "noise_max_statistic": 2.769,
+        "frames_total": 481,
+        "frames_pass": 40,
+        "frames_0_40s": 36,
+        "frames_0_40s_pass": 21,
+        "frames_0_40s_two_peaks": 10,
+        "frames_0_40s_edge": 0,
+        "frames_before_pP_cutoff": 22
+      }
+    },
+    "EU": {
+      "source_run": "<runs>/m7_expansion_20261215/runs/us70007pa9/bp_stage/us70007pa9/bp_noise/prepared/us70007pa9/EU/imaging/full",
+      "stations": {
+        "final_imaging": 364,
+        "native_velocity_final": 371,
+        "downloaded": 454,
+        "cells_requested": 569,
+        "eligible_sites": 2275
+      },
+      "station_azimuth_range_deg": [
+        314.7,
+        347.6
+      ],
+      "station_distance_deg": [
+        70.53,
+        89.84
+      ],
+      "W46": {
+        "selection_drops_outside_40_90_sites": 91,
+        "final_outside_40_90": 0,
+        "status": "pass"
+      },
+      "W37": {
+        "half_power_area_km2": 2162,
+        "sidelobe_beyond_60km": 0.242,
+        "status": "borderline",
+        "aperture_downloaded": {
+          "hull_km2": 6852987,
+          "max_interstation_km": 3626
+        },
+        "aperture_final": {
+          "hull_km2": 5984821,
+          "max_interstation_km": 3626
+        },
+        "aperture_area_shrink_frac": 0.127,
+        "aperture_warning": false
+      },
+      "W36": {
+        "statistic": "RMS(700-710 s)/RMS(600-690 s); P at 720 s, stage-1 CC window starts 713 s (check window ends at -3 s, W49); alignment window 8.0 s, band 0.5-1.0 Hz",
+        "median": 1.0,
+        "max": 2.67,
+        "stations_ge2": 2,
+        "failing": [
+          {
+            "index": 333,
+            "station": "RO.HUMR",
+            "ratio": 2.01
+          },
+          {
+            "index": 339,
+            "station": "BS.ELND",
+            "ratio": 2.67
+          }
+        ],
+        "status": "alignment_on_coda_flag_for_2_stations"
+      },
+      "depth_phases": {
+        "rule": "cutoff = min over final stations of (pP - P) - half window 5 s; window centre must be <= cutoff (W44/W53/W57)",
+        "by_depth": {
+          "ComCat_hypocentre_143km": {
+            "depth_km": 143.0,
+            "pP_minus_P_s": [
+              34.81,
+              36.35
+            ],
+            "sP_minus_P_s": [
+              50.47,
+              51.64
+            ],
+            "cutoff_window_centre_s": 29.81,
+            "first_window_centre_s": 5.0,
+            "interpretable_frames": null
+          },
+          "own_Wphase_centroid_140km": {
+            "depth_km": 140.0,
+            "pP_minus_P_s": [
+              34.15,
+              35.65
+            ],
+            "sP_minus_P_s": [
+              49.5,
+              50.64
+            ],
+            "cutoff_window_centre_s": 29.15,
+            "first_window_centre_s": 5.0,
+            "interpretable_frames": null
+          }
+        },
+        "most_permissive_cutoff_s": 29.81,
+        "first_window_centre_s": 5.0,
+        "W62": "attainable"
+      },
+      "W40": {
+        "noise_max_statistic": 2.667,
+        "frames_total": 481,
+        "frames_pass": 116,
+        "frames_0_40s": 36,
+        "frames_0_40s_pass": 17,
+        "frames_0_40s_two_peaks": 25,
+        "frames_0_40s_edge": 0,
+        "frames_before_pP_cutoff": 25
+      }
+    },
+    "NA": {
+      "source_run": "<runs>/m7_expansion_20261215/runs/us70007pa9/bp_stage/us70007pa9/bp_noise/prepared/us70007pa9/NA/imaging/full",
+      "stations": {
+        "final_imaging": 188,
+        "native_velocity_final": 188,
+        "downloaded": 197,
+        "cells_requested": 228,
+        "eligible_sites": 829
+      },
+      "station_azimuth_range_deg": [
+        46.8,
+        64.3
+      ],
+      "station_distance_deg": [
+        52.96,
+        72.94
+      ],
+      "W46": {
+        "selection_drops_outside_40_90_sites": 0,
+        "final_outside_40_90": 0,
+        "status": "pass"
+      },
+      "W37": {
+        "half_power_area_km2": 3027,
+        "sidelobe_beyond_60km": 0.35,
+        "status": "unresolved",
+        "aperture_downloaded": {
+          "hull_km2": 2213422,
+          "max_interstation_km": 2417
+        },
+        "aperture_final": {
+          "hull_km2": 1962192,
+          "max_interstation_km": 2417
+        },
+        "aperture_area_shrink_frac": 0.114,
+        "aperture_warning": false
+      },
+      "W36": {
+        "statistic": "RMS(700-710 s)/RMS(600-690 s); P at 720 s, stage-1 CC window starts 713 s (check window ends at -3 s, W49); alignment window 8.0 s, band 0.5-1.0 Hz",
+        "median": 0.96,
+        "max": 1.93,
+        "stations_ge2": 0,
+        "failing": [],
+        "status": "pass"
+      },
+      "depth_phases": {
+        "rule": "cutoff = min over final stations of (pP - P) - half window 5 s; window centre must be <= cutoff (W44/W53/W57)",
+        "by_depth": {
+          "ComCat_hypocentre_143km": {
+            "depth_km": 143.0,
+            "pP_minus_P_s": [
+              33.05,
+              35.03
+            ],
+            "sP_minus_P_s": [
+              49.15,
+              50.64
+            ],
+            "cutoff_window_centre_s": 28.05,
+            "first_window_centre_s": 5.0,
+            "interpretable_frames": null
+          },
+          "own_Wphase_centroid_140km": {
+            "depth_km": 140.0,
+            "pP_minus_P_s": [
+              32.43,
+              34.36
+            ],
+            "sP_minus_P_s": [
+              48.2,
+              49.66
+            ],
+            "cutoff_window_centre_s": 27.43,
+            "first_window_centre_s": 5.0,
+            "interpretable_frames": null
+          }
+        },
+        "most_permissive_cutoff_s": 28.05,
+        "first_window_centre_s": 5.0,
+        "W62": "attainable"
+      },
+      "W40": {
+        "noise_max_statistic": 2.681,
+        "frames_total": 481,
+        "frames_pass": 148,
+        "frames_0_40s": 36,
+        "frames_0_40s_pass": 28,
+        "frames_0_40s_two_peaks": 13,
+        "frames_0_40s_edge": 0,
+        "frames_before_pP_cutoff": 24
+      }
+    }
+  },
+  "method": {
+    "W37": "linearised plane-wave response, 0.5-2 Hz, iasp91 P slowness at the ComCat depth, same grid; aperture = convex hull of sites in the array LAEA projection, downloaded vs final imaging ret",
+    "W40": "frame statistic / same-operator noise max",
+    "frame_window": "0-40 s summary (FF t95 + 10 s applied in interpretation)",
+    "W38": "multi_array_comparison bp_peak_time not used"
+  }
+}

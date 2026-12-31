@@ -1,0 +1,199 @@
+{
+ "schema": "b2_values.v1",
+ "event_id": "us7000pwkn",
+ "generated": "2026-12-30",
+ "no_new_inversion": true,
+ "rules": "agree: gap between the ranges <= 0.1 Mw, 20 % (slip, extent, duration), 10 km, 20 deg between fault planes; partial: <= twice that; differ: beyond",
+ "source_files": [
+  "b1-final-20261230.json",
+  "fm-selected.json",
+  "lit.json (blit.v1)"
+ ],
+ "rows": [
+  {
+   "key": "Mw",
+   "min_span": 0.3,
+   "quantity": "Mw",
+   "unit": "",
+   "ours": {
+    "value": 7.555,
+    "lo": 7.555,
+    "hi": 7.558,
+    "source": "FM; bar incl. FF"
+   },
+   "published": [
+    {
+     "cite": "yamaguchi2026",
+     "value": 7.65,
+     "lo": 7.6,
+     "hi": 7.7,
+     "product": false,
+     "gap": 0.042,
+     "compare": "agree",
+     "label": "Yamaguchi 2026"
+    },
+    {
+     "cite": "usgs",
+     "kind": "Mww",
+     "value": 7.39,
+     "lo": 7.39,
+     "hi": 7.39,
+     "product": true,
+     "gap": 0.165,
+     "compare": "partial",
+     "label": "USGS product"
+    }
+   ],
+   "compare": "partial",
+   "fm_depth_floor": null
+  },
+  {
+   "key": "plane",
+   "min_span": null,
+   "quantity": "Fault plane (strike/dip)",
+   "unit": "",
+   "ours": {
+    "value": null
+   },
+   "published": [
+    {
+     "cite": "yamaguchi2026",
+     "strike": null,
+     "dip": 35.0,
+     "product": false,
+     "compare": "na",
+     "label": "Yamaguchi 2026"
+    },
+    {
+     "cite": "usgs",
+     "kind": "Mww",
+     "nps": [
+      [
+       128.26,
+       57.3,
+       88.35
+      ],
+      [
+       311.32,
+       32.73,
+       92.57
+      ]
+     ],
+     "product": true,
+     "misfit_deg": 11,
+     "compare": "agree",
+     "label": "USGS product"
+    }
+   ],
+   "compare": "agree",
+   "fm_depth_floor": null
+  },
+  {
+   "key": "depth",
+   "min_span": null,
+   "quantity": "Moment-centroid or main-slip depth",
+   "unit": "km",
+   "ours": {
+    "value": 11.9,
+    "lo": 11.8,
+    "hi": 11.9,
+    "source": "B1 final FF"
+   },
+   "published": [
+    {
+     "cite": "usgs",
+     "kind": "Mww",
+     "value": 23.5,
+     "lo": 23.5,
+     "hi": 23.5,
+     "product": true,
+     "compare": "partial",
+     "by_model": {
+      "FF": "partial"
+     },
+     "label": "USGS product"
+    }
+   ],
+   "compare": "partial",
+   "fm_depth_floor": true
+  },
+  {
+   "key": "peak_slip",
+   "min_span": null,
+   "quantity": "Peak slip",
+   "unit": "m",
+   "ours": {
+    "value": 3.9,
+    "lo": 3.34,
+    "hi": 4.63,
+    "source": "B1 final; bar = test range"
+   },
+   "published": [
+    {
+     "cite": "usgs",
+     "value": 4.18,
+     "lo": 4.18,
+     "hi": 4.18,
+     "product": true,
+     "gap": 0.0,
+     "compare": "agree",
+     "label": "USGS product"
+    }
+   ],
+   "compare": "agree",
+   "fm_depth_floor": null
+  },
+  {
+   "key": "length",
+   "min_span": null,
+   "quantity": "Along-strike extent (ours: L80)",
+   "unit": "km",
+   "ours": {
+    "value": 66,
+    "lo": 66,
+    "hi": 66,
+    "source": "B1 final, L80"
+   },
+   "published": [
+    {
+     "cite": "yamaguchi2026",
+     "value": 100,
+     "lo": 100,
+     "hi": 100,
+     "product": false,
+     "gap": 34,
+     "compare": "partial",
+     "label": "Yamaguchi 2026"
+    }
+   ],
+   "compare": "partial",
+   "fm_depth_floor": null
+  },
+  {
+   "key": "duration",
+   "min_span": null,
+   "quantity": "Duration",
+   "unit": "s",
+   "ours": {
+    "value": 46.2,
+    "lo": 43.0,
+    "hi": 47.2,
+    "source": "B1 joint"
+   },
+   "published": [
+    {
+     "cite": "yamaguchi2026",
+     "value": 36,
+     "lo": 36,
+     "hi": 36,
+     "product": false,
+     "gap": 7.0,
+     "compare": "agree",
+     "label": "Yamaguchi 2026"
+    }
+   ],
+   "compare": "agree",
+   "fm_depth_floor": null
+  }
+ ]
+}

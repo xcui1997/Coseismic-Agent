@@ -1,0 +1,317 @@
+{
+ "schema": "m7_b1_final.v1",
+ "event": "41_us7000pwkn",
+ "generated": "2026-12-30",
+ "no_new_inversion": true,
+ "final": {
+  "name": "A",
+  "reason": "no candidate passed the rule",
+  "T_main_s": 46.2,
+  "t95_s": 43.0,
+  "peak_slip_m": 3.9,
+  "Mw": 7.555,
+  "L80_km": 66,
+  "centroid_depth_km": 11.9,
+  "strike": 313,
+  "dip": 27,
+  "rake": 78,
+  "objective": 0.1667189,
+  "avg_misfit": 0.15376119423805998
+ },
+ "seeds": [
+  "ctrl",
+  "s13",
+  "s29"
+ ],
+ "runs": {
+  "ctrl": {
+   "T_main_s": 46.2,
+   "t95_s": 43.0,
+   "peak_slip_m": 3.9,
+   "Mw": 7.555,
+   "L80_km": 66,
+   "centroid_depth_km": 11.9,
+   "strike": 313,
+   "dip": 27,
+   "rake": 78,
+   "objective": 0.1667189,
+   "avg_misfit": 0.15376119423805998
+  },
+  "s13": {
+   "T_main_s": 47.2,
+   "t95_s": 43.2,
+   "peak_slip_m": 3.85,
+   "Mw": 7.556,
+   "L80_km": 66,
+   "centroid_depth_km": 11.8,
+   "strike": 313,
+   "dip": 27,
+   "rake": 78,
+   "objective": 0.170456678,
+   "avg_misfit": 0.15429752600643232
+  },
+  "s29": {
+   "T_main_s": 47.0,
+   "t95_s": 45.0,
+   "peak_slip_m": 4.04,
+   "Mw": 7.558,
+   "L80_km": 66,
+   "centroid_depth_km": 11.8,
+   "strike": 313,
+   "dip": 27,
+   "rake": 77,
+   "objective": 0.171579629,
+   "avg_misfit": 0.15414261196982837
+  }
+ },
+ "duration_s": {
+  "value": 46.2,
+  "lo": 43.0,
+  "hi": 47.2
+ },
+ "bp": {
+  "frames": 0,
+  "usable": 0,
+  "near_slip": null
+ },
+ "caps": {
+  "2.0": {
+   "gain": -3.3,
+   "peak": 5.24,
+   "t95": 53.6,
+   "passes": false
+  },
+  "2.5": {
+   "gain": -0.26,
+   "peak": 4.36,
+   "t95": 45.2,
+   "passes": false
+  },
+  "3.125": {
+   "gain": 0.0,
+   "peak": 3.9299999999999997
+  },
+  "4.0": {
+   "gain": -0.05,
+   "peak": 3.54,
+   "t95": 44.7,
+   "passes": false
+  },
+  "5.0": {
+   "gain": -0.86,
+   "peak": 3.26,
+   "t95": 44.0,
+   "passes": false
+  }
+ },
+ "stage1": {
+  "seed_noise_pct": 2.92,
+  "plane": {
+   "resolved": false,
+   "a_plane": "NP2",
+   "other_plane": "NP1",
+   "mean_gap_pct": 4.91,
+   "noise_both_planes_pct": 2.92,
+   "a_r1_pct": 6.94,
+   "resolved_at_median_noise": false,
+   "text": "three seeds per plane: NP1 mean objective +4.91 % against NP2; larger seed noise 2.92 %: not resolved"
+  },
+  "peak_slip_range_m": [
+   3.34,
+   4.63
+  ],
+  "vmax_status": "lower_bound_only",
+  "vmax_text": "caps <= 2 km/s are worse by more than the noise 2.92 %; flat above, no upper bound",
+  "candidates": {
+   "V2": {
+    "mean_gain_pct": -3.3,
+    "margin_noise_units": -1.13,
+    "margin_pooled": -1.63,
+    "data_misfit_change_pct": 4.3,
+    "n_seeds": 3,
+    "objectives": [
+     0.174874693,
+     0.176134109,
+     0.1745141
+    ],
+    "edge_pct": 6.3,
+    "t95_s": 53.6,
+    "peak_slip_m": 5.24,
+    "passes": false,
+    "reasons": [
+     "gain -3.30 % <= noise 2.92 %",
+     "data misfit +4.30 %",
+     "t95 44 -> 54 s (tail)"
+    ],
+    "best_seed_run": "V2_s29"
+   },
+   "V2.5": {
+    "mean_gain_pct": -0.26,
+    "margin_noise_units": -0.09,
+    "margin_pooled": -0.13,
+    "data_misfit_change_pct": 1.08,
+    "n_seeds": 3,
+    "objectives": [
+     0.168892711,
+     0.168552339,
+     0.172646001
+    ],
+    "edge_pct": 9.8,
+    "t95_s": 45.2,
+    "peak_slip_m": 4.36,
+    "passes": false,
+    "reasons": [
+     "gain -0.26 % <= noise 2.92 %",
+     "data misfit +1.08 %"
+    ],
+    "best_seed_run": "V2.5_s13"
+   },
+   "V4": {
+    "mean_gain_pct": -0.05,
+    "margin_noise_units": -0.02,
+    "margin_pooled": -0.02,
+    "data_misfit_change_pct": 0.7,
+    "n_seeds": 3,
+    "objectives": [
+     0.168471068,
+     0.171093762,
+     0.16944088
+    ],
+    "edge_pct": 18.6,
+    "t95_s": 44.7,
+    "peak_slip_m": 3.54,
+    "passes": false,
+    "reasons": [
+     "gain -0.05 % <= noise 2.92 %",
+     "data misfit +0.70 %",
+     "edge share 15 -> 19 %"
+    ],
+    "best_seed_run": "V4"
+   },
+   "V5": {
+    "mean_gain_pct": -0.86,
+    "margin_noise_units": -0.3,
+    "margin_pooled": -0.43,
+    "data_misfit_change_pct": 0.77,
+    "n_seeds": 3,
+    "objectives": [
+     0.172950909,
+     0.168354571,
+     0.171839848
+    ],
+    "edge_pct": 18.4,
+    "t95_s": 44.0,
+    "peak_slip_m": 3.26,
+    "passes": false,
+    "reasons": [
+     "gain -0.86 % <= noise 2.92 %",
+     "data misfit +0.77 %",
+     "edge share 15 -> 18 %"
+    ],
+    "best_seed_run": "V5_s13"
+   },
+   "edge1": {
+    "mean_gain_pct": 0.85,
+    "margin_noise_units": 0.29,
+    "margin_pooled": 0.42,
+    "data_misfit_change_pct": -1.8,
+    "n_seeds": 3,
+    "objectives": [
+     0.171227634,
+     0.166135058,
+     0.167084455
+    ],
+    "edge_pct": 2.5,
+    "t95_s": 60.4,
+    "peak_slip_m": 3.88,
+    "passes": false,
+    "reasons": [
+     "gain 0.85 % <= noise 2.92 %",
+     "t95 44 -> 60 s (tail)"
+    ],
+    "best_seed_run": "edge1_s13"
+   }
+  },
+  "time_caps": {},
+  "review": null,
+  "fm": {
+   "source": "mechanism.json",
+   "profile": "v06",
+   "eps_signed": -0.0458,
+   "non_dc_pct": 9.2,
+   "iso_over_m0": 0.0,
+   "fm_class": [
+    2,
+    [
+     "duration clamped",
+     "gate tier medium"
+    ]
+   ],
+   "stability_deg": 5.427,
+   "depth_km": 12.0,
+   "centroid": {
+    "time_s": 22.5,
+    "north_km": -25.0,
+    "east_km": 62.5,
+    "depth_km": 12.0,
+    "duration_s": 20.0
+   },
+   "reading": "below the GCMT artefact mean 17.2 %"
+  },
+  "bp": {
+   "arrays": {},
+   "psf_pass": [],
+   "PxpP": {},
+   "min25_sandbox": {},
+   "status": "no BP: fewer than 30 stations at 40-90 deg"
+  },
+  "contamination": {
+   "events_M65_in_windows": [],
+   "flag": false,
+   "minor": false,
+   "text": "no other M >= 6.5 in the windows",
+   "other": []
+  },
+  "confidence": "III",
+  "for_researcher": [
+   "A reports a preferred plane from one seed per plane (R1 6.94 % >= 5 %); three seeds do not resolve it (+4.91 %, noise 2.92 %). The A page statement and FF class should be revisited."
+  ],
+  "lesson_refs": [
+   {
+    "cite": "yamaguchi2026",
+    "page": 3,
+    "lesson": "A steep GCMT dip (37°) and slip vector off plate convergence for a shallow subduction event can signal a mixed interplate/intraplate rupture; an FF on one fixed plane should be compared with Slab2 dip and with a time-windowed mechanism check.",
+    "applies_to": "FF",
+    "outcome": "not run in stage 1"
+   },
+   {
+    "cite": "yamaguchi2026",
+    "page": 4,
+    "lesson": "Run an FF ensemble over 1-D structure models and dip-depth pairs and report only features common to all members (here up to OT+36 s).",
+    "applies_to": "FF",
+    "outcome": "not run in stage 1"
+   },
+   {
+    "cite": "yamaguchi2026",
+    "page": 7,
+    "lesson": "Large non-DC in a total finite-source MT can come from the poorly resolved late part; compare FM/non-DC over the robust time window only.",
+    "applies_to": "FM",
+    "outcome": "not run in stage 1"
+   },
+   {
+    "cite": "yamaguchi2026",
+    "page": 6,
+    "lesson": "Finite-source moment can exceed GCMT (Mw 7.6-7.7 vs 7.5); do not flag an FF M0 excess of ~0.1-0.2 Mw as failure without checking source-time parameterization.",
+    "applies_to": "FF",
+    "outcome": "not run in stage 1"
+   },
+   {
+    "cite": "vuan2026",
+    "page": null,
+    "lesson": "Limited station coverage: check the FM depth against pP-sP on our own teleseismic records before grading the depth.",
+    "applies_to": "FM",
+    "outcome": "not run in stage 1"
+   }
+  ]
+ }
+}

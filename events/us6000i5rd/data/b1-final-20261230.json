@@ -1,0 +1,315 @@
+{
+ "schema": "m7_b1_final.v1",
+ "event": "83_us6000i5rd",
+ "generated": "2026-12-30",
+ "no_new_inversion": true,
+ "final": {
+  "name": "A",
+  "reason": "no candidate passed the rule",
+  "T_main_s": 20.8,
+  "t95_s": 32.5,
+  "peak_slip_m": 1.08,
+  "Mw": 6.996,
+  "L80_km": 29,
+  "centroid_depth_km": 33.2,
+  "strike": 6,
+  "dip": 47,
+  "rake": 51,
+  "objective": 0.192933053,
+  "avg_misfit": 0.16630063531457576
+ },
+ "seeds": [
+  "ctrl",
+  "s13",
+  "s29"
+ ],
+ "runs": {
+  "ctrl": {
+   "T_main_s": 20.8,
+   "t95_s": 32.5,
+   "peak_slip_m": 1.08,
+   "Mw": 6.996,
+   "L80_km": 29,
+   "centroid_depth_km": 33.2,
+   "strike": 6,
+   "dip": 47,
+   "rake": 51,
+   "objective": 0.192933053,
+   "avg_misfit": 0.16630063531457576
+  },
+  "s13": {
+   "T_main_s": 21.1,
+   "t95_s": 27.5,
+   "peak_slip_m": 1.02,
+   "Mw": 6.996,
+   "L80_km": 29,
+   "centroid_depth_km": 31.9,
+   "strike": 6,
+   "dip": 47,
+   "rake": 50,
+   "objective": 0.192365035,
+   "avg_misfit": 0.16642810691742374
+  },
+  "s29": {
+   "T_main_s": 20.9,
+   "t95_s": 35.0,
+   "peak_slip_m": 1.12,
+   "Mw": 6.996,
+   "L80_km": 34,
+   "centroid_depth_km": 33.8,
+   "strike": 6,
+   "dip": 47,
+   "rake": 50,
+   "objective": 0.188411921,
+   "avg_misfit": 0.16577762784230554
+  }
+ },
+ "duration_s": {
+  "value": 20.8,
+  "lo": 20.8,
+  "hi": 35.0
+ },
+ "bp": {
+  "frames": 92,
+  "usable": 0,
+  "near_slip": null
+ },
+ "caps": {
+  "2.0": {
+   "gain": 0.79,
+   "peak": 1.38,
+   "t95": 36.5,
+   "passes": false
+  },
+  "2.5": {
+   "gain": -0.08,
+   "peak": 1.18,
+   "t95": 35.0,
+   "passes": false
+  },
+  "3.125": {
+   "gain": 0.0,
+   "peak": 1.0733333333333335
+  },
+  "4.0": {
+   "gain": 1.46,
+   "peak": 0.93,
+   "t95": 29.8,
+   "passes": false
+  },
+  "5.0": {
+   "gain": 0.55,
+   "peak": 0.9,
+   "t95": 30.5,
+   "passes": false
+  }
+ },
+ "stage1": {
+  "seed_noise_pct": 2.4,
+  "plane": {
+   "resolved": false,
+   "a_plane": "NP2",
+   "other_plane": "NP1",
+   "mean_gap_pct": 2.66,
+   "noise_both_planes_pct": 2.93,
+   "a_r1_pct": 3.5,
+   "resolved_at_median_noise": false,
+   "text": "three seeds per plane: NP1 mean objective +2.66 % against NP2; larger seed noise 2.93 %: not resolved"
+  },
+  "peak_slip_range_m": [
+   0.87,
+   1.43
+  ],
+  "vmax_status": "flat",
+  "vmax_text": "all caps within the noise 2.40 % of the best",
+  "candidates": {
+   "V2": {
+    "mean_gain_pct": 0.79,
+    "margin_noise_units": 0.33,
+    "margin_pooled": 0.39,
+    "data_misfit_change_pct": 0.64,
+    "n_seeds": 3,
+    "objectives": [
+     0.191306755,
+     0.19186835,
+     0.185996056
+    ],
+    "edge_pct": 8.5,
+    "t95_s": 36.5,
+    "peak_slip_m": 1.38,
+    "passes": false,
+    "reasons": [
+     "gain 0.79 % <= noise 2.40 %",
+     "data misfit +0.64 %"
+    ],
+    "best_seed_run": "V2_s29"
+   },
+   "V2.5": {
+    "mean_gain_pct": -0.08,
+    "margin_noise_units": -0.03,
+    "margin_pooled": -0.04,
+    "data_misfit_change_pct": 0.33,
+    "n_seeds": 3,
+    "objectives": [
+     0.191524193,
+     0.19276014,
+     0.189869091
+    ],
+    "edge_pct": 7.6,
+    "t95_s": 35.0,
+    "peak_slip_m": 1.18,
+    "passes": false,
+    "reasons": [
+     "gain -0.08 % <= noise 2.40 %",
+     "data misfit +0.33 %"
+    ],
+    "best_seed_run": "V2.5_s29"
+   },
+   "V4": {
+    "mean_gain_pct": 1.46,
+    "margin_noise_units": 0.61,
+    "margin_pooled": 0.72,
+    "data_misfit_change_pct": -0.81,
+    "n_seeds": 3,
+    "objectives": [
+     0.185963631,
+     0.18937169,
+     0.190009594
+    ],
+    "edge_pct": 6.7,
+    "t95_s": 29.8,
+    "peak_slip_m": 0.93,
+    "passes": false,
+    "reasons": [
+     "gain 1.46 % <= noise 2.40 %"
+    ],
+    "best_seed_run": "V4"
+   },
+   "V5": {
+    "mean_gain_pct": 0.55,
+    "margin_noise_units": 0.23,
+    "margin_pooled": 0.27,
+    "data_misfit_change_pct": -1.02,
+    "n_seeds": 3,
+    "objectives": [
+     0.18892622,
+     0.188645884,
+     0.192972571
+    ],
+    "edge_pct": 6.9,
+    "t95_s": 30.5,
+    "peak_slip_m": 0.9,
+    "passes": false,
+    "reasons": [
+     "gain 0.55 % <= noise 2.40 %"
+    ],
+    "best_seed_run": "V5_s13"
+   }
+  },
+  "time_caps": {
+   "T21": {
+    "t_latest_s": 20.8,
+    "data_misfit_change_pct": 0.38,
+    "t95_s": 20.8,
+    "allowed": true
+   },
+   "T27": {
+    "t_latest_s": 26.6,
+    "data_misfit_change_pct": 0.07,
+    "t95_s": 24.3,
+    "allowed": true
+   }
+  },
+  "review": null,
+  "fm": {
+   "source": "mechanism.json",
+   "profile": "v05",
+   "eps_signed": -0.1359,
+   "non_dc_pct": 27.2,
+   "iso_over_m0": 0.0,
+   "fm_class": [
+    2,
+    [
+     "duration clamped",
+     "gate tier medium",
+     "unstable under station removal"
+    ]
+   ],
+   "stability_deg": 36.826,
+   "depth_km": 30.0,
+   "centroid": {
+    "time_s": 0.0,
+    "north_km": -50.0,
+    "east_km": -100.0,
+    "depth_km": 30.0,
+    "duration_s": 40.0
+   },
+   "reading": "within 1 sigma of the artefact range (17.2-40.8 %)"
+  },
+  "bp": {
+   "arrays": {
+    "AK": {
+     "stations": 149,
+     "psf": "unresolved",
+     "half_power_km2": 3655,
+     "sidelobe": 0.235,
+     "cutoff_s": 5.37,
+     "frames_before_pP": 1,
+     "bp_end20_s": null
+    },
+    "EU": {
+     "stations": 237,
+     "psf": "unresolved",
+     "half_power_km2": 3183,
+     "sidelobe": 0.328,
+     "cutoff_s": 5.57,
+     "frames_before_pP": 1,
+     "bp_end20_s": null
+    }
+   },
+   "psf_pass": [],
+   "PxpP": {},
+   "min25_sandbox": {},
+   "status": "no PSF pass (AK, EU)"
+  },
+  "contamination": {
+   "events_M65_in_windows": [],
+   "flag": false,
+   "minor": false,
+   "text": "no other M >= 6.5 in the windows",
+   "other": []
+  },
+  "confidence": "III",
+  "for_researcher": [],
+  "lesson_refs": [
+   {
+    "cite": "rimando2022",
+    "page": 1,
+    "lesson": "Catalogue FMs leave the plane ambiguous (N-striking E-dipping vs SW-striking NW-dipping); an automatic FF should invert both nodal planes and report the misfit difference, not just pick one.",
+    "applies_to": "FF",
+    "outcome": "tested: three seeds per plane: NP1 mean objective +2.66 % against NP2; larger seed noise 2.93 %: not resolved"
+   },
+   {
+    "cite": "rimando2022",
+    "page": 6,
+    "lesson": "The USGS teleseismic FFM slip, forward-modelled, misfits the InSAR LOS (L2 1.2 vs 0.8): compare the teleseismic slip centroid with the aftershock swath / geodetic lobes before trusting its location.",
+    "applies_to": "FF",
+    "outcome": "not run in stage 1"
+   },
+   {
+    "cite": "rimando2022",
+    "page": 1,
+    "lesson": "Aftershocks form an inverted triangle ~40 km wide and ~20 km deep that does not single out the fault plane; do not use aftershock geometry alone to choose the plane for this event class.",
+    "applies_to": "FF",
+    "outcome": "not run in stage 1"
+   },
+   {
+    "cite": "nai2026",
+    "page": null,
+    "lesson": "Published rakes range from mostly left-lateral to mostly thrust and peak slip from 0.95 to 1.5 m: run a rake-range test on the gently east-dipping plane.",
+    "applies_to": "FF",
+    "outcome": "not run in stage 1"
+   }
+  ]
+ }
+}

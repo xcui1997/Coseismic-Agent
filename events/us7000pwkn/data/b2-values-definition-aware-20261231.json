@@ -1,0 +1,141 @@
+{
+  "schema": "b2_definition_pilot.v1.public",
+  "event": "41_us7000pwkn",
+  "purpose": "definition-aware comparison of saved models and published results; no new inversion",
+  "source_hashes": {
+    "b2-values-20261207.json": "f8b5ba80297efb16315b1993c090fb9e67296254ea6fc94a38b8b73c9839c365",
+    "b1-final-20261230.json": "aead9a239be2efa454404bf1dfb4ada1a34ca2117d25d6a12006c0bcdc8b6072",
+    "fm-selected.json": "46aaabdb32a28b71e5cb49c7bb5ffa131233fb9b8eb0ee4829bba4e7a2deb1a7",
+    "lit.json": "543f68f8f5986bd90129f999017bc4aad31a82b2958021301a6e4ca8ca56c5df"
+  },
+  "quantities": {
+    "duration": [
+      {
+        "label": "FF Tmain",
+        "value": 46.2,
+        "lo": 46.2,
+        "hi": 47.2,
+        "source": "B1 final",
+        "kind": "model",
+        "time_origin": "FF source-time coordinate; exact absolute origin requires verification"
+      },
+      {
+        "label": "FF t95",
+        "value": 43.0,
+        "lo": 43.0,
+        "hi": 45.0,
+        "source": "B1 final",
+        "kind": "model",
+        "time_origin": "FF source-time coordinate; exact absolute origin requires verification"
+      },
+      {
+        "label": "yamaguchi2026 · main release, OT+36 s",
+        "value": 36,
+        "lo": null,
+        "hi": null,
+        "source": "yamaguchi2026",
+        "kind": "publication",
+        "time_origin": "OT+0 s"
+      }
+    ],
+    "length": [
+      {
+        "label": "FF L80 (projected cells)",
+        "value": 66,
+        "lo": 66,
+        "hi": 66,
+        "source": "B1 final",
+        "kind": "model",
+        "time_origin": null
+      },
+      {
+        "label": "yamaguchi2026 · median rupture",
+        "value": 100,
+        "lo": null,
+        "hi": null,
+        "source": "yamaguchi2026",
+        "kind": "publication",
+        "time_origin": null
+      }
+    ],
+    "depth": [
+      {
+        "label": "FF centroid",
+        "value": 11.9,
+        "lo": 11.8,
+        "hi": 11.9,
+        "source": "B1 final",
+        "kind": "model",
+        "time_origin": null
+      },
+      {
+        "label": "FF peak-slip cell centre",
+        "value": 7.0667,
+        "lo": null,
+        "hi": null,
+        "source": "selected FF Solucion.txt",
+        "kind": "model",
+        "time_origin": null
+      },
+      {
+        "label": "FM centroid",
+        "value": 12.0,
+        "lo": null,
+        "hi": null,
+        "source": "FM selected",
+        "kind": "model",
+        "time_origin": null
+      },
+      {
+        "label": "yamaguchi2026 · GCMT centroid (cited)",
+        "value": 18.8,
+        "lo": null,
+        "hi": null,
+        "source": "yamaguchi2026",
+        "kind": "publication",
+        "time_origin": null
+      }
+    ]
+  },
+  "published_evidence": [
+    {
+      "cite": "yamaguchi2026",
+      "title": "Continuous rupture evolution across interplate and intraplate faults during the 2025 Drake Passage earthquake",
+      "doi": "10.1016/j.tecto.2026.231413",
+      "url": "https://doi.org/10.1016/j.tecto.2026.231413",
+      "quantity": "duration",
+      "value": 36,
+      "lo": null,
+      "hi": null,
+      "unit": "s",
+      "page": 5
+    },
+    {
+      "cite": "yamaguchi2026",
+      "title": "Continuous rupture evolution across interplate and intraplate faults during the 2025 Drake Passage earthquake",
+      "doi": "10.1016/j.tecto.2026.231413",
+      "url": "https://doi.org/10.1016/j.tecto.2026.231413",
+      "quantity": "length",
+      "value": 100,
+      "lo": null,
+      "hi": null,
+      "unit": "km",
+      "page": 5
+    },
+    {
+      "cite": "yamaguchi2026",
+      "title": "Continuous rupture evolution across interplate and intraplate faults during the 2025 Drake Passage earthquake",
+      "doi": "10.1016/j.tecto.2026.231413",
+      "url": "https://doi.org/10.1016/j.tecto.2026.231413",
+      "quantity": "centroid_depth",
+      "value": 18.8,
+      "lo": null,
+      "hi": null,
+      "unit": "km",
+      "page": 3
+    }
+  ],
+  "status": "interpretation and comparable time origins require further review",
+  "selected_model_sha256": "80f073ccb30f96a438a355f94846adb3b0918c1f37b8c29882d9b6d744f70341",
+  "model_depth_note": "FF max-slip depth is a subfault centre; L80 uses projected cells and discrete threshold crossing."
+}

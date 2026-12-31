@@ -1,0 +1,104 @@
+{
+ "design": "M7 expansion: generic copy of ff_rerun_v06_20261212/us6000u43g/implementation/eval_v06.py (usage: ff_eval_m7.py RUN_DIR; writes RUN_DIR/ff/FF_EVAL.json).\nOriginal: FF rerun (v0.6 FM) evaluation for us6000u43g (NN 36). Follows ff_rerun_v05_20261206/BRIEF.md step 3 and the v0.6 brief:\n- objective / averaged misfit per plane from the native modelling_summary.txt; R1 = (higher - lower) / lower objective (base 3.125 km/s;\n  the original recipe ran no 6.0 km/s variant, so flips_with_vmax = None);\n- per-plane B1-results metrics with the page helper b1r_lib (event_review_magnitude_20261203/15_us6000c9hg/figure_sources/b1_results_20261207,\n  read-only import): Mw, peak slip, t50, t95, T_main (moment rate < 10 % of peak for >= 5 s), t90, L80 (10-90 % along-strike moment),\n  moment-weighted centroid, edge fractions per edge (first/last column, top/bottom row);\n- edge rule (v0.6 brief): side + bottom combined fraction = first_col + last_col + bottom_row, trigger >= 10 %; edge_max_pct = the larger\n  of the two planes' combined fractions;\n- preferred_plane_reported = R1 >= 5 % (and no vmax flip; not tested here, as in the original).\nWrites FF_EVAL_V06.json. usage: eval_v06.py",
+ "event": "us6000nith",
+ "runs": {
+  "NP1": {
+   "strike": 23.0,
+   "dip": 62.7,
+   "Mw": 7.016,
+   "peak_slip_m": 2.38,
+   "t50_s": 6.1,
+   "t95_s": 32.0,
+   "L80mom_km": 26.0,
+   "edge_pct": {
+    "first_col": 0.8,
+    "last_col": 1.9,
+    "top_row": 0.4,
+    "bottom_row": 3.3
+   },
+   "grid": "17x13 cells of 4.38x4.11 km",
+   "centroid_lat": 31.744,
+   "centroid_lon": 131.505,
+   "centroid_depth_km": 25.9,
+   "centroid_from_epicentre_km": 2.0,
+   "centroid_azimuth_deg": 170.0,
+   "T_main_s": 15.0,
+   "t90_s": 17.2,
+   "peak_rate_time_s": 5.6,
+   "edge_side_bottom_pct": 6.0,
+   "run": "<runs>/m7_expansion_20261215/runs/us6000nith/ff/zr/us6000nith/ff/runs_consumer_v2/NP1/B_seed-7",
+   "status": "completed_conditional_native",
+   "objective": 0.16225636,
+   "average_misfit": 0.14437859893741148,
+   "top_edge_depth_km": 3.9,
+   "rake": 87.2982108252191,
+   "max_vel": 3.125,
+   "seconds": 406.4675381183624,
+   "solution_sha256": "d106c3ea275be388225ecd10b52a02292e39d8362c8bb13e879ab2e7ae1a557c",
+   "native_admission": "pass"
+  },
+  "NP2": {
+   "strike": 208.9,
+   "dip": 27.4,
+   "Mw": 7.016,
+   "peak_slip_m": 2.51,
+   "t50_s": 6.5,
+   "t95_s": 33.3,
+   "L80mom_km": 28.0,
+   "edge_pct": {
+    "first_col": 2.8,
+    "last_col": 0.3,
+    "top_row": 0.3,
+    "bottom_row": 1.7
+   },
+   "grid": "15x15 cells of 4.96x4.09 km",
+   "centroid_lat": 31.785,
+   "centroid_lon": 131.536,
+   "centroid_depth_km": 23.2,
+   "centroid_from_epicentre_km": 4.0,
+   "centroid_azimuth_deg": 49.0,
+   "T_main_s": 15.8,
+   "t90_s": 20.7,
+   "peak_rate_time_s": 5.7,
+   "edge_side_bottom_pct": 4.8,
+   "run": "<runs>/m7_expansion_20261215/runs/us6000nith/ff/zr/us6000nith/ff/runs_consumer_v2/NP2/B_seed-7",
+   "status": "completed_conditional_native",
+   "objective": 0.161373496,
+   "average_misfit": 0.1421045254907219,
+   "top_edge_depth_km": 9.86,
+   "rake": 95.22003359278555,
+   "max_vel": 3.125,
+   "seconds": 435.0737645626068,
+   "solution_sha256": "4958130d6665bd86a7a9c82de2b742229075abd218439d6debd53085ee4ac9fd",
+   "native_admission": "pass"
+  }
+ },
+ "comparison": {
+  "r1_pct": 0.55,
+  "lower": "NP2",
+  "misfit_margin_pct": 1.6
+ },
+ "ff": {
+  "computed": true,
+  "mode": "scientific",
+  "r1_pct": 0.55,
+  "lower_objective_plane": "NP2",
+  "preferred_plane_reported": false,
+  "flips_with_vmax": null,
+  "edge_max_pct": 6.0,
+  "edge_trigger": false,
+  "mw": 7.02,
+  "prior_mw": 7.02,
+  "fit_rejected": false
+ },
+ "green_tele_sha256": "2143b2408d4cf4b9ec8bac8874fdc3672aa9aec8967b4cef853cba555b0990e2",
+ "rules": {
+  "r1": "(higher - lower)/lower objective, base 3.125 km/s; < 5 % = far field unresolved",
+  "edge": "side + bottom combined moment fraction (first col + last col + bottom row) per plane; trigger >= 10 %",
+  "fit_rejected": "no automatic fit-rejection rule fired (both runs completed with native admission)"
+ },
+ "types": [
+  "body",
+  "surf"
+ ]
+}

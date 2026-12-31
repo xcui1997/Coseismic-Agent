@@ -1,0 +1,161 @@
+window.SCIENTIFIC_EXPLORATION = {
+  "cutoff": "2023-03-16 00:56:00.149 UTC",
+  "intro": {
+    "en": "Each question starts from pre-event context. Tests are proposals unless stated.",
+    "zh": "每个问题从震前背景出发。除注明外，检验均为拟议。"
+  },
+  "reviewNote": {
+    "en": "Research questions · not scored",
+    "zh": "科学问题 · 未评分"
+  },
+  "criteria": [],
+  "sources": [
+    {
+      "id": "bird2003",
+      "phase": "pre",
+      "title": "An updated digital model of plate boundaries",
+      "authors": "P. Bird",
+      "journal": "Geochemistry, Geophysics, Geosystems, 4",
+      "date": "2003-03",
+      "url": "https://doi.org/10.1029/2001gc000252",
+      "summary": {
+        "en": "Abstract read. PB2002 is a global digital model of plate boundaries with 52 plates, including the Kermadec and Pacific plates.",
+        "zh": "已读摘要。PB2002 是全球数字板块边界模型，共 52 个板块，包括克马德克板块与太平洋板块。"
+      }
+    },
+    {
+      "id": "billen2005",
+      "phase": "pre",
+      "title": "Constraints on subducting plate strength within the Kermadec trench",
+      "authors": "M. I. Billen and M. Gurnis",
+      "journal": "Journal of Geophysical Research: Solid Earth, 110",
+      "date": "2005-05",
+      "url": "https://doi.org/10.1029/2004jb003308",
+      "summary": {
+        "en": "Abstract read. Gravity and topography indicate that the Pacific plate loses much of its elastic strength between the outer rise and the Kermadec trench axis.",
+        "zh": "已读摘要。重力与地形表明，太平洋板块从外缘隆起到克马德克海沟轴部丧失了大部分弹性强度。"
+      }
+    },
+    {
+      "id": "lundgren1989",
+      "phase": "pre",
+      "title": "Rupture characteristics of the 1982 Tonga and 1986 Kermadec earthquakes",
+      "authors": "P. R. Lundgren, E. A. Okal and D. A. Wiens",
+      "journal": "Journal of Geophysical Research: Solid Earth, 94, 15521–15539",
+      "date": "1989-11-10",
+      "url": "https://doi.org/10.1029/jb094ib11p15521",
+      "summary": {
+        "en": "Abstract read. With a dipping sea floor in the model, the P waves of both earthquakes fit a single short pulse (23 s and 19 s); flat-layered models had needed complex source time functions. The 1986 event is interpreted as faulting inside the Pacific slab at 40 km depth.",
+        "zh": "已读摘要。模型采用倾斜海底后，两次地震的 P 波都可用单个短脉冲（23 秒与 19 秒）拟合；平层模型则需要复杂的震源时间函数。1986 年地震被解释为太平洋板片内 40 km 深处的断裂。"
+      }
+    },
+    {
+      "id": "adamova2013",
+      "phase": "pre",
+      "title": "Disputable Non-Double-Couple Mechanisms of Several Strong Earthquakes: Second-Degree Moment Approach",
+      "authors": "P. Adamová and J. Šílený",
+      "journal": "Bulletin of the Seismological Society of America, 103, 2836–2849",
+      "date": "2013-09-30",
+      "url": "https://doi.org/10.1785/0120130014",
+      "summary": {
+        "en": "Abstract read. Neglecting the finite extent of the source can create spurious non-double-couple parts; second-degree moments reduced them for most of five regional events.",
+        "zh": "已读摘要。忽略震源的有限尺度会产生虚假的非双力偶成分；用二阶矩修正后，五次区域地震中的大多数该成分明显减小。"
+      }
+    },
+    {
+      "id": "usgs_us7000jkbd",
+      "phase": "post",
+      "title": "M 7.0 – Kermadec Islands region: moment tensor and finite-fault products",
+      "authors": "U.S. Geological Survey",
+      "journal": "ComCat event products (read 2026-12-22)",
+      "date": "2023-03-16",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000jkbd",
+      "summary": {
+        "en": "Product data read: Mww 7.0, 11.5 km. Comparison only.",
+        "zh": "已读产品数据：Mww 7.0, 11.5 km。仅作对照。"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "which-mechanism",
+      "category": {
+        "en": "Mechanism near the trench",
+        "zh": "海沟附近的机制"
+      },
+      "title": {
+        "en": "Was this extension or compression in the bending Pacific plate?",
+        "zh": "这是弯曲太平洋板块内的拉张还是挤压？"
+      },
+      "background": {
+        "en": "The Pacific plate weakens strongly as it bends into the trench [[billen2005]]. Oblique compression inside the plate is also known here: the 1986 event combined strike-slip and thrust motion [[lundgren1989]].",
+        "zh": "太平洋板块弯入海沟时强度明显降低 [[billen2005]]。此处板块内也有斜向挤压：1986 年地震兼有走滑与逆冲 [[lundgren1989]]。"
+      },
+      "finding": {
+        "en": "Our solution (322°/78°, rake −108°) has mainly normal slip; the USGS solution (206°/88°, rake 66°) has a reverse part. The planes differ by 48°. Our mechanism is in the shallow, indeterminate class and has a 46 % non-double-couple part. The fit prefers the gentle plane (198°/21°), but this has little meaning while the mechanism is uncertain.",
+        "zh": "本分析解（322°/78°，滑动角 −108°）以正断为主；USGS 解（206°/88°，滑动角 66°）含逆冲分量。节面相差 48°。本分析机制属浅源不确定类，非双力偶成分为 46%。拟合偏好缓倾节面（198°/21°），但机制未定时，这一偏好意义不大。"
+      },
+      "approach": {
+        "en": "Read P first motions at clear stations and invert P, SH and surface waves together at fixed depths of 6 to 30 km.",
+        "zh": "在清晰台站读取 P 波初动，并在 6–30 km 的固定深度上联合反演 P、SH 与面波。"
+      },
+      "hypotheses": {
+        "en": "H1: normal faulting from plate bending. H2: oblique reverse faulting. H3: two faults with different mechanisms [[adamova2013]] or an unresolved tensor.",
+        "zh": "H1：板块弯曲引起的正断层。H2：斜向逆断层。H3：两条机制不同的断层，或矩张量不可分辨 [[adamova2013]]。"
+      },
+      "test": {
+        "en": "Downward first motions near the centre of the focal sphere support H1 and upward ones H2. Mixed polarities that no single mechanism fits support two faults. Not yet run.",
+        "zh": "震源球中心附近初动向下支持 H1，向上支持 H2；单一机制无法拟合的混合极性支持两条断层。尚未进行。"
+      },
+      "preSources": [
+        "billen2005",
+        "lundgren1989",
+        "adamova2013"
+      ],
+      "postSources": [
+        "usgs_us7000jkbd"
+      ]
+    },
+    {
+      "id": "duration-water",
+      "category": {
+        "en": "Duration",
+        "zh": "持续时间"
+      },
+      "title": {
+        "en": "Is the 32 s duration a source effect or a sea-floor effect?",
+        "zh": "32 秒的持续时间来自震源还是海底效应？"
+      },
+      "background": {
+        "en": "For the 1986 Kermadec earthquake, a model with a sloping sea floor needed only a 19 s pulse, while flat-layered models needed complex sources [[lundgren1989]].",
+        "zh": "对 1986 年克马德克地震，倾斜海底模型只需 19 秒的单脉冲，而平层模型需要复杂震源 [[lundgren1989]]。"
+      },
+      "finding": {
+        "en": "The selected FF model has Tmain 32.1 s and t95 28.5 s with peak slip 0.8 m (0.4–0.8 m). The best cap is the lowest tested, 1.5 km/s, so the cap is not bounded from below. It is not a rupture speed. No back-projection frame is usable.",
+        "zh": "选定 FF 模型的 Tmain 为 32.1 秒、t95 为 28.5 秒，最大滑动 0.8 m（0.4–0.8 m）。最佳上限为所检验的最低值 1.5 km/s，因此上限没有下界。它不是破裂速度。没有可用的反投影帧。"
+      },
+      "approach": {
+        "en": "Recompute the synthetics with a sloping sea floor, or remove the path with a nearby smaller earthquake.",
+        "zh": "用倾斜海底重新计算合成波形，或用附近较小地震去除路径效应。"
+      },
+      "hypotheses": {
+        "en": "H1: a slow or long source of about 30 s. H2: a source below 20 s followed by water multiples.",
+        "zh": "H1：约 30 秒的缓慢或长震源。H2：短于 20 秒的震源，其后为水层多次波。"
+      },
+      "test": {
+        "en": "H1 predicts that the duration stays near 30 s after the correction and that low caps still fit best; H2 predicts that both change. Not yet run.",
+        "zh": "H1 预测改正后持续时间仍约 30 秒，且低上限仍最佳；H2 预测两者都改变。尚未进行。"
+      },
+      "preSources": [
+        "lundgren1989"
+      ],
+      "postSources": [
+        "usgs_us7000jkbd"
+      ]
+    }
+  ],
+  "methodNote": {
+    "en": "Published results are external comparisons, not inputs to A.",
+    "zh": "发表结果是外部对照，不是 A 的输入。"
+  }
+};

@@ -1,0 +1,224 @@
+{
+ "schema": "b2_values.v1",
+ "event_id": "us6000dher",
+ "generated": "2026-12-30",
+ "no_new_inversion": true,
+ "rules": "agree: gap between the ranges <= 0.1 Mw, 20 % (slip, extent, duration), 10 km, 20 deg between fault planes; partial: <= twice that; differ: beyond",
+ "source_files": [
+  "b1-final-20261230.json",
+  "fm-selected.json",
+  "lit.json (blit.v1)"
+ ],
+ "rows": [
+  {
+   "key": "Mw",
+   "min_span": 0.3,
+   "quantity": "Mw",
+   "unit": "",
+   "ours": {
+    "value": 7.127,
+    "lo": 7.124,
+    "hi": 7.127,
+    "source": "FM; bar incl. FF"
+   },
+   "published": [
+    {
+     "cite": "usgs",
+     "kind": "Mww",
+     "value": 7.06,
+     "lo": 7.06,
+     "hi": 7.06,
+     "product": true,
+     "gap": 0.064,
+     "compare": "agree",
+     "label": "USGS product"
+    }
+   ],
+   "compare": "agree",
+   "fm_depth_floor": null
+  },
+  {
+   "key": "plane",
+   "min_span": null,
+   "quantity": "Fault plane (strike/dip)",
+   "unit": "",
+   "ours": {
+    "value": null
+   },
+   "published": [
+    {
+     "cite": "usgs",
+     "kind": "Mww",
+     "nps": [
+      [
+       30.04,
+       43.14,
+       107.24
+      ],
+      [
+       187.0,
+       49.23,
+       74.48
+      ]
+     ],
+     "product": true,
+     "misfit_deg": 6,
+     "compare": "agree",
+     "label": "USGS product"
+    }
+   ],
+   "compare": "agree",
+   "fm_depth_floor": null
+  },
+  {
+   "key": "depth",
+   "min_span": null,
+   "quantity": "Moment-centroid or main-slip depth",
+   "unit": "km",
+   "ours": {
+    "value": 44.3,
+    "lo": 42.4,
+    "hi": 50.0,
+    "source": "B1 final FF; bar incl. FM"
+   },
+   "published": [
+    {
+     "cite": "usgs",
+     "kind": "Mww",
+     "value": 60.5,
+     "lo": 60.5,
+     "hi": 60.5,
+     "product": true,
+     "compare": "partial",
+     "by_model": {
+      "FF": "partial",
+      "FM": "partial"
+     },
+     "label": "USGS product"
+    }
+   ],
+   "compare": "partial",
+   "fm_depth_floor": false
+  },
+  {
+   "key": "peak_slip",
+   "min_span": null,
+   "quantity": "Peak slip",
+   "unit": "m",
+   "ours": {
+    "value": 1.02,
+    "lo": 0.76,
+    "hi": 1.24,
+    "source": "B1 final; bar = test range"
+   },
+   "published": [
+    {
+     "cite": "zhang2022d",
+     "value": 1.03,
+     "lo": 1.03,
+     "hi": 1.03,
+     "product": false,
+     "gap": 0.0,
+     "compare": "agree",
+     "label": "Zhang 2022d"
+    },
+    {
+     "cite": "usgs",
+     "value": 1.89,
+     "lo": 1.89,
+     "hi": 1.89,
+     "product": true,
+     "gap": 0.65,
+     "compare": "partial",
+     "label": "USGS product"
+    }
+   ],
+   "compare": "partial",
+   "fm_depth_floor": null
+  },
+  {
+   "key": "length",
+   "min_span": null,
+   "quantity": "Along-strike extent (ours: L80)",
+   "unit": "km",
+   "ours": {
+    "value": 28,
+    "lo": 22,
+    "hi": 28,
+    "source": "B1 final, L80"
+   },
+   "published": [
+    {
+     "cite": "kiser2021",
+     "value": 56,
+     "lo": 56,
+     "hi": 56,
+     "product": false,
+     "gap": 28,
+     "compare": "differ",
+     "label": "Kiser 2021"
+    },
+    {
+     "cite": "zhang2022d",
+     "value": 35,
+     "lo": 35,
+     "hi": 35,
+     "product": false,
+     "gap": 7,
+     "compare": "agree",
+     "label": "Zhang 2022d"
+    }
+   ],
+   "compare": "partial",
+   "fm_depth_floor": null
+  },
+  {
+   "key": "duration",
+   "min_span": null,
+   "quantity": "Duration",
+   "unit": "s",
+   "ours": {
+    "value": 16.1,
+    "lo": 15.9,
+    "hi": 20.2,
+    "source": "B1 joint"
+   },
+   "published": [
+    {
+     "cite": "kiser2021",
+     "value": 30,
+     "lo": 30,
+     "hi": 30,
+     "product": false,
+     "gap": 9.8,
+     "compare": "partial",
+     "label": "Kiser 2021"
+    }
+   ],
+   "compare": "partial",
+   "fm_depth_floor": null
+  },
+  {
+   "key": "rupture_speed",
+   "min_span": null,
+   "quantity": "Rupture speed",
+   "unit": "km/s",
+   "ours": {
+    "value": null
+   },
+   "published": [
+    {
+     "cite": "kiser2021",
+     "value": 1.9,
+     "lo": 1.9,
+     "hi": 1.9,
+     "product": false,
+     "compare": "na",
+     "label": "Kiser 2021"
+    }
+   ],
+   "compare": "na",
+   "fm_depth_floor": null
+  }
+ ]
+}

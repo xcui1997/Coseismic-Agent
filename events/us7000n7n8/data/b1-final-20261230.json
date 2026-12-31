@@ -1,0 +1,331 @@
+{
+ "schema": "m7_b1_final.v1",
+ "event": "94_us7000n7n8",
+ "generated": "2026-12-30",
+ "no_new_inversion": true,
+ "final": {
+  "name": "A",
+  "reason": "no candidate passed the rule",
+  "T_main_s": 13.9,
+  "t95_s": 33.0,
+  "peak_slip_m": 1.36,
+  "Mw": 7.016,
+  "L80_km": 25,
+  "centroid_depth_km": 33.7,
+  "strike": 42,
+  "dip": 57,
+  "rake": 94,
+  "objective": 0.205916256,
+  "avg_misfit": 0.17310411669629494
+ },
+ "seeds": [
+  "ctrl",
+  "s13",
+  "s29"
+ ],
+ "runs": {
+  "ctrl": {
+   "T_main_s": 13.9,
+   "t95_s": 33.0,
+   "peak_slip_m": 1.36,
+   "Mw": 7.016,
+   "L80_km": 25,
+   "centroid_depth_km": 33.7,
+   "strike": 42,
+   "dip": 57,
+   "rake": 94,
+   "objective": 0.205916256,
+   "avg_misfit": 0.17310411669629494
+  },
+  "s13": {
+   "T_main_s": 13.8,
+   "t95_s": 23.5,
+   "peak_slip_m": 1.41,
+   "Mw": 7.016,
+   "L80_km": 20,
+   "centroid_depth_km": 32.1,
+   "strike": 42,
+   "dip": 57,
+   "rake": 94,
+   "objective": 0.205539793,
+   "avg_misfit": 0.17503030614271042
+  },
+  "s29": {
+   "T_main_s": 14.0,
+   "t95_s": 33.2,
+   "peak_slip_m": 1.39,
+   "Mw": 7.016,
+   "L80_km": 25,
+   "centroid_depth_km": 34.6,
+   "strike": 42,
+   "dip": 57,
+   "rake": 94,
+   "objective": 0.200511217,
+   "avg_misfit": 0.17239095009275704
+  }
+ },
+ "duration_s": {
+  "value": 13.9,
+  "lo": 13.8,
+  "hi": 33.2
+ },
+ "bp": {
+  "frames": 138,
+  "usable": 7,
+  "near_slip": {
+   "n": 7,
+   "within_25km": 7,
+   "median_km": 1.8,
+   "max_km": 1.8
+  }
+ },
+ "caps": {
+  "2.0": {
+   "gain": -1.33,
+   "peak": 1.68,
+   "t95": 35.7,
+   "passes": false
+  },
+  "2.5": {
+   "gain": -1.27,
+   "peak": 1.52,
+   "t95": 33.4,
+   "passes": false
+  },
+  "3.125": {
+   "gain": 0.0,
+   "peak": 1.3866666666666667
+  },
+  "4.0": {
+   "gain": 0.77,
+   "peak": 1.43,
+   "t95": 21.1,
+   "passes": false
+  },
+  "5.0": {
+   "gain": -0.04,
+   "peak": 1.27,
+   "t95": 31.4,
+   "passes": false
+  }
+ },
+ "stage1": {
+  "seed_noise_pct": 2.7,
+  "plane": {
+   "resolved": false,
+   "a_plane": "NP1",
+   "other_plane": "NP2",
+   "mean_gap_pct": 3.1,
+   "noise_both_planes_pct": 3.54,
+   "a_r1_pct": 3.98,
+   "resolved_at_median_noise": false,
+   "text": "three seeds per plane: NP2 mean objective +3.10 % against NP1; larger seed noise 3.54 %: not resolved"
+  },
+  "peak_slip_range_m": [
+   1.18,
+   1.81
+  ],
+  "vmax_status": "flat",
+  "vmax_text": "all caps within the noise 2.70 % of the best",
+  "candidates": {
+   "V2": {
+    "mean_gain_pct": -1.33,
+    "margin_noise_units": -0.5,
+    "margin_pooled": -0.66,
+    "data_misfit_change_pct": 2.72,
+    "n_seeds": 3,
+    "objectives": [
+     0.205684602,
+     0.21089682,
+     0.203554779
+    ],
+    "edge_pct": 8.4,
+    "t95_s": 35.7,
+    "peak_slip_m": 1.68,
+    "passes": false,
+    "reasons": [
+     "gain -1.33 % <= noise 2.70 %",
+     "data misfit +2.72 %",
+     "t95 30 -> 36 s (tail)"
+    ],
+    "best_seed_run": "V2_s29"
+   },
+   "V2.5": {
+    "mean_gain_pct": -1.27,
+    "margin_noise_units": -0.47,
+    "margin_pooled": -0.63,
+    "data_misfit_change_pct": 1.47,
+    "n_seeds": 3,
+    "objectives": [
+     0.206434071,
+     0.20913133,
+     0.204175085
+    ],
+    "edge_pct": 6.7,
+    "t95_s": 33.4,
+    "peak_slip_m": 1.52,
+    "passes": false,
+    "reasons": [
+     "gain -1.27 % <= noise 2.70 %",
+     "data misfit +1.47 %"
+    ],
+    "best_seed_run": "V2.5_s29"
+   },
+   "V4": {
+    "mean_gain_pct": 0.77,
+    "margin_noise_units": 0.29,
+    "margin_pooled": 0.38,
+    "data_misfit_change_pct": -1.27,
+    "n_seeds": 3,
+    "objectives": [
+     0.196334228,
+     0.20439139,
+     0.206515908
+    ],
+    "edge_pct": 3.9,
+    "t95_s": 21.1,
+    "peak_slip_m": 1.43,
+    "passes": false,
+    "reasons": [
+     "gain 0.77 % <= noise 2.70 %"
+    ],
+    "best_seed_run": "V4"
+   },
+   "V5": {
+    "mean_gain_pct": -0.04,
+    "margin_noise_units": -0.01,
+    "margin_pooled": -0.02,
+    "data_misfit_change_pct": -2.96,
+    "n_seeds": 3,
+    "objectives": [
+     0.196165904,
+     0.212003767,
+     0.204044715
+    ],
+    "edge_pct": 5.3,
+    "t95_s": 31.4,
+    "peak_slip_m": 1.27,
+    "passes": false,
+    "reasons": [
+     "gain -0.04 % <= noise 2.70 %"
+    ],
+    "best_seed_run": "V5"
+   }
+  },
+  "time_caps": {
+   "T14": {
+    "t_latest_s": 13.9,
+    "data_misfit_change_pct": 0.56,
+    "t95_s": 12.7,
+    "allowed": true
+   },
+   "T23": {
+    "t_latest_s": 23.4,
+    "data_misfit_change_pct": 0.25,
+    "t95_s": 13.6,
+    "allowed": true
+   }
+  },
+  "review": null,
+  "fm": {
+   "source": "mechanism.json",
+   "profile": "v05",
+   "eps_signed": 0.0608,
+   "non_dc_pct": 12.2,
+   "iso_over_m0": 0.0,
+   "fm_class": [
+    1,
+    [
+     "no flags"
+    ]
+   ],
+   "stability_deg": 10.096,
+   "depth_km": 46.0,
+   "centroid": {
+    "time_s": 15.0,
+    "north_km": -25.0,
+    "east_km": -25.0,
+    "depth_km": 46.0,
+    "duration_s": 50.0
+   },
+   "reading": "below the GCMT artefact mean 17.2 %"
+  },
+  "bp": {
+   "arrays": {
+    "AU": {
+     "stations": 82,
+     "psf": "pass",
+     "half_power_km2": 1118,
+     "sidelobe": 0.155,
+     "cutoff_s": 7.74,
+     "frames_before_pP": 3,
+     "bp_end20_s": 7.0
+    },
+    "EU": {
+     "stations": 436,
+     "psf": "pass",
+     "half_power_km2": 1714,
+     "sidelobe": 0.205,
+     "cutoff_s": 8.06,
+     "frames_before_pP": 4,
+     "bp_end20_s": 8.0
+    },
+    "NA": {
+     "stations": 187,
+     "psf": "unresolved",
+     "half_power_km2": 2609,
+     "sidelobe": 0.356,
+     "cutoff_s": 7.5,
+     "frames_before_pP": 3,
+     "bp_end20_s": 7.0
+    }
+   },
+   "psf_pass": [
+    "AU",
+    "EU"
+   ],
+   "PxpP": {},
+   "min25_sandbox": {},
+   "status": "PSF pass AU, EU; frames before pP: AU 3, EU 4"
+  },
+  "contamination": {
+   "events_M65_in_windows": [],
+   "flag": false,
+   "minor": false,
+   "text": "no other M >= 6.5 in the windows",
+   "other": []
+  },
+  "confidence": "III",
+  "for_researcher": [],
+  "lesson_refs": [
+   {
+    "cite": "konvisar2025",
+    "page": 6,
+    "lesson": "For offshore Kamchatka thrust events, check the FF plane position against the regional aftershock cloud and Slab2 depth: here the geodetic plane is shifted trenchward and deeper (25-49 km) than the USGS-based plane.",
+    "applies_to": "FF",
+    "outcome": "not run in stage 1"
+   },
+   {
+    "cite": "konvisar2025",
+    "page": 5,
+    "lesson": "The preferred plane (211/30) matches the shallow-dipping NP1 of USGS/GCMT; an FF pipeline should test both nodal planes and prefer the one consistent with Slab2 and geodesy.",
+    "applies_to": "FF",
+    "outcome": "tested: three seeds per plane: NP2 mean objective +3.10 % against NP1; larger seed noise 3.54 %: not resolved"
+   },
+   {
+    "cite": "konvisar2025",
+    "page": 6,
+    "lesson": "Geodetic M0 (2.9e19, mu 32 GPa) is ~30% below USGS/GCMT (4.2e19); compare our FF/W-phase M0 with geodetic M0 noting rigidity assumptions before adjudicating.",
+    "applies_to": "FF",
+    "outcome": "not run in stage 1"
+   },
+   {
+    "cite": "konvisar2025b",
+    "page": null,
+    "lesson": "The geodetic model puts slip at 25-49 km, shifted seaward of the USGS model: compare our slip centroid with the Slab2 depth and the aftershock cloud.",
+    "applies_to": "FF",
+    "outcome": "not run in stage 1"
+   }
+  ]
+ }
+}

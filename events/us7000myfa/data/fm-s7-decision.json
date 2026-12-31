@@ -1,0 +1,119 @@
+{
+ "event_id": "us7000myfa",
+ "rule": "S7 (CHG-20261211-01): class(J2)<=class(A), stab(J2)<=stab(A)+5 deg, held-out Z/R gain1>=-1 %",
+ "classes": {
+  "A": [
+   1,
+   [
+    "no flags"
+   ]
+  ],
+  "J2": [
+   2,
+   [
+    "duration clamped"
+   ]
+  ]
+ },
+ "checks": {
+  "classA": 1,
+  "classJ2": 2,
+  "stabA": 20.153,
+  "stabJ2": 4.161,
+  "gain1": 1.3,
+  "class_ok": false,
+  "stability_ok": true,
+  "heldout_ok": true
+ },
+ "adopt_v06": false,
+ "kagan_A_J2_deg": 3.2,
+ "selected": "A",
+ "blocks": {
+  "A": {
+   "computed": true,
+   "attempts": 1,
+   "gate": "pass",
+   "gate_tier": "high",
+   "gate_reasons": [],
+   "mw": 7.115,
+   "planes": [
+    [
+     249,
+     19,
+     -21
+    ],
+    [
+     359,
+     83,
+     -108
+    ]
+   ],
+   "centroid": {
+    "time_s": 0.0,
+    "north_km": -50.0,
+    "east_km": -50.0,
+    "depth_km": 600.0,
+    "duration_s": 75.0
+   },
+   "on_boundary": [],
+   "depth_floor": false,
+   "duration_clamped": false,
+   "fit_median_cc": 0.66,
+   "fit_cc_by_component": {
+    "Z": 0.936,
+    "R": 0.384
+   },
+   "fit_cc_source": "A",
+   "fit_metric_l1": 0.60685,
+   "stability_max_kagan_deg": 20.153,
+   "stability_source": "quadrant_stability.max_kagan_to_full_deg",
+   "search_depth_range_km": [
+    11.0,
+    700.0
+   ]
+  },
+  "J2": {
+   "computed": true,
+   "attempts": 1,
+   "gate": "pass",
+   "gate_tier": "high",
+   "gate_reasons": [],
+   "mw": 7.071,
+   "planes": [
+    [
+     250,
+     17,
+     -23
+    ],
+    [
+     2,
+     83,
+     -106
+    ]
+   ],
+   "centroid": {
+    "time_s": 0.0,
+    "north_km": -50.0,
+    "east_km": 0.0,
+    "depth_km": 590.0,
+    "duration_s": 40.0
+   },
+   "on_boundary": [],
+   "depth_floor": false,
+   "duration_clamped": true,
+   "fit_median_cc": 0.669,
+   "fit_cc_by_component": {
+    "Z": 0.821,
+    "R": 0.517
+   },
+   "fit_cc_source": "J2",
+   "fit_metric_l1": 0.774371,
+   "stability_max_kagan_deg": 4.161,
+   "stability_source": "quadrant_stability.max_kagan_to_full_deg",
+   "search_depth_range_km": [
+    11.0,
+    700.0
+   ]
+  }
+ }
+}

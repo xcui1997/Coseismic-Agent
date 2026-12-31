@@ -1,0 +1,391 @@
+{
+ "schema": "m7_b1_final.v1",
+ "event": "78_us7000c7y0",
+ "generated": "2026-12-30",
+ "no_new_inversion": true,
+ "final": {
+  "name": "edge1",
+  "reason": "longer and deeper grid; not a speed cap; 4.55 x seed noise",
+  "T_main_s": 44.0,
+  "t95_s": 39.9,
+  "peak_slip_m": 1.18,
+  "Mw": 7.002,
+  "L80_km": 63,
+  "centroid_depth_km": 28.6,
+  "strike": 94,
+  "dip": 45,
+  "rake": 271,
+  "objective": 0.178683579,
+  "avg_misfit": 0.16012412233755133
+ },
+ "seeds": [
+  "edge1",
+  "edge1_s13",
+  "edge1_s29"
+ ],
+ "runs": {
+  "edge1": {
+   "T_main_s": 44.9,
+   "t95_s": 40.4,
+   "peak_slip_m": 1.27,
+   "Mw": 7.002,
+   "L80_km": 59,
+   "centroid_depth_km": 29.6,
+   "strike": 94,
+   "dip": 45,
+   "rake": 271,
+   "objective": 0.179195642,
+   "avg_misfit": 0.1599682043474569
+  },
+  "edge1_s13": {
+   "T_main_s": 44.0,
+   "t95_s": 39.9,
+   "peak_slip_m": 1.18,
+   "Mw": 7.002,
+   "L80_km": 63,
+   "centroid_depth_km": 28.6,
+   "strike": 94,
+   "dip": 45,
+   "rake": 271,
+   "objective": 0.178683579,
+   "avg_misfit": 0.16012412233755133
+  },
+  "edge1_s29": {
+   "T_main_s": 43.2,
+   "t95_s": 40.2,
+   "peak_slip_m": 1.2,
+   "Mw": 7.002,
+   "L80_km": 59,
+   "centroid_depth_km": 28.4,
+   "strike": 94,
+   "dip": 45,
+   "rake": 272,
+   "objective": 0.180969134,
+   "avg_misfit": 0.1610803656405959
+  },
+  "ctrl": {
+   "T_main_s": 44.1,
+   "t95_s": 40.5,
+   "peak_slip_m": 1.36,
+   "Mw": 7.002,
+   "L80_km": 49,
+   "centroid_depth_km": 26.6,
+   "strike": 94,
+   "dip": 45,
+   "rake": 272,
+   "objective": 0.186186016,
+   "avg_misfit": 0.16217104041552755
+  }
+ },
+ "duration_s": {
+  "value": 44.0,
+  "lo": 39.9,
+  "hi": 44.9
+ },
+ "bp": {
+  "frames": 109,
+  "usable": 0,
+  "near_slip": null
+ },
+ "caps": {
+  "2.0": {
+   "gain": -1.19,
+   "peak": 2.0,
+   "t95": 41.0,
+   "passes": false
+  },
+  "2.5": {
+   "gain": -0.49,
+   "peak": 1.59,
+   "t95": 40.2,
+   "passes": false
+  },
+  "3.125": {
+   "gain": 0.0,
+   "peak": 1.3533333333333335
+  },
+  "4.0": {
+   "gain": -0.39,
+   "peak": 1.32,
+   "t95": 39.2,
+   "passes": false
+  },
+  "5.0": {
+   "gain": -0.21,
+   "peak": 1.2,
+   "t95": 39.7,
+   "passes": false
+  },
+  "6.0": {
+   "gain": 0.78,
+   "peak": 1.03,
+   "t95": 38.9,
+   "passes": false
+  }
+ },
+ "stage1": {
+  "seed_noise_pct": 0.89,
+  "plane": {
+   "resolved": false,
+   "a_plane": "NP1",
+   "other_plane": "NP2",
+   "mean_gap_pct": -1.08,
+   "noise_both_planes_pct": 2.61,
+   "a_r1_pct": 0.81,
+   "resolved_at_median_noise": false,
+   "text": "three seeds per plane: NP2 mean objective -1.08 % against NP1; larger seed noise 2.61 %: not resolved"
+  },
+  "peak_slip_range_m": [
+   1.0,
+   1.71
+  ],
+  "vmax_status": "lower_bound_only",
+  "vmax_text": "caps <= 5 km/s are worse by more than the noise 0.89 %; flat above, no upper bound",
+  "candidates": {
+   "V2": {
+    "mean_gain_pct": -1.19,
+    "margin_noise_units": -1.33,
+    "margin_pooled": -0.59,
+    "data_misfit_change_pct": 2.2,
+    "n_seeds": 3,
+    "objectives": [
+     0.19040072,
+     0.190890342,
+     0.18691057
+    ],
+    "edge_pct": 19.1,
+    "t95_s": 41.0,
+    "peak_slip_m": 2.0,
+    "passes": false,
+    "reasons": [
+     "gain -1.19 % <= noise 0.89 %",
+     "data misfit +2.20 %",
+     "edge share 18 -> 19 %"
+    ],
+    "best_seed_run": "V2_s29"
+   },
+   "V2.5": {
+    "mean_gain_pct": -0.49,
+    "margin_noise_units": -0.55,
+    "margin_pooled": -0.24,
+    "data_misfit_change_pct": 0.83,
+    "n_seeds": 3,
+    "objectives": [
+     0.188112572,
+     0.189101532,
+     0.18708019
+    ],
+    "edge_pct": 18.3,
+    "t95_s": 40.2,
+    "peak_slip_m": 1.59,
+    "passes": false,
+    "reasons": [
+     "gain -0.49 % <= noise 0.89 %",
+     "data misfit +0.83 %",
+     "edge share 18 -> 18 %"
+    ],
+    "best_seed_run": "V2.5_s29"
+   },
+   "V4": {
+    "mean_gain_pct": -0.39,
+    "margin_noise_units": -0.44,
+    "margin_pooled": -0.19,
+    "data_misfit_change_pct": -0.67,
+    "n_seeds": 3,
+    "objectives": [
+     0.189673975,
+     0.189093485,
+     0.184968978
+    ],
+    "edge_pct": 18.1,
+    "t95_s": 39.2,
+    "peak_slip_m": 1.32,
+    "passes": false,
+    "reasons": [
+     "gain -0.39 % <= noise 0.89 %",
+     "edge share 18 -> 18 %"
+    ],
+    "best_seed_run": "V4_s29"
+   },
+   "V5": {
+    "mean_gain_pct": -0.21,
+    "margin_noise_units": -0.24,
+    "margin_pooled": -0.1,
+    "data_misfit_change_pct": -1.1,
+    "n_seeds": 3,
+    "objectives": [
+     0.188556373,
+     0.188853607,
+     0.185309738
+    ],
+    "edge_pct": 16.7,
+    "t95_s": 39.7,
+    "peak_slip_m": 1.2,
+    "passes": false,
+    "reasons": [
+     "gain -0.21 % <= noise 0.89 %"
+    ],
+    "best_seed_run": "V5_s29"
+   },
+   "edge1": {
+    "mean_gain_pct": 4.04,
+    "margin_noise_units": 4.55,
+    "margin_pooled": 2.0,
+    "data_misfit_change_pct": -1.14,
+    "n_seeds": 3,
+    "objectives": [
+     0.179195642,
+     0.178683579,
+     0.180969134
+    ],
+    "edge_pct": 9.0,
+    "t95_s": 40.2,
+    "peak_slip_m": 1.22,
+    "passes": true,
+    "reasons": [],
+    "best_seed_run": "edge1_s13"
+   },
+   "V6": {
+    "mean_gain_pct": 0.78,
+    "margin_noise_units": 0.88,
+    "margin_pooled": 0.39,
+    "data_misfit_change_pct": -1.31,
+    "n_seeds": 3,
+    "objectives": [
+     0.18697384,
+     0.186325446,
+     0.183856726
+    ],
+    "edge_pct": 18.2,
+    "t95_s": 38.9,
+    "peak_slip_m": 1.03,
+    "passes": false,
+    "reasons": [
+     "gain 0.78 % <= noise 0.89 %",
+     "edge share 18 -> 18 %"
+    ],
+    "best_seed_run": "V6_s29"
+   }
+  },
+  "time_caps": {
+   "T20": {
+    "t_latest_s": 20.2,
+    "data_misfit_change_pct": 6.77,
+    "t95_s": 26.9,
+    "allowed": false
+   },
+   "T30": {
+    "t_latest_s": 30.4,
+    "data_misfit_change_pct": 0.28,
+    "t95_s": 36.6,
+    "allowed": true
+   }
+  },
+  "review": "The two bottom-corner patches of A disappear when the grid is longer and deeper; the slip left there is weak and diffuse. The hypocentral patch is unchanged. The late moment at 22-45 s stays in all six runs and is as large as the first pulses, carried by diffuse slip: its origin is not explained. No usable BP frames to compare. ",
+  "fm": {
+   "source": "mechanism.json",
+   "profile": "v05",
+   "eps_signed": 0.0461,
+   "non_dc_pct": 9.2,
+   "iso_over_m0": 0.0,
+   "fm_class": [
+    2,
+    [
+     "duration clamped"
+    ]
+   ],
+   "stability_deg": 0.6,
+   "depth_km": 6.0,
+   "centroid": {
+    "time_s": 15.0,
+    "north_km": 0.0,
+    "east_km": -37.5,
+    "depth_km": 6.0,
+    "duration_s": 20.0
+   },
+   "reading": "below the GCMT artefact mean 17.2 %"
+  },
+  "bp": {
+   "arrays": {
+    "AK": {
+     "stations": 225,
+     "psf": "unresolved",
+     "half_power_km2": 3610,
+     "sidelobe": 0.286,
+     "cutoff_s": 1.83,
+     "frames_before_pP": 0,
+     "bp_end20_s": null
+    },
+    "NA": {
+     "stations": 31,
+     "psf": "unresolved",
+     "half_power_km2": 15513,
+     "sidelobe": 0.745,
+     "cutoff_s": 1.95,
+     "frames_before_pP": 0,
+     "bp_end20_s": null
+    }
+   },
+   "psf_pass": [],
+   "PxpP": {},
+   "min25_sandbox": {},
+   "status": "no PSF pass (AK, NA)"
+  },
+  "contamination": {
+   "events_M65_in_windows": [],
+   "flag": false,
+   "minor": false,
+   "text": "no other M >= 6.5 in the windows",
+   "other": []
+  },
+  "confidence": "III",
+  "for_researcher": [
+   "Half of the moment arrives at 22-45 s on diffuse, low-slip cells in A and in the candidate: check for unmodelled propagation effects before using the duration or L80.",
+   "The other plane NP2 has the lower three-seed mean (-1.08 %, within noise); A's lower-objective plane is a single-seed choice."
+  ],
+  "lesson_refs": [
+   {
+    "cite": "aknc2021",
+    "page": 5,
+    "lesson": "Use the geodetic plane (strike 285, dip 38 NNE, rake -80, Mw 7.0) to resolve the nodal-plane ambiguity of a teleseismic normal-fault FM/FF: an automatic FF should test both planes and flag if it prefers the SSW-dipping one.",
+    "applies_to": "FF",
+    "outcome": "tested: three seeds per plane: NP2 mean objective -1.08 % against NP1; larger seed noise 2.61 %: not resolved"
+   },
+   {
+    "cite": "aknc2021",
+    "page": 5,
+    "lesson": "Static slip is concentrated WNW of the epicentre (asperity ~40 km along strike, peak 2.5-3 m), so teleseismic BP/FF should show westward (WNW) propagation; an eastward or symmetric result should be flagged.",
+    "applies_to": "BP",
+    "outcome": "BP status: no PSF pass (AK, NA); no direction or speed is claimed"
+   },
+   {
+    "cite": "aknc2021",
+    "page": 5,
+    "lesson": "Offshore slip is poorly constrained by land-only geodesy (no measurements at sea); when comparing our FF slip with this model, compare moment, plane and asperity location, not fine slip detail.",
+    "applies_to": "FF",
+    "outcome": "not run in stage 1"
+   },
+   {
+    "cite": "sun2024",
+    "page": null,
+    "lesson": "Test for three moment-rate peaks at about 4, 7.5 and 15 s with a T_main of about 20 s; report whether teleseismic data separate them.",
+    "applies_to": "FF",
+    "outcome": "partly tested: time caps {\"T20\": [26.9, 6.77], \"T30\": [36.6, 0.28]}"
+   },
+   {
+    "cite": "sakkas2021",
+    "page": 13,
+    "lesson": "A listric fault (60 deg above 6 km, 40 deg below) fits the geodesy better than one plane; test the sensitivity of our FF to dip 35-60 deg before comparing slip depth.",
+    "applies_to": "FF",
+    "outcome": "not run in stage 1"
+   },
+   {
+    "cite": "madlazim2021",
+    "page": null,
+    "lesson": "Test westward directivity with BP; the published speeds (1.9 to 5 km/s) are slopes of scattered radiators, so give a range or call it unresolved.",
+    "applies_to": "BP",
+    "outcome": "BP status: no PSF pass (AK, NA); no direction or speed is claimed"
+   }
+  ]
+ }
+}

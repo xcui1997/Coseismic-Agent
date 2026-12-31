@@ -1,0 +1,426 @@
+{
+ "schema": "m7_b1_final.v1",
+ "event": "63_us6000t7zc",
+ "generated": "2026-12-30",
+ "no_new_inversion": true,
+ "final": {
+  "name": "A",
+  "reason": "no candidate passed the rule",
+  "T_main_s": 76.9,
+  "t95_s": 69.4,
+  "peak_slip_m": 5.67,
+  "Mw": 7.567,
+  "L80_km": 112,
+  "centroid_depth_km": 17.0,
+  "strike": 89,
+  "dip": 74,
+  "rake": 193,
+  "objective": 0.204995126,
+  "avg_misfit": 0.18315049411410358
+ },
+ "seeds": [
+  "ctrl",
+  "s13",
+  "s29"
+ ],
+ "runs": {
+  "ctrl": {
+   "T_main_s": 76.9,
+   "t95_s": 69.4,
+   "peak_slip_m": 5.67,
+   "Mw": 7.567,
+   "L80_km": 112,
+   "centroid_depth_km": 17.0,
+   "strike": 89,
+   "dip": 74,
+   "rake": 193,
+   "objective": 0.204995126,
+   "avg_misfit": 0.18315049411410358
+  },
+  "s13": {
+   "T_main_s": 75.4,
+   "t95_s": 68.7,
+   "peak_slip_m": 6.0,
+   "Mw": 7.567,
+   "L80_km": 116,
+   "centroid_depth_km": 16.2,
+   "strike": 89,
+   "dip": 74,
+   "rake": 193,
+   "objective": 0.201237783,
+   "avg_misfit": 0.1822862179808561
+  },
+  "s29": {
+   "T_main_s": 76.6,
+   "t95_s": 69.0,
+   "peak_slip_m": 5.79,
+   "Mw": 7.567,
+   "L80_km": 116,
+   "centroid_depth_km": 16.7,
+   "strike": 89,
+   "dip": 74,
+   "rake": 193,
+   "objective": 0.200504437,
+   "avg_misfit": 0.18149493805453268
+  }
+ },
+ "duration_s": {
+  "value": 76.9,
+  "lo": 68.7,
+  "hi": 76.9
+ },
+ "bp": {
+  "frames": 288,
+  "usable": 0,
+  "near_slip": null
+ },
+ "caps": {
+  "1.5": {
+   "gain": 1.68,
+   "peak": 5.62,
+   "t95": 71.7,
+   "passes": false
+  },
+  "2.0": {
+   "gain": 1.19,
+   "peak": 5.79,
+   "t95": 70.0,
+   "passes": false
+  },
+  "2.5": {
+   "gain": 0.78,
+   "peak": 5.66,
+   "t95": 70.8,
+   "passes": false
+  },
+  "3.125": {
+   "gain": 0.0,
+   "peak": 5.82
+  },
+  "4.0": {
+   "gain": -0.98,
+   "peak": 6.04,
+   "t95": 69.1,
+   "passes": false
+  },
+  "5.0": {
+   "gain": -1.02,
+   "peak": 5.88,
+   "t95": 68.6,
+   "passes": false
+  }
+ },
+ "stage1": {
+  "seed_noise_pct": 2.24,
+  "plane": {
+   "resolved": true,
+   "a_plane": "NP1",
+   "other_plane": "NP2",
+   "mean_gap_pct": 13.98,
+   "noise_both_planes_pct": 2.74,
+   "a_r1_pct": 13.8,
+   "resolved_at_median_noise": true,
+   "text": "three seeds per plane: NP2 mean objective +13.98 % against NP1; larger seed noise 2.74 %: resolved"
+  },
+  "peak_slip_range_m": [
+   3.7,
+   6.98
+  ],
+  "vmax_status": "upper_bound_only",
+  "vmax_text": "caps >= 4 km/s are worse by more than the noise 2.24 %; flat below",
+  "candidates": {
+   "V2": {
+    "mean_gain_pct": 1.19,
+    "margin_noise_units": 0.53,
+    "margin_pooled": 0.59,
+    "data_misfit_change_pct": -0.27,
+    "n_seeds": 3,
+    "objectives": [
+     0.199766561,
+     0.200402796,
+     0.199332297
+    ],
+    "edge_pct": 14.7,
+    "t95_s": 70.0,
+    "peak_slip_m": 5.79,
+    "passes": false,
+    "reasons": [
+     "gain 1.19 % <= noise 2.24 %",
+     "edge share 15 -> 15 %"
+    ],
+    "best_seed_run": "V2_s29"
+   },
+   "V2.5": {
+    "mean_gain_pct": 0.78,
+    "margin_noise_units": 0.35,
+    "margin_pooled": 0.38,
+    "data_misfit_change_pct": 0.22,
+    "n_seeds": 3,
+    "objectives": [
+     0.201142743,
+     0.200686499,
+     0.200179756
+    ],
+    "edge_pct": 14.3,
+    "t95_s": 70.8,
+    "peak_slip_m": 5.66,
+    "passes": false,
+    "reasons": [
+     "gain 0.78 % <= noise 2.24 %",
+     "data misfit +0.22 %"
+    ],
+    "best_seed_run": "V2.5_s29"
+   },
+   "V4": {
+    "mean_gain_pct": -0.98,
+    "margin_noise_units": -0.44,
+    "margin_pooled": -0.48,
+    "data_misfit_change_pct": -0.7,
+    "n_seeds": 3,
+    "objectives": [
+     0.206028223,
+     0.201593414,
+     0.205041692
+    ],
+    "edge_pct": 15.1,
+    "t95_s": 69.1,
+    "peak_slip_m": 6.04,
+    "passes": false,
+    "reasons": [
+     "gain -0.98 % <= noise 2.24 %",
+     "edge share 15 -> 15 %"
+    ],
+    "best_seed_run": "V4_s13"
+   },
+   "V5": {
+    "mean_gain_pct": -1.02,
+    "margin_noise_units": -0.45,
+    "margin_pooled": -0.5,
+    "data_misfit_change_pct": -0.73,
+    "n_seeds": 3,
+    "objectives": [
+     0.207355201,
+     0.202472538,
+     0.203090653
+    ],
+    "edge_pct": 17.2,
+    "t95_s": 68.6,
+    "peak_slip_m": 5.88,
+    "passes": false,
+    "reasons": [
+     "gain -1.02 % <= noise 2.24 %",
+     "edge share 15 -> 17 %"
+    ],
+    "best_seed_run": "V5_s13"
+   },
+   "edge1": {
+    "mean_gain_pct": 4.82,
+    "margin_noise_units": 2.15,
+    "margin_pooled": 2.38,
+    "data_misfit_change_pct": -5.72,
+    "n_seeds": 3,
+    "objectives": [
+     0.191474587,
+     0.193008184,
+     0.193019941
+    ],
+    "edge_pct": 6.8,
+    "t95_s": 80.6,
+    "peak_slip_m": 3.91,
+    "passes": false,
+    "reasons": [
+     "t95 69 -> 81 s (tail)"
+    ],
+    "best_seed_run": "edge1"
+   },
+   "V1.5": {
+    "mean_gain_pct": 1.68,
+    "margin_noise_units": 0.75,
+    "margin_pooled": 0.83,
+    "data_misfit_change_pct": 1.07,
+    "n_seeds": 3,
+    "objectives": [
+     0.199798226,
+     0.198657379,
+     0.198078349
+    ],
+    "edge_pct": 13.1,
+    "t95_s": 71.7,
+    "peak_slip_m": 5.62,
+    "passes": false,
+    "reasons": [
+     "gain 1.68 % <= noise 2.24 %",
+     "data misfit +1.07 %"
+    ],
+    "best_seed_run": "V1.5_s29"
+   }
+  },
+  "time_caps": {
+   "T35": {
+    "t_latest_s": 34.7,
+    "data_misfit_change_pct": 49.79,
+    "t95_s": 42.9,
+    "allowed": false
+   },
+   "T52": {
+    "t_latest_s": 52.1,
+    "data_misfit_change_pct": 4.75,
+    "t95_s": 59.1,
+    "allowed": false
+   }
+  },
+  "review": null,
+  "fm": {
+   "source": "mechanism.json",
+   "profile": "v05",
+   "eps_signed": -0.2347,
+   "non_dc_pct": 46.9,
+   "iso_over_m0": -0.0,
+   "fm_class": [
+    3,
+    [
+     "shallow indeterminate"
+    ]
+   ],
+   "stability_deg": 19.551,
+   "depth_km": 8.0,
+   "centroid": {
+    "time_s": 45.0,
+    "north_km": 12.5,
+    "east_km": 75.0,
+    "depth_km": 8.0,
+    "duration_s": 20.0
+   },
+   "reading": "above 1 sigma, below the 61.7 % size-only threshold"
+  },
+  "bp": {
+   "arrays": {
+    "AK": {
+     "stations": 113,
+     "psf": "unresolved",
+     "half_power_km2": 4014,
+     "sidelobe": 0.27,
+     "cutoff_s": -1.76,
+     "frames_before_pP": 0,
+     "bp_end20_s": null
+    },
+    "EU": {
+     "stations": 453,
+     "psf": "pass",
+     "half_power_km2": 1338,
+     "sidelobe": 0.078,
+     "cutoff_s": -1.78,
+     "frames_before_pP": 0,
+     "bp_end20_s": null
+    },
+    "NA": {
+     "stations": 229,
+     "psf": "unresolved",
+     "half_power_km2": 2797,
+     "sidelobe": 0.404,
+     "cutoff_s": -1.86,
+     "frames_before_pP": 0,
+     "bp_end20_s": null
+    }
+   },
+   "psf_pass": [
+    "EU"
+   ],
+   "PxpP": {},
+   "min25_sandbox": {},
+   "status": "PSF pass EU; frames before pP: EU 0"
+  },
+  "contamination": {
+   "events_M65_in_windows": [
+    {
+     "id": "us6000t7zp",
+     "dt_s": 32.2,
+     "mag": 7.5,
+     "distance_deg": 1.3,
+     "depth_km": 10,
+     "place": "20 km W of Catia La Mar, Venezuela",
+     "windows": [
+      "wphase",
+      "ff_surface",
+      "ff_body"
+     ],
+     "moment_ratio": 2.818
+    },
+    {
+     "id": "us6000t7zq",
+     "dt_s": 1541.2,
+     "mag": 6.9,
+     "distance_deg": 121.9,
+     "depth_km": 34,
+     "place": "35 km ENE of Noda, Japan",
+     "windows": [
+      "wphase",
+      "ff_surface"
+     ],
+     "moment_ratio": 0.355
+    }
+   ],
+   "flag": true,
+   "minor": false,
+   "text": "M7.5 at +32 s, 1.3 deg, 282 % of the moment, in wphase/ff_surface/ff_body; M6.9 at +1541 s, 121.9 deg, 36 % of the moment, in wphase/ff_surface",
+   "other": [
+    {
+     "id": "us6000t7zp",
+     "dt_s": 32.2,
+     "mag": 7.5,
+     "distance_deg": 1.3,
+     "depth_km": 10,
+     "place": "20 km W of Catia La Mar, Venezuela",
+     "windows": [
+      "wphase",
+      "ff_surface",
+      "ff_body"
+     ],
+     "moment_ratio": 2.818
+    },
+    {
+     "id": "us6000t7zq",
+     "dt_s": 1541.2,
+     "mag": 6.9,
+     "distance_deg": 121.9,
+     "depth_km": 34,
+     "place": "35 km ENE of Noda, Japan",
+     "windows": [
+      "wphase",
+      "ff_surface"
+     ],
+     "moment_ratio": 0.355
+    }
+   ]
+  },
+  "confidence": "IV",
+  "for_researcher": [
+   "Not usable as an M7.2 source model: A (Mw 7.57) and every full-window run contain the larger event. Show it only as combined with event 31, or show no FM/FF.",
+   "Contamination: M7.5 at +32 s, 1.3 deg, 282 % of the moment, in wphase/ff_surface/ff_body; M6.9 at +1541 s, 121.9 deg, 36 % of the moment, in wphase/ff_surface",
+   "High non-DC fraction (46.9 %): possible composite source or unstable tensor."
+  ],
+  "lesson_refs": [
+   {
+    "cite": "mangiagalli2026",
+    "page": 19,
+    "lesson": "For a doublet 39 s apart, test whether a second (N-S) plane at the first hypocentre is required; a small fit gain means the sub-event partition is unresolved and the M7.2 result must be graded low.",
+    "applies_to": "FF",
+    "outcome": "not run in stage 1"
+   },
+   {
+    "cite": "yamaguchi2026b",
+    "page": 7,
+    "lesson": "Test a window that ends before the second origin (+32 to 39 s) plus travel-time differences. If the P train of the M7.5 cannot be excluded, keep the event class IV.",
+    "applies_to": "FM",
+    "outcome": "checked with catalogue origin times: M7.5 at +32 s, 1.3 deg, 282 % of the moment, in wphase/ff_surface/ff_body; M6.9 at +1541 s, 121.9 deg, 36 % of the moment, in wphase/ff_surface"
+   },
+   {
+    "cite": "wong2026",
+    "page": null,
+    "lesson": "Some authors treat the doublet as one Mw 7.6 event. Report the combined FM under event 31 only, never as the M7.2.",
+    "applies_to": "FM",
+    "outcome": "checked with catalogue origin times: M7.5 at +32 s, 1.3 deg, 282 % of the moment, in wphase/ff_surface/ff_body; M6.9 at +1541 s, 121.9 deg, 36 % of the moment, in wphase/ff_surface"
+   }
+  ]
+ }
+}

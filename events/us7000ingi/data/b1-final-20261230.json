@@ -1,0 +1,363 @@
+{
+ "schema": "m7_b1_final.v1",
+ "event": "85_us7000ingi",
+ "generated": "2026-12-30",
+ "no_new_inversion": true,
+ "final": {
+  "name": "A",
+  "reason": "no candidate passed the rule",
+  "T_main_s": 12.7,
+  "t95_s": 25.3,
+  "peak_slip_m": 0.43,
+  "Mw": 6.947,
+  "L80_km": 26,
+  "centroid_depth_km": 657.4,
+  "strike": 35,
+  "dip": 75,
+  "rake": 233,
+  "objective": 0.137131065,
+  "avg_misfit": 0.11217759539913429
+ },
+ "seeds": [
+  "ctrl",
+  "s13",
+  "s29"
+ ],
+ "runs": {
+  "ctrl": {
+   "T_main_s": 12.7,
+   "t95_s": 25.3,
+   "peak_slip_m": 0.43,
+   "Mw": 6.947,
+   "L80_km": 26,
+   "centroid_depth_km": 657.4,
+   "strike": 35,
+   "dip": 75,
+   "rake": 233,
+   "objective": 0.137131065,
+   "avg_misfit": 0.11217759539913429
+  },
+  "s13": {
+   "T_main_s": 11.9,
+   "t95_s": 24.4,
+   "peak_slip_m": 0.41,
+   "Mw": 6.947,
+   "L80_km": 26,
+   "centroid_depth_km": 658.0,
+   "strike": 35,
+   "dip": 75,
+   "rake": 232,
+   "objective": 0.137834877,
+   "avg_misfit": 0.1123897097967271
+  },
+  "s29": {
+   "T_main_s": 13.0,
+   "t95_s": 25.4,
+   "peak_slip_m": 0.42,
+   "Mw": 6.948,
+   "L80_km": 26,
+   "centroid_depth_km": 658.3,
+   "strike": 35,
+   "dip": 75,
+   "rake": 234,
+   "objective": 0.133510306,
+   "avg_misfit": 0.11251511195788338
+  }
+ },
+ "duration_s": {
+  "value": 12.7,
+  "lo": 11.9,
+  "hi": 25.4
+ },
+ "bp": {
+  "frames": 11,
+  "usable": 11,
+  "near_slip": {
+   "n": 11,
+   "within_25km": 11,
+   "median_km": 2.2,
+   "max_km": 2.2
+  }
+ },
+ "caps": {
+  "2.0": {
+   "gain": -7.65,
+   "peak": 0.51,
+   "t95": 30.9,
+   "passes": false
+  },
+  "2.5": {
+   "gain": -1.8,
+   "peak": 0.45,
+   "t95": 27.7,
+   "passes": false
+  },
+  "3.125": {
+   "gain": 0.0,
+   "peak": 0.42
+  },
+  "4.0": {
+   "gain": 1.09,
+   "peak": 0.38,
+   "t95": 23.0,
+   "passes": false
+  },
+  "5.0": {
+   "gain": 1.51,
+   "peak": 0.38,
+   "t95": 23.2,
+   "passes": false
+  },
+  "6.0": {
+   "gain": 2.99,
+   "peak": 0.29,
+   "t95": 19.7,
+   "passes": false
+  }
+ },
+ "stage1": {
+  "seed_noise_pct": 3.24,
+  "plane": {
+   "resolved": false,
+   "a_plane": "NP2",
+   "other_plane": "NP1",
+   "mean_gap_pct": 1.68,
+   "noise_both_planes_pct": 3.24,
+   "a_r1_pct": 2.55,
+   "resolved_at_median_noise": false,
+   "text": "three seeds per plane: NP1 mean objective +1.68 % against NP2; larger seed noise 3.24 %: not resolved"
+  },
+  "peak_slip_range_m": [
+   0.28,
+   0.53
+  ],
+  "vmax_status": "lower_bound_only",
+  "vmax_text": "caps <= 2.5 km/s are worse by more than the noise 3.24 %; flat above, no upper bound",
+  "candidates": {
+   "V2": {
+    "mean_gain_pct": -7.65,
+    "margin_noise_units": -2.36,
+    "margin_pooled": -3.78,
+    "data_misfit_change_pct": 0.37,
+    "n_seeds": 3,
+    "objectives": [
+     0.14598757,
+     0.150068358,
+     0.143685743
+    ],
+    "edge_pct": 4.0,
+    "t95_s": 30.9,
+    "peak_slip_m": 0.51,
+    "passes": false,
+    "reasons": [
+     "gain -7.65 % <= noise 3.24 %",
+     "data misfit +0.37 %",
+     "t95 25 -> 31 s (tail)"
+    ],
+    "best_seed_run": "V2_s29"
+   },
+   "V2.5": {
+    "mean_gain_pct": -1.8,
+    "margin_noise_units": -0.56,
+    "margin_pooled": -0.89,
+    "data_misfit_change_pct": 0.15,
+    "n_seeds": 3,
+    "objectives": [
+     0.138324171,
+     0.143672898,
+     0.133829668
+    ],
+    "edge_pct": 3.6,
+    "t95_s": 27.7,
+    "peak_slip_m": 0.45,
+    "passes": false,
+    "reasons": [
+     "gain -1.80 % <= noise 3.24 %",
+     "data misfit +0.15 %"
+    ],
+    "best_seed_run": "V2.5_s29"
+   },
+   "V4": {
+    "mean_gain_pct": 1.09,
+    "margin_noise_units": 0.34,
+    "margin_pooled": 0.54,
+    "data_misfit_change_pct": -0.3,
+    "n_seeds": 3,
+    "objectives": [
+     0.133639395,
+     0.138558805,
+     0.13181141
+    ],
+    "edge_pct": 3.1,
+    "t95_s": 23.0,
+    "peak_slip_m": 0.38,
+    "passes": false,
+    "reasons": [
+     "gain 1.09 % <= noise 3.24 %"
+    ],
+    "best_seed_run": "V4_s29"
+   },
+   "V5": {
+    "mean_gain_pct": 1.51,
+    "margin_noise_units": 0.47,
+    "margin_pooled": 0.75,
+    "data_misfit_change_pct": -0.32,
+    "n_seeds": 3,
+    "objectives": [
+     0.133815512,
+     0.135082752,
+     0.133414656
+    ],
+    "edge_pct": 3.1,
+    "t95_s": 23.2,
+    "peak_slip_m": 0.38,
+    "passes": false,
+    "reasons": [
+     "gain 1.51 % <= noise 3.24 %"
+    ],
+    "best_seed_run": "V5_s29"
+   },
+   "V6": {
+    "mean_gain_pct": 2.99,
+    "margin_noise_units": 0.92,
+    "margin_pooled": 1.48,
+    "data_misfit_change_pct": -0.61,
+    "n_seeds": 3,
+    "objectives": [
+     0.131504625,
+     0.137655929,
+     0.127097532
+    ],
+    "edge_pct": 2.8,
+    "t95_s": 19.7,
+    "peak_slip_m": 0.29,
+    "passes": false,
+    "reasons": [
+     "gain 2.99 % <= noise 3.24 %"
+    ],
+    "best_seed_run": "V6_s29"
+   }
+  },
+  "time_caps": {
+   "T13": {
+    "t_latest_s": 12.7,
+    "data_misfit_change_pct": -0.04,
+    "t95_s": 16.7,
+    "allowed": true
+   },
+   "T19": {
+    "t_latest_s": 19.0,
+    "data_misfit_change_pct": -0.14,
+    "t95_s": 19.9,
+    "allowed": true
+   }
+  },
+  "review": null,
+  "fm": {
+   "source": "mechanism.json",
+   "profile": "v05",
+   "eps_signed": -0.0643,
+   "non_dc_pct": 12.9,
+   "iso_over_m0": -0.0,
+   "fm_class": [
+    1,
+    [
+     "no flags"
+    ]
+   ],
+   "stability_deg": 8.326,
+   "depth_km": 600.0,
+   "centroid": {
+    "time_s": 30.0,
+    "north_km": -50.0,
+    "east_km": 0.0,
+    "depth_km": 600.0,
+    "duration_s": 90.0
+   },
+   "reading": "below the GCMT artefact mean 17.2 %"
+  },
+  "bp": {
+   "arrays": {
+    "AU": {
+     "stations": 68,
+     "psf": "pass",
+     "half_power_km2": 333,
+     "sidelobe": 0.206,
+     "cutoff_s": 103.78,
+     "frames_before_pP": 11,
+     "bp_end20_s": 15.0
+    }
+   },
+   "psf_pass": [
+    "AU"
+   ],
+   "PxpP": {},
+   "min25_sandbox": {},
+   "status": "PSF pass AU; frames before pP: AU 11"
+  },
+  "contamination": {
+   "events_M65_in_windows": [
+    {
+     "id": "us7000ingh",
+     "dt_s": -741.2,
+     "mag": 6.8,
+     "distance_deg": 0.1,
+     "depth_km": 630.379,
+     "place": "south of the Fiji Islands",
+     "windows": [
+      "wphase",
+      "ff_body"
+     ],
+     "moment_ratio": 0.501
+    },
+    {
+     "id": "us7000inht",
+     "dt_s": 1409.7,
+     "mag": 6.6,
+     "distance_deg": 0.5,
+     "depth_km": 624.464,
+     "place": "south of the Fiji Islands",
+     "windows": [
+      "wphase"
+     ],
+     "moment_ratio": 0.251
+    }
+   ],
+   "flag": true,
+   "minor": false,
+   "text": "M6.8 at -741 s, 0.1 deg, 50 % of the moment, in wphase/ff_body; M6.6 at +1410 s, 0.5 deg, 25 % of the moment, in wphase",
+   "other": [
+    {
+     "id": "us7000ingh",
+     "dt_s": -741.2,
+     "mag": 6.8,
+     "distance_deg": 0.1,
+     "depth_km": 630.379,
+     "place": "south of the Fiji Islands",
+     "windows": [
+      "wphase",
+      "ff_body"
+     ],
+     "moment_ratio": 0.501
+    },
+    {
+     "id": "us7000inht",
+     "dt_s": 1409.7,
+     "mag": 6.6,
+     "distance_deg": 0.5,
+     "depth_km": 624.464,
+     "place": "south of the Fiji Islands",
+     "windows": [
+      "wphase"
+     ],
+     "moment_ratio": 0.251
+    }
+   ]
+  },
+  "confidence": "III",
+  "for_researcher": [
+   "Contamination: M6.8 at -741 s, 0.1 deg, 50 % of the moment, in wphase/ff_body; M6.6 at +1410 s, 0.5 deg, 25 % of the moment, in wphase. Upper bound of the Mw bias if all of it were added: +0.16"
+  ],
+  "lesson_refs": []
+ }
+}

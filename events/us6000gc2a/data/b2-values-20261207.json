@@ -1,0 +1,158 @@
+{
+ "schema": "b2_values.v1",
+ "event_id": "us6000gc2a",
+ "generated": "2026-12-30",
+ "no_new_inversion": true,
+ "rules": "agree: gap between the ranges <= 0.1 Mw, 20 % (slip, extent, duration), 10 km, 20 deg between fault planes; partial: <= twice that; differ: beyond",
+ "source_files": [
+  "b1-final-20261230.json",
+  "fm-selected.json",
+  "lit.json (blit.v1)"
+ ],
+ "rows": [
+  {
+   "key": "Mw",
+   "min_span": 0.3,
+   "quantity": "Mw",
+   "unit": "",
+   "ours": {
+    "value": 7.445,
+    "lo": 7.44,
+    "hi": 7.445,
+    "source": "FM; bar incl. FF"
+   },
+   "published": [
+    {
+     "cite": "usgs",
+     "kind": "Mww",
+     "value": 7.31,
+     "lo": 7.31,
+     "hi": 7.31,
+     "product": true,
+     "gap": 0.13,
+     "compare": "partial",
+     "label": "USGS product"
+    }
+   ],
+   "compare": "partial",
+   "fm_depth_floor": null
+  },
+  {
+   "key": "plane",
+   "min_span": null,
+   "quantity": "Fault plane (strike/dip)",
+   "unit": "",
+   "ours": {
+    "value": null
+   },
+   "published": [
+    {
+     "cite": "supendi2022",
+     "strike": 288,
+     "dip": 78,
+     "product": false,
+     "misfit_deg": 29,
+     "matches": "NP1",
+     "angles_deg": [
+      29,
+      89
+     ],
+     "compare": "partial",
+     "label": "Supendi 2022"
+    },
+    {
+     "cite": "dirhamsyah2025",
+     "strike": 288,
+     "dip": 62,
+     "product": false,
+     "misfit_deg": 13,
+     "matches": "NP1",
+     "angles_deg": [
+      13,
+      89
+     ],
+     "compare": "partial",
+     "label": "Dirhamsyah 2025"
+    },
+    {
+     "cite": "usgs",
+     "kind": "Mww",
+     "nps": [
+      [
+       20.52,
+       86.89,
+       0.6
+      ],
+      [
+       290.49,
+       89.4,
+       176.89
+      ]
+     ],
+     "product": true,
+     "misfit_deg": 22,
+     "compare": "partial",
+     "label": "USGS product"
+    }
+   ],
+   "compare": "partial",
+   "fm_depth_floor": null
+  },
+  {
+   "key": "depth",
+   "min_span": null,
+   "quantity": "Moment-centroid or main-slip depth",
+   "unit": "km",
+   "ours": {
+    "value": 16.5,
+    "lo": 8.0,
+    "hi": 16.5,
+    "source": "B1 final FF; bar incl. FM"
+   },
+   "published": [
+    {
+     "cite": "usgs",
+     "kind": "Mww",
+     "value": 17.5,
+     "lo": 17.5,
+     "hi": 17.5,
+     "product": true,
+     "compare": "agree",
+     "by_model": {
+      "FF": "agree",
+      "FM": "agree"
+     },
+     "label": "USGS product"
+    }
+   ],
+   "compare": "agree",
+   "fm_depth_floor": false
+  },
+  {
+   "key": "peak_slip",
+   "min_span": null,
+   "quantity": "Peak slip",
+   "unit": "m",
+   "ours": {
+    "value": 5.82,
+    "lo": 4.51,
+    "hi": 6.62,
+    "source": "B1 final; bar = test range"
+   },
+   "published": [
+    {
+     "cite": "usgs",
+     "value": 4.4,
+     "lo": 3.96,
+     "hi": 4.85,
+     "product": true,
+     "gap": 0.0,
+     "compare": "agree",
+     "label": "USGS product"
+    }
+   ],
+   "compare": "agree",
+   "fm_depth_floor": null
+  }
+ ]
+}

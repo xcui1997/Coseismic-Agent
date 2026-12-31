@@ -1,0 +1,364 @@
+{
+ "schema": "m7_b1_final.v1",
+ "event": "80_us7000dl6y",
+ "generated": "2026-12-30",
+ "no_new_inversion": true,
+ "final": {
+  "name": "A",
+  "reason": "no candidate passed the rule",
+  "T_main_s": 13.1,
+  "t95_s": 12.6,
+  "peak_slip_m": 1.5,
+  "Mw": 7.08,
+  "L80_km": 27,
+  "centroid_depth_km": 46.8,
+  "strike": 23,
+  "dip": 71,
+  "rake": 93,
+  "objective": 0.174196482,
+  "avg_misfit": 0.15327002456979044
+ },
+ "seeds": [
+  "ctrl",
+  "s13",
+  "s29"
+ ],
+ "runs": {
+  "ctrl": {
+   "T_main_s": 13.1,
+   "t95_s": 12.6,
+   "peak_slip_m": 1.5,
+   "Mw": 7.08,
+   "L80_km": 27,
+   "centroid_depth_km": 46.8,
+   "strike": 23,
+   "dip": 71,
+   "rake": 93,
+   "objective": 0.174196482,
+   "avg_misfit": 0.15327002456979044
+  },
+  "s13": {
+   "T_main_s": 13.5,
+   "t95_s": 13.3,
+   "peak_slip_m": 1.77,
+   "Mw": 7.08,
+   "L80_km": 21,
+   "centroid_depth_km": 45.9,
+   "strike": 23,
+   "dip": 71,
+   "rake": 93,
+   "objective": 0.177774251,
+   "avg_misfit": 0.15359506226834135
+  },
+  "s29": {
+   "T_main_s": 13.2,
+   "t95_s": 13.1,
+   "peak_slip_m": 1.66,
+   "Mw": 7.081,
+   "L80_km": 21,
+   "centroid_depth_km": 46.9,
+   "strike": 23,
+   "dip": 71,
+   "rake": 93,
+   "objective": 0.175550625,
+   "avg_misfit": 0.15301537851974178
+  }
+ },
+ "duration_s": {
+  "value": 13.1,
+  "lo": 12.6,
+  "hi": 13.5
+ },
+ "bp": {
+  "frames": 94,
+  "usable": 16,
+  "near_slip": {
+   "n": 16,
+   "within_25km": 11,
+   "median_km": 5.8,
+   "max_km": 35.3
+  }
+ },
+ "caps": {
+  "2.0": {
+   "gain": -2.86,
+   "peak": 2.11,
+   "t95": 22.5,
+   "passes": false
+  },
+  "2.5": {
+   "gain": -3.18,
+   "peak": 1.88,
+   "t95": 14.1,
+   "passes": false
+  },
+  "3.125": {
+   "gain": 0.0,
+   "peak": 1.6433333333333333
+  },
+  "4.0": {
+   "gain": 0.98,
+   "peak": 1.4,
+   "t95": 11.8,
+   "passes": false
+  },
+  "5.0": {
+   "gain": 0.67,
+   "peak": 1.37,
+   "t95": 11.5,
+   "passes": false
+  }
+ },
+ "stage1": {
+  "seed_noise_pct": 2.05,
+  "plane": {
+   "resolved": false,
+   "a_plane": "NP1",
+   "other_plane": "NP2",
+   "mean_gap_pct": 3.66,
+   "noise_both_planes_pct": 2.05,
+   "a_r1_pct": 4.78,
+   "resolved_at_median_noise": false,
+   "text": "three seeds per plane: NP2 mean objective +3.66 % against NP1; larger seed noise 2.05 %: not resolved"
+  },
+  "peak_slip_range_m": [
+   1.33,
+   1.9
+  ],
+  "vmax_status": "lower_bound_only",
+  "vmax_text": "caps <= 2.5 km/s are worse by more than the noise 2.05 %; flat above, no upper bound",
+  "candidates": {
+   "V2": {
+    "mean_gain_pct": -2.86,
+    "margin_noise_units": -1.39,
+    "margin_pooled": -1.41,
+    "data_misfit_change_pct": 3.35,
+    "n_seeds": 3,
+    "objectives": [
+     0.181752831,
+     0.180931509,
+     0.179922864
+    ],
+    "edge_pct": 3.1,
+    "t95_s": 22.5,
+    "peak_slip_m": 2.11,
+    "passes": false,
+    "reasons": [
+     "gain -2.86 % <= noise 2.05 %",
+     "data misfit +3.35 %",
+     "t95 13 -> 23 s (tail)"
+    ],
+    "best_seed_run": "V2_s29"
+   },
+   "V2.5": {
+    "mean_gain_pct": -3.18,
+    "margin_noise_units": -1.55,
+    "margin_pooled": -1.57,
+    "data_misfit_change_pct": 1.72,
+    "n_seeds": 3,
+    "objectives": [
+     0.182903424,
+     0.17999737,
+     0.181395143
+    ],
+    "edge_pct": 1.5,
+    "t95_s": 14.1,
+    "peak_slip_m": 1.88,
+    "passes": false,
+    "reasons": [
+     "gain -3.18 % <= noise 2.05 %",
+     "data misfit +1.72 %"
+    ],
+    "best_seed_run": "V2.5_s13"
+   },
+   "V4": {
+    "mean_gain_pct": 0.98,
+    "margin_noise_units": 0.48,
+    "margin_pooled": 0.49,
+    "data_misfit_change_pct": -1.65,
+    "n_seeds": 3,
+    "objectives": [
+     0.172777906,
+     0.179739311,
+     0.169813424
+    ],
+    "edge_pct": 0.7,
+    "t95_s": 11.8,
+    "peak_slip_m": 1.4,
+    "passes": false,
+    "reasons": [
+     "gain 0.98 % <= noise 2.05 %"
+    ],
+    "best_seed_run": "V4_s29"
+   },
+   "V5": {
+    "mean_gain_pct": 0.67,
+    "margin_noise_units": 0.32,
+    "margin_pooled": 0.33,
+    "data_misfit_change_pct": -3.08,
+    "n_seeds": 3,
+    "objectives": [
+     0.176467702,
+     0.172358811,
+     0.175175592
+    ],
+    "edge_pct": 0.8,
+    "t95_s": 11.5,
+    "peak_slip_m": 1.37,
+    "passes": false,
+    "reasons": [
+     "gain 0.67 % <= noise 2.05 %"
+    ],
+    "best_seed_run": "V5_s13"
+   }
+  },
+  "time_caps": {},
+  "review": null,
+  "fm": {
+   "source": "mechanism.json",
+   "profile": "v06",
+   "eps_signed": -0.0586,
+   "non_dc_pct": 11.7,
+   "iso_over_m0": 0.0,
+   "fm_class": [
+    2,
+    [
+     "duration clamped"
+    ]
+   ],
+   "stability_deg": 5.361,
+   "depth_km": 50.0,
+   "centroid": {
+    "time_s": 0.0,
+    "north_km": 0.0,
+    "east_km": 50.0,
+    "depth_km": 50.0,
+    "duration_s": 40.0
+   },
+   "reading": "below the GCMT artefact mean 17.2 %"
+  },
+  "bp": {
+   "arrays": {
+    "AK": {
+     "stations": 187,
+     "psf": "unresolved",
+     "half_power_km2": 2227,
+     "sidelobe": 0.222,
+     "cutoff_s": 8.22,
+     "frames_before_pP": 4,
+     "bp_end20_s": 8.0
+    },
+    "AU": {
+     "stations": 60,
+     "psf": "pass",
+     "half_power_km2": 290,
+     "sidelobe": 0.096,
+     "cutoff_s": 8.33,
+     "frames_before_pP": 4,
+     "bp_end20_s": 8.0
+    },
+    "EU": {
+     "stations": 378,
+     "psf": "borderline",
+     "half_power_km2": 1840,
+     "sidelobe": 0.229,
+     "cutoff_s": 9.12,
+     "frames_before_pP": 5,
+     "bp_end20_s": 9.0
+    },
+    "NA": {
+     "stations": 168,
+     "psf": "unresolved",
+     "half_power_km2": 3389,
+     "sidelobe": 0.399,
+     "cutoff_s": 8.97,
+     "frames_before_pP": 4,
+     "bp_end20_s": 8.0
+    }
+   },
+   "psf_pass": [
+    "AU"
+   ],
+   "PxpP": {
+    "AU": {
+     "pP_minus_P_s": 12.6,
+     "pP_over_P": 1.94,
+     "gate": true,
+     "ghost_km_az": [
+      24,
+      201
+     ],
+     "late_P_peaks": {
+      "n": 16,
+      "median_dist_to_ghost_km": 23.704012556362997,
+      "median_dist_to_epicentre_km": 41.989967843565665
+     },
+     "ctrl_vs_saved_frac_within_5km": 1.0,
+     "P_0_20s": {
+      "n_frames": 14,
+      "v_east_kms": -0.9780485082231412,
+      "v_north_kms": -2.480862310340735,
+      "speed_kms": 2.666693962063641,
+      "azimuth_deg": 201.5162095476225,
+      "end_offset_km": 35.78825924415326,
+      "max_offset_km": 44.35649578108599
+     },
+     "PxpP_0_20s": {
+      "n_frames": 12,
+      "v_east_kms": -1.1767750686798746,
+      "v_north_kms": -2.972457782286079,
+      "speed_kms": 3.1969211485020392,
+      "azimuth_deg": 201.59826327961204,
+      "end_offset_km": 23.88312299372893,
+      "max_offset_km": 47.76624598745859
+     },
+     "array_azimuth_deg": 204,
+     "drift_along_array_direction": true,
+     "verdict": "cleaned track adopted",
+     "direction": "not claimed: drift is along the array direction"
+    }
+   },
+   "min25_sandbox": {},
+   "status": "PSF pass AU; frames before pP: AU 4"
+  },
+  "contamination": {
+   "events_M65_in_windows": [],
+   "flag": false,
+   "minor": false,
+   "text": "no other M >= 6.5 in the windows",
+   "other": []
+  },
+  "confidence": "III",
+  "for_researcher": [],
+  "lesson_refs": [
+   {
+    "cite": "satoh2022b",
+    "page": 6,
+    "lesson": "High-frequency sources (SMGAs) sit inside but offset from the long-period peak-slip patch; when comparing BP (HF) with FF slip, require overlap with the high-slip region rather than coincidence with the slip maximum.",
+    "applies_to": "BP",
+    "outcome": "BP status: PSF pass AU; frames before pP: AU 4; no direction or speed is claimed"
+   },
+   {
+    "cite": "satoh2022b",
+    "page": 11,
+    "lesson": "Directivity of moderate interplate events in the same source region predicted the mainshock's up-dip rupture; small-event directivity (or aftershock/foreshock behaviour) can serve as a prior/check for the mainshock rupture direction estimated by BP/FF.",
+    "applies_to": "FF",
+    "outcome": "not run in stage 1"
+   },
+   {
+    "cite": "satoh2022b",
+    "page": 6,
+    "lesson": "Check the FF rupture direction for 80_us7000dl6y: an independent near-field study finds mainly up-dip (eastward) rupture at ~3.0 km/s from a 59.5 km deep hypocentre.",
+    "applies_to": "FF",
+    "outcome": "not run in stage 1"
+   },
+   {
+    "cite": "yoshida2026",
+    "page": null,
+    "lesson": "The main slip starts only 3-6 s after a small onset: check P alignment, since picking the later pulse would shift the FF hypocentre time by several seconds.",
+    "applies_to": "FF",
+    "outcome": "not run in stage 1"
+   }
+  ]
+ }
+}

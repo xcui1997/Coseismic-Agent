@@ -1,0 +1,796 @@
+{
+  "schema": "b2_definition_review.v1",
+  "event": "49_us7000e54r",
+  "review_sha256": "e2ff5ec740357d89dede40ef284c1c9e608d041de61677692d092ce4f48d9b9d",
+  "selected_model_sha256": "25ea5669089052f5028f76c42da4bf66202c7daf1d67d7c1c0bfa2d1cc5bb5db",
+  "reviewed_quantities": [
+    {
+      "event": "49_us7000e54r",
+      "quantity": "length",
+      "old_label": "partial",
+      "review_status": "partly_pending",
+      "citations": [
+        {
+          "cite": "liu2024b",
+          "status": "different",
+          "doi": "10.3390/rs16040713",
+          "url": "https://doi.org/10.3390/rs16040713",
+          "page": 3,
+          "value": 158,
+          "reason": "Mapped surface rupture length; not moment-weighted subsurface L80.",
+          "source": "independent_own.json",
+          "access": "package"
+        },
+        {
+          "cite": "tong2022",
+          "status": "different",
+          "doi": "10.3390/rs14030436",
+          "url": "https://doi.org/10.3390/rs14030436",
+          "page": 8,
+          "value": 140,
+          "reason": "Surface rupture estimated from unwrapped InSAR phase; not subsurface moment L80.",
+          "source": "independent_own.json",
+          "access": "fulltext"
+        },
+        {
+          "cite": "zhang2022",
+          "status": "pending",
+          "doi": "10.1029/2022gl097984",
+          "url": "https://doi.org/10.1029/2022gl097984",
+          "page": null,
+          "value": 170,
+          "reason": "Ruptured segment extent is given but an L80-equivalent definition is not established.",
+          "source": "independent_own.json",
+          "access": "abstract"
+        },
+        {
+          "cite": "chen2022",
+          "status": "pending",
+          "doi": "10.1029/2021gl095243",
+          "url": "https://doi.org/10.1029/2021gl095243",
+          "page": null,
+          "value": 170,
+          "reason": "Rupture length is given but its threshold relative to L80 is not established.",
+          "source": "independent_own.json",
+          "access": "abstract"
+        },
+        {
+          "cite": "xu2023",
+          "status": "pending",
+          "doi": "10.1029/2022jb025936",
+          "url": "https://doi.org/10.1029/2022jb025936",
+          "page": null,
+          "value": 160,
+          "reason": "Bifurcating fault system length is reported; L80-equivalent threshold is not established.",
+          "source": "independent_own.json",
+          "access": "abstract"
+        },
+        {
+          "cite": "wang2021c",
+          "status": "different",
+          "doi": "10.1093/gji/ggab460",
+          "url": "https://doi.org/10.1093/gji/ggab460",
+          "page": null,
+          "value": 170,
+          "reason": "Model fault length, not reported as the central 80% of scalar moment.",
+          "source": "independent_own.json",
+          "access": "abstract"
+        }
+      ],
+      "selected_model_run": "ctrl",
+      "selected_model_sha256": "25ea5669089052f5028f76c42da4bf66202c7daf1d67d7c1c0bfa2d1cc5bb5db",
+      "ff_centroid_depth_km": 15.4014,
+      "ff_peak_slip_cell_centre_depth_km": 13.3,
+      "fm_centroid_depth_km": 8.0,
+      "page_l80_projected_discrete_km": 93.0,
+      "same_model_l80_column_interpolated_km": 89.506
+    },
+    {
+      "event": "49_us7000e54r",
+      "quantity": "duration",
+      "old_label": "partial",
+      "review_status": "pending",
+      "citations": [
+        {
+          "cite": "zhang2022",
+          "status": "pending",
+          "doi": "10.1029/2022gl097984",
+          "url": "https://doi.org/10.1029/2022gl097984",
+          "page": null,
+          "value": 38,
+          "reason": "Source-time-function duration is reported; end criterion and origin need verification against FF Tmain and t95.",
+          "source": "independent_own.json",
+          "access": "abstract"
+        },
+        {
+          "cite": "chen2022",
+          "status": "pending",
+          "doi": "10.1029/2021gl095243",
+          "url": "https://doi.org/10.1029/2021gl095243",
+          "page": null,
+          "value": 36,
+          "reason": "Total source duration is reported; end criterion and origin need verification against FF Tmain and t95.",
+          "source": "independent_own.json",
+          "access": "abstract"
+        }
+      ],
+      "selected_model_run": "ctrl",
+      "selected_model_sha256": "25ea5669089052f5028f76c42da4bf66202c7daf1d67d7c1c0bfa2d1cc5bb5db",
+      "ff_centroid_depth_km": 15.4014,
+      "ff_peak_slip_cell_centre_depth_km": 13.3,
+      "fm_centroid_depth_km": 8.0,
+      "page_l80_projected_discrete_km": 93.0,
+      "same_model_l80_column_interpolated_km": 89.506
+    },
+    {
+      "event": "49_us7000e54r",
+      "quantity": "depth",
+      "old_label": "partial",
+      "review_status": "confirmed_different",
+      "citations": [
+        {
+          "cite": "liu2024b",
+          "status": "different",
+          "doi": "10.3390/rs16040713",
+          "url": "https://doi.org/10.3390/rs16040713",
+          "page": 15,
+          "value": 6.9,
+          "reason": "Depth of maximum slip versus FF/FM moment centroid; same-type FF max-slip cell centre can be reported separately.",
+          "source": "independent_own.json",
+          "access": "package"
+        },
+        {
+          "cite": "tong2022",
+          "status": "different",
+          "doi": "10.3390/rs14030436",
+          "url": "https://doi.org/10.3390/rs14030436",
+          "page": 1,
+          "value": 4,
+          "reason": "Depth of maximum slip versus FF/FM moment centroid; compare cell-centre depth only as discretized context.",
+          "source": "independent_own.json",
+          "access": "fulltext"
+        },
+        {
+          "cite": "chen2021b",
+          "status": "different",
+          "doi": "10.3390/rs13163327",
+          "url": "https://doi.org/10.3390/rs13163327",
+          "page": 15,
+          "value": 8,
+          "reason": "Depth of maximum slip versus FF/FM moment centroid; compare cell-centre depth only as discretized context.",
+          "source": "independent_own.json",
+          "access": "fulltext"
+        }
+      ],
+      "selected_model_run": "ctrl",
+      "selected_model_sha256": "25ea5669089052f5028f76c42da4bf66202c7daf1d67d7c1c0bfa2d1cc5bb5db",
+      "ff_centroid_depth_km": 15.4014,
+      "ff_peak_slip_cell_centre_depth_km": 13.3,
+      "fm_centroid_depth_km": 8.0,
+      "page_l80_projected_discrete_km": 93.0,
+      "same_model_l80_column_interpolated_km": 89.506
+    }
+  ],
+  "b2": {
+    "studies": [
+      {
+        "cite": "fan2022",
+        "method": {
+          "en": "Aftershock geometry and InSAR",
+          "zh": "余震几何与 InSAR"
+        },
+        "finding": {
+          "en": "Mw 7.41; 4.84 m on the eastern segment; a unilateral trend inferred from static slip only",
+          "zh": "Mw 7.41；东段 4.84 m；仅由静态滑动推断单侧趋势"
+        },
+        "compare": "agree",
+        "note": {
+          "en": "Full text.",
+          "zh": "全文。"
+        }
+      },
+      {
+        "cite": "he2024",
+        "method": {
+          "en": "Sentinel-1 coseismic and afterslip model",
+          "zh": "Sentinel-1 同震与余滑模型"
+        },
+        "finding": {
+          "en": "Mw 7.45; about 4 m; slip at 0–15 km; the 80° dip is assumed",
+          "zh": "Mw 7.45；约 4 m；滑动深度 0–15 km；80° 倾角为假定"
+        },
+        "compare": "agree",
+        "note": {
+          "en": "Full text.",
+          "zh": "全文。"
+        }
+      },
+      {
+        "cite": "hua2023",
+        "method": {
+          "en": "SAR, InSAR and optical displacements",
+          "zh": "SAR、InSAR 与光学位移"
+        },
+        "finding": {
+          "en": "About Mw 7.4; slip up to 6 m at 0–15 km depth",
+          "zh": "约 Mw 7.4；0–15 km 深处滑动最大 6 m"
+        },
+        "compare": "agree",
+        "note": {
+          "en": "Full text.",
+          "zh": "全文。"
+        }
+      },
+      {
+        "cite": "yang2022",
+        "method": {
+          "en": "UAV lidar, InSAR and field survey",
+          "zh": "无人机激光雷达、InSAR 与野外调查"
+        },
+        "finding": {
+          "en": "About 6.2 m in the southeast; over 63 % of the moment there",
+          "zh": "东南段约 6.2 m；该区释放矩超过 63%"
+        },
+        "compare": "agree",
+        "note": {
+          "en": "Full text.",
+          "zh": "全文。"
+        }
+      },
+      {
+        "cite": "li2022b",
+        "method": {
+          "en": "Teleseismic back-projection and geodetic slip",
+          "zh": "远震反投影与大地测量滑动"
+        },
+        "finding": {
+          "en": "East 2.72–3.67 km/s; west 1.39–1.78, then 2.82–3.17 km/s",
+          "zh": "东侧 2.72–3.67 km/s；西侧 1.39–1.78，后 2.82–3.17 km/s"
+        },
+        "compare": "na",
+        "note": {
+          "en": "Abstract only.",
+          "zh": "仅摘要。"
+        }
+      },
+      {
+        "cite": "usgs_us7000e54r",
+        "method": {
+          "en": "Agency moment tensor and finite fault",
+          "zh": "机构矩张量与有限断层"
+        },
+        "finding": {
+          "en": "Mww 7.3, 23.5 km; finite fault peak slip 3.99 m",
+          "zh": "Mww 7.3, 23.5 km；有限断层最大滑动 3.99 m"
+        },
+        "compare": "partial",
+        "note": {
+          "en": "Agency product; comparison only.",
+          "zh": "机构产品；仅作对照。"
+        }
+      }
+    ],
+    "feedback": [],
+    "verdict": {
+      "en": "Different definitions and comparisons requiring further checks are documented with their sources in the expanded details.",
+      "zh": "定义不同的量、仍需核对的比较及其来源见展开内容。"
+    },
+    "values": {
+      "rows": [
+        {
+          "quantity": {
+            "en": "M<sub>w</sub>",
+            "zh": "M<sub>w</sub>"
+          },
+          "ours": {
+            "en": "7.43 (FM), 7.44 (FF)",
+            "zh": "7.43 (FM), 7.44 (FF)"
+          },
+          "published": [
+            {
+              "cite": "liu2024b",
+              "text": {
+                "en": "7.35",
+                "zh": "7.35"
+              }
+            },
+            {
+              "cite": "tong2022",
+              "text": {
+                "en": "7.40",
+                "zh": "7.40"
+              }
+            },
+            {
+              "cite": "chen2021b",
+              "text": {
+                "en": "7.41",
+                "zh": "7.41"
+              }
+            },
+            {
+              "cite": "fan2022",
+              "text": {
+                "en": "7.41",
+                "zh": "7.41"
+              }
+            },
+            {
+              "cite": "he2024",
+              "text": {
+                "en": "7.45",
+                "zh": "7.45"
+              }
+            },
+            {
+              "cite": "hua2023",
+              "text": {
+                "en": "7.40",
+                "zh": "7.40"
+              }
+            },
+            {
+              "cite": "wang2021c",
+              "text": {
+                "en": "7.40",
+                "zh": "7.40"
+              }
+            },
+            {
+              "cite": "usgs_us7000e54r",
+              "text": {
+                "en": "7.34 (product)",
+                "zh": "7.34（产品）"
+              }
+            }
+          ],
+          "compare": "agree",
+          "note": {
+            "en": "8 agree, 0 partly, 0 differ.",
+            "zh": "8 项一致，0 项部分一致，0 项不一致。"
+          }
+        },
+        {
+          "quantity": {
+            "en": "Fault plane",
+            "zh": "断层面"
+          },
+          "ours": {
+            "en": "282/90/0 · 12/90/-180",
+            "zh": "282/90/0 · 12/90/-180"
+          },
+          "published": [
+            {
+              "cite": "liu2024b",
+              "text": {
+                "en": "105°/90°",
+                "zh": "105°/90°"
+              }
+            },
+            {
+              "cite": "tong2022",
+              "text": {
+                "en": "dip 80°",
+                "zh": "倾角 80°"
+              }
+            },
+            {
+              "cite": "usgs_us7000e54r",
+              "text": {
+                "en": "200/53/-151 or 92/67/-40 (product)",
+                "zh": "200/53/-151 或 92/67/-40（产品）"
+              }
+            }
+          ],
+          "compare": "partial",
+          "note": {
+            "en": "The published fault is closer to our NP1; our fit prefers NP2.",
+            "zh": "发表的断层面更接近本分析 NP1；本分析拟合偏好 NP2。"
+          }
+        },
+        {
+          "quantity": {
+            "en": "Peak slip",
+            "zh": "最大滑动"
+          },
+          "ours": {
+            "en": "3.7 (3.0–6.4) m",
+            "zh": "3.7 (3.0–6.4) m"
+          },
+          "published": [
+            {
+              "cite": "liu2024b",
+              "text": {
+                "en": "6 m",
+                "zh": "6 m"
+              }
+            },
+            {
+              "cite": "tong2022",
+              "text": {
+                "en": "8 m",
+                "zh": "8 m"
+              }
+            },
+            {
+              "cite": "chen2021b",
+              "text": {
+                "en": "5 m",
+                "zh": "5 m"
+              }
+            },
+            {
+              "cite": "fan2022",
+              "text": {
+                "en": "4.84 m",
+                "zh": "4.84 m"
+              }
+            },
+            {
+              "cite": "he2024",
+              "text": {
+                "en": "4 m",
+                "zh": "4 m"
+              }
+            },
+            {
+              "cite": "hua2023",
+              "text": {
+                "en": "6 m",
+                "zh": "6 m"
+              }
+            },
+            {
+              "cite": "yang2022",
+              "text": {
+                "en": "6.2 m",
+                "zh": "6.2 m"
+              }
+            },
+            {
+              "cite": "chen2022",
+              "text": {
+                "en": "4.2 m",
+                "zh": "4.2 m"
+              }
+            },
+            {
+              "cite": "xu2023",
+              "text": {
+                "en": "5.7 m",
+                "zh": "5.7 m"
+              }
+            },
+            {
+              "cite": "wang2021c",
+              "text": {
+                "en": "3.6 m",
+                "zh": "3.6 m"
+              }
+            },
+            {
+              "cite": "usgs_us7000e54r",
+              "text": {
+                "en": "3.99 m (product)",
+                "zh": "3.99 m（产品）"
+              }
+            }
+          ],
+          "compare": "agree",
+          "note": {
+            "en": "11 agree, 0 partly, 0 differ.",
+            "zh": "11 项一致，0 项部分一致，0 项不一致。"
+          }
+        },
+        {
+          "quantity": {
+            "en": "Rupture speed",
+            "zh": "破裂速度"
+          },
+          "ours": {
+            "en": "not measured; caps 1.5–5 km/s tested",
+            "zh": "未测定；检验上限 1.5–5 km/s"
+          },
+          "published": [
+            {
+              "cite": "chen2022",
+              "text": {
+                "en": "2.6–2.8 km/s",
+                "zh": "2.6–2.8 km/s"
+              }
+            },
+            {
+              "cite": "xu2023",
+              "text": {
+                "en": "2.7–3 km/s",
+                "zh": "2.7–3 km/s"
+              }
+            },
+            {
+              "cite": "li2022b",
+              "text": {
+                "en": "1.39–3.67 km/s",
+                "zh": "1.39–3.67 km/s"
+              }
+            }
+          ],
+          "compare": "na",
+          "note": {
+            "en": "A cap is not a rupture speed.",
+            "zh": "上限不等于破裂速度。"
+          }
+        }
+      ],
+      "metrics": [
+        {
+          "label": {
+            "en": "Rows shown",
+            "zh": "主表物理量"
+          },
+          "value": "4"
+        },
+        {
+          "label": {
+            "en": "Different definitions",
+            "zh": "定义不同"
+          },
+          "value": "0"
+        },
+        {
+          "label": {
+            "en": "Rows in details",
+            "zh": "移至详情"
+          },
+          "value": "3"
+        },
+        {
+          "label": {
+            "en": "Studies retained",
+            "zh": "保留的研究"
+          },
+          "value": "13"
+        }
+      ],
+      "links": [
+        {
+          "href": "data/b2-values-definition-aware-20261231.json",
+          "label": {
+            "en": "Values and model provenance",
+            "zh": "数值与模型来源"
+          }
+        },
+        {
+          "href": "data/b2-definition-review-20261231.json",
+          "label": {
+            "en": "Definition review and provenance",
+            "zh": "定义核对与来源"
+          }
+        },
+        {
+          "href": "data/b2-values-20261207.json",
+          "label": {
+            "en": "Historical automated comparison data",
+            "zh": "历史自动比较数据"
+          }
+        }
+      ],
+      "figure": {
+        "src": "b2-definition-aware-20261231.png",
+        "primary": true,
+        "alt": {
+          "en": "Values by definition",
+          "zh": "按定义列出的数值"
+        },
+        "caption": {
+          "en": "Blue circles: this model; orange squares: published values. L80 uses projected cells; the FF peak-slip depth is a subfault centre. Ranges retain their definitions.",
+          "zh": "蓝色圆点为本模型，橙色方块为发表值。L80 使用投影单元；FF 峰滑动深度为子断层中心。各区间保留原定义。"
+        }
+      }
+    },
+    "details": [
+      {
+        "summary": {
+          "en": "Depth definitions",
+          "zh": "深度定义"
+        },
+        "paragraphs": [
+          {
+            "en": "FF moment centroid 15.40 km; FF maximum-slip subfault centre 13.30 km; FM point centroid 8 km. The peak is a cell centre.",
+            "zh": "FF 矩心深 15.40 km；FF 最大滑动子断层中心深 13.30 km；FM 点源矩心深 8 km。峰值深度是网格中心。"
+          },
+          {
+            "en": "[[liu2024b]]: 6–7 km.",
+            "zh": "[[liu2024b]]：6–7 km。"
+          },
+          {
+            "en": "[[tong2022]]: 4 km.",
+            "zh": "[[tong2022]]：4 km。"
+          },
+          {
+            "en": "[[chen2021b]]: 8 km.",
+            "zh": "[[chen2021b]]：8 km。"
+          },
+          {
+            "en": "[[usgs_us7000e54r]]: 23.5 km (product).",
+            "zh": "[[usgs_us7000e54r]]：23.5 km（产品）。"
+          },
+          {
+            "en": "[[liu2024b]] (6.9 km): Depth of maximum slip versus FF/FM moment centroid; same-type FF max-slip cell centre can be reported separately. Definitions differ.",
+            "zh": "[[liu2024b]] (6.9 km)：峰值滑动深度与矩心深度的区别已确认定义不同。"
+          },
+          {
+            "en": "[[tong2022]] (4 km): Depth of maximum slip versus FF/FM moment centroid; compare cell-centre depth only as discretized context. Definitions differ.",
+            "zh": "[[tong2022]] (4 km)：峰值滑动深度与矩心深度的区别已确认定义不同。"
+          },
+          {
+            "en": "[[chen2021b]] (8 km): Depth of maximum slip versus FF/FM moment centroid; compare cell-centre depth only as discretized context. Definitions differ.",
+            "zh": "[[chen2021b]] (8 km)：峰值滑动深度与矩心深度的区别已确认定义不同。"
+          }
+        ]
+      },
+      {
+        "summary": {
+          "en": "Length definitions",
+          "zh": "长度定义"
+        },
+        "paragraphs": [
+          {
+            "en": "This FF model: L80 93 km (projected-cell thresholds); 89.51 km with strike-column interpolation on the same model.",
+            "zh": "本 FF 模型：L80 93 km（投影单元阈值）；同模型按走向列插值为 89.51 km。"
+          },
+          {
+            "en": "[[liu2024b]]: 158 km.",
+            "zh": "[[liu2024b]]：158 km。"
+          },
+          {
+            "en": "[[tong2022]]: 140 km.",
+            "zh": "[[tong2022]]：140 km。"
+          },
+          {
+            "en": "[[zhang2022]]: 170 km.",
+            "zh": "[[zhang2022]]：170 km。"
+          },
+          {
+            "en": "[[chen2022]]: 170 km.",
+            "zh": "[[chen2022]]：170 km。"
+          },
+          {
+            "en": "[[xu2023]]: 160 km.",
+            "zh": "[[xu2023]]：160 km。"
+          },
+          {
+            "en": "[[wang2021c]]: 170 km.",
+            "zh": "[[wang2021c]]：170 km。"
+          },
+          {
+            "en": "[[liu2024b]] (158 km): Mapped surface rupture length; not moment-weighted subsurface L80. Definitions differ.",
+            "zh": "[[liu2024b]] (158 km)：其长度边界与本模型矩分位长度的对应关系已确认定义不同。"
+          },
+          {
+            "en": "[[tong2022]] (140 km): Surface rupture estimated from unwrapped InSAR phase; not subsurface moment L80. Definitions differ.",
+            "zh": "[[tong2022]] (140 km)：其长度边界与本模型矩分位长度的对应关系已确认定义不同。"
+          },
+          {
+            "en": "[[zhang2022]] (170 km): Ruptured segment extent is given but an L80-equivalent definition is not established. Common definition remains to be checked.",
+            "zh": "[[zhang2022]] (170 km)：其长度边界与本模型矩分位长度的对应关系仍待核对。"
+          },
+          {
+            "en": "[[chen2022]] (170 km): Rupture length is given but its threshold relative to L80 is not established. Common definition remains to be checked.",
+            "zh": "[[chen2022]] (170 km)：其长度边界与本模型矩分位长度的对应关系仍待核对。"
+          },
+          {
+            "en": "[[xu2023]] (160 km): Bifurcating fault system length is reported; L80-equivalent threshold is not established. Common definition remains to be checked.",
+            "zh": "[[xu2023]] (160 km)：其长度边界与本模型矩分位长度的对应关系仍待核对。"
+          },
+          {
+            "en": "[[wang2021c]] (170 km): Model fault length, not reported as the central 80% of scalar moment. Definitions differ.",
+            "zh": "[[wang2021c]] (170 km)：其长度边界与本模型矩分位长度的对应关系已确认定义不同。"
+          }
+        ]
+      },
+      {
+        "summary": {
+          "en": "Duration definitions",
+          "zh": "持续时间定义"
+        },
+        "paragraphs": [
+          {
+            "en": "This FF model: Tmain 49.6 s; t95 45 s. These are separate measures.",
+            "zh": "本 FF 模型：Tmain 49.6 秒；t95 45 秒。二者是不同指标。"
+          },
+          {
+            "en": "[[zhang2022]]: 38 s.",
+            "zh": "[[zhang2022]]：38 秒。"
+          },
+          {
+            "en": "[[chen2022]]: 36 s.",
+            "zh": "[[chen2022]]：36 秒。"
+          },
+          {
+            "en": "[[zhang2022]] (38 s): Source-time-function duration is reported; end criterion and origin need verification against FF Tmain and t95. Common definition remains to be checked.",
+            "zh": "[[zhang2022]] (38 s)：其时间起点和结束判据与本模型时间指标的对应关系仍待核对。"
+          },
+          {
+            "en": "[[chen2022]] (36 s): Total source duration is reported; end criterion and origin need verification against FF Tmain and t95. Common definition remains to be checked.",
+            "zh": "[[chen2022]] (36 s)：其时间起点和结束判据与本模型时间指标的对应关系仍待核对。"
+          }
+        ]
+      },
+      {
+        "summary": {
+          "en": "Historical automated comparison figure",
+          "zh": "历史自动比较图"
+        },
+        "figures": [
+          {
+            "src": "b2-values-20261207.png",
+            "primary": false,
+            "alt": {
+              "en": "Historical automatic comparison with superseded classifications",
+              "zh": "历史自动比较，旧分类已过时"
+            },
+            "caption": {
+              "en": "Historical automatically scored comparison; classifications predate the definition review.",
+              "zh": "历史自动评分图；分类产生于物理量定义核对之前。"
+            },
+            "aux": true
+          }
+        ]
+      },
+      {
+        "summary": {
+          "en": "Study descriptions without aggregate labels",
+          "zh": "未汇总判色的研究描述"
+        },
+        "paragraphs": [
+          {
+            "en": "[[liu2024b]] — InSAR and optical slip model, eight segments; Mw 7.35; about 6 m at about 7 km depth; 158 km surface rupture; bilateral direction is cited Full text, checked package.",
+            "zh": "[[liu2024b]] — InSAR 与光学滑动模型，八段断层；Mw 7.35；约 7 km 深处约 6 m；地表破裂 158 km；双侧方向为引用 全文，已核验提取包。"
+          },
+          {
+            "en": "[[tong2022]] — Sentinel-1 InSAR slip model; Mw 7.4; about 8 m at 4 km depth; about 140 km long; dip fixed at 80° after trials Full text.",
+            "zh": "[[tong2022]] — Sentinel-1 InSAR 滑动模型；Mw 7.4；4 km 深处约 8 m；长约 140 km；倾角经试算后固定为 80° 全文。"
+          },
+          {
+            "en": "[[chen2021b]] — InSAR slip model; Mw 7.41; about 5.0 m at about 8 km depth Full text.",
+            "zh": "[[chen2021b]] — InSAR 滑动模型；Mw 7.41；约 8 km 深处约 5.0 m 全文。"
+          },
+          {
+            "en": "[[zhang2022]] — Multi-array back-projection and joint inversion; Bilateral, 170 km, 38 s; interpreted as supershear, no speed in the abstract Abstract only.",
+            "zh": "[[zhang2022]] — 多台阵反投影与联合反演；双侧，170 km，38 秒；解释为超剪切，摘要未给速度 仅摘要。"
+          },
+          {
+            "en": "[[chen2022]] — SAR, high-rate GNSS and teleseismic waves; Bilateral pulse at 2.6–2.8 km/s; 170 km; 36 s; up to 4.2 m Abstract only.",
+            "zh": "[[chen2022]] — SAR、高频 GNSS 与远震波形；双侧脉冲 2.6–2.8 km/s；170 km；36 秒；最大 4.2 m 仅摘要。"
+          },
+          {
+            "en": "[[xu2023]] — Back-projection and joint finite-fault inversion; Bilateral, 160 km; about 2.7 and 3 km/s; peak slip 5.7 m Abstract only.",
+            "zh": "[[xu2023]] — 反投影与有限断层联合反演；双侧，160 km；约 2.7 与 3 km/s；最大滑动 5.7 m 仅摘要。"
+          },
+          {
+            "en": "[[wang2021c]] — GPS slip model; Mw 7.4; about 170 km; about 3.6 m near the surface Abstract only.",
+            "zh": "[[wang2021c]] — GPS 滑动模型；Mw 7.4；约 170 km；近地表约 3.6 m 仅摘要。"
+          }
+        ]
+      },
+      {
+        "summary": {
+          "en": "Historical automated conclusion",
+          "zh": "历史自动结论"
+        },
+        "paragraphs": [
+          {
+            "en": "Superseded automated assessment retained for provenance.",
+            "zh": "保留已被本次定义核对取代的自动结论供追溯。"
+          },
+          {
+            "en": "The published fault is our NP1, but our fit prefers NP2: the far-field preference is probably wrong here. Of 7 quantities, 2 agree (M<sub>w</sub>, peak slip), 4 partly agree (fault plane, centroid or main-slip depth, along-strike extent, duration), 0 differ and 1 cannot be compared. 12 published studies are listed. Published values are not inputs (D-04).",
+            "zh": "发表的断层面是本分析的 NP1，而拟合偏好 NP2：此处远场偏好很可能是错的。7 个物理量中 2 个一致（M<sub>w</sub>、最大滑动），4 个部分一致（断层面、质心或主滑动深度、沿走向范围、持续时间），0 个不一致，1 个不可比。列出 12 项发表研究。发表数值不是输入（D-04）。"
+          }
+        ]
+      }
+    ]
+  },
+  "science_source_updates": {},
+  "science_sources_append": []
+}

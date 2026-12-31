@@ -1,0 +1,161 @@
+window.SCIENTIFIC_EXPLORATION = {
+  "cutoff": "2022-11-11 10:48:46.710 UTC",
+  "intro": {
+    "en": "Each question starts from pre-event context. Tests are proposals unless stated.",
+    "zh": "每个问题从震前背景出发。除注明外，检验均为拟议。"
+  },
+  "reviewNote": {
+    "en": "Research questions · not scored",
+    "zh": "科学问题 · 未评分"
+  },
+  "criteria": [],
+  "sources": [
+    {
+      "id": "christensen1988",
+      "phase": "pre",
+      "title": "Seismic coupling and outer rise earthquakes",
+      "authors": "D. H. Christensen and L. J. Ruff",
+      "journal": "Journal of Geophysical Research: Solid Earth, 93, 13421–13444",
+      "date": "1988-11-10",
+      "url": "https://doi.org/10.1029/jb093ib11p13421",
+      "summary": {
+        "en": "Abstract read. Over 200 outer-rise earthquakes: compressional events occur only in strongly coupled zones, where they can precede large interplate earthquakes; examples include Tonga and Kermadec.",
+        "zh": "已读摘要。200 多次外缘隆起地震：挤压型只出现在强耦合区，并可能先于大型板间地震；例子包括汤加与克马德克。"
+      }
+    },
+    {
+      "id": "harada2013",
+      "phase": "pre",
+      "title": "A deep outer-rise reverse-fault earthquake immediately triggered a shallow normal-fault earthquake: The 7 December 2012 off-Sanriku earthquake (Mw 7.3)",
+      "authors": "T. Harada, S. Murotani and K. Satake",
+      "journal": "Geophysical Research Letters, 40, 4214–4219",
+      "date": "2013-08-22",
+      "url": "https://doi.org/10.1002/grl.50808",
+      "summary": {
+        "en": "Abstract read. The 2012 off-Sanriku earthquake: a reverse source at 56 km depth, then a normal source at 6 km about 20 s later.",
+        "zh": "已读摘要。2012 年三陆外海地震：56 km 深逆断震源之后约 20 秒，6 km 深处发生正断破裂。"
+      }
+    },
+    {
+      "id": "prt2024",
+      "phase": "post",
+      "title": "Investigation of the Mw 7.3 earthquake in Tonga Islands, Pacific Ocean, 11 November 2022",
+      "authors": "A. Pırtı, M. A. Yücel and R. Gürsel Hoşbaş",
+      "journal": "Baltica, 59–65",
+      "date": "2024",
+      "url": "https://doi.org/10.5200/baltica.2024.1.6",
+      "summary": {
+        "en": "Abstract read. Reverse faulting in the outer rise about 75 km east of the Tonga Trench; a model of about 50 × 35 km assumes a west-dipping plane.",
+        "zh": "已读摘要。汤加海沟以东约 75 km 外缘隆起的逆断；约 50 × 35 km 的模型假定断面西倾。"
+      }
+    },
+    {
+      "id": "usgs_us7000ip0l",
+      "phase": "post",
+      "title": "M 7.3 – 205 km ESE of Neiafu, Tonga: moment tensor and finite-fault products",
+      "authors": "U.S. Geological Survey",
+      "journal": "ComCat event products (read 2026-12-22)",
+      "date": "2022-11-11",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000ip0l",
+      "summary": {
+        "en": "Product data read: Mww 7.3, 45.5 km; finite fault peak slip 1.56 m. Comparison only.",
+        "zh": "已读产品数据：Mww 7.3, 45.5 km；有限断层最大滑动 1.56 m。仅作对照。"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "deep-compression",
+      "category": {
+        "en": "Outer-rise earthquakes",
+        "zh": "外缘隆起地震"
+      },
+      "title": {
+        "en": "Was this deep outer-rise thrust caused by plate bending or by a locked plate interface?",
+        "zh": "这次外缘隆起深部逆断由板块弯曲引起，还是由闭锁的板块界面引起？"
+      },
+      "background": {
+        "en": "Compressional outer-rise events have been tied to strong interplate coupling [[christensen1988]]. In the 2012 off-Sanriku case, deep reverse and shallow normal faulting occurred together [[harada2013]], as expected when a plate bends.",
+        "zh": "挤压型外缘隆起事件被认为与板间强耦合有关 [[christensen1988]]。2012 年三陆外海事件中，深部逆断与浅部正断同时出现 [[harada2013]]，符合板块弯曲的预期。"
+      },
+      "finding": {
+        "en": "The mechanism is reverse and the centroid is deep: 40–43 km in the finite fault and 50 km in the W-phase solution. That is compatible with either cause. The fault plane is not resolved.",
+        "zh": "机制为逆断，矩心较深：有限断层为 40–43 km，W-phase 为 50 km。两种成因都相容。断层面未分辨。"
+      },
+      "approach": {
+        "en": "Fix the depth with surface reflections at many stations, and collect mechanisms of smaller outer-rise earthquakes nearby, sorted by depth.",
+        "zh": "用多台站的地表反射震相确定深度，并按深度整理附近较小外缘隆起地震的机制。"
+      },
+      "hypotheses": {
+        "en": "H1 (bending): compression lies below a neutral depth and extension above it. H2 (coupling): compression reaches shallow depths too. H3: an old fault slipped under local stress.",
+        "zh": "H1（弯曲）：中性深度以下为挤压，以上为拉张。H2（耦合）：挤压也延伸到浅部。H3：旧断层在局部应力下滑动。"
+      },
+      "test": {
+        "en": "H1 predicts normal mechanisms above and reverse ones below one depth; H2 reverse mechanisms at all depths, becoming more frequent with time; H3 no depth pattern. Not yet run.",
+        "zh": "H1 预测某一深度以上为正断、以下为逆断；H2 预测各深度均为逆断，且随时间增多；H3 预测无深度规律。尚未进行。"
+      },
+      "preSources": [
+        "christensen1988",
+        "harada2013"
+      ],
+      "postSources": [
+        "prt2024",
+        "usgs_us7000ip0l"
+      ],
+      "researchHighlights": [
+        {
+          "sourceId": "prt2024",
+          "finding": {
+            "en": "Describes reverse faulting in the outer rise of the Pacific plate; the model size assumes a west-dipping plane.",
+            "zh": "描述太平洋板块外缘隆起的逆断；模型尺寸以断面西倾为前提。"
+          },
+          "learning": {
+            "en": "The dip direction is an assumption there and unresolved here, so the published size cannot confirm our plane.",
+            "zh": "倾向在该文中是假定，在我们这里也未分辨，因此发表的尺寸不能证实我们的节面。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "late-subevent",
+      "category": {
+        "en": "Triggered second source",
+        "zh": "触发的第二震源"
+      },
+      "title": {
+        "en": "Did a shallow normal-faulting source follow the deep thrust, as off Sanriku in 2012?",
+        "zh": "深部逆断之后是否像 2012 年三陆外海那样发生了浅部正断破裂？"
+      },
+      "background": {
+        "en": "The 2012 pair was separated by about 20 s and had similar magnitudes, Mw 7.1 and 7.2 [[harada2013]].",
+        "zh": "2012 年的两个震源相隔约 20 秒，震级相近，为 Mw 7.1 与 7.2 [[harada2013]]。"
+      },
+      "finding": {
+        "en": "Probably not at a similar size. The main pulse ends at about 18 s, and the small later moment, up to 50 s, is not required: a model that stops at 18 s fits as well. The non-double-couple part is only 3.5 %. A small second source was not tested.",
+        "zh": "可能没有规模相近的第二震源。主脉冲约在 18 秒结束，直至 50 秒的少量晚期矩并非必需：在 18 秒停止的模型拟合同样好。非双力偶成分仅 3.5%。较小的第二震源未检验。"
+      },
+      "approach": {
+        "en": "Fit two point sources with free depth, delay and mechanism, and compare with one source over resampled stations.",
+        "zh": "用深度、时差与机制均自由的两个点源拟合，并在重采样台站下与单源比较。"
+      },
+      "hypotheses": {
+        "en": "H1: a shallow normal source followed. H2: a single deep source. H3: the late signal is water reverberation and surface reflections.",
+        "zh": "H1：随后有浅部正断震源。H2：单一深部震源。H3：晚期信号为水层混响与地表反射。"
+      },
+      "test": {
+        "en": "H1 predicts a stable, shallow, normal second source; H2 no gain; H3 a second source whose delay changes with distance. Not yet run.",
+        "zh": "H1 预测稳定的浅部正断第二震源；H2 预测无改善；H3 预测第二震源的时差随震中距变化。尚未进行。"
+      },
+      "preSources": [
+        "harada2013"
+      ],
+      "postSources": [
+        "usgs_us7000ip0l"
+      ]
+    }
+  ],
+  "methodNote": {
+    "en": "Published results are external comparisons, not inputs to A.",
+    "zh": "发表结果是外部对照，不是 A 的输入。"
+  }
+};

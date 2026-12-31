@@ -1,0 +1,214 @@
+{
+ "schema": "b2_values.v1",
+ "event_id": "us7000n7n8",
+ "generated": "2026-12-30",
+ "no_new_inversion": true,
+ "rules": "agree: gap between the ranges <= 0.1 Mw, 20 % (slip, extent, duration), 10 km, 20 deg between fault planes; partial: <= twice that; differ: beyond",
+ "source_files": [
+  "b1-final-20261230.json",
+  "fm-selected.json",
+  "lit.json (blit.v1)"
+ ],
+ "rows": [
+  {
+   "key": "Mw",
+   "min_span": 0.3,
+   "quantity": "Mw",
+   "unit": "",
+   "ours": {
+    "value": 7.02,
+    "lo": 7.016,
+    "hi": 7.02,
+    "source": "FM; bar incl. FF"
+   },
+   "published": [
+    {
+     "cite": "konvisar2025",
+     "value": 6.9,
+     "lo": 6.9,
+     "hi": 6.9,
+     "product": false,
+     "gap": 0.116,
+     "compare": "partial",
+     "label": "Konvisar 2025"
+    },
+    {
+     "cite": "chebrov2025",
+     "value": 7.0,
+     "lo": 7.0,
+     "hi": 7.0,
+     "product": false,
+     "gap": 0.016,
+     "compare": "agree",
+     "label": "Chebrov 2025"
+    },
+    {
+     "cite": "usgs",
+     "kind": "Mww",
+     "value": 7.02,
+     "lo": 7.02,
+     "hi": 7.02,
+     "product": true,
+     "gap": 0.0,
+     "compare": "agree",
+     "label": "USGS product"
+    }
+   ],
+   "compare": "partial",
+   "fm_depth_floor": null
+  },
+  {
+   "key": "plane",
+   "min_span": null,
+   "quantity": "Fault plane (strike/dip)",
+   "unit": "",
+   "ours": {
+    "value": null
+   },
+   "published": [
+    {
+     "cite": "konvisar2025",
+     "strike": 211,
+     "dip": 30,
+     "product": false,
+     "misfit_deg": 5,
+     "matches": "NP2",
+     "angles_deg": [
+      87,
+      5
+     ],
+     "compare": "partial",
+     "label": "Konvisar 2025"
+    },
+    {
+     "cite": "vinogradov2025",
+     "strike": 228,
+     "dip": 19,
+     "product": false,
+     "misfit_deg": 18,
+     "matches": "NP2",
+     "angles_deg": [
+      76,
+      18
+     ],
+     "compare": "partial",
+     "label": "Vinogradov 2025"
+    },
+    {
+     "cite": "usgs",
+     "kind": "Mww",
+     "nps": [
+      [
+       41.75,
+       65.13,
+       93.8
+      ],
+      [
+       212.76,
+       25.14,
+       81.86
+      ]
+     ],
+     "product": true,
+     "misfit_deg": 9,
+     "compare": "agree",
+     "label": "USGS product"
+    }
+   ],
+   "compare": "partial",
+   "fm_depth_floor": null
+  },
+  {
+   "key": "depth",
+   "min_span": null,
+   "quantity": "Moment-centroid or main-slip depth",
+   "unit": "km",
+   "ours": {
+    "value": 33.7,
+    "lo": 32.1,
+    "hi": 46.0,
+    "source": "B1 final FF; bar incl. FM"
+   },
+   "published": [
+    {
+     "cite": "usgs",
+     "kind": "Mww",
+     "value": 60.5,
+     "lo": 60.5,
+     "hi": 60.5,
+     "product": true,
+     "compare": "partial",
+     "by_model": {
+      "FF": "differ",
+      "FM": "partial"
+     },
+     "label": "USGS product"
+    }
+   ],
+   "compare": "partial",
+   "fm_depth_floor": false
+  },
+  {
+   "key": "peak_slip",
+   "min_span": null,
+   "quantity": "Peak slip",
+   "unit": "m",
+   "ours": {
+    "value": 1.36,
+    "lo": 1.18,
+    "hi": 1.81,
+    "source": "B1 final; bar = test range"
+   },
+   "published": [
+    {
+     "cite": "konvisar2025",
+     "value": 0.88,
+     "lo": 0.88,
+     "hi": 0.88,
+     "product": false,
+     "gap": 0.3,
+     "compare": "partial",
+     "label": "Konvisar 2025"
+    },
+    {
+     "cite": "usgs",
+     "value": 1.36,
+     "lo": 1.36,
+     "hi": 1.36,
+     "product": true,
+     "gap": 0.0,
+     "compare": "agree",
+     "label": "USGS product"
+    }
+   ],
+   "compare": "partial",
+   "fm_depth_floor": null
+  },
+  {
+   "key": "length",
+   "min_span": null,
+   "quantity": "Along-strike extent (ours: L80)",
+   "unit": "km",
+   "ours": {
+    "value": 25,
+    "lo": 20,
+    "hi": 25,
+    "source": "B1 final, L80"
+   },
+   "published": [
+    {
+     "cite": "konvisar2025",
+     "value": 30,
+     "lo": 30,
+     "hi": 30,
+     "product": false,
+     "gap": 5,
+     "compare": "agree",
+     "label": "Konvisar 2025"
+    }
+   ],
+   "compare": "agree",
+   "fm_depth_floor": null
+  }
+ ]
+}

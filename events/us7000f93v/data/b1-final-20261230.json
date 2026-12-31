@@ -1,0 +1,369 @@
+{
+ "schema": "m7_b1_final.v1",
+ "event": "81_us7000f93v",
+ "generated": "2026-12-30",
+ "no_new_inversion": true,
+ "final": {
+  "name": "A",
+  "reason": "no candidate passed the rule",
+  "T_main_s": 35.4,
+  "t95_s": 31.3,
+  "peak_slip_m": 0.67,
+  "Mw": 6.922,
+  "L80_km": 43,
+  "centroid_depth_km": 24.6,
+  "strike": 122,
+  "dip": 60,
+  "rake": 105,
+  "objective": 0.194389686,
+  "avg_misfit": 0.1766161860679746
+ },
+ "seeds": [
+  "ctrl",
+  "s13",
+  "s29"
+ ],
+ "runs": {
+  "ctrl": {
+   "T_main_s": 35.4,
+   "t95_s": 31.3,
+   "peak_slip_m": 0.67,
+   "Mw": 6.922,
+   "L80_km": 43,
+   "centroid_depth_km": 24.6,
+   "strike": 122,
+   "dip": 60,
+   "rake": 105,
+   "objective": 0.194389686,
+   "avg_misfit": 0.1766161860679746
+  },
+  "s13": {
+   "T_main_s": 34.4,
+   "t95_s": 30.2,
+   "peak_slip_m": 0.72,
+   "Mw": 6.923,
+   "L80_km": 51,
+   "centroid_depth_km": 23.5,
+   "strike": 122,
+   "dip": 60,
+   "rake": 105,
+   "objective": 0.195383415,
+   "avg_misfit": 0.17674896923074546
+  },
+  "s29": {
+   "T_main_s": 35.3,
+   "t95_s": 31.1,
+   "peak_slip_m": 0.62,
+   "Mw": 6.922,
+   "L80_km": 47,
+   "centroid_depth_km": 24.8,
+   "strike": 122,
+   "dip": 60,
+   "rake": 104,
+   "objective": 0.194728613,
+   "avg_misfit": 0.176302594822404
+  }
+ },
+ "duration_s": {
+  "value": 35.4,
+  "lo": 30.2,
+  "hi": 35.4
+ },
+ "bp": {
+  "frames": 112,
+  "usable": 0,
+  "near_slip": null
+ },
+ "caps": {
+  "1.5": {
+   "gain": 0.51,
+   "peak": 0.99,
+   "t95": 37.6,
+   "passes": false
+  },
+  "2.0": {
+   "gain": 0.27,
+   "peak": 0.84,
+   "t95": 33.2,
+   "passes": false
+  },
+  "2.5": {
+   "gain": 0.09,
+   "peak": 0.75,
+   "t95": 32.3,
+   "passes": false
+  },
+  "3.125": {
+   "gain": 0.0,
+   "peak": 0.67
+  },
+  "4.0": {
+   "gain": -1.24,
+   "peak": 0.62,
+   "t95": 30.7,
+   "passes": false
+  },
+  "5.0": {
+   "gain": -1.66,
+   "peak": 0.57,
+   "t95": 31.8,
+   "passes": false
+  }
+ },
+ "stage1": {
+  "seed_noise_pct": 0.51,
+  "plane": {
+   "resolved": false,
+   "a_plane": "NP1",
+   "other_plane": "NP2",
+   "mean_gap_pct": 1.85,
+   "noise_both_planes_pct": 1.0,
+   "a_r1_pct": 2.32,
+   "resolved_at_median_noise": false,
+   "text": "three seeds per plane: NP2 mean objective +1.85 % against NP1; larger seed noise 1.00 %: not resolved"
+  },
+  "peak_slip_range_m": [
+   0.43,
+   1.05
+  ],
+  "vmax_status": "upper_bound_only",
+  "vmax_text": "caps >= 4 km/s are worse by more than the noise 0.51 %; flat below",
+  "candidates": {
+   "V2": {
+    "mean_gain_pct": 0.27,
+    "margin_noise_units": 0.52,
+    "margin_pooled": 0.13,
+    "data_misfit_change_pct": 0.14,
+    "n_seeds": 3,
+    "objectives": [
+     0.19427833,
+     0.196240142,
+     0.192425191
+    ],
+    "edge_pct": 11.5,
+    "t95_s": 33.2,
+    "peak_slip_m": 0.84,
+    "passes": false,
+    "reasons": [
+     "gain 0.27 % <= noise 0.51 %",
+     "data misfit +0.14 %"
+    ],
+    "best_seed_run": "V2_s29"
+   },
+   "V2.5": {
+    "mean_gain_pct": 0.09,
+    "margin_noise_units": 0.18,
+    "margin_pooled": 0.05,
+    "data_misfit_change_pct": -0.03,
+    "n_seeds": 3,
+    "objectives": [
+     0.196583182,
+     0.193055719,
+     0.194319099
+    ],
+    "edge_pct": 12.4,
+    "t95_s": 32.3,
+    "peak_slip_m": 0.75,
+    "passes": false,
+    "reasons": [
+     "gain 0.09 % <= noise 0.51 %"
+    ],
+    "best_seed_run": "V2.5_s13"
+   },
+   "V4": {
+    "mean_gain_pct": -1.24,
+    "margin_noise_units": -2.43,
+    "margin_pooled": -0.61,
+    "data_misfit_change_pct": -0.01,
+    "n_seeds": 3,
+    "objectives": [
+     0.197381288,
+     0.199469984,
+     0.194908664
+    ],
+    "edge_pct": 13.7,
+    "t95_s": 30.7,
+    "peak_slip_m": 0.62,
+    "passes": false,
+    "reasons": [
+     "gain -1.24 % <= noise 0.51 %",
+     "edge share 13 -> 14 %"
+    ],
+    "best_seed_run": "V4_s29"
+   },
+   "V5": {
+    "mean_gain_pct": -1.66,
+    "margin_noise_units": -3.24,
+    "margin_pooled": -0.82,
+    "data_misfit_change_pct": -0.12,
+    "n_seeds": 3,
+    "objectives": [
+     0.197312847,
+     0.199491739,
+     0.197384655
+    ],
+    "edge_pct": 14.0,
+    "t95_s": 31.8,
+    "peak_slip_m": 0.57,
+    "passes": false,
+    "reasons": [
+     "gain -1.66 % <= noise 0.51 %",
+     "edge share 13 -> 14 %"
+    ],
+    "best_seed_run": "V5"
+   },
+   "edge1": {
+    "mean_gain_pct": -0.05,
+    "margin_noise_units": -0.1,
+    "margin_pooled": -0.02,
+    "data_misfit_change_pct": -0.55,
+    "n_seeds": 3,
+    "objectives": [
+     0.192276046,
+     0.196167946,
+     0.196345672
+    ],
+    "edge_pct": 5.9,
+    "t95_s": 39.5,
+    "peak_slip_m": 0.46,
+    "passes": false,
+    "reasons": [
+     "gain -0.05 % <= noise 0.51 %",
+     "t95 31 -> 39 s (tail)"
+    ],
+    "best_seed_run": "edge1"
+   },
+   "V1.5": {
+    "mean_gain_pct": 0.51,
+    "margin_noise_units": 1.01,
+    "margin_pooled": 0.25,
+    "data_misfit_change_pct": 0.08,
+    "n_seeds": 3,
+    "objectives": [
+     0.194986492,
+     0.194533661,
+     0.191972196
+    ],
+    "edge_pct": 12.9,
+    "t95_s": 37.6,
+    "peak_slip_m": 0.99,
+    "passes": false,
+    "reasons": [
+     "data misfit +0.08 %",
+     "t95 31 -> 38 s (tail)"
+    ],
+    "best_seed_run": "V1.5_s29"
+   }
+  },
+  "time_caps": {
+   "T16": {
+    "t_latest_s": 15.7,
+    "data_misfit_change_pct": 4.15,
+    "t95_s": 20.3,
+    "allowed": false
+   },
+   "T23": {
+    "t_latest_s": 23.5,
+    "data_misfit_change_pct": 0.53,
+    "t95_s": 27.5,
+    "allowed": true
+   }
+  },
+  "review": null,
+  "fm": {
+   "source": "mechanism.json",
+   "profile": "v05",
+   "eps_signed": 0.1163,
+   "non_dc_pct": 23.3,
+   "iso_over_m0": -0.0,
+   "fm_class": [
+    3,
+    [
+     "shallow indeterminate"
+    ]
+   ],
+   "stability_deg": 35.33,
+   "depth_km": 12.0,
+   "centroid": {
+    "time_s": 22.5,
+    "north_km": 25.0,
+    "east_km": 25.0,
+    "depth_km": 12.0,
+    "duration_s": 60.0
+   },
+   "reading": "within 1 sigma of the artefact range (17.2-40.8 %)"
+  },
+  "bp": {
+   "arrays": {
+    "AK": {
+     "stations": 145,
+     "psf": "unresolved",
+     "half_power_km2": 2957,
+     "sidelobe": 0.234,
+     "cutoff_s": 1.26,
+     "frames_before_pP": 0,
+     "bp_end20_s": null
+    },
+    "EU": {
+     "stations": 187,
+     "psf": "unresolved",
+     "half_power_km2": 2957,
+     "sidelobe": 0.297,
+     "cutoff_s": 1.58,
+     "frames_before_pP": 0,
+     "bp_end20_s": null
+    }
+   },
+   "psf_pass": [],
+   "PxpP": {},
+   "min25_sandbox": {},
+   "status": "no PSF pass (AK, EU)"
+  },
+  "contamination": {
+   "events_M65_in_windows": [],
+   "flag": false,
+   "minor": false,
+   "text": "no other M >= 6.5 in the windows",
+   "other": []
+  },
+  "confidence": "III",
+  "for_researcher": [],
+  "lesson_refs": [
+   {
+    "cite": "melgar2022",
+    "page": 9,
+    "lesson": "Treat the multi-time-window maximum rupture speed as an upper bound: sweep Vmax and report the misfit curve (and Vs at slip depth) instead of quoting one Vr as measured.",
+    "applies_to": "FF",
+    "outcome": "tested: caps >= 4 km/s are worse by more than the noise 0.51 %; flat below"
+   },
+   {
+    "cite": "melgar2022",
+    "page": 7,
+    "lesson": "Jackknife the FF data (remove 20% of stations, repeat, map std and CV of slip) to separate required asperities from poorly resolved slip.",
+    "applies_to": "FF",
+    "outcome": "not run in stage 1"
+   },
+   {
+    "cite": "melgar2022",
+    "page": 6,
+    "lesson": "USGS hypocenters in Mexico are biased (~20 km SW of SSN here); an FF/BP nucleation point should be checked against the regional network hypocenter when one exists.",
+    "applies_to": "FF",
+    "outcome": "not run in stage 1"
+   },
+   {
+    "cite": "iglesias2022",
+    "page": null,
+    "lesson": "Test NE and down-dip rupture with BP and with the FF centroid shift; little slip (<0.5 m) is expected at the hypocentre.",
+    "applies_to": "BP",
+    "outcome": "BP status: no PSF pass (AK, EU); no direction or speed is claimed"
+   },
+   {
+    "cite": "martinez2023",
+    "page": 8,
+    "lesson": "The author ran 300 inversions with plane (5 deg), depth (2 km) and speed (0.2 km/s) perturbed; a short version on our FF would show which slip features are stable.",
+    "applies_to": "FF",
+    "outcome": "not run in stage 1"
+   }
+  ]
+ }
+}

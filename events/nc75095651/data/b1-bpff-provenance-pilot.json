@@ -1,0 +1,105 @@
+{
+  "event": "95_nc75095651",
+  "status": "local_diagnostic_scientific_review_pending",
+  "started_utc": "2026-12-31T02:17:06.788272+00:00",
+  "finished_utc": "2026-12-31T02:17:08.052645+00:00",
+  "selected_FF": "A",
+  "FF_plane": "NP1",
+  "FF_Tmain_s": 44.9,
+  "FF_t95_s": 41.9,
+  "FF_model_sha256": "8871926d4210c2a3d0130e13444ab6173f839f850969af5810b2f28f3a21820a",
+  "FF_geometry_sha256": {
+    "point_sources.txt": "aacb99716caf12fa6d19db747691ab7dbed5d98f61d0f07138033175b14912b6",
+    "segments_data.json": "b12a6a163985b79da558e121836a31fa12e3390f23ff4fa60f56e0fad7b2e05f"
+  },
+  "reference_display_end_s": 60,
+  "display_is_not_physical_rupture_stop": true,
+  "BP_FF_clock_independently_calibrated": false,
+  "strike_azimuth_deg": 282.991974,
+  "epicentre": [
+    -125.021666666667,
+    40.374
+  ],
+  "arrays": {
+    "EU": {
+      "psf": "borderline",
+      "pP_cutoff_s": 0.22,
+      "stations": 377,
+      "noise_max": 2.848842898914153,
+      "W40_threshold": 5.697685797828306,
+      "counts": {
+        "W40_all": 326,
+        "W40_display": 135,
+        "W40_secondary_display": 79,
+        "post_pP_display": 307,
+        "frames_checked": 481,
+        "W40_frames": 139,
+        "weak_1x_to_2x_all": 773,
+        "weak_1x_to_2x_display": 172,
+        "weak_1x_to_2x_secondary_display": 172
+      },
+      "max_peak_energy_relative_error": 0.0,
+      "max_statistic_relative_error": 0.0,
+      "source_sha256": {
+        "power_map_npz": "ed8b898800d2a361a7ec32ff457f6975e3c29ab6b9429a85df46faec1a97a8a2",
+        "gauge_npz": "361e0dfe1dc13f5790833e14d9dd2ff80e369306a3d75529f259aaa25b746db9",
+        "noise_csv": "7345543f3f664395ecbf4e090358d069d1152c60c1de92a618a2b702b22f7423",
+        "event_peaks_csv": "2df1216306c2115f75b85f979bce02724d6ab22fe3d58342081f1392b7f903bb",
+        "pairs_csv": "10c2f6ac28fef11237906ad2462ff368992a8f57fb0c95c378d17e7af6942780",
+        "station_npz": "78342c439a5058a61bcbba441a66dfde86f10b69830cd9cec0796ed5ba14158f"
+      }
+    }
+  },
+  "main": {
+    "selected_frames": 56,
+    "map_region": [
+      -125.7092589083364,
+      -122.30823968665,
+      39.56118651238637,
+      41.804989561280806
+    ],
+    "time_axis": [
+      0,
+      70
+    ],
+    "along_strike_limits": [
+      -250,
+      250
+    ]
+  },
+  "aux": {
+    "selected_local_peaks": 307,
+    "map_region": [
+      -130.22166666666698,
+      -119.821666666667,
+      35.174,
+      45.574000000000005
+    ],
+    "time_axis": [
+      -20,
+      90
+    ],
+    "along_strike_limits": [
+      -500,
+      500
+    ]
+  },
+  "data_sha256": {
+    "all_frame_records.csv": "3fc59ecb54deb778045fe4a89a2e03d87bfb7b9791b74b4f2d1e51434281ed4f",
+    "all_local_maxima.csv": "efab64861e7f2b5500c0f376be5e0db182f26e601333bb4b32016336855e53a6",
+    "station_locations.csv": "1093b9888a229ef8c5ead16c5b4efed1a5e56ca921173f450d19ec5683e80a49"
+  },
+  "figure_sha256": {
+    "bp_ff_main.png": "86263cd6bdc7369122df833de8ba826eae35e0ee0e93172809f2507656f4baa7",
+    "bp_local_maxima.png": "44a723b2bc952675fecd3ae48aabc515e365ec2fbe16fa2df261c8db0c49bae1"
+  },
+  "method": "W40 >=2× maximum same-operator pre-P noise; 1–2× retained as weak. All >=1× 3x3 native-grid local maxima exported for all frames, contiguous plateaus once, no distance suppression or PSF/pP exclusion. Primary is global grid max, others local competitors, not independent ruptures. Reference centre selects displayed frames; node gauge defines source-window time. Native 0.1-degree sampling is not physical resolution.",
+  "independent_verification_sha256": "8554d61d4759b5801932ec393af14a0c7f8b57d21a7c770e4bf88a82cdacb0ec",
+  "published_assets_sha256": {
+    "b1-bpff-continuous-pilot.png": "86263cd6bdc7369122df833de8ba826eae35e0ee0e93172809f2507656f4baa7",
+    "b1-bpff-local-maxima-pilot.png": "44a723b2bc952675fecd3ae48aabc515e365ec2fbe16fa2df261c8db0c49bae1",
+    "b1-bpff-frames-pilot.csv": "3fc59ecb54deb778045fe4a89a2e03d87bfb7b9791b74b4f2d1e51434281ed4f",
+    "b1-bpff-all-peaks-pilot.csv": "efab64861e7f2b5500c0f376be5e0db182f26e601333bb4b32016336855e53a6",
+    "b1-bpff-stations-pilot.csv": "1093b9888a229ef8c5ead16c5b4efed1a5e56ca921173f450d19ec5683e80a49"
+  }
+}

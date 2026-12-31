@@ -1,0 +1,303 @@
+{
+ "schema": "m7_b1_final.v1",
+ "event": "51_us6000gc2a",
+ "generated": "2026-12-30",
+ "no_new_inversion": true,
+ "final": {
+  "name": "A",
+  "reason": "no candidate passed the rule",
+  "T_main_s": 44.8,
+  "t95_s": 41.0,
+  "peak_slip_m": 5.82,
+  "Mw": 7.441,
+  "L80_km": 90,
+  "centroid_depth_km": 16.5,
+  "strike": 17,
+  "dip": 89,
+  "rake": 42,
+  "objective": 0.198015645,
+  "avg_misfit": 0.18590924432808764
+ },
+ "seeds": [
+  "ctrl",
+  "s13",
+  "s29"
+ ],
+ "runs": {
+  "ctrl": {
+   "T_main_s": 44.8,
+   "t95_s": 41.0,
+   "peak_slip_m": 5.82,
+   "Mw": 7.441,
+   "L80_km": 90,
+   "centroid_depth_km": 16.5,
+   "strike": 17,
+   "dip": 89,
+   "rake": 42,
+   "objective": 0.198015645,
+   "avg_misfit": 0.18590924432808764
+  },
+  "s13": {
+   "T_main_s": 43.6,
+   "t95_s": 40.0,
+   "peak_slip_m": 5.28,
+   "Mw": 7.441,
+   "L80_km": 90,
+   "centroid_depth_km": 16.5,
+   "strike": 17,
+   "dip": 89,
+   "rake": 42,
+   "objective": 0.196569458,
+   "avg_misfit": 0.18602493466042416
+  },
+  "s29": {
+   "T_main_s": 45.3,
+   "t95_s": 41.4,
+   "peak_slip_m": 5.51,
+   "Mw": 7.44,
+   "L80_km": 86,
+   "centroid_depth_km": 16.0,
+   "strike": 17,
+   "dip": 89,
+   "rake": 42,
+   "objective": 0.196581364,
+   "avg_misfit": 0.18585183947874925
+  }
+ },
+ "duration_s": {
+  "value": 44.8,
+  "lo": 40.0,
+  "hi": 45.3
+ },
+ "bp": {
+  "frames": 0,
+  "usable": 0,
+  "near_slip": null
+ },
+ "caps": {
+  "2.0": {
+   "gain": -0.32,
+   "peak": 6.43,
+   "t95": 42.4,
+   "passes": false
+  },
+  "2.5": {
+   "gain": 0.35,
+   "peak": 5.63,
+   "t95": 41.3,
+   "passes": false
+  },
+  "3.125": {
+   "gain": 0.0,
+   "peak": 5.536666666666666
+  },
+  "4.0": {
+   "gain": -0.03,
+   "peak": 5.33,
+   "t95": 40.9,
+   "passes": false
+  },
+  "5.0": {
+   "gain": 0.32,
+   "peak": 4.76,
+   "t95": 40.5,
+   "passes": false
+  }
+ },
+ "stage1": {
+  "seed_noise_pct": 0.74,
+  "plane": {
+   "resolved": false,
+   "a_plane": "NP2",
+   "other_plane": "NP1",
+   "mean_gap_pct": 1.08,
+   "noise_both_planes_pct": 0.83,
+   "a_r1_pct": 0.22,
+   "resolved_at_median_noise": false,
+   "text": "three seeds per plane: NP1 mean objective +1.08 % against NP2; larger seed noise 0.83 %: not resolved"
+  },
+  "peak_slip_range_m": [
+   4.51,
+   6.62
+  ],
+  "vmax_status": "flat",
+  "vmax_text": "all caps within the noise 0.74 % of the best",
+  "candidates": {
+   "V2": {
+    "mean_gain_pct": -0.32,
+    "margin_noise_units": -0.44,
+    "margin_pooled": -0.16,
+    "data_misfit_change_pct": 0.68,
+    "n_seeds": 3,
+    "objectives": [
+     0.197270453,
+     0.198030427,
+     0.197784394
+    ],
+    "edge_pct": 6.6,
+    "t95_s": 42.4,
+    "peak_slip_m": 6.43,
+    "passes": false,
+    "reasons": [
+     "gain -0.32 % <= noise 0.74 %",
+     "data misfit +0.68 %"
+    ],
+    "best_seed_run": "V2"
+   },
+   "V2.5": {
+    "mean_gain_pct": 0.35,
+    "margin_noise_units": 0.48,
+    "margin_pooled": 0.17,
+    "data_misfit_change_pct": 0.37,
+    "n_seeds": 3,
+    "objectives": [
+     0.196313992,
+     0.196419775,
+     0.196362451
+    ],
+    "edge_pct": 9.1,
+    "t95_s": 41.3,
+    "peak_slip_m": 5.63,
+    "passes": false,
+    "reasons": [
+     "gain 0.35 % <= noise 0.74 %",
+     "data misfit +0.37 %"
+    ],
+    "best_seed_run": "V2.5"
+   },
+   "V4": {
+    "mean_gain_pct": -0.03,
+    "margin_noise_units": -0.04,
+    "margin_pooled": -0.01,
+    "data_misfit_change_pct": -0.37,
+    "n_seeds": 3,
+    "objectives": [
+     0.197177425,
+     0.197709814,
+     0.196454242
+    ],
+    "edge_pct": 8.3,
+    "t95_s": 40.9,
+    "peak_slip_m": 5.33,
+    "passes": false,
+    "reasons": [
+     "gain -0.03 % <= noise 0.74 %"
+    ],
+    "best_seed_run": "V4_s29"
+   },
+   "V5": {
+    "mean_gain_pct": 0.32,
+    "margin_noise_units": 0.43,
+    "margin_pooled": 0.16,
+    "data_misfit_change_pct": -0.65,
+    "n_seeds": 3,
+    "objectives": [
+     0.19609873,
+     0.19592011,
+     0.197258785
+    ],
+    "edge_pct": 10.2,
+    "t95_s": 40.5,
+    "peak_slip_m": 4.76,
+    "passes": false,
+    "reasons": [
+     "gain 0.32 % <= noise 0.74 %",
+     "edge share 10 -> 10 %"
+    ],
+    "best_seed_run": "V5_s13"
+   },
+   "edge1": {
+    "mean_gain_pct": -1.55,
+    "margin_noise_units": -2.11,
+    "margin_pooled": -0.77,
+    "data_misfit_change_pct": 0.32,
+    "n_seeds": 3,
+    "objectives": [
+     0.199781269,
+     0.201117933,
+     0.199444517
+    ],
+    "edge_pct": 5.8,
+    "t95_s": 41.3,
+    "peak_slip_m": 5.14,
+    "passes": false,
+    "reasons": [
+     "gain -1.55 % <= noise 0.74 %",
+     "data misfit +0.32 %"
+    ],
+    "best_seed_run": "edge1_s29"
+   }
+  },
+  "time_caps": {},
+  "review": null,
+  "fm": {
+   "source": "mechanism.json",
+   "profile": "v05",
+   "eps_signed": 0.0866,
+   "non_dc_pct": 17.3,
+   "iso_over_m0": 0.0,
+   "fm_class": [
+    1,
+    [
+     "no flags"
+    ]
+   ],
+   "stability_deg": 29.289,
+   "depth_km": 8.0,
+   "centroid": {
+    "time_s": 22.5,
+    "north_km": 12.5,
+    "east_km": -12.5,
+    "depth_km": 8.0,
+    "duration_s": 50.0
+   },
+   "reading": "within 1 sigma of the artefact range (17.2-40.8 %)"
+  },
+  "bp": {
+   "arrays": {},
+   "psf_pass": [],
+   "PxpP": {},
+   "min25_sandbox": {},
+   "status": "no BP: fewer than 30 stations at 40-90 deg"
+  },
+  "contamination": {
+   "events_M65_in_windows": [],
+   "flag": false,
+   "minor": false,
+   "text": "no other M >= 6.5 in the windows",
+   "other": []
+  },
+  "confidence": "III",
+  "for_researcher": [],
+  "lesson_refs": [
+   {
+    "cite": "maulida2025",
+    "page": 8,
+    "lesson": "A uniform empirical-scaling fault overpredicted near-field horizontal GNSS by ~2x; when comparing our FF static prediction with GNSS offsets, use the inverted slip distribution and report station misfits rather than a scaling-law fault.",
+    "applies_to": "FF",
+    "outcome": "not run in stage 1"
+   },
+   {
+    "cite": "maulida2025",
+    "page": 6,
+    "lesson": "The 78 deg dip (not vertical) of the strike-slip geometry was needed to produce vertical GNSS motion; an FF pipeline should test dip sensitivity (e.g. 78 vs 90 deg) for strike-slip events instead of fixing a vertical plane.",
+    "applies_to": "FF",
+    "outcome": "not run in stage 1"
+   },
+   {
+    "cite": "rohadi2022",
+    "page": null,
+    "lesson": "Test whether the FF moment rate needs three separate peaks (compare one-, two- and three-window fits).",
+    "applies_to": "FF",
+    "outcome": "not run in stage 1"
+   },
+   {
+    "cite": "supendi2022",
+    "page": null,
+    "lesson": "Aftershocks show three segments with different strikes: if the single plane leaves azimuth-dependent residuals, test a bent plane built from our aftershock catalogue.",
+    "applies_to": "FF",
+    "outcome": "not run in stage 1"
+   }
+  ]
+ }
+}

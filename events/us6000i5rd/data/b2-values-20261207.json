@@ -1,0 +1,181 @@
+{
+ "schema": "b2_values.v1",
+ "event_id": "us6000i5rd",
+ "generated": "2026-12-30",
+ "no_new_inversion": true,
+ "rules": "agree: gap between the ranges <= 0.1 Mw, 20 % (slip, extent, duration), 10 km, 20 deg between fault planes; partial: <= twice that; differ: beyond",
+ "source_files": [
+  "b1-final-20261230.json",
+  "fm-selected.json",
+  "lit.json (blit.v1)"
+ ],
+ "rows": [
+  {
+   "key": "Mw",
+   "min_span": 0.3,
+   "quantity": "Mw",
+   "unit": "",
+   "ours": {
+    "value": 6.998,
+    "lo": 6.996,
+    "hi": 6.998,
+    "source": "FM; bar incl. FF"
+   },
+   "published": [
+    {
+     "cite": "rimando2022",
+     "value": 7.1,
+     "lo": 7.1,
+     "hi": 7.1,
+     "product": false,
+     "gap": 0.102,
+     "compare": "partial",
+     "label": "Rimando 2022"
+    },
+    {
+     "cite": "usgs",
+     "kind": "Mww",
+     "value": 6.99,
+     "lo": 6.99,
+     "hi": 6.99,
+     "product": true,
+     "gap": 0.006,
+     "compare": "agree",
+     "label": "USGS product"
+    }
+   ],
+   "compare": "partial",
+   "fm_depth_floor": null
+  },
+  {
+   "key": "plane",
+   "min_span": null,
+   "quantity": "Fault plane (strike/dip)",
+   "unit": "",
+   "ours": {
+    "value": null
+   },
+   "published": [
+    {
+     "cite": "rimando2022",
+     "strike": null,
+     "dip": 30,
+     "product": false,
+     "compare": "na",
+     "label": "Rimando 2022"
+    },
+    {
+     "cite": "usgs",
+     "kind": "Mww",
+     "nps": [
+      [
+       359.55,
+       35.4,
+       39.91
+      ],
+      [
+       235.27,
+       68.18,
+       118.59
+      ]
+     ],
+     "product": true,
+     "misfit_deg": 14,
+     "compare": "agree",
+     "label": "USGS product"
+    }
+   ],
+   "compare": "agree",
+   "fm_depth_floor": null
+  },
+  {
+   "key": "depth",
+   "min_span": null,
+   "quantity": "Moment-centroid or main-slip depth",
+   "unit": "km",
+   "ours": {
+    "value": 33.2,
+    "lo": 30.0,
+    "hi": 33.8,
+    "source": "B1 final FF; bar incl. FM"
+   },
+   "published": [
+    {
+     "cite": "rimando2022",
+     "value": 14.5,
+     "lo": 13,
+     "hi": 16,
+     "product": false,
+     "compare": "partial",
+     "by_model": {
+      "FF": "partial",
+      "FM": "partial"
+     },
+     "label": "Rimando 2022"
+    },
+    {
+     "cite": "usgs",
+     "kind": "Mww",
+     "value": 23.5,
+     "lo": 23.5,
+     "hi": 23.5,
+     "product": true,
+     "compare": "agree",
+     "by_model": {
+      "FF": "agree",
+      "FM": "agree"
+     },
+     "label": "USGS product"
+    }
+   ],
+   "compare": "partial",
+   "fm_depth_floor": false
+  },
+  {
+   "key": "peak_slip",
+   "min_span": null,
+   "quantity": "Peak slip",
+   "unit": "m",
+   "ours": {
+    "value": 1.08,
+    "lo": 0.87,
+    "hi": 1.43,
+    "source": "B1 final; bar = test range"
+   },
+   "published": [
+    {
+     "cite": "rimando2022",
+     "value": 0.95,
+     "lo": 0.95,
+     "hi": 0.95,
+     "product": false,
+     "gap": 0.0,
+     "compare": "agree",
+     "label": "Rimando 2022"
+    },
+    {
+     "cite": "nai2026",
+     "value": 1.5,
+     "lo": 1.5,
+     "hi": 1.5,
+     "product": false,
+     "gap": 0.07,
+     "compare": "agree",
+     "label": "Nai 2026"
+    },
+    {
+     "cite": "usgs",
+     "value": 0.95,
+     "lo": 0.95,
+     "hi": 0.95,
+     "product": true,
+     "gap": 0.0,
+     "compare": "agree",
+     "label": "USGS product"
+    }
+   ],
+   "compare": "agree",
+   "fm_depth_floor": null
+  }
+ ]
+}

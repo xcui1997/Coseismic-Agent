@@ -1,0 +1,391 @@
+{
+  "schema": "b2_definition_review.v1",
+  "event": "81_us7000f93v",
+  "review_sha256": "e2ff5ec740357d89dede40ef284c1c9e608d041de61677692d092ce4f48d9b9d",
+  "selected_model_sha256": "bd6300e8dc858af400544982cc4a465659238fd021a04d135373ce481948db2e",
+  "reviewed_quantities": [
+    {
+      "event": "81_us7000f93v",
+      "quantity": "duration",
+      "old_label": "partial",
+      "review_status": "pending",
+      "citations": [
+        {
+          "cite": "martinez2023",
+          "status": "pending",
+          "url": "https://ddd.uab.cat/pub/geoact/geoact_a2023v21/geoact_a2023v21a9.pdf",
+          "page": "abstract p.1, Results p.6, Conclusions p.12",
+          "value": "~24 s (abstract/results); ~23 s (conclusions)",
+          "reason": "rupture duration from teleseismic moment-rate function; stopping threshold not established",
+          "source": "independent_b.json",
+          "access": "author-repository full PDF read via web"
+        },
+        {
+          "cite": "melgar2022",
+          "status": "pending",
+          "url": "https://doi.org/10.1785/0120220098",
+          "page": "PDF p.9, Discussion; Fig.5",
+          "value": 18,
+          "reason": "joint-inversion rupture duration; stopping threshold not established",
+          "source": "independent_b.json",
+          "access": "local EarthArXiv preprint (not final publication)"
+        }
+      ],
+      "selected_model_run": "ctrl",
+      "selected_model_sha256": "bd6300e8dc858af400544982cc4a465659238fd021a04d135373ce481948db2e",
+      "ff_centroid_depth_km": 24.5625,
+      "ff_peak_slip_cell_centre_depth_km": 18.9846,
+      "fm_centroid_depth_km": 12.0,
+      "page_l80_projected_discrete_km": 43.0,
+      "same_model_l80_column_interpolated_km": 43.403
+    }
+  ],
+  "b2": {
+    "studies": [
+      {
+        "cite": "iglesias2022",
+        "method": {
+          "en": "Azimuthal analysis and kinematic inversion of near-source data",
+          "zh": "方位分析与近源数据运动学反演"
+        },
+        "finding": {
+          "en": "Rupture down-dip to the north-east; average slip 2.6 m over about 184 km².",
+          "zh": "破裂向东北下倾方向传播；约 184 km² 上平均滑动 2.6 m。"
+        },
+        "compare": "na",
+        "note": {
+          "en": "Abstract only.",
+          "zh": "仅摘要。"
+        }
+      },
+      {
+        "cite": "cruzatienza2025",
+        "method": {
+          "en": "Sea-floor and land geodesy with repeating earthquakes",
+          "zh": "海底与陆地大地测量及重复地震"
+        },
+        "finding": {
+          "en": "A shallow slow slip event reached the hypocentre before the rupture; no mainshock parameter in the abstract.",
+          "zh": "浅部慢滑动在主震前到达震源；摘要未给出主震参数。"
+        },
+        "compare": "na",
+        "note": {
+          "en": "Abstract only.",
+          "zh": "仅摘要。"
+        }
+      },
+      {
+        "cite": "arroyo2025",
+        "method": {
+          "en": "Azimuthal analysis of ground motion",
+          "zh": "地震动方位分析"
+        },
+        "finding": {
+          "en": "Directivity to the north-east. Magnitude and mechanism are quoted from GCMT.",
+          "zh": "方向性指向东北。震级与机制引自 GCMT。"
+        },
+        "compare": "na",
+        "note": {
+          "en": "Full text.",
+          "zh": "全文。"
+        }
+      },
+      {
+        "cite": "singh2023",
+        "method": {
+          "en": "Comparison of historical and modern seismograms",
+          "zh": "历史与现代地震图对比"
+        },
+        "finding": {
+          "en": "Listed as a repeat of the 1962 Acapulco earthquake.",
+          "zh": "被列为 1962 年阿卡普尔科地震的重复。"
+        },
+        "compare": "na",
+        "note": {
+          "en": "Abstract only.",
+          "zh": "仅摘要。"
+        }
+      },
+      {
+        "cite": "usgs_us7000f93v",
+        "method": {
+          "en": "Agency moment tensor and finite fault",
+          "zh": "机构矩张量与有限断层"
+        },
+        "finding": {
+          "en": "Mww 7.0, 15.5 km; finite fault peak slip 2.09 m",
+          "zh": "Mww 7.0, 15.5 km；有限断层最大滑动 2.09 m"
+        },
+        "compare": "partial",
+        "note": {
+          "en": "Agency product; comparison only.",
+          "zh": "机构产品；仅作对照。"
+        }
+      }
+    ],
+    "feedback": [],
+    "verdict": {
+      "en": "Different definitions and comparisons requiring further checks are documented with their sources in the expanded details.",
+      "zh": "定义不同的量、仍需核对的比较及其来源见展开内容。"
+    },
+    "values": {
+      "rows": [
+        {
+          "quantity": {
+            "en": "M<sub>w</sub>",
+            "zh": "M<sub>w</sub>"
+          },
+          "ours": {
+            "en": "6.93 (FM), 6.92 (FF)",
+            "zh": "6.93 (FM), 6.92 (FF)"
+          },
+          "published": [
+            {
+              "cite": "melgar2022",
+              "text": {
+                "en": "7.00",
+                "zh": "7.00"
+              }
+            },
+            {
+              "cite": "martinez2023",
+              "text": {
+                "en": "7.10",
+                "zh": "7.10"
+              }
+            },
+            {
+              "cite": "usgs_us7000f93v",
+              "text": {
+                "en": "6.96 (product)",
+                "zh": "6.96（产品）"
+              }
+            }
+          ],
+          "compare": "partial",
+          "note": {
+            "en": "2 agree, 1 partly, 0 differ.",
+            "zh": "2 项一致，1 项部分一致，0 项不一致。"
+          }
+        },
+        {
+          "quantity": {
+            "en": "Fault plane",
+            "zh": "断层面"
+          },
+          "ours": {
+            "en": "122/60/104 · 274/33/67",
+            "zh": "122/60/104 · 274/33/67"
+          },
+          "published": [
+            {
+              "cite": "usgs_us7000f93v",
+              "text": {
+                "en": "275/21/76 or 110/70/95 (product)",
+                "zh": "275/21/76 或 110/70/95（产品）"
+              }
+            }
+          ],
+          "compare": "agree",
+          "note": {
+            "en": "Both nodal planes compared; our plane is not resolved.",
+            "zh": "比较两个节面；本分析节面未分辨。"
+          }
+        },
+        {
+          "quantity": {
+            "en": "Centroid or main-slip depth",
+            "zh": "质心或主滑动深度"
+          },
+          "ours": {
+            "en": "FF 25 km; FM 12 km",
+            "zh": "FF 25 km；FM 12 km"
+          },
+          "published": [
+            {
+              "cite": "usgs_us7000f93v",
+              "text": {
+                "en": "15.5 km (product)",
+                "zh": "15.5 km（产品）"
+              }
+            }
+          ],
+          "compare": "agree",
+          "note": {
+            "en": "FF and FM depths are compared separately. The FF grid is centred on the catalogue hypocentre, so FF depth is only partly independent.",
+            "zh": "FF 与 FM 深度分别比较。FF 网格以目录震源为中心，其深度只是部分独立。"
+          }
+        },
+        {
+          "quantity": {
+            "en": "Peak slip",
+            "zh": "最大滑动"
+          },
+          "ours": {
+            "en": "0.7 (0.4–1.1) m",
+            "zh": "0.7 (0.4–1.1) m"
+          },
+          "published": [
+            {
+              "cite": "melgar2022",
+              "text": {
+                "en": "2.3 m",
+                "zh": "2.3 m"
+              }
+            },
+            {
+              "cite": "martinez2023",
+              "text": {
+                "en": "2.67 m",
+                "zh": "2.67 m"
+              }
+            },
+            {
+              "cite": "usgs_us7000f93v",
+              "text": {
+                "en": "2.09 m (product)",
+                "zh": "2.09 m（产品）"
+              }
+            }
+          ],
+          "compare": "differ",
+          "note": {
+            "en": "0 agree, 0 partly, 3 differ.",
+            "zh": "0 项一致，0 项部分一致，3 项不一致。"
+          }
+        }
+      ],
+      "metrics": [
+        {
+          "label": {
+            "en": "Rows shown",
+            "zh": "主表物理量"
+          },
+          "value": "4"
+        },
+        {
+          "label": {
+            "en": "Different definitions",
+            "zh": "定义不同"
+          },
+          "value": "0"
+        },
+        {
+          "label": {
+            "en": "Rows in details",
+            "zh": "移至详情"
+          },
+          "value": "1"
+        },
+        {
+          "label": {
+            "en": "Studies retained",
+            "zh": "保留的研究"
+          },
+          "value": "7"
+        }
+      ],
+      "links": [
+        {
+          "href": "data/b2-definition-review-20261231.json",
+          "label": {
+            "en": "Definition review and provenance",
+            "zh": "定义核对与来源"
+          }
+        },
+        {
+          "href": "data/b2-values-20261207.json",
+          "label": {
+            "en": "Historical automated comparison data",
+            "zh": "历史自动比较数据"
+          }
+        }
+      ]
+    },
+    "details": [
+      {
+        "summary": {
+          "en": "Duration definitions",
+          "zh": "持续时间定义"
+        },
+        "paragraphs": [
+          {
+            "en": "This FF model: Tmain 35.4 s; t95 31.3 s. These are separate measures.",
+            "zh": "本 FF 模型：Tmain 35.4 秒；t95 31.3 秒。二者是不同指标。"
+          },
+          {
+            "en": "[[melgar2022]]: 18 s.",
+            "zh": "[[melgar2022]]：18 秒。"
+          },
+          {
+            "en": "[[martinez2023]]: 24 s.",
+            "zh": "[[martinez2023]]：24 秒。"
+          },
+          {
+            "en": "[[martinez2023]] (~24 s (abstract/results); ~23 s (conclusions) s): rupture duration from teleseismic moment-rate function; stopping threshold not established Common definition remains to be checked.",
+            "zh": "[[martinez2023]] (~24 s (abstract/results); ~23 s (conclusions) s)：其时间起点和结束判据与本模型时间指标的对应关系仍待核对。"
+          },
+          {
+            "en": "[[melgar2022]] (18 s): joint-inversion rupture duration; stopping threshold not established Common definition remains to be checked.",
+            "zh": "[[melgar2022]] (18 s)：其时间起点和结束判据与本模型时间指标的对应关系仍待核对。"
+          }
+        ]
+      },
+      {
+        "summary": {
+          "en": "Historical automated comparison figure",
+          "zh": "历史自动比较图"
+        },
+        "figures": [
+          {
+            "src": "b2-values-20261207.png",
+            "primary": false,
+            "alt": {
+              "en": "Historical automatic comparison with superseded classifications",
+              "zh": "历史自动比较，旧分类已过时"
+            },
+            "caption": {
+              "en": "Historical automatically scored comparison; classifications predate the definition review.",
+              "zh": "历史自动评分图；分类产生于物理量定义核对之前。"
+            },
+            "aux": true
+          }
+        ]
+      },
+      {
+        "summary": {
+          "en": "Study descriptions without aggregate labels",
+          "zh": "未汇总判色的研究描述"
+        },
+        "paragraphs": [
+          {
+            "en": "[[melgar2022]] — Joint slip inversion of strong-motion, GNSS, tide-gauge and InSAR data; Mw 7.0; peak slip 2.3 m at 10–20 km depth; about 18 s. The 4 km/s value is the best maximum allowed speed, not a measurement. Full text, checked package.",
+            "zh": "[[melgar2022]] — 强震动、GNSS、验潮与 InSAR 联合滑动反演；Mw 7.0；10–20 km 深处最大滑动 2.3 m；约 18 秒。4 km/s 是最佳的允许速度上限，并非实测值。 全文，已核验提取包。"
+          },
+          {
+            "en": "[[martinez2023]] — Teleseismic P and SH slip inversion; Mw 7.1; peak slip 2.67 m, mainly down-dip; about 24 s. The fault plane is taken from GCMT. Full text.",
+            "zh": "[[martinez2023]] — 远震 P 与 SH 滑动反演；Mw 7.1；最大滑动 2.67 m，主要在下倾方向；约 24 秒。断层面取自 GCMT。 全文。"
+          }
+        ]
+      },
+      {
+        "summary": {
+          "en": "Historical automated conclusion",
+          "zh": "历史自动结论"
+        },
+        "paragraphs": [
+          {
+            "en": "Superseded automated assessment retained for provenance.",
+            "zh": "保留已被本次定义核对取代的自动结论供追溯。"
+          },
+          {
+            "en": "Of 5 quantities, 2 agree (fault plane, centroid or main-slip depth), 2 partly agree (M<sub>w</sub>, duration), 1 differ (peak slip) and 0 cannot be compared. 6 published studies are listed. Published values are not inputs (D-04).",
+            "zh": "5 个物理量中 2 个一致（断层面、质心或主滑动深度），2 个部分一致（M<sub>w</sub>、持续时间），1 个不一致（最大滑动），0 个不可比。列出 6 项发表研究。发表数值不是输入（D-04）。"
+          }
+        ]
+      }
+    ]
+  },
+  "science_source_updates": {},
+  "science_sources_append": []
+}

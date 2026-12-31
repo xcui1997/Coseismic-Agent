@@ -1,0 +1,355 @@
+{
+ "schema": "m7_b1_final.v1",
+ "event": "67_us6000k6mg",
+ "generated": "2026-12-30",
+ "no_new_inversion": true,
+ "final": {
+  "name": "A",
+  "reason": "researcher 2026-12-30: keep A, report the range (V6 passed the rule)",
+  "T_main_s": 14.5,
+  "t95_s": 35.8,
+  "peak_slip_m": 1.97,
+  "Mw": 7.164,
+  "L80_km": 35,
+  "centroid_depth_km": 48.1,
+  "strike": 23,
+  "dip": 56,
+  "rake": 92,
+  "objective": 0.203487352,
+  "avg_misfit": 0.16587134251098312
+ },
+ "seeds": [
+  "ctrl",
+  "s13",
+  "s29"
+ ],
+ "runs": {
+  "ctrl": {
+   "T_main_s": 14.5,
+   "t95_s": 35.8,
+   "peak_slip_m": 1.97,
+   "Mw": 7.164,
+   "L80_km": 35,
+   "centroid_depth_km": 48.1,
+   "strike": 23,
+   "dip": 56,
+   "rake": 92,
+   "objective": 0.203487352,
+   "avg_misfit": 0.16587134251098312
+  },
+  "s13": {
+   "T_main_s": 13.8,
+   "t95_s": 37.4,
+   "peak_slip_m": 1.88,
+   "Mw": 7.164,
+   "L80_km": 41,
+   "centroid_depth_km": 45.8,
+   "strike": 23,
+   "dip": 56,
+   "rake": 92,
+   "objective": 0.201237217,
+   "avg_misfit": 0.16500526231664359
+  },
+  "s29": {
+   "T_main_s": 13.6,
+   "t95_s": 41.1,
+   "peak_slip_m": 1.83,
+   "Mw": 7.164,
+   "L80_km": 41,
+   "centroid_depth_km": 47.7,
+   "strike": 23,
+   "dip": 56,
+   "rake": 92,
+   "objective": 0.201738834,
+   "avg_misfit": 0.1640878811816168
+  }
+ },
+ "duration_s": {
+  "value": 14.5,
+  "lo": 13.6,
+  "hi": 41.1
+ },
+ "bp": {
+  "frames": 112,
+  "usable": 4,
+  "near_slip": {
+   "n": 4,
+   "within_25km": 4,
+   "median_km": 2.2,
+   "max_km": 2.2
+  }
+ },
+ "caps": {
+  "2.0": {
+   "gain": -1.15,
+   "peak": 2.5,
+   "t95": 42.9,
+   "passes": false
+  },
+  "2.5": {
+   "gain": -1.84,
+   "peak": 2.2,
+   "t95": 42.1,
+   "passes": false
+  },
+  "3.125": {
+   "gain": 0.0,
+   "peak": 1.8933333333333333
+  },
+  "4.0": {
+   "gain": 0.77,
+   "peak": 1.76,
+   "t95": 36.3,
+   "passes": false
+  },
+  "5.0": {
+   "gain": 1.29,
+   "peak": 1.54,
+   "t95": 36.2,
+   "passes": true
+  },
+  "6.0": {
+   "gain": 1.73,
+   "peak": 1.36,
+   "t95": 36.2,
+   "passes": true
+  }
+ },
+ "stage1": {
+  "seed_noise_pct": 1.12,
+  "plane": {
+   "resolved": false,
+   "a_plane": "NP1",
+   "other_plane": "NP2",
+   "mean_gap_pct": 1.03,
+   "noise_both_planes_pct": 3.97,
+   "a_r1_pct": 2.59,
+   "resolved_at_median_noise": false,
+   "text": "three seeds per plane: NP2 mean objective +1.03 % against NP1; larger seed noise 3.97 %: not resolved"
+  },
+  "peak_slip_range_m": [
+   1.32,
+   2.46
+  ],
+  "vmax_status": "unresolved_beyond_scan",
+  "vmax_text": "best at the scan edge 6 km/s (+1.73 %, noise 1.12 %): Vmax unresolved upward",
+  "candidates": {
+   "V2": {
+    "mean_gain_pct": -1.15,
+    "margin_noise_units": -1.02,
+    "margin_pooled": -0.57,
+    "data_misfit_change_pct": 2.99,
+    "n_seeds": 3,
+    "objectives": [
+     0.200054377,
+     0.208281845,
+     0.205074042
+    ],
+    "edge_pct": 10.1,
+    "t95_s": 42.9,
+    "peak_slip_m": 2.5,
+    "passes": false,
+    "reasons": [
+     "gain -1.15 % <= noise 1.12 %",
+     "data misfit +2.99 %",
+     "edge share 7 -> 10 %"
+    ],
+    "best_seed_run": "V2"
+   },
+   "V2.5": {
+    "mean_gain_pct": -1.84,
+    "margin_noise_units": -1.64,
+    "margin_pooled": -0.91,
+    "data_misfit_change_pct": 1.21,
+    "n_seeds": 3,
+    "objectives": [
+     0.205794841,
+     0.209344804,
+     0.20246312
+    ],
+    "edge_pct": 9.0,
+    "t95_s": 42.1,
+    "peak_slip_m": 2.2,
+    "passes": false,
+    "reasons": [
+     "gain -1.84 % <= noise 1.12 %",
+     "data misfit +1.21 %"
+    ],
+    "best_seed_run": "V2.5_s29"
+   },
+   "V4": {
+    "mean_gain_pct": 0.77,
+    "margin_noise_units": 0.69,
+    "margin_pooled": 0.38,
+    "data_misfit_change_pct": -0.3,
+    "n_seeds": 3,
+    "objectives": [
+     0.197209924,
+     0.202578083,
+     0.2019898
+    ],
+    "edge_pct": 6.4,
+    "t95_s": 36.3,
+    "peak_slip_m": 1.76,
+    "passes": false,
+    "reasons": [
+     "gain 0.77 % <= noise 1.12 %"
+    ],
+    "best_seed_run": "V4"
+   },
+   "V5": {
+    "mean_gain_pct": 1.29,
+    "margin_noise_units": 1.15,
+    "margin_pooled": 0.64,
+    "data_misfit_change_pct": -0.79,
+    "n_seeds": 3,
+    "objectives": [
+     0.198318005,
+     0.203089282,
+     0.197225198
+    ],
+    "edge_pct": 5.9,
+    "t95_s": 36.2,
+    "peak_slip_m": 1.54,
+    "passes": true,
+    "reasons": [],
+    "best_seed_run": "V5_s29"
+   },
+   "V6": {
+    "mean_gain_pct": 1.73,
+    "margin_noise_units": 1.55,
+    "margin_pooled": 0.85,
+    "data_misfit_change_pct": -1.47,
+    "n_seeds": 3,
+    "objectives": [
+     0.199282467,
+     0.203326941,
+     0.193371445
+    ],
+    "edge_pct": 5.9,
+    "t95_s": 36.2,
+    "peak_slip_m": 1.36,
+    "passes": true,
+    "reasons": [],
+    "best_seed_run": "V6_s29"
+   }
+  },
+  "time_caps": {
+   "T14": {
+    "t_latest_s": 14.5,
+    "data_misfit_change_pct": 1.54,
+    "t95_s": 19.8,
+    "allowed": false
+   },
+   "T25": {
+    "t_latest_s": 25.1,
+    "data_misfit_change_pct": 1.28,
+    "t95_s": 28.8,
+    "allowed": false
+   }
+  },
+  "review": "Common to the speed-cap candidates: slip spreads out, peak slip drops, the moment-rate function starts and ends 1-2 s earlier; the main pulse is kept. Same compact patch; the 30-45 s bump and the corner patch remain in both. 4 BP frames at the epicentre agree with both.",
+  "fm": {
+   "source": "mechanism.json",
+   "profile": "v05",
+   "eps_signed": -0.0474,
+   "non_dc_pct": 9.5,
+   "iso_over_m0": -0.0,
+   "fm_class": [
+    2,
+    [
+     "gate tier medium"
+    ]
+   ],
+   "stability_deg": 10.456,
+   "depth_km": 50.0,
+   "centroid": {
+    "time_s": 30.0,
+    "north_km": 0.0,
+    "east_km": 0.0,
+    "depth_km": 50.0,
+    "duration_s": 90.0
+   },
+   "reading": "below the GCMT artefact mean 17.2 %"
+  },
+  "bp": {
+   "arrays": {
+    "AU": {
+     "stations": 110,
+     "psf": "pass",
+     "half_power_km2": 536,
+     "sidelobe": 0.301,
+     "cutoff_s": 8.26,
+     "frames_before_pP": 4,
+     "bp_end20_s": 8.0
+    },
+    "NA": {
+     "stations": 120,
+     "psf": "unresolved",
+     "half_power_km2": 10177,
+     "sidelobe": 0.755,
+     "cutoff_s": 9.51,
+     "frames_before_pP": 5,
+     "bp_end20_s": 9.0
+    }
+   },
+   "psf_pass": [
+    "AU"
+   ],
+   "PxpP": {
+    "AU": {
+     "pP_minus_P_s": 13.0,
+     "pP_over_P": 0.29,
+     "gate": false,
+     "ghost_km_az": [
+      39,
+      270
+     ],
+     "late_P_peaks": {
+      "n": 19,
+      "median_dist_to_ghost_km": 39.26834459459059,
+      "median_dist_to_epicentre_km": 12.440674455348567
+     },
+     "ctrl_vs_saved_frac_within_5km": 1.0,
+     "P_0_20s": {
+      "n_frames": 16,
+      "v_east_kms": 0.11218979406398158,
+      "v_north_kms": 0.4447979526820679,
+      "speed_kms": 0.4587284257622125,
+      "azimuth_deg": 14.156240966090706,
+      "end_offset_km": 5.176607304397409,
+      "max_offset_km": 5.176607304397409
+     },
+     "PxpP_0_20s": {
+      "n_frames": 15,
+      "v_east_kms": 0.4793893114033888,
+      "v_north_kms": 0.8050696743741061,
+      "speed_kms": 0.9369905509046741,
+      "azimuth_deg": 30.77223915101297,
+      "end_offset_km": 28.901701639415386,
+      "max_offset_km": 28.901701639415386
+     },
+     "array_azimuth_deg": 272,
+     "drift_along_array_direction": false,
+     "verdict": "pP not strong enough for P x pP (gate); P-only track kept",
+     "direction": "not claimed: single PSF-passing array, no independent confirmation"
+    }
+   },
+   "min25_sandbox": {},
+   "status": "PSF pass AU; frames before pP: AU 4"
+  },
+  "contamination": {
+   "events_M65_in_windows": [],
+   "flag": false,
+   "minor": false,
+   "text": "no other M >= 6.5 in the windows",
+   "other": []
+  },
+  "confidence": "III",
+  "for_researcher": [
+   "best at the scan edge 6 km/s (+1.73 %, noise 1.12 %): Vmax unresolved upward. The cap is not a measured rupture speed.",
+   "Adoption of V6 is weak: 1.55 x own noise, 0.85 x the median noise of the 62 events."
+  ],
+  "lesson_refs": []
+ }
+}

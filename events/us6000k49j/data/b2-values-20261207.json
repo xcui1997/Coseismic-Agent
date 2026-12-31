@@ -1,0 +1,141 @@
+{
+ "schema": "b2_values.v1",
+ "event_id": "us6000k49j",
+ "generated": "2026-12-30",
+ "no_new_inversion": true,
+ "rules": "agree: gap between the ranges <= 0.1 Mw, 20 % (slip, extent, duration), 10 km, 20 deg between fault planes; partial: <= twice that; differ: beyond",
+ "source_files": [
+  "b1-final-20261230.json",
+  "fm-selected.json",
+  "lit.json (blit.v1)"
+ ],
+ "rows": [
+  {
+   "key": "Mw",
+   "min_span": 0.3,
+   "quantity": "Mw",
+   "unit": "",
+   "ours": {
+    "value": 7.108,
+    "lo": 7.108,
+    "hi": 7.111,
+    "source": "FM; bar incl. FF"
+   },
+   "published": [
+    {
+     "cite": "fahmi2026",
+     "value": 6.96,
+     "lo": 6.96,
+     "hi": 6.96,
+     "product": false,
+     "gap": 0.148,
+     "compare": "partial",
+     "label": "Fahmi 2026"
+    },
+    {
+     "cite": "usgs",
+     "kind": "Mww",
+     "value": 7.0,
+     "lo": 7.0,
+     "hi": 7.0,
+     "product": true,
+     "gap": 0.108,
+     "compare": "partial",
+     "label": "USGS product"
+    }
+   ],
+   "compare": "partial",
+   "fm_depth_floor": null
+  },
+  {
+   "key": "plane",
+   "min_span": null,
+   "quantity": "Fault plane (strike/dip)",
+   "unit": "",
+   "ours": {
+    "value": null
+   },
+   "published": [
+    {
+     "cite": "fahmi2026",
+     "strike": 104,
+     "dip": 30,
+     "product": false,
+     "misfit_deg": 5,
+     "matches": "NP2",
+     "angles_deg": [
+      87,
+      5
+     ],
+     "compare": "partial",
+     "label": "Fahmi 2026"
+    },
+    {
+     "cite": "usgs",
+     "kind": "Mww",
+     "nps": [
+      [
+       104.75,
+       27.7,
+       -98.5
+      ],
+      [
+       294.33,
+       62.63,
+       -85.56
+      ]
+     ],
+     "product": true,
+     "misfit_deg": 4,
+     "compare": "agree",
+     "label": "USGS product"
+    }
+   ],
+   "compare": "partial",
+   "fm_depth_floor": null
+  },
+  {
+   "key": "depth",
+   "min_span": null,
+   "quantity": "Moment-centroid or main-slip depth",
+   "unit": "km",
+   "ours": {
+    "value": 595.7,
+    "lo": 540.0,
+    "hi": 595.7,
+    "source": "B1 final FF; bar incl. FM"
+   },
+   "published": [
+    {
+     "cite": "fahmi2026",
+     "value": 594,
+     "lo": 594,
+     "hi": 594,
+     "product": false,
+     "compare": "partial",
+     "by_model": {
+      "FF": "agree",
+      "FM": "differ"
+     },
+     "label": "Fahmi 2026"
+    },
+    {
+     "cite": "usgs",
+     "kind": "Mww",
+     "value": 580.5,
+     "lo": 580.5,
+     "hi": 580.5,
+     "product": true,
+     "compare": "partial",
+     "by_model": {
+      "FF": "partial",
+      "FM": "differ"
+     },
+     "label": "USGS product"
+    }
+   ],
+   "compare": "partial",
+   "fm_depth_floor": false
+  }
+ ]
+}

@@ -1,0 +1,437 @@
+{
+  "schema": "b2_definition_review.v1",
+  "event": "41_us7000pwkn",
+  "review_sha256": "e2ff5ec740357d89dede40ef284c1c9e608d041de61677692d092ce4f48d9b9d",
+  "selected_model_sha256": "80f073ccb30f96a438a355f94846adb3b0918c1f37b8c29882d9b6d744f70341",
+  "reviewed_quantities": [
+    {
+      "event": "41_us7000pwkn",
+      "quantity": "length",
+      "old_label": "partial",
+      "review_status": "confirmed_different",
+      "citations": [
+        {
+          "cite": "yamaguchi2026",
+          "status": "different",
+          "doi": "10.1016/j.tecto.2026.231413",
+          "url": "https://doi.org/10.1016/j.tecto.2026.231413",
+          "page": 5,
+          "value": 100,
+          "reason": "Median rupture extent; not the FF cumulative-moment L80.",
+          "source": "independent_own.json",
+          "access": "package"
+        }
+      ],
+      "selected_model_run": "ctrl",
+      "selected_model_sha256": "80f073ccb30f96a438a355f94846adb3b0918c1f37b8c29882d9b6d744f70341",
+      "ff_centroid_depth_km": 11.8977,
+      "ff_peak_slip_cell_centre_depth_km": 7.0667,
+      "fm_centroid_depth_km": 12.0,
+      "page_l80_projected_discrete_km": 66.0,
+      "same_model_l80_column_interpolated_km": 70.248
+    },
+    {
+      "event": "41_us7000pwkn",
+      "quantity": "duration",
+      "old_label": "agree",
+      "review_status": "confirmed_different",
+      "citations": [
+        {
+          "cite": "yamaguchi2026",
+          "status": "different",
+          "doi": "10.1016/j.tecto.2026.231413",
+          "url": "https://doi.org/10.1016/j.tecto.2026.231413",
+          "page": 5,
+          "value": 36,
+          "reason": "OT+36 s main release decay uses an absolute-rate criterion, not the saved FF 10%-for-5-s or t95 criterion.",
+          "source": "independent_own.json",
+          "access": "package"
+        }
+      ],
+      "selected_model_run": "ctrl",
+      "selected_model_sha256": "80f073ccb30f96a438a355f94846adb3b0918c1f37b8c29882d9b6d744f70341",
+      "ff_centroid_depth_km": 11.8977,
+      "ff_peak_slip_cell_centre_depth_km": 7.0667,
+      "fm_centroid_depth_km": 12.0,
+      "page_l80_projected_discrete_km": 66.0,
+      "same_model_l80_column_interpolated_km": 70.248
+    }
+  ],
+  "b2": {
+    "studies": [
+      {
+        "cite": "vuan2026",
+        "method": {
+          "en": "Relocation with depth phases; seismic reflection line.",
+          "zh": "用深度震相重新定位；反射地震剖面。"
+        },
+        "finding": {
+          "en": "Reverse faulting on fairly steep planes; no numerical value in the abstract.",
+          "zh": "较陡节面上的逆断层；摘要无具体数值。"
+        },
+        "compare": "na",
+        "note": {
+          "en": "Abstract only.",
+          "zh": "仅摘要。"
+        }
+      },
+      {
+        "cite": "smirnova2026",
+        "method": {
+          "en": "Tsunami study; title only.",
+          "zh": "海啸研究；仅有标题。"
+        },
+        "finding": {
+          "en": "No source parameter available.",
+          "zh": "无可用震源参数。"
+        },
+        "compare": "na",
+        "note": {
+          "en": "Abstract only.",
+          "zh": "仅摘要。"
+        }
+      },
+      {
+        "cite": "usgs_us7000pwkn",
+        "method": {
+          "en": "Agency moment tensor and finite fault",
+          "zh": "机构矩张量与有限断层"
+        },
+        "finding": {
+          "en": "Mww 7.4, 23.5 km; finite fault peak slip 4.18 m",
+          "zh": "Mww 7.4, 23.5 km；有限断层最大滑动 4.18 m"
+        },
+        "compare": "partial",
+        "note": {
+          "en": "Agency product; comparison only.",
+          "zh": "机构产品；仅作对照。"
+        }
+      }
+    ],
+    "feedback": [],
+    "verdict": {
+      "en": "Different definitions and comparisons requiring further checks are documented with their sources in the expanded details.",
+      "zh": "定义不同的量、仍需核对的比较及其来源见展开内容。"
+    },
+    "values": {
+      "rows": [
+        {
+          "quantity": {
+            "en": "M<sub>w</sub>",
+            "zh": "M<sub>w</sub>"
+          },
+          "ours": {
+            "en": "7.55 (FM), 7.55 (FF)",
+            "zh": "7.55 (FM), 7.55 (FF)"
+          },
+          "published": [
+            {
+              "cite": "yamaguchi2026",
+              "text": {
+                "en": "7.60–7.70",
+                "zh": "7.60–7.70"
+              }
+            },
+            {
+              "cite": "usgs_us7000pwkn",
+              "text": {
+                "en": "7.39 (product)",
+                "zh": "7.39（产品）"
+              }
+            }
+          ],
+          "compare": "partial",
+          "note": {
+            "en": "1 agree, 1 partly, 0 differ.",
+            "zh": "1 项一致，1 项部分一致，0 项不一致。"
+          }
+        },
+        {
+          "quantity": {
+            "en": "Fault plane",
+            "zh": "断层面"
+          },
+          "ours": {
+            "en": "145/64/96 · 313/27/79",
+            "zh": "145/64/96 · 313/27/79"
+          },
+          "published": [
+            {
+              "cite": "yamaguchi2026",
+              "text": {
+                "en": "dip 35°",
+                "zh": "倾角 35°"
+              }
+            },
+            {
+              "cite": "usgs_us7000pwkn",
+              "text": {
+                "en": "128/57/88 or 311/33/93 (product)",
+                "zh": "128/57/88 或 311/33/93（产品）"
+              }
+            }
+          ],
+          "compare": "agree",
+          "note": {
+            "en": "Both nodal planes compared; our plane is not resolved.",
+            "zh": "比较两个节面；本分析节面未分辨。"
+          }
+        },
+        {
+          "quantity": {
+            "en": "Centroid or main-slip depth",
+            "zh": "质心或主滑动深度"
+          },
+          "ours": {
+            "en": "FF 12 km; FM 12 km (floor)",
+            "zh": "FF 12 km；FM 12 km（下限）"
+          },
+          "published": [
+            {
+              "cite": "usgs_us7000pwkn",
+              "text": {
+                "en": "23.5 km (product)",
+                "zh": "23.5 km（产品）"
+              }
+            }
+          ],
+          "compare": "partial",
+          "note": {
+            "en": "FF and FM depths are compared separately; the FM floor value is not used. The FF grid is centred on the catalogue hypocentre, so FF depth is only partly independent.",
+            "zh": "FF 与 FM 深度分别比较；不使用触及下限的 FM 值。FF 网格以目录震源为中心，其深度只是部分独立。"
+          }
+        },
+        {
+          "quantity": {
+            "en": "Peak slip",
+            "zh": "最大滑动"
+          },
+          "ours": {
+            "en": "3.9 (3.3–4.6) m",
+            "zh": "3.9 (3.3–4.6) m"
+          },
+          "published": [
+            {
+              "cite": "usgs_us7000pwkn",
+              "text": {
+                "en": "4.18 m (product)",
+                "zh": "4.18 m（产品）"
+              }
+            }
+          ],
+          "compare": "agree",
+          "note": {
+            "en": "",
+            "zh": ""
+          }
+        },
+        {
+          "quantity": {
+            "en": "Along-strike extent",
+            "zh": "沿走向范围"
+          },
+          "ours": {
+            "en": "FF L80 66 km (projected cells)",
+            "zh": "FF L80 66 km（投影单元）"
+          },
+          "published": [
+            {
+              "cite": "yamaguchi2026",
+              "text": {
+                "en": "100 km (median rupture extent)",
+                "zh": "100 km（中位破裂范围）"
+              }
+            }
+          ],
+          "compare": "na",
+          "note": {
+            "en": "Different defined quantities; see the expanded detail.",
+            "zh": "物理量定义不同；详见展开内容。"
+          }
+        },
+        {
+          "quantity": {
+            "en": "Duration",
+            "zh": "持续时间"
+          },
+          "ours": {
+            "en": "FF Tmain 46.2 s; t95 43 s",
+            "zh": "FF Tmain 46.2 秒；t95 43 秒"
+          },
+          "published": [
+            {
+              "cite": "yamaguchi2026",
+              "text": {
+                "en": "36 s (main-release decay at OT + 36 s)",
+                "zh": "36 秒（主要矩释放在 OT + 36 秒衰减）"
+              }
+            }
+          ],
+          "compare": "na",
+          "note": {
+            "en": "Different defined quantities; see the expanded detail.",
+            "zh": "物理量定义不同；详见展开内容。"
+          }
+        }
+      ],
+      "metrics": [
+        {
+          "label": {
+            "en": "Rows shown",
+            "zh": "主表物理量"
+          },
+          "value": "6"
+        },
+        {
+          "label": {
+            "en": "Different definitions",
+            "zh": "定义不同"
+          },
+          "value": "2"
+        },
+        {
+          "label": {
+            "en": "Rows in details",
+            "zh": "移至详情"
+          },
+          "value": "0"
+        },
+        {
+          "label": {
+            "en": "Studies retained",
+            "zh": "保留的研究"
+          },
+          "value": "4"
+        }
+      ],
+      "links": [
+        {
+          "href": "data/b2-values-definition-aware-20261231.json",
+          "label": {
+            "en": "Values and model provenance",
+            "zh": "数值与模型来源"
+          }
+        },
+        {
+          "href": "data/b2-definition-review-20261231.json",
+          "label": {
+            "en": "Definition review and provenance",
+            "zh": "定义核对与来源"
+          }
+        },
+        {
+          "href": "data/b2-values-20261207.json",
+          "label": {
+            "en": "Historical automated comparison data",
+            "zh": "历史自动比较数据"
+          }
+        }
+      ],
+      "figure": {
+        "src": "b2-definition-aware-20261231.png",
+        "primary": true,
+        "alt": {
+          "en": "Values by definition",
+          "zh": "按定义列出的数值"
+        },
+        "caption": {
+          "en": "Blue circles: this model; orange squares: published values. L80 uses projected cells; the FF peak-slip depth is a subfault centre. Ranges retain their definitions.",
+          "zh": "蓝色圆点为本模型，橙色方块为发表值。L80 使用投影单元；FF 峰滑动深度为子断层中心。各区间保留原定义。"
+        }
+      }
+    },
+    "details": [
+      {
+        "summary": {
+          "en": "Length definitions",
+          "zh": "长度定义"
+        },
+        "paragraphs": [
+          {
+            "en": "This FF model: L80 66 km (projected-cell thresholds); 70.25 km with strike-column interpolation on the same model.",
+            "zh": "本 FF 模型：L80 66 km（投影单元阈值）；同模型按走向列插值为 70.25 km。"
+          },
+          {
+            "en": "[[yamaguchi2026]]: 100 km.",
+            "zh": "[[yamaguchi2026]]：100 km。"
+          },
+          {
+            "en": "[[yamaguchi2026]] (100 km): Median rupture extent; not the FF cumulative-moment L80. Definitions differ.",
+            "zh": "[[yamaguchi2026]] (100 km)：其长度边界与本模型矩分位长度的对应关系已确认定义不同。"
+          }
+        ]
+      },
+      {
+        "summary": {
+          "en": "Duration definitions",
+          "zh": "持续时间定义"
+        },
+        "paragraphs": [
+          {
+            "en": "This FF model: Tmain 46.2 s; t95 43 s. These are separate measures.",
+            "zh": "本 FF 模型：Tmain 46.2 秒；t95 43 秒。二者是不同指标。"
+          },
+          {
+            "en": "[[yamaguchi2026]]: 36 s.",
+            "zh": "[[yamaguchi2026]]：36 秒。"
+          },
+          {
+            "en": "[[yamaguchi2026]] (36 s): OT+36 s main release decay uses an absolute-rate criterion, not the saved FF 10%-for-5-s or t95 criterion. Definitions differ.",
+            "zh": "[[yamaguchi2026]] (36 s)：其时间起点和结束判据与本模型时间指标的对应关系已确认定义不同。"
+          }
+        ]
+      },
+      {
+        "summary": {
+          "en": "Historical automated comparison figure",
+          "zh": "历史自动比较图"
+        },
+        "figures": [
+          {
+            "src": "b2-values-20261207.png",
+            "primary": false,
+            "alt": {
+              "en": "Historical automatic comparison with superseded classifications",
+              "zh": "历史自动比较，旧分类已过时"
+            },
+            "caption": {
+              "en": "Historical automatically scored comparison; classifications predate the definition review.",
+              "zh": "历史自动评分图；分类产生于物理量定义核对之前。"
+            },
+            "aux": true
+          }
+        ]
+      },
+      {
+        "summary": {
+          "en": "Study descriptions without aggregate labels",
+          "zh": "未汇总判色的研究描述"
+        },
+        "paragraphs": [
+          {
+            "en": "[[yamaguchi2026]] — Potency density tensor inversion of P waves, 20 settings.; Interface rupture turning into steeper faulting; Mw 7.6–7.7, about 100 km, 36 s. The 3.9 km/s speed is assumed. Full text, checked package.",
+            "zh": "[[yamaguchi2026]] — P 波位势密度张量反演，20 组设置。；由界面破裂转为更陡断层；Mw 7.6–7.7，约 100 km，36 秒。3.9 km/s 的速度为假定值。 全文，已核验提取包。"
+          }
+        ]
+      },
+      {
+        "summary": {
+          "en": "Historical automated conclusion",
+          "zh": "历史自动结论"
+        },
+        "paragraphs": [
+          {
+            "en": "Superseded automated assessment retained for provenance.",
+            "zh": "保留已被本次定义核对取代的自动结论供追溯。"
+          },
+          {
+            "en": "Of 6 quantities, 3 agree (fault plane, peak slip, duration), 3 partly agree (M<sub>w</sub>, centroid or main-slip depth, along-strike extent), 0 differ and 0 cannot be compared. 3 published studies are listed. Published values are not inputs (D-04).",
+            "zh": "6 个物理量中 3 个一致（断层面、最大滑动、持续时间），3 个部分一致（M<sub>w</sub>、质心或主滑动深度、沿走向范围），0 个不一致，0 个不可比。列出 3 项发表研究。发表数值不是输入（D-04）。"
+          }
+        ]
+      }
+    ]
+  },
+  "science_source_updates": {},
+  "science_sources_append": []
+}

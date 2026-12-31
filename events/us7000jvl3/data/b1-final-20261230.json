@@ -1,0 +1,322 @@
+{
+ "schema": "m7_b1_final.v1",
+ "event": "68_us7000jvl3",
+ "generated": "2026-12-30",
+ "no_new_inversion": true,
+ "final": {
+  "name": "A",
+  "reason": "no candidate passed the rule",
+  "T_main_s": 21.4,
+  "t95_s": 25.7,
+  "peak_slip_m": 0.93,
+  "Mw": 6.976,
+  "L80_km": 28,
+  "centroid_depth_km": 28.2,
+  "strike": 134,
+  "dip": 73,
+  "rake": 89,
+  "objective": 0.198466897,
+  "avg_misfit": 0.16812522922677822
+ },
+ "seeds": [
+  "ctrl",
+  "s13",
+  "s29"
+ ],
+ "runs": {
+  "ctrl": {
+   "T_main_s": 21.4,
+   "t95_s": 25.7,
+   "peak_slip_m": 0.93,
+   "Mw": 6.976,
+   "L80_km": 28,
+   "centroid_depth_km": 28.2,
+   "strike": 134,
+   "dip": 73,
+   "rake": 89,
+   "objective": 0.198466897,
+   "avg_misfit": 0.16812522922677822
+  },
+  "s13": {
+   "T_main_s": 22.2,
+   "t95_s": 26.5,
+   "peak_slip_m": 0.99,
+   "Mw": 6.975,
+   "L80_km": 33,
+   "centroid_depth_km": 27.3,
+   "strike": 134,
+   "dip": 73,
+   "rake": 89,
+   "objective": 0.199648425,
+   "avg_misfit": 0.16785846676526814
+  },
+  "s29": {
+   "T_main_s": 21.7,
+   "t95_s": 21.3,
+   "peak_slip_m": 0.93,
+   "Mw": 6.975,
+   "L80_km": 24,
+   "centroid_depth_km": 27.9,
+   "strike": 134,
+   "dip": 73,
+   "rake": 89,
+   "objective": 0.192863613,
+   "avg_misfit": 0.16813027651590445
+  }
+ },
+ "duration_s": {
+  "value": 21.4,
+  "lo": 21.3,
+  "hi": 26.5
+ },
+ "bp": {
+  "frames": 92,
+  "usable": 0,
+  "near_slip": null
+ },
+ "caps": {
+  "2.0": {
+   "gain": 1.42,
+   "peak": 1.19,
+   "t95": 31.8,
+   "passes": false
+  },
+  "2.5": {
+   "gain": -0.06,
+   "peak": 1.02,
+   "t95": 28.6,
+   "passes": false
+  },
+  "3.125": {
+   "gain": 0.0,
+   "peak": 0.9500000000000001
+  },
+  "4.0": {
+   "gain": 0.81,
+   "peak": 0.83,
+   "t95": 21.8,
+   "passes": false
+  },
+  "5.0": {
+   "gain": 2.7,
+   "peak": 0.76,
+   "t95": 20.5,
+   "passes": false
+  },
+  "6.0": {
+   "gain": 1.91,
+   "peak": 0.7,
+   "t95": 22.2,
+   "passes": false
+  }
+ },
+ "stage1": {
+  "seed_noise_pct": 3.52,
+  "plane": {
+   "resolved": false,
+   "a_plane": "NP1",
+   "other_plane": "NP2",
+   "mean_gap_pct": 0.98,
+   "noise_both_planes_pct": 5.18,
+   "a_r1_pct": 1.11,
+   "resolved_at_median_noise": false,
+   "text": "three seeds per plane: NP2 mean objective +0.98 % against NP1; larger seed noise 5.18 %: not resolved"
+  },
+  "peak_slip_range_m": [
+   0.66,
+   1.13
+  ],
+  "vmax_status": "flat",
+  "vmax_text": "all caps within the noise 3.52 % of the best",
+  "candidates": {
+   "V2": {
+    "mean_gain_pct": 1.42,
+    "margin_noise_units": 0.4,
+    "margin_pooled": 0.7,
+    "data_misfit_change_pct": 1.54,
+    "n_seeds": 3,
+    "objectives": [
+     0.194189861,
+     0.195551991,
+     0.192830384
+    ],
+    "edge_pct": 4.1,
+    "t95_s": 31.8,
+    "peak_slip_m": 1.19,
+    "passes": false,
+    "reasons": [
+     "gain 1.42 % <= noise 3.52 %",
+     "data misfit +1.54 %",
+     "t95 25 -> 32 s (tail)"
+    ],
+    "best_seed_run": "V2_s29"
+   },
+   "V2.5": {
+    "mean_gain_pct": -0.06,
+    "margin_noise_units": -0.02,
+    "margin_pooled": -0.03,
+    "data_misfit_change_pct": 0.88,
+    "n_seeds": 3,
+    "objectives": [
+     0.197739527,
+     0.200629517,
+     0.192937344
+    ],
+    "edge_pct": 3.8,
+    "t95_s": 28.6,
+    "peak_slip_m": 1.02,
+    "passes": false,
+    "reasons": [
+     "gain -0.06 % <= noise 3.52 %",
+     "data misfit +0.88 %"
+    ],
+    "best_seed_run": "V2.5_s29"
+   },
+   "V4": {
+    "mean_gain_pct": 0.81,
+    "margin_noise_units": 0.23,
+    "margin_pooled": 0.4,
+    "data_misfit_change_pct": -0.49,
+    "n_seeds": 3,
+    "objectives": [
+     0.193250015,
+     0.196142092,
+     0.19680436
+    ],
+    "edge_pct": 3.7,
+    "t95_s": 21.8,
+    "peak_slip_m": 0.83,
+    "passes": false,
+    "reasons": [
+     "gain 0.81 % <= noise 3.52 %"
+    ],
+    "best_seed_run": "V4"
+   },
+   "V5": {
+    "mean_gain_pct": 2.7,
+    "margin_noise_units": 0.77,
+    "margin_pooled": 1.33,
+    "data_misfit_change_pct": -1.16,
+    "n_seeds": 3,
+    "objectives": [
+     0.190550923,
+     0.190951213,
+     0.193523228
+    ],
+    "edge_pct": 4.9,
+    "t95_s": 20.5,
+    "peak_slip_m": 0.76,
+    "passes": false,
+    "reasons": [
+     "gain 2.70 % <= noise 3.52 %"
+    ],
+    "best_seed_run": "V5"
+   },
+   "V6": {
+    "mean_gain_pct": 1.91,
+    "margin_noise_units": 0.54,
+    "margin_pooled": 0.94,
+    "data_misfit_change_pct": -1.57,
+    "n_seeds": 3,
+    "objectives": [
+     0.193032622,
+     0.194256067,
+     0.192395851
+    ],
+    "edge_pct": 6.2,
+    "t95_s": 22.2,
+    "peak_slip_m": 0.7,
+    "passes": false,
+    "reasons": [
+     "gain 1.91 % <= noise 3.52 %"
+    ],
+    "best_seed_run": "V6_s29"
+   }
+  },
+  "time_caps": {},
+  "review": null,
+  "fm": {
+   "source": "mechanism.json",
+   "profile": "v06",
+   "eps_signed": -0.0364,
+   "non_dc_pct": 7.3,
+   "iso_over_m0": -0.0,
+   "fm_class": [
+    1,
+    [
+     "no flags"
+    ]
+   ],
+   "stability_deg": 7.69,
+   "depth_km": 20.0,
+   "centroid": {
+    "time_s": 30.0,
+    "north_km": 50.0,
+    "east_km": -50.0,
+    "depth_km": 20.0,
+    "duration_s": 75.0
+   },
+   "reading": "below the GCMT artefact mean 17.2 %"
+  },
+  "bp": {
+   "arrays": {
+    "AU": {
+     "stations": 33,
+     "psf": "pass",
+     "half_power_km2": 1360,
+     "sidelobe": 0.25,
+     "cutoff_s": 4.98,
+     "frames_before_pP": 0,
+     "bp_end20_s": null
+    },
+    "EU": {
+     "stations": 278,
+     "psf": "unresolved",
+     "half_power_km2": 3091,
+     "sidelobe": 0.209,
+     "cutoff_s": 5.6,
+     "frames_before_pP": 1,
+     "bp_end20_s": null
+    }
+   },
+   "psf_pass": [
+    "AU"
+   ],
+   "PxpP": {},
+   "min25_sandbox": {},
+   "status": "PSF pass AU; frames before pP: AU 0"
+  },
+  "contamination": {
+   "events_M65_in_windows": [],
+   "flag": false,
+   "minor": false,
+   "text": "no other M >= 6.5 in the windows",
+   "other": []
+  },
+  "confidence": "III",
+  "for_researcher": [],
+  "lesson_refs": [
+   {
+    "cite": "husna2026",
+    "page": 3,
+    "lesson": "The depth grid started at 20 km and the target event's best depth is 20 km (search edge) while GCMT gives 27.5 km and USGS 17.5 km: an automatic FM pipeline should flag a best-fit depth at the grid boundary and extend the search rather than report it.",
+    "applies_to": "FM",
+    "outcome": "not run in stage 1"
+   },
+   {
+    "cite": "husna2026",
+    "page": 5,
+    "lesson": "Compare our W-phase/MT mechanism for 68_us7000jvl3 with GCMT, USGS and GFZ by Kagan angle (paper: 5.5-7.5° across catalogues) instead of per-angle differences; a Kagan angle above ~15-20° for this simple thrust would indicate a pipeline problem.",
+    "applies_to": "FM",
+    "outcome": "not run in stage 1"
+   },
+   {
+    "cite": "husna2026",
+    "page": 5,
+    "lesson": "For Mentawai thrusts the shallow nodal plane (strike ~321, dip ~12) is the megathrust candidate; the FF fault-plane choice should prefer the shallow, Slab2-consistent plane over the steep 78° plane.",
+    "applies_to": "FF",
+    "outcome": "tested: three seeds per plane: NP2 mean objective +0.98 % against NP1; larger seed noise 5.18 %: not resolved"
+   }
+  ]
+ }
+}

@@ -1,0 +1,513 @@
+{
+ "schema": "b2_values.v1",
+ "event_id": "us7000e54r",
+ "generated": "2026-12-30",
+ "no_new_inversion": true,
+ "rules": "agree: gap between the ranges <= 0.1 Mw, 20 % (slip, extent, duration), 10 km, 20 deg between fault planes; partial: <= twice that; differ: beyond",
+ "source_files": [
+  "b1-final-20261230.json",
+  "fm-selected.json",
+  "lit.json (blit.v1)"
+ ],
+ "rows": [
+  {
+   "key": "Mw",
+   "min_span": 0.3,
+   "quantity": "Mw",
+   "unit": "",
+   "ours": {
+    "value": 7.433,
+    "lo": 7.433,
+    "hi": 7.438,
+    "source": "FM; bar incl. FF"
+   },
+   "published": [
+    {
+     "cite": "liu2024b",
+     "value": 7.35,
+     "lo": 7.35,
+     "hi": 7.35,
+     "product": false,
+     "gap": 0.083,
+     "compare": "agree",
+     "label": "Liu 2024b"
+    },
+    {
+     "cite": "tong2022",
+     "value": 7.4,
+     "lo": 7.4,
+     "hi": 7.4,
+     "product": false,
+     "gap": 0.033,
+     "compare": "agree",
+     "label": "Tong 2022"
+    },
+    {
+     "cite": "chen2021b",
+     "value": 7.41,
+     "lo": 7.41,
+     "hi": 7.41,
+     "product": false,
+     "gap": 0.023,
+     "compare": "agree",
+     "label": "Chen 2021b"
+    },
+    {
+     "cite": "fan2022",
+     "value": 7.41,
+     "lo": 7.41,
+     "hi": 7.41,
+     "product": false,
+     "gap": 0.023,
+     "compare": "agree",
+     "label": "Fan 2022"
+    },
+    {
+     "cite": "he2024",
+     "value": 7.45,
+     "lo": 7.45,
+     "hi": 7.45,
+     "product": false,
+     "gap": 0.012,
+     "compare": "agree",
+     "label": "He 2024"
+    },
+    {
+     "cite": "hua2023",
+     "value": 7.4,
+     "lo": 7.4,
+     "hi": 7.4,
+     "product": false,
+     "gap": 0.033,
+     "compare": "agree",
+     "label": "Hua 2023"
+    },
+    {
+     "cite": "wang2021c",
+     "value": 7.4,
+     "lo": 7.4,
+     "hi": 7.4,
+     "product": false,
+     "gap": 0.033,
+     "compare": "agree",
+     "label": "Wang 2021c"
+    },
+    {
+     "cite": "usgs",
+     "kind": "Mww",
+     "value": 7.34,
+     "lo": 7.34,
+     "hi": 7.34,
+     "product": true,
+     "gap": 0.093,
+     "compare": "agree",
+     "label": "USGS product"
+    }
+   ],
+   "compare": "agree",
+   "fm_depth_floor": null
+  },
+  {
+   "key": "plane",
+   "min_span": null,
+   "quantity": "Fault plane (strike/dip)",
+   "unit": "",
+   "ours": {
+    "value": null
+   },
+   "published": [
+    {
+     "cite": "liu2024b",
+     "strike": 105,
+     "dip": 90,
+     "product": false,
+     "misfit_deg": 3,
+     "matches": "NP1",
+     "angles_deg": [
+      3,
+      87
+     ],
+     "compare": "differ",
+     "label": "Liu 2024b"
+    },
+    {
+     "cite": "tong2022",
+     "strike": null,
+     "dip": 80,
+     "product": false,
+     "compare": "na",
+     "label": "Tong 2022"
+    },
+    {
+     "cite": "usgs",
+     "kind": "Mww",
+     "nps": [
+      [
+       199.68,
+       53.21,
+       -151.4
+      ],
+      [
+       91.59,
+       67.46,
+       -40.43
+      ]
+     ],
+     "product": true,
+     "misfit_deg": 31,
+     "compare": "partial",
+     "label": "USGS product"
+    }
+   ],
+   "compare": "partial",
+   "fm_depth_floor": null
+  },
+  {
+   "key": "depth",
+   "min_span": null,
+   "quantity": "Moment-centroid or main-slip depth",
+   "unit": "km",
+   "ours": {
+    "value": 15.4,
+    "lo": 8.0,
+    "hi": 15.8,
+    "source": "B1 final FF; bar incl. FM"
+   },
+   "published": [
+    {
+     "cite": "liu2024b",
+     "value": 6.9,
+     "lo": 6,
+     "hi": 7,
+     "product": false,
+     "compare": "agree",
+     "by_model": {
+      "FF": "agree",
+      "FM": "agree"
+     },
+     "label": "Liu 2024b"
+    },
+    {
+     "cite": "tong2022",
+     "value": 4,
+     "lo": 4,
+     "hi": 4,
+     "product": false,
+     "compare": "partial",
+     "by_model": {
+      "FF": "partial",
+      "FM": "agree"
+     },
+     "label": "Tong 2022"
+    },
+    {
+     "cite": "chen2021b",
+     "value": 8,
+     "lo": 8,
+     "hi": 8,
+     "product": false,
+     "compare": "agree",
+     "by_model": {
+      "FF": "agree",
+      "FM": "agree"
+     },
+     "label": "Chen 2021b"
+    },
+    {
+     "cite": "usgs",
+     "kind": "Mww",
+     "value": 23.5,
+     "lo": 23.5,
+     "hi": 23.5,
+     "product": true,
+     "compare": "partial",
+     "by_model": {
+      "FF": "agree",
+      "FM": "partial"
+     },
+     "label": "USGS product"
+    }
+   ],
+   "compare": "partial",
+   "fm_depth_floor": false
+  },
+  {
+   "key": "peak_slip",
+   "min_span": null,
+   "quantity": "Peak slip",
+   "unit": "m",
+   "ours": {
+    "value": 3.66,
+    "lo": 3.03,
+    "hi": 6.4,
+    "source": "B1 final; bar = test range"
+   },
+   "published": [
+    {
+     "cite": "liu2024b",
+     "value": 6.0,
+     "lo": 6.0,
+     "hi": 6.0,
+     "product": false,
+     "gap": 0.0,
+     "compare": "agree",
+     "label": "Liu 2024b"
+    },
+    {
+     "cite": "tong2022",
+     "value": 8,
+     "lo": 8,
+     "hi": 8,
+     "product": false,
+     "gap": 1.6,
+     "compare": "agree",
+     "label": "Tong 2022"
+    },
+    {
+     "cite": "chen2021b",
+     "value": 5.0,
+     "lo": 5.0,
+     "hi": 5.0,
+     "product": false,
+     "gap": 0.0,
+     "compare": "agree",
+     "label": "Chen 2021b"
+    },
+    {
+     "cite": "fan2022",
+     "value": 4.84,
+     "lo": 4.84,
+     "hi": 4.84,
+     "product": false,
+     "gap": 0.0,
+     "compare": "agree",
+     "label": "Fan 2022"
+    },
+    {
+     "cite": "he2024",
+     "value": 4,
+     "lo": 4,
+     "hi": 4,
+     "product": false,
+     "gap": 0.0,
+     "compare": "agree",
+     "label": "He 2024"
+    },
+    {
+     "cite": "hua2023",
+     "value": 6,
+     "lo": 6,
+     "hi": 6,
+     "product": false,
+     "gap": 0.0,
+     "compare": "agree",
+     "label": "Hua 2023"
+    },
+    {
+     "cite": "yang2022",
+     "value": 6.2,
+     "lo": 6.2,
+     "hi": 6.2,
+     "product": false,
+     "gap": 0.0,
+     "compare": "agree",
+     "label": "Yang 2022"
+    },
+    {
+     "cite": "chen2022",
+     "value": 4.2,
+     "lo": 4.2,
+     "hi": 4.2,
+     "product": false,
+     "gap": 0.0,
+     "compare": "agree",
+     "label": "Chen 2022"
+    },
+    {
+     "cite": "xu2023",
+     "value": 5.7,
+     "lo": 5.7,
+     "hi": 5.7,
+     "product": false,
+     "gap": 0.0,
+     "compare": "agree",
+     "label": "Xu 2023"
+    },
+    {
+     "cite": "wang2021c",
+     "value": 3.6,
+     "lo": 3.6,
+     "hi": 3.6,
+     "product": false,
+     "gap": 0.0,
+     "compare": "agree",
+     "label": "Wang 2021c"
+    },
+    {
+     "cite": "usgs",
+     "value": 3.99,
+     "lo": 3.99,
+     "hi": 3.99,
+     "product": true,
+     "gap": 0.0,
+     "compare": "agree",
+     "label": "USGS product"
+    }
+   ],
+   "compare": "agree",
+   "fm_depth_floor": null
+  },
+  {
+   "key": "length",
+   "min_span": null,
+   "quantity": "Along-strike extent (ours: L80)",
+   "unit": "km",
+   "ours": {
+    "value": 93,
+    "lo": 93,
+    "hi": 93,
+    "source": "B1 final, L80"
+   },
+   "published": [
+    {
+     "cite": "liu2024b",
+     "value": 158,
+     "lo": 158,
+     "hi": 158,
+     "product": false,
+     "gap": 65,
+     "compare": "differ",
+     "label": "Liu 2024b"
+    },
+    {
+     "cite": "tong2022",
+     "value": 140,
+     "lo": 140,
+     "hi": 140,
+     "product": false,
+     "gap": 47,
+     "compare": "partial",
+     "label": "Tong 2022"
+    },
+    {
+     "cite": "zhang2022",
+     "value": 170,
+     "lo": 170,
+     "hi": 170,
+     "product": false,
+     "gap": 77,
+     "compare": "differ",
+     "label": "Zhang 2022"
+    },
+    {
+     "cite": "chen2022",
+     "value": 170,
+     "lo": 170,
+     "hi": 170,
+     "product": false,
+     "gap": 77,
+     "compare": "differ",
+     "label": "Chen 2022"
+    },
+    {
+     "cite": "xu2023",
+     "value": 160,
+     "lo": 160,
+     "hi": 160,
+     "product": false,
+     "gap": 67,
+     "compare": "differ",
+     "label": "Xu 2023"
+    },
+    {
+     "cite": "wang2021c",
+     "value": 170,
+     "lo": 170,
+     "hi": 170,
+     "product": false,
+     "gap": 77,
+     "compare": "differ",
+     "label": "Wang 2021c"
+    }
+   ],
+   "compare": "partial",
+   "fm_depth_floor": null
+  },
+  {
+   "key": "duration",
+   "min_span": null,
+   "quantity": "Duration",
+   "unit": "s",
+   "ours": {
+    "value": 49.6,
+    "lo": 43.9,
+    "hi": 49.7,
+    "source": "B1 joint"
+   },
+   "published": [
+    {
+     "cite": "zhang2022",
+     "value": 38,
+     "lo": 38,
+     "hi": 38,
+     "product": false,
+     "gap": 5.9,
+     "compare": "agree",
+     "label": "Zhang 2022"
+    },
+    {
+     "cite": "chen2022",
+     "value": 36,
+     "lo": 36,
+     "hi": 36,
+     "product": false,
+     "gap": 7.9,
+     "compare": "partial",
+     "label": "Chen 2022"
+    }
+   ],
+   "compare": "partial",
+   "fm_depth_floor": null
+  },
+  {
+   "key": "rupture_speed",
+   "min_span": null,
+   "quantity": "Rupture speed",
+   "unit": "km/s",
+   "ours": {
+    "value": null
+   },
+   "published": [
+    {
+     "cite": "chen2022",
+     "value": 2.7,
+     "lo": 2.6,
+     "hi": 2.8,
+     "product": false,
+     "compare": "na",
+     "label": "Chen 2022"
+    },
+    {
+     "cite": "xu2023",
+     "value": 2.85,
+     "lo": 2.7,
+     "hi": 3.0,
+     "product": false,
+     "compare": "na",
+     "label": "Xu 2023"
+    },
+    {
+     "cite": "li2022b",
+     "value": 2.53,
+     "lo": 1.39,
+     "hi": 3.67,
+     "product": false,
+     "compare": "na",
+     "label": "Li 2022b"
+    }
+   ],
+   "compare": "na",
+   "fm_depth_floor": null
+  }
+ ]
+}

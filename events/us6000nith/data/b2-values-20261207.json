@@ -1,0 +1,246 @@
+{
+ "schema": "b2_values.v1",
+ "event_id": "us6000nith",
+ "generated": "2026-12-30",
+ "no_new_inversion": true,
+ "rules": "agree: gap between the ranges <= 0.1 Mw, 20 % (slip, extent, duration), 10 km, 20 deg between fault planes; partial: <= twice that; differ: beyond",
+ "source_files": [
+  "b1-final-20261230.json",
+  "fm-selected.json",
+  "lit.json (blit.v1)"
+ ],
+ "rows": [
+  {
+   "key": "Mw",
+   "min_span": 0.3,
+   "quantity": "Mw",
+   "unit": "",
+   "ours": {
+    "value": 7.019,
+    "lo": 7.015,
+    "hi": 7.019,
+    "source": "FM; bar incl. FF"
+   },
+   "published": [
+    {
+     "cite": "zhang2025",
+     "value": 7.1,
+     "lo": 7.1,
+     "hi": 7.1,
+     "product": false,
+     "gap": 0.081,
+     "compare": "agree",
+     "label": "Zhang 2025"
+    },
+    {
+     "cite": "wang2026",
+     "value": 7.04,
+     "lo": 7.04,
+     "hi": 7.04,
+     "product": false,
+     "gap": 0.021,
+     "compare": "agree",
+     "label": "Wang 2026"
+    },
+    {
+     "cite": "zhang2024",
+     "value": 7.1,
+     "lo": 7.1,
+     "hi": 7.1,
+     "product": false,
+     "gap": 0.081,
+     "compare": "agree",
+     "label": "Zhang 2024"
+    },
+    {
+     "cite": "usgs",
+     "kind": "Mww",
+     "value": 7.08,
+     "lo": 7.08,
+     "hi": 7.08,
+     "product": true,
+     "gap": 0.061,
+     "compare": "agree",
+     "label": "USGS product"
+    }
+   ],
+   "compare": "agree",
+   "fm_depth_floor": null
+  },
+  {
+   "key": "plane",
+   "min_span": null,
+   "quantity": "Fault plane (strike/dip)",
+   "unit": "",
+   "ours": {
+    "value": null
+   },
+   "published": [
+    {
+     "cite": "usgs",
+     "kind": "Mww",
+     "nps": [
+      [
+       202.65,
+       18.41,
+       75.81
+      ],
+      [
+       37.58,
+       72.17,
+       94.67
+      ]
+     ],
+     "product": true,
+     "misfit_deg": 13,
+     "compare": "agree",
+     "label": "USGS product"
+    }
+   ],
+   "compare": "agree",
+   "fm_depth_floor": null
+  },
+  {
+   "key": "depth",
+   "min_span": null,
+   "quantity": "Moment-centroid or main-slip depth",
+   "unit": "km",
+   "ours": {
+    "value": 23.2,
+    "lo": 20.0,
+    "hi": 23.2,
+    "source": "B1 final FF; bar incl. FM"
+   },
+   "published": [
+    {
+     "cite": "usgs",
+     "kind": "Mww",
+     "value": 23.5,
+     "lo": 23.5,
+     "hi": 23.5,
+     "product": true,
+     "compare": "agree",
+     "by_model": {
+      "FF": "agree",
+      "FM": "agree"
+     },
+     "label": "USGS product"
+    }
+   ],
+   "compare": "agree",
+   "fm_depth_floor": false
+  },
+  {
+   "key": "peak_slip",
+   "min_span": null,
+   "quantity": "Peak slip",
+   "unit": "m",
+   "ours": {
+    "value": 2.51,
+    "lo": 1.68,
+    "hi": 2.75,
+    "source": "B1 final; bar = test range"
+   },
+   "published": [
+    {
+     "cite": "kubota2025",
+     "value": 2.4,
+     "lo": 2.4,
+     "hi": 2.4,
+     "product": false,
+     "gap": 0.0,
+     "compare": "agree",
+     "label": "Kubota 2025"
+    },
+    {
+     "cite": "zhang2025",
+     "value": 1.5,
+     "lo": 1.5,
+     "hi": 1.5,
+     "product": false,
+     "gap": 0.18,
+     "compare": "agree",
+     "label": "Zhang 2025"
+    },
+    {
+     "cite": "shibata2025",
+     "value": 4.2,
+     "lo": 4.2,
+     "hi": 4.2,
+     "product": false,
+     "gap": 1.45,
+     "compare": "partial",
+     "label": "Shibata 2025"
+    },
+    {
+     "cite": "wang2026",
+     "value": 0.73,
+     "lo": 0.73,
+     "hi": 0.73,
+     "product": false,
+     "gap": 0.95,
+     "compare": "differ",
+     "label": "Wang 2026"
+    },
+    {
+     "cite": "zhang2024",
+     "value": 1.5,
+     "lo": 1.5,
+     "hi": 1.5,
+     "product": false,
+     "gap": 0.18,
+     "compare": "agree",
+     "label": "Zhang 2024"
+    },
+    {
+     "cite": "zhang2025b",
+     "value": 1.5,
+     "lo": 1.5,
+     "hi": 1.5,
+     "product": false,
+     "gap": 0.18,
+     "compare": "agree",
+     "label": "Zhang 2025b"
+    },
+    {
+     "cite": "usgs",
+     "value": 2.58,
+     "lo": 2.58,
+     "hi": 2.58,
+     "product": true,
+     "gap": 0.0,
+     "compare": "agree",
+     "label": "USGS product"
+    }
+   ],
+   "compare": "partial",
+   "fm_depth_floor": null
+  },
+  {
+   "key": "duration",
+   "min_span": null,
+   "quantity": "Duration",
+   "unit": "s",
+   "ours": {
+    "value": 15.8,
+    "lo": 15.6,
+    "hi": 33.3,
+    "source": "B1 joint"
+   },
+   "published": [
+    {
+     "cite": "shibata2025",
+     "value": 12,
+     "lo": 12,
+     "hi": 12,
+     "product": false,
+     "gap": 3.6,
+     "compare": "partial",
+     "label": "Shibata 2025"
+    }
+   ],
+   "compare": "partial",
+   "fm_depth_floor": null
+  }
+ ]
+}

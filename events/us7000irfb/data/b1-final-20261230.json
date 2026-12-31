@@ -1,0 +1,334 @@
+{
+ "schema": "m7_b1_final.v1",
+ "event": "87_us7000irfb",
+ "generated": "2026-12-30",
+ "no_new_inversion": true,
+ "final": {
+  "name": "A",
+  "reason": "researcher 2026-12-30: keep A, report the range (V5 passed the rule)",
+  "T_main_s": 10.0,
+  "t95_s": 24.5,
+  "peak_slip_m": 3.01,
+  "Mw": 7.006,
+  "L80_km": 38,
+  "centroid_depth_km": 16.8,
+  "strike": 260,
+  "dip": 82,
+  "rake": 289,
+  "objective": 0.146122858,
+  "avg_misfit": 0.13614668838519214
+ },
+ "seeds": [
+  "ctrl",
+  "s13",
+  "s29"
+ ],
+ "runs": {
+  "ctrl": {
+   "T_main_s": 10.0,
+   "t95_s": 24.5,
+   "peak_slip_m": 3.01,
+   "Mw": 7.006,
+   "L80_km": 38,
+   "centroid_depth_km": 16.8,
+   "strike": 260,
+   "dip": 82,
+   "rake": 289,
+   "objective": 0.146122858,
+   "avg_misfit": 0.13614668838519214
+  },
+  "s13": {
+   "T_main_s": 9.9,
+   "t95_s": 24.2,
+   "peak_slip_m": 3.46,
+   "Mw": 7.007,
+   "L80_km": 38,
+   "centroid_depth_km": 17.5,
+   "strike": 260,
+   "dip": 82,
+   "rake": 289,
+   "objective": 0.147025913,
+   "avg_misfit": 0.1361457515705548
+  },
+  "s29": {
+   "T_main_s": 10.1,
+   "t95_s": 24.5,
+   "peak_slip_m": 3.38,
+   "Mw": 7.006,
+   "L80_km": 35,
+   "centroid_depth_km": 16.9,
+   "strike": 260,
+   "dip": 82,
+   "rake": 288,
+   "objective": 0.145679176,
+   "avg_misfit": 0.13621063829521074
+  }
+ },
+ "duration_s": {
+  "value": 10.0,
+  "lo": 9.9,
+  "hi": 24.5
+ },
+ "bp": {
+  "frames": 108,
+  "usable": 0,
+  "near_slip": null
+ },
+ "caps": {
+  "2.0": {
+   "gain": -1.91,
+   "peak": 4.46,
+   "t95": 25.5,
+   "passes": false
+  },
+  "2.5": {
+   "gain": -0.75,
+   "peak": 3.73,
+   "t95": 24.9,
+   "passes": false
+  },
+  "3.125": {
+   "gain": 0.0,
+   "peak": 3.283333333333333
+  },
+  "4.0": {
+   "gain": 0.41,
+   "peak": 2.63,
+   "t95": 23.8,
+   "passes": false
+  },
+  "5.0": {
+   "gain": 1.2,
+   "peak": 2.21,
+   "t95": 23.4,
+   "passes": true
+  },
+  "6.0": {
+   "gain": 0.7,
+   "peak": 1.97,
+   "t95": 23.2,
+   "passes": false
+  }
+ },
+ "stage1": {
+  "seed_noise_pct": 0.92,
+  "plane": {
+   "resolved": false,
+   "a_plane": "NP1",
+   "other_plane": "NP2",
+   "mean_gap_pct": 1.75,
+   "noise_both_planes_pct": 0.92,
+   "a_r1_pct": 2.04,
+   "resolved_at_median_noise": false,
+   "text": "three seeds per plane: NP2 mean objective +1.75 % against NP1; larger seed noise 0.92 %: not resolved"
+  },
+  "peak_slip_range_m": [
+   1.96,
+   3.85
+  ],
+  "vmax_status": "lower_bound_only",
+  "vmax_text": "caps <= 3.125 km/s are worse by more than the noise 0.92 %; flat above, no upper bound",
+  "candidates": {
+   "V2": {
+    "mean_gain_pct": -1.91,
+    "margin_noise_units": -2.06,
+    "margin_pooled": -0.94,
+    "data_misfit_change_pct": 1.49,
+    "n_seeds": 3,
+    "objectives": [
+     0.148764566,
+     0.149559513,
+     0.148880392
+    ],
+    "edge_pct": 2.8,
+    "t95_s": 25.5,
+    "peak_slip_m": 4.46,
+    "passes": false,
+    "reasons": [
+     "gain -1.91 % <= noise 0.92 %",
+     "data misfit +1.49 %"
+    ],
+    "best_seed_run": "V2"
+   },
+   "V2.5": {
+    "mean_gain_pct": -0.75,
+    "margin_noise_units": -0.81,
+    "margin_pooled": -0.37,
+    "data_misfit_change_pct": 0.62,
+    "n_seeds": 3,
+    "objectives": [
+     0.146825925,
+     0.148606464,
+     0.146667466
+    ],
+    "edge_pct": 3.9,
+    "t95_s": 24.9,
+    "peak_slip_m": 3.73,
+    "passes": false,
+    "reasons": [
+     "gain -0.75 % <= noise 0.92 %",
+     "data misfit +0.62 %"
+    ],
+    "best_seed_run": "V2.5_s29"
+   },
+   "V4": {
+    "mean_gain_pct": 0.41,
+    "margin_noise_units": 0.44,
+    "margin_pooled": 0.2,
+    "data_misfit_change_pct": -0.24,
+    "n_seeds": 3,
+    "objectives": [
+     0.145937398,
+     0.146787733,
+     0.144300982
+    ],
+    "edge_pct": 6.1,
+    "t95_s": 23.8,
+    "peak_slip_m": 2.63,
+    "passes": false,
+    "reasons": [
+     "gain 0.41 % <= noise 0.92 %"
+    ],
+    "best_seed_run": "V4_s29"
+   },
+   "V5": {
+    "mean_gain_pct": 1.2,
+    "margin_noise_units": 1.3,
+    "margin_pooled": 0.59,
+    "data_misfit_change_pct": -0.48,
+    "n_seeds": 3,
+    "objectives": [
+     0.144983023,
+     0.144305617,
+     0.144258425
+    ],
+    "edge_pct": 8.7,
+    "t95_s": 23.4,
+    "peak_slip_m": 2.21,
+    "passes": true,
+    "reasons": [],
+    "best_seed_run": "V5_s29"
+   },
+   "V6": {
+    "mean_gain_pct": 0.7,
+    "margin_noise_units": 0.75,
+    "margin_pooled": 0.34,
+    "data_misfit_change_pct": -0.47,
+    "n_seeds": 3,
+    "objectives": [
+     0.144904256,
+     0.146214411,
+     0.144652665
+    ],
+    "edge_pct": 10.4,
+    "t95_s": 23.2,
+    "peak_slip_m": 1.97,
+    "passes": false,
+    "reasons": [
+     "gain 0.70 % <= noise 0.92 %",
+     "edge share 4 -> 10 %"
+    ],
+    "best_seed_run": "V6_s29"
+   }
+  },
+  "time_caps": {
+   "T10": {
+    "t_latest_s": 10.0,
+    "data_misfit_change_pct": 3.16,
+    "t95_s": 14.9,
+    "allowed": false
+   },
+   "T17": {
+    "t_latest_s": 17.2,
+    "data_misfit_change_pct": 1.02,
+    "t95_s": 21.8,
+    "allowed": false
+   }
+  },
+  "review": "Common to the speed-cap candidates: slip spreads out, peak slip drops, the moment-rate function starts and ends 1-2 s earlier; the main pulse is kept. The second pulse at 20-25 s and the side patches at +-28 km remain in both. No usable BP frames to compare. ",
+  "fm": {
+   "source": "mechanism.json",
+   "profile": "v05",
+   "eps_signed": 0.1319,
+   "non_dc_pct": 26.4,
+   "iso_over_m0": 0.0,
+   "fm_class": [
+    3,
+    [
+     "shallow indeterminate"
+    ]
+   ],
+   "stability_deg": 34.982,
+   "depth_km": 8.0,
+   "centroid": {
+    "time_s": 15.0,
+    "north_km": 0.0,
+    "east_km": 0.0,
+    "depth_km": 8.0,
+    "duration_s": 30.0
+   },
+   "reading": "within 1 sigma of the artefact range (17.2-40.8 %)"
+  },
+  "bp": {
+   "arrays": {
+    "AK": {
+     "stations": 153,
+     "psf": "unresolved",
+     "half_power_km2": 3777,
+     "sidelobe": 0.204,
+     "cutoff_s": -0.44,
+     "frames_before_pP": 0,
+     "bp_end20_s": null
+    },
+    "AU": {
+     "stations": 33,
+     "psf": "unresolved",
+     "half_power_km2": 7919,
+     "sidelobe": 0.676,
+     "cutoff_s": -0.64,
+     "frames_before_pP": 0,
+     "bp_end20_s": null
+    },
+    "NA": {
+     "stations": 88,
+     "psf": "unresolved",
+     "half_power_km2": 14498,
+     "sidelobe": 0.833,
+     "cutoff_s": -0.35,
+     "frames_before_pP": 0,
+     "bp_end20_s": null
+    }
+   },
+   "psf_pass": [],
+   "PxpP": {},
+   "min25_sandbox": {},
+   "status": "no PSF pass (AK, AU, NA)"
+  },
+  "contamination": {
+   "events_M65_in_windows": [],
+   "flag": false,
+   "minor": false,
+   "text": "no other M >= 6.5 in the windows",
+   "other": [
+    {
+     "id": "us7000irfm",
+     "dt_s": 2090.6,
+     "mag": 6,
+     "distance_deg": 0.1,
+     "depth_km": 10,
+     "place": "Solomon Islands",
+     "windows": [
+      "wphase",
+      "ff_surface"
+     ],
+     "moment_ratio": 0.032
+    }
+   ]
+  },
+  "confidence": "III",
+  "for_researcher": [
+   "Adoption of V5 is weak: 1.3 x own noise, 0.59 x the median noise of the 62 events."
+  ],
+  "lesson_refs": []
+ }
+}

@@ -1,0 +1,152 @@
+{
+ "schema": "b2_values.v1",
+ "event_id": "us6000h519",
+ "generated": "2026-12-30",
+ "no_new_inversion": true,
+ "rules": "agree: gap between the ranges <= 0.1 Mw, 20 % (slip, extent, duration), 10 km, 20 deg between fault planes; partial: <= twice that; differ: beyond",
+ "source_files": [
+  "b1-final-20261230.json",
+  "fm-selected.json",
+  "lit.json (blit.v1)"
+ ],
+ "rows": [
+  {
+   "key": "Mw",
+   "min_span": 0.3,
+   "quantity": "Mw",
+   "unit": "",
+   "ours": {
+    "value": 7.36,
+    "lo": 7.357,
+    "hi": 7.36,
+    "source": "FM; bar incl. FF"
+   },
+   "published": [
+    {
+     "cite": "usgs",
+     "kind": "Mww",
+     "value": 7.3,
+     "lo": 7.3,
+     "hi": 7.3,
+     "product": true,
+     "gap": 0.057,
+     "compare": "agree",
+     "label": "USGS product"
+    }
+   ],
+   "compare": "agree",
+   "fm_depth_floor": null
+  },
+  {
+   "key": "plane",
+   "min_span": null,
+   "quantity": "Fault plane (strike/dip)",
+   "unit": "",
+   "ours": {
+    "value": null
+   },
+   "published": [
+    {
+     "cite": "usgs",
+     "kind": "Mww",
+     "nps": [
+      [
+       184.47,
+       40.42,
+       80.16
+      ],
+      [
+       17.3,
+       50.3,
+       98.28
+      ]
+     ],
+     "product": true,
+     "misfit_deg": 8,
+     "compare": "agree",
+     "label": "USGS product"
+    }
+   ],
+   "compare": "agree",
+   "fm_depth_floor": null
+  },
+  {
+   "key": "depth",
+   "min_span": null,
+   "quantity": "Moment-centroid or main-slip depth",
+   "unit": "km",
+   "ours": {
+    "value": 46.8,
+    "lo": 45.6,
+    "hi": 50.0,
+    "source": "B1 final FF; bar incl. FM"
+   },
+   "published": [
+    {
+     "cite": "usgs",
+     "kind": "Mww",
+     "value": 60.5,
+     "lo": 60.5,
+     "hi": 60.5,
+     "product": true,
+     "compare": "partial",
+     "by_model": {
+      "FF": "partial",
+      "FM": "partial"
+     },
+     "label": "USGS product"
+    }
+   ],
+   "compare": "partial",
+   "fm_depth_floor": false
+  },
+  {
+   "key": "peak_slip",
+   "min_span": null,
+   "quantity": "Peak slip",
+   "unit": "m",
+   "ours": {
+    "value": 1.73,
+    "lo": 1.18,
+    "hi": 2.33,
+    "source": "B1 final; bar = test range"
+   },
+   "published": [
+    {
+     "cite": "usgs",
+     "value": 1.88,
+     "lo": 1.88,
+     "hi": 1.88,
+     "product": true,
+     "gap": 0.0,
+     "compare": "agree",
+     "label": "USGS product"
+    }
+   ],
+   "compare": "agree",
+   "fm_depth_floor": null
+  },
+  {
+   "key": "rupture_speed",
+   "min_span": null,
+   "quantity": "Rupture speed",
+   "unit": "km/s",
+   "ours": {
+    "value": null
+   },
+   "published": [
+    {
+     "cite": "satoh2023",
+     "value": 2.3,
+     "lo": 2.3,
+     "hi": 2.3,
+     "product": false,
+     "compare": "na",
+     "label": "Satoh 2023"
+    }
+   ],
+   "compare": "na",
+   "fm_depth_floor": null
+  }
+ ]
+}

@@ -1,0 +1,702 @@
+{
+  "schema": "b2_definition_review.v1",
+  "event": "78_us7000c7y0",
+  "review_sha256": "e2ff5ec740357d89dede40ef284c1c9e608d041de61677692d092ce4f48d9b9d",
+  "selected_model_sha256": "1f64a1f84c1c2d3bd175fdb1f05ba63c9a79f4507c274d7f76b6ccbc5e122252",
+  "reviewed_quantities": [
+    {
+      "event": "78_us7000c7y0",
+      "quantity": "length",
+      "old_label": "partial",
+      "review_status": "partly_pending",
+      "citations": [
+        {
+          "cite": "aknc2021",
+          "status": "pending",
+          "doi": "10.1007/s10518-021-01146-5",
+          "url": "https://doi.org/10.1007/s10518-021-01146-5",
+          "page": 5,
+          "value": 40,
+          "reason": "Asperity extent is reported, but the exact threshold and correspondence to central 80% moment are not established.",
+          "source": "independent_own.json",
+          "access": "package"
+        },
+        {
+          "cite": "sakkas2021",
+          "status": "different",
+          "doi": "10.3390/rs13091665",
+          "url": "https://doi.org/10.3390/rs13091665",
+          "page": 1,
+          "value": 35,
+          "reason": "The stated 35 km is the fitted fault-plane length, not moment L80.",
+          "source": "independent_own.json",
+          "access": "fulltext"
+        },
+        {
+          "cite": "ganas2021",
+          "status": "different",
+          "doi": "10.1007/s11600-021-00599-1",
+          "url": "https://doi.org/10.1007/s11600-021-00599-1",
+          "page": 17,
+          "value": 40,
+          "reason": "The reported 40 km is a uniform-slip fault model length, not moment L80.",
+          "source": "independent_own.json",
+          "access": "fulltext"
+        },
+        {
+          "cite": "chousianitis2021",
+          "status": "pending",
+          "doi": "10.1029/2021gl094162",
+          "url": "https://doi.org/10.1029/2021gl094162",
+          "page": null,
+          "value": 30,
+          "reason": "A main slip-patch extent is reported; the threshold relative to central 80% moment needs verification.",
+          "source": "independent_own.json",
+          "access": "abstract"
+        },
+        {
+          "cite": "aktug2021",
+          "status": "different",
+          "doi": "10.3906/yer-2101-18",
+          "url": "https://doi.org/10.3906/yer-2101-18",
+          "page": null,
+          "value": 43.1,
+          "reason": "43.1 km is a uniform-slip finite-source model length, not moment L80.",
+          "source": "independent_own.json",
+          "access": "abstract"
+        }
+      ],
+      "selected_model_run": "edge1_s13",
+      "selected_model_sha256": "1f64a1f84c1c2d3bd175fdb1f05ba63c9a79f4507c274d7f76b6ccbc5e122252",
+      "ff_centroid_depth_km": 28.5681,
+      "ff_peak_slip_cell_centre_depth_km": 17.304,
+      "fm_centroid_depth_km": 6.0,
+      "page_l80_projected_discrete_km": 63.0,
+      "same_model_l80_column_interpolated_km": 62.486
+    },
+    {
+      "event": "78_us7000c7y0",
+      "quantity": "duration",
+      "old_label": "differ",
+      "review_status": "pending",
+      "citations": [
+        {
+          "cite": "kutschera2026",
+          "status": "pending",
+          "doi": "10.31223/x5h23w",
+          "url": "https://doi.org/10.31223/x5h23w",
+          "page": 27,
+          "value": "18 (B), 17 (C)",
+          "reason": "Durations of dynamic models B/C are given; numerical end criterion and time origin remain to be aligned.",
+          "source": "independent_own.json",
+          "access": "fulltext"
+        },
+        {
+          "cite": "sun2024",
+          "status": "pending",
+          "doi": "10.1093/gji/ggae082",
+          "url": "https://doi.org/10.1093/gji/ggae082",
+          "page": null,
+          "value": 20,
+          "reason": "Source-time-function total duration is given; end threshold and time origin remain to be aligned.",
+          "source": "independent_own.json",
+          "access": "abstract"
+        },
+        {
+          "cite": "plicka2022b",
+          "status": "pending",
+          "doi": "10.1002/essoar.10510843.1",
+          "url": "https://doi.org/10.1002/essoar.10510843.1",
+          "page": null,
+          "value": 20,
+          "reason": "Multiple-point-source duration is given; end criterion and time origin remain to be aligned.",
+          "source": "independent_own.json",
+          "access": "abstract"
+        },
+        {
+          "cite": "chousianitis2021",
+          "status": "pending",
+          "doi": "10.1029/2021GL094162",
+          "url": "https://doi.org/10.1029/2021GL094162",
+          "page": null,
+          "value": 32,
+          "reason": "Published total source duration ~32 s has 20 s and 12 s episodes; end criterion and origin need comparison to Tmain and t95.",
+          "source": "independent_own.json",
+          "access": "publisher full text section 3.2"
+        }
+      ],
+      "selected_model_run": "edge1_s13",
+      "selected_model_sha256": "1f64a1f84c1c2d3bd175fdb1f05ba63c9a79f4507c274d7f76b6ccbc5e122252",
+      "ff_centroid_depth_km": 28.5681,
+      "ff_peak_slip_cell_centre_depth_km": 17.304,
+      "fm_centroid_depth_km": 6.0,
+      "page_l80_projected_discrete_km": 63.0,
+      "same_model_l80_column_interpolated_km": 62.486
+    },
+    {
+      "event": "78_us7000c7y0",
+      "quantity": "depth",
+      "old_label": "partial",
+      "review_status": "confirmed_different",
+      "citations": [
+        {
+          "cite": "chousianitis2021",
+          "status": "different",
+          "doi": "10.1029/2021gl094162",
+          "url": "https://doi.org/10.1029/2021gl094162",
+          "page": null,
+          "value": 7,
+          "reason": "Peak-slip depth is not the FF/FM centroid; a selected FF max-slip cell-centre depth can be shown separately.",
+          "source": "independent_own.json",
+          "access": "abstract"
+        }
+      ],
+      "selected_model_run": "edge1_s13",
+      "selected_model_sha256": "1f64a1f84c1c2d3bd175fdb1f05ba63c9a79f4507c274d7f76b6ccbc5e122252",
+      "ff_centroid_depth_km": 28.5681,
+      "ff_peak_slip_cell_centre_depth_km": 17.304,
+      "fm_centroid_depth_km": 6.0,
+      "page_l80_projected_discrete_km": 63.0,
+      "same_model_l80_column_interpolated_km": 62.486
+    }
+  ],
+  "b2": {
+    "studies": [
+      {
+        "cite": "lentas2021",
+        "method": {
+          "en": "Strong-motion slip inversion and aftershock relocation",
+          "zh": "强震动滑动反演与余震重定位"
+        },
+        "finding": {
+          "en": "Slip up to about 2.5 m; bilateral, then mainly westward rupture. The fault plane (from GCMT), its size and the 15 s duration are assumed.",
+          "zh": "滑动最大约 2.5 m；先双侧、后以向西为主。断层面（取自 GCMT）、尺度与 15 秒持续时间为假定。"
+        },
+        "compare": "partial",
+        "note": {
+          "en": "Full text.",
+          "zh": "全文。"
+        }
+      },
+      {
+        "cite": "triantafyllou2021",
+        "method": {
+          "en": "Tsunami field survey and video records",
+          "zh": "海啸野外调查与视频记录"
+        },
+        "finding": {
+          "en": "Tsunami source area 1960 km² with about 1 m sea-surface displacement; this is not fault slip.",
+          "zh": "海啸源面积 1960 km²，海面位移约 1 m；这不是断层滑动。"
+        },
+        "compare": "na",
+        "note": {
+          "en": "Full text.",
+          "zh": "全文。"
+        }
+      },
+      {
+        "cite": "madlazim2021",
+        "method": {
+          "en": "Back-projection with two arrays",
+          "zh": "两个台阵的反投影"
+        },
+        "finding": {
+          "en": "High-frequency radiators spread over more than 64 km, mostly westward; three slopes give 1.9, 3.3 and 5 km/s.",
+          "zh": "高频辐射源分布超过 64 km，以向西为主；三条斜率给出 1.9、3.3 与 5 km/s。"
+        },
+        "compare": "na",
+        "note": {
+          "en": "Abstract only.",
+          "zh": "仅摘要。"
+        }
+      },
+      {
+        "cite": "bulut2021",
+        "method": {
+          "en": "Seismic, GPS and SAR analysis",
+          "zh": "地震、GPS 与 SAR 分析"
+        },
+        "finding": {
+          "en": "Mw 6.92; two north-dipping planes, gentle below 9 km (1.1 m average slip) and steep above (1.2 m).",
+          "zh": "Mw 6.92；两段北倾断层面，9 km 以下缓倾（平均滑动 1.1 m），以上陡倾（1.2 m）。"
+        },
+        "compare": "na",
+        "note": {
+          "en": "Abstract only.",
+          "zh": "仅摘要。"
+        }
+      },
+      {
+        "cite": "usgs_us7000c7y0",
+        "method": {
+          "en": "Agency moment tensor and finite fault",
+          "zh": "机构矩张量与有限断层"
+        },
+        "finding": {
+          "en": "Mww 7.0, 11.5 km; finite fault peak slip 4.64 m",
+          "zh": "Mww 7.0, 11.5 km；有限断层最大滑动 4.64 m"
+        },
+        "compare": "partial",
+        "note": {
+          "en": "Agency product; comparison only.",
+          "zh": "机构产品；仅作对照。"
+        }
+      }
+    ],
+    "feedback": [],
+    "verdict": {
+      "en": "Different definitions and comparisons requiring further checks are documented with their sources in the expanded details.",
+      "zh": "定义不同的量、仍需核对的比较及其来源见展开内容。"
+    },
+    "values": {
+      "rows": [
+        {
+          "quantity": {
+            "en": "M<sub>w</sub>",
+            "zh": "M<sub>w</sub>"
+          },
+          "ours": {
+            "en": "7.00 (FM), 7.00 (FF)",
+            "zh": "7.00 (FM), 7.00 (FF)"
+          },
+          "published": [
+            {
+              "cite": "aknc2021",
+              "text": {
+                "en": "7.00",
+                "zh": "7.00"
+              }
+            },
+            {
+              "cite": "sakkas2021",
+              "text": {
+                "en": "7.01",
+                "zh": "7.01"
+              }
+            },
+            {
+              "cite": "lentas2021",
+              "text": {
+                "en": "7.00",
+                "zh": "7.00"
+              }
+            },
+            {
+              "cite": "ganas2021",
+              "text": {
+                "en": "6.92",
+                "zh": "6.92"
+              }
+            },
+            {
+              "cite": "kutschera2026",
+              "text": {
+                "en": "6.97–6.99",
+                "zh": "6.97–6.99"
+              }
+            },
+            {
+              "cite": "usgs_us7000c7y0",
+              "text": {
+                "en": "7.01 (product)",
+                "zh": "7.01（产品）"
+              }
+            }
+          ],
+          "compare": "agree",
+          "note": {
+            "en": "6 agree, 0 partly, 0 differ.",
+            "zh": "6 项一致，0 项部分一致，0 项不一致。"
+          }
+        },
+        {
+          "quantity": {
+            "en": "Fault plane",
+            "zh": "断层面"
+          },
+          "ours": {
+            "en": "94/45/-90 · 274/45/-90",
+            "zh": "94/45/-90 · 274/45/-90"
+          },
+          "published": [
+            {
+              "cite": "aknc2021",
+              "text": {
+                "en": "285°/38°",
+                "zh": "285°/38°"
+              }
+            },
+            {
+              "cite": "usgs_us7000c7y0",
+              "text": {
+                "en": "276/29/-88 or 93/61/-91 (product)",
+                "zh": "276/29/-88 或 93/61/-91（产品）"
+              }
+            }
+          ],
+          "compare": "partial",
+          "note": {
+            "en": "The published fault is closer to our NP2; our plane is not resolved.",
+            "zh": "发表的断层面更接近本分析 NP2；本分析节面未分辨。"
+          }
+        },
+        {
+          "quantity": {
+            "en": "Peak slip",
+            "zh": "最大滑动"
+          },
+          "ours": {
+            "en": "1.2 (1.0–1.7) m",
+            "zh": "1.2 (1.0–1.7) m"
+          },
+          "published": [
+            {
+              "cite": "aknc2021",
+              "text": {
+                "en": "2.5–3 m",
+                "zh": "2.5–3 m"
+              }
+            },
+            {
+              "cite": "lentas2021",
+              "text": {
+                "en": "2.5 m",
+                "zh": "2.5 m"
+              }
+            },
+            {
+              "cite": "kutschera2026",
+              "text": {
+                "en": "2.46–2.6 m",
+                "zh": "2.46–2.6 m"
+              }
+            },
+            {
+              "cite": "sun2024",
+              "text": {
+                "en": "3.3 m",
+                "zh": "3.3 m"
+              }
+            },
+            {
+              "cite": "chousianitis2021",
+              "text": {
+                "en": "4.6 m",
+                "zh": "4.6 m"
+              }
+            },
+            {
+              "cite": "plicka2022b",
+              "text": {
+                "en": "2.4 m",
+                "zh": "2.4 m"
+              }
+            },
+            {
+              "cite": "usgs_us7000c7y0",
+              "text": {
+                "en": "4.37–4.64 m (product)",
+                "zh": "4.37–4.64 m（产品）"
+              }
+            }
+          ],
+          "compare": "partial",
+          "note": {
+            "en": "0 agree, 4 partly, 3 differ.",
+            "zh": "0 项一致，4 项部分一致，3 项不一致。"
+          }
+        },
+        {
+          "quantity": {
+            "en": "Rupture speed",
+            "zh": "破裂速度"
+          },
+          "ours": {
+            "en": "not measured; caps 2–6 km/s tested",
+            "zh": "未测定；检验上限 2–6 km/s"
+          },
+          "published": [
+            {
+              "cite": "madlazim2021",
+              "text": {
+                "en": "1.9–5 km/s",
+                "zh": "1.9–5 km/s"
+              }
+            }
+          ],
+          "compare": "na",
+          "note": {
+            "en": "A cap is not a rupture speed.",
+            "zh": "上限不等于破裂速度。"
+          }
+        }
+      ],
+      "metrics": [
+        {
+          "label": {
+            "en": "Rows shown",
+            "zh": "主表物理量"
+          },
+          "value": "4"
+        },
+        {
+          "label": {
+            "en": "Different definitions",
+            "zh": "定义不同"
+          },
+          "value": "0"
+        },
+        {
+          "label": {
+            "en": "Rows in details",
+            "zh": "移至详情"
+          },
+          "value": "3"
+        },
+        {
+          "label": {
+            "en": "Studies retained",
+            "zh": "保留的研究"
+          },
+          "value": "13"
+        }
+      ],
+      "links": [
+        {
+          "href": "data/b2-values-definition-aware-20261231.json",
+          "label": {
+            "en": "Values and model provenance",
+            "zh": "数值与模型来源"
+          }
+        },
+        {
+          "href": "data/b2-definition-review-20261231.json",
+          "label": {
+            "en": "Definition review and provenance",
+            "zh": "定义核对与来源"
+          }
+        },
+        {
+          "href": "data/b2-values-20261207.json",
+          "label": {
+            "en": "Historical automated comparison data",
+            "zh": "历史自动比较数据"
+          }
+        }
+      ],
+      "figure": {
+        "src": "b2-definition-aware-20261231.png",
+        "primary": true,
+        "alt": {
+          "en": "Values by definition",
+          "zh": "按定义列出的数值"
+        },
+        "caption": {
+          "en": "Blue circles: this model; orange squares: published values. L80 uses projected cells; the FF peak-slip depth is a subfault centre. Ranges retain their definitions.",
+          "zh": "蓝色圆点为本模型，橙色方块为发表值。L80 使用投影单元；FF 峰滑动深度为子断层中心。各区间保留原定义。"
+        }
+      }
+    },
+    "details": [
+      {
+        "summary": {
+          "en": "Depth definitions",
+          "zh": "深度定义"
+        },
+        "paragraphs": [
+          {
+            "en": "FF moment centroid 28.57 km; FF maximum-slip subfault centre 17.30 km; FM point centroid 6 km. The peak is a cell centre.",
+            "zh": "FF 矩心深 28.57 km；FF 最大滑动子断层中心深 17.30 km；FM 点源矩心深 6 km。峰值深度是网格中心。"
+          },
+          {
+            "en": "[[ganas2021]]: 5.1 km.",
+            "zh": "[[ganas2021]]：5.1 km。"
+          },
+          {
+            "en": "[[chousianitis2021]]: 7 km.",
+            "zh": "[[chousianitis2021]]：7 km。"
+          },
+          {
+            "en": "[[usgs_us7000c7y0]]: 11.5 km (product).",
+            "zh": "[[usgs_us7000c7y0]]：11.5 km（产品）。"
+          },
+          {
+            "en": "[[chousianitis2021]] (7 km): Peak-slip depth is not the FF/FM centroid; a selected FF max-slip cell-centre depth can be shown separately. Definitions differ.",
+            "zh": "[[chousianitis2021]] (7 km)：峰值滑动深度与矩心深度的区别已确认定义不同。"
+          }
+        ]
+      },
+      {
+        "summary": {
+          "en": "Length definitions",
+          "zh": "长度定义"
+        },
+        "paragraphs": [
+          {
+            "en": "This FF model: L80 63 km (projected-cell thresholds); 62.49 km with strike-column interpolation on the same model.",
+            "zh": "本 FF 模型：L80 63 km（投影单元阈值）；同模型按走向列插值为 62.49 km。"
+          },
+          {
+            "en": "[[aknc2021]]: 40 km.",
+            "zh": "[[aknc2021]]：40 km。"
+          },
+          {
+            "en": "[[sakkas2021]]: 35 km.",
+            "zh": "[[sakkas2021]]：35 km。"
+          },
+          {
+            "en": "[[ganas2021]]: 37–43 km.",
+            "zh": "[[ganas2021]]：37–43 km。"
+          },
+          {
+            "en": "[[chousianitis2021]]: 30 km.",
+            "zh": "[[chousianitis2021]]：30 km。"
+          },
+          {
+            "en": "[[aktug2021]]: 43.1 km.",
+            "zh": "[[aktug2021]]：43.1 km。"
+          },
+          {
+            "en": "[[aknc2021]] (40 km): Asperity extent is reported, but the exact threshold and correspondence to central 80% moment are not established. Common definition remains to be checked.",
+            "zh": "[[aknc2021]] (40 km)：其长度边界与本模型矩分位长度的对应关系仍待核对。"
+          },
+          {
+            "en": "[[sakkas2021]] (35 km): The stated 35 km is the fitted fault-plane length, not moment L80. Definitions differ.",
+            "zh": "[[sakkas2021]] (35 km)：其长度边界与本模型矩分位长度的对应关系已确认定义不同。"
+          },
+          {
+            "en": "[[ganas2021]] (40 km): The reported 40 km is a uniform-slip fault model length, not moment L80. Definitions differ.",
+            "zh": "[[ganas2021]] (40 km)：其长度边界与本模型矩分位长度的对应关系已确认定义不同。"
+          },
+          {
+            "en": "[[chousianitis2021]] (30 km): A main slip-patch extent is reported; the threshold relative to central 80% moment needs verification. Common definition remains to be checked.",
+            "zh": "[[chousianitis2021]] (30 km)：其长度边界与本模型矩分位长度的对应关系仍待核对。"
+          },
+          {
+            "en": "[[aktug2021]] (43.1 km): 43.1 km is a uniform-slip finite-source model length, not moment L80. Definitions differ.",
+            "zh": "[[aktug2021]] (43.1 km)：其长度边界与本模型矩分位长度的对应关系已确认定义不同。"
+          }
+        ]
+      },
+      {
+        "summary": {
+          "en": "Duration definitions",
+          "zh": "持续时间定义"
+        },
+        "paragraphs": [
+          {
+            "en": "This FF model: Tmain 44 s; t95 39.9 s. These are separate measures.",
+            "zh": "本 FF 模型：Tmain 44 秒；t95 39.9 秒。二者是不同指标。"
+          },
+          {
+            "en": "[[kutschera2026]]: 17–18 s.",
+            "zh": "[[kutschera2026]]：17–18 秒。"
+          },
+          {
+            "en": "[[sun2024]]: 20 s.",
+            "zh": "[[sun2024]]：20 秒。"
+          },
+          {
+            "en": "[[plicka2022b]]: 20 s.",
+            "zh": "[[plicka2022b]]：20 秒。"
+          },
+          {
+            "en": "[[kutschera2026]] (18 (B), 17 (C) s): Durations of dynamic models B/C are given; numerical end criterion and time origin remain to be aligned. Common definition remains to be checked.",
+            "zh": "[[kutschera2026]] (18 (B), 17 (C) s)：其时间起点和结束判据与本模型时间指标的对应关系仍待核对。"
+          },
+          {
+            "en": "[[sun2024]] (20 s): Source-time-function total duration is given; end threshold and time origin remain to be aligned. Common definition remains to be checked.",
+            "zh": "[[sun2024]] (20 s)：其时间起点和结束判据与本模型时间指标的对应关系仍待核对。"
+          },
+          {
+            "en": "[[plicka2022b]] (20 s): Multiple-point-source duration is given; end criterion and time origin remain to be aligned. Common definition remains to be checked.",
+            "zh": "[[plicka2022b]] (20 s)：其时间起点和结束判据与本模型时间指标的对应关系仍待核对。"
+          },
+          {
+            "en": "[[chousianitis2021]] (32 s): Published total source duration ~32 s has 20 s and 12 s episodes; end criterion and origin need comparison to Tmain and t95. Common definition remains to be checked.",
+            "zh": "[[chousianitis2021]] (32 s)：其时间起点和结束判据与本模型时间指标的对应关系仍待核对。"
+          }
+        ]
+      },
+      {
+        "summary": {
+          "en": "Historical automated comparison figure",
+          "zh": "历史自动比较图"
+        },
+        "figures": [
+          {
+            "src": "b2-values-20261207.png",
+            "primary": false,
+            "alt": {
+              "en": "Historical automatic comparison with superseded classifications",
+              "zh": "历史自动比较，旧分类已过时"
+            },
+            "caption": {
+              "en": "Historical automatically scored comparison; classifications predate the definition review.",
+              "zh": "历史自动评分图；分类产生于物理量定义核对之前。"
+            },
+            "aux": true
+          }
+        ]
+      },
+      {
+        "summary": {
+          "en": "Study descriptions without aggregate labels",
+          "zh": "未汇总判色的研究描述"
+        },
+        "paragraphs": [
+          {
+            "en": "[[aknc2021]] — InSAR and GPS slip inversion; ground-motion simulation; Mw 7.0 on a north-dipping plane (285/38/−80), slip 2.5–3 m over about 40 km, west-northwest of the epicentre. The rupture speed used in the simulation is assumed. Full text, checked package.",
+            "zh": "[[aknc2021]] — InSAR 与 GPS 滑动反演；地震动模拟；Mw 7.0，北倾断层面（285/38/−80），滑动 2.5–3 m，长约 40 km，位于震中西北西侧。模拟所用破裂速度为假定值。 全文，已核验提取包。"
+          },
+          {
+            "en": "[[sakkas2021]] — GNSS and InSAR fault model; Mw 7.01; a 35 km long fault that dips north at 60° above 6 km and 40° below, with 1.76 m average slip. Full text.",
+            "zh": "[[sakkas2021]] — GNSS 与 InSAR 断层模型；Mw 7.01；断层长 35 km，北倾，6 km 以上倾角 60°、以下 40°，平均滑动 1.76 m。 全文。"
+          },
+          {
+            "en": "[[ganas2021]] — Geodetic uniform-slip inversion and field observations; A 40 km × 15 km fault with 1.7 m average slip and a centroid depth of 5.1 km; dip and rake are fixed. Full text.",
+            "zh": "[[ganas2021]] — 大地测量均匀滑动反演与野外观测；断层 40 km × 15 km，平均滑动 1.7 m，质心深度 5.1 km；倾角与滑动角固定。 全文。"
+          },
+          {
+            "en": "[[kutschera2026]] — Dynamic rupture and tsunami simulation; Mw 6.97–6.99, peak slip 2.5–2.6 m, 17–18 s, bilateral then westward. These are tuned forward models, not inversions. Full text. Preprint.",
+            "zh": "[[kutschera2026]] — 动态破裂与海啸模拟；Mw 6.97–6.99，最大滑动 2.5–2.6 m，17–18 秒，先双侧后向西。这些是调参正演模型，不是反演。 全文。预印本。"
+          },
+          {
+            "en": "[[sun2024]] — Joint inversion of high-rate GNSS, strong motion and InSAR; About 20 s long with moment-rate peaks at about 4, 7.5 and 15 s; peak slip about 3.3 m, mostly west of the hypocentre. Abstract only.",
+            "zh": "[[sun2024]] — 高频 GNSS、强震动与 InSAR 联合反演；持续约 20 秒，矩率峰值约在 4、7.5 与 15 秒；最大滑动约 3.3 m，主要在震源以西。 仅摘要。"
+          },
+          {
+            "en": "[[chousianitis2021]] — Joint inversion of GPS, strong motion and teleseismic data; One main patch about 30 km long; maximum slip 4.6 m at 7 km depth; rupture toward the southwest and up dip. Abstract only.",
+            "zh": "[[chousianitis2021]] — GPS、强震动与远震资料联合反演；单一主滑动区长约 30 km；最大滑动 4.6 m，深 7 km；向西南与上倾方向破裂。 仅摘要。"
+          },
+          {
+            "en": "[[plicka2022b]] — Multiple point sources and kinematic slip model; Three subevents over 20 s; slip about 2.4 m; rupture westward and up dip. Abstract only. Preprint.",
+            "zh": "[[plicka2022b]] — 多点源与运动学滑动模型；20 秒内三个子事件；滑动约 2.4 m；向西并向上倾方向破裂。 仅摘要。预印本。"
+          },
+          {
+            "en": "[[aktug2021]] — GPS uniform-slip inversion of 62 sites; A 43.1 km × 16 km rupture with 1.42 m of slip on a north-dipping normal fault reaching about 13 km depth. Abstract only.",
+            "zh": "[[aktug2021]] — 62 个 GPS 测点的均匀滑动反演；破裂 43.1 km × 16 km，北倾正断层滑动 1.42 m，延伸至约 13 km 深。 仅摘要。"
+          }
+        ]
+      },
+      {
+        "summary": {
+          "en": "Historical automated conclusion",
+          "zh": "历史自动结论"
+        },
+        "paragraphs": [
+          {
+            "en": "Superseded automated assessment retained for provenance.",
+            "zh": "保留已被本次定义核对取代的自动结论供追溯。"
+          },
+          {
+            "en": "Of 7 quantities, 1 agree (M<sub>w</sub>), 4 partly agree (fault plane, centroid or main-slip depth, peak slip, along-strike extent), 1 differ (duration) and 1 cannot be compared. 12 published studies are listed. Published values are not inputs (D-04).",
+            "zh": "7 个物理量中 1 个一致（M<sub>w</sub>），4 个部分一致（断层面、质心或主滑动深度、最大滑动、沿走向范围），1 个不一致（持续时间），1 个不可比。列出 12 项发表研究。发表数值不是输入（D-04）。"
+          }
+        ]
+      }
+    ]
+  },
+  "science_source_updates": {},
+  "science_sources_append": []
+}

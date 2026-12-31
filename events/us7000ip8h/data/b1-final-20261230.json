@@ -1,0 +1,319 @@
+{
+ "schema": "m7_b1_final.v1",
+ "event": "86_us7000ip8h",
+ "generated": "2026-12-30",
+ "no_new_inversion": true,
+ "final": {
+  "name": "A",
+  "reason": "no candidate passed the rule",
+  "T_main_s": 14.9,
+  "t95_s": 25.3,
+  "peak_slip_m": 0.45,
+  "Mw": 6.988,
+  "L80_km": 28,
+  "centroid_depth_km": 578.7,
+  "strike": 240,
+  "dip": 13,
+  "rake": 277,
+  "objective": 0.125571191,
+  "avg_misfit": 0.09316467506075597
+ },
+ "seeds": [
+  "ctrl",
+  "s13",
+  "s29"
+ ],
+ "runs": {
+  "ctrl": {
+   "T_main_s": 14.9,
+   "t95_s": 25.3,
+   "peak_slip_m": 0.45,
+   "Mw": 6.988,
+   "L80_km": 28,
+   "centroid_depth_km": 578.7,
+   "strike": 240,
+   "dip": 13,
+   "rake": 277,
+   "objective": 0.125571191,
+   "avg_misfit": 0.09316467506075597
+  },
+  "s13": {
+   "T_main_s": 14.7,
+   "t95_s": 25.7,
+   "peak_slip_m": 0.46,
+   "Mw": 6.988,
+   "L80_km": 28,
+   "centroid_depth_km": 578.8,
+   "strike": 240,
+   "dip": 13,
+   "rake": 278,
+   "objective": 0.133371189,
+   "avg_misfit": 0.09329467621533381
+  },
+  "s29": {
+   "T_main_s": 15.0,
+   "t95_s": 23.4,
+   "peak_slip_m": 0.41,
+   "Mw": 6.988,
+   "L80_km": 34,
+   "centroid_depth_km": 578.5,
+   "strike": 240,
+   "dip": 13,
+   "rake": 276,
+   "objective": 0.124088824,
+   "avg_misfit": 0.09315952631465484
+  }
+ },
+ "duration_s": {
+  "value": 14.9,
+  "lo": 14.7,
+  "hi": 25.7
+ },
+ "bp": {
+  "frames": 29,
+  "usable": 10,
+  "near_slip": {
+   "n": 10,
+   "within_25km": 10,
+   "median_km": 2.9,
+   "max_km": 2.9
+  }
+ },
+ "caps": {
+  "2.0": {
+   "gain": -12.03,
+   "peak": 0.54,
+   "t95": 28.7,
+   "passes": false
+  },
+  "2.5": {
+   "gain": -4.82,
+   "peak": 0.51,
+   "t95": 26.0,
+   "passes": false
+  },
+  "3.125": {
+   "gain": 0.0,
+   "peak": 0.44
+  },
+  "4.0": {
+   "gain": 2.59,
+   "peak": 0.4,
+   "t95": 21.7,
+   "passes": false
+  },
+  "5.0": {
+   "gain": 4.72,
+   "peak": 0.38,
+   "t95": 21.8,
+   "passes": false
+  },
+  "6.0": {
+   "gain": 5.08,
+   "peak": 0.35,
+   "t95": 19.6,
+   "passes": false
+  }
+ },
+ "stage1": {
+  "seed_noise_pct": 7.48,
+  "plane": {
+   "resolved": false,
+   "a_plane": "NP2",
+   "other_plane": "NP1",
+   "mean_gap_pct": -0.44,
+   "noise_both_planes_pct": 7.48,
+   "a_r1_pct": 0.27,
+   "resolved_at_median_noise": false,
+   "text": "three seeds per plane: NP1 mean objective -0.44 % against NP2; larger seed noise 7.48 %: not resolved"
+  },
+  "peak_slip_range_m": [
+   0.35,
+   0.56
+  ],
+  "vmax_status": "lower_bound_only",
+  "vmax_text": "caps <= 2.5 km/s are worse by more than the noise 7.48 %; flat above, no upper bound",
+  "candidates": {
+   "V2": {
+    "mean_gain_pct": -12.03,
+    "margin_noise_units": -1.61,
+    "margin_pooled": -5.94,
+    "data_misfit_change_pct": 0.78,
+    "n_seeds": 3,
+    "objectives": [
+     0.142940789,
+     0.147194833,
+     0.138961762
+    ],
+    "edge_pct": 2.3,
+    "t95_s": 28.7,
+    "peak_slip_m": 0.54,
+    "passes": false,
+    "reasons": [
+     "gain -12.03 % <= noise 7.48 %",
+     "data misfit +0.78 %"
+    ],
+    "best_seed_run": "V2_s29"
+   },
+   "V2.5": {
+    "mean_gain_pct": -4.82,
+    "margin_noise_units": -0.64,
+    "margin_pooled": -2.38,
+    "data_misfit_change_pct": 0.21,
+    "n_seeds": 3,
+    "objectives": [
+     0.134197116,
+     0.136401042,
+     0.130893201
+    ],
+    "edge_pct": 2.0,
+    "t95_s": 26.0,
+    "peak_slip_m": 0.51,
+    "passes": false,
+    "reasons": [
+     "gain -4.82 % <= noise 7.48 %",
+     "data misfit +0.21 %"
+    ],
+    "best_seed_run": "V2.5_s29"
+   },
+   "V4": {
+    "mean_gain_pct": 2.59,
+    "margin_noise_units": 0.35,
+    "margin_pooled": 1.28,
+    "data_misfit_change_pct": -0.39,
+    "n_seeds": 3,
+    "objectives": [
+     0.120586596,
+     0.126130924,
+     0.12638329
+    ],
+    "edge_pct": 2.3,
+    "t95_s": 21.7,
+    "peak_slip_m": 0.4,
+    "passes": false,
+    "reasons": [
+     "gain 2.59 % <= noise 7.48 %"
+    ],
+    "best_seed_run": "V4"
+   },
+   "V5": {
+    "mean_gain_pct": 4.72,
+    "margin_noise_units": 0.63,
+    "margin_pooled": 2.33,
+    "data_misfit_change_pct": -0.41,
+    "n_seeds": 3,
+    "objectives": [
+     0.120815307,
+     0.122139931,
+     0.12201038
+    ],
+    "edge_pct": 2.4,
+    "t95_s": 21.8,
+    "peak_slip_m": 0.38,
+    "passes": false,
+    "reasons": [
+     "gain 4.72 % <= noise 7.48 %"
+    ],
+    "best_seed_run": "V5"
+   },
+   "V6": {
+    "mean_gain_pct": 5.08,
+    "margin_noise_units": 0.68,
+    "margin_pooled": 2.51,
+    "data_misfit_change_pct": -0.81,
+    "n_seeds": 3,
+    "objectives": [
+     0.121172346,
+     0.12233305,
+     0.120079964
+    ],
+    "edge_pct": 2.5,
+    "t95_s": 19.6,
+    "peak_slip_m": 0.35,
+    "passes": false,
+    "reasons": [
+     "gain 5.08 % <= noise 7.48 %"
+    ],
+    "best_seed_run": "V6_s29"
+   }
+  },
+  "time_caps": {
+   "T15": {
+    "t_latest_s": 14.9,
+    "data_misfit_change_pct": 0.12,
+    "t95_s": 18.3,
+    "allowed": true
+   },
+   "T20": {
+    "t_latest_s": 20.1,
+    "data_misfit_change_pct": 0.21,
+    "t95_s": 21.2,
+    "allowed": true
+   }
+  },
+  "review": null,
+  "fm": {
+   "source": "mechanism.json",
+   "profile": "v05",
+   "eps_signed": 0.0495,
+   "non_dc_pct": 9.9,
+   "iso_over_m0": 0.0,
+   "fm_class": [
+    3,
+    [
+     "gate failed: source_solver_qc_failed,unstable_quadrant"
+    ]
+   ],
+   "stability_deg": 64.139,
+   "depth_km": 560.0,
+   "centroid": {
+    "time_s": 0.0,
+    "north_km": 100.0,
+    "east_km": 0.0,
+    "depth_km": 560.0,
+    "duration_s": 75.0
+   },
+   "reading": "below the GCMT artefact mean 17.2 %"
+  },
+  "bp": {
+   "arrays": {
+    "AK": {
+     "stations": 121,
+     "psf": "unresolved",
+     "half_power_km2": 5457,
+     "sidelobe": 0.435,
+     "cutoff_s": 114.18,
+     "frames_before_pP": 19,
+     "bp_end20_s": 13.0
+    },
+    "AU": {
+     "stations": 77,
+     "psf": "pass",
+     "half_power_km2": 348,
+     "sidelobe": 0.122,
+     "cutoff_s": 94.86,
+     "frames_before_pP": 10,
+     "bp_end20_s": 14.0
+    }
+   },
+   "psf_pass": [
+    "AU"
+   ],
+   "PxpP": {},
+   "min25_sandbox": {},
+   "status": "PSF pass AU; frames before pP: AU 10"
+  },
+  "contamination": {
+   "events_M65_in_windows": [],
+   "flag": false,
+   "minor": false,
+   "text": "no other M >= 6.5 in the windows",
+   "other": []
+  },
+  "confidence": "III",
+  "for_researcher": [
+   "The other plane NP1 has the lower three-seed mean (-0.44 %, within noise); A's lower-objective plane is a single-seed choice."
+  ],
+  "lesson_refs": []
+ }
+}
