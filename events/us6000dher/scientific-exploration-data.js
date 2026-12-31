@@ -162,8 +162,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "断层面"
       },
       "title": {
-        "en": "Did the rupture use both nodal planes, one after the other?",
-        "zh": "破裂是否先后使用了两个节面？"
+        "en": "Can the observations distinguish alternative fault geometries?",
+        "zh": "观测能否区分不同断层几何？"
       },
       "background": {
         "en": "The 2011 intraslab earthquake off Miyagi was explained by one reactivated outer-rise fault at about 60° to the slab surface [[ohta2011]] [[nakajima2011]].",
@@ -174,16 +174,16 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "我们的两个单面模型拟合相同：三个种子的平均值只差 0.05%，噪声为 4.5%。先后使用两个面会造成这种结果，断层面分辨力弱也会。"
       },
       "approach": {
-        "en": "Fit a two-plane model with the published order and compare it with single planes at equal numbers of parameters.",
-        "zh": "按文献给出的先后顺序拟合双面模型，并在参数数目相同时与单面模型比较。"
+        "en": "Compare both single-plane models using repeat seeds, matched waveforms and suitable near-field observations. Assess more complex geometries only where the data can identify them.",
+        "zh": "用重复种子、相同波形与适用近场观测比较两个单面模型；仅在数据具有识别能力时评估更复杂的几何。"
       },
       "hypotheses": {
-        "en": "H1: two conjugate faults in sequence. H2: one fault; our data cannot tell which.",
-        "zh": "H1：两条共轭断层先后破裂。H2：只有一条断层，但我们的数据无法判断是哪一条。"
+        "en": "H1: one plane explains the observations. H2: the observations cannot distinguish the alternatives. H3: a more complex geometry is supported.",
+        "zh": "H1：一个断层面能够解释观测。H2：观测无法区分候选方案。H3：数据支持更复杂的几何。"
       },
       "test": {
-        "en": "H1 predicts a gain larger than the seed noise, mainly after the first seconds, and two aftershock bands. H2 predicts no such gain. The two-plane fit is not yet run.",
-        "zh": "H1 预测改善大于种子噪声、且主要出现在最初几秒之后，并有两条余震带；H2 预测没有这种改善。双面拟合尚未进行。"
+        "en": "Compare held-out fits, repeat-seed variability and synthetic recovery before increasing geometry complexity. Tests are planned.",
+        "zh": "比较留出数据拟合、重复种子变化与合成恢复，再判断是否增加几何复杂度。检验计划中。"
       },
       "preSources": [
         "ohta2011",
@@ -215,28 +215,28 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "破裂范围"
       },
       "title": {
-        "en": "Why do published rupture lengths differ by almost a factor of two?",
-        "zh": "为什么已发表的破裂长度相差近一倍？"
+        "en": "How do finite-fault and high-frequency images constrain rupture extent?",
+        "zh": "有限断层与高频成像分别如何约束破裂范围？"
       },
       "background": {
         "en": "The 2011 intraslab event was described by one uniform-slip rectangle from GPS [[ohta2011]]. Such models do not show where high-frequency energy comes from.",
         "zh": "2011 年板内地震由 GPS 给出的均匀滑动矩形断层描述 [[ohta2011]]，这类模型不能说明高频能量来自何处。"
       },
       "finding": {
-        "en": "Our L80 is 22–28 km; the selected FF model has Tmain 16.1 s and t95 15.9 s. One back-projection study reports 56 km and 30 s using its own definitions. L80 holds 80 % of the moment, so it is shorter than a total extent by definition. The 29 usable frames of the pP-corrected Australian track all lie within 23 km of our slip and show no longer extent, but this is one array.",
-        "zh": "我们的 L80 为 22–28 km；选定 FF 模型的 Tmain 为 16.1 秒、t95 为 15.9 秒。一项反投影研究按其自身定义给出 56 km 和 30 秒。L80 只包含 80% 的矩，按定义短于总长度。澳大利亚台阵经 pP 校正后的 29 个可用帧都在滑动区 23 km 以内，未显示更长的范围，但这只是一个台阵。"
+        "en": "Our selected FF has L80 28.1 km, Tmain 16.1 s and t95 about 16 s. Continuous BP peaks and the historical AU P×pP track are displayed as diagnostics; their physical times are not independently aligned with the FF clock.",
+        "zh": "所选 FF 的 L80 为 28.1 km、Tmain 为 16.1 秒、t95 约 16 秒。连续 BP 峰与历史 AU P×pP 轨迹作为诊断显示；其物理时间尚未独立对齐 FF 时钟。"
       },
       "approach": {
-        "en": "Apply the published North American array settings to our data and calibrate them with an aftershock.",
-        "zh": "将已发表的北美台阵设置用于我们的数据，并用余震标定。"
+        "en": "Test array and depth-phase sensitivity with synthetic and observed events, comparing matched spatial and timing definitions.",
+        "zh": "使用合成及实际事件检验台阵和深度震相敏感性，并统一空间与时间定义进行比较。"
       },
       "hypotheses": {
         "en": "H1: weak, late, high-frequency energy came from beyond the main slip. H2: depth phases or array smearing lengthened the image.",
         "zh": "H1：主滑动区之外有较晚、较弱的高频能量。H2：深度震相或台阵拖尾拉长了图像。"
       },
       "test": {
-        "en": "H1 predicts the same late sources in several arrays after depth phases are removed; H2 predicts that they vanish or move with the array. Not yet run.",
-        "zh": "H1 预测去除深度震相后多个台阵仍有相同的晚期震源；H2 预测它们消失或随台阵移动。尚未进行。"
+        "en": "Compare source patterns across arrays and depth-phase treatments against their resolution and timing controls. Tests are planned.",
+        "zh": "结合分辨率与时间控制，比较不同台阵及深度震相处理下的源分布。检验计划中。"
       },
       "preSources": [
         "ohta2011"

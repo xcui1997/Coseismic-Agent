@@ -337,8 +337,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "俯冲海岭控制近海沟的慢地震 [[tonegawa2020]]，但它是否也能阻止大破裂尚不清楚。"
       },
       "finding": {
-        "en": "The selected FF has L80 27.9 km and a 23.2 km moment centroid. Its Tmain is 15.8 s and t95 is 33.4 s; the fault plane is unresolved.",
-        "zh": "所选 FF 的 L80 为 27.9 km、矩心深度为 23.2 km；Tmain 为 15.8 秒、t95 为 33.4 秒，断层面未分辨。"
+        "en": "The selected FF has L80 27.9 km and a 23.2 km moment centroid. Its Tmain is 15.8 s and t95 is about 33 s; the fault plane is unresolved.",
+        "zh": "所选 FF 的 L80 为 27.9 km、矩心深度为 23.2 km；Tmain 为 15.8 秒、t95 约 33 秒，断层面未分辨。"
       },
       "approach": {
         "en": "Compare candidate slip edges with mapped seamount geometry and with predicted offshore and onshore observations.",
