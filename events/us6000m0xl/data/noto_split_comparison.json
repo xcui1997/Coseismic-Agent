@@ -1,0 +1,155 @@
+{
+  "event": "us6000m0xl",
+  "status": "solver_completed_independent_postprocessing_wrapper_failed",
+  "comparison": "Same observed data, weights and windows; one seed. 203 vs 812 cells and different segment constraints; fitted-data improvements do not establish a preferred model.",
+  "models": {
+    "A": {
+      "cols": [
+        29
+      ],
+      "rows": 7,
+      "Mw": 7.537317505204023,
+      "M0_Nm": 2.546691025199999e+20,
+      "t05_s": 13.927445267230505,
+      "t50_s": 30.276157621062964,
+      "t95_s": 44.055246663511866,
+      "main_pulse_end_s": 49.47,
+      "peak_slip_m": 3.63651642,
+      "peak_cell_latlon": [
+        37.642078,
+        137.500473
+      ],
+      "centroid_depth_km": 11.094877495386356,
+      "segment_moment_frac": [
+        1.0
+      ],
+      "objective": 0.139422014,
+      "avg_misfit": 0.12957779813223647,
+      "solution_sha256": "3d720825f9529f73720d9c58f5385ac685a8e3504b6db143b83a4e9c2ae941cc"
+    },
+    "split": {
+      "cols": [
+        30,
+        28
+      ],
+      "rows": 14,
+      "Mw": 7.537849066036648,
+      "M0_Nm": 2.551370907279993e+20,
+      "t05_s": 13.516298901179468,
+      "t50_s": 29.95419480165534,
+      "t95_s": 44.06189689933424,
+      "main_pulse_end_s": 49.870000000000005,
+      "peak_slip_m": 5.93621704,
+      "peak_cell_latlon": [
+        37.643116,
+        137.522202
+      ],
+      "centroid_depth_km": 10.726218297091066,
+      "segment_moment_frac": [
+        0.465,
+        0.535
+      ],
+      "objective": 0.142038047,
+      "avg_misfit": 0.12731675433570638,
+      "solution_sha256": "650cde82354fb295327edc9ce5170aa120b738c195107546c77e20edb69a83ca"
+    }
+  },
+  "boundary_moment_fractions": {
+    "A": {
+      "edge_cell_width_strike_km": 4.68105968354692,
+      "edge_cell_width_dip_km": 4.2874569968802545,
+      "top_row_fraction": 0.1055755046605565,
+      "bottom_row_fraction": 0.0691094330872659,
+      "start_col_fraction": 0.015628118843696158,
+      "end_col_fraction": 0.025491922403465338,
+      "segment_moment_fractions": [
+        1.0
+      ]
+    },
+    "split": {
+      "edge_cell_width_strike_km": 2.34052984177346,
+      "edge_cell_width_dip_km": 2.1437284984401273,
+      "top_row_fraction": 0.06289535227595557,
+      "bottom_row_fraction": 0.03127971435759641,
+      "start_col_fraction": 0.0122788689447739,
+      "end_col_fraction": 0.01433346045283044,
+      "segment_moment_fractions": [
+        0.4650286058034885,
+        0.5349713941965115
+      ],
+      "top_two_rows_fraction": 0.15635780860466628,
+      "bottom_two_rows_fraction": 0.07252587213878298,
+      "start_two_columns_fraction": 0.028726806749606197,
+      "end_two_columns_fraction": 0.033544009910828565,
+      "internal_segment_seam_two_adjacent_columns_fraction": 0.012108512295037161
+    }
+  },
+  "common_waveform_fit": {
+    "P": {
+      "positive_weight_records": 57,
+      "baseline_nrmse": 0.5587392969901719,
+      "candidate_nrmse": 0.5342165467246914
+    },
+    "SH": {
+      "positive_weight_records": 32,
+      "baseline_nrmse": 0.5278534878494979,
+      "candidate_nrmse": 0.5141851042938818
+    },
+    "Rayleigh": {
+      "positive_weight_records": 54,
+      "baseline_nrmse": 0.3478576540464016,
+      "candidate_nrmse": 0.3452872349039522
+    },
+    "Love": {
+      "positive_weight_records": 31,
+      "baseline_nrmse": 0.4137389669547649,
+      "candidate_nrmse": 0.4133698823563666
+    }
+  },
+  "metric_definitions": {
+    "t95_s": "95% of integrated model scalar moment; relative to FF model origin",
+    "main_pulse_end_s": "First post-peak model time with moment rate below 10% of peak for 10 consecutive seconds; not the same as t95",
+    "boundary_moment_fractions": "First or last model cell row or column moment divided by total; compare the fine model two-row/two-column bands for approximately the same physical widths as coarse one-row/one-column bands",
+    "waveform_nrmse": "square root of weighted pooled SSE divided by weighted pooled observation energy, matched records and windows; no fit re-alignment"
+  },
+  "setup": {
+    "body_records": 89,
+    "surface_records": 85,
+    "A_cells": 203,
+    "split_cells": 812,
+    "split_columns": [
+      30,
+      28
+    ],
+    "split_rows": 14,
+    "optimizer_seed": -7,
+    "solver_exit_code": 0,
+    "solver_binary_sha256": "c408c42632ad107da5d2a764eed42dfabe1f509af1f967643e94013c600fefb2",
+    "wrapper_exit_code": 1,
+    "wrapper_status": "systemd unit exited 1 after solver completed because its system Python lacked obspy; metrics independently computed in existing ff-env, no inversion restarted",
+    "green_files_sha256_checked": 178,
+    "same_observation_and_processing_files_sha256_checked": {
+      "waveforms_body.txt": "962c9cd9f6f9c2f8e66db615155924c0cb91c9165df4d7414f1e65845e849c35",
+      "waveforms_surf.txt": "f32d09edbc01d49f299d9389faf29d1f1c352bf86b8f9d16cef62bb988134dd8",
+      "wavelets_body.txt": "8a33e11bb915b7ec5a33e6daddd91d8766ba3c727c762aa43cb9033d2df86b36",
+      "wavelets_surf.txt": "9653261ba2c7a257a6678a0686c1eb115484ef864ad1a22b0ace43c5ce8e93ea",
+      "Wavelets_tele_body.txt": "78cc7387e845fe9b20149b71609ee61c846b3ad8273b92d7a7d3fff0f75ea3c6",
+      "Wavelets_surf_tele.txt": "00df01592c053d8d8b4dcc97045eb50f8e27947e6460211d05a2e66abe21ecdc",
+      "channels_body.txt": "285a321a6a5fdd48299d9f46ec3cc8be2a01f6398d2e0f0489413b8eae07fd20",
+      "channels_surf.txt": "a15f3c034e9e8dc3e9191d4f4a8f3d4d97aa3af9d385b9f2f8dd2891c7917e2e",
+      "filtro_tele.txt": "0f7fa842208375865466fff86e8f10577b5bab8b134b04888d315fa56eaa8e68",
+      "surf_filter.txt": "6e8a477cf749b08a25b910c088b86c6e90180fd69b878d7a0520728439896856",
+      "instrumental_response.txt": "e35940730a9608096cf023f4c44c110ccafd74588c5820bc191d1a503f4e1e7a",
+      "body_wave_weight.txt": "f0234ff64659505155a5e4f2541698833fa13a32d219503dbe78806a1c85c2e3",
+      "vel_model.txt": "d303ff7efe63a42f121978af3bf0a4c3221caa1a6246cdcccc9e34cc34bbf0dc",
+      "tele_waves.json": "903f12fc43d4a1c6cdbbfa75997908fc1575a0b8416456c1c24283ffe2cd916f",
+      "surf_waves.json": "53d978fe46f14f780c12fcb0988fa61a36aa6cac4fa37ba6b62cda874ab88bde"
+    },
+    "single_split_forward_test_max_relative_l2": {
+      "body": 0.000664393094888999,
+      "surface": 0.00020145257594383944
+    },
+    "fine_grid_max_horizontal_point_difference_m": 60.158182174118416
+  },
+  "interpretation": "Descriptive single-seed spatial-parameterization sensitivity; no new independent held-out prediction, no change to A selection, and historical oversized single-segment solution remains outside the comparison."
+}
