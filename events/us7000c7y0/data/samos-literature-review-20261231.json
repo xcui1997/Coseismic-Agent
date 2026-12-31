@@ -1,0 +1,44 @@
+{
+  "event": "us7000c7y0",
+  "review_date_utc": "2026-12-31",
+  "sources": [
+    {
+      "id": "sun2024",
+      "doi": "10.1093/gji/ggae082",
+      "access": "full article HTML",
+      "url": "https://doi.org/10.1093/gji/ggae082",
+      "locations": "Summary, section 3.1, Fig. 5, section 4.1",
+      "findings": "Joint high-rate GNSS, strong-motion and InSAR inversion; source-time function approximately 20 s with peaks near 4, 7.5 and 15 s. End criterion should be matched before direct t95 comparison."
+    },
+    {
+      "id": "aknc2021",
+      "doi": "10.1007/s10518-021-01146-5",
+      "edition": "Research Square preprint 10.21203/rs.3.rs-215817/v1",
+      "pdf_sha256": "986ad29b59f18378f67ed2a0bf9e55f7bdc1999642e0a3869e1b36ba6a6f9576",
+      "pages": "5, 19",
+      "findings": "Static GPS and InSAR model, NNE-dipping 285/38/-80, Mw 7.0, peak slip 2.5–3 m, main asperity about 40 km. The 2.8 km/s ground-motion simulation speed is prescribed, not measured."
+    },
+    {
+      "id": "sakkas2021",
+      "doi": "10.3390/rs13091665",
+      "pdf_sha256": "101fb8413764ae6b2da176c07c1d0aa244f6834584aaeb290917bd5e999ceb3c",
+      "pages": "1, 13, 20",
+      "findings": "GNSS/InSAR two-segment north-dipping model, 60° above 6 km and 40° below, average slip 1.76 m, Mw 7.01. InSAR correction uses GNSS; shared information matters when comparing or combining."
+    },
+    {
+      "id": "lentas2021",
+      "doi": "10.1007/s10518-021-01260-4",
+      "edition": "accepted manuscript",
+      "pdf_sha256": "ac49ea4f708ef9bf672f5f847fa8333201bb1e4dc04d763d6f368440547d2e8e",
+      "pages": "2, 14–15",
+      "findings": "Strong-motion inversion with maximum slip about 2.5 m; model dimensions and 15 s source duration are assumed."
+    }
+  ],
+  "run_definitions": {
+    "source": "b1-final-20261230.json and B1 RESULT.json",
+    "selected": "extended grid edge1_s13, Tmain 43.96 s, t95 39.9 s, peak slip 1.18 m",
+    "tests": "T20/T30 on original A NP1 grid; onset-time caps 20.2/30.4 s; t95 26.9/36.6 s; data misfit +6.77/+0.28 percent versus original-grid control",
+    "solver": "model_parameters.f95 bounds each subfault rupture onset by t_latest; this is not a total-duration cap"
+  },
+  "remaining": "Full-text verify remaining individual sources and onset/cumulative-moment comparisons before any agreement label."
+}

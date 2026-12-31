@@ -122,8 +122,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "本分析得到 模型中的三个脉冲，Tmain 为 44.0 秒、t95 为 43.0 秒、L80 为 60 km、滑动仅 0.9–1.6 m；USGS 模型为 2.4 m。没有台阵通过分辨率检查，反投影不能证实晚期矩。"
       },
       "approach": {
-        "en": "Limit the source to 20 and 30 s and compare the misfit; repeat with a crust that includes water and sediment.",
-        "zh": "将震源限制在 20 与 30 秒并比较误差；再用含水层与沉积层的地壳模型重复。"
+        "en": "Test shorter subfault onset-time caps and compare their resulting moment rates and fits; repeat with crustal models including water and sediment.",
+        "zh": "检验较短子断层起始时间上限，比较所得矩率与拟合，并使用包含水层和沉积层的地壳模型重复。"
       },
       "hypotheses": {
         "en": "H1: a long, low-slip rupture. H2: a compact rupture followed by reflected waves. H3: a second small source.",

@@ -131,8 +131,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "对汤加—克马德克的两次大地震，倾斜海底使简单震源显得复杂：平层模型需要额外脉冲，而倾斜海底模型不需要 [[lundgren1989]]。"
       },
       "finding": {
-        "en": "The main pulse ends at 10 s, but the range reaches 24 s because of the second pulse. Removing it raises the data misfit by 3 %. It remains with every speed cap. Peak slip is 3.0 m, with a range of 2.0–3.9 m. Back-projection gives no usable frame.",
-        "zh": "主脉冲在 10 秒结束，但因第二脉冲，范围可到 24 秒。去除它会使数据误差增加 3%。各速度上限下它都存在。最大滑动 3.0 m，范围 2.0–3.9 m。反投影没有可用帧。"
+        "en": "The main pulse ends at 10 s and the selected model has a later pulse. An onset cap of 10.0 s produces t95 14.9 s and raises data misfit by 3.16%; it does not directly remove all moment release after 10 s. Peak slip is 3.0 m (2.0–3.9 m).",
+        "zh": "主脉冲在 10 秒结束，所选模型存在较晚脉冲。10.0 秒起始时间上限得到 t95 14.9 秒，数据误差增加 3.16%；此设置并不直接去掉 10 秒之后的全部矩释放。峰值滑动为 3.0 m（2.0–3.9 m）。"
       },
       "approach": {
         "en": "Compute synthetics with a sloping sea floor and repeat the inversion, or use a nearby smaller event as an empirical Green’s function.",

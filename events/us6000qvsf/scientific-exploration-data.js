@@ -118,8 +118,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "更北的 1989 年地震曾使一条古老破碎带重新活动 [[das1993]]。年轻的板块边界可能在一次地震中破裂多条断层。"
       },
       "finding": {
-        "en": "The moment rate has several pulses; the selected model has Tmain 37.8 s and t95 35.0 s. Limiting the source to 17.5 s or 26 s raises the data misfit by 4.7% and 2.2%. All speed caps from 2 to 5 km/s fit within the noise, so a slow rupture cannot be separated from several sub-events. No back-projection frame is usable.",
-        "zh": "矩率有多个脉冲；选定模型的 Tmain 为 37.8 秒、t95 为 35.0 秒。把震源限制在 17.5 秒或 26 秒内，数据误差分别增加 4.7% 与 2.2%。2–5 km/s 的速度上限拟合差异都在噪声内，因此无法区分慢破裂与多个子事件。没有可用的反投影帧。"
+        "en": "The selected FF has Tmain 37.8 s and t95 35.0 s. Onset caps of 17.5 / 26.2 s produce t95 23.8 / 28.4 s and data-misfit increases of 4.71% / 2.20%. Tested speed caps 2–5 km/s fit within seed noise.",
+        "zh": "所选 FF 的 Tmain 为 37.8 秒、t95 为 35.0 秒。17.5 / 26.2 秒起始时间上限得到 t95 23.8 / 28.4 秒，数据误差增加 4.71% / 2.20%。测试的 2–5 km/s 速度上限拟合差别在种子噪声内。"
       },
       "approach": {
         "en": "Fit the P and SH waves with several point sources whose times, places and mechanisms are free.",

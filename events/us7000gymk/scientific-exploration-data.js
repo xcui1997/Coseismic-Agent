@@ -117,8 +117,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "1980 年洛亚蒂群岛附近最大地震（M<sub>s</sub> 7.2）的体波震源时间为 11 秒 [[vidale1983]]；2021 年 M<sub>w</sub> 7.7 地震持续约 50 秒 [[ye2021]]。"
       },
       "finding": {
-        "en": "The selected FF model has Tmain 35.9 s and t95 32.1 s with 1.3 m peak slip over about 50 km. Limiting rupture to 24 s raises the data misfit by 2 %, more than our rule allows. No back-projection frame is usable, so nothing independent confirms the late part.",
-        "zh": "选定 FF 模型的 Tmain 为 35.9 秒、t95 为 32.1 秒，约 50 km 范围内最大滑动 1.3 m。把破裂限制在 24 秒，数据误差增加 2%，超过本规则允许值。没有可用的反投影帧，因此晚期部分缺乏独立证据。"
+        "en": "The selected FF has Tmain 35.9 s, t95 32.1 s and peak slip 1.3 m. An A-grid onset cap of 24.1 s gives t95 22.5 s and raises data misfit by 2.03%.",
+        "zh": "所选 FF 的 Tmain 为 35.9 秒、t95 为 32.1 秒，峰值滑动 1.3 m。A 网格 24.1 秒起始时间上限得到 t95 22.5 秒，数据误差增加 2.03%。"
       },
       "approach": {
         "en": "Use a nearby smaller earthquake as an empirical Green’s function to remove water-layer and path effects.",

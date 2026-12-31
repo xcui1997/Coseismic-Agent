@@ -118,8 +118,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "对 2019 年 M<sub>w</sub> 7.2 地震，所检验的远震模型中最佳破裂速度为 2.0 km/s [[heidarzadeh2021]]。"
       },
       "finding": {
-        "en": "Our best cap is also 2 km/s, but the gain is 1.1 %, less than the typical noise of our 62 events (2.0 %). It is a cap, not a measured speed. The selected FF model has Tmain 36.9 s and t95 34.0 s; a limit of about 26 s fits the data almost equally well.",
-        "zh": "本分析的最佳上限也为 2 km/s，但改善仅 1.1%，低于 62 个事件的典型噪声（2.0%）。它是上限，不是实测速度。选定 FF 模型的 Tmain 为 36.9 秒、t95 为 34.0 秒；限制在约 26 秒时拟合几乎相同。"
+        "en": "The best tested speed cap is 2 km/s, with a 1.1% gain below the typical 2.0% seed noise. The selected FF has Tmain 36.9 s and t95 34.0 s. A 25.5 s subfault-onset cap yields t95 28.0 s and a 0.09% data-misfit increase.",
+        "zh": "最佳测试速度上限为 2 km/s，1.1% 的改善低于典型种子噪声 2.0%。所选 FF 的 Tmain 为 36.9 秒、t95 为 34.0 秒。25.5 秒子断层起始时间上限得到 t95 28.0 秒，数据误差增加 0.09%。"
       },
       "approach": {
         "en": "Run the same cap scan for the 2014 and 2019 earthquakes with the same stations and rules.",

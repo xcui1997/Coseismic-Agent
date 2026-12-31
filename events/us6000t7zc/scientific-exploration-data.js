@@ -222,8 +222,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "西经 68° 以西的右旋运动由博科诺断层与沿岸断层分担 [[perez2001]]，断层系存在阶区与弯曲 [[schubert1984]]，因此破裂从一条断层传到另一条是可能的。"
       },
       "finding": {
-        "en": "Not with our models. The single-event fit includes overlapping signal from the later M 7.5 (event 31): its fitted Mw is 7.57, Tmain 76.9 s and t95 69.4 s. These are model measures, not a separated two-event duration. Forcing the source to end at 35 s raises the data misfit by 50 %. None of these numbers describes the M 7.2.",
-        "zh": "我们的模型不能。单事件拟合包含后发 M 7.5（事件 31）的重叠信号：拟合 Mw 为 7.57、Tmain 为 76.9 秒、t95 为 69.4 秒。这些是模型指标，并非分离后的双震持续时间。强制震源在 35 秒结束会使数据误差增加 50%。这些数值都不代表 M 7.2。"
+        "en": "The single-event fit includes overlapping signal from the later M 7.5 (event 31): fitted Mw 7.57, Tmain 76.9 s and t95 69.4 s. An onset cap of 34.7 s gives t95 42.9 s and raises data misfit by 49.79%. These are not separated M 7.2 estimates.",
+        "zh": "单事件拟合包含后续 M 7.5 事件 31 的重叠信号：拟合 Mw 7.57、Tmain 76.9 秒、t95 69.4 秒。34.7 秒起始时间上限得到 t95 42.9 秒，数据误差增加 49.79%。这些不是分离后的 M 7.2 结果。"
       },
       "approach": {
         "en": "Use strong-motion and regional records, where the first S waves arrive before the P waves of the second event at some sites, and fit two sources with fixed origin times.",

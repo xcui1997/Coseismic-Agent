@@ -235,20 +235,20 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "海沟地震中，水层的缓慢振荡可在 P 波后持续很久 [[ihmle1996]]。它在浅得多的爱琴海是否重要尚不清楚。"
       },
       "finding": {
-        "en": "The selected FF model has Tmain 44.0 s and t95 39.9 s; a published model gives about 20 s under its own definition. Half of the moment comes at 22–45 s on scattered, low-slip cells. A 20 s limit raises the misfit by 6.8 %, a 30 s limit by only 0.3 %. We do not read the 44 s, or the 63 km L80, as rupture properties.",
-        "zh": "选定 FF 模型的 Tmain 为 44.0 秒、t95 为 39.9 秒；一项发表模型按其自身定义给出约 20 秒。一半的矩在 22–45 秒由分散的低滑动单元释放。限制为 20 秒使误差增加 6.8%，限制为 30 秒仅增加 0.3%。本分析不把 44 秒或 63 km 的 L80 视为破裂性质。"
+        "en": "The selected extended-grid FF has Tmain 44.0 s and t95 39.9 s; late moment is distributed over low-slip cells. On the original A grid, onset caps of 20.2 / 30.4 s yield t95 26.9 / 36.6 s and data-misfit changes of +6.77% / +0.28%.",
+        "zh": "所选扩展网格 FF 的 Tmain 为 44.0 秒、t95 为 39.9 秒；晚期矩分布于低滑动单元。原 A 网格中，20.2 / 30.4 秒起始时间上限分别得到 t95 26.9 / 36.6 秒，数据误差变化 +6.77% / +0.28%。"
       },
       "approach": {
-        "en": "Forward-model a published 20 s source, invert the synthetics with our set-up, then repeat with a local crust and water layer.",
-        "zh": "对已发表的 20 秒震源做正演，用本分析设置反演合成资料，再换用局部地壳与水层重复。"
+        "en": "Forward-model candidate source histories and reinvert with the same station coverage; repeat with local crust and water-layer models and alternative regularization.",
+        "zh": "正演候选源时间过程，在相同台站覆盖下反演，并更换局部地壳、水层与正则化设置进行对照。"
       },
       "hypotheses": {
         "en": "H1: missing near-source structure creates the late moment. H2: weak late slip is real. H3: noise and too little smoothing create it.",
         "zh": "H1：缺少近源结构造成晚期矩。H2：弱晚期滑动真实存在。H3：噪声与平滑不足造成。"
       },
       "test": {
-        "en": "H1 predicts late moment in the synthetic test when the structure is wrong, and none when it is right. H3 predicts that it changes with the noise sample. H2 predicts that it stays in every test. Not yet run.",
-        "zh": "H1 预测结构错误时合成检验出现晚期矩，结构正确时消失。H3 预测其随噪声样本变化。H2 预测其在所有检验中都存在。尚未进行。"
+        "en": "Compare the recovered late moment across structure, noise and regularization trials, using matching data and a common timing definition. Tests are planned.",
+        "zh": "在相同资料与时间定义下，比较不同结构、噪声和正则化试验恢复的晚期矩。检验计划中。"
       },
       "preSources": [
         "ihmle1996"
@@ -266,8 +266,8 @@ window.SCIENTIFIC_EXPLORATION = {
             "zh": "近场资料给出约 20 秒、三个峰值。"
           },
           "learning": {
-            "en": "A known source to use in the synthetic test.",
-            "zh": "可作为合成检验的已知震源。"
+            "en": "A near-field constraint for a future matched-data synthetic test; the end-time definition must be matched.",
+            "zh": "可用于后续匹配资料的合成检验；应统一结束时间定义。"
           }
         },
         {
@@ -290,28 +290,28 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "断层几何"
       },
       "title": {
-        "en": "Can far-field data find the north-dipping, shallow fault?",
-        "zh": "远场资料能否识别北倾的浅部断层？"
+        "en": "Can far-field data distinguish shallow north- and south-dipping faults?",
+        "zh": "远场资料能否区分浅部北倾与南倾断层？"
       },
       "background": {
         "en": "Normal faults perpendicular to the extension are expected [[floyd2010]], but regional data do not say which way this fault dips.",
         "zh": "预期存在垂直于拉张方向的正断层 [[floyd2010]]，但区域资料不能说明该断层的倾向。"
       },
       "finding": {
-        "en": "No. The final model uses the south-dipping plane (94/45), but the north-dipping one fits 1.1 % better within a 2.6 % noise. Its centroid depth of 29 km is far below the published slip (5–7 km). Geodesy shows a north-dipping fault.",
-        "zh": "不能。最终模型采用南倾面（94/45），而北倾面拟合好 1.1%，仍在 2.6% 的噪声内。模型质心深度 29 km，远深于已发表滑动（5–7 km）。大地测量显示断层北倾。"
+        "en": "The selected extended-grid model uses the south-dipping 94°/45° plane; its moment centroid is 28.6 km deep and its peak-slip cell centre is 17.3 km deep. On the original grid, three-seed plane comparisons remain unresolved.",
+        "zh": "所选扩展网格模型采用南倾 94°/45° 节面；矩心深度 28.6 km，最大滑动单元中心深度 17.3 km。原网格的三种子节面比较尚未分辨。"
       },
       "approach": {
-        "en": "Rerun both planes with a bottom edge near 15 km and dips from 35° to 60°, and compare at equal smoothing.",
-        "zh": "将底边限制在约 15 km、倾角取 35°–60°，重跑两个节面，并在相同平滑下比较。"
+        "en": "Test both planes under comparable shallow geometries, smoothing and seeds, and assess waveform sensitivity by station azimuth. Compare with suitable near-field observations.",
+        "zh": "在可比的浅部几何、平滑与随机种子下检验两个节面，按台站方位评估波形敏感性，并与适用的近场观测对照。"
       },
       "hypotheses": {
-        "en": "H1: the far field cannot separate the dips even with a shallow fault. H2: with a shallow fault the north dip wins. H3: a two-dip (listric) fault is needed.",
-        "zh": "H1：即使限定浅部断层，远场也不能区分倾向。H2：限定浅部后北倾更优。H3：需要双倾角（铲式）断层。"
+        "en": "H1: far-field data weakly distinguish the dips. H2: shallow geometry improves discrimination. H3: a depth-varying dip better explains the combined observations.",
+        "zh": "H1：远场资料对倾向区分较弱。H2：浅部几何有助于区分。H3：随深度变化的倾角更能解释联合观测。"
       },
       "test": {
-        "en": "H2 predicts a misfit gap beyond the seed noise in favour of north; H3 a further gain for the listric fault; H1 no gap. Not yet run.",
-        "zh": "H2 预测北倾优势超过种子噪声；H3 预测铲式断层进一步降低误差；H1 预测无差别。尚未进行。"
+        "en": "Compare repeat-seed waveform fits and near-field predictions for both planes and, where supported by the data, a curved geometry. Tests are planned.",
+        "zh": "比较两个节面在重复种子下的波形拟合与近场预测；资料支持时再检验弯曲断层几何。检验计划中。"
       },
       "preSources": [
         "floyd2010",
@@ -342,8 +342,8 @@ window.SCIENTIFIC_EXPLORATION = {
             "zh": "两段北倾断层面在 9 km 深处相接。"
           },
           "learning": {
-            "en": "Independent support for a change of dip with depth.",
-            "zh": "独立支持倾角随深度变化。"
+            "en": "A further proposed geometry to compare; shared observations should be accounted for.",
+            "zh": "提供另一种可比较的几何；应考虑研究间共享观测。"
           }
         }
       ]

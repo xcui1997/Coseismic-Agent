@@ -157,12 +157,12 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "1962 年阿卡普尔科地震的震源区较小，可由验潮记录确定，误差约 5 km [[ortiz2000]]。此处也可预期紧凑震源。"
       },
       "finding": {
-        "en": "We obtain peak slip 0.7 m (0.4–1.1 m) and selected FF Tmain 35.4 s and t95 31.3 s with M<sub>w</sub> 6.92. Published values are 2.3–2.7 m and 18–24 s. Limiting rupture to about 24 s raises the data misfit by only 0.5 %, but a 16 s limit raises it by 4 %. Our model is on the steep plane, not the thrust interface.",
-        "zh": "本分析得到最大滑动 0.7 m（0.4–1.1 m）、选定 FF 模型的 Tmain 为 35.4 秒、t95 为 31.3 秒、M<sub>w</sub> 6.92；发表值为 2.3–2.7 m 与 18–24 秒。把破裂限制在约 24 秒内，数据误差仅增加 0.5%；限制在 16 秒则增加 4%。本分析模型位于陡倾节面，而非逆冲界面。"
+        "en": "The selected steep-plane FF has Mw 6.92, peak slip 0.7 m (0.4–1.1 m), Tmain 35.4 s and t95 31.3 s. On the A grid, onset caps 15.7 / 23.5 s yield t95 20.3 / 27.5 s and data-misfit increases 4.15% / 0.53%.",
+        "zh": "所选陡倾节面 FF 的 Mw 为 6.92、峰值滑动 0.7 m（0.4–1.1 m）、Tmain 35.4 秒、t95 31.3 秒。A 网格起始时间上限 15.7 / 23.5 秒分别得到 t95 20.3 / 27.5 秒，数据误差增加 4.15% / 0.53%。"
       },
       "approach": {
-        "en": "Repeat the inversion on the gentle plane with rupture limited to 18 and 24 s and weaker smoothing.",
-        "zh": "在缓倾节面上重做反演，将破裂限制在 18 与 24 秒，并减弱平滑。"
+        "en": "Repeat the inversion on the gentle plane with tested onset-time constraints and alternative smoothing; compare resulting moment-rate histories.",
+        "zh": "在缓倾节面上检验起始时间约束与不同平滑，并比较所得矩率过程。"
       },
       "hypotheses": {
         "en": "H1: the source is compact and short, and our late moment is unmodelled wave propagation. H2: a weak late part exists that near-field models do not include.",

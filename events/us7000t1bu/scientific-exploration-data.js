@@ -129,8 +129,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "H1：存在第二个弱子事件。H2：尾部来自混响或拟合噪声。"
       },
       "test": {
-        "en": "H1 predicts one location and mechanism that improves all azimuths; H2 predicts scattered gains. Two time-cap runs were made; the subevent test is not yet run.",
-        "zh": "H1 预测单一位置与机制能改善所有方位；H2 预测改善零散。已做两个时间上限试验；子事件检验尚未进行。"
+        "en": "H1 predicts one location and mechanism that improves all azimuths; H2 predicts scattered gains. Two subfault-onset-cap runs were made; the subevent test is not yet run.",
+        "zh": "H1 预测单一位置与机制能改善所有方位；H2 预测改善零散。已做两个子断层起始时间上限试验；子事件检验尚未进行。"
       },
       "preSources": [
         "ellis2015",

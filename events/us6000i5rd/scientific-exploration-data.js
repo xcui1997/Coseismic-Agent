@@ -136,28 +136,28 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "震源深度"
       },
       "title": {
-        "en": "Is the slip in the middle crust, as InSAR suggests, or deeper, as our model shows?",
-        "zh": "滑动是在 InSAR 所示的中地壳，还是如本分析模型那样更深？"
+        "en": "How well is the depth of slip resolved?",
+        "zh": "滑动深度能够被约束到什么程度？"
       },
       "background": {
         "en": "The known active faults here are oblique left-lateral structures seen at the surface [[rimando2020]]. How deep they reach, and whether they join gently dipping faults, was not known from the sources read.",
         "zh": "此处已知活动断层是地表可见的斜向左旋构造 [[rimando2020]]。它们延伸多深、是否与缓倾断层相连，所读文献未说明。"
       },
       "finding": {
-        "en": "Our moment centroid is at 33 km (32–34 km) and the W-phase depth is 30 km, while InSAR puts the peak slip at 13–16 km. Peak slip agrees: 1.1 m (0.9–1.4 m) against 0.95–1.5 m. We did not test a shallower start depth.",
-        "zh": "本分析矩心深度为 33 km（32–34 km），W 震相深度 30 km，而 InSAR 给出最大滑动在 13–16 km。最大滑动一致：1.1 m（0.9–1.4 m）对 0.95–1.5 m。未检验更浅的起始深度。"
+        "en": "The selected FF has a 33.2 km moment centroid and a peak-slip subfault centre at 32.8 km; the W-phase point-source depth is 30 km.",
+        "zh": "所选 FF 的矩心深度为 33.2 km，最大滑动子断层中心深度 32.8 km；W 震相点源深度为 30 km。"
       },
       "approach": {
-        "en": "Fix the hypocentre at 15, 20 and 34 km and compare the fit of the depth phases pP and sP.",
-        "zh": "把震源深度固定为 15、20 与 34 km，比较深度震相 pP 与 sP 的拟合。"
+        "en": "Vary starting hypocentral depth and geometry, compare depth-phase and waveform fits, then predict surface deformation on matching observations.",
+        "zh": "调整起始震源深度和断层几何，比较深度震相及波形拟合，再在相同观测位置预测地表形变。"
       },
       "hypotheses": {
-        "en": "H1: the slip is at 13–16 km and our depth is biased by the starting hypocentre. H2: slip extends below the depth that InSAR can see.",
-        "zh": "H1：滑动在 13–16 km，本分析深度受起始震源影响。H2：滑动延伸到 InSAR 难以分辨的更深处。"
+        "en": "H1: the deeper maximum reflects the source geometry. H2: the result is sensitive to hypocentral depth, structure or data coverage.",
+        "zh": "H1：较深的滑动峰反映震源几何。H2：结果受起始深度、传播结构或观测覆盖影响。"
       },
       "test": {
-        "en": "H1 predicts a better pP and sP fit for the shallow start. H2 predicts a better fit for the deep start, with InSAR data still allowing deep slip. Not yet run.",
-        "zh": "H1 预测浅起始深度时 pP 与 sP 拟合更好；H2 预测深起始深度更好，且 InSAR 数据仍允许深部滑动。尚未进行。"
+        "en": "Compare repeat-seed models and their predictions with shared depth and observation definitions; examine the shallow and deep alternatives. Tests are planned.",
+        "zh": "统一深度与观测定义，比较重复种子模型及其预测，检验浅部与深部备选解。检验计划中。"
       },
       "preSources": [
         "rimando2020"
@@ -175,8 +175,8 @@ window.SCIENTIFIC_EXPLORATION = {
             "zh": "首选 InSAR 模型在 13–16 km 深处有 0.95 m 逆冲滑动；USGS 模型的滑动对 InSAR 数据拟合最差。"
           },
           "learning": {
-            "en": "Our deep centroid may share this problem: predict the InSAR displacement from our slip.",
-            "zh": "本分析偏深的矩心可能有同样问题：应由本分析滑动预测 InSAR 位移。"
+            "en": "Compare peak-slip depths and surface-displacement predictions; the moment centroid is a different measure.",
+            "zh": "比较最大滑动深度和地表位移预测；矩心是不同的指标。"
           }
         },
         {
@@ -199,28 +199,28 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "发震断层"
       },
       "title": {
-        "en": "Did the Abra River Fault break, or an unmapped, gently dipping fault beside it?",
-        "zh": "破裂的是阿布拉河断层，还是其旁未填绘的缓倾断层？"
+        "en": "Which structures accommodate this oblique earthquake?",
+        "zh": "哪些构造承担了此次斜向破裂？"
       },
       "background": {
         "en": "Mapped faults in northern Luzon mainly show left-lateral motion [[rimando2020]], and strike-slip dominates the GPS field [[beavan2001]]. A reverse earthquake on a gentle plane does not fit this simple picture.",
         "zh": "吕宋北部已填绘断层以左旋运动为主 [[rimando2020]]，GPS 速度场也以走滑为主 [[beavan2001]]。缓倾面上的逆冲地震与这一简单图像不符。"
       },
       "finding": {
-        "en": "Our model uses the east-dipping plane (6°/47°, rake 51°), but three seeds per plane do not resolve the choice (gap 2.7 %, noise 2.9 %). The rake lies between the published reverse and left-lateral solutions. No back-projection frame is usable.",
-        "zh": "本分析模型采用东倾节面（6°/47°，滑动角 51°），但每节面三个种子不能分辨（差 2.7%，噪声 2.9%）。滑动角介于已发表的逆冲解与左旋解之间。没有可用的反投影帧。"
+        "en": "The selected model uses an east-dipping plane (6°/47°, rake 55°). Three-seed comparisons do not resolve the two nodal planes (objective gap 2.7%, larger seed noise 2.9%).",
+        "zh": "所选模型采用东倾节面（6°/47°，滑动角 55°）。三种子比较未能区分两个节面（目标函数差 2.7%，较大种子噪声 2.9%）。"
       },
       "approach": {
-        "en": "Run a rake-range test on an east-dipping plane at dips of 30° to 60° and compare each slip model with the InSAR displacement.",
-        "zh": "在倾角 30°–60° 的东倾面上检验滑动角范围，并将各滑动模型与 InSAR 位移比较。"
+        "en": "Test plausible dips and rake ranges on both planes and compare seismic fits and predicted surface deformation using the same observations.",
+        "zh": "在两个节面上检验合理倾角与滑动角范围，并用相同观测比较地震波拟合和预测地表形变。"
       },
       "hypotheses": {
-        "en": "H1: reverse slip on a gentle, unmapped fault. H2: oblique left-lateral slip on the Abra River Fault at depth.",
-        "zh": "H1：未填绘缓倾断层上的逆冲滑动。H2：深部阿布拉河断层上的斜向左旋滑动。"
+        "en": "H1: slip is mainly reverse on a gently dipping structure. H2: oblique slip occurs on a steeper mapped fault or a nearby structure.",
+        "zh": "H1：滑动以缓倾构造上的逆冲分量为主。H2：斜向滑动发生在更陡的已填绘断层或邻近构造。"
       },
       "test": {
-        "en": "H1 predicts the best joint fit near dip 30° and rake 67°; H2 predicts a steeper dip and a rake closer to 0°. Not yet run.",
-        "zh": "H1 预测最佳联合拟合在倾角 30°、滑动角 67° 附近；H2 预测倾角更陡、滑动角更接近 0°。尚未进行。"
+        "en": "Compare alternative geometries using matching station and surface-deformation data, including uncertainty and repeat-seed variability. Tests are planned.",
+        "zh": "用相同台站及地表形变资料比较备选几何，并考虑不确定性与重复种子差异。检验计划中。"
       },
       "preSources": [
         "rimando2020",

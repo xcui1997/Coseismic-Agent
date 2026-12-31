@@ -117,8 +117,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "路易斯维尔海岭曾被认为引起耦合的局部变化 [[christensen1988]]。后期释放可能对应不均匀界面上的第二个滑动区。"
       },
       "finding": {
-        "en": "The main pulse ends at 18 s, but t95 is 35–37 s in all three seeds. Limiting the source to 18 s or 28 s raises the data misfit by 5.2% and 1.2%. The late release is therefore preferred by the data, but only one back-projection frame is usable and it is from the start.",
-        "zh": "主脉冲在 18 秒结束，但三个种子的 t95 均为 35–37 秒。把震源限制在 18 秒或 28 秒内，数据误差分别增加 5.2% 与 1.2%。因此资料偏好后期释放，但只有一个可用反投影帧，且位于破裂初期。"
+        "en": "The main pulse ends at 18 s, while t95 is 35–37 s across three seeds. Onset caps of 18.4 / 27.8 s produce t95 24.4 / 31.7 s and data-misfit increases of 5.23% / 1.18%.",
+        "zh": "主脉冲在 18 秒结束，三种子的 t95 为 35–37 秒。18.4 / 27.8 秒起始时间上限得到 t95 24.4 / 31.7 秒，数据误差增加 5.23% / 1.18%。"
       },
       "approach": {
         "en": "Compare the late part of the P waves with synthetic depth and water phases, station by station.",
