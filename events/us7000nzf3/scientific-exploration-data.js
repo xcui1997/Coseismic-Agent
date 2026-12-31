@@ -71,8 +71,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2025-12-12",
       "url": "https://doi.org/10.21203/rs.3.rs-7988784/v1",
       "summary": {
-        "en": "Abstract read (preprint). InSAR from November 2024 to February 2025: line-of-sight motion of +0.084 to −0.067 m; no source model.",
-        "zh": "已读摘要（预印本）。2024 年 11 月至 2025 年 2 月 InSAR：视线向 +0.084 至 −0.067 m；无震源模型。"
+        "en": "Preprint abstract: Sentinel-1A LOS maps span November 2024 to February 2025, with reported extremes +0.084 and −0.067 m. Individual pair dates, geometry and processed grids were not available.",
+        "zh": "预印本摘要：Sentinel-1A 视线向地图涉及 2024 年 11 月至 2025 年 2 月，报告极值 +0.084 与 −0.067 m；各影像对日期、观测几何和处理后网格尚未取得。"
       }
     },
     {
@@ -161,8 +161,8 @@ window.SCIENTIFIC_EXPLORATION = {
         "zh": "我们无法判断。保留的节面走向 252°、倾角 87°；缓倾节面仅差 1.7%，在 3.2% 噪声内。震源紧凑（L80 27 km，约 15 秒），矩心深 50–51 km，因此两节面预测的体波相近。"
       },
       "approach": {
-        "en": "Use local-network aftershock depths and the GNSS and InSAR offsets on Efate, which respond differently to the two planes.",
-        "zh": "利用当地台网的余震深度，以及埃法特岛的 GNSS 与 InSAR 位移；它们对两个节面的响应不同。"
+        "en": "Compare the two planes with relocated local aftershocks and suitable GNSS or InSAR observations when the underlying data and metadata are available.",
+        "zh": "取得数据与元数据后，将两个节面与当地重定位余震及适用 GNSS 或 InSAR 观测比较。"
       },
       "hypotheses": {
         "en": "H1: a tear-like vertical fault across the slab. H2: a nearly flat fault within the slab. H3: the plate interface or the upper plate slipped.",

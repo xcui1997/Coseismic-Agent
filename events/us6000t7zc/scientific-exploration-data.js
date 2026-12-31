@@ -149,8 +149,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2026-10-20",
       "url": "https://doi.org/10.31223/x58b9r",
       "summary": {
-        "en": "Abstract read (preprint). Radar data, teleseismic imaging and dynamic simulations are used to argue for one Mw 7.6 event with variable rupture speed instead of a doublet.",
-        "zh": "已读摘要（预印本）。用雷达数据、远震成像与动力学模拟论证这是一次破裂速度多变的 Mw 7.6 地震，而不是双震。"
+        "en": "Full preprint, pp. 2–5: static NISAR/ALOS-2, 36-station teleseismic MultiCMT and P-wave BP support the authors’ connected Mw 7.6 rupture interpretation; the ~220 km / ~70 s model describes the combined source.",
+        "zh": "预印本全文第 2–5 页：作者结合累积 NISAR/ALOS-2 静态形变、36 站远震 MultiCMT 和 P 波 BP，提出连续 Mw 7.6 破裂；约 220 km / 70 秒描述的是合并震源。"
       }
     },
     {
@@ -263,12 +263,12 @@ window.SCIENTIFIC_EXPLORATION = {
         {
           "sourceId": "wong2026",
           "finding": {
-            "en": "The preprint argues for a single Mw 7.6 event.",
-            "zh": "该预印本认为是单一 Mw 7.6 事件。"
+            "en": "Combining cumulative radar, multi-CMT and P-wave BP, Wong et al. propose a connected Mw 7.6 rupture with variable speed and episodic radiation; the static field alone does not resolve timing.",
+            "zh": "Wong 等结合累积雷达形变、多矩张量与 P 波 BP，提出变速且分阶段辐射的连续 Mw 7.6 破裂；静态形变本身不能分辨时间过程。"
           },
           "learning": {
-            "en": "A two-source fit must be compared with one continuous source, not only with catalogue times.",
-            "zh": "双震源拟合须与单一连续震源比较，而不能只依据目录时刻。"
+            "en": "Test one evolving rupture and distinct episodes against the same timed records, retaining the different BP and moment-rate windows.",
+            "zh": "用同一批有时间信息的记录检验单一演化破裂与分离阶段，并保留 BP 与矩率的不同时间窗定义。"
           }
         }
       ]

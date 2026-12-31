@@ -71,8 +71,8 @@ window.SCIENTIFIC_EXPLORATION = {
       "date": "2026-10-24",
       "url": "https://doi.org/10.1029/2026gl125835",
       "summary": {
-        "en": "Abstract read. The mainshock began nearly identically to Mw 3.8 repeating earthquakes and cascaded into the main slip area at 3–6 s.",
-        "zh": "已读摘要。主震起始与 Mw 3.8 重复地震几乎相同，并在 3–6 秒级联进入主滑动区。"
+        "en": "Full text read. The 3–6 s first-slip-area interpretation combines relocation and an approximately 10 s TU.KWT P-wave eGF window.",
+        "zh": "已读全文。3–6 秒进入第一个滑动区的解释结合重定位及 TU.KWT 台约 10 秒 P 波经验格林函数窗。"
       }
     },
     {
