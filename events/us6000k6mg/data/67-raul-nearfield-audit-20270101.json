@@ -1,0 +1,69 @@
+{
+  "event": "us6000k6mg",
+  "date": "2027-01-01",
+  "station": "RAUL",
+  "distance_approx_km": 80,
+  "source": "https://geodesy.unr.edu/NGLStationPages/stations/RAUL.sta",
+  "provider": "GeoNet / GNS Science according to RINEX headers; reuse conditions not independently verified",
+  "time_scale": "GPS (UTC+18 s assumed for April 2023)",
+  "diagnostics": {
+    "event_GPS_label": "2023-04-24T00:42:13.894000",
+    "coordinate_columns": "e-ref,n-ref,v-ref",
+    "post_relative_minutes": [
+      5,
+      20
+    ],
+    "first_aftershock_UTC": "2023-04-24T01:05:20.188",
+    "windows": {
+      "-30_-5": {
+        "n_pre": 5,
+        "n_post": 3,
+        "median_delta_ENU_mm": [
+          13.59,
+          -7.29,
+          -17.8
+        ],
+        "pre_MAD_mm": [
+          5.5,
+          1.32,
+          1.98
+        ]
+      },
+      "-60_-10": {
+        "n_pre": 10,
+        "n_post": 3,
+        "median_delta_ENU_mm": [
+          11.79,
+          -7.21,
+          -16.67
+        ],
+        "pre_MAD_mm": [
+          4.94,
+          1.2,
+          6.98
+        ]
+      },
+      "-120_-10": {
+        "n_pre": 22,
+        "n_post": 3,
+        "median_delta_ENU_mm": [
+          11.64,
+          -7.21,
+          -5.38
+        ],
+        "pre_MAD_mm": [
+          3.07,
+          1.85,
+          11.29
+        ]
+      }
+    },
+    "note": "Exploratory medians; no detrending, frame/step correlations, postseismic effects or full uncertainty model."
+  },
+  "source_limitations": [
+    "First mb5.5 aftershock occurred 2023-04-24 01:05:20 UTC, 23 minutes after mainshock; post-event window deliberately stops before it.",
+    "Only three post-event 5-minute samples; raw medians without trend correction and no full uncertainty/correlation model; vertical estimate varies across windows.",
+    "One station is insufficient on its own for a near-field joint inversion. No offsets claimed as robust; no model run."
+  ],
+  "catalog_url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000k6mz/origin"
+}
