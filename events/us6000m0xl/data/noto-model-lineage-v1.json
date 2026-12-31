@@ -1,0 +1,73 @@
+{
+  "event_id": "us6000m0xl",
+  "origin_UTC": "2024-01-01T07:10:09.476Z",
+  "notice": "A, historical B1 and expert P25 B0/C0 are distinct model branches, not a matched sequential inversion.",
+  "models": {
+    "A_FM": {
+      "file": "data/wphase-v06-mechanism.json",
+      "sha256": "80db4abc0a8b828483e09ab6af6c1dd65bd0c6bf2da09bd61a514d1732a77a56",
+      "role": "A W-phase v0.6; reference-free automatic"
+    },
+    "A_FF_NP1": {
+      "file": "data/ffv06-np1-model.txt",
+      "sha256": "3d720825f9529f73720d9c58f5385ac685a8e3504b6db143b83a4e9c2ae941cc",
+      "role": "FF on v0.6 FM, NP1 lower objective; R1=1.46%, unresolved"
+    },
+    "A_FF_NP2": {
+      "file": "data/ffv06-np2-model.txt",
+      "sha256": "63518806bd7467f6f0e4cf7f20433dad44f50fe5e837c2f8f47b065986847a34",
+      "role": "FF on v0.6 FM, NP2 alternate"
+    },
+    "B1_v06_window": {
+      "file": "data/ff-v06-np1-window67p8.txt",
+      "sha256": "9130e96d37fc0aa5a02bc3fdf00e995e1e3be107622bd61caf0b327308e16d17",
+      "role": "Matched v0.6 NP1 window sensitivity, same source/observations; 67.8 s body window"
+    },
+    "B1_v06_down_dip": {
+      "file": "data/ff-v06-np1-downdip-plus2.txt",
+      "sha256": "64b4139162443e565bad41555f68bc0b08a0c624c5e7906e18d7617bbf424204",
+      "role": "Matched v0.6 NP1 down-dip plus two rows sensitivity"
+    },
+    "B1_historical": {
+      "file": "data/b1-final-20261207-public.json",
+      "sha256": "e4c2b6692e1f0514e88d698361817cbdda1e1d3aac259d2ee9aa310a7e305a77",
+      "role": "Public, path-sanitized historical B1 NP2 59.3/21.2 summary; based on pre-v0.5 FM, not a rerun on A v0.6"
+    },
+    "B1_historical_model": {
+      "file": "data/ff-b1-legacy-s59.txt",
+      "sha256": "f3f5d2e436d7b9a05e562e47db812735e3f89a1dfdbb431d31561213be745e83",
+      "role": "Saved S59_x6 solution of the historical pre-v0.5 B1 candidate"
+    },
+    "B2_P25_B0": {
+      "file": "data/ff-7af2905c4d406e2d.txt",
+      "sha256": "7af2905c4d406e2d4bfb7de1657f400b9ded2f23ebba6827a806b455c82ec0e3",
+      "role": "Expert P25 60.38/38.55, far-field control; historical conditional branch"
+    },
+    "B2_short_test": {
+      "file": "data/ff-layer2-60s.txt",
+      "sha256": "ee64cc809917ab4e92c8c0d15c78cf87ef386ebe065b02f890869b26beaea066",
+      "role": "P25 minimum-speed test, not adopted; regularization also changed"
+    },
+    "C_P25_C0": {
+      "file": "data/ff-0520b151f026908a.txt",
+      "sha256": "0520b151f026908a949963f4853c5c3e2ace37d4800a0c64c8b4d828033e02df",
+      "role": "P25 GNSS joint inversion, conditional on expert geometry"
+    },
+    "C_v06_joint": {
+      "file": "data/ff-c-v06-np1-gnss-model.txt",
+      "sha256": "17549000f664349a6c6c6fa55b6e67383949fb7011a328a7a8f64e99af9b1c7f",
+      "role": "v0.6 NP1 matched GNSS joint sensitivity, not automatically adopted"
+    },
+    "C_GNSS_fits": {
+      "file": "data/gnss-c0-fits.csv",
+      "sha256": "3d72d40b934bff468bd7b6a13494cd3841327904f0e6b1e74da75cd889008043",
+      "role": "133 GNSS training sites, native observed/predicted displacement"
+    },
+    "BP_frames": {
+      "file": "data/bp-peakfit-frames.csv",
+      "sha256": "69962d6a6554462e9d27f1f906cf0f4597a79fa5df259a2350a1c0737c214948",
+      "role": "BP continuous peaks with source-window correction; 1 s step; AU PSF-passing"
+    }
+  },
+  "published_comparison": "data/b2-values-definition-aware.json"
+}

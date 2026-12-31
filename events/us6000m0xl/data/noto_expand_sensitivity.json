@@ -1,0 +1,134 @@
+{
+  "schema": "noto.single-parameter-sensitivity.v1",
+  "candidate": "expand",
+  "experiment": "Two added down-dip rows; updip edge unchanged",
+  "data_basis": "v0.6 NP1 same stations, weights, geometry except declared candidate change",
+  "model_metrics": {
+    "baseline": {
+      "strike": 51.97010559871732,
+      "dip": 41.279416325799176,
+      "max_vel": 3.125,
+      "grid": "29x7 cells 4.68x4.29 km",
+      "stk_subfaults": 29,
+      "dip_subfaults": 7,
+      "hyp_stk": 15,
+      "hyp_dip": 3,
+      "Mw": 7.537317505204023,
+      "M0_Nm": 2.546691025199999e+20,
+      "t05_s": 13.927445267230505,
+      "t50_s": 30.276157621062964,
+      "t95_s": 44.055246663511866,
+      "main_pulse_end_s": 49.47,
+      "peak_slip_m": 3.63651642,
+      "peak_cell_row_col": [
+        2,
+        20
+      ],
+      "centroid_depth_km": 11.094877495386356,
+      "objective": 0.139422014,
+      "avg_misfit": 0.12957779813223647,
+      "slip_smoothness_coef": 0.00023146013,
+      "P_cc": 0.8603736494081932,
+      "SH_cc": 0.8387756008840709,
+      "P_syn_over_obs": 0.8275122901956166,
+      "SH_syn_over_obs": 0.7279589642150837,
+      "SH_gain_needed": 1.1488436057045268,
+      "syn_SH_over_P": 2.933832431501627,
+      "obs_SH_over_P": 2.956724365894075,
+      "n_P": 57,
+      "n_SH": 32,
+      "edge_fractions": {
+        "strike_start_col": 0.015628118843696158,
+        "strike_end_col": 0.025491922403465338,
+        "down_dip_row": 0.0691094330872659,
+        "up_dip_row": 0.1055755046605565
+      },
+      "up_dip_row_counted": true,
+      "top_edge_depth_km": 2.928571428571429,
+      "W26_triggered_edges": [
+        "up_dip_row"
+      ],
+      "along_strike_L90_km": 121.9547384483484,
+      "along_strike_L_slip30_km": 131.06967113931375,
+      "down_dip_W90_km": 26.910265707007323,
+      "solution_sha256": "3d720825f9529f73720d9c58f5385ac685a8e3504b6db143b83a4e9c2ae941cc"
+    },
+    "candidate": {
+      "strike": 51.97010559871732,
+      "dip": 41.279416325799176,
+      "max_vel": 3.125,
+      "grid": "29x9 cells 4.68x4.29 km",
+      "stk_subfaults": 29,
+      "dip_subfaults": 9,
+      "hyp_stk": 15,
+      "hyp_dip": 3,
+      "Mw": 7.5379055185876265,
+      "M0_Nm": 2.5518684226000018e+20,
+      "t05_s": 13.833655239197997,
+      "t50_s": 30.33440786393722,
+      "t95_s": 44.03329544717381,
+      "main_pulse_end_s": 49.14,
+      "peak_slip_m": 3.33782684,
+      "peak_cell_row_col": [
+        1,
+        3
+      ],
+      "centroid_depth_km": 12.001611454955048,
+      "objective": 0.143064857,
+      "avg_misfit": 0.13013665608935743,
+      "slip_smoothness_coef": 0.000305347727,
+      "P_cc": 0.8580987899856817,
+      "SH_cc": 0.8406675471791782,
+      "P_syn_over_obs": 0.8306467013776131,
+      "SH_syn_over_obs": 0.7182346273268705,
+      "SH_gain_needed": 1.1756588499524132,
+      "syn_SH_over_P": 2.8497583403944513,
+      "obs_SH_over_P": 2.956724365894075,
+      "n_P": 57,
+      "n_SH": 32,
+      "edge_fractions": {
+        "strike_start_col": 0.03162196737313865,
+        "strike_end_col": 0.03555975660670805,
+        "down_dip_row": 0.03577209275037487,
+        "up_dip_row": 0.11400790747023686
+      },
+      "up_dip_row_counted": true,
+      "top_edge_depth_km": 2.928571428571429,
+      "W26_triggered_edges": [
+        "up_dip_row"
+      ],
+      "along_strike_L90_km": 127.68143000089589,
+      "along_strike_L_slip30_km": 135.75073082286067,
+      "down_dip_W90_km": 33.0969144906077,
+      "solution_sha256": "64b4139162443e565bad41555f68bc0b08a0c624c5e7906e18d7617bbf424204"
+    }
+  },
+  "common_waveform_fit": {
+    "P": {
+      "records": 57,
+      "common_window_s": 60,
+      "baseline_nrmse": 0.5587392969901719,
+      "candidate_nrmse": 0.55560694712544
+    },
+    "SH": {
+      "records": 32,
+      "common_window_s": 60,
+      "baseline_nrmse": 0.5278534878494979,
+      "candidate_nrmse": 0.5325665004518929
+    },
+    "Rayleigh": {
+      "records": 54,
+      "common_window_s": 3600,
+      "baseline_nrmse": 0.3478576540464016,
+      "candidate_nrmse": 0.3505209580773396
+    },
+    "Love": {
+      "records": 31,
+      "common_window_s": 3600,
+      "baseline_nrmse": 0.4137389669547649,
+      "candidate_nrmse": 0.4150324246012339
+    }
+  },
+  "caveat": "Single seed; optimizer regularization may adapt. Extension does not resolve the shallow edge.",
+  "retention": "All model, waveform and GF outputs retained in isolated work directory."
+}

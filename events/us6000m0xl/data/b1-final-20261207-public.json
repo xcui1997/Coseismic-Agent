@@ -1,0 +1,205 @@
+{
+ "schema": "b1_final.v2",
+ "event_id": "us6000m0xl",
+ "generated": "2026-12-07",
+ "no_new_inversion_in_this_script": true,
+ "source_runs": [
+  "<project>/handoff/b1_final_ff_20261207/geom_reruns/us6000m0xl/runs/S59_x6",
+  "<project>/handoff/b1_final_ff_20261207/geom_reruns/us6000m0xl/runs/ctrl",
+  "<project>/handoff/codex_event_campaign_20261205/runs/us6000m0xl_early_recheck_20261206/runs/CTRL_NP2",
+  "<project>/handoff/b1_final_ff_20261207/geom_reruns/EVAL.json",
+  "<project>/handoff/b1_final_ff_20261207/coverage_scan/us6000m0xl.json",
+  "public/data/bp-peakfit-frames.csv",
+  "public/data/bp-psf-guard-20261206.json"
+ ],
+ "bp_selection": "arrays AU/NA/EU/AK; above_noise; window centre 0-80 s; power grid_peak_energy; AU PSF pass, others support",
+ "n_bp": 299,
+ "n_bp_psf": 79,
+ "final_run": "S59_x6",
+ "selection_rule": "runs within 1 % of the lowest objective tie; better BP coverage decides",
+ "objective_basis": "ctrl = A geometry (CTRL_NP2 inputs, 54.5/21.2, 23x9) replayed with the patched SH-fixed green_tele (0.1708, = PB_NP2). Published A (CTRL_NP2, old green_tele) = 0.1639, different binary, not comparable.",
+ "final": {
+  "T_main_s": 51.8,
+  "t95_s": 73.7,
+  "t50_s": 33.6,
+  "bp_end20_s": {
+   "AK": 54.4,
+   "AU": 49.5,
+   "EU": 56.1,
+   "NA": 51.9
+  },
+  "strike": 59.299999,
+  "Mw": 7.7,
+  "peak_slip_m": 4.32,
+  "objective": 0.170252994,
+  "grid": "29x9 cells 7.10x6.09 km",
+  "dip": 21.2,
+  "max_vel_km_s": 3.125,
+  "L90_km": 165,
+  "W90_km": 50,
+  "centroid_depth_km": 8.8,
+  "P_cc": 0.7,
+  "SH_cc": 0.61,
+  "edge_fractions": {
+   "strike_start_col": 0.002,
+   "strike_end_col": 0.05,
+   "down_dip_row": 0.06,
+   "up_dip_row": 0.18
+  },
+  "W26_triggered_edges": [
+   "up_dip_row"
+  ],
+  "opts": {
+   "strike": "59.3",
+   "cols": "29",
+   "hyp_stk": "18"
+  },
+  "solution_sha256": "f3f5d2e436d7b9a05e562e47db812735e3f89a1dfdbb431d31561213be745e83",
+  "objective_change_vs_ctrl_pct": -0.29,
+  "bp_on_ff_psf": 1.0,
+  "bp_on_ff_all": 0.94,
+  "agreement": {
+   "psf_pass": {
+    "n": 79,
+    "frac_bp_on_ff_release": 1.0,
+    "bp_along_p10_p90_km": [
+     -128,
+     85
+    ]
+   },
+   "all": {
+    "n": 299,
+    "frac_bp_on_ff_release": 0.94,
+    "bp_along_p10_p90_km": [
+     -48,
+     78
+    ]
+   },
+   "ff_grid_along_km": [
+    -124,
+    82
+   ],
+   "strike": 59.3
+  }
+ },
+ "ctrl_A_geometry_sh_fixed": {
+  "strike": 54.5,
+  "dip": 21.2,
+  "grid": "23x9 cells 7.10x6.09 km",
+  "max_vel_km_s": 3.125,
+  "objective": 0.170750752,
+  "avg_misfit": 0.147,
+  "Mw": 7.7,
+  "peak_slip_m": 3.84,
+  "t95_s": 73.4,
+  "main_pulse_end_s": 51.8,
+  "L90_km": 150,
+  "W90_km": 50,
+  "centroid_depth_km": 9.6,
+  "P_cc": 0.66,
+  "SH_cc": 0.61,
+  "edge_fractions": {
+   "strike_start_col": 0.025,
+   "strike_end_col": 0.043,
+   "down_dip_row": 0.063,
+   "up_dip_row": 0.137
+  },
+  "W26_triggered_edges": [
+   "up_dip_row"
+  ],
+  "opts": {},
+  "solution_sha256": "0b0edfb455c48eba1b87efc3e147272268070107d95b2cece64b4a5cd2ae199a",
+  "agreement": {
+   "psf_pass": {
+    "n": 79,
+    "frac_bp_on_ff_release": 0.91,
+    "bp_along_p10_p90_km": [
+     -127,
+     83
+    ]
+   },
+   "all": {
+    "n": 299,
+    "frac_bp_on_ff_release": 0.95,
+    "bp_along_p10_p90_km": [
+     -46,
+     74
+    ]
+   },
+   "ff_grid_along_km": [
+    -82,
+    82
+   ],
+   "strike": 54.5
+  }
+ },
+ "A_published": {
+  "run": "<project>/handoff/codex_event_campaign_20261205/runs/us6000m0xl_early_recheck_20261206/runs/CTRL_NP2",
+  "objective": 0.163876712,
+  "strike": 54.5,
+  "dip": 21.2,
+  "grid": "23x9",
+  "note": "old green_tele binary; page A FF",
+  "agreement": {
+   "psf_pass": {
+    "n": 79,
+    "frac_bp_on_ff_release": 0.7,
+    "bp_along_p10_p90_km": [
+     -127,
+     83
+    ]
+   },
+   "all": {
+    "n": 299,
+    "frac_bp_on_ff_release": 0.75,
+    "bp_along_p10_p90_km": [
+     -46,
+     74
+    ]
+   },
+   "ff_grid_along_km": [
+    -82,
+    82
+   ],
+   "strike": 54.5
+  }
+ },
+ "comparison_runs": {
+  "S59_x6": {
+   "strike": 59.3,
+   "objective": 0.170252994,
+   "objective_change_vs_ctrl_pct": -0.29,
+   "frac_bp_outside": 0.15,
+   "beyond_start_km": 0,
+   "guard": "right_direction",
+   "bp_beyond_ctrl_covered_frac": 0.5
+  },
+  "S64_x6": {
+   "strike": 64.1,
+   "objective": 0.178701267,
+   "objective_change_vs_ctrl_pct": 4.66,
+   "frac_bp_outside": 0.13,
+   "beyond_start_km": 0,
+   "guard": "right_direction_but_fit_worse",
+   "bp_beyond_ctrl_covered_frac": 0.55
+  },
+  "S69_x6": {
+   "strike": 68.9,
+   "objective": 0.188878804,
+   "objective_change_vs_ctrl_pct": 10.62,
+   "frac_bp_outside": 0.13,
+   "beyond_start_km": 0,
+   "guard": "right_direction_but_fit_worse",
+   "bp_beyond_ctrl_covered_frac": 0.7
+  },
+  "ctrl": {
+   "strike": 54.5,
+   "objective": 0.170750752,
+   "objective_change_vs_ctrl_pct": null,
+   "frac_bp_outside": 0.25,
+   "beyond_start_km": 30,
+   "guard": null,
+   "bp_beyond_ctrl_covered_frac": null
+  }
+ }
+}

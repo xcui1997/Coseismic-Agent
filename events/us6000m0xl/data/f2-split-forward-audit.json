@@ -1,0 +1,126 @@
+{
+  "schema": "noto-split-forward-label-audit-v1",
+  "native_labels": "synthetics_body and synthetics_surf both use P for BHZ and SH for BHT. For surface files these denote Rayleigh (BHZ) and Love (BHT), as confirmed by input metadata and original processed file paths.",
+  "comparison_arrays_separate": true,
+  "plan_reason": "NNXS=15 was an artificial threshold solely to force splitting 29 columns into 15+14 for the control; the physical green_tele source cap is 50.",
+  "threshold": 0.001,
+  "results": {
+    "body": {
+      "record_count": 89,
+      "metadata_order_matches_synthetics": true,
+      "waveform_data_match": true,
+      "family_counts": {
+        "P": 57,
+        "SH": 32
+      },
+      "per_family": {
+        "P": {
+          "n": 57,
+          "max_relative_l2": 0.000664393094888999,
+          "median_relative_l2": 0.000258057874755513
+        },
+        "SH": {
+          "n": 32,
+          "max_relative_l2": 0.00042683284586549677,
+          "median_relative_l2": 0.00021472878207361179
+        }
+      },
+      "worst": [
+        {
+          "station": "CHTO",
+          "component": "BHZ",
+          "native_synthetic_phase_label": "P",
+          "wave_family": "P",
+          "relative_l2": 0.000664393094888999
+        },
+        {
+          "station": "PALK",
+          "component": "BHZ",
+          "native_synthetic_phase_label": "P",
+          "wave_family": "P",
+          "relative_l2": 0.0006630414383836607
+        },
+        {
+          "station": "DGAR",
+          "component": "BHZ",
+          "native_synthetic_phase_label": "P",
+          "wave_family": "P",
+          "relative_l2": 0.0006033128276819167
+        },
+        {
+          "station": "KMI",
+          "component": "BHZ",
+          "native_synthetic_phase_label": "P",
+          "wave_family": "P",
+          "relative_l2": 0.0005781027703286923
+        },
+        {
+          "station": "COCO",
+          "component": "BHZ",
+          "native_synthetic_phase_label": "P",
+          "wave_family": "P",
+          "relative_l2": 0.0005601253160621909
+        }
+      ]
+    },
+    "surf": {
+      "record_count": 85,
+      "metadata_order_matches_synthetics": true,
+      "waveform_data_match": true,
+      "family_counts": {
+        "Rayleigh": 54,
+        "Love": 31
+      },
+      "per_family": {
+        "Rayleigh": {
+          "n": 54,
+          "max_relative_l2": 0.00011542560877278574,
+          "median_relative_l2": 7.893417234131295e-05
+        },
+        "Love": {
+          "n": 31,
+          "max_relative_l2": 0.00020145257594383944,
+          "median_relative_l2": 6.672956553163055e-05
+        }
+      },
+      "worst": [
+        {
+          "station": "AFI",
+          "component": "BHT",
+          "native_synthetic_phase_label": "SH",
+          "wave_family": "Love",
+          "relative_l2": 0.00020145257594383944
+        },
+        {
+          "station": "KURK",
+          "component": "BHT",
+          "native_synthetic_phase_label": "SH",
+          "wave_family": "Love",
+          "relative_l2": 0.00018499407626634243
+        },
+        {
+          "station": "TARA",
+          "component": "BHT",
+          "native_synthetic_phase_label": "SH",
+          "wave_family": "Love",
+          "relative_l2": 0.00018088569017895236
+        },
+        {
+          "station": "ECSD",
+          "component": "BHT",
+          "native_synthetic_phase_label": "SH",
+          "wave_family": "Love",
+          "relative_l2": 0.00011571709287064992
+        },
+        {
+          "station": "MIDW",
+          "component": "BHZ",
+          "native_synthetic_phase_label": "P",
+          "wave_family": "Rayleigh",
+          "relative_l2": 0.00011542560877278574
+        }
+      ]
+    }
+  },
+  "all_pass": true
+}

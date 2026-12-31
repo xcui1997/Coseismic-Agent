@@ -1,0 +1,319 @@
+{
+  "description": "Retained candidate history. Entries identify their original FM basis and status; the F2 half-cell grid is held pending Green-function bounds review.",
+  "candidates": [
+    {
+      "name": {
+        "en": "Coverage-check geometry reruns (3 + control)",
+        "zh": "覆盖检查几何重跑（3 个 + 对照）"
+      },
+      "rule": "Coverage",
+      "basis": "pre-v0.5",
+      "change": {
+        "en": "strike 59.3°, 64.1°, 68.9°, +6 columns SW (29 × 9); A's inputs, SH-fixed green_tele",
+        "zh": "走向 59.3°、64.1°、68.9°，西南加 6 列（29 × 9）；A 的输入，修正 SH 的 green_tele"
+      },
+      "result": {
+        "en": "objective 0.1703 / 0.1787 / 0.1889 vs control 0.1708 (-0.3% / +4.7% / +10.6%); BP outside 15 / 13 / 13% vs 25%",
+        "zh": "目标函数 0.1703 / 0.1787 / 0.1889，对照 0.1708（-0.3% / +4.7% / +10.6%）；BP 在外 15 / 13 / 13%，对照 25%"
+      },
+      "decision": "recorded",
+      "note": {
+        "en": "Historical B1 candidate tested on pre-v0.5 FM; A v0.6 did not adopt it.",
+        "zh": "历史 B1 候选，基于 pre-v0.5 FM 试验；A v0.6 未采纳。"
+      }
+    },
+    {
+      "name": {
+        "en": "A: v0.6 W-phase FM (S7)",
+        "zh": "A：v0.6 W-phase FM（S7）"
+      },
+      "rule": "CHG-20261211-01",
+      "basis": "v0.6",
+      "change": {
+        "en": "true W window (P to P + 15 s/°), 5–90° stations, Z+R+T, conventional 12 km shallow floor",
+        "zh": "真正 W 窗（P 至 P + 15 s/°）、5–90° 台站、Z+R+T、常规 12 km 浅源下限"
+      },
+      "result": {
+        "en": "Mw 7.54, 52/41/113 and 203/52/71; depth fixed at the 12 km floor (not resolved); R-IND2 determinate (stability 12.2°); 12.2° and ΔMw −0.08 from v0.5",
+        "zh": "Mw 7.54，52/41/113 与 203/52/71；深度固定在 12 km 下限（未分辨）；R-IND2 确定（稳定性 12.2°）；与 v0.5 差 12.2°、ΔMw −0.08"
+      },
+      "decision": "adopted",
+      "note": {
+        "en": "class I; 20.9° / ΔMw −0.16 from the earlier A FF basis → FF rerun",
+        "zh": "I 类；与此前 A FF 所用 FM 差 20.9° / ΔMw −0.16 → FF 重跑"
+      }
+    },
+    {
+      "name": {
+        "en": "A: v0.5 W-phase FM re-solve",
+        "zh": "A：v0.5 W-phase FM 重解"
+      },
+      "rule": "CHG-20261206-05",
+      "basis": "v0.5",
+      "change": {
+        "en": "installed v0.5 shallow branch replaces the adaptive T-gate FM",
+        "zh": "安装版 v0.5 浅源分支取代自适应 T 门 FM"
+      },
+      "result": {
+        "en": "Mw 7.62, 208/62/80 and 47/29/107; 6 km node; R-IND2 shallow-indeterminate (31.8°); 10.9° and ΔMw −0.08 from the pre-v0.5 FM",
+        "zh": "Mw 7.62，208/62/80 与 47/29/107；6 km 节点；R-IND2 浅源不确定（31.8°）；与 v0.5 前 FM 差 10.9°、ΔMw −0.08"
+      },
+      "decision": "recorded",
+      "note": {
+        "en": "was A (2026-12-07 to 12-12), class III; replaced by v0.6",
+        "zh": "曾为 A（2026-12-07 至 12-12），III 类；已由 v0.6 替换"
+      }
+    },
+    {
+      "name": {
+        "en": "A FF on the v0.6 FM",
+        "zh": "A FF，基于 v0.6 FM"
+      },
+      "rule": "R1",
+      "basis": "v0.6",
+      "change": {
+        "en": "published recipe (B, seed −7, 3.125 km/s, same raw stations); only the FM changed",
+        "zh": "已发布流程（B、种子 −7、3.125 km/s、同一原始台站）；仅更换 FM"
+      },
+      "result": {
+        "en": "objective 0.1394 / 0.1415 (R1 1.46%, NP1 52/41 lower); M<sub>w</sub> 7.54; NP1 peak 3.64 m, t95 44 s, L80 103 km; side + bottom edge 11.0%",
+        "zh": "目标函数 0.1394 / 0.1415（R1 1.46%，NP1 52/41 较低）；M<sub>w</sub> 7.54；NP1 最大滑动 3.64 m，t95 44 秒，L80 103 km；两侧 + 底边 11.0%"
+      },
+      "decision": "adopted",
+      "note": {
+        "en": "current A FF (2026-12-13); planes unresolved, edge trigger",
+        "zh": "当前 A FF（2026-12-13）；节面未分辨，边界触发"
+      }
+    },
+    {
+      "name": {
+        "en": "A FF, automatic ZR planes",
+        "zh": "A FF，自动 ZR 两节面"
+      },
+      "rule": "R1",
+      "basis": "pre-v0.5",
+      "change": {
+        "en": "published runs NP1 203/72 and NP2 54/21 (old green_tele)",
+        "zh": "发布运行 NP1 203/72 与 NP2 54/21（旧 green_tele）"
+      },
+      "result": {
+        "en": "objective 0.1700 / 0.1639 (R1 3.7 %, NP2 lower); Mw 7.70; NP2 peak 4.08 m, t95 72 s, L80 131 km; up-dip row 13.4 % (W26)",
+        "zh": "目标函数 0.1700 / 0.1639（R1 3.7%，NP2 较低）；Mw 7.70；NP2 最大滑动 4.08 m，t95 72 s，L80 131 km；上倾行 13.4%（W26）"
+      },
+      "decision": "recorded",
+      "note": {
+        "en": "A FF until 2026-12-13; replaced by the v0.6 rerun",
+        "zh": "2026-12-13 前的 A FF；已由 v0.6 重跑替换"
+      }
+    },
+    {
+      "name": {
+        "en": "Paired replays, SH-fixed green_tele",
+        "zh": "配对重放，修正 SH 的 green_tele"
+      },
+      "rule": "R1",
+      "basis": "pre-v0.5",
+      "change": {
+        "en": "byte-identical inputs, patched GF only (old-binary controls reproduce A)",
+        "zh": "输入逐字节相同，只换修正 GF（旧程序对照复现 A）"
+      },
+      "result": {
+        "en": "objective 0.1757 / 0.1708, R1 2.92 % (NP2 lower); peak 7.19 / 3.84 m; t95 73 s; synthetic SH/P 3.8–4.0 vs observed 3.0",
+        "zh": "目标函数 0.1757 / 0.1708，R1 2.92%（NP2 较低）；最大滑动 7.19 / 3.84 m；t95 73 s；合成 SH/P 3.8–4.0，观测 3.0"
+      },
+      "decision": "recorded",
+      "note": {
+        "en": "R1 used for the A grade; unresolved; compared against the pre-v0.5 A; not re-run",
+        "zh": "R1 用于 A 分级；未分辨；对照 v0.5 前的 A，未重跑"
+      }
+    },
+    {
+      "name": {
+        "en": "Global CMT reference geometry",
+        "zh": "Global CMT 参考几何"
+      },
+      "rule": "W47",
+      "basis": "pre-v0.5",
+      "change": {
+        "en": "GCMT planes 219/52 and 35/38, ZR tensor and M0 (offline, D-04), SH-fixed",
+        "zh": "GCMT 节面 219/52 与 35/38，ZR 张量与 M0（离线，D-04），修正 SH"
+      },
+      "result": {
+        "en": "objective 0.1685 / 0.1719: R1 2.0 %, 219/52 lower (opposite sign to ZR); down-dip row 13–15 %; M0 79 % above GCMT",
+        "zh": "目标函数 0.1685 / 0.1719：R1 2.0%，219/52 较低（与 ZR 符号相反）；下倾行 13–15%；M0 比 GCMT 大 79%"
+      },
+      "decision": "held",
+      "note": {
+        "en": "W62 not met; plane unresolved; compared against the pre-v0.5 A; not re-run",
+        "zh": "不满足 W62；节面未分辨；对照 v0.5 前的 A，未重跑"
+      }
+    },
+    {
+      "name": {
+        "en": "Down-dip +1 row on the GCMT planes",
+        "zh": "GCMT 节面下倾加一排"
+      },
+      "rule": "W26",
+      "basis": "pre-v0.5",
+      "change": {
+        "en": "one extra down-dip row, nothing else changed",
+        "zh": "只增加一排下倾网格"
+      },
+      "result": {
+        "en": "objective +0.85 % (219/52) / −0.40 % (35/38); down-dip edge 11.3 / 12.8 % (W26 still fires); pair margin 0.74 %",
+        "zh": "目标函数 +0.85%（219/52）/ −0.40%（35/38）；下倾边缘 11.3 / 12.8%（W26 仍触发）；一对差距 0.74%"
+      },
+      "decision": "recorded",
+      "note": {
+        "en": "next row not run; compared against the pre-v0.5 A; not re-run",
+        "zh": "未再加排；对照 v0.5 前的 A，未重跑"
+      }
+    },
+    {
+      "name": {
+        "en": "Up-dip extension of ZR NP2",
+        "zh": "ZR NP2 上倾扩展"
+      },
+      "rule": "W26",
+      "basis": "pre-v0.5",
+      "change": {
+        "en": "one more up-dip row for the 13.7 % up-dip edge",
+        "zh": "为 13.7% 上倾边缘再加一排"
+      },
+      "result": {
+        "en": "not run: top edge would be 0.1 km, above the 0.5 km surface limit; the geometry guard refused it",
+        "zh": "未运行：顶边将为 0.1 km，高于 0.5 km 地表限制，几何保护拒绝"
+      },
+      "decision": "held",
+      "note": {
+        "en": "triggered, blocked by the surface guard; compared against the pre-v0.5 A; not re-run",
+        "zh": "已触发，被地表保护阻止；对照 v0.5 前的 A，未重跑"
+      }
+    },
+    {
+      "name": {
+        "en": "Adaptive T-gate W-phase FM",
+        "zh": "自适应 T 门 W-phase FM"
+      },
+      "rule": "T-weight",
+      "basis": "pre-v0.5",
+      "change": {
+        "en": "station-held-out Z/R selection of the T weight",
+        "zh": "按留站 Z/R 误差选择 T 权重"
+      },
+      "result": {
+        "en": "T weight 0; Mw 7.70, 203/72/79 and 55/21/120; held-out Z/R L1 0.371; p95 Kagan 2.6° (10 % stations removed)",
+        "zh": "T 权重 0；Mw 7.70，203/72/79 与 55/21/120；留出 Z/R L1 0.371；p95 Kagan 2.6°（删 10% 台站）"
+      },
+      "decision": "recorded",
+      "note": {
+        "en": "was A; superseded by v0.5",
+        "zh": "曾为 A；已被 v0.5 取代"
+      }
+    },
+    {
+      "name": {
+        "en": "1–5 mHz W-phase candidate",
+        "zh": "1–5 mHz W-phase 候选"
+      },
+      "rule": "",
+      "basis": "pre-v0.5",
+      "change": {
+        "en": "lower W-phase band",
+        "zh": "更低 W-phase 频带"
+      },
+      "result": {
+        "en": "did not improve the common prediction sufficiently; no numeric summary saved on the page",
+        "zh": "共同预测改善不足；页面未保存数值摘要"
+      },
+      "decision": "rejected",
+      "note": {
+        "en": "automatic mechanism retained at the time",
+        "zh": "当时保留自动机制"
+      }
+    },
+    {
+      "name": {
+        "en": "BP PSF and noise guards",
+        "zh": "BP PSF 与噪声守卫"
+      },
+      "rule": "W37/W40",
+      "basis": "none",
+      "change": {
+        "en": "array response and same-operator noise on the saved arrays; AK restored",
+        "zh": "对保存阵列计算阵列响应与同算子噪声；恢复 AK"
+      },
+      "result": {
+        "en": "only AU passes (294 km², sidelobe 0.08); NA/EU/AK 2453–3826 km²; AU along-strike medians change sign (−28, +59, −133, +53 km)",
+        "zh": "仅 AU 通过（294 km²，旁瓣 0.08）；NA/EU/AK 2453–3826 km²；AU 沿走向中位值正负交替（−28、+59、−133、+53 km）"
+      },
+      "decision": "recorded",
+      "note": {
+        "en": "no BP direction or speed",
+        "zh": "不给 BP 方向或速度"
+      }
+    },
+    {
+      "name": {
+        "en": "Lesson: peak slip as a range (F2)",
+        "zh": "教训：最大滑动给范围（F2）"
+      },
+      "rule": "F2",
+      "basis": "v0.6",
+      "change": {
+        "en": "slip-smoothness weight ×0.5 / ×2 and a half-cell grid on A NP1 and NP2 (v0.6) and on the B1 final (S59 × 6)",
+        "zh": "A NP1、NP2（v0.6）与 B1 最终（S59 × 6）上平滑权重 ×0.5 / ×2 及半格网格"
+      },
+      "result": {
+        "en": "The NP1 half-cell run used 58 strike columns; Green-function array bounds are under review. Its peak-slip value is excluded from the comparison.",
+        "zh": "NP1 半格试验使用 58 个走向网格；格林函数程序的数组边界正在核查，暂不使用其峰值滑动。"
+      },
+      "decision": "held",
+      "note": {
+        "en": "The original diagnostic is retained for traceability; independent re-computation is required.",
+        "zh": "保留原诊断供追溯；需独立重算。"
+      }
+    },
+    {
+      "name": {
+        "en": "Lesson: non-DC fraction of the A FM (F5)",
+        "zh": "教训：A FM 的非双力偶比例（F5）"
+      },
+      "rule": "F5",
+      "basis": "v0.6",
+      "change": {
+        "en": "eigen-decomposition of the page MT (no rerun)",
+        "zh": "对页面矩张量做特征分解（不重算）"
+      },
+      "result": {
+        "en": "ε −0.012, non-DC 2.3% (below the 17.2% GCMT artefact mean); isotropic 0; depth 12 km",
+        "zh": "ε −0.012，非双力偶 2.3%（低于 17.2% 的 GCMT 假象均值）；各向同性 0；深 12 km"
+      },
+      "decision": "recorded",
+      "note": {
+        "en": "Class II: no sign of a non-DC source. Source [[rosler2024]] p.8.",
+        "zh": "II 类：无非双力偶迹象。来源 [[rosler2024]] p.8。"
+      }
+    },
+    {
+      "name": {
+        "en": "Lessons not run: common T0, held-out forward test, side-split moment rate, down-dip BP offset",
+        "zh": "未运行的教训：统一 T0、留出正演检验、分侧矩率、BP 下倾偏移"
+      },
+      "basis": "none",
+      "change": {
+        "en": "—",
+        "zh": "—"
+      },
+      "result": {
+        "en": "not run in stage 1",
+        "zh": "第一阶段未运行"
+      },
+      "decision": "held",
+      "note": {
+        "en": "[[kobayashi]] p.5 (quote durations against the same T0) and p.11 (C0 hold-out scoring of published geometries); [[oku]] p.5 (moment rate per side); [[xu]] p.3 (BP vs down-dip edge; our BP is uncalibrated). Not FF reruns; left for the C layer and a later pass.",
+        "zh": "[[kobayashi]] p.5（持续时间用同一 T0）与 p.11（用 C0 留出评估发表几何）；[[oku]] p.5（分侧矩率）；[[xu]] p.3（BP 对下倾边缘；本文 BP 未校准）。非 FF 重算；留给 C 层与后续。"
+      }
+    }
+  ]
+}

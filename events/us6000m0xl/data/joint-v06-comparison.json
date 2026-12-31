@@ -1,0 +1,1186 @@
+{
+  "event": "us6000m0xl",
+  "method": "Same v0.6 NP1 geometry, waveforms and priors; test GNSS joint model and 27-station spatial-block holdout. B and C waveform heldout sites match; C training physically excludes heldout static stations, and full static GF used only afterwards for prediction.",
+  "scope": [
+    "These are previously seen data and one fixed spatial split, with no documented geographic buffer.",
+    "Static GNSS is insensitive to rupture timing and cannot independently establish a common rupture duration.",
+    "Waveform heldout data remain present in arrays but have native trace weights zero.",
+    "The native optimizer automatically chooses regularization and static coefficients from initial inputs; they may differ across arms.",
+    "Both models condition on v0.6 A geometry and uncalibrated relative GNSS weights."
+  ],
+  "split": "106 training + 27 heldout GNSS stations in 10 heldout blocks, plus 10 heldout waveform sites. C_train_exclusive input physically excludes 27 GNSS stations, including solver normalization; original waveforms kept but heldout waveform weights 0.",
+  "models": {
+    "A_full": {
+      "model_sha256": "3d720825f9529f73720d9c58f5385ac685a8e3504b6db143b83a4e9c2ae941cc",
+      "moment_Mw": 7.537317505204023,
+      "peak_slip_m": 3.63651642,
+      "stf": {
+        "scalar_M0_Nm": 2.5466910252000002e+20,
+        "t05_s": 13.944023886323903,
+        "t50_s": 30.294007348380237,
+        "t95_s": 44.07174021749411,
+        "t95_minus_t05_s": 30.127716331170205,
+        "exact_CDF_mass_fraction": 1.0,
+        "latest_model_support_s": 54.86210087341877,
+        "definition": "Analytically integrated asymmetric-cosine rise/fall convolved with continuous uniform[0,max(dx,dy)/vrupt] subfault display box; fractional t_rup retained. This is saved-model STF reconstruction, not a BP radiation duration or a new inversion.",
+        "t99_s": 49.077569336390695
+      },
+      "side_bottom_moment_fraction": 0.10525695906865991,
+      "summary": {
+        "averaged misfit error": 0.12957779813223647,
+        "moment error": 0.000223823678,
+        "slip smoothness penalization": 20.155201,
+        "time smoothness penalization": 0.205946073,
+        "objective function value": 0.139422014,
+        "total moment of the inversion": 2.54669049e+27,
+        "moment error coefficient": 0.1180316,
+        "slip smoothness penalization coefficient": 0.00023146013,
+        "time smoothness penalization coefficient": 0.0250194892,
+        "Amount of variables:": 1015.0,
+        "Amount of data values:": 7944.0
+      },
+      "peak_diagnostics": {
+        "row_col_0_based": [
+          2,
+          20
+        ],
+        "n_dip_rows": 7,
+        "n_strike_columns": 29,
+        "subfault_center_lat_lon_depth_km": [
+          37.643116648601314,
+          137.52191018263736,
+          10.0
+        ],
+        "on_shallow_top_row": false,
+        "peak_slip_m": 3.63651642,
+        "model_slip_cap_m": 24.0,
+        "fraction_of_slip_cap": 0.1515215175,
+        "neighboring_slip_m": [
+          [
+            2.87,
+            3.001,
+            2.832
+          ],
+          [
+            3.335,
+            3.637,
+            3.597
+          ],
+          [
+            2.966,
+            3.527,
+            3.444
+          ]
+        ],
+        "top_row_moment_fraction": 0.1055755046605565,
+        "cells_above_10m": 0,
+        "cells_above_15m": 0,
+        "cells_above_20m": 0,
+        "subfault_area_km2": 20.069842093037312
+      }
+    },
+    "C_full": {
+      "model_sha256": "17549000f664349a6c6c6fa55b6e67383949fb7011a328a7a8f64e99af9b1c7f",
+      "moment_Mw": 7.545271122882729,
+      "peak_slip_m": 20.19417847,
+      "stf": {
+        "scalar_M0_Nm": 2.61762050678e+20,
+        "t05_s": 12.710058541927612,
+        "t50_s": 29.60639516366089,
+        "t95_s": 42.877671928521316,
+        "t95_minus_t05_s": 30.167613386593704,
+        "exact_CDF_mass_fraction": 0.9999999999999999,
+        "latest_model_support_s": 52.986482873418765,
+        "definition": "Analytically integrated asymmetric-cosine rise/fall convolved with continuous uniform[0,max(dx,dy)/vrupt] subfault display box; fractional t_rup retained. This is saved-model STF reconstruction, not a BP radiation duration or a new inversion.",
+        "t99_s": 45.934533998026716
+      },
+      "side_bottom_moment_fraction": 0.07949260864630305,
+      "summary": {
+        "averaged misfit error": 0.13859609594976954,
+        "moment error": 0.000545122835,
+        "slip smoothness penalization": 132.17041,
+        "time smoothness penalization": 0.342117429,
+        "static data penalization": 0.0539956614,
+        "objective function value": 0.177812219,
+        "total moment of the inversion": 2.61762132e+27,
+        "moment error coefficient": 0.1180316,
+        "slip smoothness penalization coefficient": 0.00023146013,
+        "time smoothness penalization coefficient": 0.0250194892,
+        "static data penalization coefficient": 0.0,
+        "Amount of variables:": 1015.0,
+        "Amount of data values:": 7944.0
+      },
+      "static_GF_native_closure_cm": 6.753615295451709e-06,
+      "coefficients": {
+        "actual_initial_moment_coefficient": 0.1180316,
+        "actual_initial_GPS_coefficient": 3.07196546,
+        "final_summary_omits_GPS_loss": true,
+        "final_GPS_loss_contribution_restored": 0.16587280681065525,
+        "reconstructed_final_objective_with_actual_initial_GPS_coefficient": 0.34368502581065524
+      },
+      "peak_diagnostics": {
+        "row_col_0_based": [
+          0,
+          7
+        ],
+        "n_dip_rows": 7,
+        "n_strike_columns": 29,
+        "subfault_center_lat_lon_depth_km": [
+          37.35141016977802,
+          136.93324589145405,
+          4.342857142857144
+        ],
+        "on_shallow_top_row": true,
+        "peak_slip_m": 20.19417847,
+        "model_slip_cap_m": 24.0,
+        "fraction_of_slip_cap": 0.8414241029166667,
+        "neighboring_slip_m": [
+          [
+            5.683,
+            20.194,
+            18.15
+          ],
+          [
+            5.132,
+            18.206,
+            17.683
+          ]
+        ],
+        "top_row_moment_fraction": 0.30138637730587775,
+        "cells_above_10m": 4,
+        "cells_above_15m": 4,
+        "cells_above_20m": 1,
+        "subfault_area_km2": 20.069842093037312
+      }
+    },
+    "B_held": {
+      "model_sha256": "d891010bf57645c7b31e10d16f9cc1333b438848811f9fded2df8f5a84168cc3",
+      "moment_Mw": 7.538225072032898,
+      "peak_slip_m": 3.80954071,
+      "stf": {
+        "scalar_M0_Nm": 2.5546864708e+20,
+        "t05_s": 13.98630528821943,
+        "t50_s": 30.328640486026476,
+        "t95_s": 44.040762896306305,
+        "t95_minus_t05_s": 30.054457608086874,
+        "exact_CDF_mass_fraction": 0.9999999999999999,
+        "latest_model_support_s": 56.562097873418764,
+        "definition": "Analytically integrated asymmetric-cosine rise/fall convolved with continuous uniform[0,max(dx,dy)/vrupt] subfault display box; fractional t_rup retained. This is saved-model STF reconstruction, not a BP radiation duration or a new inversion.",
+        "t99_s": 49.052752956397875
+      },
+      "side_bottom_moment_fraction": 0.11390870438550255,
+      "summary": {
+        "averaged misfit error": 0.1292043802270873,
+        "moment error": 6.94873888e-05,
+        "slip smoothness penalization": 20.9106903,
+        "time smoothness penalization": 0.243537173,
+        "objective function value": 0.14030087,
+        "total moment of the inversion": 2.55468634e+27,
+        "moment error coefficient": 0.1198466,
+        "slip smoothness penalization coefficient": 0.000234741266,
+        "time smoothness penalization coefficient": 0.0253741611,
+        "Amount of variables:": 1015.0,
+        "Amount of data values:": 6764.0
+      },
+      "coefficients": {
+        "actual_initial_moment_coefficient": 0.1198466,
+        "actual_initial_GPS_coefficient": 0.0,
+        "final_summary_omits_GPS_loss": false,
+        "final_GPS_loss_contribution_restored": 0.0,
+        "reconstructed_final_objective_with_actual_initial_GPS_coefficient": 0.14030087
+      },
+      "peak_diagnostics": {
+        "row_col_0_based": [
+          2,
+          10
+        ],
+        "n_dip_rows": 7,
+        "n_strike_columns": 29,
+        "subfault_center_lat_lon_depth_km": [
+          37.38358890093246,
+          137.1037265449084,
+          10.0
+        ],
+        "on_shallow_top_row": false,
+        "peak_slip_m": 3.80954071,
+        "model_slip_cap_m": 24.0,
+        "fraction_of_slip_cap": 0.15873086291666666,
+        "neighboring_slip_m": [
+          [
+            3.625,
+            3.597,
+            2.616
+          ],
+          [
+            3.576,
+            3.81,
+            2.924
+          ],
+          [
+            3.213,
+            3.232,
+            2.766
+          ]
+        ],
+        "top_row_moment_fraction": 0.10302743166662562,
+        "cells_above_10m": 0,
+        "cells_above_15m": 0,
+        "cells_above_20m": 0,
+        "subfault_area_km2": 20.069842093037312
+      }
+    },
+    "C_train_exclusive": {
+      "model_sha256": "c739d9a2885ffd41ca8c537173d97a9f3084883ec1a0250a0f628aeca4b40ad1",
+      "moment_Mw": 7.545754261659152,
+      "peak_slip_m": 23.99401367,
+      "stf": {
+        "scalar_M0_Nm": 2.62199218242e+20,
+        "t05_s": 12.926930121112061,
+        "t50_s": 30.44274447406798,
+        "t95_s": 44.87803257911914,
+        "t95_minus_t05_s": 31.95110245800708,
+        "exact_CDF_mass_fraction": 1.0,
+        "latest_model_support_s": 57.30980187341877,
+        "definition": "Analytically integrated asymmetric-cosine rise/fall convolved with continuous uniform[0,max(dx,dy)/vrupt] subfault display box; fractional t_rup retained. This is saved-model STF reconstruction, not a BP radiation duration or a new inversion.",
+        "t99_s": 51.013550363947225
+      },
+      "side_bottom_moment_fraction": 0.0694325678850702,
+      "summary": {
+        "averaged misfit error": 0.1409320361756653,
+        "moment error": 0.000830363366,
+        "slip smoothness penalization": 160.751099,
+        "time smoothness penalization": 0.410784394,
+        "static data penalization": 0.0549460165,
+        "objective function value": 0.189189777,
+        "total moment of the inversion": 2.62199187e+27,
+        "moment error coefficient": 0.1198466,
+        "slip smoothness penalization coefficient": 0.000234741266,
+        "time smoothness penalization coefficient": 0.0253741611,
+        "static data penalization coefficient": 0.0,
+        "Amount of variables:": 1015.0,
+        "Amount of data values:": 6764.0
+      },
+      "static_GF_native_closure_cm": 3.3752680366205823e-06,
+      "coefficients": {
+        "actual_initial_moment_coefficient": 0.1198466,
+        "actual_initial_GPS_coefficient": 3.17422056,
+        "final_summary_omits_GPS_loss": true,
+        "final_GPS_loss_contribution_restored": 0.17441077526439924,
+        "reconstructed_final_objective_with_actual_initial_GPS_coefficient": 0.36360055226439925
+      },
+      "peak_diagnostics": {
+        "row_col_0_based": [
+          0,
+          7
+        ],
+        "n_dip_rows": 7,
+        "n_strike_columns": 29,
+        "subfault_center_lat_lon_depth_km": [
+          37.35141016977802,
+          136.93324589145405,
+          4.342857142857144
+        ],
+        "on_shallow_top_row": true,
+        "peak_slip_m": 23.99401367,
+        "model_slip_cap_m": 24.0,
+        "fraction_of_slip_cap": 0.9997505695833334,
+        "neighboring_slip_m": [
+          [
+            4.936,
+            23.994,
+            23.889
+          ],
+          [
+            4.495,
+            22.182,
+            23.958
+          ]
+        ],
+        "top_row_moment_fraction": 0.358197991015046,
+        "cells_above_10m": 6,
+        "cells_above_15m": 5,
+        "cells_above_20m": 4,
+        "subfault_area_km2": 20.069842093037312
+      }
+    }
+  },
+  "waveforms": {
+    "A_full": {
+      "training": {
+        "P": {
+          "n": 47,
+          "physical_sites": 47,
+          "pooled_nrmse": 0.5643082838912203,
+          "median_cc": 0.8603343900834542
+        },
+        "SH": {
+          "n": 27,
+          "physical_sites": 27,
+          "pooled_nrmse": 0.5165079515189054,
+          "median_cc": 0.8463932954939878
+        },
+        "Rayleigh": {
+          "n": 46,
+          "physical_sites": 46,
+          "pooled_nrmse": 0.3538462654347425,
+          "median_cc": 0.9557773312737385
+        },
+        "Love": {
+          "n": 29,
+          "physical_sites": 29,
+          "pooled_nrmse": 0.4041060176855132,
+          "median_cc": 0.9232516117744053
+        }
+      },
+      "heldout": {
+        "P": {
+          "n": 10,
+          "physical_sites": 10,
+          "pooled_nrmse": 0.5185585557369186,
+          "median_cc": 0.8755719551610246
+        },
+        "SH": {
+          "n": 5,
+          "physical_sites": 5,
+          "pooled_nrmse": 0.584596196718764,
+          "median_cc": 0.8189124718958561
+        },
+        "Rayleigh": {
+          "n": 8,
+          "physical_sites": 8,
+          "pooled_nrmse": 0.3011275221320814,
+          "median_cc": 0.9517214800110538
+        },
+        "Love": {
+          "n": 2,
+          "physical_sites": 2,
+          "pooled_nrmse": 0.6127274508820729,
+          "median_cc": 0.7829614516018131
+        }
+      }
+    },
+    "C_full": {
+      "training": {
+        "P": {
+          "n": 47,
+          "physical_sites": 47,
+          "pooled_nrmse": 0.5661663092407262,
+          "median_cc": 0.8694246258087973
+        },
+        "SH": {
+          "n": 27,
+          "physical_sites": 27,
+          "pooled_nrmse": 0.5192504241397652,
+          "median_cc": 0.860132992182486
+        },
+        "Rayleigh": {
+          "n": 46,
+          "physical_sites": 46,
+          "pooled_nrmse": 0.35626526856375407,
+          "median_cc": 0.955856722442249
+        },
+        "Love": {
+          "n": 29,
+          "physical_sites": 29,
+          "pooled_nrmse": 0.4223642827328813,
+          "median_cc": 0.9179019693183993
+        }
+      },
+      "heldout": {
+        "P": {
+          "n": 10,
+          "physical_sites": 10,
+          "pooled_nrmse": 0.5325420537722952,
+          "median_cc": 0.8650961651514815
+        },
+        "SH": {
+          "n": 5,
+          "physical_sites": 5,
+          "pooled_nrmse": 0.5934133580835641,
+          "median_cc": 0.7816848967098293
+        },
+        "Rayleigh": {
+          "n": 8,
+          "physical_sites": 8,
+          "pooled_nrmse": 0.3244714911620902,
+          "median_cc": 0.9521619251624345
+        },
+        "Love": {
+          "n": 2,
+          "physical_sites": 2,
+          "pooled_nrmse": 0.6585793717673877,
+          "median_cc": 0.7411350280671087
+        }
+      }
+    },
+    "B_held": {
+      "training": {
+        "P": {
+          "n": 47,
+          "physical_sites": 47,
+          "pooled_nrmse": 0.5548061523784364,
+          "median_cc": 0.8721743584108301
+        },
+        "SH": {
+          "n": 27,
+          "physical_sites": 27,
+          "pooled_nrmse": 0.5107091330375015,
+          "median_cc": 0.8240089626139809
+        },
+        "Rayleigh": {
+          "n": 46,
+          "physical_sites": 46,
+          "pooled_nrmse": 0.3557615105111317,
+          "median_cc": 0.9566534368164477
+        },
+        "Love": {
+          "n": 29,
+          "physical_sites": 29,
+          "pooled_nrmse": 0.4093365227983395,
+          "median_cc": 0.9177919019413915
+        }
+      },
+      "heldout": {
+        "P": {
+          "n": 10,
+          "physical_sites": 10,
+          "pooled_nrmse": 0.515589751439474,
+          "median_cc": 0.8765536351391809
+        },
+        "SH": {
+          "n": 5,
+          "physical_sites": 5,
+          "pooled_nrmse": 0.5860632935789561,
+          "median_cc": 0.8170528971125349
+        },
+        "Rayleigh": {
+          "n": 8,
+          "physical_sites": 8,
+          "pooled_nrmse": 0.3034371690190962,
+          "median_cc": 0.9501637031938579
+        },
+        "Love": {
+          "n": 2,
+          "physical_sites": 2,
+          "pooled_nrmse": 0.5961199773284838,
+          "median_cc": 0.8094652499786616
+        }
+      }
+    },
+    "C_train_exclusive": {
+      "training": {
+        "P": {
+          "n": 47,
+          "physical_sites": 47,
+          "pooled_nrmse": 0.5533011164745137,
+          "median_cc": 0.8732399923802454
+        },
+        "SH": {
+          "n": 27,
+          "physical_sites": 27,
+          "pooled_nrmse": 0.5168243930250603,
+          "median_cc": 0.8181728440983789
+        },
+        "Rayleigh": {
+          "n": 46,
+          "physical_sites": 46,
+          "pooled_nrmse": 0.3579325918364257,
+          "median_cc": 0.9563710013040809
+        },
+        "Love": {
+          "n": 29,
+          "physical_sites": 29,
+          "pooled_nrmse": 0.42762689817874255,
+          "median_cc": 0.9180205839949733
+        }
+      },
+      "heldout": {
+        "P": {
+          "n": 10,
+          "physical_sites": 10,
+          "pooled_nrmse": 0.5206959586495938,
+          "median_cc": 0.866324908699709
+        },
+        "SH": {
+          "n": 5,
+          "physical_sites": 5,
+          "pooled_nrmse": 0.5888815813102143,
+          "median_cc": 0.7663704399561008
+        },
+        "Rayleigh": {
+          "n": 8,
+          "physical_sites": 8,
+          "pooled_nrmse": 0.3262764483755558,
+          "median_cc": 0.9536540351780788
+        },
+        "Love": {
+          "n": 2,
+          "physical_sites": 2,
+          "pooled_nrmse": 0.6503895922225816,
+          "median_cc": 0.7554984335561659
+        }
+      }
+    }
+  },
+  "gnss": {
+    "A_full": {
+      "all": {
+        "RMSE_UNE_cm": [
+          14.74210557240592,
+          9.226920304358936,
+          15.753404238132628
+        ],
+        "weighted_RMS_UNE_cm": [
+          14.74210557240592,
+          9.226920304358936,
+          15.753404238132628
+        ],
+        "pooled_weighted_RMS_cm": 13.296174513701105,
+        "native_static_normalized_misfit": 0.10981662791309413,
+        "native_max_abs_observation_cm": 121.07615000001033,
+        "maximum_vector_residual_cm": 156.38972530129817
+      },
+      "train_106": {
+        "RMSE_UNE_cm": [
+          16.202729392571317,
+          9.982451352121274,
+          16.579940678166217
+        ],
+        "weighted_RMS_UNE_cm": [
+          16.202729392571317,
+          9.982451352121274,
+          16.579940678166217
+        ],
+        "pooled_weighted_RMS_cm": 14.224035823540742,
+        "native_static_normalized_misfit": 0.11748008029277053,
+        "native_max_abs_observation_cm": 121.07615000001033,
+        "maximum_vector_residual_cm": 156.38972530129817
+      },
+      "held_27": {
+        "RMSE_UNE_cm": [
+          6.31527362726764,
+          5.306412070128804,
+          11.96873428512164
+        ],
+        "weighted_RMS_UNE_cm": [
+          6.31527362726764,
+          5.306412070128804,
+          11.96873428512164
+        ],
+        "pooled_weighted_RMS_cm": 8.748713046831197,
+        "native_static_normalized_misfit": 0.11202568450508886,
+        "native_max_abs_observation_cm": 78.09559999996054,
+        "maximum_vector_residual_cm": 55.91172537074664
+      },
+      "note": "farfield only; predicts GNSS"
+    },
+    "C_full": {
+      "all": {
+        "RMSE_UNE_cm": [
+          6.377586078172824,
+          2.814465090927156,
+          8.865217776224
+        ],
+        "weighted_RMS_UNE_cm": [
+          6.377586078172824,
+          2.814465090927156,
+          8.865217776224
+        ],
+        "pooled_weighted_RMS_cm": 6.537586773731652,
+        "native_static_normalized_misfit": 0.053995661191168484,
+        "native_max_abs_observation_cm": 121.07615000001033,
+        "maximum_vector_residual_cm": 121.27448746785572
+      },
+      "train_106": {
+        "RMSE_UNE_cm": [
+          7.114263652335935,
+          3.0101060986352532,
+          9.87592934326043
+        ],
+        "weighted_RMS_UNE_cm": [
+          7.114263652335935,
+          3.0101060986352532,
+          9.87592934326043
+        ],
+        "pooled_weighted_RMS_cm": 7.2636380079292975,
+        "native_static_normalized_misfit": 0.059992310689831796,
+        "native_max_abs_observation_cm": 121.07615000001033,
+        "maximum_vector_residual_cm": 121.27448746785572
+      },
+      "held_27": {
+        "RMSE_UNE_cm": [
+          1.285793329895386,
+          1.8567506826788926,
+          2.056115949840615
+        ],
+        "weighted_RMS_UNE_cm": [
+          1.285793329895386,
+          1.8567506826788926,
+          2.056115949840615
+        ],
+        "pooled_weighted_RMS_cm": 1.8441006632414885,
+        "native_static_normalized_misfit": 0.023613374674660546,
+        "native_max_abs_observation_cm": 78.09559999996054,
+        "maximum_vector_residual_cm": 12.415229851634612
+      },
+      "note": "trained on heldout GNSS; subset scores descriptive only"
+    },
+    "B_held": {
+      "all": {
+        "RMSE_UNE_cm": [
+          15.856628720924466,
+          9.163911443218067,
+          16.095792143278356
+        ],
+        "weighted_RMS_UNE_cm": [
+          15.856628720924466,
+          9.163911443218067,
+          16.095792143278356
+        ],
+        "pooled_weighted_RMS_cm": 13.693328811583946,
+        "native_static_normalized_misfit": 0.11309683047885796,
+        "native_max_abs_observation_cm": 121.07615000001033,
+        "maximum_vector_residual_cm": 156.21205275149146
+      },
+      "train_106": {
+        "RMSE_UNE_cm": [
+          17.358258091069395,
+          10.003556758857554,
+          16.917488266254615
+        ],
+        "weighted_RMS_UNE_cm": [
+          17.358258091069395,
+          10.003556758857554,
+          16.917488266254615
+        ],
+        "pooled_weighted_RMS_cm": 14.65506218403232,
+        "native_static_normalized_misfit": 0.1210400411974701,
+        "native_max_abs_observation_cm": 121.07615000001033,
+        "maximum_vector_residual_cm": 156.21205275149146
+      },
+      "held_27": {
+        "RMSE_UNE_cm": [
+          7.457977471205214,
+          4.560034239521597,
+          12.352181406372447
+        ],
+        "weighted_RMS_UNE_cm": [
+          7.457977471205214,
+          4.560034239521597,
+          12.352181406372447
+        ],
+        "pooled_weighted_RMS_cm": 8.970641264526071,
+        "native_static_normalized_misfit": 0.11486743509916825,
+        "native_max_abs_observation_cm": 78.09559999996054,
+        "maximum_vector_residual_cm": 58.64891018530809
+      },
+      "note": "farfield only; predicts GNSS"
+    },
+    "C_train_exclusive": {
+      "all": {
+        "RMSE_UNE_cm": [
+          6.197019043806918,
+          4.266425552127773,
+          9.136532670976816
+        ],
+        "weighted_RMS_UNE_cm": [
+          6.197019043806918,
+          4.266425552127773,
+          9.136532670976816
+        ],
+        "pooled_weighted_RMS_cm": 6.953564230071606,
+        "native_static_normalized_misfit": 0.05743132920951825,
+        "native_max_abs_observation_cm": 121.07615000001033,
+        "maximum_vector_residual_cm": 110.02149778429101
+      },
+      "train_106": {
+        "RMSE_UNE_cm": [
+          6.414132335366892,
+          2.4935588462717937,
+          9.157295418740615
+        ],
+        "weighted_RMS_UNE_cm": [
+          6.414132335366892,
+          2.4935588462717937,
+          9.157295418740615
+        ],
+        "pooled_weighted_RMS_cm": 6.652651859633351,
+        "native_static_normalized_misfit": 0.054946014220247204,
+        "native_max_abs_observation_cm": 121.07615000001033,
+        "maximum_vector_residual_cm": 110.02149778429101
+      },
+      "held_27": {
+        "RMSE_UNE_cm": [
+          5.25867560303267,
+          8.077923467159975,
+          9.05455930791661
+        ],
+        "weighted_RMS_UNE_cm": [
+          5.25867560303267,
+          8.077923467159975,
+          9.05455930791661
+        ],
+        "pooled_weighted_RMS_cm": 8.026574022603633,
+        "native_static_normalized_misfit": 0.10277882521688403,
+        "native_max_abs_observation_cm": 78.09559999996054,
+        "maximum_vector_residual_cm": 61.75934318049364
+      },
+      "note": "27 heldout GNSS coordinates/values absent from optimizer inputs"
+    }
+  },
+  "heldout_blocks": [
+    {
+      "block": [
+        -3,
+        -6
+      ],
+      "n": 2,
+      "stations": [
+        "J258",
+        "J977"
+      ],
+      "B": {
+        "RMSE_UNE_cm": [
+          0.984051776717489,
+          0.16021106113008746,
+          0.048461058098893124
+        ],
+        "weighted_RMS_UNE_cm": [
+          0.984051776717489,
+          0.16021106113008746,
+          0.048461058098893124
+        ],
+        "pooled_weighted_RMS_cm": 0.4526345138810855,
+        "native_static_normalized_misfit": 0.45134817159057933,
+        "native_max_abs_observation_cm": 1.0028500000032636,
+        "maximum_vector_residual_cm": 1.2829309131962232
+      },
+      "C": {
+        "RMSE_UNE_cm": [
+          0.9678710085122927,
+          0.38663428958616275,
+          0.05523437470122538
+        ],
+        "weighted_RMS_UNE_cm": [
+          0.9678710085122927,
+          0.38663428958616275,
+          0.05523437470122538
+        ],
+        "pooled_weighted_RMS_cm": 0.4983669550007237,
+        "native_static_normalized_misfit": 0.49695064565897373,
+        "native_max_abs_observation_cm": 1.0028500000032636,
+        "maximum_vector_residual_cm": 1.3242056739883554
+      }
+    },
+    {
+      "block": [
+        -1,
+        -3
+      ],
+      "n": 4,
+      "stations": [
+        "G207",
+        "J248",
+        "J573",
+        "J968"
+      ],
+      "B": {
+        "RMSE_UNE_cm": [
+          1.3570225083733498,
+          0.9806967760392528,
+          0.618234778013379
+        ],
+        "weighted_RMS_UNE_cm": [
+          1.3570225083733498,
+          0.9806967760392528,
+          0.618234778013379
+        ],
+        "pooled_weighted_RMS_cm": 0.9517847343585597,
+        "native_static_normalized_misfit": 0.1335781974717827,
+        "native_max_abs_observation_cm": 7.125300029292703,
+        "maximum_vector_residual_cm": 2.358406118880188
+      },
+      "C": {
+        "RMSE_UNE_cm": [
+          0.6571570424212321,
+          1.9192585686624146,
+          0.569465480405955
+        ],
+        "weighted_RMS_UNE_cm": [
+          0.6571570424212321,
+          1.9192585686624146,
+          0.569465480405955
+        ],
+        "pooled_weighted_RMS_cm": 1.2998110748812686,
+        "native_static_normalized_misfit": 0.1824219428708457,
+        "native_max_abs_observation_cm": 7.125300029292703,
+        "maximum_vector_residual_cm": 2.73122262598759
+      }
+    },
+    {
+      "block": [
+        -1,
+        -1
+      ],
+      "n": 2,
+      "stations": [
+        "J253",
+        "J574"
+      ],
+      "B": {
+        "RMSE_UNE_cm": [
+          27.114650011128344,
+          16.63061131402959,
+          45.36604743109046
+        ],
+        "weighted_RMS_UNE_cm": [
+          27.114650011128344,
+          16.63061131402959,
+          45.36604743109046
+        ],
+        "pooled_weighted_RMS_cm": 32.877089985649704,
+        "native_static_normalized_misfit": 0.42098517695832177,
+        "native_max_abs_observation_cm": 78.09559999996054,
+        "maximum_vector_residual_cm": 58.64891018530809
+      },
+      "C": {
+        "RMSE_UNE_cm": [
+          19.02822570815486,
+          29.48907864089304,
+          33.221583577770566
+        ],
+        "weighted_RMS_UNE_cm": [
+          19.02822570815486,
+          29.48907864089304,
+          33.221583577770566
+        ],
+        "pooled_weighted_RMS_cm": 29.3551771331996,
+        "native_static_normalized_misfit": 0.37588772137245163,
+        "native_max_abs_observation_cm": 78.09559999996054,
+        "maximum_vector_residual_cm": 61.75934318049364
+      }
+    },
+    {
+      "block": [
+        1,
+        -4
+      ],
+      "n": 3,
+      "stations": [
+        "J046",
+        "R004",
+        "R015"
+      ],
+      "B": {
+        "RMSE_UNE_cm": [
+          1.284073900748255,
+          0.3560549858940716,
+          0.32356097827229374
+        ],
+        "weighted_RMS_UNE_cm": [
+          1.284073900748255,
+          0.3560549858940716,
+          0.32356097827229374
+        ],
+        "pooled_weighted_RMS_cm": 0.6498891446799127,
+        "native_static_normalized_misfit": 0.1465133227831752,
+        "native_max_abs_observation_cm": 4.435699991881847,
+        "maximum_vector_residual_cm": 1.6107983417904195
+      },
+      "C": {
+        "RMSE_UNE_cm": [
+          1.0406051059321804,
+          0.25328108664023796,
+          0.18512434263052044
+        ],
+        "weighted_RMS_UNE_cm": [
+          1.0406051059321804,
+          0.25328108664023796,
+          0.18512434263052044
+        ],
+        "pooled_weighted_RMS_cm": 0.5059058506600231,
+        "native_static_normalized_misfit": 0.1140532163099228,
+        "native_max_abs_observation_cm": 4.435699991881847,
+        "maximum_vector_residual_cm": 1.3283483940904663
+      }
+    },
+    {
+      "block": [
+        2,
+        1
+      ],
+      "n": 2,
+      "stations": [
+        "G109",
+        "J235"
+      ],
+      "B": {
+        "RMSE_UNE_cm": [
+          0.4430410329524328,
+          1.3768727269275722,
+          0.7803139244083787
+        ],
+        "weighted_RMS_UNE_cm": [
+          0.4430410329524328,
+          1.3768727269275722,
+          0.7803139244083787
+        ],
+        "pooled_weighted_RMS_cm": 1.0203550372732724,
+        "native_static_normalized_misfit": 0.14890585525725283,
+        "native_max_abs_observation_cm": 6.8523500000083,
+        "maximum_vector_residual_cm": 1.8327478450586996
+      },
+      "C": {
+        "RMSE_UNE_cm": [
+          0.24513332938117524,
+          1.6322281615498833,
+          0.8820938055275651
+        ],
+        "weighted_RMS_UNE_cm": [
+          0.24513332938117524,
+          1.6322281615498833,
+          0.8820938055275651
+        ],
+        "pooled_weighted_RMS_cm": 1.1785250829224407,
+        "native_static_normalized_misfit": 0.17198845402249055,
+        "native_max_abs_observation_cm": 6.8523500000083,
+        "maximum_vector_residual_cm": 2.046285186497869
+      }
+    },
+    {
+      "block": [
+        3,
+        -5
+      ],
+      "n": 5,
+      "stations": [
+        "J272",
+        "J610",
+        "J985",
+        "MSSA",
+        "USUD"
+      ],
+      "B": {
+        "RMSE_UNE_cm": [
+          0.6463189337792291,
+          0.15133096257836448,
+          0.0894730097057135
+        ],
+        "weighted_RMS_UNE_cm": [
+          0.6463189337792291,
+          0.15133096257836448,
+          0.0894730097057135
+        ],
+        "pooled_weighted_RMS_cm": 0.3096905305503885,
+        "native_static_normalized_misfit": 0.1465054400096284,
+        "native_max_abs_observation_cm": 2.1138500422239304,
+        "maximum_vector_residual_cm": 0.9807842297354082
+      },
+      "C": {
+        "RMSE_UNE_cm": [
+          0.5952086248809771,
+          0.2169990712044103,
+          0.08997122694513927
+        ],
+        "weighted_RMS_UNE_cm": [
+          0.5952086248809771,
+          0.2169990712044103,
+          0.08997122694513927
+        ],
+        "pooled_weighted_RMS_cm": 0.30484098946693006,
+        "native_static_normalized_misfit": 0.14421126540566437,
+        "native_max_abs_observation_cm": 2.1138500422239304,
+        "maximum_vector_residual_cm": 0.9216860560843683
+      }
+    },
+    {
+      "block": [
+        3,
+        -2
+      ],
+      "n": 2,
+      "stations": [
+        "J244",
+        "J964"
+      ],
+      "B": {
+        "RMSE_UNE_cm": [
+          1.5280003676598775,
+          0.11674946741598484,
+          0.2997649652614564
+        ],
+        "weighted_RMS_UNE_cm": [
+          1.5280003676598775,
+          0.11674946741598484,
+          0.2997649652614564
+        ],
+        "pooled_weighted_RMS_cm": 0.712988649089024,
+        "native_static_normalized_misfit": 0.12644332997967733,
+        "native_max_abs_observation_cm": 5.638799999996991,
+        "maximum_vector_residual_cm": 1.73604971151576
+      },
+      "C": {
+        "RMSE_UNE_cm": [
+          1.464030761959265,
+          0.8523912852774147,
+          0.9116355206550656
+        ],
+        "weighted_RMS_UNE_cm": [
+          1.464030761959265,
+          0.8523912852774147,
+          0.9116355206550656
+        ],
+        "pooled_weighted_RMS_cm": 1.025542444117927,
+        "native_static_normalized_misfit": 0.1818724629563869,
+        "native_max_abs_observation_cm": 5.638799999996991,
+        "maximum_vector_residual_cm": 1.9760936620790062
+      }
+    },
+    {
+      "block": [
+        4,
+        0
+      ],
+      "n": 5,
+      "stations": [
+        "J237",
+        "J238",
+        "J571",
+        "J807",
+        "J810"
+      ],
+      "B": {
+        "RMSE_UNE_cm": [
+          1.3774998727718346,
+          0.1133266925474653,
+          0.11869572353538754
+        ],
+        "weighted_RMS_UNE_cm": [
+          1.3774998727718346,
+          0.1133266925474653,
+          0.11869572353538754
+        ],
+        "pooled_weighted_RMS_cm": 0.624718997237173,
+        "native_static_normalized_misfit": 0.16184010705360866,
+        "native_max_abs_observation_cm": 3.8600999999971464,
+        "maximum_vector_residual_cm": 1.5849021808252988
+      },
+      "C": {
+        "RMSE_UNE_cm": [
+          1.3425820436053895,
+          0.26156267598603955,
+          0.5155122418547211
+        ],
+        "weighted_RMS_UNE_cm": [
+          1.3425820436053895,
+          0.26156267598603955,
+          0.5155122418547211
+        ],
+        "pooled_weighted_RMS_cm": 0.7029740185460258,
+        "native_static_normalized_misfit": 0.18211290343424924,
+        "native_max_abs_observation_cm": 3.8600999999971464,
+        "maximum_vector_residual_cm": 1.6236207721345073
+      }
+    },
+    {
+      "block": [
+        5,
+        -3
+      ],
+      "n": 1,
+      "stations": [
+        "J220"
+      ],
+      "B": {
+        "RMSE_UNE_cm": [
+          0.15259027104013045,
+          0.06186092457025638,
+          0.22368773365993055
+        ],
+        "weighted_RMS_UNE_cm": [
+          0.15259027104013045,
+          0.06186092457025638,
+          0.22368773365993055
+        ],
+        "pooled_weighted_RMS_cm": 0.1618701598030387,
+        "native_static_normalized_misfit": 0.08314251363734679,
+        "native_max_abs_observation_cm": 1.9469000000299275,
+        "maximum_vector_residual_cm": 0.27775306838035735
+      },
+      "C": {
+        "RMSE_UNE_cm": [
+          0.14918658119622052,
+          0.0928465077178301,
+          0.3924877541923557
+        ],
+        "weighted_RMS_UNE_cm": [
+          0.14918658119622052,
+          0.0928465077178301,
+          0.3924877541923557
+        ],
+        "pooled_weighted_RMS_cm": 0.2636629888254052,
+        "native_static_normalized_misfit": 0.13542708347699017,
+        "native_max_abs_observation_cm": 1.9469000000299275,
+        "maximum_vector_residual_cm": 0.4300276121313289
+      }
+    },
+    {
+      "block": [
+        5,
+        0
+      ],
+      "n": 1,
+      "stations": [
+        "J961"
+      ],
+      "B": {
+        "RMSE_UNE_cm": [
+          0.6776252105753682,
+          0.032800328072189355,
+          0.015997985378417567
+        ],
+        "weighted_RMS_UNE_cm": [
+          0.6776252105753682,
+          0.032800328072189355,
+          0.015997985378417567
+        ],
+        "pooled_weighted_RMS_cm": 0.3039208844824372,
+        "native_static_normalized_misfit": 0.14162203377528745,
+        "native_max_abs_observation_cm": 2.146000000004733,
+        "maximum_vector_residual_cm": 0.6786071934964463
+      },
+      "C": {
+        "RMSE_UNE_cm": [
+          0.6629952178063052,
+          0.14868616118293732,
+          0.3182185128562225
+        ],
+        "weighted_RMS_UNE_cm": [
+          0.6629952178063052,
+          0.14868616118293732,
+          0.3182185128562225
+        ],
+        "pooled_weighted_RMS_cm": 0.37048720672582436,
+        "native_static_normalized_misfit": 0.17264082326421587,
+        "native_max_abs_observation_cm": 2.146000000004733,
+        "maximum_vector_residual_cm": 0.7502887812607719
+      }
+    }
+  ],
+  "static_GF_validation": {
+    "shape_full": [
+      133,
+      203,
+      6
+    ],
+    "shape_training": [
+      106,
+      203,
+      6
+    ],
+    "subfault_count": 203,
+    "max_abs_train_vs_full_gf": 0.0,
+    "same_physical_stations_and_matching_order": true,
+    "note": "133-station full GF includes heldout locations for post-fit external prediction, not passed to training; 106-station GF computed solely from training observations."
+  }
+}
